@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.53",
-  "buildId": "3bc41099a0f97286e332b6b78102603966de6f84d7728b27679d9f4cf319c25c",
+  "version": "1.0.0-rc.54",
+  "buildId": "ef2c33d8ae535ae00c407c60437bd3a441cde8d00d8180e65dc2290f08f92633",
   "artifact": {
-    "runId": 46150659495,
-    "id": 15265068597,
-    "name": "tracetoon-candidate-13337cb2e834aff0cc33943492a8876a4899b1bb-attempt-1",
-    "digest": "sha256:bda3c4466bff550e19df5a7767f510f29f64d5af231fa4e07f3d593d1f0e4c96"
+    "runId": 46272041549,
+    "id": 15314364258,
+    "name": "tracetoon-candidate-3cd7c870271122e7e8a5430b6f266ae4c7305197-attempt-1",
+    "digest": "sha256:3447c59a753a1def162494250a0ec8f634303ed23d4300f9b8efd181480d29f5"
   },
   "expected": {
-    "manifestSha256": "eebeec578a484df7749a54247ac1fd329c7b2545647986ef5c42fbf1a73d0269",
-    "checksumsSha256": "129b56fb2601a9974754bcf0bfca86ccf178101299cd0846af615d08d81a299d",
-    "windowsSha256": "08e6ea9640ebf1ab6df5cc81e277fd2bec86b356ee70f1f43cd28458f2299140",
-    "bundleSha256": "139ada3e14d61e810fb405e9740c7e6046a5a5b51378c57399665992e207c207"
+    "manifestSha256": "66e820cc4522ce05d95287959b0f6cecc33242f72cf9850e518f75047df37ed1",
+    "checksumsSha256": "f5e3df1a40f4eb5aac10af88364e6b90b92c2542c4b2f181dc4b11d447368956",
+    "windowsSha256": "4ec60e15071825ee64c75fd4ccb9b9d3e359aab3d157b36e10dcec080d346680",
+    "bundleSha256": "3d8f18e8f193347e4f6e1e1143c93b933f3c8e30f6196c7f225d746bcfb1883c"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-11-28T13:52:35.000Z",
-    "reason": "The user asked to drive the comic work merged in #244 (isekai casting from the archetype guide, tiled comic layouts, the misread review, adventure settings with the office check, and a second independent draft) to a released version, and to finish the release autonomously once #244 merged. The comic changes were evaluated in the separate comicbench project; that benchmark is not one of this contract's stages. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-11-29T16:11:23.000Z",
+    "reason": "The user asked to release the fix that makes comic run retry a skip it recorded itself (#242), after the next release number was taken by rc.53 (#244 and #245), so it ships as rc.54. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
