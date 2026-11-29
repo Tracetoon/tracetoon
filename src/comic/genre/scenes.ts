@@ -1,103 +1,26 @@
 /**
- * Cast-compatible anime gag scenarios, ported from the research agent's
- * match_memes.py (with anime-fantasy.json, 530 scenes, five per archetype).
- * Required cast slots are filled with distinct members of the comic's
- * generated cast, declared conditions are checked, and compatible scenes are
- * ranked by relevance to the PR (80%) and the research's evidence-based
- * priority (20%), with a penalty for repeating a gag family. The results match
- * the Python matcher exactly (tests/fixtures/isekai-meme-parity.json).
+ * Cast-compatible gag scenes for a genre's brainstorm, ported from the isekai
+ * research agent's match_memes.py. Required cast slots are filled with
+ * distinct members of the comic's generated cast, declared conditions are
+ * checked, and compatible scenes are ranked by relevance to the PR (80%) and
+ * the research's evidence-based priority (20%), with a penalty for repeating a
+ * gag family. For isekai the results match the Python matcher exactly
+ * (tests/fixtures/isekai-meme-parity.json).
  *
  * The research's caveats hold: the scenes are newly authored adaptations, the
  * priority score is an editorial evidence weight, not a popularity statistic,
  * and lexical relevance is a retrieval filter, not proof of fit.
  */
-import { ARCHETYPES, ISEKAI } from './casting.ts';
-import pool from './memes.json' with { type: 'json' };
+import type { Engine } from './engine.ts';
+import prTopics from './pr-topics.json' with { type: 'json' };
+import type { Scene, SceneSelector } from './types.ts';
 
-export interface Selector {
-  ids_any?: string[];
-  categories_any?: string[];
-  functions_any?: string[];
-  species_any?: string[];
-  signature_families_any?: string[];
-  exclude_ids?: string[];
-}
-
-export interface Slot {
-  slot: string;
-  description: string;
-  selector: Selector;
-  optional?: boolean;
-}
-
-export interface IsekaiMeme {
-  id: string;
-  title: string;
-  meme: string;
-  use: string;
-  focus_archetype_id: string;
-  focus_category?: string;
-  family: string;
-  tier: number;
-  cast: { slots: Slot[]; min_characters: number; max_characters: number; distinct_instances?: boolean };
-  conditions: { world_rules_all: string[]; relationships_all: { a: string; b: string; any_of: string[] }[]; adults_only_slots: string[] };
-  priority: { score: number };
-  joke_topics?: string[];
-  keywords?: string[];
-  props?: string[];
-  setting?: string;
-  gag_mechanism?: string;
-  pattern_kind?: string;
-}
-
-export const ISEKAI_MEMES = pool as unknown as IsekaiMeme[];
-
-const TOPIC_TERMS: Record<string, string[]> = {
-  overengineering: ['overengineer', 'overkill', 'complex', 'elaborate', 'simple'],
-  scope_creep: ['scope', 'refactor', 'rewrite', 'small change', 'one more'],
-  performance: ['performance', 'speed', 'benchmark', 'throughput', 'fast'],
-  latency: ['latency', 'slow', 'wait', 'timeout', 'loading', 'delay'],
-  dependencies: ['dependency', 'dependencies', 'library', 'package', 'import', 'upstream'],
-  compatibility: ['compatib', 'legacy', 'breaking', 'version', 'integration'],
-  testing: ['test', 'qa', 'coverage', 'flaky', 'assert', 'fixture'],
-  deployment: ['deploy', 'release', 'production', 'shipping', 'launch', 'rollout'],
-  rollback: ['rollback', 'revert', 'retry', 'reset', 'undo', 'restore'],
-  monitoring: ['monitor', 'metric', 'dashboard', 'alert', 'observab', 'logging'],
-  security: ['security', 'vulnerab', 'attack', 'exploit', 'secret', 'firewall'],
-  permissions: ['permission', 'access', 'privilege', 'admin', 'auth', 'read only'],
-  documentation: ['document', 'readme', 'manual', 'comment', 'guide', 'undocumented'],
-  onboarding: ['onboard', 'new hire', 'newcomer', 'orientation', 'first day'],
-  communication: ['communicat', 'misunderstand', 'message', 'meeting', 'silence'],
-  leadership: ['leader', 'manager', 'boss', 'strategy', 'delegat', 'command'],
-  budget: ['budget', 'cost', 'bill', 'invoice', 'expense', 'money', 'cloud spend'],
-  negotiation: ['negotiat', 'bargain', 'price', 'deal', 'contract', 'vendor'],
-  maintenance: ['maintain', 'maintenance', 'repair', 'patch', 'cleanup', 'chore'],
-  automation: ['automat', 'script', 'bot', 'pipeline', 'cron', 'workflow'],
-  data_quality: ['data', 'invalid', 'corrupt', 'schema', 'duplicate', 'format'],
-  resource_limits: ['resource', 'resources', 'memory', 'capacity', 'limit', 'quota', 'exhaust', 'out of', 'allocation'],
-  support: ['support', 'help desk', 'customer', 'ticket', 'service'],
-  incident_response: ['incident', 'outage', 'on call', 'oncall', 'pager', 'hotfix', 'emergency'],
-  hidden_complexity: ['hidden', 'surprise', 'unexpected', 'actually', 'rabbit hole'],
-  requirements: ['requirement', 'spec', 'acceptance', 'request', 'stakeholder'],
-  recognition: ['credit', 'praise', 'recognition', 'reward', 'promotion', 'impostor'],
-  incentives: ['incentive', 'bonus', 'target', 'kpi', 'gamif', 'reward'],
-  scheduling: ['schedule', 'deadline', 'calendar', 'time zone', 'appointment'],
-  priorities: ['priorit', 'backlog', 'urgent', 'important', 'distraction', 'triage'],
-  technical_debt: ['debt', 'shortcut', 'temporary', 'workaround', 'later', 'todo'],
-  ui_ux: ['interface', 'ui', 'ux', 'button', 'menu', 'usability', 'dialog'],
-  naming: ['name', 'naming', 'label', 'title', 'variable', 'rename'],
-  teamwork: ['team', 'collaborat', 'pair', 'handoff', 'cooperat', 'partner'],
-  competition: ['compet', 'rival', 'contest', 'rank', 'winner', 'leaderboard'],
-  change_management: ['migration', 'upgrade', 'adoption', 'resist', 'change', 'tradition'],
-  misdiagnosis: ['diagnos', 'blame', 'root cause', 'symptom', 'wrong fix'],
-  lock_in: ['lock in', 'locked', 'unsubscribe', 'exit', 'cancel', 'irreversible'],
-  learning: ['learn', 'train', 'tutorial', 'lesson', 'mentor', 'student'],
-  burnout: ['burnout', 'overtime', 'tired', 'sleep', 'exhaust', 'vacation'],
-  logistics: ['transport', 'carry', 'route', 'shipment', 'supply', 'delivery', 'stairs'],
-};
+/** What kind of software change a PR is about, by the words it uses (prefixes; phrases match whole). */
+const TOPIC_TERMS = prTopics as Record<string, string[]>;
 const STOP = new Set(
   'a an and are as at be been but by can do does for from had has have he her him his how i if in is it its just like me my of on one or our she so that the their them then there these they this to too us was we were what when which who why will with you your'.split(' '),
 );
+/** `age_presentation` labels that mean an adult design. */
 const ADULT_LABELS = new Set(['adult', 'adult_by_design', 'mature_adult', 'adult_or_elder', 'elder', 'adult_presenting']);
 const ADULT_PREFIXES = ['adult original', 'adult;', 'adult woman', 'adult worker', 'adult present-day', 'explicit adult', 'elderly adult'];
 
@@ -122,12 +45,12 @@ export interface MatchContext {
 const tokenise = (text: string) => (text.toLowerCase().match(/[a-z0-9]+/g) ?? []).filter((x) => !STOP.has(x) && x.length > 1);
 
 /** A cast (archetype ids, repeats are distinct instances) as the matcher's context. */
-export function matchContext(ids: string[], worldRules: string[] = []): MatchContext {
-  const config = ISEKAI.generation_config as Record<string, any>;
+export function matchContext(engine: Engine, ids: string[], worldRules: string[] = []): MatchContext {
+  const config = engine.guide?.generation_config ?? {};
   const characters: Actor[] = [];
   const mechanisms: Record<string, string> = {};
   ids.forEach((id, i) => {
-    const base = ARCHETYPES[id];
+    const base = engine.archetypes[id];
     if (!base) throw new Error(`Unknown archetype_id: ${id}`);
     const instance = `${id}_${i + 1}`;
     let age: string | undefined = config.age_group_by_id?.[id];
@@ -142,7 +65,7 @@ export function matchContext(ids: string[], worldRules: string[] = []): MatchCon
   return { characters, world_rules: [...new Set(worldRules)].sort(), mechanisms, relationships: [] };
 }
 
-export function selectorMatches(selector: Selector, actor: Actor): boolean {
+export function selectorMatches(selector: SceneSelector, actor: Actor): boolean {
   const positive = Object.keys(selector).filter((k) => k !== 'exclude_ids');
   if (!positive.length) return false;
   if (selector.exclude_ids?.includes(actor.archetype_id)) return false;
@@ -156,7 +79,7 @@ export function selectorMatches(selector: Selector, actor: Actor): boolean {
 
 type Assignment = Record<string, Actor>;
 
-function conditionStatus(entry: IsekaiMeme, assignment: Assignment, context: MatchContext): ['eligible' | 'conditional' | 'blocked', string[]] {
+function conditionStatus(entry: Scene, assignment: Assignment, context: MatchContext): ['eligible' | 'conditional' | 'blocked', string[]] {
   const rules = entry.conditions ?? { world_rules_all: [], relationships_all: [], adults_only_slots: [] };
   const unresolved: string[] = [];
   const available = new Set(context.world_rules);
@@ -183,7 +106,7 @@ export type MatchResult =
   | { status: 'eligible' | 'conditional'; assignment: Assignment; unresolved_conditions: string[] }
   | { status: 'missing_cast' | 'blocked'; missing_slots: string[]; reason?: string[] };
 
-export function matchEntry(entry: IsekaiMeme, context: MatchContext): MatchResult {
+export function matchEntry(entry: Scene, context: MatchContext): MatchResult {
   const required = entry.cast.slots.filter((s) => !s.optional);
   const choices = Object.fromEntries(required.map((s) => [s.slot, context.characters.filter((a) => selectorMatches(s.selector, a))])) as Record<string, Actor[]>;
   const empty = required.filter((s) => !choices[s.slot]!.length).map((s) => s.slot);
@@ -234,7 +157,7 @@ export function matchEntry(entry: IsekaiMeme, context: MatchContext): MatchResul
 /** Python's round(x, 2), for scores compared and reported like the original. */
 const round2 = (x: number) => Number(x.toFixed(2));
 
-export function relevance(entry: IsekaiMeme, query: string): [number, string[], string[]] {
+export function relevance(entry: Scene, query: string): [number, string[], string[]] {
   const queryWords = new Set(tokenise(query));
   if (!queryWords.size) return [0, [], []];
   const clean = (query.toLowerCase().match(/[a-z0-9]+/g) ?? []).join(' ');
@@ -277,17 +200,18 @@ export interface Suggestion {
 
 /** Rank compatible scenes, up to `limit` honest matches (the original's suggest(), fixed-cast mode). */
 export function suggest(
+  engine: Engine,
   context: MatchContext,
   joke = '',
-  opts: { limit?: number; includeConditional?: boolean; minRelevance?: number; pool?: IsekaiMeme[] } = {},
+  opts: { limit?: number; includeConditional?: boolean; minRelevance?: number; pool?: Scene[] } = {},
 ): { suggestions: Suggestion[]; counts: Record<string, number>; filtered: number } {
   const limit = opts.limit ?? 3;
   const minRelevance = opts.minRelevance ?? 8;
   const hasQuery = joke.trim().length > 0;
   let filtered = 0;
   const counts: Record<string, number> = { eligible: 0, conditional: 0, missing_cast: 0, blocked: 0 };
-  const candidates: { entry: IsekaiMeme; match: Extract<MatchResult, { status: 'eligible' | 'conditional' }>; relevance: number; topics: string[]; base: number }[] = [];
-  for (const entry of opts.pool ?? ISEKAI_MEMES) {
+  const candidates: { entry: Scene; match: Extract<MatchResult, { status: 'eligible' | 'conditional' }>; relevance: number; topics: string[]; base: number }[] = [];
+  for (const entry of opts.pool ?? engine.scenes) {
     const match = matchEntry(entry, context);
     counts[match.status]!++;
     if (match.status !== 'eligible' && !(opts.includeConditional && match.status === 'conditional')) continue;

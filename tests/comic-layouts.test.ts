@@ -148,7 +148,7 @@ describe('calm pages', () => {
     expect(genreById('anime-fantasy')!.brainstorm).toBe(false);
     const o = genreOptions([], { pinned: 'anime-fantasy', seed: 'x' })[0]!;
     expect(o.pitches).toBeUndefined();
-    expect(o.isekaiCast).toBeDefined();
+    expect(o.generatedCast).toBeDefined();
   });
 });
 

@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
-import { isekaiCast } from '../src/comic/isekai/casting.ts';
-import { ISEKAI_MEMES } from '../src/comic/isekai/memeMatch.ts';
-import premises from '../src/comic/isekai/scene-premises.json' with { type: 'json' };
+import { isekaiCast } from './isekaiEngine.ts';
+import { ISEKAI_MEMES } from './isekaiEngine.ts';
+import premises from '../genres/anime-fantasy/scene-premises.json' with { type: 'json' };
 import {
   ANIME_MEMES,
   castPitch,
@@ -22,7 +22,7 @@ import {
   type GagAnchor,
   type GagJudging,
   type GagsFile,
-} from '../src/comic/isekai/pitches.ts';
+} from './isekaiEngine.ts';
 import { comicSummary } from '../src/comic/composition.ts';
 import { genreById, genreOptions, type GenreOption } from '../src/comic/genres.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
@@ -137,8 +137,8 @@ describe('pitches', () => {
 
   test('a lead on cooldown gets another cast when one exists', () => {
     const base = genreOptions([], { catalog: BRAIN, pinned: 'anime-fantasy', seed: 'lead' })[0]!;
-    const rested = genreOptions([], { catalog: BRAIN, pinned: 'anime-fantasy', seed: 'lead', cooldown: { scenes: [], characters: [base.isekaiCast!.lead.archetype], memes: [] } })[0]!;
-    expect(rested.isekaiCast!.lead.archetype).not.toBe(base.isekaiCast!.lead.archetype);
+    const rested = genreOptions([], { catalog: BRAIN, pinned: 'anime-fantasy', seed: 'lead', cooldown: { scenes: [], characters: [base.generatedCast!.lead.archetype], memes: [] } })[0]!;
+    expect(rested.generatedCast!.lead.archetype).not.toBe(base.generatedCast!.lead.archetype);
     expect(rested.pitches).toHaveLength(PITCHES);
     expect(rested.memeList!.length).toBeGreaterThan(0);
   });
@@ -225,13 +225,13 @@ describe('brainstorm v3: 20 ideas from the PR, a blind shortlist, the pick', () 
     return {
       ...s,
       genre: 'anime-fantasy',
-      castPreset: option.isekaiCast!.preset.id,
+      castPreset: option.generatedCast!.preset.id,
       place: 'a guild counter',
       gag: pick.idea.id,
       ...(pick.idea.meme ? { meme: pick.idea.meme } : {}),
       anchor: { change: anchor.change, terms: ['javafx:run'], mapping: [{ visual: 'gate plaque', technical: 'the launch command' }] },
-      characters: [{ name: 'N0', description: 'A plain decided design.', archetype: option.isekaiCast!.lead.archetype }],
-      lead: { persona: option.isekaiCast!.lead.archetype, name: 'N0' },
+      characters: [{ name: 'N0', description: 'A plain decided design.', archetype: option.generatedCast!.lead.archetype }],
+      lead: { persona: option.generatedCast!.lead.archetype, name: 'N0' },
       panels: s.panels.map((p) => ({ ...p, background: 'soft', characters: [{ name: 'N0', position: 'left' }] })),
     } as ComicScript;
   };
@@ -270,7 +270,7 @@ describe('brainstorm v3: 20 ideas from the PR, a blind shortlist, the pick', () 
   test('brainstorm: off gives the cast and layout without pitches or memes', () => {
     const g = { ...genreById('anime-fantasy')!, brainstorm: false };
     const plain = genreOptions([], { pinned: 'anime-fantasy', seed: 'p', catalog: [g] })[0]!;
-    expect(plain.isekaiCast).toBeDefined();
+    expect(plain.generatedCast).toBeDefined();
     expect(plain.assignedLayout).toBeDefined();
     expect(plain.pitches).toBeUndefined();
     expect(plain.memeList).toBeUndefined();

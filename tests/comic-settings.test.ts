@@ -1,14 +1,14 @@
 import { describe, expect, test } from 'bun:test';
 import { genreOptions } from '../src/comic/genres.ts';
-import { STAPLE_TOPICS, tropeOffer, UNOFFERED_STAPLES } from '../src/comic/isekai/pitches.ts';
-import { OFFICE_PLACE, SETTING_COOLDOWN, SETTINGS, settingPick } from '../src/comic/isekai/settings.ts';
-import { STAPLES } from '../src/comic/isekai/pitches.ts';
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { STAPLE_TOPICS, tropeOffer, UNOFFERED_STAPLES } from './isekaiEngine.ts';
+import { OFFICE_PLACE, SETTING_COOLDOWN, SETTINGS, settingPick } from './isekaiEngine.ts';
+import { STAPLES } from './isekaiEngine.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import { errors, offerProblems } from '../src/comic/script.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 
 describe('round 20: genre options settings: choose and tropes: off', () => {
-  const file = `---\nid: anime-choose\nname: Anime choose\ncasting: isekai\nbrainstorm: off\nsettings: choose\ntropes: off\nsetting: an original fantasy world\narchetypes:\n  - isekai cast\nprops:\n  - status window\nstyles:\n  - anime-fantasy\n---\nNotes.\n`;
+  const file = `---\nid: anime-choose\nname: Anime choose\nextends: anime-fantasy\nbrainstorm: off\nsettings: choose\ntropes: off\nsetting: an original fantasy world\narchetypes:\n  - isekai cast\nprops:\n  - status window\nstyles:\n  - anime-fantasy\n---\nNotes.\n`;
   test('three distinct fresh settings are offered, none recent, and no tropes', () => {
     const g = parseGenreFile(file).genre!;
     expect(g.settingChoice).toBe(true);
@@ -27,7 +27,7 @@ describe('round 20: genre options settings: choose and tropes: off', () => {
     const o = genreOptions([], { pinned: g.id, catalog: [g], seed: 'chk' })[0]!;
     const pick = o.settingOffer![2]!;
     const script = { genre: g.id, place: `${pick.examples[0]} in ${pick.label}`, setting: pick.id } as unknown as ComicScript;
-    const where = (s: ComicScript) => errors(offerProblems(s, { genreOptions: [o] })).filter((p) => p.where === 'setting' || p.where === 'place');
+    const where = (s: ComicScript) => errors(offerProblems(s, { genreOptions: [o], genres: [g] })).filter((p) => p.where === 'setting' || p.where === 'place');
     expect(where(script)).toEqual([]);
     expect(where({ ...script, setting: 'nowhere' }).map((p) => p.where)).toContain('setting');
   });
@@ -38,7 +38,8 @@ describe('round 20: genre options settings: choose and tropes: off', () => {
     expect(o.assignedSetting).toBeUndefined();
     expect(o.settingOffer).toBeUndefined();
     expect(o.adventureOnly).toBe(true);
-    const problems = (s: object) => errors(offerProblems({ genre: g.id, panels: [], ...s } as unknown as ComicScript, { genreOptions: [o] })).filter((p) => !p.problem.includes('assigned layout'));
+    // The check reads the genre's office words from its package, so it gets the genres available here.
+    const problems = (s: object) => errors(offerProblems({ genre: g.id, panels: [], ...s } as unknown as ComicScript, { genreOptions: [o], genres: [g] })).filter((p) => !p.problem.includes('assigned layout'));
     expect(problems({ place: 'a moonlit shrine on a cliff' })).toEqual([]);
     expect(problems({ place: "the guild hall's quest counter" }).map((p) => p.where)).toContain('place');
     expect(problems({ place: 'a moonlit shrine', panels: [{ dialogue: [{ speaker: 'A', text: 'Fill out the paperwork.' }] }] }).map((p) => p.where)).toContain('panels');
@@ -58,7 +59,7 @@ describe('round 19: adventure settings, no office parody, PR-matched staples', (
     expect(seen.size).toBe(SETTINGS.length);
     for (const s of SETTINGS) {
       for (const e of s.examples) expect(OFFICE_PLACE.test(e)).toBe(false);
-      expect(s.examples.some((e) => s.words.test(`${e} in ${s.label}`))).toBe(true);
+      expect(s.examples.some((e) => s.matcher.test(`${e} in ${s.label}`))).toBe(true);
     }
   });
 

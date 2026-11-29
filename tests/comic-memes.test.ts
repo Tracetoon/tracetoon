@@ -1,9 +1,9 @@
 import { describe, expect, test } from 'bun:test';
 import { lookSimilarity } from '../src/comic/casting.ts';
 import { comicSummary } from '../src/comic/composition.ts';
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
-import { BUILT_IN_MEMES, memeOffer, parseMemeEntry, stylePick } from '../src/comic/memes.ts';
+import { memeOffer, parseMemeEntry, stylePick } from '../src/comic/memes.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
 import type { ComicScript } from '../src/comic/types.ts';
@@ -18,14 +18,14 @@ const seeds = Array.from({ length: 2000 }, (_, i) => `repo head run-${i}`);
 describe('genre meme pools', () => {
   test('anime-fantasy: casts from the isekai guide; its scenes come at the packet step, not a generic meme pool', () => {
     const anime = genreById('anime-fantasy')!;
-    expect(anime.isekai).toBe(true);
+    expect(!!anime.package?.archetypes).toBe(true);
     for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
     expect(genreOptions([], { pinned: 'anime-fantasy', seed: 's' })[0]!.memeOffer).toBeUndefined();
   });
 
   for (const id of ['space-opera']) {
     test(`${id}: hundreds of memes, no names, no near-duplicates, tiers spread`, () => {
-      const pool = BUILT_IN_MEMES[id]!;
+      const pool = genreById(id)!.memes!;
       expect(genreById(id)!.memes).toBe(pool);
       expect(pool.length).toBeGreaterThanOrEqual(200);
       expect(new Set(pool.map((m) => m.id)).size).toBe(pool.length);
@@ -45,7 +45,7 @@ describe('genre meme pools', () => {
 });
 
 describe('meme offers', () => {
-  const pool = BUILT_IN_MEMES['space-opera']!;
+  const pool = genreById('space-opera')!.memes!;
 
   test('three distinct memes, stable for a seed, covering the pool, tier 1 favoured', () => {
     const offers = seeds.map((s) => memeOffer(pool, s)!);

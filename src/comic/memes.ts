@@ -9,7 +9,6 @@
  * assigns each comic's style by seed instead of leaving it to the author.
  */
 import { createHash } from 'node:crypto';
-import spaceOpera from './memes/space-opera.json' with { type: 'json' };
 
 export interface Meme {
   /** Short stable id the script records in `meme`. */
@@ -38,7 +37,7 @@ const slug = (s: string) =>
     .slice(0, 6)
     .join('-');
 
-type RawMeme = { tier: number; roles: string[]; meme: string; use: string };
+export type RawMeme = { tier: number; roles: string[]; meme: string; use: string };
 
 /** Gives each meme an id; a repeated slug gets a numeric suffix. */
 export function withIds(raw: readonly RawMeme[]): Meme[] {
@@ -56,11 +55,6 @@ export function withIds(raw: readonly RawMeme[]): Meme[] {
     };
   });
 }
-
-/** Built-in pools by genre id. */
-export const BUILT_IN_MEMES: Record<string, Meme[]> = {
-  'space-opera': withIds(spaceOpera as RawMeme[]),
-};
 
 /** Parses a genre-file entry, `tier roles: meme — use` (roles comma-separated). */
 export function parseMemeEntry(entry: string): RawMeme | undefined {

@@ -7,7 +7,7 @@
  * Pure: takes the inputs, returns file names and their contents.
  */
 import type { GenreOption } from './genres.ts';
-import { IDEAS } from './isekai/pitches.ts';
+import { IDEAS } from './genre/brainstorm.ts';
 import type { ComicSummary } from './types.ts';
 
 export interface ComicPacketInput {
@@ -85,21 +85,23 @@ Read these packet files (they sit next to this one):
   A genre with a \`castOffer\` comes with five personas picked for this comic.
   If you choose that genre, cast from those five only (crowds and passers-by
   are fine) and list the ids you used in \`personas\`. A \`side-only\` offer
-  means this comic has no party members at all.` : ''}${input.genres.some((g) => g.isekaiCast) ? `
-  A genre's \`isekaiCast\` is this comic's cast, generated from the isekai
-  archetype guide: a lead, companions and local contacts, each with the
-  guide's full recipe (core, look, engine, kit, variants). If you choose that
-  genre, you make every decision; the image model gets only the results:
-  - Put the lead on the page, plus at most two companions and at most one
-    contact, picked for this PR's story. The lead drives it.
+  means this comic has no party members at all.` : ''}${input.genres.some((g) => g.generatedCast) ? `
+  A genre's \`generatedCast\` is this comic's cast, generated from the
+  genre's archetype guide: a lead, companions and local contacts, each with
+  the guide's full recipe (core, look, engine, kit, variants). If you choose
+  that genre, you make every decision; the image model gets only the results:
+  - Put the lead on the page, plus at most \`onPage.companions\` companions
+    and at most \`onPage.contacts\` contacts, picked for this PR's story. The
+    lead drives it.
   - Give each one an original name and ONE final design: pick among the
     recipe's options and variants, then write the silhouette, hair, outfit,
     role prop and behavioral contradiction as plain decided facts (no "or",
     no "such as", no menus). Set each character's \`archetype\` to its id.
-  - Where a member has a \`presentation\`, draw that body: most of these
-    types are humans with a few traits (ears, a tail, scale patches, horns).
-    Describe the traits; never write the species word ("lizardfolk",
-    "catfolk"), which an image model draws as an animal-headed creature.
+  - Where a member has a \`presentation\`, draw that body: most non-human
+    types are a human or humanoid body with a few traits (ears, a tail, scale
+    patches, horns, forehead ridges). Describe the traits; never write a
+    species word ("lizardfolk", "catfolk"), which an image model draws as an
+    animal-headed creature.
   - Set \`castPreset\` to the cast's preset id, \`lead\` to
     {"persona": the lead's archetype id, "name": their name}, \`place\` to the
     one place the whole comic happens, and every panel's \`background\` to

@@ -8,6 +8,7 @@ import { repoArgs } from './target.ts';
 import { decodeMeta } from './body.ts';
 import { genreKey, MAX_GENRE_CHARS } from '../comic/genres.ts';
 import { ARCHETYPE_ID, castNames, PITCH_ID } from '../comic/composition.ts';
+import { PRESET_ID } from '../comic/genre/types.ts';
 import {
   CAST_KINDS,
   LAYOUT_FAMILIES,
@@ -15,7 +16,7 @@ import {
   type ComicSummary,
 } from '../comic/types.ts';
 
-/** How many recent PRs to look at: enough for the 100-comic meme cooldown (isekai/pitches.ts). */
+/** How many recent PRs to look at: enough for the longest genre cooldown (genre/engine.ts MAX_COOLDOWN). */
 const LOOK_BACK = 100;
 /** How many recent comics are passed forward as creative context. */
 const RECENT = 5;
@@ -110,8 +111,8 @@ export function comicHistory(
           if (typeof raw.leadLook === 'string' && raw.leadLook.trim() && raw.leadLook.length <= 80)
             summary.leadLook = raw.leadLook.trim().toLowerCase();
           if (typeof raw.meme === 'string' && /^[a-z0-9-]{1,80}$/.test(raw.meme)) summary.meme = raw.meme;
-          if (typeof raw.lead === 'string' && /^[a-z0-9-]{1,80}$/i.test(raw.lead)) summary.lead = raw.lead;
-          if (typeof raw.castPreset === 'string' && /^[a-z_]{1,40}$/.test(raw.castPreset)) summary.castPreset = raw.castPreset;
+          if (typeof raw.lead === 'string' && /^[a-z0-9][a-z0-9_-]{0,79}$/i.test(raw.lead)) summary.lead = raw.lead;
+          if (typeof raw.castPreset === 'string' && PRESET_ID.test(raw.castPreset)) summary.castPreset = raw.castPreset;
           if (typeof raw.pitch === 'string' && PITCH_ID.test(raw.pitch)) summary.pitch = raw.pitch;
           if (Array.isArray(raw.archetypes) && raw.archetypes.length <= 12 && raw.archetypes.every((a: unknown) => typeof a === 'string' && ARCHETYPE_ID.test(a)))
             summary.archetypes = [...new Set(raw.archetypes as string[])];

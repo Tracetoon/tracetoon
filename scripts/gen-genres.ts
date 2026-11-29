@@ -24,7 +24,7 @@ extra direction from its author). A genre file is Markdown in
 \`<config dir>/genres/\` (beside Tracetoon's \`config.json\`) or the repo's
 \`.github/tracetoon/genres/\`; a repo genre replaces a user or built-in one with
 the same id. \`tracetoon genre list\` shows every genre and where it came from;
-\`tracetoon genre check <file>\` validates one:
+\`tracetoon genre check <file-or-folder>\` validates one:
 
 \`\`\`markdown
 ---
@@ -65,15 +65,42 @@ script's \`meme\` to its id.
 host then assigns each comic's style (\`assignedStyle\`) from those weights, and
 \`comic check\` holds the script to it.
 
+**Genre packages: a generated cast, settings and tropes.** A genre can also be
+a folder, \`<id>/genre.md\` (the manifest above) plus JSON data files that the
+shared genre engine reads. A package is data only: Markdown and JSON, never
+code, so anyone can write and share one safely. \`tracetoon genre check
+<folder>\` validates every file against the same rules as the built-in
+genres (which live as packages in Tracetoon's \`genres/\` folder):
+
+- \`archetypes.json\`: an archetype guide (archetypes with core, look, engine,
+  kit, variants, functions and source anchors; presets with pools and caps).
+  Each comic then gets a \`generatedCast\` (a lead, companions and contacts);
+  cast from it as the packet says.
+- \`casting.json\`: the cast rules (dependencies, caps, editorial notes, preset
+  weights, retired archetypes, how many appear on the page, cooldowns).
+- \`settings.json\`: settings, one assigned per comic (\`assignedSetting\`),
+  and \`officeParody\` words the check refuses.
+- \`staples.json\` and \`memes.json\`: genre staples and documented fan memes;
+  each comic gets a \`tropeOffer\` of three.
+- \`presentation.json\`: how non-human archetypes are drawn (base body, traits,
+  what the image must not add) and the species words that mislead an image
+  model.
+- \`scenes.json\` and \`scene-premises.json\`: scenes for the brainstorm
+  (\`brainstorm: on\`).
+
+Every rule is data: word lists instead of regular expressions (a \`*\` at a
+word's start or end stands for any letters, \`#\` for a number), and ids that
+must exist in the package. A manifest with \`extends: <built-in id>\` reuses
+that genre's data files with its own manifest and any files it adds.
+
 ${GENRES.map(
   (g) => `## \`${g.id}\`: ${g.name}
 
 - **Setting:** ${g.setting}
 - **Archetypes:** ${g.archetypes.join('; ')}
 - **Props that carry the PR's words:** ${g.props.join('; ')}
-- **Joke hooks:** ${g.jokeHooks.join('; ')}
-- **Styles that suit it:** ${g.styles.map((s) => `\`${s}\``).join(', ')}
-${g.cast?.length ? `- **Cast:** a roster of ${g.cast.length} personas; each comic is offered five in \`castOffer\`. Cast from those.\n` : ''}${g.memes?.length ? `- **Memes:** ${g.memes.length} famous scenes and lines; each comic is offered three in \`memeOffer\`.\n` : ''}${g.styleMix ? `- **Style mix:** ${Object.entries(g.styleMix).map(([k, v]) => `\`${k}\` ${v}`).join(', ')}; each comic's style is assigned in \`assignedStyle\`.\n` : ''}`,
+${g.jokeHooks.length ? `- **Joke hooks:** ${g.jokeHooks.join('; ')}\n` : ''}- **Styles that suit it:** ${g.styles.map((s) => `\`${s}\``).join(', ')}
+${g.package?.archetypes ? `- **Cast:** generated from an archetype guide of ${g.package.archetypes.archetypes.length} archetypes in ${Object.keys(g.package.archetypes.presets).length} presets; each comic gets a \`generatedCast\`${g.package.settings ? `, one of ${g.package.settings.settings.length} settings in \`assignedSetting\`` : ''}${g.package.staples || g.package.memes ? ' and a \`tropeOffer\`' : ''}.\n` : ''}${g.cast?.length ? `- **Cast:** a roster of ${g.cast.length} personas; each comic is offered five in \`castOffer\`. Cast from those.\n` : ''}${g.memes?.length ? `- **Memes:** ${g.memes.length} famous scenes and lines; each comic is offered three in \`memeOffer\`.\n` : ''}${g.styleMix ? `- **Style mix:** ${Object.entries(g.styleMix).map(([k, v]) => `\`${k}\` ${v}`).join(', ')}; each comic's style is assigned in \`assignedStyle\`.\n` : ''}`,
 ).join('\n')}`;
 export const GENRES_MD = md;
 if (import.meta.main)
