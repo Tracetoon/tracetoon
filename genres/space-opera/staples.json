@@ -1,0 +1,1798 @@
+[
+  {
+    "id": "jump-drive-wont-engage",
+    "name": "The jump to lightspeed fails",
+    "what": "With enemy warships right behind them, the crew throws the lever for the jump to lightspeed and the drive sputters out at the worst possible moment.",
+    "cues": [
+      "a pilot yanking a big throttle lever all the way back",
+      "the stars outside staying stubborn dots instead of stretching into streaks",
+      "a sad dying-engine 'fwoomp' sound effect",
+      "enemy warships filling the rear window"
+    ],
+    "jokeHandles": [
+      "the drive only kicks in after someone thumps the console in exactly the right spot",
+      "the co-pilot quietly admits the drive was taken apart for maintenance and never put back",
+      "the jump finally fires and moves them about three metres",
+      "the captain insists it isn't the ship's fault while it coughs smoke"
+    ],
+    "topics": [
+      "startup",
+      "boot*",
+      "cold start",
+      "spin up",
+      "hang*",
+      "stuck",
+      "stall*",
+      "won't start",
+      "fails to start",
+      "unresponsive",
+      "slow start",
+      "init*"
+    ],
+    "series": [
+      "Star Wars: The Empire Strikes Back",
+      "Star Trek",
+      "Stargate SG-1",
+      "Babylon 5",
+      "Farscape",
+      "Battlestar Galactica (2004)",
+      "Galaxy Quest"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+      "https://allthetropes.org/wiki/Hyperspeed_Escape",
+      "https://allthetropes.org/wiki/Phlebotinum_Breakdown",
+      "https://allthetropes.org/wiki/Hyperspace_Is_a_Scary_Place",
+      "https://en.wikipedia.org/wiki/33_(Battlestar_Galactica)"
+    ],
+    "suits": [
+      "hotshot pilot",
+      "smuggler captain",
+      "chief engineer",
+      "co-pilot"
+    ]
+  },
+  {
+    "id": "red-alert-over-nothing",
+    "name": "Red alert over something tiny",
+    "what": "Klaxons blare, the lights go red and the whole crew sprints to battle stations, over a problem that turns out to be very small.",
+    "cues": [
+      "a bridge washed in red light with spinning warning lamps",
+      "crew members sprinting to their stations mid-sip of a drink",
+      "a 'WHOOP WHOOP' klaxon sound effect lettered across the panel",
+      "a close-up of the tiny cause: one blinking light"
+    ],
+    "jokeHandles": [
+      "full battle stations because a single indicator turned yellow",
+      "nobody can switch the alert off, so the crew lives in red light for a week",
+      "an officer asks whether the emergency is really worth changing the bulb for",
+      "the alert colours escalate past red into shades nobody has a name for"
+    ],
+    "topics": [
+      "alert*",
+      "alarm*",
+      "warn*",
+      "severity",
+      "false positive*",
+      "false alarm*",
+      "noisy",
+      "noise",
+      "pager*",
+      "critical",
+      "monitor*",
+      "log level*"
+    ],
+    "series": [
+      "Star Trek",
+      "Red Dwarf",
+      "Battlestar Galactica",
+      "Babylon 5",
+      "Stargate SG-1",
+      "Halo 3"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Red_Alert"
+    ],
+    "suits": [
+      "starship captain",
+      "tactical officer",
+      "security chief",
+      "first officer"
+    ]
+  },
+  {
+    "id": "tractor-beam",
+    "name": "Caught in the tractor beam",
+    "what": "A glowing beam locks onto the heroes' little ship and reels it helplessly into the enemy's giant hangar.",
+    "cues": [
+      "a cone of pale light stretching from a huge warship to a tiny ship",
+      "the pilot hauling back on the controls while the engines strain",
+      "the enemy hangar mouth opening ahead",
+      "crew pressed to the window watching the hangar get closer"
+    ],
+    "jokeHandles": [
+      "full reverse only makes the engines louder",
+      "the crew hides under the floor plates and the search team finds an empty ship",
+      "the beam grabs the wrong thing: an asteroid, a cargo crate, the snack cart",
+      "someone has to sneak off and switch it off at a control panel perched over a bottomless shaft"
+    ],
+    "topics": [
+      "lock-in",
+      "vendor*",
+      "coupling",
+      "coupled",
+      "dependenc*",
+      "capture*",
+      "sticky",
+      "pinned",
+      "intercept*",
+      "hook*",
+      "attach*",
+      "trap*"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Trek",
+      "Farscape",
+      "Spaceballs",
+      "Doctor Who"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Tractor_Beam",
+      "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+      "https://en.wikipedia.org/wiki/Tractor_beam"
+    ],
+    "suits": [
+      "smuggler captain",
+      "hotshot pilot",
+      "imperial officer",
+      "fighter pilot"
+    ]
+  },
+  {
+    "id": "weak-point-run",
+    "name": "The run on the battle station's weak point",
+    "what": "Small fighters race down a narrow trench, or into the guts of a giant battle station, to hit the one tiny port that brings the whole thing down.",
+    "cues": [
+      "a glowing hologram of a moon-sized station with one tiny spot circled",
+      "fighters racing down a metal canyon lined with turrets",
+      "a pilot flipping the targeting visor up and trusting their gut",
+      "a minuscule hatch glowing at the far end of the trench"
+    ],
+    "jokeHandles": [
+      "the one-in-a-million shot misses because someone already patched the weak point",
+      "the weak point is helpfully marked with a glowing sign",
+      "a crew member insists the enemy is a rock, and rocks don't have weak points",
+      "the pilot switches off the targeting computer and then can't find the switch to turn it back on"
+    ],
+    "topics": [
+      "single point of failure",
+      "vulnerab*",
+      "exploit*",
+      "cve*",
+      "weak*",
+      "root cause",
+      "critical path",
+      "bottleneck*",
+      "hotspot*",
+      "one-line fix",
+      "targeted fix",
+      "precise*"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Wars: Return of the Jedi",
+      "Wing Commander",
+      "Halo",
+      "Star Fox",
+      "Galaxy Quest"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Attack_Its_Weak_Point",
+      "https://en.wikipedia.org/wiki/Death_Star",
+      "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+    ],
+    "suits": [
+      "fighter pilot",
+      "squadron leader",
+      "rebel commander",
+      "farm-boy hero"
+    ]
+  },
+  {
+    "id": "expendable-away-team-crewman",
+    "name": "The expendable crewman on the away team",
+    "what": "An unnamed crew member in the wrong colour shirt joins the senior officers on the planet and is very sure he isn't coming back.",
+    "cues": [
+      "three officers and one nervous nameless crewman in a red tunic",
+      "an alien landscape with a suspicious-looking rock",
+      "the crewman staring down at his own shirt colour",
+      "the senior officers already striding ahead without him"
+    ],
+    "jokeHandles": [
+      "the crewman tries to swap shirts before the mission",
+      "he is certain he's doomed and survives everything anyway",
+      "the officers realise nobody ever learned his name",
+      "he keeps asking whether he counts as a main character yet"
+    ],
+    "topics": [
+      "ephemeral",
+      "disposable",
+      "throwaway",
+      "temporary",
+      "tmp",
+      "canary",
+      "smoke test*",
+      "short-lived",
+      "sacrific*",
+      "expendable",
+      "dummy",
+      "scratch"
+    ],
+    "series": [
+      "Star Trek: The Original Series",
+      "Star Trek: Lower Decks",
+      "Galaxy Quest",
+      "Redshirts (John Scalzi)",
+      "Mass Effect",
+      "Stargate SG-1",
+      "Halo"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Red_Shirt",
+      "https://en.wikipedia.org/wiki/Redshirt_(stock_character)",
+      "https://en.wikipedia.org/wiki/Galaxy_Quest"
+    ],
+    "suits": [
+      "junior ensign",
+      "security officer",
+      "away team leader",
+      "starship captain"
+    ]
+  },
+  {
+    "id": "teleporter-mishap",
+    "name": "The teleporter mishap",
+    "what": "Something goes wrong in the beam: one person arrives twice, two people arrive merged, or someone materialises facing the wrong way.",
+    "cues": [
+      "a teleporter pad with shimmering columns of sparkle",
+      "an operator frantically sliding the controls",
+      "two identical crew members staring at each other",
+      "someone arriving with their top half facing backwards"
+    ],
+    "jokeHandles": [
+      "the two copies argue over which one is the original",
+      "two crewmates come out fused and finish each other's sentences",
+      "someone arrives with their legs on backwards and walks off anyway",
+      "they test it on a crate of fruit first; the fruit arrives as jam"
+    ],
+    "topics": [
+      "serializ*",
+      "deserializ*",
+      "duplicat*",
+      "dedup*",
+      "clone*",
+      "copy*",
+      "transfer*",
+      "round-trip",
+      "corrupt*",
+      "mangled",
+      "fused",
+      "materializ*"
+    ],
+    "series": [
+      "Star Trek: The Original Series",
+      "Star Trek: Voyager",
+      "Star Trek: Lower Decks",
+      "Galaxy Quest",
+      "Spaceballs",
+      "Stargate SG-1"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Teleporter_Accident",
+      "https://en.wikipedia.org/wiki/Transporter_(Star_Trek)"
+    ],
+    "suits": [
+      "teleporter chief",
+      "chief engineer",
+      "science officer",
+      "away team leader"
+    ]
+  },
+  {
+    "id": "cloaking-device",
+    "name": "The cloaking device",
+    "what": "A warship shimmers into invisibility, then reappears right on top of its target with its guns already glowing.",
+    "cues": [
+      "a warship half-faded into the starfield",
+      "a rippling outline where an invisible hull should be",
+      "a sensor screen showing absolutely nothing",
+      "the decloak moment with weapons hot"
+    ],
+    "jokeHandles": [
+      "the invisible ship can be heard humming from across the system",
+      "the sneaky ship decloaks in exactly the wrong place, nose to nose with the heroes",
+      "the crew can't find their own cloaked ship to get back in",
+      "invisible to every advanced sensor, caught by the cheapest one"
+    ],
+    "topics": [
+      "hidden",
+      "hide*",
+      "invisible",
+      "stealth*",
+      "silent*",
+      "conceal*",
+      "mask*",
+      "redact*",
+      "obfuscat*",
+      "quiet",
+      "secret*",
+      "undetected"
+    ],
+    "series": [
+      "Star Trek",
+      "Star Wars: The Phantom Menace",
+      "Stargate SG-1",
+      "Halo",
+      "Mass Effect",
+      "Doctor Who"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cloaking_device",
+      "https://allthetropes.org/wiki/Cloaking_Device"
+    ],
+    "suits": [
+      "enemy commander",
+      "tactical officer",
+      "sensor officer",
+      "smuggler captain"
+    ]
+  },
+  {
+    "id": "self-destruct-countdown",
+    "name": "The self-destruct countdown",
+    "what": "The ship's self-destruct is armed, a calm voice counts down, and the crew races to abort it or get clear.",
+    "cues": [
+      "a big red button under a flip-up cover",
+      "glowing countdown numbers on every screen",
+      "a ceiling speaker with a calm voice balloon",
+      "crew sprinting down a corridor of flashing lights"
+    ],
+    "jokeHandles": [
+      "the abort button has an 'out of order' sign on it",
+      "the countdown stops at one second, every single time",
+      "two officers must speak their codes in unison and keep getting out of sync",
+      "the voice keeps counting politely after it has been cancelled"
+    ],
+    "topics": [
+      "timeout*",
+      "deadline",
+      "countdown",
+      "expir*",
+      "ttl",
+      "timer*",
+      "abort*",
+      "cancel*",
+      "kill switch",
+      "shutdown",
+      "teardown",
+      "graceful*"
+    ],
+    "series": [
+      "Alien",
+      "Star Trek",
+      "Galaxy Quest",
+      "Spaceballs",
+      "Red Dwarf",
+      "Futurama",
+      "Halo",
+      "Mass Effect 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Self-Destruct_Mechanism",
+      "https://en.wikipedia.org/wiki/Alien_(film)",
+      "https://en.wikipedia.org/wiki/Galaxy_Quest",
+      "https://en.wikipedia.org/wiki/Spaceballs"
+    ],
+    "suits": [
+      "starship captain",
+      "onboard computer",
+      "chief engineer",
+      "dark lord"
+    ]
+  },
+  {
+    "id": "divert-power-to-shields",
+    "name": "Divert all power to the shields",
+    "what": "The ship is taking a pounding and the captain orders every scrap of power rerouted to the shields, from wherever the engineer can find it.",
+    "cues": [
+      "a shield readout dropping: 40%... 20%...",
+      "an engineer yanking cables out of a wall panel",
+      "a glowing bubble around the ship flaring under hits",
+      "the lights dimming everywhere else on board"
+    ],
+    "jokeHandles": [
+      "the power comes from life support, then the lights, then the coffee machine",
+      "the engineer swears she can't give any more, then gives more",
+      "the shields hold at one percent and the captain treats it as a victory",
+      "the power gets diverted to entirely the wrong system"
+    ],
+    "topics": [
+      "resource*",
+      "memory",
+      "cpu",
+      "quota*",
+      "budget*",
+      "throttl*",
+      "rate limit*",
+      "priorit*",
+      "alloc*",
+      "capacity",
+      "scaling",
+      "load balanc*"
+    ],
+    "series": [
+      "Star Trek",
+      "Star Wars",
+      "Stargate SG-1",
+      "Mass Effect",
+      "Halo",
+      "Wing Commander",
+      "Red Dwarf"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Deflector_Shields",
+      "https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan"
+    ],
+    "suits": [
+      "chief engineer",
+      "starship captain",
+      "tactical officer",
+      "engineering mechanic"
+    ]
+  },
+  {
+    "id": "alien-cantina",
+    "name": "The cantina full of strange aliens",
+    "what": "A dim spaceport bar where every table holds a different alien, the band never stops, and every deal ends in a standoff.",
+    "cues": [
+      "a smoky bar with a band of big-headed alien musicians",
+      "a back booth of shady figures leaning in",
+      "a barkeep with too many arms polishing glasses",
+      "a wanted poster flickering on the wall"
+    ],
+    "jokeHandles": [
+      "the whole bar goes silent and turns to stare when the heroes walk in",
+      "the band plays the same jaunty tune all night, even through the brawl",
+      "a tense negotiation in the back booth carries on while chaos erupts behind it",
+      "the scariest-looking patron is the only one who helps"
+    ],
+    "topics": [
+      "third-party",
+      "plugin*",
+      "integration*",
+      "ecosystem",
+      "community",
+      "contributor*",
+      "external",
+      "heterogen*",
+      "interop*",
+      "polyglot",
+      "multi-language",
+      "marketplace"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Trek: Deep Space Nine",
+      "Guardians of the Galaxy",
+      "Mass Effect"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mos_Eisley",
+      "https://en.wikipedia.org/wiki/Quark_(Star_Trek)",
+      "https://en.wikipedia.org/wiki/Knowhere",
+      "https://allthetropes.org/wiki/Wretched_Hive"
+    ],
+    "suits": [
+      "bartender",
+      "smuggler captain",
+      "bounty hunter",
+      "information broker"
+    ]
+  },
+  {
+    "id": "distress-call-trap",
+    "name": "The distress call that's a trap",
+    "what": "A crackling distress signal pulls the heroes to a drifting ship, which turns out to be bait for an ambush.",
+    "cues": [
+      "a crackly SOS on the comm panel",
+      "a derelict ship drifting with its lights off",
+      "a lone beacon blinking in the dark",
+      "hidden warships lurking behind a moon"
+    ],
+    "jokeHandles": [
+      "the trap is so obvious the crew answers it anyway out of politeness",
+      "the ambushers spring the trap on the wrong rescue ship",
+      "the distress call is a recording of the heroes' own ship",
+      "the villains forgot to make the call sound even slightly convincing"
+    ],
+    "topics": [
+      "webhook*",
+      "callback*",
+      "inbound",
+      "incoming",
+      "untrusted",
+      "spoof*",
+      "phishing",
+      "honeypot",
+      "prompt injection",
+      "injection",
+      "lure",
+      "bait"
+    ],
+    "series": [
+      "Star Trek II: The Wrath of Khan",
+      "The Expanse",
+      "Mass Effect 2",
+      "Alien",
+      "Firefly",
+      "Babylon 5"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Distress_Call",
+      "https://en.wikipedia.org/wiki/Leviathan_Wakes",
+      "https://en.wikipedia.org/wiki/Mass_Effect_2",
+      "https://en.wikipedia.org/wiki/Alien_(film)"
+    ],
+    "suits": [
+      "starship captain",
+      "comms officer",
+      "pirate",
+      "rescue pilot"
+    ]
+  },
+  {
+    "id": "bucket-of-bolts",
+    "name": "The ship that's more duct tape than hull",
+    "what": "The heroes' ship is a battered, patched-up freighter that runs on luck, spare parts and the occasional well-placed kick.",
+    "cues": [
+      "a hull covered in mismatched patches",
+      "a sparking console getting whacked with a fist",
+      "a bundle of wires wrapped in tape",
+      "a smug pilot patting the dashboard"
+    ],
+    "jokeHandles": [
+      "one punch to the console fixes what the engineer couldn't",
+      "everyone calls it junk and it outruns the shiny fleet anyway",
+      "the ship only starts if someone sweet-talks it",
+      "half the parts are labelled 'temporary' and have been for years"
+    ],
+    "topics": [
+      "workaround*",
+      "hack*",
+      "kludge",
+      "duct tape",
+      "monkeypatch*",
+      "tech debt",
+      "technical debt",
+      "legacy",
+      "band-aid",
+      "shim*",
+      "polyfill*",
+      "quick fix"
+    ],
+    "series": [
+      "Star Wars",
+      "Firefly",
+      "Cowboy Bebop",
+      "Farscape",
+      "Spaceballs",
+      "Star Trek: Deep Space Nine",
+      "Doctor Who"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/What_a_Piece_of_Junk!",
+      "https://allthetropes.org/wiki/Percussive_Maintenance",
+      "https://en.wikipedia.org/wiki/Out_of_Gas_(Firefly)",
+      "https://en.wikipedia.org/wiki/Spaceballs"
+    ],
+    "suits": [
+      "smuggler captain",
+      "grease-monkey mechanic",
+      "chief engineer",
+      "hotshot pilot"
+    ]
+  },
+  {
+    "id": "asteroid-field-chase",
+    "name": "The asteroid-field chase",
+    "what": "To shake their pursuers, the pilot dives into an asteroid field packed far tighter than any real one.",
+    "cues": [
+      "tumbling rocks crowding every part of the panel",
+      "a small ship banking hard between two boulders",
+      "pursuing fighters bouncing off rocks behind",
+      "a navigator reading terrible odds off a screen"
+    ],
+    "jokeHandles": [
+      "the robot navigator reads out the odds and nobody wants to hear them",
+      "the pursuers clip rocks one by one while the heroes don't look back",
+      "the pilot swears it's a shortcut",
+      "the safest rock to hide on turns out to be nothing of the sort"
+    ],
+    "topics": [
+      "navigat*",
+      "dodg*",
+      "avoid*",
+      "obstacle*",
+      "collision*",
+      "race condition*",
+      "concurren*",
+      "parallel*",
+      "retry*",
+      "backoff",
+      "chaos",
+      "evasive"
+    ],
+    "series": [
+      "Star Wars: The Empire Strikes Back",
+      "Star Trek",
+      "Galaxy Quest",
+      "Battlestar Galactica (2004)",
+      "Stargate Atlantis",
+      "Farscape",
+      "Futurama"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Asteroid_Thicket",
+      "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back"
+    ],
+    "suits": [
+      "hotshot pilot",
+      "navigator",
+      "robot companion",
+      "smuggler captain"
+    ]
+  },
+  {
+    "id": "mirror-universe",
+    "name": "The evil mirror universe",
+    "what": "The crew crosses into a parallel universe where everyone's evil counterpart runs a ruthless empire, usually with a goatee.",
+    "cues": [
+      "the familiar crew in harsher uniforms with sashes and sidearms",
+      "a goatee on the officer who is normally clean-shaven",
+      "two versions of the same captain facing each other",
+      "a shimmering doorway between the two ships"
+    ],
+    "jokeHandles": [
+      "the evil twin is identified purely by the goatee",
+      "the mirror crew is just as confused and far more polite",
+      "both captains bluff that they're the real one",
+      "the evil twin turns out to be better at the job"
+    ],
+    "topics": [
+      "mirror*",
+      "invert*",
+      "revers*",
+      "opposite",
+      "negat*",
+      "flip*",
+      "inverse",
+      "staging",
+      "fork*",
+      "twin",
+      "shadow*",
+      "parallel environment"
+    ],
+    "series": [
+      "Star Trek: The Original Series",
+      "Star Trek: Deep Space Nine",
+      "Star Trek: Enterprise",
+      "Stargate SG-1",
+      "Red Dwarf",
+      "Doctor Who"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mirror_Universe",
+      "https://en.wikipedia.org/wiki/Mirror,_Mirror_(Star_Trek:_The_Original_Series)"
+    ],
+    "suits": [
+      "starship captain",
+      "science officer",
+      "first officer",
+      "evil counterpart"
+    ]
+  },
+  {
+    "id": "alien-of-the-week",
+    "name": "The alien of the week with a bumpy forehead",
+    "what": "This week's aliens look exactly like humans except for a few ridges stuck on the forehead.",
+    "cues": [
+      "a human-looking figure with a ridged brow",
+      "a delegation whose only difference from the crew is the forehead",
+      "the same rocky quarry as last week's alien planet",
+      "an ambassador in a grand robe and a very serious brow"
+    ],
+    "jokeHandles": [
+      "two alien peoples discover they differ only in forehead pattern",
+      "a crew member's disguise is one stick-on ridge and it works perfectly",
+      "the ambassador's ridges are slightly askew and everyone politely ignores it",
+      "the crew can't tell this week's visitors from last week's"
+    ],
+    "topics": [
+      "cosmetic",
+      "reskin*",
+      "theme*",
+      "skin*",
+      "variant*",
+      "tweak*",
+      "style*",
+      "css",
+      "rebrand*",
+      "look and feel",
+      "near-duplicate",
+      "boilerplate"
+    ],
+    "series": [
+      "Star Trek",
+      "Babylon 5",
+      "Farscape",
+      "Stargate SG-1",
+      "Galaxy Quest",
+      "Mass Effect"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Rubber_Forehead_Aliens"
+    ],
+    "suits": [
+      "alien ambassador",
+      "diplomat",
+      "starship captain",
+      "away team leader"
+    ]
+  },
+  {
+    "id": "ship-computer-misunderstands",
+    "name": "The ship's computer that misunderstands",
+    "what": "The ship's calm talking computer takes every order a little too literally, or has been alone so long it has gone slightly odd.",
+    "cues": [
+      "a glowing speaker grille or a big face on a monitor",
+      "the captain shouting up at the ceiling",
+      "a drinks dispenser producing something strange",
+      "a long list of systems scrolling past on a screen"
+    ],
+    "jokeHandles": [
+      "asked for tea, the dispenser produces a cup of something that is technically a beverage",
+      "the computer reads out fifty failed systems before mentioning the important one",
+      "'open the doors' opens every door on the ship, including the airlocks",
+      "the computer has been on its own for so long it insists it's fine"
+    ],
+    "topics": [
+      "parse*",
+      "parser",
+      "command*",
+      "prompt*",
+      "natural language",
+      "ambigu*",
+      "literal*",
+      "misinterpret*",
+      "misunderst*",
+      "intent*",
+      "assistant",
+      "voice"
+    ],
+    "series": [
+      "Red Dwarf",
+      "The Hitchhiker's Guide to the Galaxy",
+      "Spaceballs",
+      "Star Trek",
+      "Halo 3: ODST"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Computer_Voice",
+      "https://en.wikipedia.org/wiki/Red_Dwarf",
+      "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    ],
+    "suits": [
+      "onboard computer",
+      "onboard AI",
+      "starship captain",
+      "robot companion"
+    ]
+  },
+  {
+    "id": "cryosleep",
+    "name": "Waking from cryosleep",
+    "what": "A crew member climbs out of a frosted sleep pod to find far more time has passed than anyone planned.",
+    "cues": [
+      "a row of frosted glass pods",
+      "a crew member stumbling out wrapped in a thermal blanket",
+      "frost on eyebrows and hair",
+      "a display showing an absurdly large number of years"
+    ],
+    "jokeHandles": [
+      "everything the sleeper knows is centuries out of date",
+      "the wake-up alarm goes off for the wrong person",
+      "someone has overslept by three million years",
+      "the first thing every sleeper wants is breakfast and nobody packed any"
+    ],
+    "topics": [
+      "sleep*",
+      "hibernat*",
+      "suspend*",
+      "resum*",
+      "dormant",
+      "idle",
+      "stale",
+      "outdated",
+      "wake*",
+      "cold storage",
+      "frozen",
+      "freez*",
+      "pause*"
+    ],
+    "series": [
+      "Alien",
+      "Red Dwarf",
+      "Futurama",
+      "Star Trek: The Original Series",
+      "Halo",
+      "Lost in Space",
+      "Buck Rogers"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Human_Popsicle",
+      "https://en.wikipedia.org/wiki/Suspended_animation_in_fiction",
+      "https://en.wikipedia.org/wiki/Red_Dwarf",
+      "https://en.wikipedia.org/wiki/Alien_(film)"
+    ],
+    "suits": [
+      "man out of time",
+      "field medic",
+      "colonist",
+      "onboard computer"
+    ]
+  },
+  {
+    "id": "first-contact",
+    "name": "First contact",
+    "what": "Two species meet for the first time, and everything depends on getting the very first greeting right.",
+    "cues": [
+      "two delegations facing each other across a landing field",
+      "one side raising an open hand, the other doing something completely different",
+      "a ship's ramp lowering in a cloud of steam",
+      "a nervous translator between them"
+    ],
+    "jokeHandles": [
+      "each side performs the other's greeting and accidentally insults them",
+      "the visitors think an old broadcast drama is a historical record",
+      "the first aliens to visit have only come to deliver a demolition notice",
+      "a gesture of respect on one side reads as a declaration of war on the other"
+    ],
+    "topics": [
+      "first run",
+      "first-run",
+      "onboard*",
+      "welcome",
+      "new user*",
+      "getting started",
+      "handshake",
+      "greet*",
+      "hello",
+      "introduc*",
+      "protocol",
+      "first time"
+    ],
+    "series": [
+      "Star Trek: First Contact",
+      "Babylon 5",
+      "Mass Effect",
+      "The Hitchhiker's Guide to the Galaxy",
+      "Galaxy Quest",
+      "Futurama"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/First_Contact",
+      "https://en.wikipedia.org/wiki/Star_Trek:_First_Contact",
+      "https://en.wikipedia.org/wiki/Galaxy_Quest"
+    ],
+    "suits": [
+      "alien ambassador",
+      "diplomat",
+      "starship captain",
+      "linguist"
+    ]
+  },
+  {
+    "id": "bridge-lurch",
+    "name": "Everyone lurches sideways on the bridge",
+    "what": "The ship takes a hit: the whole bridge crew lurches the same way in unison and a console bursts into sparks.",
+    "cues": [
+      "the crew all tilted at the same angle, gripping armrests",
+      "sparks fountaining out of a console",
+      "panel borders drawn tilted with shake lines",
+      "the captain somehow still perfectly upright"
+    ],
+    "jokeHandles": [
+      "everyone lurches left except one officer who lurches right",
+      "a console explodes over a minor bump and someone asks who designs these",
+      "the crew rehearses lurching in perfect time",
+      "they finally get seatbelts and nobody wears them"
+    ],
+    "topics": [
+      "crash*",
+      "panic*",
+      "exception*",
+      "unhandled",
+      "uncaught",
+      "stack trace*",
+      "segfault",
+      "error handling",
+      "throw*",
+      "blows up",
+      "explod*",
+      "fatal"
+    ],
+    "series": [
+      "Star Trek",
+      "Star Wars",
+      "Galaxy Quest",
+      "Battlestar Galactica",
+      "Babylon 5",
+      "Stargate SG-1",
+      "Farscape",
+      "Red Dwarf"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Star_Trek_Shake",
+      "https://allthetropes.org/wiki/Explosive_Instrumentation"
+    ],
+    "suits": [
+      "starship captain",
+      "helm officer",
+      "tactical officer",
+      "first officer"
+    ]
+  },
+  {
+    "id": "translator-glitch",
+    "name": "The universal translator glitches",
+    "what": "The gadget that lets every species understand each other picks the worst moment to mistranslate.",
+    "cues": [
+      "a small earpiece, or a tiny creature curled in someone's ear",
+      "speech balloons switching to alien glyphs mid-sentence",
+      "a confused captain cupping an ear",
+      "a gadget on someone's belt sparking"
+    ],
+    "jokeHandles": [
+      "a solemn alien greeting comes out as a lunch menu",
+      "it translates everything except the swear words",
+      "the alien speaks only in references to legends nobody else knows",
+      "the fearsome warlord comes through in a squeaky, very polite accent"
+    ],
+    "topics": [
+      "i18n",
+      "l10n",
+      "translat*",
+      "locale*",
+      "encod*",
+      "unicode",
+      "utf-#",
+      "charset",
+      "language*",
+      "internationali*",
+      "locali*",
+      "mojibake"
+    ],
+    "series": [
+      "Star Trek",
+      "The Hitchhiker's Guide to the Galaxy",
+      "Farscape",
+      "Doctor Who",
+      "Futurama",
+      "Mass Effect"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Translator_Microbes",
+      "https://en.wikipedia.org/wiki/Universal_translator"
+    ],
+    "suits": [
+      "communications officer",
+      "linguist",
+      "alien ambassador",
+      "robot interpreter"
+    ]
+  },
+  {
+    "id": "holo-simulation-malfunction",
+    "name": "The holo-simulation with the safeties off",
+    "what": "A training or holiday simulation glitches, the safeties switch off, and the crew is trapped inside a story that's suddenly real.",
+    "cues": [
+      "a black room with a glowing yellow grid",
+      "a cowboy town, castle or rainy detective street projected inside it",
+      "an exit arch that refuses to appear",
+      "a character from the story who knows a bit too much"
+    ],
+    "jokeHandles": [
+      "the practice villain realises he's in a simulation and wants out too",
+      "the only way out is to finish the story, and it's a very long story",
+      "the safeties are fine; the program is just unbearable",
+      "the crew keeps demanding the exit from a scenery prop"
+    ],
+    "topics": [
+      "simulat*",
+      "emulat*",
+      "sandbox*",
+      "fixture*",
+      "test environment",
+      "replay*",
+      "dry run",
+      "dry-run",
+      "playground",
+      "virtual*",
+      "safety",
+      "guardrail*"
+    ],
+    "series": [
+      "Star Trek: The Next Generation",
+      "Star Trek: Voyager",
+      "Red Dwarf",
+      "Futurama",
+      "Stargate SG-1",
+      "The Orville"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Holodeck_Malfunction",
+      "https://en.wikipedia.org/wiki/Holodeck"
+    ],
+    "suits": [
+      "android officer",
+      "security chief",
+      "field medic",
+      "holographic doctor"
+    ]
+  },
+  {
+    "id": "escape-pod",
+    "name": "Abandon ship to the escape pods",
+    "what": "Everyone races for the little pods as the ship goes down, and the pods rarely go where anyone hoped.",
+    "cues": [
+      "a row of round hatches with flashing EJECT signs",
+      "a tiny pod spinning away from a burning ship",
+      "two robots crammed into one pod",
+      "enemy gunners shrugging at an empty-looking pod"
+    ],
+    "jokeHandles": [
+      "the enemy doesn't bother shooting a pod with no life signs",
+      "the villains reach the pod bay to find every pod already gone",
+      "someone counted the pods twice and there aren't any",
+      "the pod seats one and three people insist on boarding"
+    ],
+    "topics": [
+      "fallback*",
+      "failover",
+      "graceful degradation",
+      "eject*",
+      "escape hatch*",
+      "bail*",
+      "early exit",
+      "evacuat*",
+      "rescue",
+      "recovery",
+      "emergency",
+      "lifeboat"
+    ],
+    "series": [
+      "Star Wars",
+      "Alien",
+      "The Hitchhiker's Guide to the Galaxy",
+      "Red Dwarf",
+      "Spaceballs",
+      "Mass Effect 2",
+      "Halo"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Escape_Pod",
+      "https://en.wikipedia.org/wiki/Mass_Effect_2",
+      "https://en.wikipedia.org/wiki/Spaceballs"
+    ],
+    "suits": [
+      "robot companion",
+      "starship captain",
+      "hotshot pilot",
+      "dark lord"
+    ]
+  },
+  {
+    "id": "hand-wave-mind-trick",
+    "name": "The hand-wave mind trick",
+    "what": "A hooded mystic waves two fingers at a guard, and the guard calmly repeats whatever the mystic suggests.",
+    "cues": [
+      "a hooded mystic raising two fingers in a gentle wave",
+      "an armoured guard with glazed, swirly eyes",
+      "a checkpoint barrier lifting",
+      "sidekicks frozen mid-step, trying not to breathe"
+    ],
+    "jokeHandles": [
+      "'this isn't the bug you're looking for', and the reviewer agrees",
+      "the trick fails on a stubborn trader and the mystic has to pay full price",
+      "the guard repeats everything, including the mystic's muttered aside",
+      "the sidekick tries the wave and just looks like he's swatting a fly"
+    ],
+    "topics": [
+      "bypass*",
+      "skip*",
+      "ignor*",
+      "suppress*",
+      "override*",
+      "allowlist*",
+      "exempt*",
+      "waive*",
+      "silenc*",
+      "force",
+      "no-verify",
+      "disable check*"
+    ],
+    "series": [
+      "Star Wars",
+      "Dune",
+      "Babylon 5",
+      "Star Trek: The Original Series",
+      "Doctor Who"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Jedi_Mind_Trick",
+      "https://en.wikipedia.org/wiki/The_Force",
+      "https://en.wikipedia.org/wiki/Bene_Gesserit"
+    ],
+    "suits": [
+      "hooded mystic",
+      "old hermit mentor",
+      "telepath",
+      "trooper"
+    ]
+  },
+  {
+    "id": "energy-blade-duel",
+    "name": "The glowing-blade duel",
+    "what": "Two rivals face off with humming energy blades, usually somewhere dramatic with a long drop nearby.",
+    "cues": [
+      "two glowing blades crossing in a shower of sparks",
+      "a hooded duellist facing a masked one",
+      "a narrow catwalk over a glowing reactor shaft",
+      "hum lines around each blade"
+    ],
+    "jokeHandles": [
+      "the two blades get tangled together",
+      "the duel goes on so long cleaning robots mop around them",
+      "one duellist's blade is noticeably shorter and he's sensitive about it",
+      "someone ends the duel by simply unplugging the catwalk lights"
+    ],
+    "topics": [
+      "conflict*",
+      "merge conflict*",
+      "competing",
+      "versus",
+      "vs",
+      "ab test",
+      "split test",
+      "head-to-head",
+      "duel",
+      "contention",
+      "rival*",
+      "compar*",
+      "showdown"
+    ],
+    "series": [
+      "Star Wars",
+      "Halo",
+      "Mobile Suit Gundam",
+      "Mass Effect 3",
+      "Spaceballs",
+      "Futurama"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Laser_Blade",
+      "https://en.wikipedia.org/wiki/Spaceballs"
+    ],
+    "suits": [
+      "hooded mystic",
+      "dark lord",
+      "masked enforcer",
+      "elite warrior"
+    ]
+  },
+  {
+    "id": "troopers-cant-aim",
+    "name": "Troopers who can't hit anything",
+    "what": "Rows of armoured troopers fire hundreds of bolts at the heroes and somehow hit nothing but the scenery.",
+    "cues": [
+      "a line of identical armoured troopers firing in all directions",
+      "energy bolts missing the heroes by miles",
+      "scorch marks everywhere except on the heroes",
+      "a helmet visor with one narrow slit"
+    ],
+    "jokeHandles": [
+      "a whole squad misses a target that is standing still",
+      "the one trooper who finally aims well knocks off his own commander's hat",
+      "the troopers blame the helmets",
+      "a trooper bumps his head on a doorframe on the way in"
+    ],
+    "topics": [
+      "flaky",
+      "*flake",
+      "flakiness",
+      "intermittent*",
+      "nondetermin*",
+      "accuracy",
+      "precision",
+      "false negative*",
+      "misses",
+      "missed",
+      "hit rate",
+      "cache miss*"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Trek",
+      "Spaceballs",
+      "Mass Effect",
+      "Firefly",
+      "Battlestar Galactica",
+      "Stargate SG-1",
+      "Red Dwarf"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Imperial_Stormtrooper_Marksmanship_Academy"
+    ],
+    "suits": [
+      "trooper",
+      "imperial officer",
+      "squad sergeant",
+      "rogue gunslinger"
+    ]
+  },
+  {
+    "id": "superweapon-charging",
+    "name": "The superweapon charging up",
+    "what": "A planet-cracking superweapon takes an agonisingly long time to charge, which is exactly the window the heroes need.",
+    "cues": [
+      "a giant dish or barrel glowing brighter and brighter",
+      "a charge bar filling segment by segment",
+      "a commander's finger hovering over the trigger",
+      "a small planet framed in the window"
+    ],
+    "jokeHandles": [
+      "the charge takes so long the heroes have time to argue about the plan",
+      "the commander's victory speech runs longer than the charge",
+      "it fires at last and hits the wrong moon",
+      "after firing, the whole ship goes dark for a full minute"
+    ],
+    "topics": [
+      "build*",
+      "compil*",
+      "warmup",
+      "warm-up",
+      "preload*",
+      "precomput*",
+      "long-running",
+      "progress*",
+      "spinner",
+      "loading",
+      "bundle size",
+      "heavy"
+    ],
+    "series": [
+      "Space Battleship Yamato",
+      "Star Wars",
+      "Super Dimension Fortress Macross",
+      "Legend of the Galactic Heroes",
+      "Mobile Suit Gundam SEED",
+      "Star Trek: The Original Series"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wave_Motion_Gun",
+      "https://en.wikipedia.org/wiki/Death_Star",
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+    ],
+    "suits": [
+      "galactic emperor",
+      "grand admiral",
+      "weapons officer",
+      "dark lord"
+    ]
+  },
+  {
+    "id": "incoming-transmission",
+    "name": "Incoming transmission: the villain on the main screen",
+    "what": "An enemy hails the ship and a giant face, or a flickering hologram, fills the bridge to make threats.",
+    "cues": [
+      "a huge face filling the bridge viewscreen",
+      "a flickering blue hologram standing on a table",
+      "an officer turning to say 'on screen'",
+      "the crew small and silhouetted in front of the face"
+    ],
+    "jokeHandles": [
+      "the terrifying face on screen turns out to be a puppet run by someone tiny and friendly",
+      "the villain forgets to mute and the bridge hears him arguing with his cook",
+      "the hologram flickers out on the one crucial word",
+      "the captain hangs up in the middle of the threat"
+    ],
+    "topics": [
+      "message*",
+      "notif*",
+      "broadcast*",
+      "announce*",
+      "banner*",
+      "popup*",
+      "toast*",
+      "modal*",
+      "display*",
+      "status line",
+      "statusline",
+      "screen*"
+    ],
+    "series": [
+      "Star Trek: The Original Series",
+      "Star Trek II: The Wrath of Khan",
+      "Star Wars",
+      "Mass Effect"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Corbomite_Maneuver",
+      "https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan",
+      "https://allthetropes.org/wiki/Hologram"
+    ],
+    "suits": [
+      "communications officer",
+      "enemy commander",
+      "warlord",
+      "starship captain"
+    ]
+  },
+  {
+    "id": "enemy-armour-disguise",
+    "name": "Disguised in the enemy's armour",
+    "what": "The heroes knock out two guards, put on their armour and stroll through the enemy base hoping nobody looks closely.",
+    "cues": [
+      "two heroes in ill-fitting enemy armour, one far too short for it",
+      "a helmet tucked under an arm at the worst moment",
+      "a 'prisoner' in obviously fake cuffs",
+      "an officer squinting suspiciously"
+    ],
+    "jokeHandles": [
+      "one of them is far too short for the uniform and an officer notices",
+      "they don't know the password and improvise one",
+      "the huge furry companion somehow fits the armour perfectly",
+      "the disguise works so well they get ordered to go and catch themselves"
+    ],
+    "topics": [
+      "impersonat*",
+      "proxy*",
+      "mock*",
+      "stub*",
+      "fake*",
+      "alias*",
+      "wrapper*",
+      "user agent",
+      "user-agent",
+      "sudo",
+      "run as",
+      "disguis*"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Trek: The Original Series",
+      "Spaceballs",
+      "Stargate SG-1",
+      "Babylon 5",
+      "Farscape"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Dressing_as_the_Enemy"
+    ],
+    "suits": [
+      "smuggler captain",
+      "farm-boy hero",
+      "furry co-pilot",
+      "infiltrator"
+    ]
+  },
+  {
+    "id": "boarding-party",
+    "name": "The boarding party",
+    "what": "The enemy clamps onto the ship, cuts through the airlock and storms the corridors, and the crew must hold them off deck by deck.",
+    "cues": [
+      "an airlock door glowing as it's cut open",
+      "armoured troops pouring through smoke",
+      "defenders crouched behind cargo crates in a corridor",
+      "grappling clamps biting into the hull outside"
+    ],
+    "jokeHandles": [
+      "the boarders spend ages cutting the door open and it was unlocked",
+      "the boarding party gets hopelessly lost in the corridors",
+      "the crew politely directs the invaders to the wrong deck",
+      "they storm the wrong ship"
+    ],
+    "topics": [
+      "intrusion",
+      "intruder*",
+      "unauthori*",
+      "access control",
+      "permission*",
+      "takeover",
+      "hijack*",
+      "xss",
+      "csrf",
+      "breach*",
+      "sanitiz*",
+      "untrusted input"
+    ],
+    "series": [
+      "Star Wars",
+      "Star Trek: First Contact",
+      "Halo",
+      "Mass Effect 2",
+      "Battlestar Galactica",
+      "Legend of the Galactic Heroes"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Boarding_Party",
+      "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+      "https://en.wikipedia.org/wiki/Star_Trek:_First_Contact",
+      "https://en.wikipedia.org/wiki/Mass_Effect_2"
+    ],
+    "suits": [
+      "armoured marine",
+      "security chief",
+      "pirate",
+      "trooper"
+    ]
+  },
+  {
+    "id": "gravity-cuts-out",
+    "name": "The artificial gravity cuts out",
+    "what": "The ship's artificial gravity fails and everything aboard, crew included, drifts gently into the air.",
+    "cues": [
+      "crew floating with arms and legs splayed",
+      "a drink drifting as a wobbling blob",
+      "tools and a pet tumbling past in mid-air",
+      "everyone landing in a heap when it switches back on"
+    ],
+    "jokeHandles": [
+      "the gravity fails in the middle of someone's shower",
+      "it comes back all at once and the whole crew lands in a pile",
+      "a prankster switches it off with what looks like a light switch",
+      "one officer is fine because she's been holding the rail the whole time"
+    ],
+    "topics": [
+      "float*",
+      "floating point",
+      "floating-point",
+      "null*",
+      "undefined",
+      "nan",
+      "drift*",
+      "zero",
+      "unset",
+      "rounding",
+      "precision loss",
+      "gravity"
+    ],
+    "series": [
+      "Star Trek: Enterprise",
+      "Star Trek: The Animated Series",
+      "Star Trek VI: The Undiscovered Country",
+      "Mass Effect",
+      "Firefly",
+      "Halo",
+      "Futurama"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Artificial_Gravity"
+    ],
+    "suits": [
+      "chief engineer",
+      "grease-monkey mechanic",
+      "prankster",
+      "starship captain"
+    ]
+  },
+  {
+    "id": "space-creature-cave",
+    "name": "The cave that turns out to be a giant creature",
+    "what": "The heroes hide their ship in a cave or ride inside something huge, then notice that it's breathing.",
+    "cues": [
+      "a ship parked in a dark cave with dripping walls",
+      "the cave mouth lined with what look a lot like teeth",
+      "little leathery pests chewing on the hull cables",
+      "a vast whale-like creature drifting between the stars"
+    ],
+    "jokeHandles": [
+      "the crew slowly realises the floor is breathing",
+      "they escape through the closing teeth with millimetres to spare",
+      "the living ship sulks and refuses to fly",
+      "the terrifying space beast only wanted to play"
+    ],
+    "topics": [
+      "container*",
+      "docker*",
+      "host*",
+      "runtime",
+      "embed*",
+      "nested",
+      "iframe*",
+      "virtual machine",
+      "vm",
+      "wasm",
+      "inside",
+      "sidecar*"
+    ],
+    "series": [
+      "Star Wars: The Empire Strikes Back",
+      "Star Wars Rebels",
+      "Star Trek: The Next Generation",
+      "Farscape",
+      "Doctor Who",
+      "Futurama"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Star_Wars_creatures",
+      "https://allthetropes.org/wiki/Space_Whale",
+      "https://en.wikipedia.org/wiki/Tin_Man_(Star_Trek:_The_Next_Generation)",
+      "https://en.wikipedia.org/wiki/The_Beast_Below",
+      "https://en.wikipedia.org/wiki/Farscape"
+    ],
+    "suits": [
+      "hotshot pilot",
+      "smuggler captain",
+      "living vessel",
+      "creature wrangler"
+    ]
+  },
+  {
+    "id": "wormhole-detour",
+    "name": "The wormhole drops you somewhere else",
+    "what": "A wormhole, jump gate or ring portal promises a shortcut and spits the ship out somewhere, or somewhen, nobody expected.",
+    "cues": [
+      "a swirling tunnel of light",
+      "a ship tumbling out of a vortex beside an unfamiliar sun",
+      "a star map with a dotted line ending far off the chart",
+      "a ring-shaped gate with a rippling surface"
+    ],
+    "jokeHandles": [
+      "they dial the gate and step out somewhere entirely wrong",
+      "the shortcut adds three hundred years to the trip",
+      "the crew arrives exactly where they started",
+      "the wormhole spits out their luggage first"
+    ],
+    "topics": [
+      "redirect*",
+      "rout*",
+      "path*",
+      "symlink*",
+      "link*",
+      "url*",
+      "dns",
+      "endpoint*",
+      "shortcut*",
+      "jump*",
+      "goto",
+      "navigation"
+    ],
+    "series": [
+      "Stargate SG-1",
+      "Farscape",
+      "Mass Effect",
+      "Babylon 5",
+      "Star Trek",
+      "Andromeda"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Portal_Network",
+      "https://allthetropes.org/wiki/Hyperspace_Is_a_Scary_Place",
+      "https://en.wikipedia.org/wiki/Farscape"
+    ],
+    "suits": [
+      "navigator",
+      "lost astronaut",
+      "science officer",
+      "hotshot pilot"
+    ]
+  },
+  {
+    "id": "space-anomaly-of-the-week",
+    "name": "The space anomaly of the week",
+    "what": "A shimmering cosmic phenomenon appears out of nowhere, makes everything aboard behave strangely, and vanishes once the crew finds the fix.",
+    "cues": [
+      "a shimmering swirl of colour outside the window",
+      "instruments with needles spinning and screens of static",
+      "the science officer rattling off technobabble",
+      "crew members acting oddly: speaking backwards, aging, swapping voices"
+    ],
+    "jokeHandles": [
+      "the anomaly makes everyone speak in rhyme until it's solved",
+      "the fix is to reverse the polarity of something, anything",
+      "it vanishes the moment anyone tries to measure it",
+      "everything returns to normal and nobody ever mentions it again"
+    ],
+    "topics": [
+      "anomal*",
+      "heisenbug*",
+      "glitch*",
+      "weird*",
+      "strange",
+      "quirk*",
+      "mysterious",
+      "unexplained",
+      "edge case*",
+      "undefined behavio*",
+      "repro*",
+      "cannot reproduce"
+    ],
+    "series": [
+      "Star Trek",
+      "Stargate SG-1",
+      "Farscape",
+      "Doctor Who",
+      "Babylon 5",
+      "Andromeda",
+      "Futurama",
+      "Red Dwarf"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Negative_Space_Wedgie"
+    ],
+    "suits": [
+      "science officer",
+      "android officer",
+      "starship captain",
+      "chief engineer"
+    ]
+  },
+  {
+    "id": "scramble-the-fighters",
+    "name": "Scramble the fighters",
+    "what": "Alarms sound, pilots sprint across the hangar, and a wave of fighters launches off the carrier into the battle.",
+    "cues": [
+      "pilots running across a hangar pulling on helmets",
+      "fighters lined up on launch rails",
+      "a deck officer waving glowing batons",
+      "the hangar mouth opening onto stars"
+    ],
+    "jokeHandles": [
+      "the whole squadron launches except the one fighter still being refuelled",
+      "the call to arms arrives during the only nap anyone has had in days",
+      "the launch rail fires a pilot off before she's strapped in",
+      "everyone launches and nobody knows where the enemy is"
+    ],
+    "topics": [
+      "launch*",
+      "release*",
+      "deploy*",
+      "publish*",
+      "rollout",
+      "roll out",
+      "go live",
+      "ship it",
+      "shipping",
+      "pipeline*",
+      "ci",
+      "workflow*"
+    ],
+    "series": [
+      "Battlestar Galactica",
+      "Star Wars",
+      "Super Dimension Fortress Macross",
+      "Space Battleship Yamato",
+      "Wing Commander",
+      "Babylon 5"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Space_Fighter",
+      "https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)"
+    ],
+    "suits": [
+      "fighter pilot",
+      "squadron leader",
+      "deck chief",
+      "carrier admiral"
+    ]
+  },
+  {
+    "id": "captains-log",
+    "name": "The captain's log voice-over",
+    "what": "The captain narrates the mission into a log, recapping events with a long precise date and a little self-flattery.",
+    "cues": [
+      "the captain speaking into a wrist recorder or chair-arm panel",
+      "a caption box with a date that has far too many decimals",
+      "the ship gliding past a planet",
+      "a framed narration box over the scene"
+    ],
+    "jokeHandles": [
+      "the log entry rewrites events so the captain looks heroic",
+      "an alarm interrupts every entry halfway through a sentence",
+      "another crew member hijacks the log to file complaints",
+      "a supplemental entry to correct the supplemental entry"
+    ],
+    "topics": [
+      "changelog",
+      "change log",
+      "release notes",
+      "logs",
+      "logging",
+      "logger",
+      "journal*",
+      "history",
+      "recap",
+      "summary",
+      "transcript*",
+      "timeline"
+    ],
+    "series": [
+      "Star Trek",
+      "Babylon 5",
+      "Battlestar Galactica (2004)",
+      "Futurama",
+      "Red Dwarf"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Captain%27s_Log",
+      "https://en.wikipedia.org/wiki/Stardate"
+    ],
+    "suits": [
+      "starship captain",
+      "first officer",
+      "onboard computer",
+      "narrator"
+    ]
+  },
+  {
+    "id": "galactic-council-wont-listen",
+    "name": "The galactic council won't listen",
+    "what": "The hero warns a council of alien dignitaries about the coming threat, and they debate, stall and dismiss it.",
+    "cues": [
+      "a vast tiered chamber of floating delegate pods",
+      "three councillors on holograms looking unimpressed",
+      "the hero pacing on a small platform",
+      "a gavel and a lot of raised hands"
+    ],
+    "jokeHandles": [
+      "the council demands more proof while the proof is attacking the building",
+      "the warning is politely noted and put off to a later session",
+      "the demolition notice was on public display, in another star system",
+      "the hero is thanked warmly and completely ignored"
+    ],
+    "topics": [
+      "approval*",
+      "governance",
+      "polic*",
+      "vote*",
+      "voting",
+      "consensus",
+      "rfc",
+      "sign-off",
+      "compliance",
+      "process",
+      "procedur*",
+      "committee"
+    ],
+    "series": [
+      "The Hitchhiker's Guide to the Galaxy",
+      "Mass Effect",
+      "Futurama",
+      "Stargate SG-1",
+      "Stargate Atlantis"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Obstructive_Bureaucrat",
+      "https://en.wikipedia.org/wiki/Vogon"
+    ],
+    "suits": [
+      "councillor",
+      "senator",
+      "alien ambassador",
+      "starship captain"
+    ],
+    "offered": false
+  }
+]

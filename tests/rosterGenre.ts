@@ -91,3 +91,27 @@ export function rosterGenre(): Genre {
   if (!r.genre) throw new Error(`roster genre: ${JSON.stringify(r.problems)}`);
   return r.genre;
 }
+
+export const LEAD_GENRE_ID = 'lead-saga';
+
+/**
+ * A genre file with diverse archetypes and leads but no persona roster: the
+ * host requires an archetype about one comic in five and picks every comic's
+ * lead outside any cast offer.
+ */
+export const LEAD_GENRE_TEXT = `---
+id: ${LEAD_GENRE_ID}
+name: Lead saga
+setting: an invented sword-and-sorcery kingdom
+archetypes:
+  - adventurer
+props:
+  - quest board
+${list('diverseCast', diverse.map(([r, d]) => `${r}: ${d}`))}${list('leads', leads.map(([a, d]) => `${a}: ${d}`))}---
+`;
+
+export function leadGenre(): Genre {
+  const r = parseGenreFile(LEAD_GENRE_TEXT);
+  if (!r.genre) throw new Error(`lead genre: ${JSON.stringify(r.problems)}`);
+  return r.genre;
+}

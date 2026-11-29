@@ -203,12 +203,11 @@ that genre's data files with its own manifest and any files it adds.
 
 ## `space-opera`: Space opera
 
-- **Setting:** anywhere a space saga goes: starship decks, docking bays, alien bazaars, strange planets and open space
-- **Archetypes:** grizzled starship captain; eager ensign; deadpan ship AI; alien trader; hotshot fighter ace; battle-scarred gunner; masked dark lord
-- **Props that carry the PR's words:** bridge viewscreen; red-alert panel; cargo manifest; airlock warning sign; comms hail
-- **Joke hooks:** the ship AI takes an order literally; red alert over something tiny; the hull breach is one loose bolt; retries are wave after wave of fighters at the same shield; a race condition is two fighters diving for one docking slot; a cache is a decoy fleet the enemy keeps shooting; a flaky test is a blaster that fires every other pull
+- **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, strange worlds and open space
+- **Archetypes:** space-opera captains, crews, rivals and contacts from the archetype guide
+- **Props that carry the PR's words:** bridge viewscreen; red-alert panel; comms hail; cargo manifest; airlock warning sign; navigation star chart
 - **Styles that suit it:** `space-opera`, `superhero`, `ligne-claire`
-- **Memes:** 313 famous scenes and lines; each comic is offered three in `memeOffer`.
+- **Cast:** generated from an archetype guide of 105 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 
 ## `spy-thriller`: Spy thriller
 
