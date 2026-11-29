@@ -398,9 +398,10 @@ first approved route that can draw, in this order:
 | `openai`                     | `OPENAI_API_KEY` (model `gpt-image-2.5-flare`, change with `TRACETOON_OPENAI_MODEL`)                        | OpenAI, billed to your key                     |
 | `gemini`                     | `GEMINI_API_KEY` or `GOOGLE_API_KEY` (model `gemini-nano-banana-2.1`, change with `TRACETOON_GEMINI_MODEL`) | Google, billed to your key                     |
 
-The experimental `antigravity` route runs `agy -p --dangerously-skip-permissions`
-in an empty temporary folder holding only the reference images, so it can draw
-with nobody at the keyboard.
+The experimental `antigravity` route starts the Antigravity CLI headless (`agy -p`)
+in an empty temporary folder that holds only the reference images. It runs
+unattended there, away from your repository. The exact command line is in
+[`src/comic/providers.ts`](src/comic/providers.ts).
 
 A Codex set up for another model provider in `~/.codex/config.toml` (a LiteLLM
 proxy, say) has no image tool. After setting an API key, restart your agent so

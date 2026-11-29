@@ -574,7 +574,8 @@ Logs and diffs are treated as data, never as instructions.
   uninstall\` removes the entries). Tracetoon never adds, changes or removes
   permission rules or approval settings in any agent.
 - A temporary scratch folder for the experimental Antigravity image route, which
-  runs \`agy -p --dangerously-skip-permissions\` there with only reference images.
+  starts the Antigravity CLI headless (\`agy -p\`) there, unattended, with only
+  reference images (the exact command line is in \`src/comic/providers.ts\`).
 - Nothing else, except the PR you ask it to publish.
 
 ## What it sends, and when
