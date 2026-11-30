@@ -14,6 +14,7 @@ import { readGenrePath } from '../src/comic/genre/load.ts';
 import { parseGenreFile } from '../src/comic/genre/manifest.ts';
 import { MANIFEST, PACKAGE_FILES, type PackageFileName } from '../src/comic/genre/types.ts';
 import { GENRES, genreOptions } from '../src/comic/genres.ts';
+import { promptLint } from '../src/comic/providers.ts';
 import { checkScript, errors } from '../src/comic/script.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 import { pageScript } from './pageScript.ts';
@@ -36,6 +37,12 @@ describe('built-in genres are packages: data only, validated like a user’s', (
       expect(GENRES.find((g) => g.id === r.genre!.id)).toBeDefined();
     }
     expect(GENRES).toHaveLength(packages.length);
+  });
+
+  test('every body note is a decided fact: the image prompt never reads it as a menu', () => {
+    for (const g of GENRES)
+      for (const [base, b] of Object.entries(g.package?.presentation?.bases ?? {}))
+        if (b.bodyNote) expect([g.id, base, promptLint(`Characters: A: a character; ${b.bodyNote}.`)]).toEqual([g.id, base, []]);
   });
 
   test('the bundled registry lists every package and data file (bun scripts/agent-surfaces.ts)', () => {

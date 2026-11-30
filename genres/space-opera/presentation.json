@@ -10,7 +10,7 @@
     },
     "creature": {},
     "robot": {
-      "bodyNote": "a machine body, sealed armour or interface as described; no skin, fur or face showing unless described"
+      "bodyNote": "exactly the machine body described, with no skin, no fur and no face unless described"
     },
     "dual": {
       "bodyNote": "in the form described, with only the traits described",
