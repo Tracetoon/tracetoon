@@ -4,10 +4,10 @@
       "id": "bridge",
       "label": "a starship bridge",
       "examples": [
-        "the captain's chair",
-        "the helm and navigation consoles",
-        "the main viewscreen",
-        "the tactical station"
+        "the captain's chair under red alert",
+        "a shattered bridge viewport spitting sparks",
+        "the bridge's blast door as boarders cut through",
+        "the giant main viewscreen filling with an enemy fleet"
       ],
       "words": [
         "bridge",
@@ -17,21 +17,18 @@
         "captain's chair",
         "command chair",
         "command deck",
-        "tactical station",
-        "navigation console",
-        "nav station",
         "conn",
-        "ops station"
+        "forward viewport"
       ]
     },
     {
       "id": "engineroom",
       "label": "the engine room",
       "examples": [
-        "the glowing reactor core",
-        "a cramped maintenance crawlway",
-        "a tangle of coolant pipes",
-        "the main power junction"
+        "the glowing drive core, three decks tall",
+        "a plume viewport onto the engine's blue exhaust",
+        "a catwalk ringing the reactor in zero gravity",
+        "the open hyperdrive pit under the deck plates"
       ],
       "words": [
         "engine room",
@@ -39,23 +36,22 @@
         "engine*",
         "reactor*",
         "drive core",
+        "drive room",
         "core chamber",
-        "crawlway*",
-        "crawlspace",
-        "maintenance shaft",
-        "conduit*",
-        "coolant",
-        "power junction"
+        "hyperdrive*",
+        "drive plume",
+        "exhaust plume",
+        "plume viewport"
       ]
     },
     {
       "id": "hangar",
       "label": "a docking bay",
       "examples": [
-        "a fighter on the launch rail",
-        "the open bay doors onto the stars",
         "the boarding ramp of a battered freighter",
-        "a fuel line snaking across the hangar deck"
+        "the open bay doors onto the stars",
+        "a freighter hanging in docking clamps over the hangar floor",
+        "a row of fighters on the flight deck, canopies up"
       ],
       "words": [
         "hangar*",
@@ -68,6 +64,7 @@
         "launch tube*",
         "boarding ramp",
         "landing pad*",
+        "docking clamp*",
         "dock",
         "docks",
         "bay door*"
@@ -102,9 +99,9 @@
       "label": "an alien market",
       "examples": [
         "a stall heaped with glowing fruit",
-        "a junk dealer's scrap pile",
-        "a parts trader's awning",
-        "a crowded spaceport street"
+        "a floating market of tethered skiffs",
+        "a junk dealer's tower of scavenged ship parts",
+        "a lantern-lit alley of food carts"
       ],
       "words": [
         "bazaar",
@@ -116,7 +113,6 @@
         "junk dealer",
         "trading post",
         "swap meet",
-        "awning",
         "street*",
         "alley*"
       ]
@@ -173,7 +169,7 @@
       "id": "junglemoon",
       "label": "a jungle moon",
       "examples": [
-        "a treetop village on wooden walkways",
+        "a treetop village linked by vine ladders",
         "a temple base above the canopy",
         "a misty swamp hut",
         "a crashed fighter sinking into the bog"
@@ -222,14 +218,13 @@
       "id": "asteroid",
       "label": "an asteroid field",
       "examples": [
-        "a cockpit weaving between tumbling rocks",
         "a mining rig on a lonely rock",
-        "a landing spot in a crater",
-        "a cave inside a giant asteroid"
+        "magnetic boots on a tumbling asteroid",
+        "a cave inside a giant asteroid",
+        "a crater camp lit by a passing comet"
       ],
       "words": [
         "asteroid*",
-        "cockpit",
         "rock field",
         "belt",
         "meteor*",
@@ -247,9 +242,9 @@
       "label": "a flagship throne room",
       "examples": [
         "the throne before a giant window onto the fleet",
-        "a holographic war table",
         "the long command walkway over a chasm",
-        "a line of red-robed royal guards"
+        "a line of royal guards with tall pikes",
+        "the imperial dais above a bottomless shaft"
       ],
       "words": [
         "throne*",
@@ -263,7 +258,8 @@
         "emperor*",
         "imperial*",
         "palace",
-        "royal guard*"
+        "royal guard*",
+        "dais"
       ]
     },
     {
@@ -272,7 +268,7 @@
       "examples": [
         "a dark corridor lit by one flashlight",
         "a bay of dusty sleep pods",
-        "a flickering terminal in the wreck",
+        "a tilted mess hall in the wreck, cups adrift",
         "a torn hull open to the stars"
       ],
       "words": [
@@ -288,6 +284,54 @@
         "graveyard",
         "boneyard",
         "torn hull"
+      ]
+    },
+    {
+      "id": "lavaworld",
+      "label": "a volcanic world",
+      "examples": [
+        "a basalt ledge over a river of lava",
+        "the rim of a rumbling caldera",
+        "a heat-shielded crawler crossing a lava flow",
+        "an obsidian outcrop under falling ash"
+      ],
+      "words": [
+        "lava*",
+        "volcan*",
+        "magma",
+        "molten",
+        "caldera",
+        "obsidian",
+        "cinder*",
+        "ash plain*",
+        "ash cloud*",
+        "basalt",
+        "fumarole*",
+        "geyser*"
+      ]
+    },
+    {
+      "id": "cloudcity",
+      "label": "a city floating above the clouds",
+      "examples": [
+        "an open terrace high above the clouds",
+        "a sky gondola swaying in an updraft",
+        "a slender spire over a sunset cloud sea",
+        "a wind-whipped catwalk under the floating city"
+      ],
+      "words": [
+        "cloud city",
+        "cloud sea",
+        "cloud deck",
+        "clouds",
+        "sky city",
+        "floating city",
+        "sky platform*",
+        "gas giant",
+        "upper atmosphere",
+        "sky gondola*",
+        "updraft*",
+        "spire*"
       ]
     }
   ],
@@ -305,10 +349,11 @@
       "registration",
       "permit office",
       "customs office",
-      "intake",
+      "intake room",
       "reception*",
       "lobby",
       "waiting room",
+      "waiting area",
       "conference room",
       "meeting room",
       "briefing room",
@@ -319,10 +364,21 @@
       "help desk",
       "service window",
       "service counter",
+      "ticket window",
       "teller",
       "administration",
       "quartermaster's desk",
-      "requisitions"
+      "requisitions",
+      "control room",
+      "console*",
+      "workstation*",
+      "computer room",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room"
     ],
     "jokes": [
       "paperwork",
@@ -338,13 +394,16 @@
       "desk job",
       "office job",
       "middle manager*",
-      "overtime",
+      "middle management",
+      "overtime pay",
+      "unpaid overtime",
       "clerk*",
       "receptionist*",
       "performance review*",
       "human resources",
       "hr department",
       "requisition form*",
+      "approval form*",
       "form #",
       "fill out",
       "pencil pusher*",
@@ -352,9 +411,20 @@
       "meeting minutes",
       "expense report*",
       "quarterly report*",
+      "tps report*",
       "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "team building",
+      "office politics",
       "org chart",
-      "permit form*"
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "notariz*"
     ]
   }
 }

@@ -204,11 +204,46 @@ export const STYLES: Style[] = [
     name: 'Space-opera comic',
     family: 'euro',
     prompt:
-      'inked European science-fiction comic, clean confident line, bold flat colors, sweeping starships and alien vistas, detailed control panels, cinematic wide shots',
+      'inked European science-fiction comic, clean confident line, bold flat colors, sweeping starships and alien vistas, grounded proportions, cinematic wide shots, quiet backgrounds behind dialogue',
     palettes: ['full-color', 'limited'],
     moods: ['sci-fi', 'space', 'epic', 'space-opera', 'mission-control'],
     lettering:
-      'clean uppercase comic lettering in white balloons, readouts on ship screens, bold sound effects',
+      'clean uppercase comic lettering in white balloons, words in the scene lettered large on hull markings, crates and door signs, bold sound effects',
+  },
+  // Space opera's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
+  // drawn comics with the realism of the films and series the cast is modelled on.
+  {
+    id: 'space-cinematic',
+    name: 'Cinematic space graphic novel',
+    family: 'american',
+    prompt:
+      'cinematic science-fiction graphic novel, realistic proportions and naturalistic faces that act through posture and subtle expression, never cartoon exaggeration, film-still composition and lighting, rich modern coloring with soft gradients and rim light, starships and sets with heavy practical detail kept quiet behind dialogue',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'epic', 'cinematic', 'space-opera'],
+    lettering:
+      'clean comic lettering in balloons and caption boxes, words in the scene lettered large on hull stencils, crates and door signs, bold sound effects',
+  },
+  {
+    id: 'space-classic',
+    name: 'Classic space-film comic',
+    family: 'american',
+    prompt:
+      'science-fiction graphic novel in the look of 1970s and 1980s space films, realistic proportions and naturalistic faces, never cartoon exaggeration, practical-model starships covered in fine surface detail, period costumes and sets, warm film-grain color, dramatic rim lighting, retro poster palette, crisp ink finish',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'retro', 'epic', 'space-opera'],
+    lettering:
+      'classic comic lettering in balloons and caption boxes, words in the scene stenciled large on hulls, crates and blast doors, bold retro sound effects',
+  },
+  {
+    id: 'space-anime',
+    name: 'Space anime',
+    family: 'manga',
+    prompt:
+      'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'anime', 'space-opera'],
+    lettering:
+      'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
   },
   {
     id: 'fantasy-adventure',

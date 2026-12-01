@@ -62,6 +62,12 @@ export function comicPacketFiles(input: ComicPacketInput): Record<string, string
   };
 }
 
+/** A few of this packet's own offered tropes, as examples in the instructions. */
+function tropeExamples(genres: GenreOption[]): string {
+  const names = genres.flatMap((g) => (g.tropeOffer ?? []).map((t) => t.name.toLowerCase()));
+  return [...new Set(names)].slice(0, 3).join(', ') + '…';
+}
+
 function instructionsText(input: ComicPacketInput): string {
   const skill = input.skillFiles.map((f) => `- ${f}`).join('\n');
   return `# Write this pull request's comic
@@ -150,7 +156,7 @@ Read these packet files (they sit next to this one):
   A genre's \`assignedStyle\` is this comic's style if you choose that genre:
   set \`style\` to it.` : ''}${input.genres.some((g) => g.tropeOffer?.length) ? `
   A genre's \`tropeOffer\` holds three genre staples or memes veteran fans know
-  (the summoning ceremony, the appraisal crystal, the status window…). If one
+  (${tropeExamples(input.genres)}). If one
   fits this PR's joke, build on it: draw its \`cues\` so it reads at a glance,
   never name a series, and set \`meme\` to its id. Use none when none fits.` : ''}${input.genres.some((g) => g.assignedSetting) ? `
   A genre's \`assignedSetting\` is where this comic happens if you choose that

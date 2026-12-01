@@ -8,7 +8,9 @@ import { generateCast, validateCast } from '../src/comic/genre/cast.ts';
 import { engineFor } from '../src/comic/genre/engine.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
 import { negativeFor, pagePrompt } from '../src/comic/providers.ts';
-import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
+import { checkScript, errors, FRANCHISE_NAMES, OPEN_CHOICE } from '../src/comic/script.ts';
+import { styleById } from '../src/comic/styles.ts';
+import { wordMatcher } from '../src/comic/genre/words.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 import { pageScript } from './pageScript.ts';
 
@@ -126,5 +128,49 @@ describe('how non-human crew are drawn', () => {
       const msgs = errors(checkScript(withLead, { genreOptions: [{ ...option, generatedCast: { ...option.generatedCast!, companions: [...option.generatedCast!.companions, { ...option.generatedCast!.lead, archetype: id, role: 'companion' }] } }] })).map((x) => x.problem);
       expect(msgs.some((m) => m.includes('animal-headed'))).toBe(true);
     }
+  });
+});
+
+describe('space opera v2: art, casts and offers that round 22 asked for', () => {
+  const options = Array.from({ length: 200 }, (_, i) => genreOptions([], { pinned: 'space-opera', seed: `v2-${i}` })[0]!);
+  const eraStyle = SO.rules.style_by_era!;
+
+  test("the lead's era picks a cinematic style, and every era a lead can have has one", () => {
+    for (const o of options) expect(o.assignedStyle).toBe(eraStyle[SO.archetypes[o.generatedCast!.lead.archetype]!.era!]);
+    expect(new Set(options.map((o) => o.assignedStyle))).toEqual(new Set(['space-cinematic', 'space-classic', 'space-anime']));
+    for (const style of Object.values(eraStyle)) expect(styleById(style)).toBeDefined();
+  });
+
+  test('the creed-bound hunter always comes with the tiny ward', () => {
+    for (const preset of ['bounty_hunt', 'frontier_crew', 'away_team'])
+      for (let seed = 0; seed < 60; seed++) {
+        const cast = generateCast(SO, preset, `ward-${seed}`);
+        if (cast.members[0]!.archetype_id === 'M09') expect(cast.members.map((m) => m.archetype_id)).toContain('P27');
+      }
+  });
+
+  test('no office parody in page-facing text, and every body is one decided design', () => {
+    const jokes = wordMatcher(pkg.settings!.officeParody!.jokes);
+    const places = wordMatcher(pkg.settings!.officeParody!.places.filter((w) => !w.startsWith('console')));
+    const retired = new Set(SO.rules.retired_archetypes ?? []);
+    for (const a of guide.archetypes.filter((x) => !retired.has(x.id))) {
+      const p = pkg.presentation!.archetypes[a.id];
+      for (const t of [a.title, p?.core ?? a.core, p?.look ?? a.look, a.engine, a.kit, ...(p?.variants ?? a.variants)])
+        expect([a.id, jokes.exec(t) ?? places.exec(t)]).toEqual([a.id, undefined]);
+    }
+    for (const m of pkg.memes!) for (const t of [m.name, m.allusion, ...(m.cues ?? [])]) expect([m.id, jokes.exec(t) ?? places.exec(t)]).toEqual([m.id, undefined]);
+    for (const [id, p] of Object.entries(pkg.presentation!.archetypes))
+      for (const t of [p.presentation, p.look ?? '', p.core ?? '', ...(p.variants ?? [])]) expect([id, OPEN_CHOICE.exec(t)?.[0]]).toEqual([id, undefined]);
+  });
+
+  test('memes are weighted toward the cast, and every archetype can perform some', () => {
+    expect(SO.rules.meme_offer).toBe('weighted');
+    const covered = new Set(pkg.memes!.flatMap((m) => m.suits));
+    for (const a of guide.archetypes) expect([a.id, covered.has(a.id)]).toEqual([a.id, true]);
+  });
+
+  test("staple topics are specific: none matches Tracetoon's footer or its validation notes", () => {
+    const footer = 'description drafted from the session logs with Tracetoon. CI results for the final head are not in the session logs. Replace collaborators with fakes or stubs.';
+    for (const s of pkg.staples!) expect([s.id, wordMatcher(s.topics).exec(footer)]).toEqual([s.id, undefined]);
   });
 });

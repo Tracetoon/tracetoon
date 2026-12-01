@@ -93,6 +93,15 @@ export function genreCooldowns(history: ComicSummary[], catalog: Genre[] = GENRE
   );
 }
 
+/**
+ * The PR's own words, for matching staple topics: without HTML comments and
+ * `<sub>` small print, where Tracetoon's attribution footer ("drafted from the
+ * session logs") and notes would otherwise match every PR.
+ */
+export function prTopicText(text: string): string {
+  return text.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<sub>[\s\S]*?<\/sub>/gi, ' ');
+}
+
 /** How many recent comics' presets a generated cast avoids. */
 const RECENT_PRESETS = 5;
 
@@ -131,7 +140,7 @@ function optionFor(g: Genre, opts: GenreOptionsOpts): GenreOption {
     ...(cooldown ? { cooldown } : {}),
     recentLayouts: opts.recentLayouts ?? (opts.history ?? []).map((c) => (c.layoutSignature ? [c.layoutSignature] : [])),
     recentSettings: opts.recentSettings ?? (mine ?? []).map((c) => c.setting),
-    prText: opts.prText ?? '',
+    prText: prTopicText(opts.prText ?? ''),
   });
 }
 

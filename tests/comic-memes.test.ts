@@ -70,7 +70,8 @@ describe('meme offers', () => {
     expect(manga).toBeLessThan(0.22);
     expect(picks.filter((p) => p === 'anime-fantasy').length / picks.length).toBeGreaterThan(0.48);
     expect(stylePick(undefined, 'x')).toBeUndefined();
-    expect(genreOptions([], { pinned: 'space-opera', seed: 's' })[0]!.assignedStyle).toBeUndefined();
+    // A genre with neither a style mix nor era styles leaves the style to the author.
+    expect(genreOptions([], { pinned: 'heist', seed: 's' })[0]!.assignedStyle).toBeUndefined();
   });
 
   test('genre files carry memes and a style mix', () => {

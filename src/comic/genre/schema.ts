@@ -9,6 +9,7 @@
  * may name the works they cite.
  */
 import { FRANCHISE_NAMES } from '../franchise.ts';
+import { styleById } from '../styles.ts';
 import { DEFAULT_COOLDOWNS, MAX_COOLDOWN } from './engine.ts';
 import { wordProblem } from './words.ts';
 import { PACKAGE_FILES, PACKAGE_ID, PRESET_ID, SETTING_ID, type GenrePackage, type PackageFileName } from './types.ts';
@@ -129,6 +130,7 @@ const archetype = obj(
     design_status: text(),
     preset_eligibility: arr(presetId, { max: 40 }),
     identity_notes: rec(text()),
+    era: str({ max: 20, pattern: /^[a-z][a-z0-9-]*$/, patternHint: 'use a short lowercase word, e.g. classic, modern, anime' }),
   },
   ['id', 'title', 'category', 'core', 'look', 'engine', 'kit', 'variants', 'default_species', 'functions', 'signature_family', 'age_presentation', 'romance_default', 'preset_eligibility'],
 );
@@ -239,6 +241,8 @@ const castingFile = obj({
   on_page: obj({ companions: num({ min: 0, max: 6, int: true }), contacts: num({ min: 0, max: 4, int: true }) }, ['companions', 'contacts']),
   cooldowns: obj(Object.fromEntries(Object.keys(DEFAULT_COOLDOWNS).map((k) => [k, num({ min: 0, max: MAX_COOLDOWN, int: true })]))),
   generation_note: text(),
+  style_by_era: rec(str({ max: 40, pattern: /^[a-z0-9][a-z0-9-]*$/ }), { key: /^[a-z][a-z0-9-]*$/, keyHint: 'eras are short lowercase words', max: 12 }),
+  meme_offer: str({ oneOf: ['uniform', 'weighted'] }),
 });
 
 const settingsFile = obj(
@@ -436,6 +440,16 @@ function integrity(pkg: GenrePackage, out: PackageProblem[]): void {
       if (n.when && 'count' in n.when) need(`${at}: editorial_notes[${i}].when`, n.when.count.ids_any);
       if (n.when && 'preset_any' in n.when) need(`${at}: editorial_notes[${i}].when`, n.when.preset_any, 'preset');
     });
+    if (rules.style_by_era) {
+      for (const [era, style] of Object.entries(rules.style_by_era))
+        if (!styleById(style)) bad(`${at}: style_by_era.${era}`, `"${style}" isn't a Tracetoon style id (references/styles.md)`);
+      // Every lead a comic can cast needs an era with a style.
+      const retired = new Set(rules.retired_archetypes ?? []);
+      const leads = new Set(Object.values(guide?.presets ?? {}).flatMap((p) => p.main_pool).filter((a) => !retired.has(a)));
+      for (const a of guide?.archetypes ?? [])
+        if (leads.has(a.id) && !(a.era && rules.style_by_era[a.era]))
+          bad(`archetypes.json: ${a.id}.era`, a.era ? `"${a.era}" has no style in casting.json style_by_era` : 'is required: it leads comics and casting.json maps eras to styles');
+    }
     if (guide && Object.keys(guide.presets).every((p) => guide.presets[p]!.main_pool.every((a) => (rules.retired_archetypes ?? []).includes(a))))
       bad(`${at}: retired_archetypes`, 'retires every preset; a comic needs at least one preset it can cast');
   }
