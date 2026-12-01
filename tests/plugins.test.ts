@@ -240,6 +240,41 @@ describe('every package', () => {
     }
   });
 
+  test('no documented command or launcher starts an agent with a flag that skips permission prompts', () => {
+    // The Anthropic directory rejected a release for this flag in the README. The
+    // Antigravity route's exact command line lives in src/comic/providers.ts; the
+    // docs describe it in words and point there.
+    const flag = /dangerously|skip-permissions|bypass-approvals|bypass-permissions/i;
+    const docs = [
+      ...['claude', 'claude-directory', 'cursor', 'codex', 'codex-directory', 'agent'].flatMap(
+        (d) => pkgFiles(d).filter((p) => p.endsWith('.md')),
+      ),
+    ];
+    for (const path of docs) expect({ path, hit: flag.test(text(path)) }).toEqual({ path, hit: false });
+    for (const f of [
+      'README.md',
+      'PRIVACY.md',
+      'AGENTS.md',
+      'CONTRIBUTING.md',
+      'llms.txt',
+      'llms-full.txt',
+      'install.sh',
+      'install.ps1',
+      'plugin/skills/tracetoon/SKILL.md',
+      'plugin/skills/tracetoon/bin/tracetoon',
+      'plugin/skills/tracetoon/bin/tracetoon.cmd',
+      'plugin/skills/tracetoon/bin/tracetoon.ps1',
+    ]) {
+      let body = '';
+      try {
+        body = readFileSync(join(root, f), 'utf8');
+      } catch {
+        continue;
+      }
+      expect({ f, hit: flag.test(body) }).toEqual({ f, hit: false });
+    }
+  });
+
   test('every README links the install guide the packaged skill points at', () => {
     for (const d of [
       'claude',
