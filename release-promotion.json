@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.55",
-  "buildId": "9574adce4f9385a474f4cad59f4e4849fac508c0eaaa1f8514705ab6e30a9751",
+  "version": "1.0.0-rc.56",
+  "buildId": "b51d5964f9d5d20270121199523330be9dab89fbdf96f327a832b8315e1b1758",
   "artifact": {
-    "runId": 47021891830,
-    "id": 15679628198,
-    "name": "tracetoon-candidate-b3680b8ebf848f04c988a581a095904827ab0822-attempt-2",
-    "digest": "sha256:b86733d6eb10e9decc2cbb7126962d20fc94b923f2dd3d7a75c7576c7d0bcdc2"
+    "runId": 47104914500,
+    "id": 15719117184,
+    "name": "tracetoon-candidate-93849e249515ada5071bdfac56cb8a15fbbaa5a7-attempt-1",
+    "digest": "sha256:d1c3fcad36ca966cdbb89ec1c02b278359353ec127346bd00be978e66ce21231"
   },
   "expected": {
-    "manifestSha256": "29a6d84345037b226812858b0a4789759667da2a2a33aaee2d90377b74337af5",
-    "checksumsSha256": "07cb3cb598da2c32c736036197c0aa6fec697653eaebddf406501cd6a3af2a2b",
-    "windowsSha256": "660bf024df86044a75e6f737470b1205cd3e4e31afaa668753e95bfb6cca0965",
-    "bundleSha256": "aadf9d822c473e7337edb44f19e4c345e2c86db0e68a04e0b31df445d1de76e7"
+    "manifestSha256": "bda56f83369cd6927d10b6f2032fba8f2b20c452140992c1e66037381213352f",
+    "checksumsSha256": "c2f553c6745f9048e10d3bbce15fd9fadf9760235049d0e9bcb1dd25aacb30d3",
+    "windowsSha256": "e5e540eaf0ec7206198c8bb335b53c58e6257742f5781c879d1742debf5446dc",
+    "bundleSha256": "cf20528b14427a31605d7dbaadc26e6f807fe76d711df02c814402fe24cafe75"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-03T03:03:05.000Z",
-    "reason": "The user asked to release the comic fixes made after rc.54: comic run retries a skip it recorded itself once what stopped it is fixed (#242), and the comic loop restores a candidate's manifests and page art with its image and script so finish no longer calls the comic stale (#251). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-03T12:39:51.000Z",
+    "reason": "The user asked to release two fixes made after rc.55: a run that already posted its PR now renders an update so publish no longer stops with PR_EXISTS (#255), and each tracetoon spawn in the graph tests has a 60s limit with a stalled command retried once on the compiled Windows binary or named in the error (#256). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
