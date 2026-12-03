@@ -40,6 +40,8 @@ const PROGRAM = process.env.TRACETOON_TEST_BINARY
   ? [process.env.TRACETOON_TEST_BINARY]
   : [process.execPath, CLI];
 setDefaultTimeout(60_000);
+/** A single tracetoon command in these tests takes seconds. */
+const SPAWN_LIMIT_MS = 60_000;
 
 function setup() {
   const claudeHome = tempDir('tracetoon-claude-');
@@ -53,12 +55,30 @@ function setup() {
     TRACETOON_CONFIG: join(scratch, 'config.json'),
   };
   const cli = (cwd: string, ...args: string[]) => {
-    const r = spawnSync(PROGRAM[0]!, [...PROGRAM.slice(1), ...args], {
-      cwd,
-      env,
-      encoding: 'utf8',
-      windowsHide: true,
-    });
+    const spawn = () =>
+      spawnSync(PROGRAM[0]!, [...PROGRAM.slice(1), ...args], {
+        cwd,
+        env,
+        encoding: 'utf8',
+        windowsHide: true,
+        // One command takes seconds. A synchronous spawn can't be interrupted by the
+        // test timeout, so a stalled child once held a whole test for three minutes.
+        timeout: SPAWN_LIMIT_MS,
+        killSignal: 'SIGKILL',
+      });
+    let r = spawn();
+    const stalled = (x: typeof r) => (x.error as NodeJS.ErrnoException | undefined)?.code === 'ETIMEDOUT';
+    if (stalled(r)) {
+      const what = `tracetoon ${args.join(' ')}`;
+      // The compiled Windows binary is where a child has stalled, rarely and once per run. Retry it
+      // once, loudly, so CI isn't lost to it; any other runtime fails at once, naming the command.
+      if (!(process.platform === 'win32' && process.env.TRACETOON_TEST_BINARY))
+        throw new Error(`${what} stalled for ${SPAWN_LIMIT_MS / 1000}s\n${String(r.stderr ?? '').slice(-600)}`);
+      console.warn(`WARNING: "${what}" stalled for ${SPAWN_LIMIT_MS / 1000}s on the compiled binary; retrying once.`);
+      r = spawn();
+      if (stalled(r))
+        throw new Error(`${what} stalled twice for ${SPAWN_LIMIT_MS / 1000}s\n${String(r.stderr ?? '').slice(-600)}`);
+    }
     let json: any;
     try {
       json = JSON.parse(r.stdout);
