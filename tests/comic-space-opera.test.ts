@@ -163,6 +163,17 @@ describe('space opera v2: art, casts and offers that round 22 asked for', () => 
       for (const t of [p.presentation, p.look ?? '', p.core ?? '', ...(p.variants ?? [])]) expect([id, OPEN_CHOICE.exec(t)?.[0]]).toEqual([id, undefined]);
   });
 
+  test('every body tell reads at page size: nothing fine, faint or tiny that round 23 found missing', () => {
+    // Round 23's misses were a forehead ridge, wrist seams and port, a palm-sized drone and a pool of light.
+    const tooSmall = /\b(fine|faint\w*|delicate|subtle\w*|port|pooling|palm-sized companion|seams circle)\b/i;
+    for (const [id, p] of Object.entries(pkg.presentation!.archetypes)) expect([id, tooSmall.exec(p.presentation)?.[0]]).toEqual([id, undefined]);
+    expect(pkg.presentation!.archetypes.P04!.presentation).not.toContain('ridge');
+  });
+
+  test("one big screen may carry a change shown on a screen; consoles, wrist screens and holograms never do", () => {
+    expect(GENRE.notes).toContain('one big wall screen or the main viewscreen may show it, never a console, wrist screen or hologram');
+  });
+
   test('memes are weighted toward the cast, and every archetype can perform some', () => {
     expect(SO.rules.meme_offer).toBe('weighted');
     const covered = new Set(pkg.memes!.flatMap((m) => m.suits));

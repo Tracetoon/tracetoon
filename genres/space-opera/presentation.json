@@ -53,7 +53,7 @@
   "archetypes": {
     "M14": {
       "base": "android",
-      "presentation": "An adult construct built in a lab: a human-shaped body with an ordinary human face and short cropped hair, and machine work that shows. A sculpted silver implant curves around the left eye up to the temple, thin panel seams circle the neck and both wrists, and the right forearm is matte grey armour plating with a small energy port at the wrist. Upright, precise posture; a practical grey jumpsuit under salvaged armour plates.",
+      "presentation": "An adult construct built in a lab: a human-shaped body with an ordinary human face and short cropped hair, and machine work that shows. A sculpted silver implant curves around the left eye up to the temple, and the whole right arm, shoulder to fingertips, is matte grey armour plating, plainly mechanical. Upright, precise posture; a practical grey jumpsuit under salvaged armour plates.",
       "notOnPage": [
         "a full robot body, an exposed metal skull, a faceplate in place of the face",
         "wires or tubes through the skin, or other body horror",
@@ -82,7 +82,7 @@
     },
     "M15": {
       "base": "android",
-      "presentation": "The ship's mind in one walking body: a tall android avatar with a human-shaped face built of smooth white panels, a thin line of blue light running down the centre of the face and along the jaw, glowing pale blue eyes, and a moulded white head shell in place of hair. Visible seams at the neck, wrists and temples; a long dark ship's coat with the ship's emblem glowing on the chest. The same body and colours in every panel.",
+      "presentation": "The ship's mind in one walking body: a tall android avatar with a human-shaped face built of smooth white panels, a bright line of blue light running down the centre of the face and along the jaw, glowing pale blue eyes, and a moulded white head shell in place of hair. Visible seams at the neck, wrists and temples; a long dark ship's coat with the ship's emblem glowing on the chest. The same body and colours in every panel.",
       "notOnPage": [
         "plain human skin with no panels, seams and light lines",
         "a different body, face colour and coat from panel to panel",
@@ -168,7 +168,7 @@
     },
     "P03": {
       "base": "robot",
-      "presentation": "A small, wordless robot, knee-high: a squat barrel body on two stubby legs, a rounded dome head with one big lens eye, retractable tool arms, and a thin antenna that droops when it sulks. Scuffed orange paint and scorch marks.",
+      "presentation": "A small, wordless robot, waist-high: a squat barrel body on two stubby legs, a rounded dome head with one big lens eye, retractable tool arms, and a thin antenna that droops when it sulks. Scuffed orange paint and scorch marks.",
       "notOnPage": [
         "a face with a mouth",
         "human-like hands or fingers",
@@ -194,7 +194,7 @@
     },
     "P04": {
       "base": "humanoid alien",
-      "presentation": "A tall, straight-backed humanoid with three bold tells: large pointed ears rising to tall tips above the hairline, sharply upswept black eyebrows, and a low bony ridge running up the centre of the forehead to the hairline. A neat short black crop.",
+      "presentation": "A tall, straight-backed humanoid with two bold tells: very large pointed ears rising to tall tips well above the hairline, clear in silhouette, and sharply upswept black eyebrows. A neat short black crop.",
       "notOnPage": [
         "ears sticking straight out sideways",
         "green-tinted skin",
@@ -305,7 +305,7 @@
     },
     "P14": {
       "base": "human",
-      "presentation": "A human face and body drawn as a projection: a faint, even glow, slightly translucent edges and a few flickering scan lines, in a slightly outdated uniform, with a small glowing hexagon emblem on the forehead and a thin emitter band around the upper arm.",
+      "presentation": "A human face and body drawn as a projection: an even blue-white glow, translucent edges and bold flickering scan lines, in a slightly outdated uniform, with a glowing hexagon emblem on the forehead and a glowing emitter band around the upper arm.",
       "notOnPage": [
         "a ghost with a wispy tail instead of legs",
         "robot parts or exposed wiring",
@@ -331,7 +331,7 @@
     },
     "P15": {
       "base": "android",
-      "presentation": "An android built to look almost human, and not quite: a human-shaped face and body of smooth, poreless pearl-grey synthetic skin, fine panel seams across the temples, along the jaw and around the neck and wrists, eyes with glowing amber irises, and neat slicked-back dark hair. Flawless upright posture; a standard crew uniform worn too perfectly.",
+      "presentation": "An android built to look almost human, and not quite: a human-shaped face and body of smooth, poreless pearl-grey synthetic skin, bold panel seams across the temples, along the jaw and around the neck, eyes with glowing amber irises, and neat slicked-back dark hair. Flawless upright posture; a standard crew uniform worn too perfectly.",
       "notOnPage": [
         "plain human skin without seams",
         "visible wires, gore, a face peeled open",
@@ -410,7 +410,7 @@
     },
     "P18": {
       "base": "robot",
-      "presentation": "A palm-sized companion that hovers at shoulder height: a small shell of rotating soft-gold triangular plates around one glowing blue eye.",
+      "presentation": "A helmet-sized companion that hovers at shoulder height: a shell of rotating soft-gold triangular plates around one big glowing blue eye.",
       "notOnPage": [
         "a full-size robot body",
         "a projected human figure",
@@ -628,7 +628,7 @@
     },
     "P42": {
       "base": "humanoid alien",
-      "presentation": "A tall humanoid in naval uniform with a clearly non-human head: a high, smooth domed head with mottled slate-blue skin, large round eyes set wide at the sides, a wide lipless mouth, and webbed hands.",
+      "presentation": "A tall humanoid in naval uniform with a clearly non-human head: a high, smooth domed head with mottled slate-blue skin, large round eyes set wide at the sides, and a wide lipless mouth.",
       "notOnPage": [
         "a whole fish, fins in place of arms",
         "scales all over the body",
@@ -737,7 +737,7 @@
     },
     "N03": {
       "base": "humanoid alien",
-      "presentation": "A tall, straight-backed humanoid with pale lilac skin, two thin dark markings running from the outer corner of each eye to the temple, eyes that glow faintly amber, and swept-back silver hair. An immaculate charcoal uniform with a high collar, a rank bar and gloves.",
+      "presentation": "A tall, straight-backed humanoid with pale lilac skin, two bold dark markings running from the outer corner of each eye to the temple, glowing amber eyes, and swept-back silver hair. An immaculate charcoal uniform with a high collar, a rank bar and gloves.",
       "notOnPage": [
         "head ridges, antennae, a non-human head shape",
         "pointed ears",
@@ -872,7 +872,7 @@
     },
     "N11": {
       "base": "robot",
-      "presentation": "No body: a single glowing amber lens with concentric rings, set in a brushed-steel wall panel, with a soft glow pooling on the floor beneath it.",
+      "presentation": "No body: a single large glowing amber lens, as wide as a person’s head, with concentric rings, set in a brushed-steel wall panel, its amber light washing over the room.",
       "notOnPage": [
         "a humanoid robot body",
         "a human face",
@@ -954,7 +954,7 @@
     },
     "N20": {
       "base": "humanoid alien",
-      "presentation": "A heavy, bulky humanoid official with lumpy grey-green skin, a sour, droopy face, a big nose ridge and small eyes, in a high-collared dark coat with brass buttons and a heavy chain of rank.",
+      "presentation": "A heavy, bulky humanoid official with lumpy grey-green skin, a sour, droopy face, a big nose ridge and heavy-lidded eyes, in a high-collared dark coat with brass buttons and a heavy chain of rank.",
       "notOnPage": [
         "oversized lobed ears or sharp pointed teeth (the 'greedy trader' design critics compare to antisemitic caricature)",
         "a hooked nose",
@@ -1070,7 +1070,7 @@
     },
     "N25": {
       "base": "humanoid alien",
-      "presentation": "A small, ageless humanoid with warm amber-orange skin, fine smile lines, a delicate pattern of gold markings across the brow and cheekbones, and huge round magnifying goggles that make her eyes look enormous. Layered plum robes.",
+      "presentation": "A small, ageless humanoid with warm amber-orange skin, bold gold markings across the brow and cheekbones, and huge round magnifying goggles that make her eyes look enormous. Layered plum robes.",
       "notOnPage": [
         "a witch or crone caricature",
         "frail, hunched old age",
