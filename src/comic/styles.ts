@@ -217,7 +217,8 @@ export const STYLES: Style[] = [
       'clean uppercase comic lettering in white balloons, words in the scene lettered large on hull markings, crates and door signs, bold sound effects',
   },
   // Space opera's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
-  // drawn comics in the look of the space-saga comics of each era (round 24's probe).
+  // drawn comics in the look of the space-saga comics of each era (round 24's probes; the
+  // classic look follows a 1977 newsstand issue: yellowed newsprint, loose brush inks).
   {
     id: 'space-modern',
     name: 'Modern space-saga comic',
@@ -238,14 +239,14 @@ export const STYLES: Style[] = [
     name: 'Classic space-saga comic',
     family: 'american',
     prompt:
-      '1970s and 1980s newsstand comic book page, brush-and-pen inks with feathering, crosshatching and heavy spotted blacks, realistic anatomy and drawn faces with natural expressions, no caricature, flat printed four-color coloring in a few bold hues with no gradients, light halftone dot tints in skies and backgrounds, starships in confident inked line, crisp black panel borders on white paper',
+      '1970s newsstand comic book page printed on yellowed newsprint, loose energetic brush-and-pen inks with heavy feathering, scratchy crosshatched shadows and big spotted blacks, theatrical action poses and emotive drawn faces with realistic anatomy, no caricature, flat four-color process coloring in muted teal, violet, mustard, rust and pink, slightly off-register, flat color fields behind the figures, visible halftone dots in light tints, no gradients, starships in bold inked line',
     palettes: ['full-color'],
     moods: ['sci-fi', 'space', 'retro', 'epic', 'space-opera'],
     lettering:
-      'hand-lettered all-caps comic lettering in white balloons with inked borders, yellow narration boxes, words in the scene stenciled large on hulls, crates and blast doors, bold outlined sound effects',
+      'hand-lettered all-caps comic lettering with bold italic emphasis words, cream balloons with black borders, yellow-orange narration captions, words in the scene stenciled large on hulls, crates and blast doors, huge outlined multicolor sound effects bursting over the art',
     backgrounds: {
-      soft: 'Simple background behind the characters: a flat color field with a light halftone tint and a few inked lines',
-      detailed: 'Detailed background in confident inked line and flat printed color',
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed background in loose brush-and-pen ink and flat printed color',
     },
   },
   {
