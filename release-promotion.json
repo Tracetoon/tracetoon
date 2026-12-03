@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.54",
-  "buildId": "ba4f1385df5c19be66b00449e06dc91a7aa294cd7efafbcd2665fd19a019d6f8",
+  "version": "1.0.0-rc.55",
+  "buildId": "9574adce4f9385a474f4cad59f4e4849fac508c0eaaa1f8514705ab6e30a9751",
   "artifact": {
-    "runId": 46317160878,
-    "id": 15332762351,
-    "name": "tracetoon-candidate-40c2f62fa812ee0179082dff61c80675c997f4de-attempt-1",
-    "digest": "sha256:44073e1f9ddba0abaa9c38bd0385660f395ade23fde63e7a9dd3268ada851013"
+    "runId": 47021891830,
+    "id": 15679628198,
+    "name": "tracetoon-candidate-b3680b8ebf848f04c988a581a095904827ab0822-attempt-2",
+    "digest": "sha256:b86733d6eb10e9decc2cbb7126962d20fc94b923f2dd3d7a75c7576c7d0bcdc2"
   },
   "expected": {
-    "manifestSha256": "af8e8736e5a2a8108757f0e3304c06afc210381465b64e1456ed1f1e9bdce94c",
-    "checksumsSha256": "e29e285cbc8ef10e8938039a97f5c892601254ff1b15c47142a33adc724af24d",
-    "windowsSha256": "b37c51204467830140b7d3f3dcc29fce23e5dfe70ee7264adae36d1db99d6da2",
-    "bundleSha256": "9c313a898eaefc10f87b25f2fb4919d50b4e17b010ccd156f1c25f58d0ff9429"
+    "manifestSha256": "29a6d84345037b226812858b0a4789759667da2a2a33aaee2d90377b74337af5",
+    "checksumsSha256": "07cb3cb598da2c32c736036197c0aa6fec697653eaebddf406501cd6a3af2a2b",
+    "windowsSha256": "660bf024df86044a75e6f737470b1205cd3e4e31afaa668753e95bfb6cca0965",
+    "bundleSha256": "aadf9d822c473e7337edb44f19e4c345e2c86db0e68a04e0b31df445d1de76e7"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-11-30T14:36:50.000Z",
-    "reason": "The user asked to release a change on top of rc.53 that removes the --dangerously-skip-permissions flag from the README, PRIVACY.md and package text, which the Anthropic directory's scan rejected rc.52 and rc.53 for documenting; the Antigravity route is now described in words and its exact command line stays in src/comic/providers.ts. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-03T03:03:05.000Z",
+    "reason": "The user asked to release the comic fixes made after rc.54: comic run retries a skip it recorded itself once what stopped it is fixed (#242), and the comic loop restores a candidate's manifests and page art with its image and script so finish no longer calls the comic stale (#251). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {

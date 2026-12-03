@@ -5,6 +5,7 @@ import {
   mkdtempSync,
   readdirSync,
   readFileSync,
+  rmSync,
   writeFileSync,
 } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -15,9 +16,11 @@ import {
   comicLoopImportCmd,
   loadLoop,
   noteRender,
+  restoreCandidate,
 } from '../src/commands/comicLoop.ts';
 import { BLIND_DIMENSIONS, GATES } from '../src/comic/judging.ts';
 import { svgToPng } from '../src/comic/raster.ts';
+import { artFingerprint } from '../src/comic/composition.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 
 const script = {
@@ -139,6 +142,52 @@ describe('comic loop', () => {
     noteRender(run);
     noteRender(run);
     expect(loadLoop(run)!.used.renders).toBe(2);
+  });
+});
+
+describe('restoring a candidate', () => {
+  const second = { ...script, title: 'Other' } as unknown as ComicScript;
+  /** Draw a candidate: an image, art and manifests that carry its script's fingerprint. */
+  async function draw(run: Awaited<ReturnType<typeof runDir>>, s: ComicScript, color: string) {
+    writeFileSync(
+      join(run.dir, 'out', 'comic.png'),
+      await svgToPng(
+        `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30"><rect width="40" height="30" fill="${color}"/></svg>`,
+      ),
+    );
+    mkdirSync(join(run.dir, 'art'), { recursive: true });
+    writeFileSync(join(run.dir, 'art', 'page.png'), `page-${color}`);
+    const manifest = JSON.stringify({ lettering: 'model', fingerprint: artFingerprint(s, 'model') });
+    writeFileSync(join(run.dir, 'out', 'manifest.json'), manifest);
+    writeFileSync(join(run.dir, 'art', 'manifest.json'), manifest);
+    writeFileSync(join(run.dir, 'comic.json'), JSON.stringify(s));
+    return archiveCandidate(run, s, true)!;
+  }
+
+  test('an earlier candidate that wins brings its own manifests and art back', async () => {
+    const run = await runDir();
+    const c1 = await draw(run, script, '#f00');
+    const c2 = await draw(run, second, '#00f');
+    expect([c1, c2]).toEqual(['c1', 'c2']);
+    // The later candidate is on disk; the judges keep the first.
+    restoreCandidate(run, 'c1');
+    const fp = artFingerprint(script, 'model');
+    for (const f of ['out/manifest.json', 'art/manifest.json'])
+      expect(JSON.parse(readFileSync(join(run.dir, f), 'utf8')).fingerprint).toBe(fp);
+    expect(readFileSync(join(run.dir, 'art', 'page.png'), 'utf8')).toBe('page-#f00');
+    expect(JSON.parse(readFileSync(join(run.dir, 'comic.json'), 'utf8')).title).toBe('T');
+  });
+
+  test('a candidate archived without manifests gets its fingerprint recomputed', async () => {
+    const run = await runDir();
+    await draw(run, script, '#f00');
+    await draw(run, second, '#00f');
+    for (const f of ['out-manifest.json', 'art-manifest.json'])
+      rmSync(join(run.dir, 'candidates', 'c1', f), { force: true });
+    restoreCandidate(run, 'c1');
+    const fp = artFingerprint(script, 'model');
+    for (const f of ['out/manifest.json', 'art/manifest.json'])
+      expect(JSON.parse(readFileSync(join(run.dir, f), 'utf8')).fingerprint).toBe(fp);
   });
 });
 

@@ -14,6 +14,7 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
+  rmSync,
   writeFileSync,
 } from 'node:fs';
 import { join } from 'node:path';
@@ -38,6 +39,7 @@ import {
 } from '../comic/judging.ts';
 import { isMisreadReview, MISREAD_PROMPT, MISREAD_SCHEMA } from '../comic/misread.ts';
 import { writeRenditions } from '../comic/renditions.ts';
+import { artFingerprint } from '../comic/composition.ts';
 import { checkScript, pageText } from '../comic/script.ts';
 import type { ComicScript } from '../comic/types.ts';
 import { readJson, readText, writeJson, type Run } from '../run.ts';
@@ -114,6 +116,11 @@ export function archiveCandidate(
   writeFileSync(join(dir, 'comic.json'), JSON.stringify(script, null, 2) + '\n');
   const page = pageFile(join(run.dir, 'art'));
   if (page) copyFileSync(page, join(dir, `page${page.slice(page.lastIndexOf('.'))}`));
+  // The render and art manifests carry the fingerprint finish checks the script
+  // against, so they belong to the candidate too.
+  for (const [inRun, inCandidate] of MANIFESTS)
+    if (existsSync(join(run.dir, inRun)))
+      copyFileSync(join(run.dir, inRun), join(dir, inCandidate));
   if (!s.used.renders) s.used.renders = 1; // art drawn before the loop started counting
   const pending = s.pendingRevision;
   const parent = repairBase(s);
@@ -239,13 +246,48 @@ async function packetFor(run: Run, s: State, n: Next) {
   return undefined;
 }
 
-function restore(run: Run, id: string) {
+/** [where it lives in the run, its name inside a candidate's folder]. */
+const MANIFESTS: [string, string][] = [
+  ['out/manifest.json', 'out-manifest.json'],
+  ['art/manifest.json', 'art-manifest.json'],
+];
+
+/**
+ * Put a candidate back as the comic: its image, script, page art and the
+ * manifests that say which script that art was drawn for. Restoring only the
+ * image and script left the later candidate's fingerprint behind, and finish
+ * then called the comic stale. A candidate archived before manifests were kept
+ * gets its fingerprint recomputed from the script it is restored with.
+ */
+export function restoreCandidate(run: Run, id: string) {
   const dir = join(run.dir, 'candidates', id);
   mkdirSync(join(run.dir, 'out'), { recursive: true });
   copyFileSync(join(dir, 'comic.png'), join(run.dir, 'out', 'comic.png'));
   if (existsSync(join(dir, 'comic.svg')))
     copyFileSync(join(dir, 'comic.svg'), join(run.dir, 'out', 'comic.svg'));
   copyFileSync(join(dir, 'comic.json'), join(run.dir, 'comic.json'));
+  const script = JSON.parse(readFileSync(join(dir, 'comic.json'), 'utf8')) as ComicScript;
+  const page = pageFile(dir);
+  if (page) {
+    mkdirSync(join(run.dir, 'art'), { recursive: true });
+    for (const e of ['png', 'jpg', 'jpeg', 'webp'])
+      rmSync(join(run.dir, 'art', `page.${e}`), { force: true });
+    copyFileSync(page, join(run.dir, 'art', `page${page.slice(page.lastIndexOf('.'))}`));
+  }
+  for (const [inRun, inCandidate] of MANIFESTS) {
+    const target = join(run.dir, inRun);
+    if (existsSync(join(dir, inCandidate))) {
+      mkdirSync(join(run.dir, inRun.split('/')[0]!), { recursive: true });
+      copyFileSync(join(dir, inCandidate), target);
+    } else if (existsSync(target)) {
+      const m = JSON.parse(readFileSync(target, 'utf8')) as {
+        fingerprint?: string;
+        lettering?: 'model' | 'overlay';
+      };
+      m.fingerprint = artFingerprint(script, m.lettering ?? 'model');
+      writeFileSync(target, JSON.stringify(m, null, 2) + '\n', 'utf8');
+    }
+  }
 }
 
 const REVISE_HOW: Record<IssueTarget, string> = {
@@ -302,7 +344,7 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
       then: 'tracetoon comic render, then tracetoon comic loop',
     };
   } else if (n.action === 'stop') {
-    if (n.selected) restore(run, n.selected);
+    if (n.selected) restoreCandidate(run, n.selected);
     extra = {
       restored: n.selected ? join(run.dir, 'out', 'comic.png') : null,
       note: !n.selected
