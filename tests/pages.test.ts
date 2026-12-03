@@ -67,6 +67,28 @@ describe('page scripts', () => {
     ).toBe('layout');
   });
 
+  test("a style may word a panel background its own way; others keep the shared line", () => {
+    const soft = (style: string) => {
+      const s = pageScript({ style });
+      s.panels[0]!.background = 'soft';
+      return pagePrompt(s);
+    };
+    expect(soft('anime-fantasy')).toContain('Soft, out-of-focus background behind the characters.');
+    const probe: (typeof STYLES)[number] = {
+      ...styleById('ligne-claire')!,
+      id: 'test-own-backgrounds',
+      backgrounds: { soft: 'Simplified background behind the characters, kept sharp' },
+    };
+    STYLES.push(probe);
+    try {
+      const own = soft(probe.id);
+      expect(own).toContain('Simplified background behind the characters, kept sharp.');
+      expect(own).not.toContain('out-of-focus');
+    } finally {
+      STYLES.splice(STYLES.indexOf(probe), 1);
+    }
+  });
+
   test('any art style: a preset by id, or free text; reuse is fine', () => {
     const own = pageScript({ style: '1970s Saturday-morning cel animation' });
     expect(errors(checkScript(own))).toEqual([]);

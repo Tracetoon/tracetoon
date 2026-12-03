@@ -4,7 +4,7 @@
  * illustration. A comic can also use the agent's own words, and an explicit
  * user request always wins. Reusing a style is fine when it suits the joke.
  */
-import type { Palette, StyleFamily } from './types.ts';
+import type { Palette, PanelBackground, StyleFamily } from './types.ts';
 
 export interface Style {
   id: string;
@@ -19,6 +19,12 @@ export interface Style {
   moods: string[];
   /** Lettering direction for the image model. */
   lettering: string;
+  /**
+   * How this style draws a panel background the author asked for, when the
+   * shared wording doesn't suit it (a modern comic simplifies the set behind a
+   * close-up instead of blurring it like a camera).
+   */
+  backgrounds?: Partial<Record<PanelBackground, string>>;
 }
 
 export const STYLES: Style[] = [
@@ -370,6 +376,11 @@ export function freshStyles(recent: string[] = [], current?: string): Style[] {
 /** The style block for a prompt: a preset's tested prompt, or the text as written. */
 export function styleText(style: string): string {
   return styleById(style)?.prompt ?? style.trim();
+}
+
+/** A style's own wording for a panel background, when it has one. */
+export function styleBackground(style: string, background: PanelBackground): string | undefined {
+  return styleById(style)?.backgrounds?.[background];
 }
 
 /** Lettering direction for a style: the preset's, or a neutral default. */
