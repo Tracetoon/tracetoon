@@ -217,28 +217,36 @@ export const STYLES: Style[] = [
       'clean uppercase comic lettering in white balloons, words in the scene lettered large on hull markings, crates and door signs, bold sound effects',
   },
   // Space opera's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
-  // drawn comics with the realism of the films and series the cast is modelled on.
+  // drawn comics in the look of the space-saga comics of each era (round 24's probe).
   {
-    id: 'space-cinematic',
-    name: 'Cinematic space graphic novel',
+    id: 'space-modern',
+    name: 'Modern space-saga comic',
     family: 'american',
     prompt:
-      'cinematic science-fiction graphic novel, realistic proportions and naturalistic faces that act through posture and subtle expression, never cartoon exaggeration, film-still composition and lighting, rich modern coloring with soft gradients and rim light, starships and sets with heavy practical detail kept quiet behind dialogue',
+      'modern space-saga comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital comic coloring in flat base colors with hard-edged cel shadows on figures, soft gradients only in skies, haze and glows, glowing colored linework on energy beams, engines and screens, machinery and architecture in precise thinner, slightly desaturated linework behind the characters, rim light separating each figure from the background, one dominant mood color per scene, deep shadows and darker sets',
     palettes: ['full-color'],
-    moods: ['sci-fi', 'space', 'epic', 'cinematic', 'space-opera'],
+    moods: ['sci-fi', 'space', 'epic', 'space-opera'],
     lettering:
-      'clean comic lettering in balloons and caption boxes, words in the scene lettered large on hull stencils, crates and door signs, bold sound effects',
+      'all-caps comic lettering in white oval balloons with thin black borders, rectangular caption boxes, words in the scene lettered large on hull stencils, crates and door signs, bold sound effects',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+    },
   },
   {
     id: 'space-classic',
-    name: 'Classic space-film comic',
+    name: 'Classic space-saga comic',
     family: 'american',
     prompt:
-      'science-fiction graphic novel in the look of 1970s and 1980s space films, realistic proportions and naturalistic faces, never cartoon exaggeration, practical-model starships covered in fine surface detail, period costumes and sets, warm film-grain color, dramatic rim lighting, retro poster palette, crisp ink finish',
+      '1970s and 1980s newsstand comic book page, brush-and-pen inks with feathering, crosshatching and heavy spotted blacks, realistic anatomy and drawn faces with natural expressions, no caricature, flat printed four-color coloring in a few bold hues with no gradients, light halftone dot tints in skies and backgrounds, starships in confident inked line, crisp black panel borders on white paper',
     palettes: ['full-color'],
     moods: ['sci-fi', 'space', 'retro', 'epic', 'space-opera'],
     lettering:
-      'classic comic lettering in balloons and caption boxes, words in the scene stenciled large on hulls, crates and blast doors, bold retro sound effects',
+      'hand-lettered all-caps comic lettering in white balloons with inked borders, yellow narration boxes, words in the scene stenciled large on hulls, crates and blast doors, bold outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat color field with a light halftone tint and a few inked lines',
+      detailed: 'Detailed background in confident inked line and flat printed color',
+    },
   },
   {
     id: 'space-anime',

@@ -1,7 +1,7 @@
 ---
 id: space-opera
 name: Space opera
-setting: a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a cinematic science-fiction graphic novel
+setting: a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
 audience: a long-time space opera fan
 # Space opera casts from its archetype guide; brainstorming needs scenes this package doesn't ship yet.
 brainstorm: off
@@ -16,7 +16,7 @@ props:
   - giant hanging banner
 # The lead's era picks one of these (casting.json style_by_era).
 styles:
-  - space-cinematic
+  - space-modern
   - space-classic
   - space-anime
 ---

@@ -156,7 +156,7 @@ describe('package options the engine reads', () => {
     const read = (f: string) => JSON.parse(readFileSync(join(dir, f), 'utf8'));
     const files: Record<string, any> = { 'archetypes.json': read('archetypes.json'), 'casting.json': read('casting.json'), 'memes.json': read('memes.json') };
     for (const a of files['archetypes.json'].archetypes) a.era = a.id === 'L2' ? 'classic' : 'modern';
-    files['casting.json'].style_by_era = { modern: 'space-cinematic', classic: 'space-classic' };
+    files['casting.json'].style_by_era = { modern: 'space-modern', classic: 'space-classic' };
     edit(files);
     for (const [f, v] of Object.entries(files)) writeFileSync(join(dir, f), JSON.stringify(v));
     return readGenrePath(dir, 'user');
@@ -169,7 +169,7 @@ describe('package options the engine reads', () => {
       const o = genreOptions([], { pinned: 'pocket-saga', catalog: [g], seed: `era${i}` })[0]!;
       seen.set(o.generatedCast!.lead.archetype, o.assignedStyle!);
     }
-    expect(Object.fromEntries(seen)).toEqual({ L1: 'space-cinematic', L2: 'space-classic' });
+    expect(Object.fromEntries(seen)).toEqual({ L1: 'space-modern', L2: 'space-classic' });
   });
 
   test('style_by_era: every castable lead needs a mapped era, and every style must exist', () => {

@@ -7,7 +7,7 @@ import { describe, expect, test } from 'bun:test';
 import { generateCast, validateCast } from '../src/comic/genre/cast.ts';
 import { engineFor } from '../src/comic/genre/engine.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
-import { negativeFor, pagePrompt } from '../src/comic/providers.ts';
+import { negativeFor, pagePrompt, promptLint } from '../src/comic/providers.ts';
 import { checkScript, errors, FRANCHISE_NAMES, OPEN_CHOICE } from '../src/comic/script.ts';
 import { styleById } from '../src/comic/styles.ts';
 import { wordMatcher } from '../src/comic/genre/words.ts';
@@ -135,10 +135,26 @@ describe('space opera v2: art, casts and offers that round 22 asked for', () => 
   const options = Array.from({ length: 200 }, (_, i) => genreOptions([], { pinned: 'space-opera', seed: `v2-${i}` })[0]!);
   const eraStyle = SO.rules.style_by_era!;
 
-  test("the lead's era picks a cinematic style, and every era a lead can have has one", () => {
+  test("the lead's era picks that era's comic style, and every era a lead can have has one", () => {
     for (const o of options) expect(o.assignedStyle).toBe(eraStyle[SO.archetypes[o.generatedCast!.lead.archetype]!.era!]);
-    expect(new Set(options.map((o) => o.assignedStyle))).toEqual(new Set(['space-cinematic', 'space-classic', 'space-anime']));
+    expect(new Set(options.map((o) => o.assignedStyle))).toEqual(new Set(['space-modern', 'space-classic', 'space-anime']));
     for (const style of Object.values(eraStyle)) expect(styleById(style)).toBeDefined();
+  });
+
+  test('the era styles are drawn comics: no film, photo or painting words, and a sharp simplified set behind close-ups', () => {
+    const notComic = /cinematic|film[- ]still|photo|bokeh|depth of field|skin texture|painterly|concept art|matte painting|movie poster/i;
+    for (const style of Object.values(eraStyle)) {
+      const s = pageScript({ style });
+      s.panels[0]!.background = 'soft';
+      const prompt = pagePrompt(s);
+      expect([style, prompt.includes('It must look like a drawn comic')]).toEqual([style, true]);
+      expect([style, promptLint(prompt)]).toEqual([style, []]);
+      if (style !== 'space-anime') {
+        expect([style, notComic.exec(styleById(style)!.prompt)?.[0]]).toEqual([style, undefined]);
+        expect([style, prompt.includes('out-of-focus')]).toEqual([style, false]);
+      }
+    }
+    expect(pagePrompt({ ...pageScript({ style: 'space-modern' }), panels: pageScript().panels.map((p) => ({ ...p, background: 'soft' as const })) })).toContain('kept sharp, no blur');
   });
 
   test('the creed-bound hunter always comes with the tiny ward', () => {
