@@ -32,7 +32,7 @@ export function buildManifest(check = false, stamp = true) {
       else if (e.isFile()) paths.push(path);
     }
   };
-  for (const dir of ['src', 'scripts', 'plugin/skills/tracetoon', 'plugin/skills/tracetoon-draw-cartoon'])
+  for (const dir of ['src', 'scripts', 'genres', 'plugin/skills/tracetoon', 'plugin/skills/tracetoon-draw-cartoon'])
     walk(dir);
   paths.push(
     'package.json',
