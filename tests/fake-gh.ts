@@ -34,6 +34,17 @@ if (a === 'pr' && b === 'create') {
   process.exit(0);
 }
 if (a === 'pr' && b === 'view') {
+  // Opt in (FAKE_GH_VIEW_STATE=1): `pr view <branch>` finds the PR the state file holds,
+  // as GitHub does once a PR exists. Off by default, so discovery finds none.
+  const stateFile = process.env.FAKE_GH_STATE;
+  if (process.env.FAKE_GH_VIEW_STATE && stateFile && existsSync(stateFile) && !/^\d+$/.test(args[2] ?? '')) {
+    const head = (args[2] ?? '').replace(/^[^:]+:/, '');
+    const found = (JSON.parse(readFileSync(stateFile, 'utf8')) as any[]).find((p) => p.headRefName === head);
+    if (found) {
+      process.stdout.write(JSON.stringify({ title: 'Greet by name', state: 'OPEN', ...found }));
+      process.exit(0);
+    }
+  }
   if (/^\d+$/.test(args[2] ?? '') && args[args.indexOf('--json') + 1] === 'url') {
     process.stdout.write(`https://github.com/acme/demo/pull/${args[2]}\n`);
     process.exit(0);
