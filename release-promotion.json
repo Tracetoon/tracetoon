@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.56",
-  "buildId": "b51d5964f9d5d20270121199523330be9dab89fbdf96f327a832b8315e1b1758",
+  "version": "1.0.0-rc.57",
+  "buildId": "cdb77a65d78c6c9295c119ea9ee7705dcce79837e62114eb35f665ecc61b3201",
   "artifact": {
-    "runId": 47104914500,
-    "id": 15719117184,
-    "name": "tracetoon-candidate-93849e249515ada5071bdfac56cb8a15fbbaa5a7-attempt-1",
-    "digest": "sha256:d1c3fcad36ca966cdbb89ec1c02b278359353ec127346bd00be978e66ce21231"
+    "runId": 47265698887,
+    "id": 15809158972,
+    "name": "tracetoon-candidate-b01144873af029816e505e766a966e55acb0d020-attempt-1",
+    "digest": "sha256:1c12a54ab2ad8c4637771585f8f2b0cdd6e84bceb74998f325a92b227dda2a6a"
   },
   "expected": {
-    "manifestSha256": "bda56f83369cd6927d10b6f2032fba8f2b20c452140992c1e66037381213352f",
-    "checksumsSha256": "c2f553c6745f9048e10d3bbce15fd9fadf9760235049d0e9bcb1dd25aacb30d3",
-    "windowsSha256": "e5e540eaf0ec7206198c8bb335b53c58e6257742f5781c879d1742debf5446dc",
-    "bundleSha256": "cf20528b14427a31605d7dbaadc26e6f807fe76d711df02c814402fe24cafe75"
+    "manifestSha256": "5bc8230a665ea2f15cea1297322a737c5f2c9477c3c1d8e05b044b8add39b04a",
+    "checksumsSha256": "7c2c31f7749143cb3e7c09a4ede76413da14f4860e984029c12c843aed3606e1",
+    "windowsSha256": "6e8073af85b5d1d3b6706135ce681971103b3885c4bff3e3de9452e2a5831117",
+    "bundleSha256": "c6b37627409abb8ed07fa14e90134c67b53779aeda3db77a9d3e801577a4c573"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-03T12:39:51.000Z",
-    "reason": "The user asked to release two fixes made after rc.55: a run that already posted its PR now renders an update so publish no longer stops with PR_EXISTS (#255), and each tracetoon spawn in the graph tests has a 60s limit with a stalled command retried once on the compiled Windows binary or named in the error (#256). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-04T04:34:50.000Z",
+    "reason": "The user asked to release the change that makes comics only for a pull request (#258): comic commands refuse a run missing its digest, diff or context, comic art refuses a comic whose anchor terms appear nowhere in the PR's evidence, and the packages say so. Main also carries the genre-package changes #248, #249 and #250. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
