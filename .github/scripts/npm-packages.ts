@@ -17,9 +17,10 @@ import {
   readdirSync,
   writeFileSync,
 } from 'node:fs';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { SUPPORTED_TARGETS, verifyCandidateInputs } from './release-assets.ts';
 import rootPkg from '../../package.json';
+import { npmDescription } from '../../scripts/agent-surfaces.ts';
 
 const ROOT = resolve(import.meta.dir, '../..');
 const TEMPLATES = join(import.meta.dir, 'npm');
@@ -33,7 +34,7 @@ const COMMON = {
   homepage: 'https://tracetoon.ai',
   repository: REPOSITORY,
   bugs: 'https://github.com/Tracetoon/tracetoon/issues',
-  author: 'Tracetoon',
+  author: 'Cassandra Chin',
 };
 
 /** Release target (build.config.json) → npm `os`/`cpu` and package suffix. */
@@ -110,11 +111,15 @@ export function buildNpmPackages(
   const shipped = join(dir, 'skill', 'tracetoon');
   cpSync(skill, shipped, { recursive: true });
   chmodSync(join(shipped, 'bin', 'tracetoon'), 0o755);
+  // Sibling skills the release carries, verified with it; setup installs them beside the main one.
+  for (const sibling of manifest.siblingSkills ?? [])
+    cpSync(join(dirname(skill), sibling.name), join(dir, 'skill', sibling.name), {
+      recursive: true,
+    });
   writeJson(join(dir, 'package.json'), {
     name: 'tracetoon',
     version: manifest.version,
-    description:
-      'Write pull request descriptions from the AI agent session logs already on your machine. Run: npx tracetoon@latest setup',
+    description: npmDescription(),
     ...COMMON,
     keywords: [
       'pull-request',

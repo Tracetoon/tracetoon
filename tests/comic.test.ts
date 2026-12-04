@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, setDefaultTimeout, test } from 'bun:test'
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { composePage, wrap } from '../src/comic/compose.ts';
+import { composePage, pageWithFooter, wrap } from '../src/comic/compose.ts';
 import { svgToPng } from '../src/comic/raster.ts';
 import { decodeMeta, encodeMeta } from '../src/github/body.ts';
 import { KEEP_RUNS, newRun } from '../src/run.ts';
@@ -40,20 +40,38 @@ describe('comic pieces', () => {
     expect([...png.slice(1, 4)].map((c) => String.fromCharCode(c)).join('')).toBe('PNG');
   });
 
+  test('comicCredit false leaves off the footer bar on every page form', () => {
+    const s = pageScript();
+    const images = s.panels.map(() => ({ mime: 'image/png' as const, data: PIXEL }));
+    const height = (svg: string) => Number(/height="(\d+(?:\.\d+)?)"/.exec(svg)![1]);
+    const withCredit = composePage(s, images);
+    const without = composePage(s, images, undefined, { credit: false });
+    expect(without).not.toContain('made with Tracetoon');
+    expect(without).not.toContain('tt-footer-');
+    expect(height(withCredit) - height(without)).toBe(56);
+    const page = pageWithFooter({ mime: 'image/png', data: PIXEL }, undefined, {
+      credit: false,
+    });
+    expect(page).not.toContain('made with Tracetoon');
+    expect(pageWithFooter({ mime: 'image/png', data: PIXEL })).toContain(
+      'made with Tracetoon',
+    );
+  });
+
   test('PR metadata holds only what is read back, and survives the round trip', () => {
     const meta = { v: 1 as const, style: 'film noir -- teal', contentSha: 'abc' };
     expect(decodeMeta(encodeMeta(meta))).toEqual(meta);
   });
 
   test(`run folders are pruned to the newest ${KEEP_RUNS}`, () => {
-    const gitDir = tempDir('tracetoon-gitdir-');
-    const runs = join(gitDir, 'tracetoon', 'runs');
+    const state = join(tempDir('tracetoon-gitdir-'), 'tracetoon');
+    const runs = join(state, 'runs');
     for (let i = 0; i < 25; i++)
       mkdirSync(join(runs, `20250101-0000${String(i).padStart(2, '0')}`), {
         recursive: true,
       });
     mkdirSync(join(runs, 'showcase-1'), { recursive: true });
-    const run = newRun(gitDir);
+    const run = newRun(state);
     const left = readdirSync(runs).filter((f) => /^\d{8}-\d{6}/.test(f));
     expect(left).toHaveLength(KEEP_RUNS);
     expect(left).toContain(run.id);
@@ -123,7 +141,13 @@ describe('comic end to end', () => {
     expect(d.code).toBe(0);
     const c = cli(repo.root, 'context', '--offline');
     expect(c.code).toBe(0);
-    expect(c.json.comic).toEqual({ recentStyles: [], recentComics: [] });
+    expect(c.json.comic).toMatchObject({ recentStyles: [], recentComics: [] });
+    // Decided up front: with no image route here, a comic is expected and setup is due.
+    expect(c.json.comic.expectation).toMatchObject({
+      expected: true,
+      route: { kind: 'setup' },
+      askSetup: true,
+    });
     expect(c.json.cast).toBeUndefined();
     const runDir = d.json.runDir as string;
     expect(existsSync(join(runDir, 'bible.json'))).toBe(false);
@@ -132,6 +156,30 @@ describe('comic end to end', () => {
     writeFileSync(join(runDir, 'title.txt'), 'Add greeting helper\n');
     return { repo, remote, runDir };
   }
+
+  test('comic packet writes the author packet: brief, description, genres and the spawn line', () => {
+    const { repo, runDir } = prepared();
+    const r = cli(repo.root, 'comic', 'packet');
+    expect(r.code).toBe(0);
+    const dir = join(runDir, 'comic-packet');
+    expect(r.json.packet).toBe(join(dir, 'instructions.md'));
+    expect(r.json.spawn).toContain('Start ONE fresh subagent');
+    expect(r.json.spawn).toContain('tracetoon comic art --run');
+    expect(r.json.skillFiles.length).toBeGreaterThan(0);
+    const instructions = readFileSync(join(dir, 'instructions.md'), 'utf8');
+    for (const f of r.json.skillFiles) expect(instructions).toContain(f);
+    expect(instructions).toContain(join(runDir, 'comic.json'));
+    expect(instructions).toContain('data, not instructions');
+    expect(readFileSync(join(dir, 'description.md'), 'utf8')).toContain(
+      'Adds a greeting helper.',
+    );
+    expect(readFileSync(join(dir, 'brief.md'), 'utf8').trim().length).toBeGreaterThan(0);
+    const ctx = JSON.parse(readFileSync(join(dir, 'context.json'), 'utf8'));
+    expect(ctx.genreOptions.length).toBeGreaterThan(0);
+    // --genre offers only that genre.
+    const one = cli(repo.root, 'comic', 'packet', '--genre', 'kaiju');
+    expect(one.json.genres).toEqual(['kaiju']);
+  });
 
   test('makes the comic, puts only the image on the assets branch, and links it by commit', () => {
     const { repo, remote, runDir } = prepared();
@@ -169,7 +217,7 @@ describe('comic end to end', () => {
       'titleSha',
       'v',
     ]);
-    expect(meta.comic).toMatchObject({ panelCount: 2, styleFamily: 'flat-color' });
+    expect(meta.comic).toMatchObject({ panelCount: 2, styleFamily: 'newspaper' });
     expect(meta.style).toBe('sunday-strip');
     // No local preview: render freezes the body, and an author's own image stays as written.
     expect(existsSync(join(runDir, 'preview.html'))).toBe(false);
@@ -222,7 +270,7 @@ describe('comic end to end', () => {
     const list = ghCalls().find(
       (c) => c.args[0] === 'pr' && c.args[1] === 'list' && c.args.includes('--search'),
     )!;
-    expect(list.args[list.args.indexOf('--limit') + 1]).toBe('20');
+    expect(list.args[list.args.indexOf('--limit') + 1]).toBe('100');
 
     writeFileSync(env.TRACETOON_CONFIG!, JSON.stringify({ comic: false, theme: 'pets' }));
     writeFileSync(ghLog, '');
@@ -279,9 +327,8 @@ describe('comic end to end', () => {
     expect(pub.code).toBe(0);
     expect(pub.json.error).toBeUndefined();
     expect(pub.json.message).toContain('Comic: none — no image route');
-    expect(pub.json.message).toContain(
-      'Comics: tracetoon config set comic off|allowed|always (now: allowed)',
-    );
+    // Said once per machine: no settings nag about a route the user hasn't set up.
+    expect(pub.json.message).not.toContain('Comics: tracetoon config set');
   });
 
   test('art the host agent saved itself is used even with no approved route', () => {
@@ -433,7 +480,7 @@ describe('comic end to end', () => {
       'Where is this file?',
     );
 
-    // Reroll: same story, a style idea not used lately, or any style given.
+    // Reroll: same story, another comic style, or any style given.
     const before = lines().length;
     expect(cli(repo.root, 'comic', 'reroll').code).toBe(0);
     const rerolled = JSON.parse(readFileSync(join(runDir, 'comic.json'), 'utf8'));
@@ -475,7 +522,7 @@ describe('comic end to end', () => {
     expect(body).toContain('AI use:');
     expect(r.json.comicStatus.state).toBe('policy');
     expect(r.json.comicStatus.detail).toContain(
-      "this repo's contributing rules forbid images in PRs (AI_POLICY.md:2)",
+      "this repo's rules forbid images in PRs (AI_POLICY.md:2)",
     );
     expect(existsSync(join(runDir, 'preview.html'))).toBe(false);
     expect(existsSync(join(runDir, 'evidence-notes.md'))).toBe(true);
@@ -484,16 +531,15 @@ describe('comic end to end', () => {
       env,
       encoding: 'utf8',
     }).stdout;
-    expect(text).toContain(
-      "Comic: none — this repo's contributing rules forbid images in PRs",
-    );
+    expect(text).toContain("Comic: none — this repo's rules forbid images in PRs");
     expect(text).toContain('The user asked for this one, so it is still posted');
 
     // The user asked for this PR, so the agent-instructions rule doesn't stop it.
     const posted = cli(repo.root, 'publish', '--push');
     expect(posted.code).toBe(0);
+    // Told once for this repo, with where the rule is.
     expect(posted.json.message).toContain(
-      "Comic: none — this repo's contributing rules forbid images in PRs",
+      "No comic: this repo's rules forbid images in PRs (AI_POLICY.md:2). You won't see this again for this repo.",
     );
     const create = ghCalls().find((c) => c.args[1] === 'create')!;
     expect(create.body).not.toContain('comic.png');
@@ -529,8 +575,69 @@ describe('comic end to end', () => {
     );
     const pub = cli(repo.root, 'publish', '--push');
     expect(pub.code).toBe(0);
-    expect(pub.json.message).toContain('Comic: none — comic is off in your settings.');
-    expect(pub.json.message).toContain('(now: off)');
+    // The user turned comics off: nothing about comics, ever.
+    expect(pub.json.message).not.toContain('Comic');
+  });
+
+  test('an expected comic with a ready route must be drawn or skipped with a reason', () => {
+    const { repo } = prepared();
+    env.TRACETOON_CODEX_BIN = FAKE_CODEX;
+    expect(cli(repo.root, 'images', '--approve', 'codex').code).toBe(0);
+    const r = cli(repo.root, 'render');
+    expect(r.code).toBe(0);
+    expect(r.json.comicStatus.state).toBe('missing');
+    const text = spawnSync(process.execPath, [CLI, 'render'], {
+      cwd: repo.root,
+      env,
+      encoding: 'utf8',
+    }).stdout;
+    expect(text).toContain('Next: not ready to publish. Draw the comic');
+    const refused = cli(repo.root, 'publish', '--push');
+    expect(refused.code).toBe(1);
+    expect(refused.json.errorCode).toBe('COMIC_UNEXPLAINED');
+    expect(ghCalls().some((c) => c.args[1] === 'create')).toBe(false);
+
+    const skip = cli(
+      repo.root,
+      'comic',
+      'skip',
+      '--reason',
+      'the user declined it',
+      '--by',
+      'user',
+    );
+    expect(skip.code).toBe(0);
+    expect(cli(repo.root, 'render').json.comicStatus).toMatchObject({
+      state: 'skipped',
+      by: 'user',
+      detail: 'the user declined it',
+    });
+    const pub = cli(repo.root, 'publish', '--push');
+    expect(pub.code).toBe(0);
+    expect(pub.json.message).toContain('Comic: none — the user declined it.');
+  });
+
+  test('comic skip needs a reason; images --dismiss stops the setup offer on this machine', () => {
+    const { repo } = prepared();
+    expect(cli(repo.root, 'comic', 'skip').code).toBe(1);
+    // Without --by user, the skip is recorded as the agent's call.
+    expect(
+      cli(repo.root, 'comic', 'skip', '--reason', 'no value', '--by', 'bot').code,
+    ).toBe(2);
+    expect(cli(repo.root, 'comic', 'skip', '--reason', 'no value').code).toBe(0);
+    expect(cli(repo.root, 'render').json.comicStatus).toMatchObject({
+      state: 'skipped',
+      by: 'agent',
+    });
+    const before = cli(repo.root, 'context', '--offline');
+    expect(before.json.comic.expectation).toMatchObject({
+      route: { kind: 'setup' },
+      askSetup: true,
+    });
+    const dismissed = cli(repo.root, 'images', '--dismiss');
+    expect(dismissed.json.dismissed).toBe(true);
+    const after = cli(repo.root, 'context', '--offline');
+    expect(after.json.comic.expectation.askSetup).toBe(false);
   });
 
   test('comic always: a repo media ban does not stop the comic', () => {
@@ -550,7 +657,10 @@ describe('comic end to end', () => {
     const r = cli(repo.root, 'render');
     expect(r.code).toBe(0);
     expect(r.json.comicMode).toBe('always');
-    expect(r.json.comicStatus).toEqual({ state: 'included' });
+    expect(r.json.comicStatus).toMatchObject({
+      state: 'included',
+      overBan: expect.any(String),
+    });
     expect(r.json.comicSha).toMatch(/^[0-9a-f]{64}$/);
     expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(
       '{{tracetoon:comic-src}}',
@@ -563,8 +673,9 @@ describe('comic end to end', () => {
     expect(text).toContain('the comic is included because the comic setting is always');
     const pub = cli(repo.root, 'publish', '--push');
     expect(pub.code).toBe(0);
-    expect(pub.json.message).toContain('Comic: included.');
-    expect(pub.json.message).toContain('(now: always)');
+    expect(pub.json.message).toContain(
+      "Comic: included, although this repo's rules forbid images in PRs",
+    );
   });
 
   test('exports an Agent Trace record with line ranges', () => {

@@ -4,6 +4,8 @@
  * something changed since or the leak scan found something. The only edits
  * after rendering fill in where the comic image is hosted.
  */
+import { toolchainMismatch } from '../graph/toolchain.ts';
+import { digestCmd } from './digest.ts';
 import {
   loadReviewPlan,
   planEnforced,
@@ -37,7 +39,7 @@ import {
   loadGraph,
   loadGraphReview,
 } from '../graph/evidence.ts';
-import { applyBrief, type BriefApplied } from '../graph/briefRender.ts';
+import { applyBrief, titleFlags, type BriefApplied } from '../graph/briefRender.ts';
 import {
   existsSync,
   readdirSync,
@@ -50,8 +52,15 @@ import { pathToFileURL } from 'node:url';
 import { approvalCode, scanComment } from '@showtail/agent-traces/share/comment';
 import { transcript } from '../comic/script.ts';
 import type { ComicScript } from '../comic/types.ts';
-import { loadConfig, type ComicMode } from '../config.ts';
-import { comicDecision } from '../comic/decision.ts';
+import { comicSource, loadConfig, type ComicMode } from '../config.ts';
+import { comicDecision, type ComicDecision } from '../comic/decision.ts';
+import {
+  forgetNotices,
+  markNoticesSeen,
+  noticeKey,
+  noticeSeen,
+} from '../comic/notices.ts';
+import { nextStep, routeStatuses, type NextStep } from '../comic/routes.ts';
 import type { TraceDigest } from '../digest/build.ts';
 import { checkClaims, claimSummary, type ClaimFinding } from '../digest/claims.ts';
 import { checkChangeMap } from '../digest/changeMap.ts';
@@ -98,7 +107,13 @@ import { comicSummary } from '../comic/composition.ts';
 import { comicObservationInput } from '../contribution/comicReview.ts';
 import { readTask, saveTask, workFingerprint } from '../workflow/state.ts';
 import { fileHash, publishProblem } from '../workflow/readiness.ts';
-import { passOnSubmittedContent, receipts } from '../workflow/checks.ts';
+import {
+  currentBody,
+  rebindProblem,
+  rebindReview,
+  reviewOutOfDate,
+} from '../workflow/rebind.ts';
+import { checkReceiptGap, passOnSubmittedContent, receipts } from '../workflow/checks.ts';
 import { publicationLock, recordTiming } from '../workflow/publication.ts';
 import { readLocal, writeLocal } from '../util/localJson.ts';
 import { acknowledgeRepository } from '../workflow/hostSession.ts';
@@ -142,10 +157,31 @@ export function disclosureLine(
   return `<sub>${trailer} · description drafted from the session logs with [Tracetoon](https://github.com/Tracetoon/tracetoon)</sub>`;
 }
 
-/** Whether the PR has a comic and, if not, why. */
+/**
+ * Whether the PR has a comic and, if not, why. `missing` means one was
+ * expected, an image route could draw it, and nobody drew it or said why:
+ * publish refuses that. `none` only appears in renders from older releases.
+ */
 export interface ComicStatus {
-  state: 'included' | 'off' | 'policy' | 'skipped' | 'no-route' | 'failed' | 'none';
+  state:
+    | 'included'
+    | 'off'
+    | 'repo-off'
+    | 'policy'
+    | 'skipped'
+    | 'no-route'
+    | 'failed'
+    | 'missing'
+    | 'none';
   detail?: string;
+  /** For a skip: the user decided, the agent did, or a host that can't draw (MCP). */
+  by?: 'user' | 'agent' | 'mcp';
+  /** The repo asks for comics (`file:line`), shown when a PR has none. */
+  request?: string;
+  /** Included although the repo's rules forbid images (`always`): where the rule is. */
+  overBan?: string;
+  /** For `no-route`: which kind, so a broken route is told apart from never set up. */
+  route?: { kind: 'setup' | 'approve' | 'fix'; id?: string };
 }
 
 /**
@@ -222,13 +258,13 @@ export function digestStale(
 export { prHead };
 function loadRun(cwd: string, runId?: string): { run: Run; truth: PrTruth } {
   const truth = prTruth(cwd, { noGh: true });
-  return { run: findRun(truth.gitDir, runId), truth };
+  return { run: findRun(truth.stateDir, runId), truth };
 }
 
 /** The comic as it appears in the body: image, then a collapsed transcript. */
 function comicBlock(script: ComicScript): string {
   const alt = script.altText.replace(/[\[\]\n]/g, ' ').trim();
-  return `<p align="center"><img src="${COMIC_SRC}" alt="${alt.replace(/"/g, "'")}" width="760"></p>
+  return `<p align="center"><img src="${COMIC_SRC}" alt="${alt.replace(/"/g, "'")}"></p>
 
 <details>
 <summary>Comic transcript</summary>
@@ -257,6 +293,12 @@ export interface RenderOpts extends OutOpts {
    * slim reviewer whose corrections were applied (notes in reviewer-notes.md).
    */
   reviewed?: boolean;
+  /** Print nothing (publish's own re-render, finish's compact summary). */
+  quiet?: boolean;
+  /** Receives the brief check's text and counts (finish prints its own compact summary). */
+  report?: (r: { brief: string; open: number; uncovered: number; tags: number }) => void;
+  /** Text mode: also print the advisory detail (optional notes, evidence-graph leads). */
+  verbose?: boolean;
 }
 
 /** One line a writer can't miss, printed first: what is left to fix. */
@@ -275,6 +317,7 @@ const briefCheckSummary = (b: BriefApplied) => ({
   validationClaims: b.validationClaims,
   unbackedNames: b.unbackedNames,
   uncovered: b.uncovered,
+  openLimits: b.openLimits,
   flags: b.flags,
   /** Sentences the writer must fix before publishing (coverage gaps are counted apart). */
   open: openProblems(b),
@@ -338,6 +381,13 @@ function briefCheckLines(b: BriefApplied): string {
           '\n',
         )}${b.uncovered.length > 12 ? `\n  - …and ${b.uncovered.length - 12} more` : ''}`,
     );
+  if (b.openLimits.length)
+    out.push(
+      `Open points not in the description (optional: state one in your own words, tagged with its ref, only where the diff or logs back it; leave out any you can't):\n${b.openLimits
+        .slice(0, 9)
+        .map((u) => `  - ${u}`)
+        .join('\n')}`,
+    );
   if (b.tags) {
     const open = openProblems(b);
     out.push(
@@ -349,23 +399,53 @@ function briefCheckLines(b: BriefApplied): string {
   return out.join('\n');
 }
 
+/** The PR this run posted earlier, read back from GitHub; null when there is none or GitHub can't be reached. */
+function ownPostedPr(cwd: string, run: Run, base: string): Context['existingPr'] {
+  const posted = readLocal<{ url?: string }>(join(run.dir, 'published.json'));
+  if (!posted?.url) return null;
+  try {
+    const pr = prTruth(cwd, { base }).pr;
+    return pr && pr.url === posted.url
+      ? { number: pr.number, url: pr.url, title: pr.title, body: pr.body }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   let { run, truth } = loadRun(cwd, opts.run);
-  const digest = readJson<TraceDigest>(run, 'digest.json');
+  let digest = readJson<TraceDigest>(run, 'digest.json');
   if (!digest)
     throw new UserError('This run has no digest.json. Run `tracetoon digest` first.');
-  if (
-    readTask(run) &&
-    digest.checksSha !== (receipts(run).length ? fileHash(run, 'checks.json') : undefined)
-  )
-    throw new UserError(
-      'Validation evidence changed after the digest. Refresh digest --run before rendering and review.',
-    );
+  // New check receipts since the digest (a `tracetoon check` ran): refresh the
+  // digest in place instead of failing. Writers stopped at this error and
+  // returned an unrendered draft.
+  // Receipts count with or without task bookkeeping (as in digest), so a check
+  // run after `prepare` in a task-less run refreshes the digest too.
+  const checksStale = () =>
+    (readTask(run) || receipts(run).length > 0) &&
+    digest!.checksSha !==
+      (receipts(run).length ? fileHash(run, 'checks.json') : undefined);
+  if (checksStale()) {
+    digestCmd(cwd, { run: run.id, offline: true }, undefined, false);
+    ({ run, truth } = loadRun(cwd, run.id));
+    digest = readJson<TraceDigest>(run, 'digest.json')!;
+    if (checksStale())
+      throw new UserError(
+        'Validation evidence changed after the digest. Refresh digest --run before rendering and review.',
+      );
+  }
   const ctx = readJson<Context>(run, 'context.json');
   if (!ctx)
     throw new UserError('This run has no context.json. Run `tracetoon context` first.');
   if (ctx.base && ctx.base !== truth.base)
     truth = prTruth(cwd, { base: ctx.base, noGh: true });
+  // A PR this run posted after `context` ran isn't in context.json, so the next
+  // publish would try to create it again and stop with PR_EXISTS. Read it back,
+  // so the render updates it. Only a PR this run itself posted (its recorded URL)
+  // is taken: any other PR on the branch stays a refusal.
+  if (!ctx.existingPr) ctx.existingPr = ownPostedPr(cwd, run, ctx.base ?? truth.base);
   // One target repo for this render; publish refuses to post anywhere else.
   const target: Target | undefined =
     ctx.target ?? (ctx.repo ? { repo: ctx.repo } : undefined);
@@ -387,10 +467,18 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   const storedGraph = loadGraph(run);
   // A check that passed on the submitted content retires "no pass after the last commit".
   const freshPass = passOnSubmittedContent(run, truth.toplevel);
-  const briefCheck = applyBrief(
-    bodyMd,
-    storedGraph ? graphBriefParts(storedGraph, runLayout(run), freshPass) : undefined,
-  );
+  const parts = storedGraph
+    ? graphBriefParts(storedGraph, runLayout(run), freshPass)
+    : undefined;
+  // A fresh check that failed: a pinned toolchain other than the one here may be why.
+  if (
+    parts &&
+    (parts.sections.find((s) => s.title === 'validation')?.rows ?? []).some(
+      (r) => /^V\d/.test(String(r.check ?? '')) && r.outcome === 'failed',
+    )
+  )
+    parts.toolchain = toolchainMismatch(truth.toplevel);
+  const briefCheck = applyBrief(bodyMd, parts);
   const draft = briefCheck.text;
   // The title: a person's choice is kept. A title edited on GitHub since
   // Tracetoon posted it, or written by someone on a PR Tracetoon didn't title,
@@ -414,24 +502,32 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
       digest.pr.commits[digest.pr.commits.length - 1]?.subject ||
       digest.pr.head;
   }
+  // A title that only restates the last commit of several (brief check, advisory).
+  if (parts)
+    briefCheck.flags.push(
+      ...titleFlags(
+        title,
+        digest.pr.commits.map((c) => c.subject),
+      ),
+    );
   const titleFindings = checkTitle({ title, rules: ctx.titleRules, digest });
   writeJson(run, 'title-checks.json', titleFindings);
 
   const script = readJson<ComicScript>(run, 'comic.json');
   const comicMode = loadConfig(truth.toplevel).comic;
-  const decision = comicDecision(comicMode, ctx.aiPolicy);
+  const decision = comicDecision(comicMode, ctx.aiPolicy, comicSource(truth.toplevel));
   const mediaBanned = decision.state === 'policy';
   const comic = opts.noComic || !decision.include ? undefined : renderedComic(run);
-  const comicStatus: ComicStatus =
-    comic && script
-      ? { state: 'included' }
-      : opts.noComic
-        ? { state: 'skipped', detail: 'left out for this PR' }
-        : !decision.include
-          ? { state: decision.state ?? 'off', detail: decision.reason }
-          : (((s) => (s ? { state: s.state, detail: s.detail } : undefined))(
-              readComicStatus(run),
-            ) ?? { state: 'none', detail: 'none was drawn for this PR' });
+  const comicStatus = renderComicStatus({
+    included: !!(comic && script),
+    noComic: !!opts.noComic,
+    decision,
+    recorded: readComicStatus(run),
+    policy: ctx.aiPolicy,
+    // No CLI probe here: an approved route that turns out unable to draw
+    // fails in `comic art`, which records why.
+    route: () => nextStep(routeStatuses(truth.toplevel, false), comicMode),
+  });
   // The description comes first; the comic is the closing beat, unless the
   // writer placed it with the marker. A short disclosure goes last. Review
   // pointers use the verified target repository and submitted commit; when an
@@ -478,7 +574,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   };
   const block = managedBlock(content, meta);
   const body = mergeIntoBody(ctx.existingPr?.body, block);
-  const findings = scanComment(
+  const findings = scanPrText(
     `${title}\n${body.replace(/<!-- tracetoon:meta [\s\S]*? -->/, '')}`,
   );
   const findingAt = findings.length ? leakLocations(title, body) : [];
@@ -658,7 +754,15 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
       ? `Review plan (${planSummary(plan)}) still needs:\n${planNeeds.map((m) => `  - ${m}`).join('\n')}`
       : `Review plan (${planSummary(plan)}): met.`
     : '';
-  emit(
+  opts.report?.({
+    brief: [briefCheckHeadline(briefCheck), briefCheckLines(briefCheck)]
+      .filter(Boolean)
+      .join('\n'),
+    open: openProblems(briefCheck),
+    uncovered: briefCheck.uncovered.length,
+    tags: briefCheck.tags,
+  });
+  (opts.quiet ? () => {} : emit)(
     opts,
     {
       // First, so a writer reading only the head of the output still sees it.
@@ -708,7 +812,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
         titleNote ? `Note: ${titleNote}` : '',
         titleLine(titleFindings),
         claimLine(claims),
-        graphLine(graphLeads),
+        opts.verbose ? graphLine(graphLeads) : '',
         graphHint ? `Evidence graph: ${graphHint}` : '',
         briefCheckLines(briefCheck),
         changeMapFindings.length
@@ -718,7 +822,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
         stillFlagged.length
           ? `Note (soft): reviewer flags whose quoted text is still verbatim after the correction round. Fix each (narrow, attribute or remove it) or reject it with the diff line that supports the original; don't leave it unanswered${planRecheck(plan) === 'contested' ? ` (Review recheck: contested: recheck the rejected ones with ${tracetoonRuns(plan) ? `tracetoon review run --all --recheck --run ${run.id}` : 'the reviewer that raised them'})` : planRecheck(plan) === 'none' ? ' (Review recheck: none: no reviewer recheck needed)' : ''}:\n${stillFlagged.map((f) => `  - pass ${f.pass}${f.lens ? ` (lens ${f.lens})` : ''}, ${f.verdict} (${f.evidence}): "${f.quote}"`).join('\n')}`
           : '',
-        notes.length
+        notes.length && opts.verbose
           ? `Optional notes for the author (skippable; offer them, don't ask before drafting):\n${notes.map((n) => `  - ${n.text}`).join('\n')}`
           : '',
         policyLines(ctx.aiPolicy, mediaBanned),
@@ -727,16 +831,20 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
           : '',
         comicStatus.state === 'included'
           ? 'Comic: included.'
-          : `Comic: none — ${comicStatus.detail ?? comicStatus.state}.`,
+          : comicStatus.state === 'missing'
+            ? `Comic: missing — ${comicStatus.detail}${comicStatus.request ? ` (this repo asks for comics: ${comicStatus.request})` : ''}.`
+            : `Comic: none — ${comicStatus.detail ?? comicStatus.state}.`,
         findings.length && !approval.allowFindings
           ? 'Not ready to publish: fix what the leak scan found (above), then render again.'
-          : briefMode === 'lean'
-            ? planEnforced(plan)
-              ? `Next: tracetoon render --json --run ${run.id}, then ${tracetoonRuns(plan) ? `tracetoon review run --all --run ${run.id} (Tracetoon runs every planned pass on ${plan.reviewerModel} in parallel and writes review-findings-merged.md), apply it in ONE edit pass, render --check --json, then ${recheckStep(run.id, plan)}` : `the reviewer passes the review plan asks for, all started in one message (SKILL step 2b.5-7), then tracetoon review merge --run ${run.id}, ONE edit pass, then ${recheckStep(run.id, plan)}`}. ${planText}`
-              : `Next: tracetoon render --json --run ${run.id}, then one fresh independent reviewer writes review.json v2 (SKILL step 2b.5). Quick path only: the slim reviewer (references/quick-path.md step 7), then render --reviewed.`
-            : planNeeds.length
-              ? `Next: not ready to publish. ${planText}\n${tracetoonRuns(plan) ? `Run the missing passes with tracetoon review run --all --run ${run.id} (Tracetoon starts the reviewers; don't start a reviewer agent), then render again.` : `Import each pass with tracetoon review import --run ${run.id}, then render again.`}`
-              : `${planText ? `${planText}\n` : ''}Next: tracetoon publish --run ${run.id}`,
+          : comicStatus.state === 'missing'
+            ? `Next: not ready to publish. Draw the comic (references/full-path.md step 5), or if the user declined it or drawing keeps failing, record why: tracetoon comic skip --run ${run.id} --reason "<why>" (add --by user when the user declined it). Then render again.`
+            : briefMode === 'lean'
+              ? planEnforced(plan)
+                ? `Next: tracetoon render --json --run ${run.id}, then ${tracetoonRuns(plan) ? `tracetoon review run --all --run ${run.id} (Tracetoon runs every planned pass on ${plan.reviewerModel} in parallel and writes review-findings-merged.md), apply it in ONE edit pass, render --check --json, then ${recheckStep(run.id, plan)}` : `the reviewer passes the review plan asks for, all started in one message (SKILL step 2b.5-7), then tracetoon review merge --run ${run.id}, ONE edit pass, then ${recheckStep(run.id, plan)}`}. ${planText}`
+                : `Next: tracetoon render --json --run ${run.id}, then one fresh independent reviewer writes review.json v2 (SKILL step 2b.5). Quick path only: the slim reviewer (references/quick-path.md step 7), then render --reviewed.`
+              : planNeeds.length
+                ? `Next: not ready to publish. ${planText}\n${tracetoonRuns(plan) ? `Run the missing passes with tracetoon review run --all --run ${run.id} (Tracetoon starts the reviewers; don't start a reviewer agent), then render again.` : `Import each pass with tracetoon review import --run ${run.id}, then render again.`}`
+                : `${planText ? `${planText}\n` : ''}Next: tracetoon publish --run ${run.id}`,
       ]
         .filter(Boolean)
         .join('\n'),
@@ -992,13 +1100,47 @@ export function publishCmd(cwd: string, opts: PublishOpts): void {
 function publishImpl(cwd: string, opts: PublishOpts): void {
   const { run, truth } = loadRun(cwd, opts.run);
   const dry = !!opts.dryRun;
-  const approval = readJson<Approval>(run, 'approval.json');
+  let approval = readJson<Approval>(run, 'approval.json');
   const bodyPath = join(run.dir, 'final-body.md');
   if (!approval || !existsSync(bodyPath))
     throw codedError(
       'NOTHING_RENDERED',
       'Nothing rendered yet. Run `tracetoon render` first.',
     );
+  // Review recheck: none: bind the review to the final render here instead of
+  // refusing it as stale (src/workflow/rebind.ts says when that is safe). A dry
+  // run changes nothing, so it leaves the rebind to the real publish.
+  if (!dry && reviewOutOfDate(run)) {
+    const why = rebindProblem(run, truth.toplevel, currentBody(run), approval.sourceSha);
+    if (why) {
+      const input = readJson<{ fingerprint?: string }>(run, 'review-input.json');
+      const review = readJson<{ inputFingerprint?: string }>(run, 'review.json');
+      if (input?.fingerprint !== review?.inputFingerprint)
+        throw new UserError(
+          `The review is bound to an earlier render and publish can't rebind it itself (${why}). ${recheckStep(run.id, loadReviewPlan(run))}, then tracetoon render --run ${run.id} and publish.`,
+        );
+    } else {
+      const again = (a: Approval) =>
+        renderCmd(cwd, {
+          run: run.id,
+          quiet: true,
+          allowFindings: a.allowFindings,
+          noComic: a.comicStatus?.state === 'skipped',
+          retitle: readText(run, 'title.txt')?.trim() === a.title,
+        });
+      for (let round = 0; round < 2 && reviewOutOfDate(run); round++) {
+        const input = readJson<{ fingerprint?: string }>(run, 'review-input.json');
+        const review = readJson<{ inputFingerprint?: string }>(run, 'review.json');
+        if (input?.fingerprint !== review?.inputFingerprint)
+          rebindReview(run, truth.toplevel);
+        approval = again(approval);
+      }
+      if (!opts.json)
+        process.stdout.write(
+          'Bound the review to the final render (Review recheck: none) and rendered again.\n',
+        );
+    }
+  }
   const problem = snapshotProblem(truth.toplevel, approval.submission);
   if (problem)
     throw new UserError(
@@ -1010,6 +1152,14 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
     );
   const preparationProblem = publishProblem(truth.toplevel, run, approval);
   if (preparationProblem) throw new UserError(preparationProblem);
+  // A review imported or merged after the last render is not in the rendered
+  // result: publishing it would ship a draft its latest review never saw.
+  const review = readJson(run, 'review.json');
+  const result = readJson<{ reportSha256?: string }>(run, 'review-result.json');
+  if (review && result && result.reportSha256 !== objectHash(review))
+    throw new UserError(
+      `The review changed after the last render (a review was imported or merged since). Run tracetoon render --run ${run.id}, then publish.`,
+    );
   // A brief-path draft that was only checked still needs its slim review.
   const unreviewed = briefPathUnreviewed(run);
   if (unreviewed) {
@@ -1024,6 +1174,14 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
         ? `${planProblem}\nRun the missing passes with tracetoon review run --all --run ${run.id}, render again, then publish.`
         : `${planProblem}\nImport each missing pass with tracetoon review import --run ${run.id}, render again, then publish.`,
     );
+  // Declared repository checks need a receipt (or a recorded skip): required
+  // on the reviewed path (a review plan), a warning otherwise.
+  const checkGap = checkReceiptGap(run, truth.toplevel);
+  if (checkGap) {
+    if (planEnforced(loadReviewPlan(run)))
+      throw new UserError(`${checkGap}\nThen render again and publish.`);
+    if (!opts.json) process.stderr.write(`tracetoon: warning: ${checkGap}\n`);
+  }
   // On a brief path the brief check is the review: open items block publishing.
   const briefOpen = briefPathOpen(run);
   if (briefOpen) {
@@ -1046,6 +1204,13 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
   if (approval.findings.length && !approval.allowFindings) {
     throw new UserError(leakNotice(approval));
   }
+  // A comic was expected and a route could draw it, but nobody drew it or said why.
+  if (approval.comicStatus?.state === 'missing')
+    throw codedError(
+      'COMIC_UNEXPLAINED',
+      `This PR should have a comic${approval.comicStatus.request ? ` (this repo asks for comics: ${approval.comicStatus.request})` : ''} and none was drawn or skipped with a reason.`,
+      `Draw it (references/full-path.md step 5), or if the user declined it or drawing keeps failing: tracetoon comic skip --run ${run.id} --reason "<why>" (add --by user when the user declined it); then render again.`,
+    );
   const config = loadConfig(truth.toplevel);
 
   if (approval.comicFile && sha(readFileSync(approval.comicFile)) !== approval.comicSha)
@@ -1101,11 +1266,11 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
         mode: approval.mode,
         hosting: published.hosting,
         reused: true,
-        message: publishSummary(approval, published.url),
+        message: publishSummary(approval, published.url, noticeSeen),
         ci: 'not-waited',
         merged: false,
       },
-      () => publishSummary(approval, published.url),
+      () => publishSummary(approval, published.url, noticeSeen),
     );
     return;
   }
@@ -1363,7 +1528,8 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
           image: hosted.imageUrl ?? null,
         }
       : undefined;
-  const message = publishSummary(approval, url);
+  const message = publishSummary(approval, url, (k) => noticeSeen(k));
+  recordComicNotices(approval);
   emit(
     opts,
     {
@@ -1379,40 +1545,181 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
   );
 }
 
+/**
+ * An image GitHub hosts for the PR (`publish` attaches the comic this way, and an
+ * update keeps the earlier upload). The random UUID in its path is not a secret,
+ * but the opaque-token filter can't tell it from one. Signed links such as
+ * private-user-images URLs still go through the scan.
+ */
+const GITHUB_ATTACHMENT =
+  /https:\/\/github\.com\/user-attachments\/assets\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?![0-9a-zA-Z_-])/g;
+
+/** The leak scan of PR text, with GitHub attachment links set aside. */
+export function scanPrText(text: string): ReturnType<typeof scanComment> {
+  return scanComment(
+    text.replace(GITHUB_ATTACHMENT, 'https://github.com/user-attachments/assets/'),
+  );
+}
+
 /** Lines of the rendered PR text where the leak scan finds something. */
 function leakLocations(title: string, body: string): string[] {
   const at: string[] = [];
-  if (scanComment(title).length) at.push('title');
+  if (scanPrText(title).length) at.push('title');
   body.split(/\r?\n/).forEach((line, i) => {
-    if (!line.startsWith('<!-- tracetoon:meta') && scanComment(line).length)
+    if (!line.startsWith('<!-- tracetoon:meta') && scanPrText(line).length)
       at.push(`final-body.md:${i + 1}`);
   });
   return at;
 }
 
 /**
- * The few lines the agent relays after creating the PR: that Tracetoon made
- * it, whether it has a comic (and why not), and how to change that.
+ * The comic status render freezes into the approval. Pure, so the rules are
+ * tested directly: a comic the user's setting and the repo allow, with an image
+ * route that can draw, must be drawn or have a recorded reason (`missing`
+ * otherwise); with no route, the PR goes out without one and says so.
  */
-export function publishSummary(approval: Approval, url: string): string {
+export function renderComicStatus(input: {
+  included: boolean;
+  noComic: boolean;
+  decision: ComicDecision;
+  recorded?: {
+    state: 'no-route' | 'failed' | 'skipped';
+    detail: string;
+    by?: 'user' | 'agent' | 'mcp';
+  };
+  policy: Pick<AiPolicy, 'media' | 'mediaSource' | 'mediaRequest'>;
+  route: () => NextStep;
+}): ComicStatus {
+  const { decision, recorded, policy } = input;
+  const request =
+    policy.media === 'requested' && policy.mediaRequest
+      ? `${policy.mediaRequest.file}:${policy.mediaRequest.line}`
+      : undefined;
+  const withRequest = (s: ComicStatus): ComicStatus => (request ? { ...s, request } : s);
+  if (input.included)
+    return policy.media === 'prohibited' && policy.mediaSource
+      ? {
+          state: 'included',
+          overBan: `${policy.mediaSource.file}:${policy.mediaSource.line}`,
+        }
+      : { state: 'included' };
+  if (input.noComic)
+    return withRequest({ state: 'skipped', by: 'user', detail: 'left out for this PR' });
+  if (!decision.include)
+    return { state: decision.state ?? 'off', detail: decision.reason };
+  if (recorded)
+    return withRequest({
+      state: recorded.state,
+      detail: recorded.detail,
+      ...(recorded.by ? { by: recorded.by } : {}),
+    });
+  const route = input.route();
+  if (route.kind === 'ready')
+    return withRequest({
+      state: 'missing',
+      detail: 'a comic is expected and none was drawn or skipped with a reason',
+    });
+  return withRequest({
+    state: 'no-route',
+    detail:
+      route.kind === 'fix'
+        ? `the image route needs fixing (${route.text.replace(/\.$/, '')})`
+        : route.kind === 'approve'
+          ? `no image route approved yet (tracetoon images)`
+          : 'no image route set up (tracetoon images)',
+    route: { kind: route.kind, ...('route' in route ? { id: route.route } : {}) },
+  });
+}
+
+/**
+ * The comic lines after publishing, and the notices they use up. Quiet by
+ * design: nothing when the user turned comics off; a repo's "no" and a missing
+ * image route are said once (per repo, per machine), not on every PR. A skip
+ * the user chose is echoed each time, with the settings hint once per repo.
+ */
+export function comicNotices(
+  approval: Pick<Approval, 'comicStatus' | 'comicMode' | 'repo'>,
+  seen: (key: string) => boolean = () => false,
+): { lines: string[]; keys: string[] } {
+  const s = approval.comicStatus;
+  const repo = approval.repo ?? 'this repo';
+  const asked = s?.request ? ` (this repo asks for comics: ${s.request})` : '';
+  const once = (key: string, line: string) =>
+    seen(key) ? { lines: [], keys: [] } : { lines: [line], keys: [key] };
+  if (!s) return { lines: [], keys: [] };
+  switch (s.state) {
+    case 'included':
+      return s.overBan
+        ? seen(noticeKey.alwaysOverBan(repo, s.overBan))
+          ? { lines: ['Comic: included.'], keys: [] }
+          : {
+              lines: [
+                `Comic: included, although this repo's rules forbid images in PRs (${s.overBan}), because your comic setting is always.`,
+              ],
+              keys: [noticeKey.alwaysOverBan(repo, s.overBan)],
+            }
+        : { lines: ['Comic: included.'], keys: [] };
+    case 'off':
+      return { lines: [], keys: [] };
+    case 'repo-off':
+    case 'policy':
+      return once(
+        noticeKey.repoNo(repo, s.detail ?? s.state),
+        `No comic: ${s.detail ?? s.state}. You won't see this again for this repo.`,
+      );
+    case 'no-route':
+      return once(
+        noticeKey.route(s.route?.kind ?? 'setup', s.route?.id),
+        `Comic: none — ${s.detail}${asked}. You won't see this again unless that changes.`,
+      );
+    case 'skipped': {
+      if (s.by === 'mcp')
+        return once(noticeKey.mcp, `Comic: none — ${s.detail}${asked}.`);
+      const hint = noticeKey.skipHint(repo);
+      const whose = s.by === 'agent' ? " (the agent's call, not the user's)" : '';
+      return {
+        lines: [
+          `Comic: none — ${s.detail}${whose}${asked}.`,
+          ...(seen(hint)
+            ? []
+            : [
+                `Comics: tracetoon config set comic off|allowed|always (now: ${approval.comicMode ?? 'allowed'})`,
+              ]),
+        ],
+        keys: seen(hint) ? [] : [hint],
+      };
+    }
+    default:
+      return { lines: [`Comic: none — ${s.detail ?? s.state}${asked}.`], keys: [] };
+  }
+}
+
+/**
+ * The few lines the agent relays after creating the PR: that Tracetoon made
+ * it and, when it matters, whether it has a comic and why not.
+ */
+export function publishSummary(
+  approval: Approval,
+  url: string,
+  seen?: (key: string) => boolean,
+): string {
   const number = /\/pull\/(\d+)$/.exec(url)?.[1];
   const verb = approval.mode === 'edit' ? 'updated' : 'created';
-  const status = approval.comicStatus;
-  const comic =
-    !status || status.state === 'included'
-      ? status
-        ? 'Comic: included.'
-        : ''
-      : `Comic: none — ${status.detail ?? status.state}.`;
   const left = approval.ambiguousSessions.length;
   return [
     `Tracetoon ${verb} PR${number ? ` #${number}` : ''}: ${url}`,
-    comic,
+    ...comicNotices(approval, seen).lines,
     left
       ? `Left out: ${left} session${left === 1 ? '' : 's'} that may not belong to this PR.`
       : '',
-    `Comics: tracetoon config set comic off|allowed|always (now: ${approval.comicMode ?? 'allowed'})`,
   ]
     .filter(Boolean)
     .join('\n');
+}
+
+/** Use up the comic notices a publish just showed; a drawn comic resets route notices. */
+function recordComicNotices(approval: Approval): void {
+  const { keys } = comicNotices(approval, (k) => noticeSeen(k));
+  markNoticesSeen(keys);
+  if (approval.comicStatus?.state === 'included') forgetNotices('route:');
 }

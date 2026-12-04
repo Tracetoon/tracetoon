@@ -22,6 +22,8 @@ import { integration as goose } from './goose/index.ts';
 import { integration as qwen } from './qwen/index.ts';
 import { integration as crush } from './crush/index.ts';
 import { integration as amp } from './amp/index.ts';
+import { integration as zed } from './zed/index.ts';
+import { integration as warp } from './warp/index.ts';
 
 /** In display order. Hook targets, skill installs and doctor follow it. */
 export const INTEGRATIONS: readonly Integration[] = [
@@ -41,6 +43,8 @@ export const INTEGRATIONS: readonly Integration[] = [
   qwen,
   crush,
   amp,
+  zed,
+  warp,
   geminiCli,
 ];
 
@@ -109,6 +113,8 @@ export function skillTargets(
   for (const i of INTEGRATIONS) {
     const t = i.skill?.(home, env);
     if (!t?.present) continue;
+    // The host's Tracetoon plugin brings the skill; a second copy would shadow it.
+    if (i.plugin?.(home, env)) continue;
     const seen = out.find((o) => o.dir === t.dir);
     if (seen) seen.labels.push(i.label);
     else out.push({ labels: [i.label], dir: t.dir });

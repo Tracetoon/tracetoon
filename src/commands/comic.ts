@@ -22,6 +22,8 @@ import {
 } from '../comic/compose.ts';
 import { FORMATS, formatById } from '../comic/formats.ts';
 import { freshStyles, styleById } from '../comic/styles.ts';
+import { genreById, type Genre, type GenreOption } from '../comic/genres.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import {
   artPrompt,
   generateImages,
@@ -43,6 +45,7 @@ export {
 } from '../comic/status.ts';
 import { routeStatuses, setupAdvice, usable } from '../comic/routes.ts';
 import {
+  anchorOutsideEvidence,
   checkScript,
   errors,
   pageText,
@@ -66,6 +69,16 @@ import { loadConfig, setUserConfig } from '../config.ts';
 import { prTruth } from '../git/pr.ts';
 import { findRun, readJson, readText, writeJson, type Run } from '../run.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
+import {
+  archiveCandidate,
+  comicLoopCmd,
+  comicLoopImportCmd,
+  contractOk,
+  noteRender,
+  repairReference,
+  type ImportOpts,
+  type LoopOpts,
+} from './comicLoop.ts';
 
 const EXT_MIME: Record<string, PanelImage['mime']> = {
   png: 'image/png',
@@ -79,21 +92,26 @@ interface Loaded {
   run: Run;
   root: string;
   script: ComicScript;
+  /** Built-in genres plus the user's and the repo's genre files. */
+  genres: Genre[];
 }
 
 /** What the script check needs beyond the script: pinned style, recent styles. */
 function checkOptsFor(run: Run, root: string): CheckOpts {
   const config = loadConfig(root);
   const ctx = readJson<{
-    comic?: { recentStyles?: string[]; recentComics?: ComicSummary[] };
+    comic?: { recentStyles?: string[]; recentComics?: ComicSummary[]; genreOptions?: GenreOption[] };
   }>(run, 'context.json');
   const evidence = ['digest.json', 'changes.patch']
     .map((f) => readText(run, f))
     .filter((t): t is string => !!t);
   return {
     pinnedStyle: config.style && config.style !== 'auto' ? config.style : undefined,
+    pinnedGenre: config.genre && config.genre !== 'auto' ? config.genre : undefined,
     recentStyles: ctx?.comic?.recentStyles ?? [],
     recentComics: ctx?.comic?.recentComics ?? [],
+    genres: genreCatalog(root),
+    ...(ctx?.comic?.genreOptions ? { genreOptions: ctx.comic.genreOptions } : {}),
     ...(evidence.length ? { evidenceText: evidence.join('\n') } : {}),
   };
 }
@@ -106,9 +124,37 @@ function describe(problems: ScriptProblem[]): string {
     .join('\n');
 }
 
+/**
+ * A comic is made for the pull request being opened, from its evidence: the run
+ * needs a digest, the PR's diff and a context. Without them there is no change to
+ * draw, and `comic art` would be a general image generator.
+ */
+function requirePrEvidence(run: Run): void {
+  const missing = [
+    !readJson(run, 'digest.json') && 'digest.json',
+    !readText(run, 'changes.patch')?.trim() && "changes.patch (the PR's diff)",
+    !readJson(run, 'context.json') && 'context.json',
+  ].filter(Boolean);
+  if (missing.length)
+    throw new UserError(
+      `A comic is made for a pull request, from that PR's evidence, and this run has no ${missing.join(', ')}. Run tracetoon digest and tracetoon context on the branch you are opening a PR for, then try again.`,
+      1,
+      { code: 'NO_PR_EVIDENCE', fix: 'tracetoon digest, then tracetoon context' },
+    );
+}
+
+/** The digest and diff the comic must be about. */
+function evidenceOf(run: Run): string {
+  return ['digest.json', 'changes.patch']
+    .map((f) => readText(run, f))
+    .filter((t): t is string => !!t)
+    .join('\n');
+}
+
 function load(cwd: string, runId?: string): Loaded {
   let truth = prTruth(cwd, { noGh: true });
-  const run = findRun(truth.gitDir, runId);
+  const run = findRun(truth.stateDir, runId);
+  requirePrEvidence(run);
   const context = readJson<{
     base?: string;
     aiPolicy?: AiPolicy;
@@ -137,12 +183,46 @@ function load(cwd: string, runId?: string): Loaded {
   const problems = errors(checkScript(script, checkOptsFor(run, truth.toplevel)));
   if (problems.length)
     throw new UserError(`comic.json has problems:\n${describe(problems)}`);
-  return { run, root: truth.toplevel, script };
+  return { run, root: truth.toplevel, script, genres: genreCatalog(truth.toplevel) };
+}
+
+/**
+ * Record why this PR has no comic, when one was expected: the user declined
+ * it, or drawing kept failing. Publish shows the reason instead of refusing
+ * an unexplained missing comic. Drawing one later clears it.
+ */
+export function comicSkipCmd(
+  cwd: string,
+  opts: OutOpts & { run?: string; reason?: string; mcp?: boolean; by?: string },
+): void {
+  const reason = opts.reason?.trim();
+  if (!reason)
+    throw new UserError(
+      'Say why there is no comic, in the user\'s terms: --reason "the user declined it" --by user.',
+    );
+  if (opts.by !== undefined && opts.by !== 'user' && opts.by !== 'agent')
+    throw new UserError('--by is "user" (the user declined the comic) or "agent".', 2, {
+      code: 'USAGE',
+      fix: 'tracetoon comic skip --reason "<why>" --by user|agent',
+    });
+  const truth = prTruth(cwd, { noGh: true });
+  const run = findRun(truth.stateDir, opts.run);
+  writeComicStatus(run, {
+    state: 'skipped',
+    // Only a skip the user asked for is the user's; otherwise it was the agent's call.
+    by: opts.mcp ? 'mcp' : opts.by === 'user' ? 'user' : 'agent',
+    detail: reason,
+  });
+  emit(
+    opts,
+    { run: run.id, comic: 'skipped', reason },
+    () => `Recorded: no comic on this PR (${reason}). Render again, then publish.`,
+  );
 }
 
 export function comicCheckCmd(cwd: string, opts: OutOpts & { run?: string }): void {
   const truth = prTruth(cwd, { noGh: true });
-  const run = findRun(truth.gitDir, opts.run);
+  const run = findRun(truth.stateDir, opts.run);
   const script = readJson<unknown>(run, 'comic.json');
   if (script === undefined)
     throw new UserError(
@@ -180,6 +260,8 @@ export interface ArtOpts extends OutOpts {
   force?: boolean;
   /** `model`: the image model letters the page (default); `overlay`: Tracetoon draws bubbles. */
   lettering?: 'model' | 'overlay';
+  /** Edit the current page with this one instruction instead of drawing from scratch. */
+  repair?: string;
 }
 
 /** Exit code when no approved image route can draw the comic. */
@@ -244,7 +326,16 @@ function noArtist(root: string, run: Run): UserError {
 }
 
 export async function comicArtCmd(cwd: string, opts: ArtOpts): Promise<void> {
-  const { run, root, script } = load(cwd, opts.run);
+  const loaded = load(cwd, opts.run);
+  const { run, root, genres } = loaded;
+  let { script } = loaded;
+  const outside = anchorOutsideEvidence(script, evidenceOf(run));
+  if (outside)
+    throw new UserError(
+      `None of the comic's anchor terms (${outside.map((t) => `"${t}"`).join(', ')}) appear in this PR's digest or diff, so this comic isn't about this change. Use the names the change actually uses in the script's anchor, then run comic art again.`,
+      1,
+      { code: 'COMIC_NOT_ABOUT_THIS_PR', fix: 'edit comic.json anchor.terms, then tracetoon comic art' },
+    );
   let config = loadConfig(root);
   const provider = chooseProvider(opts.provider, config.imageConsent);
   if (provider) {
@@ -297,16 +388,30 @@ export async function comicArtCmd(cwd: string, opts: ArtOpts): Promise<void> {
     writeJson(run, 'art/manifest.json', { ...manifest, fingerprint });
   }
   const results: { panel: number; file: string; source: string }[] = [];
+  const repairRef = opts.repair ? repairReference(run) : undefined;
+  if (opts.repair && (lettering !== 'model' || !provider || !repairRef))
+    throw new UserError(
+      'A repair edits an archived whole page with the approved image route: render the comic first, and use model lettering.',
+    );
 
   // A page drawn whole, lettering included: by an image model, or already saved
   // by the host agent's own image tool. Overlay lettering uses panels instead.
   if (lettering === 'model') {
     const have = existingPage(run);
-    if (have && !opts.force) {
+    if (have && !opts.force && !opts.repair) {
       results.push({ panel: 0, file: have.path, source: 'existing' });
     } else if (provider) {
       try {
-        results.push(await makePage(run, script, provider));
+        noteRender(run);
+        results.push(
+          await makePage(
+            run,
+            script,
+            genres,
+            provider,
+            repairRef && { data: repairRef.data, instruction: opts.repair! },
+          ),
+        );
         clearPanels(run);
       } catch (e) {
         writeComicStatus(run, { state: 'failed', detail: (e as Error).message });
@@ -334,7 +439,8 @@ export async function comicArtCmd(cwd: string, opts: ArtOpts): Promise<void> {
   if (todo.length) {
     if (!provider) throw noArtist(root, run);
     try {
-      await makePanels(run, script, provider, todo, results);
+      noteRender(run);
+      await makePanels(run, script, genres, provider, todo, results);
     } catch (e) {
       // Panels already drawn are kept; a retry draws only the missing ones.
       const missing = todo.filter((t) => !results.some((r) => r.panel === t.i + 1));
@@ -400,12 +506,24 @@ const extOf = (data: Uint8Array) =>
 async function makePage(
   run: Run,
   script: ComicScript,
+  genres: Genre[],
   id: ProviderId,
+  repair?: { data: Uint8Array; instruction: string },
 ): Promise<{ panel: number; file: string; source: string }> {
   const aspect = pageAspect(script);
-  const [img] = await generateImages(id, [
-    { prompt: pagePrompt(script), refs: [], aspect },
-  ]);
+  const prompt = repair
+    ? `${pagePrompt(script, genres)}\n\nRevise the attached comic page rather than drawing a new one. Change only this: ${repair.instruction}. Keep every character, panel, layout, color and word that this change does not mention exactly as it is.`
+    : pagePrompt(script, genres);
+  const refs: Reference[] = repair
+    ? [
+        {
+          mime: imageMime(repair.data),
+          data: repair.data,
+          label: 'the current comic page to revise',
+        },
+      ]
+    : [];
+  const [img] = await generateImages(id, [{ prompt, refs, aspect }]);
   clearPage(run);
   const file = join(run.dir, 'art', `page.${extOf(img!)}`);
   writeFileSync(file, img!);
@@ -415,6 +533,7 @@ async function makePage(
 async function makePanels(
   run: Run,
   script: ComicScript,
+  genres: Genre[],
   id: ProviderId,
   todo: { panel: ComicScript['panels'][number]; i: number }[],
   results: { panel: number; file: string; source: string }[],
@@ -429,7 +548,7 @@ async function makePanels(
     const images = await generateImages(
       id,
       todo.map((t) => ({
-        prompt: artPrompt(t.panel, t.i, script),
+        prompt: artPrompt(t.panel, t.i, script, genres),
         refs: [],
         aspect: frameAspect(script, t.i),
       })),
@@ -442,7 +561,7 @@ async function makePanels(
   for (const t of todo) {
     const [img] = await generateImages(id, [
       {
-        prompt: artPrompt(t.panel, t.i, script),
+        prompt: artPrompt(t.panel, t.i, script, genres),
         refs: anchor ? [anchor] : [],
         aspect: frameAspect(script, t.i),
       },
@@ -461,20 +580,20 @@ export function comicPromptsCmd(
   cwd: string,
   opts: OutOpts & { run?: string; lettering?: 'model' | 'overlay' },
 ): void {
-  const { run, script } = load(cwd, opts.run);
+  const { run, script, genres } = load(cwd, opts.run);
   const prompts =
     (opts.lettering ?? 'model') === 'model'
       ? [
           {
             panel: 0,
             saveTo: join(run.dir, 'art', 'page.png'),
-            prompt: pagePrompt(script),
+            prompt: pagePrompt(script, genres),
           },
         ]
       : script.panels.map((p, i) => ({
           panel: i + 1,
           saveTo: join(run.dir, 'art', `panel-${i + 1}.png`),
-          prompt: artPrompt(p, i, script),
+          prompt: artPrompt(p, i, script, genres),
         }));
   // Keep the old cache untrusted until every requested image has actually
   // changed. Merely printing new prompts must not bless an earlier drawing.
@@ -563,9 +682,13 @@ export async function comicRenderCmd(
   if (manifest?.fingerprint && manifest.fingerprint !== fingerprint)
     // Art drawn by an earlier build: adopt it under today's fingerprint.
     writeJson(run, 'art/manifest.json', { ...manifest, fingerprint });
+  // The "made with Tracetoon" footer: on unless the user or repo turned it off.
+  const credit = loadConfig(root).comicCredit !== false;
   let svg: string;
   if (page) {
-    svg = pageWithFooter({ mime: page.mime, data: readFileSync(page.path) });
+    svg = pageWithFooter({ mime: page.mime, data: readFileSync(page.path) }, undefined, {
+      credit,
+    });
   } else {
     const found = script.panels.map((_, i) => existingPanel(run, i));
     const missing = found.flatMap((f, i) => (f ? [] : [i + 1]));
@@ -583,7 +706,7 @@ export async function comicRenderCmd(
       data: readFileSync(f!.path),
     }));
     const layout = readJson<Layout>(run, 'layout.json');
-    svg = composePage(script, images, layout);
+    svg = composePage(script, images, layout, { credit });
   }
   mkdirSync(join(run.dir, 'out'), { recursive: true });
   const svgPath = join(run.dir, 'out', 'comic.svg');
@@ -600,6 +723,9 @@ export async function comicRenderCmd(
     warning = `Could not make a PNG (${(e as Error).message}); the SVG will be used.`;
   }
   writeJson(run, 'out/manifest.json', { fingerprint, lettering });
+  const candidate = pngPath
+    ? archiveCandidate(run, script, contractOk(script))
+    : undefined;
   // The image model lettered the page: the agent checks every word against this list.
   const proofread = page ? pageText(script) : undefined;
   emit(
@@ -610,6 +736,8 @@ export async function comicRenderCmd(
       mode: page ? 'page' : 'panels',
       proofread,
       warning,
+      candidate: candidate ?? null,
+      next: candidate ? `tracetoon comic loop --run ${run.id}` : null,
     },
     () =>
       [
@@ -618,6 +746,9 @@ export async function comicRenderCmd(
           ? `Proofread: look at the image and check each of these is lettered exactly (if not, run \`tracetoon comic art --force\`; after two tries, \`--lettering overlay\`):\n${proofread.map((t) => `  - ${t}`).join('\n')}`
           : '',
         warning,
+        candidate
+          ? `Archived as ${candidate}. Next: tracetoon comic loop --run ${run.id} (fresh AI readers judge the image; the loop keeps the better version).`
+          : '',
       ]
         .filter(Boolean)
         .join('\n'),
@@ -636,7 +767,7 @@ export interface RerollOpts extends OutOpts {
  * given, in any words), then redraw with the approved provider.
  */
 export async function comicRerollCmd(cwd: string, opts: RerollOpts): Promise<void> {
-  const { run, root, script } = load(cwd, opts.run);
+  const { run, root, script, genres } = load(cwd, opts.run);
   const check = checkOptsFor(run, root);
   if (check.pinnedStyle && opts.style && opts.style !== check.pinnedStyle)
     throw new UserError(
@@ -648,9 +779,13 @@ export async function comicRerollCmd(cwd: string, opts: RerollOpts): Promise<voi
       throw new UserError(
         `This repo pins the style "${check.pinnedStyle}"; there is nothing to reroll to.`,
       );
-    // Some randomness among the freshest few, so rerolls don't always land on the same one.
-    const pool = freshStyles(check.recentStyles, script.style).slice(0, 4);
-    style = pool[Math.floor(Math.random() * pool.length)]!.id;
+    // Any other comic preset, preferring ones that suit the genre; reusing a
+    // recent style is fine.
+    const pool = freshStyles([], script.style);
+    const suited = genreById(script.genre, genres)?.styles ?? [];
+    const fits = pool.filter((s) => suited.includes(s.id));
+    const from = fits.length ? fits : pool;
+    style = from[Math.floor(Math.random() * from.length)]!.id;
   }
   const next: ComicScript = { ...script, style };
   if (style !== script.style) {
@@ -679,6 +814,9 @@ export async function comicRerollCmd(cwd: string, opts: RerollOpts): Promise<voi
         );
       const family = {
         strip: 'sequence',
+        'tiered-strip': 'tiered',
+        'manga-page': 'asymmetric',
+        webtoon: 'vertical',
         '4koma': 'vertical',
         'before-after': 'comparison',
         splash: script.panels.length === 1 ? 'single' : 'hero-inset',
@@ -751,4 +889,14 @@ export function renderedComic(
     if (existsSync(p)) return { path: p, mime, data: readFileSync(p) };
   }
   return undefined;
+}
+
+export async function comicLoopRunCmd(cwd: string, opts: LoopOpts): Promise<void> {
+  const { run } = load(cwd, opts.run);
+  await comicLoopCmd(run, opts);
+}
+
+export function comicLoopImportRunCmd(cwd: string, opts: ImportOpts): void {
+  const { run } = load(cwd, opts.run);
+  comicLoopImportCmd(run, opts);
 }

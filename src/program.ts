@@ -3,7 +3,7 @@
  * `tracetoon commands` describes it, and scripts/agent-surfaces.ts documents it.
  */
 import { homedir } from 'node:os';
-import { Command, type Option } from 'commander';
+import { Command, InvalidArgumentError, type Option } from 'commander';
 import {
   loadConfig,
   setUserConfig,
@@ -18,6 +18,10 @@ import {
 import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
+import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
+import { comicGagsCmd } from './commands/comicGags.ts';
+import { comicPacketCmd } from './commands/comicPacket.ts';
+import { comicRunCmd } from './commands/comicRun.ts';
 import {
   contextCmd,
   digestCmd,
@@ -31,12 +35,16 @@ import { emit, UserError } from './commands/output.ts';
 import { publishCmd, renderCmd } from './commands/publish.ts';
 import { reviewImportCmd, reviewMergeCmd, reviewPacketCmd } from './commands/review.ts';
 import { reviewRunCmd } from './commands/reviewRun.ts';
+import { finishCmd } from './commands/finish.ts';
 import {
   comicArtCmd,
   comicRerollCmd,
   comicCheckCmd,
+  comicSkipCmd,
   comicPromptsCmd,
   comicRenderCmd,
+  comicLoopRunCmd,
+  comicLoopImportRunCmd,
 } from './commands/comic.ts';
 import { exportCmd } from './commands/export.ts';
 import {
@@ -50,6 +58,7 @@ import { HOOK_IDS, INTEGRATIONS, skillTargets } from './integrations/registry.ts
 import { TOOL_VERSION, BUILD_INFO } from './version.ts';
 import { taskCmd, checkCmd } from './commands/workflow.ts';
 import { runLifecycle, type LifecycleEvent } from './hook/lifecycle.ts';
+import { runPluginHook } from './hook/pluginHook.ts';
 import { assertRunOwner, findRun } from './run.ts';
 import { repository } from './workflow/state.ts';
 import { recordTiming } from './workflow/publication.ts';
@@ -105,7 +114,7 @@ export function buildProgram(cwd: string = process.cwd()): {
       ['render', 'publish', 'art', 'reroll', 'prompts'].includes(action.name())
     ) {
       const repo = repository(cwd);
-      assertRunOwner(findRun(repo.gitDir, action.opts().run), repo.root, repo.branch);
+      assertRunOwner(findRun(repo.stateDir, action.opts().run), repo.root, repo.branch);
     }
     state.timedAction = {
       name: action.name(),
@@ -139,6 +148,7 @@ export function buildProgram(cwd: string = process.cwd()): {
         id: i.id,
         label: i.label,
         status: i.status,
+        supportTier: i.supportTier,
         variants: i.variants ?? null,
         logs: i.traces.map((t) => t.id),
         hook: !!i.hook,
@@ -150,7 +160,7 @@ export function buildProgram(cwd: string = process.cwd()): {
         rows
           .map(
             (r) =>
-              `${r.label.padEnd(14)} ${r.status.padEnd(10)} logs: ${r.logs.join(', ') || 'none'}; hook: ${r.hook ? 'yes' : r.hookVia ? `via ${r.hookVia}` : 'no'}${r.skill ? `; skill: ${r.skill.dir}${r.skill.present ? '' : ' (agent not found)'}` : ''}${r.limits.map((l) => `\n${' '.repeat(26)}note: ${l}`).join('')}`,
+              `${r.label.padEnd(14)} ${r.supportTier.padEnd(12)} ${r.status.padEnd(10)} logs: ${r.logs.join(', ') || 'none'}; hook: ${r.hook ? 'yes' : r.hookVia ? `via ${r.hookVia}` : 'no'}${r.skill ? `; skill: ${r.skill.dir}${r.skill.present ? '' : ' (agent not found)'}` : ''}${r.limits.map((l) => `\n${' '.repeat(39)}note: ${l}`).join('')}`,
           )
           .join('\n'),
       );
@@ -179,6 +189,14 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option('--skip <reason>', 'explicit CI-only or unavailable check')
     .option('--force', 'rerun even if unchanged')
     .option(
+      '--timeout <minutes>',
+      'stop the check after this long (default 15); a timeout is reported as incomplete, never as failed',
+    )
+    .option(
+      '--progress',
+      'echo the first output lines on stderr while it runs (default: quiet until the one-line summary, unless stderr is a terminal; live output is in check-logs/running.log)',
+    )
+    .option(
       '--input <path>',
       'also fingerprint an ignored generated artifact (repeatable)',
       (value: string, previous: string[]) => [...previous, value],
@@ -201,6 +219,10 @@ export function buildProgram(cwd: string = process.cwd()): {
     )
     .option('--consent', 'with --test: the user agreed to this route')
     .option('--brief', 'one line, for the installers')
+    .option(
+      '--dismiss',
+      "don't ask about image setup again on this machine (asked again only if a working route breaks)",
+    )
     .action((o) => imagesCmd({ ...g(), ...o }));
 
   program
@@ -227,6 +249,7 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--strict',
       'exit 6 if a required check fails; with --probe: exit 5 if unknown record types are found',
     )
+    .option('--verbose', 'the full report (agents, installs, hooks, image routes)')
     .action((o) => doctor(cwd, { ...g(), ...o }));
 
   program
@@ -319,6 +342,14 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--review-recheck <mode>',
       'review plan (SKILL "Review recheck:"): once (each reviewer confirms the correction round), contested (only reviewers whose findings were rejected) or none; publish never requires a recheck',
     )
+    .option(
+      '--drafter-effort <level>',
+      'delegated drafting (SKILL "Drafter effort:"): the drafter agent\'s effort (low, medium, high, xhigh, max) or default',
+    )
+    .option(
+      '--drafter-model <name>',
+      'delegated drafting (SKILL "Drafter model:"): a fresh drafter agent on this model drafts from drafter-packet.md while this agent only coordinates; standard = Claude Code sonnet, Codex gpt-6.1-terra; inherit = the session\'s model; main (default) = draft yourself',
+    )
     .action((o) => {
       prepareCmd(cwd, { ...g(), ...o });
     });
@@ -376,10 +407,23 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--reviewed',
       'reviewed brief path: drafted inline from the evidence brief, then checked by one slim reviewer (reviewer-notes.md)',
     )
+    .option(
+      '--verbose',
+      'text mode: also print optional author notes and evidence-graph leads',
+    )
     .action((o) => {
       o.noComic = o.comic === false;
       renderCmd(cwd, { ...g(), ...o });
     });
+
+  program
+    .command('finish')
+    .description(
+      'after drafting: render (with the brief check), write the review packets or bind the review to the final render, and print the one next step',
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option('--verbose', "also print render's full report")
+    .action((o) => finishCmd(cwd, { ...g(), ...o }));
 
   program
     .command('review-packet')
@@ -399,7 +443,7 @@ export function buildProgram(cwd: string = process.cwd()): {
   review
     .command('run')
     .description(
-      "run the lean reviewer as a codex exec session pinned to the review plan's reviewer model, verify the model from its rollout, and import its findings",
+      "run the lean reviewers on the host's own agent (a toolless claude -p on Claude Code, codex exec on Codex; the review packet is their only input), pinned to the review plan's reviewer model, verify the model each ran on, and import its findings",
     )
     .option('--run <id>', 'run id (default: latest)')
     .option(
@@ -468,6 +512,7 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--rebind',
       'rebuild review.json for the current render from the passes already imported (claims whose quote is gone count as fixed)',
     )
+    .option('--verbose', 'list every warning, not only those that need an action')
     .action((o) => reviewImportCmd(cwd, { ...g(), ...o }));
 
   program
@@ -492,7 +537,68 @@ export function buildProgram(cwd: string = process.cwd()): {
     )
     .action((o) => publishCmd(cwd, { ...g(), ...o, noReview: o.review === false }));
 
+  const genre = program
+    .command('genre')
+    .description('comic genres: the built-in ones plus your own genre files and packages');
+  genre
+    .command('list')
+    .description(
+      'list the genres a comic can use here (built-in, user and repo genres) and any genre file or package that was skipped',
+    )
+    .action(() => genreListCmd(cwd, g()));
+  genre
+    .command('check <path>')
+    .description('check a genre file or package folder before adding it (exit 1 when it has errors)')
+    .action((file: string) => genreCheckCmd(cwd, file, g()));
+
   const comic = program.command('comic').description("make this PR's comic");
+  comic
+    .command('skip')
+    .description(
+      'record why this PR has no comic when one was expected (the user declined, or drawing kept failing)',
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option('--reason <text>', "why, in the user's terms (shown after publishing)")
+    .option('--mcp', 'recorded by the MCP server, which cannot draw')
+    .option(
+      '--by <who>',
+      'user (the user declined the comic) or agent (default: the agent decided)',
+    )
+    .action((o) => comicSkipCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('packet')
+    .description(
+      "write the comic author's packet (brief, description, genres) and say how to hand it to one fresh subagent with the draw-cartoon skill",
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option('--genre <id>', 'offer only this genre (an id or a short phrase)')
+    .action((o) => comicPacketCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('gags')
+    .description(
+      "a brainstorming genre's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag",
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option('--check', 'only check comic-gags.json')
+    .option('--file <path>', 'with --check: a gags file outside any run')
+    .option('--context <path>', "with --file: the packet's context.json")
+    .option('--evidence <paths...>', "with --file: the PR's description, brief or diff, to check the anchor's words")
+    .action((o) => comicGagsCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('run')
+    .description(
+      'the whole comic in one blocking command: a fresh comic author (claude -p under Claude Code, codex exec elsewhere), art, render and the full quality loop with fresh judges Tracetoon starts and verifies; or comic skip with why (prints a COMIC SETUP line when the image route needs the user)',
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option(
+      '--model <name>',
+      "the author's and judges' model (default: the host's default model, as the subagent flow's 'same model class')",
+    )
+    .option(
+      '--creative',
+      'experimental: the loop may also rewrite a flat joke or weak script',
+    )
+    .action(async (o) => comicRunCmd(cwd, { ...g(), ...o }));
   comic
     .command('check')
     .description('check comic.json before any art is made')
@@ -520,11 +626,15 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--lettering <how>',
       'model (the image model letters the page) or overlay (Tracetoon draws bubbles)',
     )
+    .option(
+      '--repair <instruction>',
+      'edit the current page with this one change instead of redrawing it (from comic loop)',
+    )
     .action((o) => comicArtCmd(cwd, { ...g(), ...o }));
   comic
     .command('reroll')
     .description(
-      'redraw the page in a different style (or the one given), keeping the story',
+      'redraw the page in a different style (or the one given), keeping the story and genre; fresh styles prefer ones that suit the genre',
     )
     .option('--run <id>', 'run id (default: latest)')
     .option(
@@ -542,6 +652,34 @@ export function buildProgram(cwd: string = process.cwd()): {
     .description('lay out panels and speech bubbles into out/comic.png')
     .option('--run <id>', 'run id (default: latest)')
     .action((o) => comicRenderCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('loop')
+    .description(
+      'judge the rendered comic with fresh AI readers and say what to do next: judge, repair one thing, or stop (keeps the better version)',
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option(
+      '--creative',
+      'experimental: also rewrite a flat joke or weak script automatically (off by default)',
+    )
+    .option(
+      '--drafts <n>',
+      'independent drafts by fresh authors to compare before repairs (default 2; 1 turns it off)',
+      (v: string) => {
+        const n = Number(v);
+        if (!Number.isInteger(n) || n < 1 || n > 3) throw new InvalidArgumentError('--drafts must be 1, 2 or 3');
+        return n;
+      },
+    )
+    .action((o) => comicLoopRunCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('loop-import')
+    .description("record a judge subagent's answer for a comic loop task")
+    .option('--run <id>', 'run id (default: latest)')
+    .requiredOption('--task <id>', 'the task comic loop printed, e.g. observe:c1')
+    .option('--file <path>', "the answer file (default: the task's result.json)")
+    .option('--agent-id <id>', "the judge subagent's real id")
+    .action((o) => comicLoopImportRunCmd(cwd, { ...g(), ...o }));
 
   program
     .command('export')
@@ -585,6 +723,21 @@ export function buildProgram(cwd: string = process.cwd()): {
       await runLifecycle(o.agent, o.event as LifecycleEvent);
     });
   hook
+    .command('plugin')
+    .description(
+      'called by Tracetoon host plugins: the PR check and session observation in one process',
+    )
+    .requiredOption('--agent <agent>', HOOK_IDS.join(', '))
+    .requiredOption('--event <event>', 'SessionStart, PreToolUse or PostToolUse')
+    .action(async (o) => {
+      if (
+        !HOOK_IDS.includes(o.agent) ||
+        !['SessionStart', 'PreToolUse', 'PostToolUse'].includes(o.event)
+      )
+        throw new UserError('Unknown host plugin event.');
+      await runPluginHook(o.agent, o.event as LifecycleEvent);
+    });
+  hook
     .command('pre-pr')
     .description(
       'called by agents before shell commands; routes PR creation through Tracetoon',
@@ -622,6 +775,8 @@ export function buildProgram(cwd: string = process.cwd()): {
       !(UPDATE_CHANNELS as readonly string[]).includes(value)
     )
       throw new UserError(`updateChannel is ${UPDATE_CHANNELS.join(' or ')}.`);
+    if (key === 'comicCredit' && !['true', 'false'].includes(value))
+      throw new UserError('comicCredit is true or false.');
     const c = setUserConfig(
       key as keyof Config,
       key === 'comic'
@@ -643,6 +798,10 @@ export function buildProgram(cwd: string = process.cwd()): {
       [] as string[],
     )
     .option('--no-hook', 'leave the PR hook alone')
+    .option(
+      '--fix-sh',
+      "Windows: add Git for Windows' usr\\bin (or Tracetoon's sh shim) to the user PATH so Goose can run hooks",
+    )
     .action((o) => setupCmd({ ...g(), ...o, noHook: o.hook === false }));
 
   program
@@ -688,7 +847,10 @@ export const EFFECTS: Record<string, { effects: string[]; when?: string }> = {
   },
   'comic art': { effects: ['sends-data', 'may-cost'] },
   images: { effects: ['sends-data', 'may-cost'], when: 'with --approve or --test' },
-  'review run': { effects: ['sends-data', 'may-cost'] },
+  'review run': {
+    effects: ['may-cost'],
+    when: "starts reviewers on the host's own agent (claude -p on Claude Code, codex exec on Codex); the review packet is the only input",
+  },
   update: { effects: ['installs'] },
   setup: { effects: ['installs'] },
   'hook install': { effects: ['installs'] },

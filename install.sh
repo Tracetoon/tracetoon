@@ -4,7 +4,7 @@
 #   curl -fsSL https://raw.githubusercontent.com/Tracetoon/tracetoon/main/install.sh | sh
 #
 # Installs the Tracetoon skill for every agent found on this machine (Claude Code,
-# Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo, Kiro, Cline, Junie, Devin, Goose, Qwen Code, Crush, Amp), caches the matching prebuilt binary so nothing
+# Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo, Kiro, Cline, Junie, Devin, Goose, Qwen Code, Crush, Amp, Zed, Warp), caches the matching prebuilt binary so nothing
 # else (Bun, Node) is needed, and adds a small hook to each agent that routes
 # `gh pr create` through Tracetoon. Re-run to update.
 #
@@ -15,6 +15,8 @@
 set -eu
 
 REPO="Tracetoon/tracetoon"
+# Instruction-only skills installed beside the main one (src/skills.ts SIBLING_SKILLS).
+SIBLINGS="tracetoon-draw-cartoon"
 say() { printf '%s\n' "$*"; }
 die() { printf 'tracetoon install: %s\n' "$*" >&2; exit 1; }
 
@@ -85,6 +87,12 @@ targets() {
   if command -v amp >/dev/null 2>&1 || [ -d "${XDG_CONFIG_HOME:-$HOME/.config}/amp" ]; then
     printf 'Amp|%s\n' "$HOME/.agents/skills/tracetoon"
   fi
+  if command -v zed >/dev/null 2>&1 || [ -d "${XDG_DATA_HOME:-$HOME/.local/share}/zed" ] || [ -d "$HOME/Library/Application Support/Zed" ]; then
+    printf 'Zed|%s\n' "$HOME/.agents/skills/tracetoon"
+  fi
+  if command -v warp >/dev/null 2>&1 || [ -d "${XDG_STATE_HOME:-$HOME/.local/state}/warp-terminal" ] || [ -d "$HOME/Library/Group Containers/2BBY89MBSN.dev.warp" ]; then
+    printf 'Warp|%s\n' "$HOME/.agents/skills/tracetoon"
+  fi
   if command -v crush >/dev/null 2>&1 || [ -d "${XDG_CONFIG_HOME:-$HOME/.config}/crush" ]; then
     printf 'Crush|%s\n' "$HOME/.agents/skills/tracetoon"
   fi
@@ -143,6 +151,7 @@ if [ "${TRACETOON_UNINSTALL:-}" = 1 ]; then
   if [ -x "$stable" ]; then "$stable" hook uninstall || true; fi
   { binary_targets "$stable" || true; targets; } | awk -F'|' '!seen[$2]++' | while IFS='|' read -r name dir; do
     if [ -d "$dir" ]; then rm -rf "$dir" && say "removed from $name ($dir)"; fi
+    for s in $SIBLINGS; do rm -rf "$(dirname "$dir")/$s"; done
   done
   rm -rf "$home_root" "$cache_root"
   # The terminal command, only if it's our link.
@@ -153,14 +162,17 @@ if [ "${TRACETOON_UNINSTALL:-}" = 1 ]; then
   exit 0
 fi
 
-[ -n "$(targets)" ] || die "no supported agent found (Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo, Kiro, Cline, Junie, Devin, Goose, Qwen Code, Crush, Amp)"
+[ -n "$(targets)" ] || die "no supported agent found (Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo, Kiro, Cline, Junie, Devin, Goose, Qwen Code, Crush, Amp, Zed, Warp)"
 
 tag="${TRACETOON_VERSION:-}"
 tmp=$(mktemp -d)
 cleanup() {
   # After a failure, leave no half-installed copies beside the real ones.
   if [ -f "$tmp/targets" ]; then
-    while IFS='|' read -r _ d; do rm -rf "$d.new-$$"; done < "$tmp/targets"
+    while IFS='|' read -r _ d; do
+      rm -rf "$d.new-$$"
+      for s in $SIBLINGS; do rm -rf "$(dirname "$d")/$s.new-$$"; done
+    done < "$tmp/targets"
   fi
   rm -f "$stable.new"
   rm -rf "$home_root/assets.new-$$"
@@ -203,6 +215,12 @@ while IFS='|' read -r name dir; do
   [ ! -e "$stage" ] || die "staging directory already exists: $stage"
   mkdir -p "$(dirname "$dir")"
   cp -R "$tmp/skill/tracetoon" "$stage"
+  # Instruction-only skills the archive carries go beside it (older archives have none).
+  for s in $SIBLINGS; do
+    [ -f "$tmp/skill/$s/SKILL.md" ] || continue
+    rm -rf "$(dirname "$dir")/$s.new-$$"
+    cp -R "$tmp/skill/$s" "$(dirname "$dir")/$s.new-$$"
+  done
 done < "$tmp/targets"
 
 mkdir -p "$(dirname "$stable")"
@@ -236,6 +254,17 @@ while IFS='|' read -r name dir; do
     die "could not activate $dir; previous skill restored"
   fi
   rm -rf "$backup"
+  for s in $SIBLINGS; do
+    sdir="$(dirname "$dir")/$s"
+    [ -e "$sdir.new-$$" ] || continue
+    rm -rf "$sdir.old-$$"
+    [ ! -e "$sdir" ] || mv "$sdir" "$sdir.old-$$"
+    if ! mv "$sdir.new-$$" "$sdir"; then
+      [ ! -e "$sdir.old-$$" ] || mv "$sdir.old-$$" "$sdir"
+      die "could not activate $sdir; previous skill restored"
+    fi
+    rm -rf "$sdir.old-$$"
+  done
   say "  $name: $dir"
 done < "$tmp/targets"
 

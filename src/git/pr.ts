@@ -13,6 +13,7 @@ import {
   type Target,
 } from '../github/target.ts';
 import { privateRepoPath, readSubmittedFile, repoPath } from '../util/repoFiles.ts';
+import { stateDir } from '../util/stateDir.ts';
 
 export interface Commit {
   sha: string;
@@ -48,6 +49,8 @@ export interface PrTruth {
   headSha?: string;
   toplevel: string;
   gitDir: string;
+  /** Where runs and caches live (see `stateDir` in run.ts). */
+  stateDir: string;
   /** The checkout plus every worktree of the same repo. */
   roots: string[];
   head: string;
@@ -90,19 +93,21 @@ export function worktreeRoots(cwd: string): string[] {
  * failing exit, exactly like `rev-parse --abbrev-ref HEAD` alone; `ok` keeps
  * that distinction for callers that require a commit.
  */
+export const GIT_IDENTITY_ARGS = [
+  'rev-parse',
+  '--show-toplevel',
+  '--absolute-git-dir',
+  'HEAD',
+  '--abbrev-ref',
+  'HEAD',
+];
+
 export function gitIdentity(
   cwd: string,
 ):
   | { toplevel: string; gitDir: string; branch: string; headSha?: string; ok: boolean }
   | undefined {
-  const r = git(cwd, [
-    'rev-parse',
-    '--show-toplevel',
-    '--absolute-git-dir',
-    'HEAD',
-    '--abbrev-ref',
-    'HEAD',
-  ]);
+  const r = git(cwd, GIT_IDENTITY_ARGS);
   const [toplevel, gitDir, headSha, branch] = r.stdout
     .split(/\r?\n/)
     .map((l) => l.trim());
@@ -418,6 +423,7 @@ export function prTruth(cwd: string, opts: TruthOptions = {}): PrTruth {
   return {
     toplevel,
     gitDir,
+    stateDir: stateDir(toplevel, gitDir),
     roots,
     head,
     headSha: headRef,

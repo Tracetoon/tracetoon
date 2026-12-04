@@ -43,7 +43,8 @@ export const integration: Integration = {
   id: 'junie',
   label: 'Junie',
   status: 'supported',
-  variants: 'JetBrains CLI',
+  supportTier: 'community',
+  variants: 'CLI and JetBrains IDE plugin',
   traces: [junieAdapter],
   hook: {
     file: (h, env) => join(home(h, env), 'config.json'),

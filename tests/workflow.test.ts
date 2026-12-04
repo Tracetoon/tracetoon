@@ -118,7 +118,7 @@ describe('finished task completion contract', () => {
       expect(lifecycle(agent, 'Stop', p, env())).toBeUndefined();
       expect(lifecycle(agent, 'Stop', p, env())).toBeUndefined();
       expect(
-        tasks(repository(repo.root).gitDir).map((t) => [t.run.id, t.task.state]),
+        tasks(repository(repo.root).stateDir).map((t) => [t.run.id, t.task.state]),
       ).toEqual([[run.id, 'published']]);
       expect(git(repo.root, ['status', '--porcelain']).stdout).toBe('');
     });
@@ -146,7 +146,7 @@ describe('finished task completion contract', () => {
             lifecycle(agent, event, { ...p, tool_input: { command } }, env()),
           ).toBeUndefined();
       }
-      expect(tasks(repository(repo.root).gitDir)).toHaveLength(0);
+      expect(tasks(repository(repo.root).stateDir)).toHaveLength(0);
       expect(
         readLocal<any>(
           join(
@@ -167,7 +167,7 @@ describe('finished task completion contract', () => {
         { ...p, tool_input: { command: 'gh pr create' } },
         env(),
       );
-      const active = tasks(repository(repo.root).gitDir)[0]!;
+      const active = tasks(repository(repo.root).stateDir)[0]!;
       writeLocal(join(active.run.dir, 'approval.json'), {
         findings: [{ kind: 'secret', count: 1 }],
         allowFindings: false,
@@ -236,7 +236,7 @@ describe('finished task completion contract', () => {
         if (creates) expect(result).toContain('deny');
         else expect(result).toBeUndefined();
       }
-      expect(tasks(repository(repo.root).gitDir)).toHaveLength(1);
+      expect(tasks(repository(repo.root).stateDir)).toHaveLength(1);
     });
   }
 
@@ -246,17 +246,17 @@ describe('finished task completion contract', () => {
     writeFileSync(transcript, '');
     const p = { cwd: repo.root, session_id: 'pr-requested', transcript_path: transcript };
     expect(lifecycle('codex', 'SessionStart', p, env())).toBeUndefined();
-    expect(tasks(repository(repo.root).gitDir)).toHaveLength(0);
+    expect(tasks(repository(repo.root).stateDir)).toHaveLength(0);
     const request = { ...p, tool_input: { command: 'gh pr create --draft --base main' } };
     expect(lifecycle('codex', 'PreToolUse', request, env())).toContain(
       'make this PR with the tracetoon skill',
     );
-    const [active] = tasks(repository(repo.root).gitDir);
+    const [active] = tasks(repository(repo.root).stateDir);
     expect(active!.task.transcript).toBe(transcript);
     expect(active!.task.prRequestedBy).toBe(p.session_id);
     const requestedAt = active!.task.prRequestedAt;
     lifecycle('codex', 'PreToolUse', request, env());
-    expect(tasks(repository(repo.root).gitDir)).toHaveLength(1);
+    expect(tasks(repository(repo.root).stateDir)).toHaveLength(1);
     expect(readTask(active!.run)?.prRequestedAt).toBe(requestedAt);
     expect(lifecycle('codex', 'Stop', p, env())).toBeUndefined();
     const updated = readTask(active!.run)!;
@@ -282,7 +282,7 @@ describe('finished task completion contract', () => {
       CLAUDE_CODE_SESSION_ID: 'observed',
     });
     expect(begun.code).toBe(0);
-    const task = tasks(repository(repo.root).gitDir)[0]!.task;
+    const task = tasks(repository(repo.root).stateDir)[0]!.task;
     expect(task.transcript).toBe(transcript);
     expect(task.session).toBe('observed');
   });
@@ -306,9 +306,9 @@ describe('finished task completion contract', () => {
       ),
     ).toContain('deny');
     expect(lifecycle('claude', 'Stop', { ...p, tool_input: {} }, env())).toBeUndefined();
-    const { gitDir } = repository(repo.root);
-    const active = tasks(gitDir)[0]!;
-    pruneRuns(gitDir);
+    const { stateDir } = repository(repo.root);
+    const active = tasks(stateDir)[0]!;
+    pruneRuns(stateDir);
     expect(existsSync(join(active.run.dir, 'task.json'))).toBe(true);
     expect(
       lifecycle('codex', 'Stop', { ...p, permission_mode: 'plan' }, env()),
@@ -378,7 +378,7 @@ describe('finished task completion contract', () => {
         lifecycle('codex', 'PreToolUse', { ...p, tool_input: { command } }, env()),
       ).toBeUndefined();
     // A push never creates a task, and finished pushed work ends normally.
-    expect(tasks(repository(repo.root).gitDir)).toHaveLength(0);
+    expect(tasks(repository(repo.root).stateDir)).toHaveLength(0);
     expect(lifecycle('codex', 'Stop', p, env())).toBeUndefined();
     // Writing the PR outside Tracetoon is redirected and starts the task.
     expect(
@@ -389,7 +389,7 @@ describe('finished task completion contract', () => {
         env(),
       ),
     ).toContain('make this PR with the tracetoon skill');
-    const started = tasks(repository(repo.root).gitDir);
+    const started = tasks(repository(repo.root).stateDir);
     expect(started).toHaveLength(1);
     expect(started[0]!.task.prRequestedAt).toBeTruthy();
     expect(started[0]!.task.session).toBe('missed-registration');
@@ -474,14 +474,14 @@ describe('finished task completion contract', () => {
     git(repo.root, ['checkout', '-qb', 'other']);
     const second = beginTask(repo.root, { session: 'separate' });
     expect(first.run.id).not.toBe(second.run.id);
-    expect(tasks(first.gitDir)).toHaveLength(2);
+    expect(tasks(first.stateDir)).toHaveLength(2);
     const otherWorktree = join(tempDir('tracetoon-worktree-'), 'checkout');
     expect(git(repo.root, ['worktree', 'add', '-qb', 'third', otherWorktree]).ok).toBe(
       true,
     );
     const third = beginTask(otherWorktree, { session: 'separate' });
     expect(third.gitDir).not.toBe(first.gitDir);
-    expect(tasks(third.gitDir)).toHaveLength(1);
+    expect(tasks(third.stateDir)).toHaveLength(1);
     const input = {
       cwd: dirname(repo.root),
       session_id: 'new-folder',
@@ -528,6 +528,52 @@ describe('receipts follow tested content', () => {
     writeFileSync(join(repo.root, 'dist/program.bin'), 'different executable');
     expect(contentFingerprint(repo.root)).toBe(source);
     expect(executeCheck(repo.root, run, options).reused).toBeUndefined();
+  });
+  test('reuses the latest receipt while the tracked code is unchanged, passed or failed, across runs', () => {
+    const repo = makeRepo();
+    writeFileSync(join(repo.root, 'code.ts'), 'one');
+    git(repo.root, ['add', 'code.ts']);
+    git(repo.root, ['commit', '-qm', 'Add code']);
+    const { run } = beginTask(repo.root);
+    const failing = {
+      name: 'tests',
+      command: [process.execPath, '-e', 'process.exit(3)'],
+    };
+    const first = executeCheck(repo.root, run, failing);
+    expect(first.outcome).toBe('failed');
+    expect(first.tracked).toBeString();
+    // An untracked draft beside the code changes nothing a check reads here.
+    writeFileSync(join(repo.root, 'draft.md'), 'a PR description');
+    const again = executeCheck(repo.root, run, failing);
+    expect(again.reused).toBe(true);
+    expect(again.outcome).toBe('failed');
+    expect(again.reuse?.reason).toContain('--force');
+    // Reused, it counts as current for the content now.
+    expect(checkReport(repo.root, run).find((c) => c.name === 'tests')!.current).toBe(
+      true,
+    );
+    expect(
+      executeCheck(repo.root, run, { ...failing, force: true }).reused,
+    ).toBeUndefined();
+    // Another run of the repository on the same code tree reuses it too.
+    git(repo.root, ['checkout', '-qb', 'other']);
+    const second = beginTask(repo.root);
+    expect(second.run.id).not.toBe(run.id);
+    expect(executeCheck(repo.root, second.run, failing).reused).toBe(true);
+    // A tracked edit reruns it.
+    writeFileSync(join(repo.root, 'code.ts'), 'two');
+    expect(executeCheck(repo.root, second.run, failing).reused).toBeUndefined();
+    // A check the environment stopped is rerun: the environment may be fixed.
+    const missing = {
+      name: 'deps',
+      command: [
+        process.execPath,
+        '-e',
+        'console.error("sh: 1: cargo: not found"); process.exit(127)',
+      ],
+    };
+    expect(executeCheck(repo.root, second.run, missing).couldNotRun).toBeString();
+    expect(executeCheck(repo.root, second.run, missing).reused).toBeUndefined();
   });
   test('reuses unchanged input, survives commits and ignores private trails; edits and environment changes invalidate', () => {
     const repo = makeRepo();
@@ -625,6 +671,113 @@ describe('active transcript discovery', () => {
 });
 
 describe('requested PR to publication rehearsal', () => {
+  test('a check after the digest: render refreshes the digest instead of failing', () => {
+    const repo = makeRepo();
+    const remote = tempDir('tracetoon-remote-');
+    git(remote, ['init', '-q', '--bare']);
+    git(repo.root, ['remote', 'add', 'origin', remote]);
+    git(repo.root, ['push', '-q', 'origin', 'main']);
+    const begun = ok(repo.root, 'task', 'begin', '--session', 'rehearsal');
+    const run = findRun(repository(repo.root).stateDir, begun.run);
+    repo.commit('greet.ts', 'export const greet = () => "hello";\n', 'Add greeting');
+    const checked = ok(
+      repo.root,
+      'check',
+      '--run',
+      run.id,
+      '--name',
+      'tests',
+      '--',
+      process.execPath,
+      '-e',
+      'console.log("1 pass")',
+    );
+    expect(checked.outcome).toBe('passed');
+    // The user asks for a PR; the direct write is redirected to this task.
+    const p = { cwd: repo.root, session_id: 'rehearsal' };
+    expect(
+      lifecycle(
+        'codex',
+        'PreToolUse',
+        { ...p, tool_input: { command: 'gh pr create --fill' } },
+        env(),
+      ),
+    ).toContain(`tracetoon publish --run ${run.id}`);
+    expect(readTask(run)?.prRequestedAt).toBeTruthy();
+    expect(lifecycle('codex', 'Stop', p, env())).toBeUndefined();
+    ok(repo.root, 'task', 'complete', '--run', run.id, '--checks', 'tests');
+    ok(repo.root, 'digest', '--run', run.id, '--offline');
+    ok(repo.root, 'context', '--run', run.id, '--offline');
+    const request = readLocal<{ fingerprint: string }>(
+      join(run.dir, 'guidance-request.json'),
+    )!;
+    writeLocal(join(run.dir, 'guidance.json'), {
+      v: 1,
+      requestFingerprint: request.fingerprint,
+      researcher: { mode: 'inline' },
+      sources: [],
+      requirements: [],
+      gaps: ['Isolated workflow fixture; no production compliance claim.'],
+    });
+    writeFileSync(
+      join(run.dir, 'body.md'),
+      'Adds a greeting.\n\nTesting: the smoke test passed.\n',
+    );
+    writeFileSync(join(run.dir, 'title.txt'), 'Add greeting');
+    ok(repo.root, 'render', '--run', run.id, '--no-comic');
+    const digestChecksBefore = readLocal<{ checksSha?: string }>(
+      join(run.dir, 'digest.json'),
+    )!.checksSha;
+    ok(
+      repo.root,
+      'check',
+      '--run',
+      run.id,
+      '--name',
+      'lint',
+      '--',
+      process.execPath,
+      '-e',
+      'console.log("ok")',
+    );
+    ok(repo.root, 'render', '--run', run.id, '--no-comic');
+    expect(
+      readLocal<{ checksSha?: string }>(join(run.dir, 'digest.json'))!.checksSha,
+    ).not.toBe(digestChecksBefore);
+  });
+
+  test('a check after the digest refreshes it without task bookkeeping too', () => {
+    // An agent that runs `prepare` without `--run` gets a run with no task;
+    // its later checks must still reach the Validation section.
+    const repo = makeRepo();
+    repo.commit('greet.ts', 'export const greet = () => "hello";\n', 'Add greeting');
+    const digested = ok(repo.root, 'digest', '--offline');
+    const run = findRun(repository(repo.root).stateDir, digested.run);
+    expect(readTask(run)).toBeUndefined();
+    ok(repo.root, 'context', '--run', run.id, '--offline');
+    writeFileSync(join(run.dir, 'body.md'), 'Adds a greeting.\n');
+    writeFileSync(join(run.dir, 'title.txt'), 'Add greeting');
+    expect(
+      readLocal<{ checksSha?: string }>(join(run.dir, 'digest.json'))!.checksSha,
+    ).toBeUndefined();
+    ok(
+      repo.root,
+      'check',
+      '--run',
+      run.id,
+      '--name',
+      'tests',
+      '--',
+      process.execPath,
+      '-e',
+      'console.log("1 pass")',
+    );
+    ok(repo.root, 'render', '--run', run.id, '--no-comic');
+    expect(
+      readLocal<{ checksSha?: string }>(join(run.dir, 'digest.json'))!.checksSha,
+    ).toBeTruthy();
+  });
+
   test('prepares, publishes without rerunning work, and recovers an interrupted create', () => {
     const repo = makeRepo();
     const remote = tempDir('tracetoon-remote-');
@@ -632,7 +785,7 @@ describe('requested PR to publication rehearsal', () => {
     git(repo.root, ['remote', 'add', 'origin', remote]);
     git(repo.root, ['push', '-q', 'origin', 'main']);
     const begun = ok(repo.root, 'task', 'begin', '--session', 'rehearsal');
-    const run = findRun(repository(repo.root).gitDir, begun.run);
+    const run = findRun(repository(repo.root).stateDir, begun.run);
     repo.commit('greet.ts', 'export const greet = () => "hello";\n', 'Add greeting');
     const checked = ok(
       repo.root,
@@ -812,7 +965,7 @@ describe('ordinary git and task identity', () => {
     runId: string,
     recordChecks = true,
   ) {
-    const run = findRun(repository(repo.root).gitDir, runId);
+    const run = findRun(repository(repo.root).stateDir, runId);
     if (recordChecks)
       ok(repo.root, 'task', 'complete', '--run', run.id, '--checks', 'tests');
     ok(repo.root, 'digest', '--run', run.id, '--offline');
@@ -856,7 +1009,7 @@ describe('ordinary git and task identity', () => {
     const p = { cwd: repo.root, session_id: 'passive-publication' };
     expect(lifecycle('codex', 'SessionStart', p, env())).toBeUndefined();
     repo.commit('greet.ts', 'export const greet = () => "hello";\n', 'Add greeting');
-    expect(tasks(repository(repo.root).gitDir)).toHaveLength(0);
+    expect(tasks(repository(repo.root).stateDir)).toHaveLength(0);
     expect(
       lifecycle(
         'codex',
@@ -865,7 +1018,7 @@ describe('ordinary git and task identity', () => {
         env(),
       ),
     ).toContain('deny');
-    const active = tasks(repository(repo.root).gitDir)[0]!;
+    const active = tasks(repository(repo.root).stateDir)[0]!;
     const run = prepared(repo, active.run.id, false);
     const log = join(dirname(config), 'passive-gh.log');
     const result = cli(repo.root, ['publish', '--run', run.id, '--draft'], {
@@ -959,7 +1112,7 @@ describe('ordinary git and task identity', () => {
     expect(reason).toMatch(/tracetoon publish --run \S+;/);
     expect(reason).not.toMatch(/\bask\b.*approv|\bwait\b.*approv|preview/i);
     // Every intercepted write lands on one task, now marked as requested.
-    const all = tasks(repository(repo.root).gitDir);
+    const all = tasks(repository(repo.root).stateDir);
     expect(all).toHaveLength(1);
     expect(all[0]!.task.prRequestedAt).toBeTruthy();
   });
@@ -1059,7 +1212,7 @@ describe('ordinary git and task identity', () => {
     expect(readTask(run)?.state).not.toBe('published');
   });
 
-  test('receipts ignore agent session bookkeeping but not the toolchain', () => {
+  test('receipts ignore agent session bookkeeping; a toolchain change blocks reuse, not evidence', () => {
     const repo = makeRepo();
     const { run } = beginTask(repo.root, { session: 'receipts' });
     const saved = { ...process.env };
@@ -1100,8 +1253,19 @@ describe('ordinary git and task identity', () => {
       expect(
         checkEnvironment({ ...process.env, BASH_ENV: 'different-startup-script' }),
       ).not.toBe(environment);
+      // A toolchain change: the receipt is no longer reused (the check runs again),
+      // but it still says the check passed on this content, noting the change.
       process.env.NODE_ENV = 'production';
-      expect(current()).toBe(false);
+      expect(current()).toBe(true);
+      expect(
+        checkReport(repo.root, run).find((c) => c.name === 'tests')!.environmentChanged,
+      ).toBe(true);
+      expect(
+        executeCheck(repo.root, run, {
+          name: 'tests',
+          command: [process.execPath, '-e', '1'],
+        }).reused,
+      ).toBeUndefined();
     } finally {
       for (const k of Object.keys(process.env)) if (!(k in saved)) delete process.env[k];
       Object.assign(process.env, saved);

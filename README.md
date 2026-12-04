@@ -1,4 +1,9 @@
-<h1 align="center">💥 Tracetoon</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/tracetoon-lockup-dark.svg">
+    <img src="docs/brand/tracetoon-lockup.svg" alt="Tracetoon" height="96">
+  </picture>
+</h1>
 
 <p align="center"><b>PRs with receipts. And comics.</b></p>
 
@@ -17,25 +22,25 @@ changed, what actually ran. **Tracetoon turns them into a pull request reviewers
 can trust.** Every claim is checked against the evidence, it costs less to
 write, and there's a comic on top.
 
+<!-- results:start -->
 <div align="center">
 
-|                       **18–1**                        |                 **0**                  |          **−41%**           |
-| :---------------------------------------------------: | :------------------------------------: | :-------------------------: |
-| head-to-head wins over the no-graph workflow (Claude) | factual errors in 25 Codex-written PRs | cost per PR: $0.41 vs $0.69 |
+| **72–9** | **111–19** | **−50%** | **−28% / −73%** |
+| :---: | :---: | :---: | :---: |
+| both judges preferred the Tracetoon PR over Claude Code (Opus 5.5) writing alone | the same on Codex (Sol 6.1) | factual errors per PR on Opus 5.5 (0.16 vs 0.32) | cost per PR on Claude Code / Codex in a 500k-token session |
 
-<sub>From prbench: 5 real PRs from Tracetoon's own development, 5 drafts per PR
-per setup, scored by AI judges. The sample is small and scores vary by about ±3
-points between runs, so read these as development numbers. See the
-<a href="https://tracetoon.ai/evidence-graph.html">full results</a>, methods
-and caveats.</sub>
+<sub>prbench: 61 real PRs from 12 repositories, each written 3 times by the agent alone and by the same agent in the same session with Tracetoon, 2 AI judges per provider in both orders; a pick counts only when both agree. Cost assumes a session carrying 500k tokens with subscription caching. See the <a href="https://tracetoon.ai/vs-native.html">full results</a>, methods and caveats, or <a href="https://tracetoon.ai/prbench.html#results">every report</a>.</sub>
 
 </div>
+<!-- results:end -->
 
 > [!NOTE]
 > **For AI agents:** start with [AGENTS.md](AGENTS.md) (how to run Tracetoon,
 > exit codes, which commands publish) and
 > [docs/agents/install.md](docs/agents/install.md) (install routes an agent can
-> run, per host). [llms.txt](llms.txt) indexes both.
+> run, per host). [docs/agents/use-cases.md](docs/agents/use-cases.md) lists
+> the problems it solves, in the words users ask them. [llms.txt](llms.txt)
+> indexes all three.
 
 **Contents:** [Quick start](#-quick-start) ·
 [Better PRs](#-better-prs-judged-blind-picked-almost-every-time) ·
@@ -94,27 +99,42 @@ Comics: tracetoon config set comic off|allowed|always (now: allowed)
 ```
 
 <!-- hosts:start (generated from the integration registry) -->
-| Agent                                                    | Status                                                                  |
-| -------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Claude Code (CLI, IDE extensions and desktop app)        | ✅ supported                                                             |
-| Codex (CLI and app)                                      | ✅ supported                                                             |
-| Antigravity (CLI and IDE)                                | ✅ supported                                                             |
-| Factory Droid (Droid CLI)                                | ✅ supported                                                             |
-| Copilot (CLI and VS Code agent mode)                     | ✅ supported                                                             |
-| Cursor (IDE and CLI)                                     | ✅ supported ([see notes](docs/agents/support.md#notes))                 |
-| OpenCode (CLI)                                           | ✅ supported                                                             |
-| Kilo CLI (CLI, and Kilo Code for VS Code, which runs it) | ✅ supported                                                             |
-| Kiro (IDE and CLI)                                       | ✅ supported                                                             |
-| Cline (CLI and VS Code extension)                        | ✅ supported ([see notes](docs/agents/support.md#notes))                 |
-| Junie (JetBrains CLI)                                    | ✅ supported                                                             |
-| Devin (CLI)                                              | ✅ supported (uses Claude Code's hook)                                   |
-| Goose (CLI and desktop app)                              | ✅ supported                                                             |
-| Qwen Code (CLI)                                          | ✅ supported                                                             |
-| Crush (CLI)                                              | ✅ supported                                                             |
-| Amp (CLI)                                                | 🟡 partial (no session logs; [see notes](docs/agents/support.md#notes)) |
-| Windsurf                                                 | 🗓️ planned                                                             |
+Tracetoon works across a broad range of coding agents and IDEs. Recommended integrations are actively maintained and continuously compatibility-tested. Community Supported integrations are available on a best-effort basis.
 
-Hook files, skill folders and the notes: [supported agents](docs/agents/support.md).
+**Recommended:** retested on every new release of the agent.
+
+| Agent                                             | Status                                                  |
+| ------------------------------------------------- | ------------------------------------------------------- |
+| Claude Code (CLI, IDE extensions and desktop app) | ✅ supported                                             |
+| Codex (CLI, app and IDE extensions)               | ✅ supported                                             |
+| Copilot (CLI, VS Code agent mode and JetBrains)   | ✅ supported                                             |
+| Cursor (IDE and CLI)                              | ✅ supported ([see notes](docs/agents/support.md#notes)) |
+| OpenCode (CLI)                                    | ✅ supported                                             |
+
+**IDE workflows:** VS Code and Zed with specific recommended agents; each says
+"verified" only once its own test passes ([IDE workflows](docs/agents/support.md#ide-workflows)).
+
+**Community Supported:** available and tested with every Tracetoon change, fixed
+on a best-effort basis.
+
+| Agent                                                                 | Status                                                                           |
+| --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Antigravity (CLI and IDE)                                             | ✅ supported                                                                      |
+| Factory Droid (Droid CLI)                                             | ✅ supported                                                                      |
+| Kilo CLI (CLI, and Kilo Code for VS Code and JetBrains, which run it) | ✅ supported                                                                      |
+| Kiro (IDE and CLI)                                                    | ✅ supported                                                                      |
+| Cline (CLI, VS Code and JetBrains extensions)                         | ✅ supported ([see notes](docs/agents/support.md#notes))                          |
+| Junie (CLI and JetBrains IDE plugin)                                  | ✅ supported                                                                      |
+| Devin (CLI and Devin Desktop, formerly Windsurf)                      | ✅ supported (uses Claude Code's hook; [see notes](docs/agents/support.md#notes)) |
+| Goose (CLI and desktop app)                                           | ✅ supported ([see notes](docs/agents/support.md#notes))                          |
+| Qwen Code (CLI)                                                       | ✅ supported                                                                      |
+| Crush (CLI)                                                           | ✅ supported                                                                      |
+| Amp (CLI)                                                             | 🟡 partial (no session logs; [see notes](docs/agents/support.md#notes))          |
+| Zed (Zed Agent)                                                       | 🟡 partial ([see notes](docs/agents/support.md#notes))                           |
+| Warp (Warp agent)                                                     | 🟡 partial ([see notes](docs/agents/support.md#notes))                           |
+
+Hook files, skill folders, verification results and the notes:
+[supported agents](docs/agents/support.md).
 <!-- hosts:end -->
 
 > [!TIP]
@@ -153,7 +173,17 @@ them into a redacted evidence brief your agent writes from.
 - **Your words stay yours.** Text you write in the PR, or edit on GitHub later,
   is kept on the next update. Tracetoon only owns a marked region of the body.
 
-Here is one real PR, written three ways and scored 0–100 by the same judges:
+Against the same agent writing the PR on its own, in the same session, judges
+picked the Tracetoon PR **72–9** on Claude Code (Opus 5.5) and **111–19** on
+Codex (Sol 6.1), across 61 real PRs from 12 repositories. A pick only counts
+when two judges each read both orders and agree. Quality scores rose from 52.8
+to 68.3 on Opus and from 64.1 to 78.1 on Sol, and judge-flagged factual errors
+per PR halved on Opus (0.32 to 0.16; 0.18 to 0.15 on Sol). See the
+[full report](https://tracetoon.ai/vs-native.html), or
+[every report](https://tracetoon.ai/prbench.html#results) with a summary of each.
+
+Here is one real PR from the earlier 5-PR study, written three ways and scored
+0–100 by the same judges:
 
 | Who wrote it                   | Score  |
 | ------------------------------ | :----: |
@@ -161,9 +191,10 @@ Here is one real PR, written three ways and scored 0–100 by the same judges:
 | Tracetoon, old workflow        |   65   |
 | **Tracetoon + evidence graph** | **80** |
 
-Head to head, Tracetoon with the graph beat its own no-graph workflow
-**18–1** on Claude and **12–1** on Codex. A win only counts when two judges each
-read both orders and all four readings agree.
+On the same 61 PRs, judges preferred Tracetoon with the graph over its own
+earlier no-graph workflow **79–38** on Codex and **60–21** on Claude Code. On
+the 36 PRs the brief was never tuned on, the picks were 51–21 and 42–11
+([evidence graph results](https://tracetoon.ai/evidence-graph-61.html)).
 
 ---
 
@@ -190,7 +221,9 @@ flowchart LR
   from the test and build runs on the final code. The model never gets to type
   "all tests pass".
 - **The why, not just the what.** Plans, decisions and the original request
-  come along with the code. In the evaluation, context coverage rose 5–7 points.
+  come along with the code. On 61 real PRs, Codex drafts with the graph conveyed
+  82% of the expert fact sheet's claims, against 72% without it (on Claude Code
+  slightly fewer: 73% against 77%).
 - **Relevance, not recency.** The graph decides what the digest keeps when it
   has to trim, and names the files a cited test run didn't see.
 
@@ -217,7 +250,7 @@ Named queries also include `verified`, `unexplained`, `turn <S#>`, `dead-ends`,
 
 The graph runs on [Relate](https://github.com/relatedb/relate), an open-source
 embedded graph database written in Rust. Tracetoon ships it compiled to
-WebAssembly (`assets/relate.wasm`) inside the CLI.
+WebAssembly (`assets/relate.wasm.gz`) inside the CLI.
 
 - **No server, no setup.** It runs in-process on Linux, macOS and Windows, with
   no native modules and no database file. It works offline and builds a fresh
@@ -252,18 +285,37 @@ model runs. Then:
 2. **Two cheap reviewers** check a short packet in parallel: one with the
    completeness lens, one general. They run on the host's cheap model at
    `xhigh` effort (`haiku` subagents on Claude Code, `luna` passes started by
-   `tracetoon review run` on Codex). That's about 4¢ per PR on Claude and
+   `tracetoon review run` on Codex). That's about 6¢ per PR on Claude and
    under 1¢ on Codex.
 3. **One edit pass.** The reviewers' findings merge into a single list. There
    are no repeat review rounds, and `publish` refuses until both passes are
    imported.
 
-| Setup              | Cost per PR |
-| ------------------ | ----------: |
-| Claude, no graph   |       $0.69 |
-| **Claude + graph** |   **$0.41** |
-| Codex, no graph    |       $0.32 |
-| **Codex + graph**  |   **$0.21** |
+| Setup (61 real PRs)     | Cost per PR |
+| ----------------------- | ----------: |
+| Claude Code, no graph   |      $0.654 |
+| **Claude Code + graph** |  **$0.344** |
+| Codex, no graph         |      $0.447 |
+| **Codex + graph**       |  **$0.128** |
+
+Averages per PR; the typical paired saving is 43% on Claude Code and 70% on
+Codex ([how cost is measured](https://tracetoon.ai/evidence-graph-61.html)).
+
+Against your agent writing the PR alone, the saving comes from the session it
+runs in. An agent that has been coding for a while re-reads its whole context
+on every request, and Tracetoon makes far fewer of those requests. In a session
+carrying 500k tokens, with subscription caching:
+
+| Setup (61 real PRs)           | Cost per PR |
+| ----------------------------- | ----------: |
+| Claude Code (Opus 5.5) alone  |       $1.29 |
+| **Claude Code + Tracetoon**   |   **$0.93** |
+| Codex (Sol 6.1) alone         |       $3.50 |
+| **Codex + Tracetoon**         |   **$0.93** |
+
+That is 28% less on Claude Code and 73% less on Codex. In a short session the
+saving shrinks, and with no prior context Tracetoon costs more
+([cost details](https://tracetoon.ai/vs-native.html#cost)).
 
 <details>
 <summary><b>Tuning the review plan</b></summary>
@@ -310,11 +362,20 @@ mascots and no recurring cast.
 - **Proofread.** An image model you choose draws the whole page, lettering
   included. `comic render` prints every word for the agent to proofread, and
   adds a small "made with Tracetoon" footer bar.
-- **It respects the repo.** Where contributing rules forbid images in PRs,
-  Tracetoon skips the comic and tells you why. `comic always` overrides that;
-  `comic off` turns comics off.
+- **It respects the repo.** With the default `comic allowed`, Tracetoon reads
+  the repo's rules (contributing guide, code of conduct, agent and AI policy
+  files, the README's contributing section, and the policy docs they link to)
+  and skips the comic where they forbid images in PRs, naming the file and
+  line, once per repo. Where a repo asks for comics, it says so. Your `comic
+  always` overrides the repo; your `comic off` turns comics off everywhere,
+  with nothing more said about them.
+- **Decided up front.** Tracetoon works out whether a PR should get a comic
+  before your agent writes it, and the agent draws it. A skip needs a reason
+  (`tracetoon comic skip --reason "…"`), shown after the PR is created.
 - **Never a blocker.** Without an approved image route, or if drawing fails,
   the PR is created without a comic, and the message after the PR says why.
+  A missing image route is mentioned once per machine, not on every PR
+  (`tracetoon images --dismiss` stops the setup offer too).
 
 ### Set up an image route
 
@@ -337,6 +398,11 @@ first approved route that can draw, in this order:
 | `openai`                     | `OPENAI_API_KEY` (model `gpt-image-2.5-flare`, change with `TRACETOON_OPENAI_MODEL`)                        | OpenAI, billed to your key                     |
 | `gemini`                     | `GEMINI_API_KEY` or `GOOGLE_API_KEY` (model `gemini-nano-banana-2.1`, change with `TRACETOON_GEMINI_MODEL`) | Google, billed to your key                     |
 
+The experimental `antigravity` route starts the Antigravity CLI headless (`agy -p`)
+in an empty temporary folder that holds only the reference images. It runs
+unattended there, away from your repository. The exact command line is in
+[`src/comic/providers.ts`](src/comic/providers.ts).
+
 A Codex set up for another model provider in `~/.codex/config.toml` (a LiteLLM
 proxy, say) has no image tool. After setting an API key, restart your agent so
 it sees the key: on Windows, `setx OPENAI_API_KEY "<key>"`; on macOS or Linux,
@@ -348,6 +414,15 @@ add `export OPENAI_API_KEY="<key>"` to your shell profile.
 > approve one: a repo's `.github/tracetoon.json` can't. To stop using a route,
 > remove it with `tracetoon config set imageConsent <list>`, or turn a CLI route
 > off with `TRACETOON_CODEX_BIN=none` or `TRACETOON_AGY_BIN=none`.
+
+Comics are for pull requests. A comic is drawn only for the PR being opened,
+from that PR's own evidence: `tracetoon comic art` and the other comic commands
+refuse a run missing its digest, diff or context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (GitHub's
+attachment upload, or, with `--hosting branch`, a commit to a branch of the
+repository). It isn't offered as a separate result, and the MCP server never
+draws one.
 
 ---
 
@@ -383,25 +458,59 @@ The hook only touches its own entries in each agent's config, backs up each file
 before the first change, and lists every file it changed. Codex asks you to
 trust a new hook once (`/hooks`), and again whenever the hook entry changes;
 `tracetoon doctor` says when Codex would skip it. The Antigravity IDE picks it
-up after a restart. Goose runs hooks with `sh`, so on Windows it needs Git for
-Windows' `usr\bin` on `PATH`. Where each agent keeps its hook is listed in
+up after a restart. Goose runs hooks with `sh`; on Windows, where the desktop
+app has none on its `PATH`, `tracetoon setup --agent goose --fix-sh` adds Git
+for Windows' `usr\bin` to your user `PATH` (or Tracetoon's own `sh` when Git
+isn't installed), and `tracetoon doctor` says when Goose couldn't start the
+hook. Where each agent keeps its hook is listed in
 [supported agents](docs/agents/support.md). Skip
 installing it with `TRACETOON_NO_HOOK=1`, or manage it with
 `tracetoon hook install` and `tracetoon hook uninstall`.
 
+### Reviewers and the comic author: a second copy of your agent
+
+On Claude Code and Codex, Tracetoon starts a second process of the agent you
+already use, so the reviewers and the comic author are independent of the agent
+that drafted the PR. `tracetoon review run` starts the reviewers and
+`tracetoon comic run` starts the comic author and judges. On Claude Code that is
+`claude -p` on your Claude account: reviewers get no tools, and the comic author
+and judges get read-only tools on files Tracetoon names. On Codex it is
+`codex exec`, read-only. The input is the review packet (draft description,
+evidence brief, selected diff), or for a comic the comic packet and the rendered
+comic. It goes to your agent's provider under the same terms as your session
+and can use tokens on your plan. Prefer your agent's own reviewer agents? Run
+`tracetoon prepare --reviewer-runner agent`. The full list of what is read,
+written and sent is in [PRIVACY.md](PRIVACY.md).
+
+### Permission prompts
+
+Your agent may ask before it runs `tracetoon review run`. Tracetoon does not add
+or change permission rules in any agent. If you want to stop the prompt,
+`tracetoon doctor --verbose` on Claude Code prints the rule to add to
+`permissions.allow` in your own settings; it is your decision, and Tracetoon
+never makes it for you. The PR hook is the only thing Tracetoon writes into an
+agent's configuration (see above).
+
 ### Turn it off at whichever level you need
 
-Any "off" wins:
+Any "off" wins, with one exception: your own `comic always` beats a repo's comic "off".
 
-| Scope                   | Off                                                                 | On again               |
-| ----------------------- | ------------------------------------------------------------------- | ---------------------- |
-| One command             | `TRACETOON=0 gh pr create ...`                                      | (just once)            |
-| You, everywhere         | `tracetoon off`                                                     | `tracetoon on`         |
-| This repo, for everyone | `tracetoon off --repo` (writes `.github/tracetoon.json`; commit it) | `tracetoon on --repo`  |
-| This repo, just you     | `tracetoon off --local` (git config)                                | `tracetoon on --local` |
-| CI                      | off automatically when `CI=true`                                    | `TRACETOON=1`          |
+| Scope                          | Off                                                                 | On again                                           |
+| ------------------------------ | ------------------------------------------------------------------- | -------------------------------------------------- |
+| One command                    | `TRACETOON=0 gh pr create ...`                                      | (just once)                                        |
+| You, everywhere                | `tracetoon off`                                                     | `tracetoon on`                                     |
+| This repo, for everyone        | `tracetoon off --repo` (writes `.github/tracetoon.json`; commit it) | `tracetoon on --repo`                              |
+| This repo, just you            | `tracetoon off --local` (git config)                                | `tracetoon on --local`                             |
+| CI                             | off automatically when `CI=true`                                    | `TRACETOON=1`                                      |
+| Comics, one PR                 | ask your agent to skip the comic                                    | (just once)                                        |
+| Comics, you everywhere         | `tracetoon config set comic off`                                    | `tracetoon config set comic allowed` (or `always`) |
+| Comics, this repo for everyone | `"comic": "off"` in `.github/tracetoon.json`; commit it             | remove it                                          |
 
 `tracetoon status` shows whether it's on here and which setting decided.
+
+For comics, `allowed` (the default) follows each repo's rules: no comic where
+its `"comic"` setting, contributing guide, code of conduct, README or a policy
+doc they link to forbids images in PRs. `always` means every PR regardless.
 
 ---
 
@@ -418,8 +527,11 @@ flowchart LR
 ```
 
 Your agent drives these steps from the skill; you normally never type them. Each
-run lives in `.git/tracetoon/runs/<id>/`, which git never tracks. The newest 20
-scratch runs are kept. Every command takes `--json`.
+run lives in `.git/tracetoon/runs/<id>/`, which git never tracks. In a linked
+worktree or a submodule, whose git dir lies outside the checkout, runs live in
+`.tracetoon/runs/<id>/` at the checkout's root instead, so an agent sandboxed to
+that checkout can still write its drafts; the folder ignores itself. The newest
+20 scratch runs are kept. Every command takes `--json`.
 
 <details>
 <summary><b>1. <code>tracetoon doctor</code>: can this machine make a PR?</b></summary>
@@ -615,14 +727,14 @@ trust the new hook entries in `/hooks`.
   skills folder:
 
   <!-- skill-folders:start (generated from the integration registry) -->
-  | Agent                                                                                      | Folder                              |
-  | ------------------------------------------------------------------------------------------ | ----------------------------------- |
-  | Claude Code                                                                                | `~/.claude/skills/tracetoon`        |
-  | Codex, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Cline, Devin, Goose, Crush, Amp | `~/.agents/skills/tracetoon`        |
-  | Antigravity                                                                                | `~/.gemini/config/skills/tracetoon` |
-  | Kiro                                                                                       | `~/.kiro/skills/tracetoon`          |
-  | Junie                                                                                      | `~/.junie/skills/tracetoon`         |
-  | Qwen Code                                                                                  | `~/.qwen/skills/tracetoon`          |
+  | Agent                                                                                                 | Folder                              |
+  | ----------------------------------------------------------------------------------------------------- | ----------------------------------- |
+  | Claude Code                                                                                           | `~/.claude/skills/tracetoon`        |
+  | Codex, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Cline, Devin, Goose, Crush, Amp, Zed, Warp | `~/.agents/skills/tracetoon`        |
+  | Antigravity                                                                                           | `~/.gemini/config/skills/tracetoon` |
+  | Kiro                                                                                                  | `~/.kiro/skills/tracetoon`          |
+  | Junie                                                                                                 | `~/.junie/skills/tracetoon`         |
+  | Qwen Code                                                                                             | `~/.qwen/skills/tracetoon`          |
   <!-- skill-folders:end -->
 
   Codex and Antigravity also read `.agents/skills/` inside a repo.
@@ -652,10 +764,12 @@ Windows; override with `TRACETOON_CONFIG`). A repo can set shared defaults in
 | Key             | Default       | Meaning                                                                                                   |
 | --------------- | ------------- | --------------------------------------------------------------------------------------------------------- |
 | `enabled`       | `true`        | Use Tracetoon for PRs (also `tracetoon on`/`off`)                                                         |
-| `comic`         | `allowed`     | `off`, `allowed` (unless the repo forbids images in PRs) or `always`. `true`/`false` mean `allowed`/`off` |
+| `comic`         | `allowed`     | `off`, `allowed` (follow the repo's rules) or `always`. Your `off`/`always` beats the repo's. `true`/`false` mean `allowed`/`off` |
 | `style`         | `auto`        | Pin one art style for every comic (an idea from `references/styles.md` or any description)                |
+| `genre`         | `auto`        | Pin one genre for every comic (an id from `references/genres.md` or a short phrase); `auto` rotates genres |
+| `comicCredit`   | `true`        | `false` leaves off the "made with Tracetoon" footer under each comic                                       |
 | `promptQuoting` | `paraphrase`  | `verbatim` quotes your prompts in the PR                                                                  |
-| `disclosure`    | `assisted-by` | Disclosure style (a repo's AI policy can ask for another)                                                 |
+| `disclosure`    | `assisted-by` | Disclosure line at the end of the PR, crediting Tracetoon; `none` leaves it off (a repo's AI policy can require one) |
 | `hosting`       | `auto`        | Where the comic goes: `branch`, `attach` or `auto`                                                        |
 | `budgetTokens`  | `12000`       | Digest size                                                                                               |
 | `imageConsent`  | `[]`          | Image routes you approved (set by `tracetoon images --approve`). _User only_                              |
@@ -758,11 +872,15 @@ Then ask your agent: _"Open a PR for this branch with Tracetoon."_
 [CONTRIBUTING.md](CONTRIBUTING.md) has the code layout, how to add an agent,
 evaluation scripts, the Relate WebAssembly pin and the release process.
 
+Writing about Tracetoon, or adding "made with Tracetoon" to your project? The
+[logo kit](docs/brand/README.md) has the icon, wordmark and logos for light and
+dark backgrounds, as SVG and PNG.
+
 ---
 
 <p align="center">
 <a href="https://tracetoon.ai">tracetoon.ai</a> ·
-<a href="https://tracetoon.ai/evidence-graph.html">Evidence graph results</a> ·
+<a href="https://tracetoon.ai/evidence-graph-61.html">Evidence graph results</a> ·
 <a href="https://github.com/relatedb/relate">Built on Relate</a> ·
 <a href="https://github.com/Tingsters/Showtail/tree/main/packages/agent-traces"><code>@showtail/agent-traces</code></a>
 </p>

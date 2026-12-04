@@ -21,11 +21,15 @@ import { prTruth } from '../src/git/pr.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 import { anchoredStory, COMIC_STORIES } from './fixtures/comic-stories.ts';
 import { pageScript } from './pageScript.ts';
+import { freshGenres, genreOptions, GENRES } from '../src/comic/genres.ts';
+import { styleById } from '../src/comic/styles.ts';
 import { makeRepo, tempDir } from './helpers.ts';
 
 setDefaultTimeout(90_000);
 const CLI = process.env.TRACETOON_TEST_CLI ?? resolve(import.meta.dir, '../src/cli.ts');
 const example = (id: string): ComicScript => anchoredStory(id);
+/** Whether any art was drawn in a run folder. */
+const r_existsArt = (run: string) => existsSync(join(run, 'art', 'page.png')) || existsSync(join(run, 'out', 'comic.png'));
 
 describe('story-led compositions', () => {
   test('a hidden art title is absent everywhere readers see lettering, while metadata stays named', () => {
@@ -50,7 +54,7 @@ describe('story-led compositions', () => {
     expect(prompt).toContain('Composition: vertical');
     expect(prompt).not.toContain('horizontal row');
     expect(prompt).not.toMatch(/bold brush-script headline|Headline, lettered/);
-    expect(prompt).toContain('human characters are welcome');
+    expect(prompt).toContain('original fictional characters only');
     expect(artPrompt(s.panels[0]!, 0, s)).not.toContain('Square image');
     expect(frameAspect(s, 0)).toBe('16:9');
   });
@@ -108,7 +112,11 @@ describe('story-led compositions', () => {
       expect(size.w).toBe(800);
       if (item.id === 'vertical' || item.id === 'asymmetric')
         expect(size.h).toBeGreaterThan(size.w);
-      if (item.id === 'diagonal') expect(svg.match(/<polygon/g)).toHaveLength(4);
+      if (item.id === 'diagonal')
+        // Panel shapes only: the footer's Tracetoon icon is drawn with polygons too.
+        expect(
+          svg.replace(/<svg x=[\s\S]*?<\/svg>/g, '').match(/<polygon/g),
+        ).toHaveLength(4);
     }
     const final = resolveComposition(example('asymmetric'))!.frames;
     expect(final.at(-1)!.h).toBeGreaterThan(final[0]!.h);
@@ -172,22 +180,48 @@ describe('story-led compositions', () => {
 
   test('repeat checks are semantic, advisory and respect style pins and unknown history', () => {
     const s = example('diagonal');
-    const recent = Array.from({ length: 3 }, () => comicSummary(s));
+    // Same story shape and cast, different genre: advisory warnings only.
+    const recent = Array.from({ length: 3 }, () => ({
+      ...comicSummary(s),
+      genre: 'pirates',
+      castNames: ['someone else'],
+    }));
     const findings = checkScript(s, { recentComics: recent });
     expect(findings.filter((p) => p.severity === 'warning').map((p) => p.where)).toEqual([
       'composition',
       'characters',
-      'styleFamily',
     ]);
     expect(errors(findings)).toEqual([]);
+    // Reusing a style or art family is fine; only the story shape is checked.
+    expect(findings.some((p) => p.where === 'styleFamily' || p.where === 'style')).toBe(
+      false,
+    );
+    const pair = example('comparison');
+    const pairs = checkScript(pair, {
+      recentComics: [{ ...comicSummary(pair), genre: 'pirates' }],
+    });
     expect(
-      checkScript(s, { recentComics: recent, pinnedStyle: s.style }).some(
-        (p) => p.where === 'styleFamily',
+      pairs.some((p) => p.where === 'composition' && p.problem.includes('two-panel')),
+    ).toBe(true);
+    expect(
+      checkScript(pair, { recentComics: [comicSummary(example('asymmetric'))] }).some(
+        (p) => p.problem.includes('two-panel'),
       ),
     ).toBe(false);
     expect(
       checkScript(s, { recentComics: [{ style: 'some old custom style' }] }),
     ).toEqual([]);
+    // A name an earlier comic used is advisory, whatever its case.
+    const named = comicSummary(s).castNames!;
+    expect(named.length).toBeGreaterThan(0);
+    expect(named.every((n) => n === n.toLowerCase())).toBe(true);
+    const reused = checkScript(s, {
+      recentComics: [{ genre: 'pirates', castNames: [named[0]!] }],
+    });
+    expect(reused.filter((p) => p.where === 'characters').map((p) => p.problem)).toEqual([
+      expect.stringContaining(`"${named[0]}" already appeared`),
+    ]);
+    expect(errors(reused)).toEqual([]);
     const noCast = example('single');
     expect(comicSummary(noCast).castKinds).toEqual([]);
     expect(comicSummary(pageScript()).castKinds).toBeUndefined();
@@ -226,7 +260,9 @@ describe('creative history', () => {
             panelCount: 2,
             titleTreatment: 'none',
             castKinds: ['creature'],
+            castNames: ['Captain Vex', 'pip'],
             styleFamily: 'ink',
+            genre: 'Space-Opera',
             secret: 'must not escape',
           } as any,
         }),
@@ -244,6 +280,8 @@ describe('creative history', () => {
         panelCount: 2,
         titleTreatment: 'none',
         castKinds: ['creature'],
+        castNames: ['captain vex', 'pip'],
+        genre: 'space-opera',
       },
       { style: 'noir' },
     ]);
@@ -252,10 +290,166 @@ describe('creative history', () => {
   });
 });
 
+describe('genre first, rotated', () => {
+  const withGenre = (genre?: string) => {
+    const s = example('vertical');
+    if (genre === undefined) delete s.genre;
+    else s.genre = genre;
+    return s;
+  };
+  const recent = (...genres: string[]) => genres.map((genre) => ({ genre }));
+
+  test('a composed script must name its genre; legacy scripts need not', () => {
+    expect(errors(checkScript(withGenre())).map((p) => p.where)).toContain('genre');
+    expect(errors(checkScript(withGenre('space-opera')))).toEqual([]);
+    expect(errors(checkScript(withGenre('submarine disaster movie')))).toEqual([]);
+    expect(errors(checkScript(withGenre('x'.repeat(41)))).map((p) => p.where)).toContain(
+      'genre',
+    );
+    expect(errors(checkScript(pageScript())).some((p) => p.where === 'genre')).toBe(false);
+  });
+
+  test('repeating either of the last two genres blocks; a request or a pin does not', () => {
+    const s = withGenre('Space-Opera');
+    expect(errors(checkScript(s, { recentComics: recent('space-opera') }))[0]!.where).toBe(
+      'genre',
+    );
+    expect(errors(checkScript(s, { recentComics: recent('heist', 'space-opera') }))).not.toEqual(
+      [],
+    );
+    expect(
+      errors(checkScript(s, { recentComics: recent('heist', 'kaiju', 'space-opera') })),
+    ).toEqual([]);
+    expect(
+      errors(checkScript({ ...s, request: 'a space opera please' }, { recentComics: recent('space-opera') })),
+    ).toEqual([]);
+    expect(
+      errors(checkScript(s, { recentComics: recent('space-opera'), pinnedGenre: 'space-opera' })),
+    ).toEqual([]);
+    expect(errors(checkScript(s, { pinnedGenre: 'heist' }))[0]!.problem).toContain(
+      'pins the genre',
+    );
+    // A pinned phrase longer than the usual limit is still satisfiable.
+    const long = 'a slow-burn submarine disaster movie set in 1962';
+    expect(long.length).toBeGreaterThan(40);
+    expect(errors(checkScript(withGenre(long), { pinnedGenre: long }))).toEqual([]);
+    expect(errors(checkScript(withGenre(long))).map((p) => p.where)).toContain('genre');
+  });
+
+  test('everyday is allowed but warned when it keeps coming back', () => {
+    const s = withGenre('everyday');
+    const found = checkScript(s, { recentComics: recent('heist', 'kaiju', 'everyday', 'everyday') });
+    expect(errors(found)).toEqual([]);
+    expect(found.some((p) => p.where === 'genre' && p.severity === 'warning')).toBe(true);
+  });
+
+  test('archetypes pass; a specific franchise character only warns, unless requested', () => {
+    const s = withGenre('space-opera');
+    s.characters[0]!.description = 'a grizzled starship captain in a generic uniform';
+    expect(checkScript(s).some((p) => p.problem.includes('generalize'))).toBe(false);
+    s.characters[0]!.description = 'Captain Picard on the bridge';
+    const found = checkScript(s);
+    expect(errors(found)).toEqual([]);
+    expect(found.find((p) => p.problem.includes('generalize'))!.where).toBe(
+      'characters[0].description',
+    );
+    expect(
+      checkScript({ ...s, request: 'Picard, please' }).some((p) => p.problem.includes('generalize')),
+    ).toBe(false);
+    // Everyday software words are not franchise names.
+    s.characters[0]!.description = 'an enterprise architect who checks the line terminator';
+    expect(checkScript(s).some((p) => p.problem.includes('generalize'))).toBe(false);
+  });
+
+  test('the genre is recorded and sent to the image model with the archetype rule', () => {
+    const s = withGenre('Kaiju');
+    expect(comicSummary(s).genre).toBe('kaiju');
+    expect(pagePrompt(s)).toContain('Genre: Kaiju attack');
+    expect(artPrompt(s.panels[0]!, 0, s)).toContain('Genre: Kaiju attack');
+    expect(pagePrompt(s)).toContain('genre parody of familiar character types and settings is welcome');
+    expect(pagePrompt(withGenre())).not.toContain('Genre:');
+    // A user request decides the cast: the genre line no longer forbids named characters.
+    const asked = { ...s, request: 'the crew of a famous starship' };
+    expect(pagePrompt(asked)).toContain('Genre: Kaiju attack');
+    expect(pagePrompt(asked)).not.toContain("never any specific work's characters");
+  });
+
+  test('options rotate: unused first, per-branch order, everyday last, pins win', () => {
+    const ids = (r: string[], seed = 'a') => freshGenres(r, seed).map((g) => g.id);
+    expect(ids([])).toEqual(ids([]));
+    expect(ids([], 'a')).not.toEqual(ids([], 'b'));
+    expect(ids([]).at(-1)).toBe('everyday');
+    const used = ids(['heist', 'kaiju']);
+    expect(used.slice(-2)).toEqual(['kaiju', 'heist']);
+    expect(genreOptions(['heist'], { seed: 'x' }).map((g) => g.id)).not.toContain('heist');
+    expect(genreOptions([], { seed: 'x' })).toHaveLength(3);
+    expect(genreOptions([], { pinned: 'noir-detective' })[0]!.name).toBe('Noir detective');
+    expect(genreOptions([], { pinned: 'cozy bakery' })[0]!.id).toBe('cozy bakery');
+    for (const g of GENRES)
+      for (const style of g.styles) expect(styleById(style)?.id ?? `${g.id}: ${style}`).toBe(style);
+  });
+});
+
 describe('composition CLI and cache', () => {
-  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+  test('a comic needs a pull request behind it: no evidence, or a story about something else, is refused', () => {
     const repo = makeRepo();
     repo.commit('feature.ts', 'export const ready = true;', 'feat: ready');
+    const scratch = tempDir();
+    const env = {
+      ...process.env,
+      TRACETOON_CONFIG: join(scratch, 'config.json'),
+      CLAUDE_CONFIG_DIR: scratch,
+      CODEX_HOME: scratch,
+      GEMINI_HOME: scratch,
+      ANTIGRAVITY_HOME: scratch,
+      TRACETOON_GH_SCRIPT: resolve(import.meta.dir, 'fake-gh.ts'),
+      TRACETOON_CODEX_BIN: resolve(import.meta.dir, 'fake-codex.ts'),
+      FAKE_CODEX_LOG: join(scratch, 'codex.jsonl'),
+    };
+    writeFileSync(env.TRACETOON_CONFIG, JSON.stringify({ imageConsent: ['codex'] }));
+    const cli = (...args: string[]) => {
+      const r = spawnSync(process.execPath, [CLI, '--json', ...args], {
+        cwd: repo.root,
+        env,
+        encoding: 'utf8',
+      });
+      let json: any;
+      try {
+        json = JSON.parse(r.stdout);
+      } catch {
+        json = undefined;
+      }
+      return { code: r.status, json };
+    };
+    // A bare run: no digest, no diff, no context. Any script is refused.
+    const bare = cli('task', 'begin');
+    expect(bare.code).toBe(0);
+    writeFileSync(join(bare.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    for (const verb of ['art', 'prompts', 'render', 'reroll']) {
+      const r = cli('comic', verb, '--run', bare.json.run);
+      expect({ verb, code: r.code, errorCode: r.json?.errorCode }).toEqual({
+        verb,
+        code: 1,
+        errorCode: 'NO_PR_EVIDENCE',
+      });
+    }
+    expect(r_existsArt(bare.json.runDir)).toBe(false);
+    // A real run, but the story's terms never appear in the change: `comic art` won't draw it.
+    const d = cli('digest', '--offline');
+    expect(cli('context', '--offline').code).toBe(0);
+    writeFileSync(join(d.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    const about = cli('comic', 'art', '--provider', 'codex');
+    expect(about.code).toBe(1);
+    expect(about.json.errorCode).toBe('COMIC_NOT_ABOUT_THIS_PR');
+    expect(about.json.error).toContain('anchor terms');
+    expect(r_existsArt(d.json.runDir)).toBe(false);
+  });
+
+  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+    const repo = makeRepo();
+    // A comic is drawn only for a change it is about: the change uses the story's anchor term.
+    const term = example('comparison').anchor!.terms[0]!;
+    repo.commit('feature.ts', `export const ready = true; // ${term}`, 'feat: ready');
     const scratch = tempDir();
     const env = {
       ...process.env,
@@ -305,9 +499,13 @@ describe('composition CLI and cache', () => {
     expect(cli('comic', 'reroll', '--format', '4koma').json.error).toContain(
       'rewrite the story',
     );
-    expect(cli('comic', 'reroll', '--format', 'strip').code).toBe(0);
+    // A gag strip needs a setup, a build and a punchline: three beats or more.
+    expect(cli('comic', 'reroll', '--format', 'strip').json.error).toContain(
+      'rewrite the story',
+    );
+    expect(cli('comic', 'reroll', '--format', 'splash').code).toBe(0);
     const rerolled = JSON.parse(readFileSync(join(run, 'comic.json'), 'utf8'));
-    expect(rerolled.composition.family).toBe('sequence');
+    expect(rerolled.composition.family).toBe('hero-inset');
     expect(rerolled.composition.title.mode).toBe('none');
     expect(rerolled.layout).toBeUndefined();
     // Printing host-tool prompts cannot make old art current. Saving a fresh
@@ -358,7 +556,7 @@ describe('technical anchor', () => {
   test('a real term must be lettered so the picture ties back to the PR', () => {
     const s = example('single');
     expect(errors(checkScript(s))).toEqual([]);
-    s.panels[0]!.dialogue = s.panels[0]!.dialogue.filter((d) => d.kind !== 'label');
+    s.panels[0]!.dialogue = s.panels[0]!.dialogue.filter((d) => d.kind !== 'sign');
     const problems = errors(checkScript(s));
     expect(problems.map((p) => p.where)).toEqual(['anchor.terms']);
     expect(problems[0]!.problem).toContain('"open handle"');
@@ -403,21 +601,23 @@ describe('technical anchor', () => {
     );
   });
 
-  test('labels are short, point at something, and reach the prompt, transcript and overlay', () => {
+  test('signs are words in the scene; legacy labels warn and draw the same way', () => {
     const s = example('single');
-    const label = s.panels[0]!.dialogue.find((d) => d.kind === 'label')!;
-    expect(pagePrompt(s)).toContain(
-      'callout tag with a thin leader line pointing at the tiny open tap',
+    const sign = s.panels[0]!.dialogue.find((d) => d.kind === 'sign')!;
+    const prompt = pagePrompt(s);
+    expect(prompt).toContain(
+      'written on the tiny open tap as a natural part of the scene',
     );
-    expect(pagePrompt(s)).toContain('"open handle"');
-    expect(pagePrompt(s)).not.toContain('no extra labels');
-    expect(transcript(s)).toContain('[label → the tiny open tap: open handle]');
+    expect(prompt).toContain('"open handle"');
+    expect(prompt).not.toContain('leader line');
+    expect(prompt).not.toContain('typewriter');
+    expect(transcript(s)).toContain('[on the tiny open tap: open handle]');
     expect(composePage(s, [])).toContain('open handle');
-    label.text = 'a label that is far too long';
-    expect(where(s)).toContain('error panels[0].dialogue[1].text');
-    label.text = 'open handle';
-    delete label.points;
-    expect(where(s)).toContain('error panels[0].dialogue[1].points');
+    expect(where(s).filter((w) => w.startsWith('error'))).toEqual([]);
+    sign.kind = 'label';
+    expect(where(s)).toContain('warning panels[0].dialogue[1].kind');
+    expect(pagePrompt(s)).not.toContain('leader line');
+    expect(pagePrompt(s)).toContain('written on the tiny open tap');
   });
 
   test('the anchor is local reasoning: editing it keeps cached art', () => {

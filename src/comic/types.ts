@@ -43,20 +43,23 @@ export interface Character {
   description: string;
   /** Creative category, not an identity inferred from the description. */
   kind?: CastKind;
+  /** The archetype id this character was cast from (a genre with a generatedCast). */
+  archetype?: string;
 }
 
 export type CastKind = 'human' | 'creature' | 'object';
 export const CAST_KINDS: CastKind[] = ['human', 'creature', 'object'];
-export type StyleFamily =
-  | 'ink'
-  | 'flat-color'
-  | 'painted'
-  | 'print'
-  | 'dimensional'
-  | 'pixel'
-  | 'technical'
-  | 'custom';
-export const STYLE_FAMILIES: StyleFamily[] = [
+/** Comic traditions. The older visual families are still read from past PRs. */
+export const STYLE_FAMILIES = [
+  'webcomic',
+  'american',
+  'manga',
+  'euro',
+  'newspaper',
+  'indie',
+  'custom',
+] as const;
+export const LEGACY_STYLE_FAMILIES = [
   'ink',
   'flat-color',
   'painted',
@@ -64,7 +67,12 @@ export const STYLE_FAMILIES: StyleFamily[] = [
   'dimensional',
   'pixel',
   'technical',
-  'custom',
+] as const;
+export type StyleFamily =
+  (typeof STYLE_FAMILIES)[number] | (typeof LEGACY_STYLE_FAMILIES)[number];
+export const KNOWN_STYLE_FAMILIES: readonly StyleFamily[] = [
+  ...STYLE_FAMILIES,
+  ...LEGACY_STYLE_FAMILIES,
 ];
 export const LAYOUT_FAMILIES = [
   'single',
@@ -74,8 +82,23 @@ export const LAYOUT_FAMILIES = [
   'asymmetric',
   'hero-inset',
   'diagonal',
+  'tiered',
+  'slanted',
+  'splash',
+  'staggered',
+  'grid',
   'custom',
 ] as const;
+/** Families built for action: angled gutters, breakouts. A script with move or impact panels may use one instead of its assigned layout. */
+export const ACTION_FAMILIES = ['slanted', 'diagonal'] as const;
+export const MOTIONS = ['still', 'move', 'impact'] as const;
+export const DIRECTIONS = ['left', 'right', 'up', 'down', 'toward', 'away'] as const;
+export interface PanelMotion {
+  /** still: a calm beat; move: running, flying, chasing; impact: a hit, an explosion, a crash. */
+  kind: (typeof MOTIONS)[number];
+  /** Which way the motion goes on the page. */
+  direction?: (typeof DIRECTIONS)[number];
+}
 export type LayoutFamily = (typeof LAYOUT_FAMILIES)[number];
 export type TitleMode = 'none' | 'integrated' | 'heading';
 /** Coordinates are fractions of the page, before the branding footer. */
@@ -93,9 +116,13 @@ export interface PanelFrame extends FrameBounds {
   textBox?: FrameBounds;
   /** This later frame deliberately sits inside an earlier frame. */
   inset?: boolean;
+  /** A figure or effect in this panel bursts over the panel border. */
+  breakout?: boolean;
 }
 export interface Composition {
   family: LayoutFamily;
+  /** For the grid family: the tiled structure, e.g. "rows:1-2" (grid.ts). */
+  signature?: string;
   /** In story/reading order. Omit to use the family's geometry (except custom). */
   frames?: PanelFrame[];
   title: { mode: TitleMode; box?: FrameBounds };
@@ -103,12 +130,32 @@ export interface Composition {
 /** Only these compact creative choices are read back from published PRs. */
 export interface ComicSummary {
   style?: string;
+  /** The world it is set in: a genre id (genres.ts) or a short custom phrase. */
+  genre?: string;
   styleFamily?: StyleFamily;
   layoutFamily?: LayoutFamily;
+  /** The grid signature used, so the next comics get other structures. */
+  layoutSignature?: string;
   panelCount?: number;
   titleTreatment?: TitleMode;
   /** Missing means unknown; [] means deliberately characterless. */
   castKinds?: CastKind[];
+  /** The comic's invented character names, lowercased: later comics pick new ones. */
+  castNames?: string[];
+  /** How the lead looks, in a few words: later comics cast someone who looks different. */
+  leadLook?: string;
+  /** The genre meme used, so later comics are offered others. */
+  meme?: string;
+  /** The lead persona used, so later comics get another main character. */
+  lead?: string;
+  /** The cast preset used, so the genre's next comics get others. */
+  castPreset?: string;
+  /** The setting the host assigned (genre/settings.ts): out of rotation for the genre's next few comics. */
+  setting?: string;
+  /** The scene (pitch) the comic was built on: out of rotation for the genre's next few comics. */
+  pitch?: string;
+  /** The archetype ids on the page: out of rotation for the genre's next few comics. */
+  archetypes?: string[];
 }
 
 /** A character's place in one panel. */
@@ -130,18 +177,59 @@ export const DIALOGUE_KINDS = [
 ] as const;
 export type DialogueKind = (typeof DIALOGUE_KINDS)[number];
 
+/**
+ * The balloon's shape, which carries how a line is said: `shout` and `burst`
+ * spiky, `whisper` dashed, `thought` a cloud, `radio` jagged for screens,
+ * comms and machines. Plain `speech` when omitted.
+ */
+export const BALLOONS = ['speech', 'shout', 'burst', 'whisper', 'thought', 'radio'] as const;
+export type Balloon = (typeof BALLOONS)[number];
+/** How big a sound effect is drawn. */
+export const SFX_SIZES = ['small', 'big', 'huge'] as const;
+export type SfxSize = (typeof SFX_SIZES)[number];
+/** Drawn effects that show motion, force and feeling. */
+export const PANEL_EFFECTS = [
+  'speed-lines',
+  'impact-burst',
+  'focus-lines',
+  'motion-blur',
+  'emanata',
+  'shake',
+] as const;
+export type PanelEffect = (typeof PANEL_EFFECTS)[number];
+export const CAMERAS = [
+  'wide',
+  'medium',
+  'close',
+  'extreme-close',
+  'low-angle',
+  'high-angle',
+  'overhead',
+  'dutch',
+  'over-shoulder',
+  'silhouette',
+] as const;
+export type Camera = (typeof CAMERAS)[number];
+
 export interface Dialogue {
   /** A character's name, or "caption" for narration (also used for signs, screens and labels). */
   speaker: string;
   /** Exact words. With model lettering they are drawn into the art verbatim. */
   text: string;
   /**
-   * `sign`: words on something in the scene (a screen, a sign).
-   * `label`: a short callout tag that names what a drawn element stands for.
+   * `sign`: words that are part of the scene: on a screen, a mug, a box, a
+   * door, a T-shirt. Name that surface in `points`.
+   * `label`: deprecated pointer tag; drawn as words on the element it names.
    */
   kind?: DialogueKind;
-  /** For a `label`: the drawn element it points at. */
+  /** For a `sign`: the surface the words are written on (legacy `label`: the element). */
   points?: string;
+  /** Balloon shape for spoken lines; omitted means a plain speech balloon. */
+  balloon?: Balloon;
+  /** Words from `text` to letter bold or larger. */
+  emphasis?: string[];
+  /** For `sfx`: how big it is drawn. */
+  size?: SfxSize;
 }
 
 /** One drawn element and the real thing in the PR it stands for. */
@@ -163,12 +251,21 @@ export interface ComicAnchor {
   mapping: AnchorMapping[];
 }
 
+export const PANEL_BACKGROUNDS = ['detailed', 'soft', 'speed-lines'] as const;
+export type PanelBackground = (typeof PANEL_BACKGROUNDS)[number];
+
 export interface Panel {
   /** Optional story beat. */
   beat?: Beat;
   /** What the panel shows, in a sentence. */
   scene: string;
-  camera?: 'wide' | 'medium' | 'close';
+  camera?: Camera;
+  /** The background treatment, decided per panel: full detail, soft and out of focus, or speed lines. */
+  background?: PanelBackground;
+  /** Drawn effects: speed lines, an impact burst, sweat drops, a shaking frame. */
+  effects?: PanelEffect[];
+  /** The beat's motion: move and impact panels get angled frames and directional cues. */
+  motion?: PanelMotion;
   characters: PanelCharacter[];
   dialogue: Dialogue[];
   /** Optional extra direction for image models. */
@@ -194,6 +291,32 @@ export const PALETTES: Palette[] = ['full-color', 'bw-accent', 'duotone', 'limit
  */
 export interface ComicScript {
   v: 2;
+  /**
+   * The ids of the offered personas this comic casts (context genreOptions
+   * castOffer), when the chosen genre has a roster.
+   */
+  personas?: string[];
+  /** The id of the offered genre meme this comic uses (context genreOptions memeOffer), if any. */
+  meme?: string;
+  /** The one place the whole comic happens, decided by the author ("a mossy clearing in the forest"). */
+  place?: string;
+  /** The setting the host assigned (context genreOptions assignedSetting or settingOffer). */
+  setting?: string;
+  /** The cast preset this comic was cast from (context genreOptions generatedCast). */
+  castPreset?: string;
+  /** The picked pitch's scene id (context genreOptions pick), for a brainstormed comic. */
+  pitch?: string;
+  /** The picked gag's id (context genreOptions pick), for a brainstormed comic. */
+  gag?: string;
+  /** The main character: the lead persona's id and the name of its character in `characters`. */
+  lead?: { persona: string; name: string };
+  /** Things the image must not show, added after a misread review (misread.ts); go to the negative prompt. */
+  avoid?: string[];
+  /**
+   * The lead character's look in a few plain words (age, build, hair,
+   * clothes), as drawn. Recorded so later comics don't cast the same design.
+   */
+  leadLook?: string;
   /** Comic title (used in the PR and the transcript). */
   title: string;
   /** The big title drawn into the art; up to 6 words. Defaults to `title`. */
@@ -212,8 +335,20 @@ export interface ComicScript {
   anchor?: ComicAnchor;
   /** Page shape. Default: the format's. */
   aspect?: Aspect;
-  /** Any art style: an idea from styles.ts by id, or the agent's own description. */
+  /** Any art style: a comic preset from styles.ts by id, or the agent's own description. */
   style: string;
+  /**
+   * The world the comic is set in, chosen first: a genre id from genres.ts
+   * (offered in context.comic.genreOptions) or a short custom phrase.
+   * Required for composed scripts.
+   */
+  genre?: string;
+  /**
+   * What the user explicitly asked to see (a style, characters, a theme), in
+   * their words. Sent to the image model as the user's request; it overrides
+   * Tracetoon's own defaults, such as original-character designs.
+   */
+  request?: string;
   /** Color treatment. Default: the style's first palette, or full color. */
   palette?: Palette;
   /** One accent color for `bw-accent` / `duotone`, e.g. "red". */

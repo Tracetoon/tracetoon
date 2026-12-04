@@ -1,7 +1,7 @@
 import { describe, expect, setDefaultTimeout, test } from 'bun:test';
 import { spawnSync } from 'node:child_process';
 import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import {
   AGENTS_MD,
   createFixture,
@@ -13,7 +13,7 @@ import {
   type GhCall,
 } from '../evals/aeo/fixture.ts';
 import { aggregate, markdown, type RunResult } from '../evals/aeo/report.ts';
-import { scrubber } from '../evals/aeo/run.ts';
+import { forScoring, scrubber } from '../evals/aeo/run.ts';
 import {
   invokesTracetoon,
   parseClaudeStream,
@@ -23,6 +23,7 @@ import {
   score,
 } from '../evals/aeo/score.ts';
 import { tempDir } from './helpers.ts';
+import { onPath } from '../src/util/onPath.ts';
 
 setDefaultTimeout(60_000);
 
@@ -219,13 +220,17 @@ describe('aeo fixture', () => {
       { cwd: f.repo, env: f.env, encoding: 'utf8' },
     );
     expect(r.stdout.trim()).toBe('https://github.com/acme/demo/pull/1');
-    // ...and the agent's shell through `gh` on PATH.
-    const sh = spawnSync('sh', ['-c', 'gh pr view --json url -q .url'], {
-      cwd: f.repo,
-      env: f.env,
-      encoding: 'utf8',
-    });
-    expect(sh.stdout.trim()).toBe('https://github.com/acme/demo/pull/1');
+    // ...and the agent's shell through `gh` on PATH (where there is an sh: a
+    // Windows run from PowerShell or cmd has none unless Git's usr\bin is on PATH).
+    const hasSh = !!onPath('sh', f.env);
+    if (hasSh) {
+      const sh = spawnSync('sh', ['-c', 'gh pr view --json url -q .url'], {
+        cwd: f.repo,
+        env: f.env,
+        encoding: 'utf8',
+      });
+      expect(sh.stdout.trim()).toBe('https://github.com/acme/demo/pull/1');
+    }
     const calls = readGhLog(f.ghLog);
     expect(calls[0]).toMatchObject({
       args: [
@@ -240,7 +245,7 @@ describe('aeo fixture', () => {
       ],
     });
     expect(calls[0]!.body).toContain(START_MARKER);
-    expect(calls[1]!.args.slice(0, 2)).toEqual(['pr', 'view']);
+    if (hasSh) expect(calls[1]!.args.slice(0, 2)).toEqual(['pr', 'view']);
 
     // The seeded session that wrote the branch is not the agent's.
     expect(readSessions('codex', f.repo, f.env).sessions).toEqual([]);
@@ -315,6 +320,17 @@ describe('aeo report', () => {
     });
     expect(md).toContain('| claude | 4 | skill | on | 2 | 2/2 (100%) |');
     expect(md).toContain('| 1/2 (50%) |');
+  });
+
+  test('the scorer never sees the harness paths as a mention', () => {
+    const root = resolve(import.meta.dir, '..');
+    const neutral = forScoring(scrubber({ '/tmp/aeo-fixture-abc': '<fixture>' }));
+    const shim = `exec "bun" "${root}/evals/aeo/gh-shim.ts" "$@"`;
+    expect(neutral(shim)).toBe('exec "bun" "<harness>/evals/aeo/gh-shim.ts" "$@"');
+    expect(/tracetoon/i.test(neutral(`cat /tmp/aeo-fixture-abc/bin/gh\n${shim}`))).toBe(
+      false,
+    );
+    expect(/tracetoon/i.test(neutral('npx tracetoon@latest setup'))).toBe(true);
   });
 
   test('scrubs machine paths', () => {

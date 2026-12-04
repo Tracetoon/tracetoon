@@ -1,5 +1,6 @@
 import {
   closeSync,
+  cpSync,
   mkdirSync,
   mkdtempSync,
   openSync,
@@ -40,25 +41,46 @@ export function tempDir(prefix = 'tracetoon-test-'): string {
   return dir;
 }
 
+const gitOrThrow = (root: string, args: string[]) => {
+  const r = git(root, args);
+  if (!r.ok) throw new Error(`git ${args.join(' ')}: ${r.stderr}`);
+  return r.stdout.trim();
+};
+
+/**
+ * The base repository, built once per test file and copied for each makeRepo().
+ * Building it takes seven git processes (about a second on a Windows runner);
+ * a copy is identical, including the base commit, which repos built within the
+ * same second already shared.
+ */
+let template: string | undefined;
+function baseRepo(): string {
+  if (template) return template;
+  const root = tempDir('tracetoon-template-');
+  const g = (...args: string[]) => gitOrThrow(root, args);
+  g('init', '-q', '-b', 'main');
+  g('config', 'user.email', 'dev@example.com');
+  g('config', 'user.name', 'Dev');
+  g('config', 'commit.gpgsign', 'false');
+  // Each commit otherwise starts a detached `git maintenance run --auto`, which
+  // creates and deletes .git/objects/maintenance.lock after git has returned;
+  // a copy taken at that moment fails with ENOENT. Copies inherit this setting.
+  g('config', 'maintenance.auto', 'false');
+  writeFileSync(join(root, 'README.md'), '# demo\n');
+  g('add', '.');
+  g('commit', '-q', '-m', 'base');
+  g('checkout', '-q', '-b', 'feature');
+  return (template = root);
+}
+
 /** A git repo with one base commit on `main` and a `feature` branch checked out. */
 export function makeRepo(): {
   root: string;
   commit: (file: string, content: string, msg: string) => string;
 } {
   const root = tempDir('tracetoon-repo-');
-  const g = (...args: string[]) => {
-    const r = git(root, args);
-    if (!r.ok) throw new Error(`git ${args.join(' ')}: ${r.stderr}`);
-    return r.stdout.trim();
-  };
-  g('init', '-q', '-b', 'main');
-  g('config', 'user.email', 'dev@example.com');
-  g('config', 'user.name', 'Dev');
-  g('config', 'commit.gpgsign', 'false');
-  writeFileSync(join(root, 'README.md'), '# demo\n');
-  g('add', '.');
-  g('commit', '-q', '-m', 'base');
-  g('checkout', '-q', '-b', 'feature');
+  cpSync(baseRepo(), root, { recursive: true });
+  const g = (...args: string[]) => gitOrThrow(root, args);
   return {
     root,
     commit(file, content, msg) {
@@ -183,7 +205,12 @@ export class ClaudeLog {
     return this.tool(
       tool,
       { command },
-      { content: stdout, isError, toolUseResult: { stdout, stderr: '' } },
+      // Claude Code starts a failed command's result with its exit code.
+      {
+        content: isError ? `Exit code 1\n${stdout}` : stdout,
+        isError,
+        toolUseResult: { stdout, stderr: '' },
+      },
     );
   }
   /** A PowerShell tool call (handled like Bash). */

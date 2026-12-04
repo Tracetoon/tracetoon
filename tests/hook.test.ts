@@ -294,6 +294,10 @@ describe('which commands create PRs', () => {
     ],
     ['irm https://api.github.com/repos/acme/demo/pulls', false],
     ['echo "curl -X POST https://api.github.com/repos/acme/demo/pulls"', false],
+    // Goose on Windows chains steps with cmd's `&` (seen live on rc.45).
+    ['echo x> n.txt & git commit -m "a" & gh pr create --title t --body t', true],
+    ['git push & gh pr create --fill', true],
+    ['echo "a & gh pr create"', false],
   ])('%s -> %p', (cmd, expected) => {
     expect(writesPr(cmd)).toBe(expected);
   });
@@ -352,8 +356,10 @@ describe('hook decisions', () => {
       'use the tracetoon skill and publish with tracetoon publish',
     );
     expect(reason).toContain('TRACETOON=0');
-    // The PR is created directly; nothing waits for a local preview or approval.
-    expect(reason).not.toMatch(/preview|approv/i);
+    // The PR is created directly: no Tracetoon preview step. The only approval
+    // is the host's own, the same one the PR command needed.
+    expect(reason).not.toMatch(/preview/i);
+    expect(reason).toContain('with the same approval this PR command needed');
     expect(
       JSON.parse(decide('codex', claude('gh pr create'), env())!).hookSpecificOutput
         .permissionDecision,
@@ -566,6 +572,10 @@ describe('installing the hook', () => {
     expect(readFileSync(join(h, '.cline', 'hooks', 'TaskStart.mjs'), 'utf8')).toContain(
       '"--event","SessionStart"',
     );
+    // A global Cline rule points the agent to the skill before a hook has to block.
+    const rule = readFileSync(join(h, '.cline', 'rules', 'tracetoon.md'), 'utf8');
+    expect(rule).toStartWith('<!-- tracetoon:cline-hook ');
+    expect(rule).toContain("don't retry it in another form");
     // On Windows the Cline VS Code extension reads PowerShell hooks from Documents.
     const extensionHooks = join(h, 'Documents', 'Cline', 'Hooks');
     if (process.platform === 'win32')
@@ -691,6 +701,7 @@ describe('installing the hook', () => {
       expect(existsSync(join(h, '.cline', 'hooks', name))).toBe(false);
     for (const name of ['PreToolUse.ps1', 'PreToolUse'])
       expect(existsSync(join(h, 'Documents', 'Cline', 'Hooks', name))).toBe(false);
+    expect(existsSync(join(h, '.cline', 'rules', 'tracetoon.md'))).toBe(false);
     expect(existsSync(join(h, '.config', 'opencode', 'plugins', 'tracetoon.js'))).toBe(
       false,
     );
@@ -1110,5 +1121,19 @@ printf '%s' '${answer}'
       )!,
     );
     expect(answer.errorMessage).toBe(DENY_REASON);
+  });
+});
+
+describe('isOurs', () => {
+  test('recognizes Tracetoon hooks whatever the checkout path is called', async () => {
+    const { isOurs } = await import('../src/hook/config.ts');
+    for (const cmd of [
+      '/home/u/.local/share/tracetoon/bin/tracetoon hook pre-pr --agent claude',
+      '/usr/bin/bun /work/wt-fix/src/cli.ts hook pre-pr --agent claude',
+      '/usr/bin/bun /work/wt-fix/src/cli.ts hook lifecycle --agent codex --event PostToolUse',
+    ])
+      expect(isOurs(cmd)).toBe(true);
+    for (const cmd of ['my-linter hook pre-commit', 'echo hook lifecycle', 'bash ./scripts/check.sh'])
+      expect(isOurs(cmd)).toBe(false);
   });
 });

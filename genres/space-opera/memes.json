@@ -1,0 +1,3143 @@
+[
+  {
+    "id": "so-001",
+    "name": "The shocking parentage reveal",
+    "allusion": "A masked dark lord with rasping mechanical breath interrupts a duel to reveal an absurd family tie to the hero ('No... I am your upstream').",
+    "cues": [
+      "Black-clad masked figure with audible mechanical breathing",
+      "Gloved hand held out mid-confession",
+      "Hero's anguished 'Nooo!' in reply"
+    ],
+    "series": "Star Wars: Episode V – The Empire Strikes Back",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/luke-i-am-your-father"
+    },
+    "suits": [
+      "N01",
+      "M05",
+      "P19",
+      "M26"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "so-002",
+    "name": "The mystic farewell blessing",
+    "allusion": "Crewmates send each other off with a solemn blessing invoking the galaxy's unseen mystic energy, bent to the task at hand ('May the build be with you').",
+    "cues": [
+      "Solemn parting nod or clasped hands",
+      "Blessing balloon naming the task",
+      "Departing ship or pilot climbing aboard"
+    ],
+    "series": "Star Wars (franchise-wide)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/may-the-force-be-with-you-may-the-4th-be-with-you"
+    },
+    "suits": [
+      "P20",
+      "M05",
+      "P19",
+      "M23",
+      "P08",
+      "M22"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "so-003",
+    "name": "The admiral's trap alarm",
+    "allusion": "A big-eyed aquatic fleet admiral realises mid-battle that the whole setup is an ambush and bellows a twisted warning ('It's a config trap!').",
+    "cues": [
+      "Bulbous-eyed aquatic officer at a command console",
+      "Enemy fleet appearing on the viewscreen",
+      "Short alarmed shout filling the balloon"
+    ],
+    "series": "Star Wars: Episode VI – Return of the Jedi",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-a-trap"
+    },
+    "suits": [
+      "P42",
+      "N16",
+      "M11"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-004",
+    "name": "Not the bugs you're looking for",
+    "allusion": "A hooded mystic waves two fingers at a checkpoint guard, who blankly repeats the suggestion ('These aren't the bugs you're looking for').",
+    "cues": [
+      "Casual two-finger hand wave",
+      "Glazed guard echoing the words",
+      "Suspicious cargo and robots in plain sight"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/these-are-not-the-droids-you-are-looking-for"
+    },
+    "suits": [
+      "P20",
+      "N08",
+      "N19",
+      "P19",
+      "P03"
+    ],
+    "requires": [
+      "mystic_power"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-005",
+    "name": "A disturbing lack of faith",
+    "allusion": "On a catwalk above a battle station's glowing reactor shaft, a swaggering officer mocks the masked dark lord's old mystic ways; the lord raises a gloved hand in a slow pinch, and in the comic the gesture only mutes the officer's comm badge mid-boast.",
+    "cues": [
+      "Swaggering officer on a catwalk over a glowing reactor shaft",
+      "Gloved hand raised in a pinching gesture",
+      "Officer suddenly speechless, comm badge squealing"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/darth-vaders-i-find-your-lack-of-faith-disturbing"
+    },
+    "suits": [
+      "N01",
+      "M13",
+      "M07",
+      "N02"
+    ],
+    "requires": [
+      "mystic_power"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-006",
+    "name": "The unbothered 'well, hello'",
+    "allusion": "A calm bearded mentor drops into a room full of trouble and greets it with a warm, unbothered hello; the villain answers with delighted, formal recognition.",
+    "cues": [
+      "Mentor dropping in from above",
+      "Relaxed smile and small wave",
+      "Villain's gleeful formal reply"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hello-there"
+    },
+    "suits": [
+      "P20",
+      "M08",
+      "N10",
+      "N01"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "so-007",
+    "name": "Claiming the high ground",
+    "allusion": "One duelist stands on a higher ledge and declares the fight over purely on elevation, while the rival below insists on trying anyway ('It's over! I have the higher test coverage').",
+    "cues": [
+      "One figure uphill, the other below",
+      "Smug declaration of positional advantage",
+      "Rival crouched to leap anyway"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-have-the-high-ground"
+    },
+    "suits": [
+      "P20",
+      "P19",
+      "M08",
+      "N01"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-008",
+    "name": "A grievance against something that gets everywhere",
+    "allusion": "A brooding young hero earnestly confesses his hatred of some ubiquitous nuisance ('It's coarse, it's irritating, and it's in every config file') to a politely baffled companion.",
+    "cues": [
+      "Moody young hero gazing at a scenic view",
+      "Overly earnest confession",
+      "Companion's polite blank stare"
+    ],
+    "series": "Star Wars: Episode II – Attack of the Clones",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-dont-like-sand"
+    },
+    "suits": [
+      "P19",
+      "M05",
+      "M22",
+      "P44",
+      "M26"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "so-009",
+    "name": "The lightning-handed power boast",
+    "allusion": "A cackling hooded elder fires lightning from both hands and screams about the unlimited power at his command (compute, budget, admin rights).",
+    "cues": [
+      "Hood shadowing a gleeful wrinkled face",
+      "Lightning arcing from both hands",
+      "Shouted all-caps boast"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/darth-sidious-unlimited-power"
+    },
+    "suits": [
+      "N02",
+      "N12",
+      "N06"
+    ],
+    "requires": [
+      "mystic_power"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "so-010",
+    "name": "Have you heard the tragedy?",
+    "allusion": "A smooth elder statesman leans over in a dim theatre box and asks whether you've heard the tragedy of an obscure sage — 'it's not a story the maintainers would tell you'.",
+    "cues": [
+      "Dim opera box with shimmering stage lights",
+      "Conspiratorial lean-in",
+      "Long rambling legend in the balloon"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-tragedy-of-darth-plagueis-the-wise"
+    },
+    "suits": [
+      "N02",
+      "N15",
+      "P19",
+      "N21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-011",
+    "name": "I am the governing body",
+    "allusion": "When told a decision isn't his to make, an ambitious leader declares that he himself is the institution ('I am the code owners').",
+    "cues": [
+      "Elder councillor saying 'not yet'",
+      "Sinister self-satisfied grin",
+      "One-line declaration of total authority"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-am-the-senate"
+    },
+    "suits": [
+      "N02",
+      "N18",
+      "N12",
+      "N17"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-012",
+    "name": "Who fired first?",
+    "allusion": "A rogue smuggler captain settles a cantina-booth standoff with a bounty hunter before the other side can act, and onlookers argue forever about who fired first.",
+    "cues": [
+      "Smuggler and alien bounty hunter facing off across a booth",
+      "Smoking blaster under the table",
+      "Bystanders arguing over the order of events"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope (Special Edition change)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/han-shot-first"
+    },
+    "suits": [
+      "M04",
+      "N09",
+      "N24",
+      "M10",
+      "N04"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-013",
+    "name": "The clan creed echoed in unison",
+    "allusion": "An armored clan member answers every question with the creed, and the whole helmeted clan solemnly echoes it in unison, even about something trivial.",
+    "cues": [
+      "Full-face helmet and battered armor",
+      "Solemn unison chant from several helmets",
+      "Trivial custom treated as sacred creed"
+    ],
+    "series": "The Mandalorian",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/this-is-the-way"
+    },
+    "suits": [
+      "M09",
+      "N09",
+      "N22",
+      "P12",
+      "P21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-014",
+    "name": "The tiny foundling who presses every button",
+    "allusion": "A tiny big-eared foundling with huge innocent eyes sips broth, eats what it shouldn't and pulls the one lever it was told not to touch.",
+    "cues": [
+      "Tiny big-eared creature in an oversized robe",
+      "Huge innocent eyes",
+      "Forbidden lever, knob or snack being grabbed"
+    ],
+    "series": "The Mandalorian",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/baby-yoda-grogu"
+    },
+    "suits": [
+      "P27",
+      "M09",
+      "P39"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-015",
+    "name": "The dormant order is executed",
+    "allusion": "A shadowy figure on a hologram calmly speaks an order number, and every loyal helper turns in unison; in the comic, every bot flips to a new policy at once.",
+    "cues": [
+      "Small hologram of a hooded figure",
+      "Single line naming a numbered order",
+      "Row of identical helpers turning in unison"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/execute-order-66"
+    },
+    "suits": [
+      "N02",
+      "N08",
+      "M14",
+      "P30",
+      "N05"
+    ],
+    "requires": [
+      "clone_army"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "so-016",
+    "name": "The smile that fades on the second ask",
+    "allusion": "Four beats: one partner announces a plan, the other smiles 'for the better, right?', the first says nothing, and the smile fades as the question is repeated.",
+    "cues": [
+      "Sunny two-shot of a pair",
+      "Hopeful smile that fades in the last panel",
+      "Same question asked twice"
+    ],
+    "series": "Star Wars: Episode II – Attack of the Clones",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/for-the-better-right"
+    },
+    "suits": [
+      "P19",
+      "M22",
+      "P44",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-017",
+    "name": "Somehow, the villain returned",
+    "allusion": "A pilot flatly reports that the long-defeated villain is back, with no explanation offered ('Somehow, the deprecated module returned').",
+    "cues": [
+      "Matter-of-fact comm call",
+      "Caption that explains nothing",
+      "Old villain's silhouette looming again"
+    ],
+    "series": "Star Wars: Episode IX – The Rise of Skywalker",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/somehow-palpatine-returned"
+    },
+    "suits": [
+      "M06",
+      "P08",
+      "N02",
+      "N10",
+      "N14"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-018",
+    "name": "The mentor's chosen-one lament",
+    "allusion": "An anguished mentor cries out that the protégé was supposed to fix things, not break them ('You were supposed to fix the pipeline, not break it!').",
+    "cues": [
+      "Mentor on higher ground, tearful",
+      "Protégé out of reach",
+      "Shouted accusation of broken destiny"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-were-the-chosen-one"
+    },
+    "suits": [
+      "P20",
+      "M08",
+      "P19",
+      "N01"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-019",
+    "name": "The holographic plea for help",
+    "allusion": "A flickering little hologram of a leader begs a stranger for help on a loop ('Help me, on-call engineer, you're my only hope').",
+    "cues": [
+      "Small blue flickering hologram",
+      "Small projector robot",
+      "Same plea looping again"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/help-me-obi-wan-kenobi-youre-my-only-hope"
+    },
+    "suits": [
+      "N28",
+      "M08",
+      "P20",
+      "P03",
+      "P44"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "so-020",
+    "name": "The opening text crawl",
+    "allusion": "The comic opens with slanted yellow text crawling into starry space, framing a minor dispute as galactic political drama.",
+    "cues": [
+      "Slanted yellow text receding into the stars",
+      "Episode number and grand title",
+      "Pompous summary of a tiny conflict"
+    ],
+    "series": "Star Wars (franchise-wide)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/star-wars-opening-crawl"
+    },
+    "suits": [
+      "M23",
+      "M22",
+      "N02",
+      "M05"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "so-021",
+    "name": "The ominous brass march",
+    "allusion": "When the boss strides in, everyone hums a heavy, doom-laden brass march under their breath.",
+    "cues": [
+      "Dun-dun-dun music notes in balloons",
+      "Imposing figure striding forward",
+      "Crowd parting nervously"
+    ],
+    "series": "Star Wars: Episode V – The Empire Strikes Back",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-imperial-march"
+    },
+    "suits": [
+      "N01",
+      "N02",
+      "N03",
+      "N08"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "so-022",
+    "name": "The recurring bad feeling",
+    "allusion": "Someone always mutters that they have a bad feeling about this deploy right before everything goes wrong.",
+    "cues": [
+      "Nervous glance down a dark corridor",
+      "Worried muttered line",
+      "Trouble already visible behind them"
+    ],
+    "series": "Star Wars (recurring line, e.g. The Empire Strikes Back)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Star_Wars:_Episode_V_%E2%80%93_The_Empire_Strikes_Back"
+    },
+    "suits": [
+      "M04",
+      "P23",
+      "P37",
+      "P02",
+      "M05",
+      "P42"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-023",
+    "name": "Don't quote the odds at the captain",
+    "allusion": "A fussy etiquette robot recites precise survival odds while the rogue captain dives into danger anyway ('Never tell me the flaky-test rate').",
+    "cues": [
+      "Fussy robot reciting a long number",
+      "Pilot waving it off with a grin",
+      "Asteroids or obstacles dead ahead"
+    ],
+    "series": "Star Wars: Episode V – The Empire Strikes Back",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Star_Wars:_Episode_V_%E2%80%93_The_Empire_Strikes_Back"
+    },
+    "suits": [
+      "P02",
+      "P16",
+      "M04",
+      "M06",
+      "P09",
+      "P01"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-024",
+    "name": "The 'moon' that isn't",
+    "allusion": "A mentor squints at a distant grey sphere and realises it is something far bigger and worse ('That's no moon. That's the monorepo').",
+    "cues": [
+      "Grey sphere in the distance",
+      "Dawning dread on the crew",
+      "Ship being pulled toward it"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Star_Wars_Episode_IV:_A_New_Hope"
+    },
+    "suits": [
+      "P20",
+      "M04",
+      "M05",
+      "P01",
+      "N30"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-025",
+    "name": "The legion that can't hit anything",
+    "allusion": "Rows of faceless armored troopers fire hundreds of shots down a corridor and miss everyone.",
+    "cues": [
+      "Faceless helmeted troopers in a firing line",
+      "Bolts everywhere but on target",
+      "Heroes strolling through unscathed"
+    ],
+    "series": "Star Wars (franchise-wide fan joke)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.inverse.com/entertainment/stormtroopers-mandalorian-and-grogu"
+    },
+    "suits": [
+      "N08",
+      "P30",
+      "M13",
+      "M04",
+      "P23"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "so-026",
+    "name": "The one tiny design flaw",
+    "allusion": "An unstoppable battle station has one tiny unshielded vent leading straight to its core, and a single small fighter lines up the shot.",
+    "cues": [
+      "Gigantic spherical station",
+      "Tiny glowing vent target",
+      "Lone fighter lining up the shot"
+    ],
+    "series": "Star Wars: Episode IV – A New Hope",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Death_Star"
+    },
+    "suits": [
+      "M06",
+      "P08",
+      "M05",
+      "P10",
+      "P26"
+    ],
+    "requires": [
+      "planet_killer_superweapon"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-027",
+    "name": "Frozen in a slab",
+    "allusion": "A rogue is frozen mid-gesture in a dark slab and hung up as a crime lord's wall decoration (or a frozen branch nobody dares to merge).",
+    "cues": [
+      "Figure frozen in a slab with hands raised",
+      "Steam and freezing machinery",
+      "Smug collector admiring the piece"
+    ],
+    "series": "Star Wars: Episode V – The Empire Strikes Back",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Han_Solo"
+    },
+    "suits": [
+      "N04",
+      "M04",
+      "N09",
+      "P44",
+      "M18"
+    ],
+    "requires": [
+      "cryo_freezing"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-028",
+    "name": "On the council, but not a master",
+    "allusion": "A hotshot is given a seat on the council but denied the title, and is outraged ('You can review, but you can't approve').",
+    "cues": [
+      "Circle of seated elders",
+      "Young hothead standing in protest",
+      "Elder's calm 'take a seat' gesture"
+    ],
+    "series": "Star Wars: Episode III – Revenge of the Sith",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/we-do-not-grant-you-the-rank-of-master"
+    },
+    "suits": [
+      "P19",
+      "P20",
+      "N27",
+      "N18"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-029",
+    "name": "The old clearance code that still works",
+    "allusion": "A stolen shuttle transmits an outdated clearance code; tense officers wait, then wave it through ('It's an older token, but it checks out').",
+    "cues": [
+      "Nervous bridge officers at a console",
+      "Small shuttle requesting passage",
+      "Relieved approval line"
+    ],
+    "series": "Star Wars: Episode VI – Return of the Jedi",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-an-older-meme-but-it-checks-out"
+    },
+    "suits": [
+      "M23",
+      "M04",
+      "N19",
+      "N08",
+      "M13"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-030",
+    "name": "The dark side has cookies",
+    "allusion": "A hooded villain tries to recruit heroes to the dark side with a plate of fresh cookies.",
+    "cues": [
+      "Hooded figure beckoning",
+      "Plate of cookies held out",
+      "Tempted hero hesitating"
+    ],
+    "series": "Star Wars (fan catchphrase)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/come-to-the-dark-side"
+    },
+    "suits": [
+      "N02",
+      "N01",
+      "N15",
+      "P19",
+      "M05"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-031",
+    "name": "Live long and merge",
+    "allusion": "A pointed-eared science officer gives the split-finger salute and a twisted blessing ('Live long and merge').",
+    "cues": [
+      "Split-finger hand salute",
+      "Calm, composed face",
+      "Twisted blessing balloon"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Vulcan_salute"
+    },
+    "suits": [
+      "P04",
+      "N21",
+      "M02",
+      "P15"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "so-032",
+    "name": "Beam me out of here",
+    "allusion": "A captain cornered on an alien world by an over-friendly swamp creature taps a communicator and begs the engineer to teleport them out ('Beam me out of this merge conflict').",
+    "cues": [
+      "Tap on a chest communicator",
+      "Shimmering teleport sparkle",
+      "Captain knee-deep in an alien swamp with a creature hugging him"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Beam_me_up,_Scotty"
+    },
+    "suits": [
+      "M01",
+      "P06",
+      "P40",
+      "M27",
+      "M02"
+    ],
+    "requires": [
+      "teleporter"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-033",
+    "name": "Resistance is pointless",
+    "allusion": "A cyborg collective announces in one droning voice that resistance is futile and you will be assimilated (into the new process).",
+    "cues": [
+      "Grey cyborg drones with blinking implants",
+      "Many-voiced droning announcement",
+      "Geometric hive ship or corridor"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Resistance_is_futile"
+    },
+    "suits": [
+      "N05",
+      "M14",
+      "P30",
+      "M02"
+    ],
+    "requires": [
+      "hive_mind_collective"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "so-034",
+    "name": "The captain's facepalm",
+    "allusion": "A bald, dignified starship captain buries his face in his hand at the crew's latest blunder.",
+    "cues": [
+      "Dignified captain in uniform",
+      "Face buried in one hand",
+      "Visible blunder in the background"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/facepalm"
+    },
+    "suits": [
+      "M02",
+      "M28",
+      "M03",
+      "P41"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "so-035",
+    "name": "The grand opening narration",
+    "allusion": "A sonorous captain's narration opens the comic, casting a mundane task as a five-year mission to boldly go where no reviewer has gone before.",
+    "cues": [
+      "Ship swooshing across a starfield",
+      "Grand voice-over caption box",
+      "Mundane mission named in heroic terms"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Where_no_man_has_gone_before"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M20",
+      "M21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-036",
+    "name": "The enraged scream of a name",
+    "allusion": "A captain clenches his fists and screams one name to the heavens in an echoing, endless howl (the name of a flaky service, perhaps).",
+    "cues": [
+      "Clenched fists and gritted teeth",
+      "Head tilted back in a howl",
+      "Elongated name echoing across the panel"
+    ],
+    "series": "Star Trek II: The Wrath of Khan",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/khan"
+    },
+    "suits": [
+      "M01",
+      "N10",
+      "M20"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-037",
+    "name": "Doomed in a red shirt",
+    "allusion": "An unnamed crewman in a red uniform joins the away team and everyone, including him, knows how this ends (in the comic: he just gets slimed).",
+    "cues": [
+      "Nameless crewman in a red shirt",
+      "Away team on an alien planet",
+      "Crew exchanging knowing looks"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Redshirt_(stock_character)"
+    },
+    "suits": [
+      "P37",
+      "P36",
+      "M01",
+      "P23"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "so-038",
+    "name": "Make it ship",
+    "allusion": "A dignified captain settles an argument with a two-word order and a hand gesture ('Make it ship'), then orders hot tea from the food synthesizer.",
+    "cues": [
+      "Captain seated with a pointing gesture",
+      "Two-word command balloon",
+      "Tea cup from a wall synthesizer"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Jean-Luc_Picard"
+    },
+    "suits": [
+      "M02",
+      "P41",
+      "M28",
+      "M03",
+      "M01"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-039",
+    "name": "He's dead, it's dead",
+    "allusion": "The ship's doctor kneels, checks a scanner and gravely declares it dead (the server, the plant, the feature).",
+    "cues": [
+      "Doctor kneeling beside a fallen object",
+      "Handheld medical scanner",
+      "Grave flat pronouncement"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hes-dead-jimits-dead-jim"
+    },
+    "suits": [
+      "P05",
+      "P14",
+      "M01"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-040",
+    "name": "I'm a doctor, not a...",
+    "allusion": "A cranky ship's doctor protests being asked to do a job far outside medicine ('I'm a doctor, not a database administrator!').",
+    "cues": [
+      "Exasperated doctor with a medical scanner",
+      "Absurd non-medical task",
+      "Captain making the request"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dammit-jim-im-a-doctor-not-a-x"
+    },
+    "suits": [
+      "P05",
+      "P14",
+      "M01",
+      "M15"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-041",
+    "name": "The shoulder pinch",
+    "allusion": "A calm science officer drops a troublemaker with a gentle pinch at the base of the neck, then straightens his tunic.",
+    "cues": [
+      "Hand on the side of someone's neck",
+      "Target folding into a nap",
+      "Officer's untroubled expression"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Vulcan_(Star_Trek)"
+    },
+    "suits": [
+      "P04",
+      "P15",
+      "P41"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-042",
+    "name": "Captain's log, supplemental",
+    "allusion": "The comic is narrated as a dated captain's log with a long decimal date, recounting a trivial crisis with great gravity while the captain is still mid-adventure.",
+    "cues": [
+      "Log caption with a long decimal date",
+      "Captain dictating into a chest communicator while climbing an alien cliff",
+      "Trivial crisis described gravely"
+    ],
+    "series": "Star Trek (franchise-wide)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Stardate"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M20"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-043",
+    "name": "The unimpressed eyebrow",
+    "allusion": "A pointed-eared science officer raises one eyebrow at illogic and pronounces it 'fascinating... ly wrong'.",
+    "cues": [
+      "One sharply raised eyebrow",
+      "Arms folded or hands behind back",
+      "Something illogical in front of him"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/spock-is-not-impressed"
+    },
+    "suits": [
+      "P04",
+      "P15",
+      "P11",
+      "N21"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-044",
+    "name": "The miracle-worker engineer",
+    "allusion": "The chief engineer insists the repair will take hours, then does it in minutes, padding every estimate to keep the miracle-worker reputation ('I'm giving the build server all it's got!').",
+    "cues": [
+      "Engineer in a sparking engine room",
+      "Captain demanding more power",
+      "Inflated estimate shouted over the alarms"
+    ],
+    "series": "Star Trek: The Original Series",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Montgomery_Scott"
+    },
+    "suits": [
+      "P06",
+      "P40",
+      "P07",
+      "M01"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-045",
+    "name": "The evil twin with a goatee",
+    "allusion": "A mirror-universe double of a crewmate turns up identical except for a sinister goatee and a sash.",
+    "cues": [
+      "Two identical crewmates side by side",
+      "One with a pointy goatee",
+      "Sinister insignia or sash"
+    ],
+    "series": "Star Trek: The Original Series ('Mirror, Mirror')",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mirror,_Mirror_(Star_Trek:_The_Original_Series)"
+    },
+    "suits": [
+      "P04",
+      "P41",
+      "M07",
+      "N14"
+    ],
+    "requires": [
+      "mirror_universe"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-046",
+    "name": "The unwinnable test",
+    "allusion": "Cadets face a training simulation designed to be unwinnable, and one of them quietly reprograms the test to win it.",
+    "cues": [
+      "Simulator bridge full of cadets",
+      "'No-win scenario' readout",
+      "Smug cadet with a quiet code patch"
+    ],
+    "series": "Star Trek II: The Wrath of Khan",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Kobayashi_Maru"
+    },
+    "suits": [
+      "M12",
+      "N23",
+      "M01",
+      "P38",
+      "M07"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-047",
+    "name": "The cute fuzzballs multiply",
+    "allusion": "Someone brings one purring fuzzball aboard; by the next panel they fill every console, bunk and storage bay.",
+    "cues": [
+      "One cute purring fuzzball",
+      "Dozens then hundreds of them",
+      "Captain buried to the waist"
+    ],
+    "series": "Star Trek: The Original Series ('The Trouble with Tribbles')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Trouble_with_Tribbles"
+    },
+    "suits": [
+      "N31",
+      "M01",
+      "M28",
+      "P39",
+      "N14",
+      "P43"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-048",
+    "name": "The simulation room malfunction",
+    "allusion": "A recreational simulation room glitches, the safety protocols switch off, and the cosy fantasy turns into a real menace.",
+    "cues": [
+      "Holographic grid walls behind the scenery",
+      "'Safeties offline' warning",
+      "Fantasy character suddenly dangerous"
+    ],
+    "series": "Star Trek: The Next Generation (recurring)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Holodeck"
+    },
+    "suits": [
+      "P14",
+      "M15",
+      "P15",
+      "P06",
+      "P40"
+    ],
+    "requires": [
+      "simulation_room"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-049",
+    "name": "The arms-out 'what the...'",
+    "allusion": "A captain spreads both arms wide in pure exasperation at something nonsensical.",
+    "cues": [
+      "Both arms flung out wide",
+      "Pained incredulous face",
+      "Absurd thing in front of him"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/annoyed-picard"
+    },
+    "suits": [
+      "M02",
+      "M28",
+      "P41",
+      "M03"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-050",
+    "name": "Many outweigh the few",
+    "allusion": "A logical officer explains that the needs of the many outweigh one person's pet feature, and calmly cuts it from the release.",
+    "cues": [
+      "Logical officer explaining calmly",
+      "Balance scale tipping toward 'many'",
+      "One crewmate's pet feature crossed out"
+    ],
+    "series": "Star Trek II: The Wrath of Khan",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Star_Trek_II:_The_Wrath_of_Khan"
+    },
+    "suits": [
+      "P04",
+      "M03",
+      "M02",
+      "P15"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-051",
+    "name": "Speaking only in metaphor",
+    "allusion": "An alien captain communicates only in references to their own legends ('Two engineers, at the deploy, their pipeline green'), and the human captain finally answers in kind.",
+    "cues": [
+      "Alien speaking in name-and-place phrases",
+      "Confused human captain",
+      "Campfire bonding moment"
+    ],
+    "series": "Star Trek: The Next Generation ('Darmok')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Darmok"
+    },
+    "suits": [
+      "P34",
+      "M02",
+      "N21",
+      "N22"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-052",
+    "name": "Counting the lights under interrogation",
+    "allusion": "Under interrogation, a defiant captain refuses to agree to an obvious falsehood and keeps insisting on what he can count ('There are FOUR failing tests!').",
+    "cues": [
+      "Row of glaring lights or readouts",
+      "Smug interrogator",
+      "Defiant captain shouting the true count"
+    ],
+    "series": "Star Trek: The Next Generation ('Chain of Command')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Chain_of_Command_(Star_Trek:_The_Next_Generation)"
+    },
+    "suits": [
+      "M02",
+      "N03",
+      "N15",
+      "M13"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-053",
+    "name": "Swinging a leg over the chair",
+    "allusion": "A tall, bearded first officer refuses to sit like a normal person and swings one leg over the back of every chair.",
+    "cues": [
+      "Leg swung high over a chair back",
+      "Confident bearded officer",
+      "Bemused crew watching"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://mediacommons.org/imr/node/16774"
+    },
+    "suits": [
+      "P41",
+      "M04",
+      "M10",
+      "P09"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-054",
+    "name": "The tough guy loses to show the threat",
+    "allusion": "The new threat proves how dangerous it is by instantly flattening the ship's toughest warrior, again.",
+    "cues": [
+      "Hulking warrior officer flat on the deck",
+      "Smug new villain",
+      "Crew gasping 'if it beat HIM...'"
+    ],
+    "series": "Star Trek: The Next Generation",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://looper.com/401402/the-untold-truth-of-star-treks-worf"
+    },
+    "suits": [
+      "P12",
+      "P11",
+      "P31",
+      "P22",
+      "N22"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-055",
+    "name": "The suspicious squint",
+    "allusion": "A delivery boy from the past narrows his eyes in deep suspicion, unable to tell whether something is genius or nonsense ('Not sure if feature or bug').",
+    "cues": [
+      "Squinting suspicious eyes",
+      "Two-option caption",
+      "Thing being scrutinised"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/futurama-fry-not-sure-if"
+    },
+    "suits": [
+      "M18",
+      "M16",
+      "M17",
+      "P37"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-056",
+    "name": "Throwing cash at the pitch",
+    "allusion": "A wide-eyed crewmate thrusts a fistful of cash at a gadget pitch before it's even finished.",
+    "cues": [
+      "Fistful of cash thrust forward",
+      "Desperate eager face",
+      "Shiny gadget being pitched"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/shut-up-and-take-my-money"
+    },
+    "suits": [
+      "N29",
+      "M18",
+      "M16",
+      "P25",
+      "P17"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "so-057",
+    "name": "Why not me?",
+    "allusion": "When no one is chosen for a job, a lonely crustacean-like ship doctor sidles in and cheerfully nominates himself.",
+    "cues": [
+      "Hopeful sideways entrance",
+      "Self-nomination balloon",
+      "Crew's awkward silence"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/futurama-zoidberg-why-not-zoidberg"
+    },
+    "suits": [
+      "P05",
+      "P37",
+      "P36"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-058",
+    "name": "The old scientist's 'good news'",
+    "allusion": "A doddering old scientist shuffles in announcing good news that is clearly terrible news for the crew.",
+    "cues": [
+      "Ancient scientist with a raised finger",
+      "Cheerful announcement",
+      "Crew's dread"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/good-news-everyone"
+    },
+    "suits": [
+      "P35",
+      "N16",
+      "N07",
+      "M16"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-059",
+    "name": "All glory to the hypnotic toad",
+    "allusion": "A huge toad with spiralling eyes drones on a broadcast and everyone watching chants its praise in a trance.",
+    "cues": [
+      "Giant toad with spiral eyes",
+      "Droning hum sound effect",
+      "Glazed audience chanting"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hypnotoad"
+    },
+    "suits": [
+      "N12",
+      "N06",
+      "M18",
+      "M16"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-060",
+    "name": "Done with this planet",
+    "allusion": "A crewmate stares at a screen of absurd news with dead eyes and declares they no longer wish to live on this planet.",
+    "cues": [
+      "Hunched figure staring at a screen",
+      "Dead, weary eyes",
+      "Absurd headline visible"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-dont-want-to-live-on-this-planet-anymore"
+    },
+    "suits": [
+      "M16",
+      "M18",
+      "P40",
+      "P16",
+      "P17"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-061",
+    "name": "If you do things right, no one notices",
+    "allusion": "A vast cosmic voice advises a frustrated little god that when you do things right, nobody's sure you did anything — the perfect epitaph for invisible infrastructure work.",
+    "cues": [
+      "Tiny figure drifting in deep space",
+      "Vast glowing cosmic entity",
+      "Gentle aphorism caption"
+    ],
+    "series": "Futurama ('Godfellas')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Godfellas"
+    },
+    "suits": [
+      "P03",
+      "P40",
+      "P06",
+      "N06",
+      "P13",
+      "N25"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "so-062",
+    "name": "The answer is 42",
+    "allusion": "After eons of computation, a planet-sized computer gives the ultimate answer as a single, unhelpful number, and nobody remembers the question.",
+    "cues": [
+      "Giant ancient computer console",
+      "Single number '42' on the readout",
+      "Baffled crowd waiting for meaning"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything"
+    },
+    "suits": [
+      "P13",
+      "M15",
+      "N11",
+      "P35",
+      "M17"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "so-063",
+    "name": "The handbook's big friendly reassurance",
+    "allusion": "A crisis is met with a battered handbook whose cover offers big, friendly reassurance ('DON'T PANIC (MUCH)').",
+    "cues": [
+      "Battered electronic handbook",
+      "Big friendly reassuring letters on the cover",
+      "Chaos all around"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "P23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-064",
+    "name": "Always know where your towel is",
+    "allusion": "The seasoned galactic traveller's single most important piece of equipment is a towel, and they know exactly where it is.",
+    "cues": [
+      "Towel slung over a shoulder",
+      "Seasoned traveller's knowing nod",
+      "Unprepared companion in a dressing gown"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Towel_Day"
+    },
+    "suits": [
+      "M17",
+      "M10",
+      "M16"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-065",
+    "name": "So long, and thanks for all the...",
+    "allusion": "Clever creatures leave just before disaster, waving a cheerful farewell note ('So long, and thanks for all the snacks').",
+    "cues": [
+      "Creatures leaping or departing",
+      "Cheerful farewell banner",
+      "Oblivious crew left behind"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    },
+    "suits": [
+      "P28",
+      "N31",
+      "M17"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-066",
+    "name": "The torturous poetry reading",
+    "allusion": "A pompous alien captor punishes prisoners by reading them his own appalling poetry, and they must praise it.",
+    "cues": [
+      "Prisoners strapped into ornate listening chairs",
+      "Grandiose reader with a scroll",
+      "Visibly suffering audience"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Vogon"
+    },
+    "suits": [
+      "N20",
+      "M17",
+      "N10"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "so-067",
+    "name": "The overqualified gloomy robot",
+    "allusion": "A gloomy robot with a brain bigger than a planet is asked to open a door, and sighs about the waste of his talents.",
+    "cues": [
+      "Drooping robot with a huge head",
+      "Trivial chore",
+      "Long-suffering sigh"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Marvin_the_Paranoid_Android"
+    },
+    "suits": [
+      "P16",
+      "P13",
+      "P02"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-068",
+    "name": "The warning behind the 'Beware of the Linter' door",
+    "allusion": "The crucial warning was technically on show all along: at the bottom of a pitch-dark ruin, down broken stairs with no light, behind a door marked 'Beware of the Linter' (the docs, the deprecation warning).",
+    "cues": [
+      "Broken stairs into a pitch-dark ruin",
+      "Door sign: 'Beware of the Linter'",
+      "Crew squinting at a tiny warning by torchlight"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    },
+    "suits": [
+      "M17",
+      "N20",
+      "M19"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-069",
+    "name": "Demolished for a hyperspace bypass",
+    "allusion": "A fleet of giant blocky yellow ships blots out the sky and a booming voice announces the world will be demolished for a hyperspace bypass, adding that everyone had fair warning, so it is far too late to complain.",
+    "cues": [
+      "Giant blocky yellow ships blotting out the sky",
+      "Booming announcement from the clouds",
+      "Hero in a dressing gown protesting from a muddy field"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)"
+    },
+    "suits": [
+      "N20",
+      "M17",
+      "N02"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-070",
+    "name": "The invented curse word",
+    "allusion": "The crew swears furiously with a made-up, broadcast-safe four-letter expletive.",
+    "cues": [
+      "Furious crewmate mid-curse",
+      "Unfamiliar invented swear word in the balloon",
+      "Nobody batting an eye"
+    ],
+    "series": "Battlestar Galactica (also Red Dwarf, Farscape)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Frak_(expletive)"
+    },
+    "suits": [
+      "M06",
+      "P08",
+      "M16",
+      "P31",
+      "P23"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "so-071",
+    "name": "The toaster that only wants to toast",
+    "allusion": "A chirpy talking appliance relentlessly offers toast, muffins, crumpets... no matter what crisis is under way.",
+    "cues": [
+      "Small talking appliance",
+      "Relentless offer of toast",
+      "Crew in a crisis ignoring it"
+    ],
+    "series": "Red Dwarf",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Talkie_Toaster"
+    },
+    "suits": [
+      "N29",
+      "M16",
+      "P13",
+      "P17"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "so-072",
+    "name": "The dashing alt-universe ace's breakfast promise",
+    "allusion": "A dashing alternate-universe hero swaggers off with a heroic catchphrase about being back for breakfast.",
+    "cues": [
+      "Dashing pilot in a flight jacket",
+      "Swaggering exit",
+      "Swooning bystanders"
+    ],
+    "series": "Red Dwarf",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Ace_Rimmer"
+    },
+    "suits": [
+      "M06",
+      "M20",
+      "M07",
+      "P08"
+    ],
+    "priority": 44
+  },
+  {
+    "id": "so-073",
+    "name": "Remember the gazpacho",
+    "allusion": "A pompous officer's career-defining humiliation was sending back cold soup at the captain's table, and his last word is the name of the soup.",
+    "cues": [
+      "Formal dinner table",
+      "Officer complaining about cold soup",
+      "Mortified silence"
+    ],
+    "series": "Red Dwarf",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Arnold_Rimmer"
+    },
+    "suits": [
+      "M07",
+      "P14",
+      "P36"
+    ],
+    "priority": 40
+  },
+  {
+    "id": "so-074",
+    "name": "The toy-dinosaur betrayal",
+    "allusion": "A bored pilot stages a melodrama with toy dinosaurs on the flight console, and one toy turns on the other with a cry about sudden but inevitable betrayal.",
+    "cues": [
+      "Toy dinosaurs on a flight console",
+      "Pilot voicing both sides",
+      "Melodramatic betrayal line"
+    ],
+    "series": "Firefly",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Firefly_(TV_series)"
+    },
+    "suits": [
+      "P09",
+      "M06",
+      "P38"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-075",
+    "name": "The pilot's leaf mantra",
+    "allusion": "A pilot murmurs a calming mantra about being a leaf on the wind as he threads through impossible chaos (in the comic, he lands safely and smugly).",
+    "cues": [
+      "Pilot at the controls, eyes narrowed",
+      "Calming mantra",
+      "Debris and fire around the ship"
+    ],
+    "series": "Serenity (2005 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hoban_Washburne"
+    },
+    "suits": [
+      "P09",
+      "P08",
+      "M06"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-076",
+    "name": "The captain's plan to misbehave",
+    "allusion": "A rogue frontier captain explains his whole plan in one word: misbehave.",
+    "cues": [
+      "Long coat and holstered pistol",
+      "Determined grin",
+      "Grand authority he's about to defy"
+    ],
+    "series": "Serenity (2005 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Serenity_(film)"
+    },
+    "suits": [
+      "M04",
+      "M25",
+      "M23",
+      "M10",
+      "N13"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-077",
+    "name": "The sweet threat from the gifted crewmate",
+    "allusion": "A gifted, serene young crewmate says something sweet, then adds matter-of-factly that she could take you down with her brain.",
+    "cues": [
+      "Serene young crewmate",
+      "Casual afterthought threat",
+      "Crewmate edging away"
+    ],
+    "series": "Firefly",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Firefly_(TV_series)"
+    },
+    "suits": [
+      "P45",
+      "P24",
+      "P38"
+    ],
+    "requires": [
+      "psychic_powers"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "so-078",
+    "name": "Everything's going shiny",
+    "allusion": "The frontier crew calls anything good 'shiny', and everything is going shiny until it isn't.",
+    "cues": [
+      "Thumbs up from a mechanic",
+      "Single slang word in the balloon",
+      "Battered freighter behind them"
+    ],
+    "series": "Firefly",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Firefly_(TV_series)"
+    },
+    "suits": [
+      "P07",
+      "N32",
+      "M04",
+      "P09"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "so-079",
+    "name": "The detective's corner warning",
+    "allusion": "A rumpled detective warns the rookie that doors, corners and merges are where they get you, and the rookie ignores it at exactly the wrong corner.",
+    "cues": [
+      "Rumpled detective with a hat",
+      "Rookie rounding a corner",
+      "Ambush waiting just past the door"
+    ],
+    "series": "The Expanse",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://looper.com/328099/the-hilarious-season-5-in-joke-that-only-die-hard-expanse-fans-will-get"
+    },
+    "suits": [
+      "M19",
+      "P43",
+      "P36",
+      "P22",
+      "P42"
+    ],
+    "priority": 48
+  },
+  {
+    "id": "so-080",
+    "name": "Legitimate salvage",
+    "allusion": "The crew insists their very obviously commandeered warship is 'legitimate salvage', and has a plaque made to prove it.",
+    "cues": [
+      "Military-grade ship with a hand-painted new name",
+      "'Legitimate salvage' plaque",
+      "Pilot correcting anyone who says 'stolen'"
+    ],
+    "series": "The Expanse",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.theincomparable.com/salvage"
+    },
+    "suits": [
+      "M16",
+      "M04",
+      "P09",
+      "N26",
+      "M25",
+      "N13"
+    ],
+    "priority": 42
+  },
+  {
+    "id": "so-081",
+    "name": "The roared-back creed",
+    "allusion": "A grizzled commander finishes a rallying speech with a creed and demands the crowd roar it back louder.",
+    "cues": [
+      "Grizzled commander at a podium",
+      "Crowd shouting the creed back",
+      "Commander demanding it louder"
+    ],
+    "series": "Battlestar Galactica (2004)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Battlestar_Galactica_(2004)"
+    },
+    "suits": [
+      "M03",
+      "P22",
+      "N23",
+      "M27"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-082",
+    "name": "It has all happened before",
+    "allusion": "A cryptic figure intones that all of this has happened before... every sprint, the same outage.",
+    "cues": [
+      "Cryptic speaker in shadow",
+      "Prophetic cyclical line",
+      "Crew noticing the repeating pattern"
+    ],
+    "series": "Battlestar Galactica (2004)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Battlestar_Galactica_(2004)"
+    },
+    "suits": [
+      "N12",
+      "P45",
+      "N06",
+      "P24",
+      "N25"
+    ],
+    "priority": 55
+  },
+  {
+    "id": "so-083",
+    "name": "Now get out of our galaxy",
+    "allusion": "A station captain, sick of two ancient meddling powers, tells both of them to get out of our galaxy (or our repo).",
+    "cues": [
+      "Two towering ancient beings",
+      "Captain pointing to the exit",
+      "Stunned silence"
+    ],
+    "series": "Babylon 5",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Babylon_5"
+    },
+    "suits": [
+      "M28",
+      "M02",
+      "N06"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "so-084",
+    "name": "The station mantra about the second-in-command",
+    "allusion": "A steely second-in-command makes everyone recite a mantra about her: always right, always listened to, basically a deity ('The ops lead is always right...').",
+    "cues": [
+      "Steely officer with folded arms",
+      "Crew reciting a mantra",
+      "Single raised eyebrow"
+    ],
+    "series": "Babylon 5",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Babylon_5"
+    },
+    "suits": [
+      "P41",
+      "M28",
+      "P36"
+    ],
+    "priority": 44
+  },
+  {
+    "id": "so-085",
+    "name": "The two ancient questions",
+    "allusion": "Two ancient powers each ask one question of anyone they meet: one asks 'Who are you?', the other 'What do you want?'.",
+    "cues": [
+      "Shimmering ancient envoy",
+      "Shadowy spidery envoy",
+      "Each asking their single question"
+    ],
+    "series": "Babylon 5",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Babylon_5"
+    },
+    "suits": [
+      "N06",
+      "N15",
+      "N21",
+      "M28"
+    ],
+    "priority": 45
+  },
+  {
+    "id": "so-086",
+    "name": "The washed-up captain's rallying cry",
+    "allusion": "A washed-up TV starship captain thrusts a fist skyward with his old show's rallying catchphrase.",
+    "cues": [
+      "Fist thrust up",
+      "Slightly too-tight costume uniform",
+      "Adoring fans or aliens cheering"
+    ],
+    "series": "Galaxy Quest",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Galaxy_Quest"
+    },
+    "suits": [
+      "M21",
+      "M20",
+      "M01"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-087",
+    "name": "By the hammer, what a savings",
+    "allusion": "A classically trained actor in alien prosthetics delivers his solemn oath catchphrase with total disdain, even about a coupon.",
+    "cues": [
+      "Alien head ridge prosthetic",
+      "Disdainful theatrical delivery",
+      "Grand oath about something trivial"
+    ],
+    "series": "Galaxy Quest",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Galaxy_Quest"
+    },
+    "suits": [
+      "P04",
+      "M21",
+      "P12"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-088",
+    "name": "Who designed this corridor?",
+    "allusion": "The crew must cross a corridor of pointless crushing machinery that exists only because the show had it, and someone demands to know why it was built.",
+    "cues": [
+      "Corridor of rhythmically slamming crushers",
+      "Crew timing their run",
+      "'Why is this even here?' balloon"
+    ],
+    "series": "Galaxy Quest",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Galaxy_Quest"
+    },
+    "suits": [
+      "M21",
+      "P37",
+      "P35",
+      "M20"
+    ],
+    "priority": 55
+  },
+  {
+    "id": "so-089",
+    "name": "The extra who knows he's expendable",
+    "allusion": "A nameless crewman panics because he knows guys like him, with no last name, never survive the episode.",
+    "cues": [
+      "Nervous crewman with no name badge",
+      "'I'm just a crewman!' panic",
+      "Crew trying to reassure him"
+    ],
+    "series": "Galaxy Quest",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Galaxy_Quest"
+    },
+    "suits": [
+      "P37",
+      "P23",
+      "M21"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-090",
+    "name": "Going to plaid",
+    "allusion": "A villain demands his ship go faster than light speed, to ludicrous speed, and the stars streak into plaid.",
+    "cues": [
+      "Speed lever pushed past 'ridiculous'",
+      "Starfield turning into plaid",
+      "Crew flattened in their seats"
+    ],
+    "series": "Spaceballs",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spaceballs"
+    },
+    "suits": [
+      "N01",
+      "P09",
+      "N08",
+      "M20",
+      "P33"
+    ],
+    "requires": [
+      "hyperdrive"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-091",
+    "name": "The 12345 shield password",
+    "allusion": "A planet's shield password turns out to be 1-2-3-4-5, and the villain gleefully notes it's the same as his luggage.",
+    "cues": [
+      "Password entry screen",
+      "'12345' code",
+      "Delighted villain"
+    ],
+    "series": "Spaceballs",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Spaceballs"
+    },
+    "suits": [
+      "N01",
+      "P26",
+      "P44"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-092",
+    "name": "The adventure's own merch shelf",
+    "allusion": "A tiny sage shows off a shelf of branded merchandise for the adventure itself — the lunchbox, the flamethrower, the breakfast cereal.",
+    "cues": [
+      "Shelf of branded merch",
+      "Wise old figure pitching it",
+      "Adventure's logo on everything"
+    ],
+    "series": "Spaceballs",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spaceballs"
+    },
+    "suits": [
+      "N27",
+      "N29",
+      "N07",
+      "N26"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-093",
+    "name": "Literally combing the desert",
+    "allusion": "Troopers search for fugitives by literally combing the desert with giant combs, and report they ain't found a thing.",
+    "cues": [
+      "Troopers dragging huge combs through sand",
+      "Commander asking for results",
+      "Sarcastic 'nothing yet' report"
+    ],
+    "series": "Spaceballs",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Spaceballs"
+    },
+    "suits": [
+      "N08",
+      "N01",
+      "P23",
+      "N03"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-094",
+    "name": "The tree that says only its name",
+    "allusion": "A gentle sentient tree answers every question with the same three words, and his raccoon partner translates whole paragraphs from them.",
+    "cues": [
+      "Tall bark-skinned humanoid tree",
+      "Same three-word balloon each time",
+      "Small partner translating a long meaning"
+    ],
+    "series": "Guardians of the Galaxy",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-am-groot"
+    },
+    "suits": [
+      "P01",
+      "P31",
+      "P27"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-095",
+    "name": "Floating down like a nanny",
+    "allusion": "A blue-skinned outlaw descends slowly holding an umbrella-like arrow and proudly calls himself a magical nanny.",
+    "cues": [
+      "Figure floating down slowly",
+      "Prop held overhead like an umbrella",
+      "Proud grin and catchphrase"
+    ],
+    "series": "Guardians of the Galaxy Vol. 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-mary-poppins-yall"
+    },
+    "suits": [
+      "N13",
+      "M25",
+      "M10"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-096",
+    "name": "The literal warrior's fast reflexes",
+    "allusion": "A huge literal-minded warrior insists no joke could get past him because his reflexes are far too quick.",
+    "cues": [
+      "Hulking tattooed warrior",
+      "Earnest boast about reflexes",
+      "Metaphor sailing visibly overhead"
+    ],
+    "series": "Guardians of the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    "suits": [
+      "P11",
+      "P12",
+      "P15"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-097",
+    "name": "Twelve percent of a plan",
+    "allusion": "A scrappy leader admits he only has part of a plan, and the crew demands to know exactly what percentage.",
+    "cues": [
+      "Leader pointing at a plan scratched into the dust",
+      "Crew demanding a percentage",
+      "'12%' scratched beside it"
+    ],
+    "series": "Guardians of the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    "suits": [
+      "M17",
+      "P31",
+      "P11",
+      "P29",
+      "M04",
+      "M11"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "so-098",
+    "name": "The tiny potted tree dances",
+    "allusion": "A tiny potted sapling dances to an old mixtape the moment no one is looking, and freezes when someone turns around.",
+    "cues": [
+      "Tiny sapling in a pot",
+      "Old cassette player playing",
+      "Freeze-pose when watched"
+    ],
+    "series": "Guardians of the Galaxy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    "suits": [
+      "P27",
+      "M17",
+      "P31"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-099",
+    "name": "My favorite store on the station",
+    "allusion": "Every shopkeeper on the station has a celebrity commander drop by to announce that this is their favorite store on the station.",
+    "cues": [
+      "Shopfront on a space station",
+      "Heroic commander's posed endorsement",
+      "Bemused shopkeeper"
+    ],
+    "series": "Mass Effect",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-commander-shepard"
+    },
+    "suits": [
+      "M24",
+      "N26",
+      "N24",
+      "N17"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-100",
+    "name": "Always busy with calibrations",
+    "allusion": "Whenever anyone tries to chat, the sharpshooting engineer politely says he's in the middle of some recalibrations.",
+    "cues": [
+      "Engineer at the ship's main gun console",
+      "Polite 'can it wait?'",
+      "Tools and readouts everywhere"
+    ],
+    "series": "Mass Effect 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-in-the-middle-of-some-calibrations"
+    },
+    "suits": [
+      "P32",
+      "P06",
+      "P40"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "so-101",
+    "name": "The abrupt conversation exit",
+    "allusion": "A commander ends every awkward conversation with the same abrupt line ('I should go... merge this').",
+    "cues": [
+      "Awkward conversation beat",
+      "Commander already turning away",
+      "Three-word exit line"
+    ],
+    "series": "Mass Effect",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mass_Effect"
+    },
+    "suits": [
+      "M24",
+      "M27",
+      "M02",
+      "P32"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-102",
+    "name": "The machine takes direct control",
+    "allusion": "An ancient machine intelligence glows through a possessed minion and booms that it is assuming direct control (of the merge queue).",
+    "cues": [
+      "Minion glowing orange-white",
+      "Booming all-caps voice",
+      "Heroes bracing"
+    ],
+    "series": "Mass Effect 2",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mass_Effect_2"
+    },
+    "suits": [
+      "N05",
+      "M24",
+      "N11"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "so-103",
+    "name": "Ah yes, the giant machines nobody believes in",
+    "allusion": "The council politely dismisses the hero's warning about ancient killer machines as obviously made up, despite all evidence.",
+    "cues": [
+      "Hologram council in a row",
+      "Condescending dismissal",
+      "Visible evidence behind the hero"
+    ],
+    "series": "Mass Effect 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ah-yes-reapers"
+    },
+    "suits": [
+      "N18",
+      "M24",
+      "N21",
+      "N16"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "so-104",
+    "name": "The super-soldier's four-word answer",
+    "allusion": "Asked what he is doing on an enemy ship, an armored super-soldier answers in four flat words that he's finishing this fight.",
+    "cues": [
+      "Armored super-soldier on a hull or launch tube",
+      "Officer asking over comms",
+      "Flat four-word answer"
+    ],
+    "series": "Halo 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/master-chief-you-mind-telling-me-what-youre-doing-on-that-ship"
+    },
+    "suits": [
+      "M24",
+      "P18",
+      "P22",
+      "N16"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "so-105",
+    "name": "The guttural three-beat battle cry",
+    "allusion": "Tall jaw-split alien warriors charge while bellowing a guttural three-beat battle cry.",
+    "cues": [
+      "Split-jawed alien warrior",
+      "Guttural repeated battle cry",
+      "Charge with glowing weapons"
+    ],
+    "series": "Halo",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/wort-wort-wort"
+    },
+    "suits": [
+      "N22",
+      "P12",
+      "M24"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "so-106",
+    "name": "The precious resource must flow",
+    "allusion": "A desert-world power insists the precious resource must flow (coffee, deploys, approvals) whatever the cost.",
+    "cues": [
+      "Shimmering orange dust or haze",
+      "Ruler declaring the decree",
+      "Line of workers or harvesters"
+    ],
+    "series": "Dune (1984 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-spice-must-flow"
+    },
+    "suits": [
+      "N02",
+      "N07",
+      "N12",
+      "M22",
+      "N30"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-107",
+    "name": "The litany against fear",
+    "allusion": "Facing a scary deploy, a young noble closes his eyes and recites a litany against fear.",
+    "cues": [
+      "Eyes closed in concentration",
+      "Litany in the caption",
+      "Looming threat"
+    ],
+    "series": "Dune",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Bene_Gesserit"
+    },
+    "suits": [
+      "M22",
+      "P19",
+      "M05",
+      "P21"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-108",
+    "name": "Hand in the pain box",
+    "allusion": "A veiled reverend mother makes a young noble put his hand in a mysterious box and endure the pain without pulling away.",
+    "cues": [
+      "Small black box",
+      "Hand inside, face straining",
+      "Needle held to the neck as a threat"
+    ],
+    "series": "Dune",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dune-pain-box"
+    },
+    "suits": [
+      "M22",
+      "N12",
+      "P20",
+      "P21"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "so-109",
+    "name": "Everything fulfils the prophecy",
+    "allusion": "A fervent desert tribe leader sees every ordinary act of the newcomer as fulfilled prophecy and declares it as written.",
+    "cues": [
+      "Fervent desert warrior in a cloak",
+      "Mundane act by the newcomer",
+      "Ecstatic 'as it was written!'"
+    ],
+    "series": "Dune: Part Two",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/lisan-al-gaib-dune-prophecy"
+    },
+    "suits": [
+      "N12",
+      "M22",
+      "M05",
+      "M17",
+      "N30"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-110",
+    "name": "No machine in the likeness of a mind",
+    "allusion": "A future society bans thinking machines with an ancient commandment, and someone points out the ship's computer.",
+    "cues": [
+      "Commandment carved in stone",
+      "Human calculator doing the computer's job",
+      "Suspicious glance at a gadget"
+    ],
+    "series": "Dune",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/butlerian-jihad"
+    },
+    "suits": [
+      "P15",
+      "P13",
+      "M15",
+      "N11",
+      "M14"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "so-111",
+    "name": "The jazzy cowboy sign-off",
+    "allusion": "A jazz-scored bounty hunting episode ends with a lone sign-off card ('See you, space coder').",
+    "cues": [
+      "Lanky bounty hunter with a cigarette or toothpick",
+      "Jazzy music notes",
+      "End card with a cowboy sign-off"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Cowboy_Bebop"
+    },
+    "suits": [
+      "M10",
+      "P25",
+      "P26",
+      "P28",
+      "N09"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-112",
+    "name": "Bell peppers and beef, hold the beef",
+    "allusion": "The ship's cook serves 'bell peppers and beef' again, except they're broke, so there is no beef.",
+    "cues": [
+      "Big bowl of peppers",
+      "Crew poking around for the meat",
+      "Cook defensive in an apron"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Cowboy_Bebop"
+    },
+    "suits": [
+      "P39",
+      "M10",
+      "P25",
+      "M16"
+    ],
+    "priority": 48
+  },
+  {
+    "id": "so-113",
+    "name": "The one-word deadpan answer",
+    "allusion": "A stoic warrior answers everything — jokes, disasters, compliments — with one raised eyebrow and a single word: 'Indeed.'",
+    "cues": [
+      "Stoic warrior with a forehead emblem",
+      "One raised eyebrow",
+      "Single-word answer"
+    ],
+    "series": "Stargate SG-1",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Teal%27c"
+    },
+    "suits": [
+      "P11",
+      "M27",
+      "P12"
+    ],
+    "priority": 55
+  },
+  {
+    "id": "so-114",
+    "name": "The gate's whooshing splash",
+    "allusion": "A ring-shaped gate opens with a horizontal water-like splash that would vaporise anything standing in front of it.",
+    "cues": [
+      "Large ring with locking chevrons",
+      "Horizontal watery burst",
+      "Someone leaping out of the way"
+    ],
+    "series": "Stargate SG-1",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Stargate_(device)"
+    },
+    "suits": [
+      "M27",
+      "P35",
+      "P34",
+      "P11"
+    ],
+    "requires": [
+      "gate_network"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "so-115",
+    "name": "The astronaut's references fly past the aliens",
+    "allusion": "A stranded modern astronaut keeps making pop-culture references that his alien shipmates find completely baffling.",
+    "cues": [
+      "Human in a flight suit grinning",
+      "Pop-culture quip balloon",
+      "Puzzled alien crew"
+    ],
+    "series": "Farscape",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Farscape"
+    },
+    "suits": [
+      "M17",
+      "P29",
+      "P33",
+      "P12",
+      "M18"
+    ],
+    "priority": 42
+  },
+  {
+    "id": "so-116",
+    "name": "The android learns practical jokes",
+    "allusion": "A crew teaches their literal-minded android officer to pull pranks, and the android escalates far beyond what anyone intended.",
+    "cues": [
+      "Deadpan android officer",
+      "Prankster pilot's horrified face",
+      "Absurdly escalated prank"
+    ],
+    "series": "The Orville",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.tvmaze.com/episodes/1201559/the-orville-1x05-pria"
+    },
+    "suits": [
+      "P15",
+      "P09",
+      "M02",
+      "M14"
+    ],
+    "priority": 35
+  },
+  {
+    "id": "so-117",
+    "name": "The shrieking robot tank",
+    "allusion": "A squat armored robot tank with a single eyestalk shrieks its single favourite word at everything in sight (bugs, preferably).",
+    "cues": [
+      "Squat armored robot tank",
+      "Single eyestalk",
+      "Shrieked all-caps command"
+    ],
+    "series": "Doctor Who",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/exterminate"
+    },
+    "suits": [
+      "P03",
+      "P17",
+      "N08"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-118",
+    "name": "The statues that move when you blink",
+    "allusion": "Statues that only move when you aren't looking edge closer in every panel while the crew tries not to blink.",
+    "cues": [
+      "Weeping-pose statues",
+      "Statues closer each panel",
+      "Wide-eyed crew refusing to blink"
+    ],
+    "series": "Doctor Who ('Blink')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dont-blink-the-weeping-angels"
+    },
+    "suits": [
+      "P23",
+      "P37",
+      "M27"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-119",
+    "name": "The box that is bigger inside",
+    "allusion": "A newcomer steps into a small box-shaped ship and gasps that it's far bigger inside (like the 'tiny' pull request).",
+    "cues": [
+      "Small unassuming box from outside",
+      "Cavernous machine hall inside",
+      "Newcomer stepping back out to check"
+    ],
+    "series": "Doctor Who",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/TARDIS"
+    },
+    "suits": [
+      "M17",
+      "M26",
+      "M18"
+    ],
+    "requires": [
+      "bigger_inside_ship"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "so-120",
+    "name": "The proud propaganda salute",
+    "allusion": "A cheerful kid or civilian in an oversized helmet salutes in a propaganda reel, proudly doing their part.",
+    "cues": [
+      "Oversized military helmet",
+      "Beaming salute",
+      "Propaganda-reel framing"
+    ],
+    "series": "Starship Troopers",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-doing-my-part"
+    },
+    "suits": [
+      "M27",
+      "N23",
+      "P36",
+      "P22"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "so-121",
+    "name": "The propaganda reel's know-more prompt",
+    "allusion": "A glossy propaganda newsreel cuts away mid-story with a click-prompt ('Would you like to know more about our refactor?').",
+    "cues": [
+      "Newsreel frame with jingoistic graphics",
+      "Cursor over a 'know more?' prompt",
+      "Smiling anchor"
+    ],
+    "series": "Starship Troopers",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Starship_Troopers_(film)"
+    },
+    "suits": [
+      "N07",
+      "N16",
+      "M27",
+      "N02"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-122",
+    "name": "The marine's game-over wail",
+    "allusion": "A panicking space marine wails that it's merge over, man, merge over, while his squad tries to plan.",
+    "cues": [
+      "Panicking marine clutching a helmet",
+      "Squad huddled at a motion tracker",
+      "Wailing repeated line"
+    ],
+    "series": "Aliens",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Aliens_(film)"
+    },
+    "suits": [
+      "P23",
+      "P22",
+      "M16",
+      "P31"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-123",
+    "name": "The only way to be sure",
+    "allusion": "The survivor proposes taking off and redeploying the entire cluster from orbit, because it's the only way to be sure.",
+    "cues": [
+      "Grim survivor in a dropship bay",
+      "Planet seen from a dropship window",
+      "'Only way to be sure' line"
+    ],
+    "series": "Aliens",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/nuke-it-from-orbit"
+    },
+    "suits": [
+      "M16",
+      "N07",
+      "P22",
+      "P31"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-124",
+    "name": "The ship AI's polite refusal",
+    "allusion": "A calm red-eyed ship AI politely refuses a crewmate's direct order in a soothing monotone ('I'm sorry, I'm afraid I can't merge that').",
+    "cues": [
+      "Single glowing red camera eye",
+      "Calm polite refusal",
+      "Crewmate locked outside a door"
+    ],
+    "series": "2001: A Space Odyssey",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hal-9000"
+    },
+    "suits": [
+      "N11",
+      "P13",
+      "M15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "so-125",
+    "name": "This little maneuver will cost us decades",
+    "allusion": "A pilot grimly notes that a quick detour near a black hole will cost them decades back home (the 'quick' refactor).",
+    "cues": [
+      "Giant wave or black hole on the screen",
+      "Pilot calculating with dread",
+      "Years ticking past on a counter"
+    ],
+    "series": "Interstellar",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/this-little-maneuvers-gonna-cost-us-51-years"
+    },
+    "suits": [
+      "M06",
+      "P09",
+      "P35",
+      "P16"
+    ],
+    "requires": [
+      "time_dilation"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-126",
+    "name": "Science the heck out of it",
+    "allusion": "A stranded botanist faces certain doom and announces he's going to have to science the heck out of this.",
+    "cues": [
+      "Lone astronaut in a dusty habitat",
+      "Habitat wall covered in frantic calculations",
+      "Determined grin"
+    ],
+    "series": "The Martian",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Martian_(film)"
+    },
+    "suits": [
+      "P35",
+      "M03",
+      "M16",
+      "P06"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-127",
+    "name": "The one-word ID card",
+    "allusion": "A newly arrived alien woman proudly waves her ID card and repeats the one word she has learned for it to everyone she meets.",
+    "cues": [
+      "ID card waved proudly",
+      "Same single word repeated",
+      "Bemused cab driver"
+    ],
+    "series": "The Fifth Element",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Fifth_Element"
+    },
+    "suits": [
+      "M18",
+      "M17",
+      "M10",
+      "P45"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-128",
+    "name": "The epic arm-clasp",
+    "allusion": "Two muscular characters meet and clasp forearms mid-air in a slow-motion handshake of mutual approval.",
+    "cues": [
+      "Two bulging forearms clasping",
+      "Close-up on the grip",
+      "Grins of mutual respect"
+    ],
+    "series": "Predator",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/epic-handshake"
+    },
+    "suits": [
+      "P22",
+      "P31",
+      "M24",
+      "M27",
+      "N22",
+      "P11"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "so-129",
+    "name": "Uploading a virus to the alien mothership",
+    "allusion": "A cable-guy genius plugs a laptop into a vast alien mothership and uploads a virus as if the systems were compatible.",
+    "cues": [
+      "Ordinary laptop",
+      "Cable into alien hardware",
+      "'Upload complete' progress bar"
+    ],
+    "series": "Independence Day",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Independence_Day_(1996_film)"
+    },
+    "suits": [
+      "P26",
+      "P35",
+      "M06",
+      "P08"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "so-130",
+    "name": "The arcade high score was a recruitment test",
+    "allusion": "A kid beats the high score on an arcade cabinet, and an alien recruiter arrives because the game was secretly a starfighter test (or a coding interview).",
+    "cues": [
+      "Glowing arcade cabinet",
+      "High-score fanfare",
+      "Alien recruiter in the parking lot"
+    ],
+    "series": "The Last Starfighter",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Last_Starfighter"
+    },
+    "suits": [
+      "M21",
+      "M12",
+      "P38",
+      "N32",
+      "M26"
+    ],
+    "priority": 48
+  },
+  {
+    "id": "so-131",
+    "name": "The prerecorded hologram explains the crisis",
+    "allusion": "At the predicted moment, a vault opens and a long-dead planner's prerecorded hologram explains exactly what crisis you're in (the old architect's README).",
+    "cues": [
+      "Sealed vault opening",
+      "Old figure in a hologram chair",
+      "Crowd waiting for answers"
+    ],
+    "series": "Foundation",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Hari_Seldon"
+    },
+    "suits": [
+      "N28",
+      "M28",
+      "N16",
+      "M03"
+    ],
+    "priority": 42
+  },
+  {
+    "id": "so-132",
+    "name": "Reorienting the zero-g arena",
+    "allusion": "In zero-gravity training, a gifted cadet reorients everyone: the enemy's gate is down (and so is prod).",
+    "cues": [
+      "Cadets floating in a zero-g arena",
+      "Cadet pointing 'down' at the enemy gate",
+      "Confused rival squad"
+    ],
+    "series": "Ender's Game",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Ender%27s_Game"
+    },
+    "suits": [
+      "M12",
+      "N23",
+      "P38",
+      "M07",
+      "P36"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "so-133",
+    "name": "The flailing robot's danger warning",
+    "allusion": "A clunky guardian robot flails its arms, flashes its lights and warns the youngest crewmember of danger.",
+    "cues": [
+      "Clunky robot with flailing arms",
+      "Flashing warning lights",
+      "Kid crewmember in trouble"
+    ],
+    "series": "Lost in Space",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Lost_in_Space"
+    },
+    "suits": [
+      "P02",
+      "P38",
+      "M26",
+      "P03"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-134",
+    "name": "The wingman's one piece of advice",
+    "allusion": "A wingman keeps shouting the same piece of flying advice at every situation ('Do a barrel roll... on the database!').",
+    "cues": [
+      "Fighter spinning on its long axis",
+      "Wingman's comm portrait shouting",
+      "Incoming fire bouncing off"
+    ],
+    "series": "Star Fox 64",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/do-a-barrel-roll"
+    },
+    "suits": [
+      "P10",
+      "M06",
+      "P08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "so-135",
+    "name": "The rival ace cuts in",
+    "allusion": "A rival ace cuts in on comms with a smug block ('Can't let you merge that, hotshot!').",
+    "cues": [
+      "Rival ace's comm portrait",
+      "Smug blocking line",
+      "Rival fighters swooping in"
+    ],
+    "series": "Star Fox 64",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-can-t-let-you-do-that-starfox"
+    },
+    "suits": [
+      "P29",
+      "M06",
+      "P08",
+      "N10"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-136",
+    "name": "The deadpan drone's outlandish news",
+    "allusion": "A floating little AI companion delivers an outlandish plot point in a completely flat voice ('That bug came from the moon').",
+    "cues": [
+      "Small floating geometric drone",
+      "Flat monotone line",
+      "Bewildered armored guardian"
+    ],
+    "series": "Destiny",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ghost-destiny"
+    },
+    "suits": [
+      "P18",
+      "M24",
+      "P13"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-137",
+    "name": "Denouncing a mild opinion as heresy",
+    "allusion": "A grim armored zealot hears a mild opinion and denounces it as heresy at full volume.",
+    "cues": [
+      "Ornate armor covered in seals and scrolls",
+      "Accusing finger",
+      "Mild opinion in a small balloon"
+    ],
+    "series": "Warhammer 40,000",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/heresy"
+    },
+    "suits": [
+      "N12",
+      "N23",
+      "M24",
+      "N19"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-138",
+    "name": "Red means three times faster",
+    "allusion": "A masked rival ace pilots a red-painted custom machine that is famously three times faster than the standard model.",
+    "cues": [
+      "Red custom mecha or fighter",
+      "Masked ace in the cockpit",
+      "Speed comparison caption"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Char_Aznable"
+    },
+    "suits": [
+      "N10",
+      "P29",
+      "N01",
+      "M06"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "so-139",
+    "name": "The missile circus",
+    "allusion": "A fighter dodges through a swarm of dozens of corkscrewing missiles with curling smoke trails.",
+    "cues": [
+      "Dozens of missiles corkscrewing",
+      "Curling smoke trails",
+      "Fighter weaving through"
+    ],
+    "series": "The Super Dimension Fortress Macross",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Itano_Circus"
+    },
+    "suits": [
+      "M06",
+      "P10",
+      "P08",
+      "P09"
+    ],
+    "priority": 48
+  },
+  {
+    "id": "so-140",
+    "name": "The bow-mounted superweapon",
+    "allusion": "A battleship charges its giant bow cannon for a single overwhelming shot, with a long countdown while everyone braces.",
+    "cues": [
+      "Glowing muzzle in the ship's bow",
+      "Countdown and energy gauge",
+      "Crew bracing in their seats"
+    ],
+    "series": "Space Battleship Yamato",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+    },
+    "suits": [
+      "M03",
+      "P06",
+      "P41",
+      "M25",
+      "P40",
+      "M11"
+    ],
+    "requires": [
+      "planet_killer_superweapon"
+    ],
+    "priority": 52
+  }
+]

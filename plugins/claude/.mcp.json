@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tracetoon": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "tracetoon@1.0.0-rc.57",
+        "mcp"
+      ]
+    }
+  }
+}

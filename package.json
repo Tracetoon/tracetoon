@@ -1,9 +1,9 @@
 {
   "name": "tracetoon",
-  "version": "1.0.0-rc.29",
+  "version": "1.0.0-rc.57",
   "description": "Write pull request descriptions from the AI agent session logs already on your machine, plus a one-off comic.",
   "private": true,
-  "mcpName": "io.github.tracetoon/tracetoon",
+  "mcpName": "io.github.Tracetoon/tracetoon",
   "type": "module",
   "license": "Apache-2.0",
   "homepage": "https://tracetoon.ai",
@@ -12,10 +12,12 @@
     "url": "git+https://github.com/Tracetoon/tracetoon.git"
   },
   "bugs": "https://github.com/Tracetoon/tracetoon/issues",
-  "author": "Tracetoon",
+  "author": "Cassandra Chin",
   "keywords": [
     "pull-request",
     "pull-request-description",
+    "pr-description-generator",
+    "ai-pull-request",
     "github",
     "code-review",
     "ai-agents",
@@ -38,9 +40,15 @@
     "qwen-code",
     "crush",
     "amp",
+    "zed",
+    "warp",
     "session-logs",
     "agent-trace",
     "provenance",
+    "ai-provenance",
+    "mcp",
+    "mcp-server",
+    "developer-tools",
     "comic"
   ],
   "bin": {

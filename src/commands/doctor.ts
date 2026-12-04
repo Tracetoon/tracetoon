@@ -1,3 +1,4 @@
+import { loadGenreCatalog } from '../comic/genre/load.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { graphEngineAvailable } from '../graph/engine.ts';
 import { homedir } from 'node:os';
@@ -5,10 +6,17 @@ import { join, dirname } from 'node:path';
 import { hostHome } from '@showtail/agent-traces/paths/hostHome';
 import { hookStatus } from '../hook/install.ts';
 import { switchState } from '../hook/switches.ts';
-import { ADAPTERS, PLANNED, allSkillDirs } from '../integrations/registry.ts';
+import {
+  ADAPTERS,
+  INTEGRATIONS,
+  PLANNED,
+  allSkillDirs,
+} from '../integrations/registry.ts';
 import { gh, git, run } from '../util/exec.ts';
 import { TOOL_VERSION, BUILD_INFO, FROM_SOURCE } from '../version.ts';
 import { loadConfig, userConfigPath } from '../config.ts';
+import { hostAgent } from '../util/host.ts';
+import { userCommand } from '../util/userCommand.ts';
 import { readLocal } from '../util/localJson.ts';
 import { readState } from '../update/state.ts';
 import { compareVersions } from '../update/version.ts';
@@ -201,27 +209,30 @@ export const DOCTOR_STRICT_EXIT = 6;
 export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
   const runtime = describeRuntime();
   const hooks = hookStatus().filter((h) => h.present);
-  const hookRuntimes = hooks.map((h) => {
-    const prefix = h.command?.split(/\s+hook pre-pr\b/)[0];
-    const argv = prefix
-      ?.match(/"[^"]*"|'[^']*'|[^\s]+/g)
-      ?.map((s) => s.replace(/^["']|["']$/g, ''));
-    const result = argv?.length
-      ? run(argv[0]!, [...argv.slice(1), 'build-info', '--json'], { timeoutMs: 2000 })
-      : undefined;
-    let build: typeof BUILD_INFO | null = null;
-    try {
-      if (result?.ok) build = JSON.parse(result.stdout);
-    } catch {
-      /* legacy runtime */
-    }
-    return {
-      agent: h.agent,
-      command: h.command ?? null,
-      build,
-      matchesRuntime: build?.buildId === BUILD_INFO.buildId,
-    };
-  });
+  // A plugin's hooks run the runtime the plugin pins (npx), not a command to probe.
+  const hookRuntimes = hooks
+    .filter((h) => !h.command?.startsWith('plugin:'))
+    .map((h) => {
+      const prefix = h.command?.split(/\s+hook pre-pr\b/)[0];
+      const argv = prefix
+        ?.match(/"[^"]*"|'[^']*'|[^\s]+/g)
+        ?.map((s) => s.replace(/^["']|["']$/g, ''));
+      const result = argv?.length
+        ? run(argv[0]!, [...argv.slice(1), 'build-info', '--json'], { timeoutMs: 2000 })
+        : undefined;
+      let build: typeof BUILD_INFO | null = null;
+      try {
+        if (result?.ok) build = JSON.parse(result.stdout);
+      } catch {
+        /* legacy runtime */
+      }
+      return {
+        agent: h.agent,
+        command: h.command ?? null,
+        build,
+        matchesRuntime: build?.buildId === BUILD_INFO.buildId,
+      };
+    });
   const installs = skillInstalls();
   const gitV = version(git(cwd, ['--version']).stdout);
   const ghOut = gh(cwd, ['--version']);
@@ -275,6 +286,9 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
     repo: top.ok ? top.stdout.trim() : null,
     agents: [...agents, ...planned],
     installs,
+    plugins: INTEGRATIONS.filter((i) => i.plugin?.(homedir(), process.env)).map(
+      (i) => i.label,
+    ),
     switch: switchState(cwd),
     prHook: hooks,
     ...(opts.probe ? { unknownRecordTypes: probe() } : {}),
@@ -284,6 +298,14 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
     push:
       top.ok && ghAuth ? (pushAccess(cwd, target?.origin ?? target?.repo) ?? null) : null,
     evidenceGraph: graphEngineAvailable(),
+    invalidGenres: loadGenreCatalog(top.ok ? top.stdout.trim() : undefined)
+      .files.filter((f) => !f.genre)
+      .map((f) => ({
+        path: f.path,
+        problems: f.problems
+          .filter((p) => p.severity !== 'warning')
+          .map((p) => `${p.where}: ${p.problem}`),
+      })),
   };
   const comics = nextStep(
     report.imageProviders,
@@ -305,9 +327,13 @@ type Found = {
   repo: string | null;
   push: { canPush: boolean } | null;
   prHook: { label: string; installed: boolean; problem?: string }[];
+  /** Hosts whose Tracetoon plugin is enabled (it brings the skill and hooks). */
+  plugins: string[];
   update: { available: boolean; latest: string | null };
   evidenceGraph: { ok: boolean; reason?: string };
   unknownRecordTypes?: Record<string, ProbeResult>;
+  /** Genre files that were skipped because they have errors. */
+  invalidGenres?: { path: string; problems: string[] }[];
 };
 
 /** The pass/fail list agents read from `doctor --json`, built from what doctor found. */
@@ -367,16 +393,25 @@ function doctorChecks(
         : { fix: 'gh auth switch (or push to a fork)', humanRequired: true }),
     });
   const stale = FROM_SOURCE ? [] : installs.filter((i) => !i.matchesRuntime);
+  const plugins = report.plugins;
+  const viaPlugin = plugins.length
+    ? `the Tracetoon plugin brings the skill for ${plugins.join(', ')}`
+    : '';
   add({
     id: 'skill-installed',
-    ok: installs.length > 0 && !stale.length,
+    ok: (installs.length > 0 || plugins.length > 0) && !stale.length,
     severity: 'warn',
     message: !installs.length
-      ? 'the skill is not installed for any agent'
+      ? viaPlugin || 'the skill is not installed for any agent'
       : stale.length
         ? `the skill for ${stale.map((i) => i.agent).join(', ')} is from a different build`
-        : `the skill is installed for ${installs.map((i) => i.agent).join(', ')}`,
-    ...(!installs.length
+        : [
+            `the skill is installed for ${installs.map((i) => i.agent).join(', ')}`,
+            viaPlugin,
+          ]
+            .filter(Boolean)
+            .join('; '),
+    ...(!installs.length && !plugins.length
       ? { fix: 'tracetoon setup' }
       : stale.length
         ? { fix: 'tracetoon update', humanRequired: true }
@@ -404,6 +439,18 @@ function doctorChecks(
       fix: 'tracetoon update',
       humanRequired: true,
     });
+  // Claude Code asks before a command it doesn't know; the user can allow this one.
+  // Information only: Tracetoon never writes permission rules, and says so.
+  if (hostAgent() === 'claude')
+    add({
+      id: 'review-permission',
+      ok: true,
+      severity: 'info',
+      message:
+        "Claude Code may ask you before `tracetoon review run` starts the reviewers. Tracetoon doesn't add or change permission rules in Claude Code's settings, and nothing here has been changed.",
+      fix: `Only if you want to stop being asked, and only you can decide that: add "Bash(${userCommand().run} review run:*)" to permissions.allow in your Claude Code settings (.claude/settings.local.json covers just this repository). Match the command to how your agent runs Tracetoon. Tracetoon does not edit that file for you, and neither should your agent.`,
+      humanRequired: true,
+    });
   add({
     id: 'update',
     ok: !report.update.available,
@@ -421,6 +468,18 @@ function doctorChecks(
     message: report.evidenceGraph.ok
       ? 'evidence graph ready'
       : `evidence graph unavailable: ${report.evidenceGraph.reason ?? 'unknown reason'}`,
+  });
+  const badGenres = report.invalidGenres ?? [];
+  add({
+    id: 'genres',
+    ok: !badGenres.length,
+    severity: 'warn',
+    message: badGenres.length
+      ? `skipped ${badGenres.length} genre file(s) with errors: ${badGenres.map((g) => g.path).join(', ')}`
+      : 'genre files ok',
+    ...(badGenres.length
+      ? { fix: `tracetoon genre check ${badGenres[0]!.path}` }
+      : {}),
   });
   if (report.unknownRecordTypes) {
     const entries = Object.entries(report.unknownRecordTypes);
@@ -453,7 +512,7 @@ function doctorChecks(
 
 export function doctor(
   cwd: string,
-  opts: OutOpts & { probe?: boolean; strict?: boolean },
+  opts: OutOpts & { probe?: boolean; strict?: boolean; verbose?: boolean },
 ): void {
   const full = doctorReport(cwd, opts);
   const { checks: _checks, ok: _ok, comics, ...report } = full;
@@ -464,6 +523,44 @@ export function doctor(
   const inRepo = !!report.repo;
   emit(opts, full, () => {
     const yes = (b: boolean) => (b ? 'yes' : 'no');
+    // Default: only what the PR workflow acts on (gh, push access, comic
+    // setup, problems). --verbose (or --json) has the full report.
+    if (!opts.verbose && !report.unknownRecordTypes) {
+      const comicMode = loadConfig(report.repo ?? undefined).comic;
+      const problems = [
+        // A source checkout has no build of its own to compare installed skills with.
+        ...installs
+          .filter((i) => !i.matchesRuntime && !FROM_SOURCE)
+          .map(
+            (i) =>
+              `skill for ${i.agent}: different or unknown build (run tracetoon update to bring runtime and skill together)`,
+          ),
+        ...report.prHook.filter((h) => h.problem).map((h) => `${h.label} PR hook: ${h.problem}`),
+        report.evidenceGraph.ok ? '' : `evidence graph unavailable: ${report.evidenceGraph.reason}`,
+      ].filter(Boolean);
+      return [
+        `${report.tool} on ${runtime}; tracetoon here: ${report.switch.enabled ? 'on' : 'off'} (${report.switch.why})`,
+        `gh: ${ghV ?? 'not found'}${ghV ? `, signed in: ${yes(ghAuth)}` : ''}; repo: ${report.repo ?? 'not inside a git repository'}`,
+        report.push
+          ? report.push.canPush
+            ? `push: ${report.push.account ?? 'this gh account'} can push to ${report.push.repo}`
+            : `push: ${report.push.account ?? 'this gh account'} can't push to ${report.push.repo}. Publishing will fail: switch accounts (gh auth switch), or push to a fork.`
+          : '',
+        `comic: ${comicMode} (${comics.kind}); next: ${comics.text}`,
+        update.available
+          ? `update available: ${update.latest} (you have ${TOOL_VERSION}); run: tracetoon update`
+          : '',
+        ...problems.map((p) => `problem: ${p}`),
+        !ghV
+          ? 'Install the GitHub CLI (gh) to create or update PRs.'
+          : !ghAuth
+            ? 'Run `gh auth login` to let Tracetoon post PRs.'
+            : '',
+        '(details: tracetoon doctor --verbose)',
+      ]
+        .filter(Boolean)
+        .join('\n');
+    }
     const lines = [
       `${report.tool} on ${runtime}`,
       `git ${gitV ?? 'not found'} | gh ${ghV ?? 'not found'} (signed in: ${yes(ghAuth)}, --attach: ${yes(report.ghAttach)})`,
@@ -546,6 +643,9 @@ export function doctor(
       );
     if (!ghV) lines.push('Install the GitHub CLI (gh) to create or update PRs.');
     else if (!ghAuth) lines.push('Run `gh auth login` to let Tracetoon post PRs.');
+    // For you, not for your agent to act on: Tracetoon never writes permission rules.
+    const permission = full.checks.find((c) => c.id === 'review-permission');
+    if (permission) lines.push(`note for you: ${permission.message}`, `  ${permission.fix}`);
     return lines.join('\n');
   });
   const unknown = report.unknownRecordTypes ?? {};

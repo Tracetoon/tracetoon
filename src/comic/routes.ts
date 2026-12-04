@@ -18,10 +18,11 @@ export interface RouteStatus {
   detail: string;
 }
 
-export function routeStatuses(root?: string): RouteStatus[] {
+/** `probe: false` skips asking each CLI whether it can draw (see providerInfo). */
+export function routeStatuses(root?: string, probe = true): RouteStatus[] {
   const approved = loadConfig(root).imageConsent;
   return PROVIDERS.map((id) => {
-    const i = providerInfo(id);
+    const i = providerInfo(id, probe);
     return {
       id,
       label: i.label,
@@ -75,7 +76,7 @@ function routeStep(routes: RouteStatus[]): NextStep {
     return {
       kind: 'approve',
       route: candidate.id,
-      text: `Approve ${candidate.label} once. It sends comic scenes and character descriptions (never code) to ${candidate.sendsTo}, ${candidate.cost}. Run: tracetoon images --approve ${candidate.id} --test`,
+      text: `Ask the user to approve ${candidate.label} once: it sends comic scenes and character descriptions (never code) to ${candidate.sendsTo}, ${candidate.cost}. On their yes, run it yourself (don't hand them the command): tracetoon images --approve ${candidate.id} --test`,
     };
   const broken = routes.find((r) => r.available);
   if (broken)

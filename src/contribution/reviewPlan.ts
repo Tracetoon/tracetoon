@@ -29,7 +29,8 @@ export type ReviewerRunner = (typeof REVIEWER_RUNNERS)[number];
  * when the host is unknown.
  */
 export const AUTO_RUNNER: Record<HostAgent, ReviewerRunner> = {
-  claude: 'agent',
+  // Claude Code: print-mode Claude Code reviewers started by tracetoon review run.
+  claude: 'tracetoon',
   codex: 'tracetoon',
 };
 /**
@@ -58,6 +59,15 @@ export const CODEX_MODELS: Record<string, string> = {
 export const resolveCodexModel = (name: string): string =>
   CODEX_MODELS[name.trim().toLowerCase()] ?? name.trim();
 
+/** SKILL short Claude model names → model ids, as Claude Code reports them in modelUsage. */
+export const CLAUDE_MODELS: Record<string, string> = {
+  haiku: 'claude-haiku-5-5',
+  sonnet: 'claude-sonnet-5-5',
+  opus: 'claude-opus-5-5',
+};
+export const resolveClaudeModel = (name: string): string =>
+  CLAUDE_MODELS[name.trim().toLowerCase()] ?? name.trim();
+
 export interface ReviewPlan {
   v: 1;
   /** Fresh reviewer passes, from distinct reviewer agents. */
@@ -84,7 +94,7 @@ export interface ReviewPass {
   importedAt: string;
   /** Set by `tracetoon review run`: Tracetoon started the reviewer itself. */
   source?: 'tracetoon-run';
-  runner?: 'codex-exec';
+  runner?: 'codex-exec' | 'claude-print';
   /** The Codex session (thread) id of the reviewer. */
   sessionId?: string;
   /** The model the session rollout says it ran on; null when no rollout was found. */
@@ -258,14 +268,16 @@ export const tracetoonRuns = (plan: ReviewPlan | undefined): boolean =>
 export function recheckStep(run: string, plan: ReviewPlan | undefined): string {
   const rebind = `\`tracetoon review import --run ${run} --rebind\``;
   const recheck = planRecheck(plan);
+  // With no recheck, finish and publish bind the review to the final render themselves.
+  const bound = `no reviewer recheck (Review recheck: none): \`tracetoon finish --run ${run}\` and publish bind the review to the final render themselves (no ${rebind} needed)`;
   if (tracetoonRuns(plan))
     return recheck === 'none'
-      ? `no reviewer recheck (Review recheck: none): ${rebind}`
+      ? bound
       : recheck === 'contested'
         ? `only if you rejected a finding, \`tracetoon review run --all --recheck --run ${run}\` (it rechecks just the passes whose findings you rejected; pass your reasons with --note), else ${rebind}`
         : `\`tracetoon review run --all --recheck --run ${run}\` once`;
   return recheck === 'none'
-    ? `no reviewer recheck (Review recheck: none): ${rebind}`
+    ? bound
     : recheck === 'contested'
       ? `only for findings you rejected, send the reviewer that raised them your rejection and its diff line (SendMessage / followup_task) and re-import it; then ${rebind}`
       : `send the same reviewer(s) the changed lines and your rejections once (SendMessage / followup_task), re-import each, then ${rebind}`;
@@ -338,8 +350,11 @@ export function planMissing(
       );
   }
   if (tracetoonRuns(plan)) {
-    const want = resolveCodexModel(plan.reviewerModel!);
     for (const p of list) {
+      const want =
+        p.runner === 'claude-print'
+          ? resolveClaudeModel(plan.reviewerModel!)
+          : resolveCodexModel(plan.reviewerModel!);
       const rerun = `tracetoon review run${p.lens ? ` --lens ${p.lens}` : ''}`;
       if (p.source !== 'tracetoon-run')
         missing.push(

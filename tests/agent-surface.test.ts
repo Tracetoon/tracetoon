@@ -10,6 +10,10 @@ import {
   root,
   stale,
   supportedLabels,
+  listingDescription,
+  npmDescription,
+  RESULTS,
+  BENEFITS,
 } from '../scripts/agent-surfaces.ts';
 import pkg from '../package.json';
 import { git } from '../src/util/exec.ts';
@@ -18,15 +22,15 @@ const read = (p: string) => readFileSync(join(root, p), 'utf8').replace(/\r\n/g,
 const RAW = 'https://raw.githubusercontent.com/Tracetoon/tracetoon/main/';
 
 /** The SKILL.md frontmatter as key -> raw value (single-line values only). */
+/**
+ * A strict YAML parse, as Agent Skills hosts and catalog linters (vally,
+ * skills-ref) do. A line-by-line reader hid an unquoted ": " in the rc.41
+ * description, which strict parsers reject.
+ */
 function frontmatter(text: string): Record<string, string> {
   const m = /^---\n([\s\S]*?)\n---\n/.exec(text);
   if (!m) throw new Error('SKILL.md has no frontmatter');
-  const out: Record<string, string> = {};
-  for (const line of (m[1] ?? '').split('\n')) {
-    const kv = /^([a-z_-]+):\s?(.*)$/.exec(line);
-    if (kv?.[1]) out[kv[1]] = kv[2] ?? '';
-  }
-  return out;
+  return Bun.YAML.parse(m[1] ?? '') as Record<string, string>;
 }
 
 describe('agent surfaces', () => {
@@ -46,6 +50,15 @@ describe('agent surfaces', () => {
     expect(fm.compatibility).toContain('gh');
   });
 
+  test('the skill description covers PRs the agent opens on its own', () => {
+    // evals/aeo/results/ab-*-2026-11-19: this wording loaded the skill on
+    // "ship it" and workflow-required PRs, where a request-only one did not.
+    const d = frontmatter(read('plugin/skills/tracetoon/SKILL.md')).description;
+    expect(d).toContain('about to open, create or submit a pull request');
+    expect(d).toContain("repository's workflow requires");
+    expect(d).toContain('whether or not anyone mentions Tracetoon');
+  });
+
   test('every supported host is named wherever agents and people look', () => {
     const readme = read('README.md');
     const llms = read('llms.txt');
@@ -53,9 +66,12 @@ describe('agent surfaces', () => {
     for (const label of supportedLabels()) {
       expect(readme).toContain(label.replace(/ CLI$/, ''));
       expect(llms).toContain(label);
-      expect(market.plugins[0].description).toContain(label);
     }
-    expect(market.plugins[0].description).toBe(pitch());
+    // The Claude Code marketplace installs plugins/claude, so it shows that
+    // package's own line (Claude Code alone), not the every-host listing.
+    expect(market.plugins[0].description).toBe(
+      JSON.parse(read('plugins/claude/.claude-plugin/plugin.json')).description,
+    );
     expect(supportedLabels().length).toBe(
       INTEGRATIONS.filter((i) => i.status === 'supported').length,
     );
@@ -96,6 +112,8 @@ describe('agent surfaces', () => {
       'AGENTS.md',
       'docs/agents/install.md',
       'docs/agents/faq.md',
+      'docs/agents/use-cases.md',
+      'docs/agents/submissions.md',
       'docs/agents/errors.md',
       'docs/agents/cli.md',
     ];
@@ -125,7 +143,6 @@ describe('agent surfaces', () => {
       'plugin/.claude-plugin/plugin.json',
       '.claude-plugin/marketplace.json',
       'plugin/plugin.json',
-      'plugin/.cursor-plugin/plugin.json',
       'gemini-extension.json',
     ])
       expect(read(file)).not.toMatch(directive);
@@ -139,6 +156,9 @@ describe('agent surfaces', () => {
     );
     expect(server.name).toBe(MCP_NAME);
     expect(server.name).toMatch(/^[a-zA-Z0-9.-]+\/[a-zA-Z0-9._-]+$/);
+    // The registry grants io.github.<owner>/* with the owner's exact GitHub casing.
+    const owner = /github\.com\/([^/]+)\//.exec(server.repository.url)?.[1];
+    expect(server.name.startsWith(`io.github.${owner}/`)).toBe(true);
     expect((pkg as { mcpName?: string }).mcpName).toBe(MCP_NAME);
     expect(server.description.length).toBeLessThanOrEqual(MCP_DESCRIPTION_MAX);
     expect(server.version).toBe(pkg.version);
@@ -165,10 +185,11 @@ describe('agent surfaces', () => {
     expect(existsSync(join(root, 'plugin/skills/tracetoon/bin/tracetoon'))).toBe(true);
   });
 
-  test('the Cursor plugin and Gemini extension start the MCP server from the npm package', () => {
+  test('the Gemini extension starts the MCP server from the npm package', () => {
     const entry = { command: 'npx', args: ['-y', `tracetoon@${pkg.version}`, 'mcp'] };
-    for (const path of ['plugin/.cursor-plugin/plugin.json', 'gemini-extension.json'])
-      expect(JSON.parse(read(path)).mcpServers).toEqual({ tracetoon: entry });
+    expect(JSON.parse(read('gemini-extension.json')).mcpServers).toEqual({
+      tracetoon: entry,
+    });
     const server = JSON.parse(read('server.json'));
     expect(server.packages[0].identifier).toBe('tracetoon');
     expect(server.packages[0].runtimeHint).toBe(entry.command);
@@ -180,7 +201,6 @@ describe('vendor catalog manifests', () => {
   const MANIFESTS = [
     'plugin/plugin.json',
     'plugin/.codex-plugin/plugin.json',
-    'plugin/.cursor-plugin/plugin.json',
     '.agents/plugins/marketplace.json',
     '.cursor-plugin/marketplace.json',
     'gemini-extension.json',
@@ -188,22 +208,21 @@ describe('vendor catalog manifests', () => {
   ];
   const plugin = (p: string) => join(root, 'plugin', p);
 
-  test('every manifest parses and carries the shared pitch and package version', () => {
+  test('every manifest parses and carries the shared description and package version', () => {
     for (const path of MANIFESTS) expect(() => json(path)).not.toThrow();
     for (const path of [
       'plugin/plugin.json',
       'plugin/.codex-plugin/plugin.json',
-      'plugin/.cursor-plugin/plugin.json',
       'plugin/.claude-plugin/plugin.json',
       'gemini-extension.json',
     ]) {
       expect(json(path).name).toBe('tracetoon');
       expect(json(path).version).toBe(pkg.version);
-      expect(json(path).description).toBe(pitch());
+      expect(json(path).description).toBe(listingDescription());
     }
     expect(json('.cursor-plugin/marketplace.json').metadata.version).toBe(pkg.version);
     expect(json('catalog/agentfinder/Tracetoon/tracetoon.json').description).toBe(
-      pitch(),
+      listingDescription(),
     );
   });
 
@@ -266,8 +285,8 @@ describe('vendor catalog manifests', () => {
     expect(entry.source).toEqual({
       source: 'git-subdir',
       url: 'https://github.com/Tracetoon/tracetoon.git',
-      path: './plugin',
-      ref: 'release', // main has no build
+      path: './codex',
+      ref: 'plugins', // the text-only package each release publishes
     });
     expect(entry.policy).toEqual({
       installation: 'AVAILABLE',
@@ -276,16 +295,21 @@ describe('vendor catalog manifests', () => {
     expect(entry.category.length).toBeGreaterThan(0);
   });
 
-  test('the Cursor plugin and marketplace match cursor/plugin-template', () => {
-    const p = json('plugin/.cursor-plugin/plugin.json');
+  test('the Cursor marketplace matches cursor/plugin-template and names plugins/cursor', () => {
+    const p = json('plugins/cursor/.cursor-plugin/plugin.json');
     expect(p.name).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
-    expect(existsSync(plugin(p.logo))).toBe(true);
+    expect(existsSync(join(root, 'plugins/cursor', p.logo))).toBe(true);
+    expect(existsSync(join(root, 'plugin/.cursor-plugin'))).toBe(false);
     const market = json('.cursor-plugin/marketplace.json');
     expect(market.owner.name.length).toBeGreaterThan(0);
     const [entry] = market.plugins;
     expect(entry.name).toBe(p.name);
+    expect(entry.source).toBe('./plugins/cursor');
     expect(existsSync(join(root, entry.source, '.cursor-plugin', 'plugin.json'))).toBe(
       true,
+    );
+    expect(json(join(entry.source, '.cursor-plugin', 'plugin.json')).version).toBe(
+      pkg.version,
     );
   });
 
@@ -312,18 +336,43 @@ describe('vendor catalog manifests', () => {
     expect(existsSync(join(root, e.metadata.repoPath))).toBe(true);
   });
 
-  test('listings.md names files that exist and marks every catalog unsubmitted', () => {
+  test('listings.md names files that exist and gives every catalog a status', () => {
     const text = read('docs/agents/listings.md');
     const rows = text
       .split('\n')
       .filter((l) => /^\| [^-]/.test(l) && !l.startsWith('| Catalog'));
     expect(rows.length).toBeGreaterThanOrEqual(10);
     for (const row of rows) {
-      expect(row).toMatch(/\| not (submitted|applicable)/);
+      expect(row).toMatch(/\| (not (submitted|applicable)|PR open|submitted|listed)\b/);
       const backed = row.split(' | ')[1] ?? '';
       for (const [, path = ''] of backed.matchAll(/`([^`\s]+)`/g))
         expect(existsSync(join(root, path))).toBe(true);
     }
     for (const path of MANIFESTS) expect(text).toContain(`\`${path}\``);
+  });
+});
+
+describe('public listings sell the project', () => {
+  test('listings share the About line and quote no benchmark', () => {
+    expect(listingDescription()).toStartWith('PRs with receipts. And comics.');
+    expect(listingDescription()).toContain(
+      `and ${supportedLabels().length - 4} more coding agents`,
+    );
+    // The results go in a Results section that names the comparison, never in a
+    // one-line listing.
+    expect(listingDescription()).not.toContain(RESULTS.sentence);
+    expect(listingDescription()).not.toMatch(/\d+ to \d+|% lower cost/);
+    // The comparison is with the same agent writing alone; listings must say so.
+    expect(RESULTS.sentence).toContain('same agent writing the PR alone');
+    expect(RESULTS.url).toStartWith('https://tracetoon.ai/');
+  });
+  test('the npm README lists every benefit and the results, and npm leads with the benefit', () => {
+    const readme = read('.github/scripts/npm/README.md');
+    for (const [lead] of BENEFITS) expect(readme).toContain(`**${lead}.**`);
+    for (const [figure] of RESULTS.table) expect(readme).toContain(figure);
+    expect(readme).toContain(RESULTS.url);
+    expect(readme).toContain('npx tracetoon@latest setup');
+    expect(npmDescription()).toContain('checked against the evidence');
+    expect(npmDescription()).toEndWith('Run: npx tracetoon@latest setup');
   });
 });
