@@ -350,10 +350,11 @@ Rules (checked by `tracetoon comic check`; warnings don't block):
   settings in the image prompt.
 - **`panels[].background`**: `detailed`, `soft` or `speed-lines`, decided per
   panel.
-- **`characters[].archetype`** and **`castPreset`**: for a genre with an
-  `isekaiCast`, the archetype id each character was cast from and the cast's
-  preset id. `comic check` holds the page to the lead plus at most two
-  companions and one contact, and rejects a design that still lists options.
+- **`characters[].archetype`** and **`castPreset`**: for a genre with a
+  `generatedCast`, the archetype id each character was cast from and the
+  cast's preset id. `comic check` holds the page to the lead plus at most the
+  cast's `onPage` companions and contacts, and rejects a design that still
+  lists options.
 - **`personas`**: when the chosen genre came with a `castOffer`, the ids
   of the offered personas the comic casts. `comic check` rejects an id that
   wasn't offered.
@@ -455,7 +456,8 @@ See contribution-workflow.md. Structural checks and a matching transcript do
 not certify comic quality.
 
 **Using your own image tool.** `tracetoon comic prompts` prints the whole-page
-prompt and where to save it (`art/page.png`). After a script change, request
+prompt and where to save it (`art/page.png`), for this PR's run only: it refuses
+a run missing its digest, diff or context. After a script change, request
 prompts again, save fresh images at the listed paths, then render. Printing
 prompts alone does not make an old cached drawing current.
 
