@@ -539,7 +539,9 @@ export function buildProgram(cwd: string = process.cwd()): {
 
   const genre = program
     .command('genre')
-    .description('comic genres: the built-in ones plus your own genre files and packages');
+    .description(
+      'comic genres: the built-in ones plus your own genre files and packages',
+    );
   genre
     .command('list')
     .description(
@@ -548,7 +550,9 @@ export function buildProgram(cwd: string = process.cwd()): {
     .action(() => genreListCmd(cwd, g()));
   genre
     .command('check <path>')
-    .description('check a genre file or package folder before adding it (exit 1 when it has errors)')
+    .description(
+      'check a genre file or package folder before adding it (exit 1 when it has errors)',
+    )
     .action((file: string) => genreCheckCmd(cwd, file, g()));
 
   const comic = program.command('comic').description("make this PR's comic");
@@ -582,7 +586,10 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option('--check', 'only check comic-gags.json')
     .option('--file <path>', 'with --check: a gags file outside any run')
     .option('--context <path>', "with --file: the packet's context.json")
-    .option('--evidence <paths...>', "with --file: the PR's description, brief or diff, to check the anchor's words")
+    .option(
+      '--evidence <paths...>',
+      "with --file: the PR's description, brief or diff, to check the anchor's words",
+    )
     .action((o) => comicGagsCmd(cwd, { ...g(), ...o }));
   comic
     .command('run')
@@ -667,7 +674,8 @@ export function buildProgram(cwd: string = process.cwd()): {
       'independent drafts by fresh authors to compare before repairs (default 2; 1 turns it off)',
       (v: string) => {
         const n = Number(v);
-        if (!Number.isInteger(n) || n < 1 || n > 3) throw new InvalidArgumentError('--drafts must be 1, 2 or 3');
+        if (!Number.isInteger(n) || n < 1 || n > 3)
+          throw new InvalidArgumentError('--drafts must be 1, 2 or 3');
         return n;
       },
     )
@@ -775,8 +783,11 @@ export function buildProgram(cwd: string = process.cwd()): {
       !(UPDATE_CHANNELS as readonly string[]).includes(value)
     )
       throw new UserError(`updateChannel is ${UPDATE_CHANNELS.join(' or ')}.`);
-    if (key === 'comicCredit' && !['true', 'false'].includes(value))
-      throw new UserError('comicCredit is true or false.');
+    if (
+      (key === 'comicCredit' || key === 'reviewLinks') &&
+      !['true', 'false'].includes(value)
+    )
+      throw new UserError(`${key} is true or false.`);
     const c = setUserConfig(
       key as keyof Config,
       key === 'comic'

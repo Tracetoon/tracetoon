@@ -514,7 +514,8 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   writeJson(run, 'title-checks.json', titleFindings);
 
   const script = readJson<ComicScript>(run, 'comic.json');
-  const comicMode = loadConfig(truth.toplevel).comic;
+  const config = loadConfig(truth.toplevel);
+  const comicMode = config.comic;
   const decision = comicDecision(comicMode, ctx.aiPolicy, comicSource(truth.toplevel));
   const mediaBanned = decision.state === 'policy';
   const comic = opts.noComic || !decision.include ? undefined : renderedComic(run);
@@ -529,18 +530,22 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
     route: () => nextStep(routeStatuses(truth.toplevel, false), comicMode),
   });
   // The description comes first; the comic is the closing beat, unless the
-  // writer placed it with the marker. A short disclosure goes last. Review
-  // pointers use the verified target repository and submitted commit; when an
-  // exact source line cannot be proved, the writer's useful plain text stays.
-  const linkedDraft = linkReviewPointer(draft, {
-    repo: targetRepo,
-    revision: captured.headSha,
-    root: truth.toplevel,
-    readBlob: (root, revision, path) => {
-      const blob = git(root, ['show', `${revision}:${path}`]);
-      return blob.ok ? blob.stdout : undefined;
-    },
-  });
+  // writer placed it with the marker. A short disclosure goes last. The
+  // "Where to start" line links to the verified target repository's submitted
+  // commit and the PR's diff (`reviewLinks`); what cannot be proved stays the
+  // writer's plain text.
+  const linkedDraft = config.reviewLinks
+    ? linkReviewPointer(draft, {
+        repo: targetRepo,
+        revision: captured.headSha,
+        root: truth.toplevel,
+        prNumber: ctx.existingPr?.number,
+        readBlob: (root, revision, path) => {
+          const blob = git(root, ['show', `${revision}:${path}`]);
+          return blob.ok ? blob.stdout : undefined;
+        },
+      })
+    : draft;
   let content = defuseMentions(linkedDraft).replace(COMIC_MARKER, '');
   if (comic && script) {
     const block = comicBlock(script);
