@@ -398,6 +398,20 @@ function briefCheckLines(b: BriefApplied): string {
   return out.join('\n');
 }
 
+/** The PR this run posted earlier, read back from GitHub; null when there is none or GitHub can't be reached. */
+function ownPostedPr(cwd: string, run: Run, base: string): Context['existingPr'] {
+  const posted = readLocal<{ url?: string }>(join(run.dir, 'published.json'));
+  if (!posted?.url) return null;
+  try {
+    const pr = prTruth(cwd, { base }).pr;
+    return pr && pr.url === posted.url
+      ? { number: pr.number, url: pr.url, title: pr.title, body: pr.body }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   let { run, truth } = loadRun(cwd, opts.run);
   let digest = readJson<TraceDigest>(run, 'digest.json');
@@ -426,6 +440,11 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
     throw new UserError('This run has no context.json. Run `tracetoon context` first.');
   if (ctx.base && ctx.base !== truth.base)
     truth = prTruth(cwd, { base: ctx.base, noGh: true });
+  // A PR this run posted after `context` ran isn't in context.json, so the next
+  // publish would try to create it again and stop with PR_EXISTS. Read it back,
+  // so the render updates it. Only a PR this run itself posted (its recorded URL)
+  // is taken: any other PR on the branch stays a refusal.
+  if (!ctx.existingPr) ctx.existingPr = ownPostedPr(cwd, run, ctx.base ?? truth.base);
   // One target repo for this render; publish refuses to post anywhere else.
   const target: Target | undefined =
     ctx.target ?? (ctx.repo ? { repo: ctx.repo } : undefined);

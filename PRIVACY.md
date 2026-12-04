@@ -51,9 +51,10 @@ Tracetoon does not delete these automatically.
 - **An image service** (Codex, Antigravity, OpenAI or Gemini), only for a comic
   and only after you approve that service: the comic prompt (scenes and
   character descriptions written from the PR summary). That provider's own
-  privacy terms apply. The experimental Antigravity route runs
-  `agy -p --dangerously-skip-permissions` in an empty temporary folder that
-  holds only the reference images, so it can draw with nobody at the keyboard.
+  privacy terms apply. The experimental Antigravity route starts the Antigravity
+  CLI headless (`agy -p`) in an empty temporary folder that holds only the
+  reference images, and runs it unattended there, away from your repository. The
+  exact command line is in `src/comic/providers.ts`.
 - **A second copy of your own coding agent, started by Tracetoon.** On Claude
   Code and Codex this is the default: `tracetoon review run` starts the
   reviewers and `tracetoon comic run` starts the comic author and judges. On
