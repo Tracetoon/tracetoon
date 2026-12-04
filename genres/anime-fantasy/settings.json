@@ -1,0 +1,324 @@
+{
+  "settings": [
+    {
+      "id": "dungeon",
+      "label": "a dungeon",
+      "examples": [
+        "a trapped corridor",
+        "the boss door",
+        "a treasure room",
+        "a collapsing stair over a pit"
+      ],
+      "words": [
+        "dungeon",
+        "labyrinth",
+        "crypt",
+        "catacomb",
+        "cave",
+        "cavern",
+        "boss room",
+        "boss door",
+        "boss chamber",
+        "treasure room",
+        "treasure vault",
+        "pit"
+      ]
+    },
+    {
+      "id": "forest",
+      "label": "a forest",
+      "examples": [
+        "a mossy clearing",
+        "a giant tree root",
+        "a misty trail",
+        "a monster nest"
+      ],
+      "words": [
+        "forest",
+        "wood",
+        "woods",
+        "grove",
+        "glade",
+        "clearing",
+        "thicket",
+        "jungle",
+        "trail"
+      ]
+    },
+    {
+      "id": "road",
+      "label": "the open road",
+      "examples": [
+        "a crossroads signpost",
+        "a caravan wagon",
+        "a rope bridge",
+        "a toll gate on a highway"
+      ],
+      "words": [
+        "road",
+        "crossroad",
+        "crossroads",
+        "highway",
+        "caravan",
+        "wagon",
+        "carriage",
+        "bridge",
+        "path",
+        "signpost"
+      ]
+    },
+    {
+      "id": "camp",
+      "label": "a campsite",
+      "examples": [
+        "around the campfire",
+        "a tent at dusk",
+        "a night watch post",
+        "a camp cooking pot"
+      ],
+      "words": [
+        "camp",
+        "campsite",
+        "campfire",
+        "tent",
+        "bonfire",
+        "bedroll",
+        "bedrolls"
+      ]
+    },
+    {
+      "id": "tavern",
+      "label": "a tavern",
+      "examples": [
+        "the crowded common room",
+        "the bar during a brawl",
+        "the inn stable",
+        "a table by the hearth"
+      ],
+      "words": [
+        "tavern",
+        "inn",
+        "pub",
+        "common room",
+        "alehouse",
+        "bar"
+      ]
+    },
+    {
+      "id": "castle",
+      "label": "a castle",
+      "examples": [
+        "the throne room",
+        "a ballroom",
+        "the battlements",
+        "a castle courtyard"
+      ],
+      "words": [
+        "castle",
+        "throne",
+        "palace",
+        "ballroom",
+        "battlement",
+        "battlements",
+        "rampart",
+        "ramparts",
+        "courtyard",
+        "keep",
+        "tower"
+      ]
+    },
+    {
+      "id": "market",
+      "label": "a town market",
+      "examples": [
+        "a market stall",
+        "the fountain square",
+        "a festival parade",
+        "a street food cart"
+      ],
+      "words": [
+        "market",
+        "bazaar",
+        "stall",
+        "stalls",
+        "square",
+        "festival",
+        "fair",
+        "plaza",
+        "street",
+        "cart"
+      ]
+    },
+    {
+      "id": "ruins",
+      "label": "ancient ruins",
+      "examples": [
+        "a crumbling temple",
+        "a sealed altar",
+        "a moonlit shrine",
+        "a giant stone statue"
+      ],
+      "words": [
+        "ruin",
+        "ruins",
+        "ruined",
+        "temple",
+        "shrine",
+        "altar",
+        "sanctum",
+        "statue",
+        "monolith"
+      ]
+    },
+    {
+      "id": "water",
+      "label": "the waterside",
+      "examples": [
+        "a riverbank",
+        "a ship deck",
+        "a lakeside dock",
+        "a beach"
+      ],
+      "words": [
+        "waterside",
+        "river",
+        "riverbank",
+        "lake",
+        "lakeside",
+        "sea",
+        "ocean",
+        "beach",
+        "shore",
+        "harbor",
+        "harbour",
+        "dock",
+        "docks",
+        "ship",
+        "boat",
+        "waterfall",
+        "swamp"
+      ]
+    },
+    {
+      "id": "mountain",
+      "label": "the mountains",
+      "examples": [
+        "a cliff edge",
+        "a snowy pass",
+        "a dragon roost",
+        "a volcano rim"
+      ],
+      "words": [
+        "mountain",
+        "mountains",
+        "cliff",
+        "peak",
+        "summit",
+        "pass",
+        "ridge",
+        "glacier",
+        "volcano",
+        "crag",
+        "roost"
+      ]
+    },
+    {
+      "id": "village",
+      "label": "a farming village",
+      "examples": [
+        "a farm field",
+        "the village well",
+        "a cottage garden",
+        "a windmill"
+      ],
+      "words": [
+        "village",
+        "farm",
+        "field",
+        "meadow",
+        "garden",
+        "cottage",
+        "windmill",
+        "orchard",
+        "well",
+        "barn",
+        "pasture"
+      ]
+    },
+    {
+      "id": "arena",
+      "label": "an arena",
+      "examples": [
+        "the arena floor",
+        "a tournament stand",
+        "a training yard",
+        "an exam field"
+      ],
+      "words": [
+        "arena",
+        "colosseum",
+        "tournament",
+        "training yard",
+        "training ground",
+        "training field",
+        "duel ground",
+        "duelling ground",
+        "stadium",
+        "exam field"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "desk",
+      "counter",
+      "filing",
+      "paperwork",
+      "registry",
+      "registration",
+      "record",
+      "records",
+      "permit",
+      "permits",
+      "intake",
+      "archive",
+      "archives",
+      "clerk",
+      "clerks",
+      "clerk'",
+      "clerk's",
+      "reception",
+      "bureau",
+      "cubicle",
+      "dispatch",
+      "front window",
+      "service window",
+      "teller",
+      "ledger room"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "clerk",
+      "receptionist",
+      "inbox",
+      "filing cabinet",
+      "rubber stamp",
+      "in triplicate",
+      "fill out",
+      "fill it out",
+      "fill this out",
+      "fill these out",
+      "form #*",
+      "forms #*",
+      "desk job",
+      "office job",
+      "memo",
+      "overtime",
+      "timesheet",
+      "middle manager"
+    ]
+  }
+}

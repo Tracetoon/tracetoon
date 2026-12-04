@@ -539,16 +539,16 @@ export function buildProgram(cwd: string = process.cwd()): {
 
   const genre = program
     .command('genre')
-    .description('comic genres: the built-in ones plus your own genre files');
+    .description('comic genres: the built-in ones plus your own genre files and packages');
   genre
     .command('list')
     .description(
-      'list the genres a comic can use here (built-in, user and repo genre files) and any genre file that was skipped',
+      'list the genres a comic can use here (built-in, user and repo genres) and any genre file or package that was skipped',
     )
     .action(() => genreListCmd(cwd, g()));
   genre
-    .command('check <file>')
-    .description('check a genre file before adding it (exit 1 when it has errors)')
+    .command('check <path>')
+    .description('check a genre file or package folder before adding it (exit 1 when it has errors)')
     .action((file: string) => genreCheckCmd(cwd, file, g()));
 
   const comic = program.command('comic').description("make this PR's comic");
@@ -576,7 +576,7 @@ export function buildProgram(cwd: string = process.cwd()): {
   comic
     .command('gags')
     .description(
-      "an isekai comic's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag",
+      "a brainstorming genre's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag",
     )
     .option('--run <id>', 'run id (default: latest)')
     .option('--check', 'only check comic-gags.json')

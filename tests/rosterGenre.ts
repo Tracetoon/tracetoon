@@ -3,7 +3,7 @@
  * leads, memes and a style mix, for testing the casting and offer mechanisms
  * without depending on any built-in genre's data.
  */
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import type { Genre } from '../src/comic/genres.ts';
 
 export const ROSTER_GENRE_ID = 'roster-saga';
@@ -89,5 +89,29 @@ ${list('cast', Object.entries(roster).flatMap(([role, names]) => names.map((n) =
 export function rosterGenre(): Genre {
   const r = parseGenreFile(ROSTER_GENRE_TEXT);
   if (!r.genre) throw new Error(`roster genre: ${JSON.stringify(r.problems)}`);
+  return r.genre;
+}
+
+export const LEAD_GENRE_ID = 'lead-saga';
+
+/**
+ * A genre file with diverse archetypes and leads but no persona roster: the
+ * host requires an archetype about one comic in five and picks every comic's
+ * lead outside any cast offer.
+ */
+export const LEAD_GENRE_TEXT = `---
+id: ${LEAD_GENRE_ID}
+name: Lead saga
+setting: an invented sword-and-sorcery kingdom
+archetypes:
+  - adventurer
+props:
+  - quest board
+${list('diverseCast', diverse.map(([r, d]) => `${r}: ${d}`))}${list('leads', leads.map(([a, d]) => `${a}: ${d}`))}---
+`;
+
+export function leadGenre(): Genre {
+  const r = parseGenreFile(LEAD_GENRE_TEXT);
+  if (!r.genre) throw new Error(`lead genre: ${JSON.stringify(r.problems)}`);
   return r.genre;
 }

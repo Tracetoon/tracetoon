@@ -23,7 +23,7 @@ import {
 import { FORMATS, formatById } from '../comic/formats.ts';
 import { freshStyles, styleById } from '../comic/styles.ts';
 import { genreById, type Genre, type GenreOption } from '../comic/genres.ts';
-import { genreCatalog } from '../comic/genreFile.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import {
   artPrompt,
   generateImages,
@@ -45,6 +45,7 @@ export {
 } from '../comic/status.ts';
 import { routeStatuses, setupAdvice, usable } from '../comic/routes.ts';
 import {
+  anchorOutsideEvidence,
   checkScript,
   errors,
   pageText,
@@ -123,9 +124,37 @@ function describe(problems: ScriptProblem[]): string {
     .join('\n');
 }
 
+/**
+ * A comic is made for the pull request being opened, from its evidence: the run
+ * needs a digest, the PR's diff and a context. Without them there is no change to
+ * draw, and `comic art` would be a general image generator.
+ */
+function requirePrEvidence(run: Run): void {
+  const missing = [
+    !readJson(run, 'digest.json') && 'digest.json',
+    !readText(run, 'changes.patch')?.trim() && "changes.patch (the PR's diff)",
+    !readJson(run, 'context.json') && 'context.json',
+  ].filter(Boolean);
+  if (missing.length)
+    throw new UserError(
+      `A comic is made for a pull request, from that PR's evidence, and this run has no ${missing.join(', ')}. Run tracetoon digest and tracetoon context on the branch you are opening a PR for, then try again.`,
+      1,
+      { code: 'NO_PR_EVIDENCE', fix: 'tracetoon digest, then tracetoon context' },
+    );
+}
+
+/** The digest and diff the comic must be about. */
+function evidenceOf(run: Run): string {
+  return ['digest.json', 'changes.patch']
+    .map((f) => readText(run, f))
+    .filter((t): t is string => !!t)
+    .join('\n');
+}
+
 function load(cwd: string, runId?: string): Loaded {
   let truth = prTruth(cwd, { noGh: true });
   const run = findRun(truth.stateDir, runId);
+  requirePrEvidence(run);
   const context = readJson<{
     base?: string;
     aiPolicy?: AiPolicy;
@@ -300,6 +329,13 @@ export async function comicArtCmd(cwd: string, opts: ArtOpts): Promise<void> {
   const loaded = load(cwd, opts.run);
   const { run, root, genres } = loaded;
   let { script } = loaded;
+  const outside = anchorOutsideEvidence(script, evidenceOf(run));
+  if (outside)
+    throw new UserError(
+      `None of the comic's anchor terms (${outside.map((t) => `"${t}"`).join(', ')}) appear in this PR's digest or diff, so this comic isn't about this change. Use the names the change actually uses in the script's anchor, then run comic art again.`,
+      1,
+      { code: 'COMIC_NOT_ABOUT_THIS_PR', fix: 'edit comic.json anchor.terms, then tracetoon comic art' },
+    );
   let config = loadConfig(root);
   const provider = chooseProvider(opts.provider, config.imageConsent);
   if (provider) {

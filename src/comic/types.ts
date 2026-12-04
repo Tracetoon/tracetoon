@@ -43,7 +43,7 @@ export interface Character {
   description: string;
   /** Creative category, not an identity inferred from the description. */
   kind?: CastKind;
-  /** The isekai archetype id this character was cast from (genre with an isekaiCast). */
+  /** The archetype id this character was cast from (a genre with a generatedCast). */
   archetype?: string;
 }
 
@@ -148,13 +148,13 @@ export interface ComicSummary {
   meme?: string;
   /** The lead persona used, so later comics get another main character. */
   lead?: string;
-  /** The isekai cast preset used, so the next comics get others. */
+  /** The cast preset used, so the genre's next comics get others. */
   castPreset?: string;
-  /** The adventure setting the host assigned (isekai/settings.ts): out of rotation for the next 3 comics. */
+  /** The setting the host assigned (genre/settings.ts): out of rotation for the genre's next few comics. */
   setting?: string;
-  /** The isekai scenario (pitch) the comic was built on: out of rotation for the next 10 comics. */
+  /** The scene (pitch) the comic was built on: out of rotation for the genre's next few comics. */
   pitch?: string;
-  /** The isekai archetype ids on the page: out of rotation for the next 3 comics. */
+  /** The archetype ids on the page: out of rotation for the genre's next few comics. */
   archetypes?: string[];
 }
 
@@ -300,13 +300,13 @@ export interface ComicScript {
   meme?: string;
   /** The one place the whole comic happens, decided by the author ("a mossy clearing in the forest"). */
   place?: string;
-  /** The adventure setting the host assigned (context genreOptions assignedSetting), for an isekai comic. */
+  /** The setting the host assigned (context genreOptions assignedSetting or settingOffer). */
   setting?: string;
-  /** The isekai cast preset this comic was cast from (context genreOptions isekaiCast). */
+  /** The cast preset this comic was cast from (context genreOptions generatedCast). */
   castPreset?: string;
-  /** The picked pitch's scenario id (context genreOptions pick), for an isekai comic. */
+  /** The picked pitch's scene id (context genreOptions pick), for a brainstormed comic. */
   pitch?: string;
-  /** The picked gag's id (context genreOptions pick), for an isekai comic. */
+  /** The picked gag's id (context genreOptions pick), for a brainstormed comic. */
   gag?: string;
   /** The main character: the lead persona's id and the name of its character in `characters`. */
   lead?: { persona: string; name: string };

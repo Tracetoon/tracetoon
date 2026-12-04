@@ -6,7 +6,8 @@
  * Only story beats and character descriptions are sent, never code, paths or
  * prompts from the logs, and only after the user agrees once per provider.
  */
-import { bodyNote, presentationOf } from './isekai/presentation.ts';
+import { engineFor, type Engine } from './genre/engine.ts';
+import { bodyNote, presentationOf } from './genre/presentation.ts';
 import { spawn, spawnSync } from 'node:child_process';
 import {
   existsSync,
@@ -23,6 +24,7 @@ import { formatById } from './formats.ts';
 import { genreById, GENRES, type Genre } from './genres.ts';
 import {
   paletteText,
+  styleBackground,
   styleById,
   styleLettering,
   styleText,
@@ -116,18 +118,24 @@ function motionLine(m: ComicScript['panels'][number]['motion']): string {
   return `Impact${way ? ` ${way}` : ''}: an impact burst at the point of contact, debris and speed lines radiating out to the panel's edges.`;
 }
 
-/** A character's description, plus its base body when the archetype is human-presenting (presentation.ts). */
-function describe(c: { description: string; archetype?: string }): string {
+/** The engine of the script's genre package, for its characters' audited bodies (genre/presentation.ts). */
+function engineOfScript(script: ComicScript, catalog: Genre[]): Engine | undefined {
+  return typeof script.genre === 'string' ? engineFor(genreById(script.genre, catalog)) : undefined;
+}
+
+/** A character's description, plus its base body when the genre's presentation gives one. */
+function describe(c: { description: string; archetype?: string }, engine: Engine | undefined): string {
   const d = c.description.trim().replace(/\.+$/, '');
-  const note = bodyNote(c.archetype);
+  const note = bodyNote(engine, c.archetype);
   return note ? `${d}; ${note}` : d;
 }
 
 /** The avoid-list for this script. */
-export function negativeFor(script: ComicScript): string {
+export function negativeFor(script: ComicScript, catalog: Genre[] = GENRES): string {
   const base = script.request?.trim() ? NEGATIVE_WITH_REQUEST : NEGATIVE;
+  const engine = engineOfScript(script, catalog);
   const body = (script.characters ?? []).flatMap((c) => {
-    const never = presentationOf(c.archetype)?.notOnPage ?? [];
+    const never = presentationOf(engine, c.archetype)?.notOnPage ?? [];
     return never.length ? [`${c.name} with ${never.join(', ')}`] : [];
   });
   const avoid = [...body, ...(script.avoid ?? []).filter((a) => typeof a === 'string' && a.trim())];
@@ -140,16 +148,16 @@ function requestLine(script: ComicScript): string {
     : '';
 }
 
-function characterLine(script: ComicScript, name: string): string {
+function characterLine(script: ComicScript, name: string, engine: Engine | undefined): string {
   const c = script.characters?.find((x) => x.name.toLowerCase() === name.toLowerCase());
-  return c ? `${c.name}: ${describe(c)}` : name;
+  return c ? `${c.name}: ${describe(c, engine)}` : name;
 }
 
-function who(panel: Panel, script: ComicScript): string {
+function who(panel: Panel, script: ComicScript, engine: Engine | undefined): string {
   return panel.characters
     .map(
       (pc) =>
-        `${characterLine(script, pc.name)} (${placement(pc)})`,
+        `${characterLine(script, pc.name, engine)} (${placement(pc)})`,
     )
     .join('; ');
 }
@@ -222,7 +230,7 @@ export function artPrompt(
   script: ComicScript,
   catalog: Genre[] = GENRES,
 ): string {
-  const people = who(panel, script);
+  const people = who(panel, script, engineOfScript(script, catalog));
   const count = script.panels.length;
   const frame = resolveComposition(script)?.frames[index];
   return [
@@ -241,7 +249,7 @@ export function artPrompt(
       : 'Square image. Keep the top third as plain, uncluttered background so speech bubbles can be added later. No text, no letters.',
     'If a reference image is given, keep every character and the art style consistent with it.',
     requestLine(script),
-    `Strictly: ${negativeFor(script)}.`,
+    `Strictly: ${negativeFor(script, catalog)}.`,
   ]
     .filter(Boolean)
     .join(' ');
@@ -317,9 +325,10 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
   const aspect = pageAspect(script);
   const headline = visibleHeadline(script);
   const leadName = script.lead?.name;
+  const engine = engineOfScript(script, catalog);
   const cast = [...(script.characters ?? [])]
     .sort((a, b) => Number(b.name === leadName) - Number(a.name === leadName))
-    .map((c) => `${c.name}${c.name === leadName ? ' (main character, in most panels)' : ''}: ${describe(c)}`);
+    .map((c) => `${c.name}${c.name === leadName ? ' (main character, in most panels)' : ''}: ${describe(c, engine)}`);
   const panels = script.panels.map((p, i) => {
     const people = p.characters.map(
       (pc) =>
@@ -328,7 +337,7 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
     const text = (p.dialogue ?? []).map(textLine);
     return [
       `Panel ${i + 1}: ${sentence(p.scene)}`,
-      p.background ? `${BACKGROUND_LOOK[p.background]}.` : '',
+      p.background ? `${styleBackground(script.style, p.background) ?? BACKGROUND_LOOK[p.background]}.` : '',
       people.length ? `Characters: ${people.join('; ')}.` : '',
       p.camera ? `${CAMERA_LOOK[p.camera] ?? `${p.camera} shot`}.` : '',
       p.effects?.length ? `Draw: ${p.effects.map((e) => EFFECT_LOOK[e]).join('; ')}.` : '',
@@ -366,7 +375,7 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
             .join(',') || 'clear comic lettering suited to this art'
         : styleLettering(script.style)
     }. Letter every quoted text exactly as written, spelled correctly. The page is read at the full width of a pull request on a desktop screen (about 900 pixels): balloon and caption letters at least 1/45 of the page width tall, signs and labels in the scene just as large (draw the object bigger rather than the words smaller), no tiny print anywhere. Words on screens, signs and objects are part of the drawing, never floating tags or arrows. Draw each balloon in the shape named for it, sound effects at the size named, and the named effects (speed lines, impact bursts, focus lines) as part of the art. No words other than the quoted text above: no invented labels, no signatures, no watermarks, no made-up text.`,
-    `Strictly: ${negativeFor(script)}.`,
+    `Strictly: ${negativeFor(script, catalog)}.`,
   ]
     .filter(Boolean)
     .join('\n');

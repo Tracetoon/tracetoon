@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import { castOffer, MAIN_ROLES, parseCastEntry, type CastPersona } from '../src/comic/casting.ts';
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
@@ -17,7 +17,7 @@ const offers = Array.from({ length: 2000 }, (_, i) => castOffer(roster, `repo he
 
 describe('anime fantasy genre', () => {
   test('casts from the isekai guide (no roster), a colour anime style, and names no source series', () => {
-    expect(anime.isekai).toBe(true);
+    expect(!!anime.package?.archetypes).toBe(true);
     for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
     // The synthetic roster the offer tests below use covers every role.
     expect(roster.length).toBeGreaterThanOrEqual(36);

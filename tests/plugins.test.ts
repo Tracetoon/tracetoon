@@ -275,6 +275,23 @@ describe('every package', () => {
     }
   });
 
+  test('every package says a comic is for a pull request: what the comic code refuses and where the image goes', () => {
+    for (const d of ['claude', 'claude-directory', 'cursor', 'codex', 'codex-directory', 'agent']) {
+      for (const f of ['README.md', 'REVIEW.md']) {
+        const raw = text(`${OUT}/${d}/${f}`);
+        // The text wraps at 80 columns; compare what a reader sees.
+        const t = raw.replace(/\s+/g, ' ');
+        expect({ d, f, ok: raw.includes('## Comics are for pull requests') }).toEqual({ d, f, ok: true });
+        expect(t).toContain('refuse a run that is missing its digest, its diff or its context');
+        expect(t).toContain("doesn't offer it as a separate result");
+        expect(t).toContain('never draws one');
+      }
+      const skill = text(`${OUT}/${d}/skills/tracetoon/SKILL.md`);
+      expect(skill).toContain('Comics are for the PR in hand');
+      expect(skill).toContain("Don't make comics on request outside a PR");
+    }
+  });
+
   test('every README links the install guide the packaged skill points at', () => {
     for (const d of [
       'claude',

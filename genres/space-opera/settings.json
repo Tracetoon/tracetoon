@@ -1,0 +1,430 @@
+{
+  "settings": [
+    {
+      "id": "bridge",
+      "label": "a starship bridge",
+      "examples": [
+        "the captain's chair under red alert",
+        "a shattered bridge viewport spitting sparks",
+        "the bridge's blast door as boarders cut through",
+        "the giant main viewscreen filling with an enemy fleet"
+      ],
+      "words": [
+        "bridge",
+        "helm",
+        "viewscreen",
+        "main screen",
+        "captain's chair",
+        "command chair",
+        "command deck",
+        "conn",
+        "forward viewport"
+      ]
+    },
+    {
+      "id": "engineroom",
+      "label": "the engine room",
+      "examples": [
+        "the glowing drive core, three decks tall",
+        "a plume viewport onto the engine's blue exhaust",
+        "a catwalk ringing the reactor in zero gravity",
+        "the open hyperdrive pit under the deck plates"
+      ],
+      "words": [
+        "engine room",
+        "engineering",
+        "engine*",
+        "reactor*",
+        "drive core",
+        "drive room",
+        "core chamber",
+        "hyperdrive*",
+        "drive plume",
+        "exhaust plume",
+        "plume viewport"
+      ]
+    },
+    {
+      "id": "hangar",
+      "label": "a docking bay",
+      "examples": [
+        "the boarding ramp of a battered freighter",
+        "the open bay doors onto the stars",
+        "a freighter hanging in docking clamps over the hangar floor",
+        "a row of fighters on the flight deck, canopies up"
+      ],
+      "words": [
+        "hangar*",
+        "docking bay",
+        "landing bay",
+        "launch bay",
+        "shuttle bay",
+        "flight deck",
+        "launch rail*",
+        "launch tube*",
+        "boarding ramp",
+        "landing pad*",
+        "docking clamp*",
+        "dock",
+        "docks",
+        "bay door*"
+      ]
+    },
+    {
+      "id": "cantina",
+      "label": "a spaceport cantina",
+      "examples": [
+        "the crowded bar",
+        "a back booth in the shadows",
+        "the bandstand with the alien band",
+        "a card table mid-game"
+      ],
+      "words": [
+        "cantina",
+        "bar",
+        "saloon",
+        "tavern",
+        "lounge",
+        "nightclub",
+        "club",
+        "booth",
+        "taproom",
+        "dive bar",
+        "bandstand",
+        "card table"
+      ]
+    },
+    {
+      "id": "bazaar",
+      "label": "an alien market",
+      "examples": [
+        "a stall heaped with glowing fruit",
+        "a floating market of tethered skiffs",
+        "a junk dealer's tower of scavenged ship parts",
+        "a lantern-lit alley of food carts"
+      ],
+      "words": [
+        "bazaar",
+        "market*",
+        "stall*",
+        "souk",
+        "junkyard",
+        "scrapyard",
+        "junk dealer",
+        "trading post",
+        "swap meet",
+        "street*",
+        "alley*"
+      ]
+    },
+    {
+      "id": "desert",
+      "label": "a desert world",
+      "examples": [
+        "dunes under twin suns",
+        "a domed homestead",
+        "a crashed starship half-buried in sand",
+        "a canyon pass watched by raiders"
+      ],
+      "words": [
+        "desert",
+        "dune*",
+        "sand*",
+        "canyon*",
+        "mesa",
+        "wasteland",
+        "badlands",
+        "oasis",
+        "salt flat*",
+        "homestead",
+        "twin suns",
+        "arroyo"
+      ]
+    },
+    {
+      "id": "iceworld",
+      "label": "an ice world",
+      "examples": [
+        "a snow trench outside the base",
+        "an ice cave with something living in it",
+        "a frozen ridge in a blizzard",
+        "a shield generator half-buried in snow"
+      ],
+      "words": [
+        "ice",
+        "icy",
+        "snow*",
+        "frozen",
+        "frost*",
+        "glacier*",
+        "tundra",
+        "blizzard",
+        "ice cave",
+        "permafrost",
+        "ice field",
+        "snowfield"
+      ]
+    },
+    {
+      "id": "junglemoon",
+      "label": "a jungle moon",
+      "examples": [
+        "a treetop village linked by vine ladders",
+        "a temple base above the canopy",
+        "a misty swamp hut",
+        "a crashed fighter sinking into the bog"
+      ],
+      "words": [
+        "jungle",
+        "forest",
+        "swamp*",
+        "canopy",
+        "treetop*",
+        "vine*",
+        "bog",
+        "marsh*",
+        "rainforest",
+        "temple",
+        "woods",
+        "fern*"
+      ]
+    },
+    {
+      "id": "station",
+      "label": "a space station promenade",
+      "examples": [
+        "the promenade shopfronts",
+        "an observation window over the planet",
+        "the docking ring airlock",
+        "the slowly spinning habitat ring"
+      ],
+      "words": [
+        "station deck",
+        "station ring",
+        "promenade",
+        "concourse",
+        "habitat ring",
+        "observation deck",
+        "observation window",
+        "docking ring",
+        "starbase",
+        "space station",
+        "atrium",
+        "spoke*",
+        "airlock*"
+      ]
+    },
+    {
+      "id": "asteroid",
+      "label": "an asteroid field",
+      "examples": [
+        "a mining rig on a lonely rock",
+        "magnetic boots on a tumbling asteroid",
+        "a cave inside a giant asteroid",
+        "a crater camp lit by a passing comet"
+      ],
+      "words": [
+        "asteroid*",
+        "rock field",
+        "belt",
+        "meteor*",
+        "mining rig",
+        "mining outpost",
+        "crater*",
+        "debris field",
+        "boulder*",
+        "rubble",
+        "rock*"
+      ]
+    },
+    {
+      "id": "throneroom",
+      "label": "a flagship throne room",
+      "examples": [
+        "the throne before a giant window onto the fleet",
+        "the long command walkway over a chasm",
+        "a line of royal guards with tall pikes",
+        "the imperial dais above a bottomless shaft"
+      ],
+      "words": [
+        "throne*",
+        "flagship",
+        "war room",
+        "war table",
+        "audience chamber",
+        "command walkway",
+        "walkway",
+        "dreadnought",
+        "emperor*",
+        "imperial*",
+        "palace",
+        "royal guard*",
+        "dais"
+      ]
+    },
+    {
+      "id": "derelict",
+      "label": "a derelict ship",
+      "examples": [
+        "a dark corridor lit by one flashlight",
+        "a bay of dusty sleep pods",
+        "a tilted mess hall in the wreck, cups adrift",
+        "a torn hull open to the stars"
+      ],
+      "words": [
+        "derelict",
+        "ghost ship",
+        "wreck*",
+        "abandoned",
+        "hulk",
+        "salvage",
+        "dark corridor",
+        "sleep pod*",
+        "cryo bay",
+        "graveyard",
+        "boneyard",
+        "torn hull"
+      ]
+    },
+    {
+      "id": "lavaworld",
+      "label": "a volcanic world",
+      "examples": [
+        "a basalt ledge over a river of lava",
+        "the rim of a rumbling caldera",
+        "a heat-shielded crawler crossing a lava flow",
+        "an obsidian outcrop under falling ash"
+      ],
+      "words": [
+        "lava*",
+        "volcan*",
+        "magma",
+        "molten",
+        "caldera",
+        "obsidian",
+        "cinder*",
+        "ash plain*",
+        "ash cloud*",
+        "basalt",
+        "fumarole*",
+        "geyser*"
+      ]
+    },
+    {
+      "id": "cloudcity",
+      "label": "a city floating above the clouds",
+      "examples": [
+        "an open terrace high above the clouds",
+        "a sky gondola swaying in an updraft",
+        "a slender spire over a sunset cloud sea",
+        "a wind-whipped catwalk under the floating city"
+      ],
+      "words": [
+        "cloud city",
+        "cloud sea",
+        "cloud deck",
+        "clouds",
+        "sky city",
+        "floating city",
+        "sky platform*",
+        "gas giant",
+        "upper atmosphere",
+        "sky gondola*",
+        "updraft*",
+        "spire*"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "records office",
+      "registry",
+      "registration",
+      "permit office",
+      "customs office",
+      "intake room",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "waiting area",
+      "conference room",
+      "meeting room",
+      "briefing room",
+      "break room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service window",
+      "service counter",
+      "ticket window",
+      "teller",
+      "administration",
+      "quartermaster's desk",
+      "requisitions",
+      "control room",
+      "console*",
+      "workstation*",
+      "computer room",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime pay",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "requisition form*",
+      "approval form*",
+      "form #",
+      "fill out",
+      "pencil pusher*",
+      "subcommittee*",
+      "meeting minutes",
+      "expense report*",
+      "quarterly report*",
+      "tps report*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "team building",
+      "office politics",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "notariz*"
+    ]
+  }
+}

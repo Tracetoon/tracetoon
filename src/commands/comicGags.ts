@@ -1,5 +1,5 @@
 /**
- * `tracetoon comic gags`: the select step of an isekai comic's brainstorm.
+ * `tracetoon comic gags`: the select step of a brainstorming genre's comic.
  * `--check` lints the author's comic-gags.json. Without it, the first run
  * writes a packet for one fresh judge (the PR and the gags only); the next
  * run, once the judge wrote its scores, picks the best gag and records it in
@@ -8,7 +8,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import type { GenreOption } from '../comic/genres.ts';
-import { gagJudgePrompt, gagProblems, pickGag, scoreProblems, type GagJudging, type GagsFile } from '../comic/isekai/pitches.ts';
+import { gagJudgePrompt, gagProblems, pickGag, scoreProblems } from '../comic/genre/brainstorm.ts';
+import type { GagJudging, GagsFile } from '../comic/genre/types.ts';
 import { assertRunOwner, findRun, readJson, readText, writeJson, type Run } from '../run.ts';
 import { repository } from '../workflow/state.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
@@ -90,6 +91,7 @@ export function comicGagsCmd(cwd: string, opts: GagsOpts): void {
         pitches: option.pitches,
         memes: option.memeList ?? [],
         out: join(run.dir, GAG_FILES.scores),
+        ...(option.audience ? { audience: option.audience } : {}),
       }),
     );
     const spawn = `${scoreIssues?.length ? `The scores file has problems (${scoreIssues.map((p) => p.where).join(', ')}); judge again. ` : ''}Start ONE fresh subagent (not a fork; not the comic author) whose whole instruction is ${packet}. When it reports, run: tracetoon comic gags --run ${run.id}`;

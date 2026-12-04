@@ -18,7 +18,7 @@ request for the cheapest PR.
 ## The tool
 
 Tracetoon's runtime comes from npm, at the version this plugin was reviewed
-with. Below, `tracetoon` means `npx -y tracetoon@1.0.0-rc.56` (exactly that
+with. Below, `tracetoon` means `npx -y tracetoon@1.0.0-rc.57` (exactly that
 version). Run it from inside the user's repository. Every command accepts
 `--json`. The first run downloads the runtime; later runs use npm's cache.
 
@@ -249,6 +249,10 @@ Other commands: [references/commands.md](references/commands.md).
   after the user agreed for that provider.
 - **Say "matched", not "wrote".** Line attribution means an agent edit matches a
   line in the diff. It is evidence, not proof of authorship.
+- **Comics are for the PR in hand.** Draw a comic only for the pull request you
+  are opening, from its evidence: the comic commands refuse a run missing its digest,
+  diff or context, and the image goes into that PR, not to the user as a
+  separate result. Don't make comics on request outside a PR.
 - **Respect privacy.** The digest is already redacted. Don't add paths outside
   the repository, usernames, or anything from other projects, in the text or
   the comic.

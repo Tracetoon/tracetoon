@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
-import { ARCHETYPES, isekaiCast } from '../src/comic/isekai/casting.ts';
-import data from '../src/comic/isekai/presentation.json' with { type: 'json' };
-import { bodyNote, presentationOf, SPECIES_WORDS, type Presentation } from '../src/comic/isekai/presentation.ts';
+import { ARCHETYPES, isekaiCast } from './isekaiEngine.ts';
+import { PRESENTATIONS as data } from './isekaiEngine.ts';
+import { bodyNote, presentationOf, SPECIES_WORDS, type Presentation } from './isekaiEngine.ts';
 import { negativeFor, pagePrompt } from '../src/comic/providers.ts';
 import { genreOptions } from '../src/comic/genres.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
@@ -51,7 +51,7 @@ describe('presentation: how non-human archetypes are drawn', () => {
 
   const script = (description: string): ComicScript => {
     const s = pageScript() as ComicScript;
-    return { ...s, characters: [{ name: 'Emberstep', description, archetype: 'P10' }], panels: s.panels.map((p) => ({ ...p, characters: [{ name: 'Emberstep', position: 'left' }] })) } as ComicScript;
+    return { ...s, genre: 'anime-fantasy', characters: [{ name: 'Emberstep', description, archetype: 'P10' }], panels: s.panels.map((p) => ({ ...p, characters: [{ name: 'Emberstep', position: 'left' }] })) } as ComicScript;
   };
 
   test('the image prompt states the human body and keeps the creature traits out', () => {

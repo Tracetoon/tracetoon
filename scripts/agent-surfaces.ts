@@ -5,6 +5,7 @@
  *   bun scripts/agent-surfaces.ts          write them
  *   bun scripts/agent-surfaces.ts --check  exit 1 when any is out of date
  */
+import { GENRE_BUNDLE, genreBundleTs } from './gen-genre-bundle.ts';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { INTEGRATIONS } from '../src/integrations/registry.ts';
@@ -1439,6 +1440,7 @@ export function surfaces(
     ['docs/agents/errors.md', errors],
     ['docs/agents/cli.md', cliMd()],
     ['src/commands/guideText.ts', guideTs(agents)],
+    [GENRE_BUNDLE, genreBundleTs()],
     ['server.json', serverJson()],
     [
       '.claude-plugin/marketplace.json',

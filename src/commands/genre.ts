@@ -1,13 +1,13 @@
-/** `tracetoon genre list` and `genre check`: the comic genres available here and genre files. */
-import { existsSync, readFileSync } from 'node:fs';
+/** `tracetoon genre list` and `genre check`: the comic genres available here, and genre files and package folders. */
+import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import {
   loadGenreCatalog,
-  parseGenreFile,
+  readGenrePath,
   repoGenresDir,
   userGenresDir,
   type GenreFileProblem,
-} from '../comic/genreFile.ts';
+} from '../comic/genre/load.ts';
 import { git } from '../util/exec.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
 
@@ -50,18 +50,20 @@ export function genreListCmd(cwd: string, opts: OutOpts): void {
           `Skipped ${f.path}:`,
           ...f.problems.map(problemLine),
         ]),
-        `Add a genre: put a genre file in ${folders.user}${'repo' in folders ? ` or ${folders.repo}` : ''}; check it with tracetoon genre check <file>.`,
+        `Add a genre: put a genre file or package folder in ${folders.user}${'repo' in folders ? ` or ${folders.repo}` : ''}; check it with tracetoon genre check <file-or-folder>.`,
       ].join('\n'),
   );
 }
 
-/** Validates one genre file; exit 1 when it has errors (warnings alone pass). */
+/** Validates one genre file or package folder; exit 1 when it has errors (warnings alone pass). */
 export function genreCheckCmd(cwd: string, file: string, opts: OutOpts): void {
   const path = resolve(cwd, file);
-  if (!existsSync(path)) throw new UserError(`No such file: ${path}`);
-  const { genre, problems } = parseGenreFile(readFileSync(path, 'utf8'), { path });
+  if (!existsSync(path)) throw new UserError(`No such file or folder: ${path}`);
+  const { genre, problems } = readGenrePath(path);
   const ok = !!genre;
-  emit(opts, { ok, path, ...(genre ? { id: genre.id, name: genre.name } : {}), problems }, () =>
+  const pkg = genre?.package;
+  const data = pkg ? Object.keys(pkg) : [];
+  emit(opts, { ok, path, ...(genre ? { id: genre.id, name: genre.name, data } : {}), problems }, () =>
     [
       ...problems.map(problemLine),
       ok ? `${path}: genre "${genre!.id}" looks good.` : `${path}: fix the problems above.`,

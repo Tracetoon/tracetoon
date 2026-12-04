@@ -464,6 +464,21 @@ turned off:
 
 There are no affiliate or tracking links, and nothing else is added.`;
 
+/**
+ * What a comic is for. Catalogs ask about tools that generate media, so each
+ * README and REVIEW.md says what the comic code refuses and where the image goes.
+ */
+export const COMIC_SCOPE_SECTION = `## Comics are for pull requests
+
+A comic is drawn only for the pull request being opened, from that PR's own
+evidence. \`tracetoon comic art\` and the other comic commands refuse a run that
+is missing its digest, its diff or its context from a real branch, and \`comic art\`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (through GitHub's
+attachment upload, or, with \`--hosting branch\`, committed to a branch of the
+repository). Tracetoon doesn't offer it as a separate result, and its MCP server
+never draws one.`;
+
 function readme(h: Host): string {
   return `# Tracetoon for ${h.label}
 
@@ -517,6 +532,8 @@ There is no Tracetoon server and no telemetry. What it reads, writes and sends,
 and how to check it: [REVIEW.md](REVIEW.md).
 
 ${CREDIT_SECTION}
+
+${COMIC_SCOPE_SECTION}
 
 ## Privacy
 
@@ -592,6 +609,8 @@ ${codexReviews(h)}
 Privacy policy: ${PRIVACY_URL}
 
 ${CREDIT_SECTION}
+
+${COMIC_SCOPE_SECTION}
 
 ## Consent
 

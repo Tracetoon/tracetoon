@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import { genreOptions } from '../src/comic/genres.ts';
-import { cooldownFrom, COOLDOWN, STAPLES, tropeOffer, TROPE_OFFER, TROPE_STAPLES } from '../src/comic/isekai/pitches.ts';
+import { cooldownFrom, COOLDOWN, STAPLES, tropeOffer, TROPE_OFFER, TROPE_STAPLES } from './isekaiEngine.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
 import type { ComicScript, ComicSummary } from '../src/comic/types.ts';
 import { pageScript } from './pageScript.ts';
@@ -43,10 +43,10 @@ describe('the trope offer', () => {
 
   test('leads rest for 10 comics', () => {
     const base = genreOptions([], { pinned: 'anime-fantasy', seed: 'lead10' })[0]!;
-    const lead = base.isekaiCast!.lead.archetype;
+    const lead = base.generatedCast!.lead.archetype;
     const history: ComicSummary[] = [...Array.from({ length: 6 }, () => ({})), { lead }];
     const rested = genreOptions([], { pinned: 'anime-fantasy', seed: 'lead10', history })[0]!;
-    expect(rested.isekaiCast!.lead.archetype).not.toBe(lead);
+    expect(rested.generatedCast!.lead.archetype).not.toBe(lead);
   });
 
   test('the comic may use one offered trope, never another', () => {
