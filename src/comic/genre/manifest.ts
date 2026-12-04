@@ -1,19 +1,15 @@
 /**
- * Genre files: the one way to add comic genres. A genre file is Markdown with
- * a small frontmatter block (scalars and `- item` lists) and an optional body
- * of extra direction for the comic author. Built-in genres ship in genres.ts;
- * the user's live in `<config dir>/genres/*.md` and a repo's in
- * `.github/tracetoon/genres/*.md`. A later scope replaces an earlier genre
- * with the same id: built-in, then user, then repo.
+ * The genre manifest, `genre.md`: Markdown with a small frontmatter block
+ * (scalars and `- item` lists) and an optional body of extra direction for the
+ * comic author. It is the whole of a simple genre, and the manifest of a genre
+ * package folder whose JSON data files (archetypes, settings, staples...) the
+ * genre engine reads. Pure: text in, genre and problems out.
  */
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { userConfigPath } from '../config.ts';
-import { GENRES, MAX_GENRE_CHARS, type Genre } from './genres.ts';
-import { CAST_ROLES, LEAD_AXES, MAX_CAST_ENTRY, parseCastEntry, type CastPersona } from './casting.ts';
-import { MAX_MEME_ENTRY, parseMemeEntry, parseStyleMixEntry, withIds } from './memes.ts';
-import { FRANCHISE_NAMES } from './script.ts';
-import { styleById } from './styles.ts';
+import { CAST_ROLES, LEAD_AXES, MAX_CAST_ENTRY, parseCastEntry, type CastPersona } from '../casting.ts';
+import { FRANCHISE_NAMES } from '../franchise.ts';
+import { MAX_MEME_ENTRY, parseMemeEntry, parseStyleMixEntry, withIds } from '../memes.ts';
+import { styleById } from '../styles.ts';
+import { MAX_GENRE_CHARS, type Genre } from './types.ts';
 
 export interface GenreFileProblem {
   where: string;
@@ -32,6 +28,7 @@ const LIMITS = {
   setting: 240,
   item: 100,
   notes: 2000,
+  audience: 80,
 } as const;
 const LISTS = {
   archetypes: { min: 1, max: 8 },
@@ -47,24 +44,18 @@ const LISTS = {
 type ListKey = keyof typeof LISTS;
 const SCALARS = ['id', 'name', 'setting'] as const;
 /**
- * Optional scalars: `casting: isekai` casts each comic from the isekai archetype
- * guide; `brainstorm: off` writes its comics directly instead of brainstorming ideas first;
- * `settings: choose` offers three adventure settings to pick from instead of assigning one,
- * `settings: free` lets the author choose any place (the office check still applies);
- * `tropes: off` offers no genre staples or memes.
+ * Optional scalars: `extends: <built-in genre id>` reuses that genre's data
+ * files (its archetype guide, settings, staples...) with this manifest;
+ * `audience` names who a brainstorm judge picks the most enjoyable idea for;
+ * `brainstorm: off` writes the comics directly instead of brainstorming ideas
+ * first; `settings: choose` offers three settings to pick from instead of
+ * assigning one, `settings: free` lets the author choose any place (the
+ * office check still applies); `tropes: off` offers no genre staples or memes.
  */
-const OPTIONAL_SCALARS = ['casting', 'brainstorm', 'settings', 'tropes'] as const;
+const OPTIONAL_SCALARS = ['extends', 'audience', 'brainstorm', 'settings', 'tropes'] as const;
+/** Fields an earlier Tracetoon read, with what replaced them. */
+const RETIRED_FIELDS: Record<string, string> = { casting: 'reuse a built-in genre’s archetype guide with `extends: <genre id>`' };
 const KNOWN = new Set<string>([...SCALARS, ...OPTIONAL_SCALARS, ...Object.keys(LISTS)]);
-
-/** `user`: `<config dir>/genres`, beside the user's config.json. */
-export function userGenresDir(): string {
-  return join(dirname(userConfigPath()), 'genres');
-}
-
-/** `repo`: `.github/tracetoon/genres` in the repository. */
-export function repoGenresDir(root: string): string {
-  return join(root, '.github', 'tracetoon', 'genres');
-}
 
 const unquote = (v: string) => {
   const t = v.trim();
@@ -131,7 +122,8 @@ export function parseGenreFile(
   const bad = (where: string, problem: string) => problems.push({ where, problem });
 
   for (const key of fields.keys())
-    if (!KNOWN.has(key))
+    if (RETIRED_FIELDS[key]) bad(key, `is no longer read: ${RETIRED_FIELDS[key]}`);
+    else if (!KNOWN.has(key))
       bad(key, `unknown field; use ${[...KNOWN].join(', ')}`);
 
   const scalar = (key: (typeof SCALARS)[number]): string => {
@@ -173,8 +165,11 @@ export function parseGenreFile(
     });
     return items;
   };
-  const casting = fields.get('casting');
-  if (casting !== undefined && casting !== 'isekai') bad('casting', 'the only casting is "isekai" (the isekai archetype guide)');
+  const extendsField = fields.get('extends');
+  if (extendsField !== undefined && (typeof extendsField !== 'string' || !ID.test(extendsField))) bad('extends', 'must be the id of a built-in genre with a package (tracetoon genre list)');
+  const extendsId = typeof extendsField === 'string' ? extendsField : undefined;
+  const audience = fields.get('audience');
+  if (audience !== undefined && (typeof audience !== 'string' || !audience.trim() || audience.length > LIMITS.audience)) bad('audience', `must be one line under ${LIMITS.audience} characters, e.g. "a long-time space opera fan"`);
   const brainstorm = fields.get('brainstorm');
   if (brainstorm !== undefined && brainstorm !== 'on' && brainstorm !== 'off') bad('brainstorm', 'must be on or off');
   const settings = fields.get('settings');
@@ -223,7 +218,7 @@ export function parseGenreFile(
   const styleMix: Record<string, number> = {};
   list('styleMix').forEach((e, i) => {
     const pair = parseStyleMixEntry(e);
-    if (!pair) bad(`styleMix[${i}]`, 'write it as "style-id weight", e.g. "anime-fantasy 7"');
+    if (!pair) bad(`styleMix[${i}]`, 'write it as "style-id weight", e.g. "webcomic 7"');
     else if (!styleById(pair[0])) bad(`styleMix[${i}]`, `"${pair[0]}" is not a Tracetoon style id (see references/styles.md)`);
     else styleMix[pair[0]] = pair[1];
   });
@@ -235,6 +230,7 @@ export function parseGenreFile(
   const texts: [string, string][] = [
     ['name', name],
     ['setting', setting],
+    ...(typeof audience === 'string' ? [['audience', audience] as [string, string]] : []),
     ...archetypes.map((s, i): [string, string] => [`archetypes[${i}]`, s]),
     ...props.map((s, i): [string, string] => [`props[${i}]`, s]),
     ...jokeHooks.map((s, i): [string, string] => [`jokeHooks[${i}]`, s]),
@@ -268,7 +264,8 @@ export function parseGenreFile(
       ...(cast.length ? { cast } : {}),
       ...(diverseCast.length ? { diverseCast } : {}),
       ...(leads.length ? { leads } : {}),
-      ...(casting === 'isekai' ? { isekai: true } : {}),
+      ...(typeof audience === 'string' && audience.trim() ? { audience: audience.trim() } : {}),
+      ...(extendsId ? { extends: extendsId } : {}),
       ...(brainstorm === 'off' ? { brainstorm: false } : brainstorm === 'on' ? { brainstorm: true } : {}),
       ...(settings === 'choose' ? { settingChoice: true } : settings === 'free' ? { settingFree: true } : {}),
       ...(tropes === 'off' ? { tropes: false } : {}),
@@ -280,52 +277,3 @@ export function parseGenreFile(
     problems,
   };
 }
-
-export interface GenreFileResult extends ParsedGenreFile {
-  path: string;
-  source: 'user' | 'repo';
-}
-
-/** Every `*.md` genre file in one folder, parsed, in name order. */
-function readFolder(dir: string, source: 'user' | 'repo'): GenreFileResult[] {
-  if (!existsSync(dir)) return [];
-  let names: string[];
-  try {
-    names = readdirSync(dir).filter((n) => n.toLowerCase().endsWith('.md')).sort();
-  } catch {
-    return [];
-  }
-  return names.map((n) => {
-    const path = join(dir, n);
-    let text: string;
-    try {
-      text = readFileSync(path, 'utf8');
-    } catch (e) {
-      return { path, source, problems: [{ where: 'file', problem: `can't be read: ${(e as Error).message}` }] };
-    }
-    return { path, source, ...parseGenreFile(text, { path, source }) };
-  });
-}
-
-export interface GenreCatalog {
-  /** Built-in genres, then user and repo genres (a later scope replaces the same id). */
-  genres: Genre[];
-  /** Every user and repo genre file read, with its problems. */
-  files: GenreFileResult[];
-}
-
-/** The genres available here: built-in, the user's, and the repo's (when `root` is given). */
-export function loadGenreCatalog(root?: string): GenreCatalog {
-  const files = [
-    ...readFolder(userGenresDir(), 'user'),
-    ...(root ? readFolder(repoGenresDir(root), 'repo') : []),
-  ];
-  const byId = new Map<string, Genre>(
-    GENRES.map((g) => [g.id, { ...g, source: 'built-in' as const }]),
-  );
-  for (const f of files) if (f.genre) byId.set(f.genre.id, f.genre);
-  return { genres: [...byId.values()], files };
-}
-
-/** Just the genres, for callers that don't report file problems. */
-export const genreCatalog = (root?: string): Genre[] => loadGenreCatalog(root).genres;

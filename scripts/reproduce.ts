@@ -12,6 +12,8 @@ const inputs = [
   'src',
   'scripts',
   'plugin',
+  // Genre packages are bundled into the build (src/comic/genre/builtin.generated.ts imports them).
+  'genres',
   'package.json',
   'bun.lock',
   'tsconfig.json',

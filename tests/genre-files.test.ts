@@ -2,7 +2,7 @@ import { describe, expect, setDefaultTimeout, test } from 'bun:test';
 import { spawnSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { loadGenreCatalog, parseGenreFile, repoGenresDir } from '../src/comic/genreFile.ts';
+import { loadGenreCatalog, parseGenreFile, repoGenresDir } from '../src/comic/genre/load.ts';
 import { genreOptions, GENRES } from '../src/comic/genres.ts';
 import { artPrompt, pagePrompt } from '../src/comic/providers.ts';
 import { checkScript } from '../src/comic/script.ts';

@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 import parity from './fixtures/isekai-meme-parity.json' with { type: 'json' };
-import { ARCHETYPES } from '../src/comic/isekai/casting.ts';
-import { ISEKAI_MEMES, matchContext, selectorMatches, suggest } from '../src/comic/isekai/memeMatch.ts';
+import { ARCHETYPES } from './isekaiEngine.ts';
+import { ISEKAI_MEMES, matchContext, selectorMatches, suggest } from './isekaiEngine.ts';
 import { FRANCHISE_NAMES } from '../src/comic/script.ts';
 
 type ParityCase = {

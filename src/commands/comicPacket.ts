@@ -5,9 +5,9 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { loadConfig } from '../config.ts';
-import { genreCatalog } from '../comic/genreFile.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import { genreOptions, type GenreOption } from '../comic/genres.ts';
-import type { Cooldown } from '../comic/isekai/pitches.ts';
+import type { Cooldown } from '../comic/genre/types.ts';
 import { comicPacketFiles, PACKET_FILES } from '../comic/packet.ts';
 import type { ComicSummary } from '../comic/types.ts';
 import { skillDir } from '../contribution/skillSettings.ts';
@@ -35,6 +35,9 @@ interface RunContext {
     genreOptions?: GenreOption[];
     recentComics?: ComicSummary[];
     recentStyles?: string[];
+    /** Each generated-cast genre's rotation state (digest). */
+    cooldowns?: Record<string, Cooldown>;
+    /** One rotation state for every genre, from an older Tracetoon's digest. */
     cooldown?: Cooldown;
   };
 }
@@ -63,28 +66,30 @@ export function comicPacketCmd(cwd: string, opts: PacketOpts): void {
   const pinnedGenre = config.genre && config.genre !== 'auto' ? config.genre.trim() : undefined;
   const catalog = genreCatalog(repo.root);
   const asked = opts.genre?.trim();
+  // What rotates per genre: the recent comics (presets, settings, layouts) and digest's cooldowns.
+  const recentComics = ctx?.comic?.recentComics ?? [];
+  const rotation = {
+    recentMemes: recentComics.flatMap((c) => (c.meme ? [c.meme] : [])),
+    recentLeads: recentComics.flatMap((c) => (c.lead ? [c.lead] : [])),
+    history: recentComics,
+    ...(ctx?.comic?.cooldowns ? { cooldowns: ctx.comic.cooldowns } : {}),
+    ...(ctx?.comic?.cooldown ? { cooldown: ctx.comic.cooldown } : {}),
+  };
   const offered = asked
     ? genreOptions([], {
         pinned: asked,
         catalog,
         seed: `${repo.root} ${repo.branch} ${run.id}`,
-        recentMemes: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.meme ? [c.meme] : [])),
-        recentLeads: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.lead ? [c.lead] : [])),
-        recentPresets: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.castPreset ? [c.castPreset] : [])),
-        ...(ctx?.comic?.cooldown ? { cooldown: ctx.comic.cooldown } : {}),
-        recentLayouts: (ctx?.comic?.recentComics ?? []).map((c) => (c.layoutSignature ? [c.layoutSignature] : [])),
+        ...rotation,
       })
     : (ctx?.comic?.genreOptions ??
       genreOptions(
-        (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.genre ? [c.genre] : [])),
+        recentComics.flatMap((c) => (c.genre ? [c.genre] : [])),
         {
           seed: `${repo.root} ${repo.branch}`,
           pinned: pinnedGenre,
           catalog,
-          recentMemes: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.meme ? [c.meme] : [])),
-        recentLeads: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.lead ? [c.lead] : [])),
-        recentPresets: (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.castPreset ? [c.castPreset] : [])),
-        ...(ctx?.comic?.cooldown ? { cooldown: ctx.comic.cooldown } : {}),
+          ...rotation,
         },
       ));
   // Once `tracetoon comic gags` picked a gag, the comic is written from it, in its genre only.

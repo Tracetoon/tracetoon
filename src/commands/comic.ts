@@ -23,7 +23,7 @@ import {
 import { FORMATS, formatById } from '../comic/formats.ts';
 import { freshStyles, styleById } from '../comic/styles.ts';
 import { genreById, type Genre, type GenreOption } from '../comic/genres.ts';
-import { genreCatalog } from '../comic/genreFile.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import {
   artPrompt,
   generateImages,

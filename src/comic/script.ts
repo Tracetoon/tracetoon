@@ -1,9 +1,11 @@
 /** Checks a comic script before any art is made. */
-import { OFFICE_JOKE, OFFICE_PLACE, settingById } from './isekai/settings.ts';
-import { presentationOf, SPECIES_WORDS } from './isekai/presentation.ts';
+import { FRANCHISE_NAMES } from './franchise.ts';
+import { engineFor, type Engine } from './genre/engine.ts';
+import { misleadingSpeciesWord, presentationOf } from './genre/presentation.ts';
+import { settingById } from './genre/settings.ts';
 import { formatById, FORMATS } from './formats.ts';
 import { styleById } from './styles.ts';
-import { EVERYDAY, GENRES, genreKey, MAX_GENRE_CHARS, type Genre, type GenreOption } from './genres.ts';
+import { EVERYDAY, GENRES, genreById, genreKey, MAX_GENRE_CHARS, type Genre, type GenreOption } from './genres.ts';
 import { PANEL_BACKGROUNDS } from './types.ts';
 import {
   ASPECTS,
@@ -150,7 +152,7 @@ export function checkScript(script: unknown, opts: CheckOpts = {}): ScriptProble
   out.push(...personaProblems(s as ComicScript, opts));
   out.push(...offerProblems(s as ComicScript, opts));
   out.push(...balloonOrderProblems(s as ComicScript));
-  out.push(...isekaiProblems(s as ComicScript, opts));
+  out.push(...generatedCastProblems(s as ComicScript, opts));
   out.push(...decisionProblems(s as ComicScript));
   out.push(...franchiseProblems(s as ComicScript));
   if (s.palette && !PALETTES.includes(s.palette))
@@ -497,16 +499,23 @@ export function decisionProblems(s: ComicScript): ScriptProblem[] {
   return out;
 }
 
+/** The engine of the chosen genre's package, from the genres available here. */
+function engineOf(id: string, opts: CheckOpts): Engine | undefined {
+  return engineFor(genreById(id, opts.genres ?? GENRES));
+}
+
 /**
- * The isekai cast (archetype guide): the page shows the generated lead plus at
- * most two companions and one contact, each with one final design, in one place.
+ * A cast generated from the genre's archetype guide: the page shows the lead
+ * plus at most the cast's companions and contacts, each with one final design,
+ * in one place.
  */
-export function isekaiProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
+export function generatedCastProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
   const out: ScriptProblem[] = [];
   if (typeof s.genre !== 'string') return out;
   const option = opts.genreOptions?.find((g) => genreKey(g.id) === genreKey(s.genre!));
-  const cast = option?.isekaiCast;
+  const cast = option?.generatedCast;
   if (!cast) return out;
+  const engine = engineOf(option.id, opts);
   const bad = (where: string, problem: string) => out.push({ where, problem });
   const roleOf = new Map<string, 'lead' | 'companion' | 'contact'>([
     [cast.lead.archetype, 'lead'],
@@ -523,8 +532,8 @@ export function isekaiProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProb
     else roles[role]++;
     if (typeof c.description === 'string' && OPEN_CHOICE.test(c.description))
       bad(`characters[${i}].description`, 'still leaves a choice open ("or", "such as", "choose"…); decide one final design');
-    const shown = presentationOf(c.archetype);
-    const word = typeof c.description === 'string' && shown && shown.base !== 'creature' ? SPECIES_WORDS.exec(c.description)?.[0] : undefined;
+    const shown = presentationOf(engine, c.archetype);
+    const word = typeof c.description === 'string' ? misleadingSpeciesWord(engine, c.archetype, c.description) : undefined;
     if (word)
       bad(`characters[${i}].description`, `says "${word}", which an image model draws as an animal-headed creature; describe the base body and traits from \`presentation\` instead (${shown!.presentation})`);
   }
@@ -550,7 +559,7 @@ export function offerProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
   const option = opts.genreOptions?.find((g) => genreKey(g.id) === genreKey(s.genre!));
   if (!option) return out;
   if (option.pick) {
-    // An isekai comic is the idea the judge picked: its anchor words, its meme (or none), and the players of any pitch it borrowed.
+    // A brainstormed comic is the idea the judge picked: its anchor words, its meme (or none), and the players of any pitch it borrowed.
     const { idea, pitch } = option.pick;
     // The comic letters the brainstorm's anchor (anchorProblems then checks it's on the page).
     const want = option.pick.anchor?.terms ?? [];
@@ -589,16 +598,18 @@ export function offerProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
   }
   const settingChoices = option.assignedSetting ? [option.assignedSetting] : (option.settingOffer ?? []);
   if (settingChoices.length || option.adventureOnly) {
-    // The host assigns the adventure setting, offers three, or leaves it free (isekai/settings.ts); office places and bureaucracy jokes are out either way.
+    // The host assigns the setting, offers three, or leaves it free (genre/settings.ts); the genre's office places and office-parody jokes are out either way.
+    const engine = engineOf(option.id, opts);
     const chosen = settingChoices.find((c) => c.id === s.setting);
     const assigned = chosen ?? settingChoices[0];
-    const where = assigned ? settingById(assigned.id) : undefined;
+    const where = assigned ? settingById(engine, assigned.id) : undefined;
+    const officePlace = engine?.officePlace?.exec(s.place ?? '');
     if (assigned && !chosen)
       out.push({ where: 'setting', problem: settingChoices.length === 1 ? `must be "${assigned.id}": this comic happens in ${assigned.label} (genreOptions assignedSetting)` : `must be one of ${settingChoices.map((c) => `"${c.id}"`).join(', ')}: the setting the PR's moment fits best (genreOptions settingOffer)` });
     if (typeof s.place === 'string' && s.place.trim()) {
-      if (OFFICE_PLACE.test(s.place))
-        out.push({ where: 'place', problem: `"${s.place}" is office-like (${s.place.match(OFFICE_PLACE)![0]}); no desks, counters, archives or paperwork rooms: ${assigned ? `set the scene in ${assigned.label}, e.g. ${assigned.examples.slice(0, 2).join(' or ')}` : 'set the scene where an adventure happens'}` });
-      else if (assigned && where && !where.words.test(s.place))
+      if (officePlace)
+        out.push({ where: 'place', problem: `"${s.place}" is office-like (${officePlace}); no desks, counters, archives or paperwork rooms: ${assigned ? `set the scene in ${assigned.label}, e.g. ${assigned.examples.slice(0, 2).join(' or ')}` : 'set the scene where an adventure happens'}` });
+      else if (assigned && where && !where.matcher.test(s.place))
         out.push({ where: 'place', problem: `"${s.place}" isn't in ${assigned.label}; name a spot there, e.g. ${assigned.examples.join(', ')}` });
     }
     // The payoff carries the PR (round 19): readers remember the last panel, so an anchor term is lettered there.
@@ -607,8 +618,9 @@ export function offerProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
     if (terms.length && last && !terms.some((t) => last.some((v) => v.includes(loose(t)))))
       // A warning since round 20: as an error it was met with re-lettered signs (35 of 40 final panels in r19).
       out.push({ where: 'anchor.terms', severity: 'warning', problem: `none of ${terms.map((t) => `"${t}"`).join(', ')} is in the last panel; the payoff is where the joke lands on the PR, so let the punchline itself turn on the change (not a sign re-lettering it)` });
-    const joke = (Array.isArray(s.panels) ? pageText(s) : []).find((t) => OFFICE_JOKE.test(t));
-    if (joke) out.push({ where: 'panels', problem: `"${joke}" is office parody (${joke.match(OFFICE_JOKE)![0]}); the PR plays out as adventure, not paperwork` });
+    const officeJoke = engine?.officeJoke;
+    const joke = officeJoke ? (Array.isArray(s.panels) ? pageText(s) : []).find((t) => officeJoke.test(t)) : undefined;
+    if (joke) out.push({ where: 'panels', problem: `"${joke}" is office parody (${officeJoke!.exec(joke)}); the PR plays out as adventure, not paperwork` });
   }
   if (option.assignedStyle && !opts.pinnedStyle && typeof s.style === 'string' && !same(s.style, option.assignedStyle))
     out.push({ where: 'style', problem: `this comic is assigned the style "${option.assignedStyle}" (genreOptions assignedStyle)` });
@@ -672,13 +684,8 @@ export function personaProblems(s: ComicScript, opts: CheckOpts = {}): ScriptPro
   return out;
 }
 
-/**
- * Names that belong to one specific work. Genre archetypes are welcome (a
- * starship captain, a wizard); a particular franchise's characters, ships and
- * trademarks are not, unless the user asked for them.
- */
-export const FRANCHISE_NAMES =
-  /\b(picard|kirk|spock|uss enterprise|starfleet|jedi|sith|lightsaber|darth|vader|skywalker|yoda|gandalf|frodo|hobbit|sauron|hogwarts|harry potter|pikachu|pok[eé]mon|mario|luigi|zelda|sonic the hedgehog|batman|superman|spider-?man|iron man|avengers|godzilla|gundam|evangelion|optimus|autobot|decepticon|doctor who|tardis|dalek|ghostbusters|indiana jones|james bond|007|sherlock|the terminator|ripley|xenomorph|mandalorian|borg|klingon|tribble|wookiee|chewbacca|r2-?d2|c-?3po|minecraft|master chief|pac-?man|frieren|himmel|konosuba|megumin|kazuma|re: ?zero|solo leveling|jinwoo|witch hat atelier|rimuru|ainz)\b/i;
+
+export { FRANCHISE_NAMES };
 
 export function franchiseProblems(s: ComicScript): ScriptProblem[] {
   if (s.request?.trim()) return [];

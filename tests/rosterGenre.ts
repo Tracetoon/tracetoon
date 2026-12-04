@@ -3,7 +3,7 @@
  * leads, memes and a style mix, for testing the casting and offer mechanisms
  * without depending on any built-in genre's data.
  */
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import type { Genre } from '../src/comic/genres.ts';
 
 export const ROSTER_GENRE_ID = 'roster-saga';

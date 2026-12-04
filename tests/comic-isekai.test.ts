@@ -14,7 +14,7 @@ import {
   type Cast,
   type Member,
   type Preset,
-} from '../src/comic/isekai/casting.ts';
+} from './isekaiEngine.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
 import { pagePrompt, promptLint } from '../src/comic/providers.ts';
@@ -151,7 +151,7 @@ describe('the isekai guide, ported from generate_isekai_party.py', () => {
 describe('anime fantasy cast from the guide', () => {
   test('the genre is rebuilt on the guide: no old roster, leads, diverse cast, memes or style mix', () => {
     const g = genreById('anime-fantasy')!;
-    expect(g.isekai).toBe(true);
+    expect(!!g.package?.archetypes).toBe(true);
     for (const k of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(g[k]).toBeUndefined();
     expect(g.setting).not.toMatch(/guild halls?, taverns/);
   });
@@ -176,7 +176,7 @@ describe('anime fantasy cast from the guide', () => {
   });
 
   test('each comic gets a fresh cast with the recipes the author needs', () => {
-    const casts = Array.from({ length: 40 }, (_, i) => genreOptions([], { pinned: 'anime-fantasy', seed: `c${i}` })[0]!.isekaiCast!);
+    const casts = Array.from({ length: 40 }, (_, i) => genreOptions([], { pinned: 'anime-fantasy', seed: `c${i}` })[0]!.generatedCast!);
     for (const c of casts) {
       expect(ARCHETYPES[c.lead.archetype]!.category).toBe('main');
       expect(c.companions.length).toBeGreaterThan(0);
@@ -187,7 +187,7 @@ describe('anime fantasy cast from the guide', () => {
   });
 
   const option = genreOptions([], { pinned: 'anime-fantasy', seed: 'check-1' })[0]!;
-  const cast = option.isekaiCast!;
+  const cast = option.generatedCast!;
   const good = (): ComicScript => {
     const s = pageScript() as ComicScript;
     return {
@@ -252,7 +252,7 @@ describe('anime fantasy cast from the guide', () => {
       brief: 'b', description: 'd', genres: [option], skillFiles: ['SKILL.md'],
       out: { comic: 'comic.json', design: 'comic-design.json' }, checkCommand: 'tracetoon comic check',
     });
-    expect(JSON.parse(files['context.json']!).genreOptions[0].isekaiCast.lead.archetype).toBe(cast.lead.archetype);
+    expect(JSON.parse(files['context.json']!).genreOptions[0].generatedCast.lead.archetype).toBe(cast.lead.archetype);
     expect(files['instructions.md']).toContain('ONE final design');
     expect(files['instructions.md']).toContain('`place`');
   });

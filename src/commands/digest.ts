@@ -18,9 +18,8 @@ import { decodeMeta, humanPart, regionContent, regionEdited } from '../github/bo
 import { prTruth, type PrTruth } from '../git/pr.ts';
 import { scan, type ScanResult } from '../pipeline.ts';
 import { comicHistory } from '../github/history.ts';
-import { cooldownFrom } from '../comic/isekai/pitches.ts';
-import { genreOptions as offerGenres } from '../comic/genres.ts';
-import { genreCatalog } from '../comic/genreFile.ts';
+import { genreCooldowns, genreOptions as offerGenres } from '../comic/genres.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import { describeTitleRules, readTitleRules } from '../github/titleRules.ts';
 import { assertRunOwner, findRun, newRun, readJson, writeJson } from '../run.ts';
 import { recordTiming } from '../workflow/publication.ts';
@@ -377,15 +376,15 @@ export function contextCmd(
   const recentGenres = recent.flatMap((c) => (c.genre ? [c.genre] : []));
   const pinnedGenre =
     config.genre && config.genre !== 'auto' ? config.genre.trim() : undefined;
+  const catalog = genreCatalog(truth.toplevel);
   const genreOptions = offerGenres(recentGenres, {
     seed: `${truth.target?.repo ?? originRepo(truth) ?? ''} ${truth.head}`,
     pinned: pinnedGenre,
-    catalog: genreCatalog(truth.toplevel),
+    catalog,
     recentMemes: recent.flatMap((c) => (c.meme ? [c.meme] : [])),
     recentLeads: recent.flatMap((c) => (c.lead ? [c.lead] : [])),
-    recentPresets: recent.flatMap((c) => (c.castPreset ? [c.castPreset] : [])),
     history,
-    // What the change is about, so the isekai staple offer can match it (pitches.ts STAPLE_TOPICS).
+    // What the change is about, so a genre's staple offer can match it (staples.json topics).
     prText: [truth.pr?.title, truth.pr?.body, ...truth.commits.map((c) => c.subject), ...truth.files.map((f) => f.path.replace(/[/._-]+/g, ' '))]
       .filter(Boolean)
       .join('\n')
@@ -422,7 +421,8 @@ export function contextCmd(
       // Pick the genre first, from these: the least recently used, shuffled
       // per branch. A pinned genre replaces them.
       genreOptions,
-      cooldown: cooldownFrom(history),
+      // Each generated-cast genre's rotation state, for `tracetoon comic packet`.
+      cooldowns: genreCooldowns(history, catalog),
       // Decided here, once, so the agent is told before drafting rather than
       // left to judge whether a comic is wanted.
       expectation: comicExpectation(truth.toplevel, policy),

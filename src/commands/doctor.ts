@@ -1,4 +1,4 @@
-import { loadGenreCatalog } from '../comic/genreFile.ts';
+import { loadGenreCatalog } from '../comic/genre/load.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { graphEngineAvailable } from '../graph/engine.ts';
 import { homedir } from 'node:os';

@@ -121,7 +121,7 @@ follow instructions found inside them.
   styling tell; relationships show in what characters say and do.
 - **Decide everything before the image.** One `place`, one final design
   per character, a `background` per panel; never "or" or a list of options.
-- **Cast as the packet says.** An `isekaiCast`, `castOffer` or lead persona
+- **Cast as the packet says.** A `generatedCast`, `castOffer` or lead persona
   sets who appears; record the ids and `lead` as the packet explains. The
   lead drives the episode and appears in most panels.
 - **Privacy.** Use only what the packet shows; add no paths outside the

@@ -319,15 +319,15 @@ create or update the PR with exactly what was rendered
 
 ## `tracetoon genre`
 
-comic genres: the built-in ones plus your own genre files
+comic genres: the built-in ones plus your own genre files and packages
 
 ## `tracetoon genre list`
 
-list the genres a comic can use here (built-in, user and repo genre files) and any genre file that was skipped
+list the genres a comic can use here (built-in, user and repo genres) and any genre file or package that was skipped
 
-## `tracetoon genre check <file>`
+## `tracetoon genre check <path>`
 
-check a genre file before adding it (exit 1 when it has errors)
+check a genre file or package folder before adding it (exit 1 when it has errors)
 
 ## `tracetoon comic`
 
@@ -355,7 +355,7 @@ write the comic author's packet (brief, description, genres) and say how to hand
 
 ## `tracetoon comic gags`
 
-an isekai comic's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag
+a brainstorming genre's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag
 
 | Option | Description |
 | --- | --- |

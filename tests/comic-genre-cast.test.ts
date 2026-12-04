@@ -1,9 +1,9 @@
 import { describe, expect, test } from 'bun:test';
-import animeRaw from '../src/comic/cast/anime-fantasy.json' with { type: 'json' };
-import animeLeadsRaw from '../src/comic/cast/anime-fantasy-leads.json' with { type: 'json' };
-import spaceRaw from '../src/comic/cast/space-opera.json' with { type: 'json' };
+import animeRaw from '../docs/research/genres/anime-fantasy/shelved-diverse-cast.json' with { type: 'json' };
+import animeLeadsRaw from '../docs/research/genres/anime-fantasy/shelved-leads.json' with { type: 'json' };
+import spaceRaw from '../docs/research/genres/space-opera/diverse-cast.json' with { type: 'json' };
 import { lookSimilarity } from '../src/comic/casting.ts';
-import { parseGenreFile } from '../src/comic/genreFile.ts';
+import { parseGenreFile } from '../src/comic/genre/load.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
@@ -21,7 +21,7 @@ const STYLING_TELL = /\b(undercut|shaved sides|side-shaved|pride (pin|flag|badge
 describe('genre-true diverse archetypes', () => {
   test('anime-fantasy: casts from the isekai guide, with no diverse list, leads, roster, memes or style mix', () => {
     const anime = genreById('anime-fantasy')!;
-    expect(anime.isekai).toBe(true);
+    expect(!!anime.package?.archetypes).toBe(true);
     for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
     // The shelved lists still on disk keep to the same rules.
     for (const r of animeRaw as { name: string; details: string }[]) {
