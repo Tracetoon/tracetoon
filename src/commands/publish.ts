@@ -71,6 +71,7 @@ import type { AiPolicy } from '../github/repoContext.ts';
 import { defaultBase, prTruth, resolveBase, type PrTruth } from '../git/pr.ts';
 import { findRun, readJson, readText, writeJson, type Run } from '../run.ts';
 import { repoWeb } from '../github/history.ts';
+import { linkReviewPointer } from '../github/reviewPointer.ts';
 import {
   prHead,
   repoArgs,
@@ -432,12 +433,23 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
               readComicStatus(run),
             ) ?? { state: 'none', detail: 'none was drawn for this PR' });
   // The description comes first; the comic is the closing beat, unless the
-  // writer placed it with the marker. A short disclosure goes last.
-  let content = defuseMentions(draft).replace(COMIC_MARKER, '');
+  // writer placed it with the marker. A short disclosure goes last. Review
+  // pointers use the verified target repository and submitted commit; when an
+  // exact source line cannot be proved, the writer's useful plain text stays.
+  const linkedDraft = linkReviewPointer(draft, {
+    repo: targetRepo,
+    revision: captured.headSha,
+    root: truth.toplevel,
+    readBlob: (root, revision, path) => {
+      const blob = git(root, ['show', `${revision}:${path}`]);
+      return blob.ok ? blob.stdout : undefined;
+    },
+  });
+  let content = defuseMentions(linkedDraft).replace(COMIC_MARKER, '');
   if (comic && script) {
     const block = comicBlock(script);
-    content = draft.includes(COMIC_MARKER)
-      ? defuseMentions(draft).replace(COMIC_MARKER, block)
+    content = linkedDraft.includes(COMIC_MARKER)
+      ? defuseMentions(linkedDraft).replace(COMIC_MARKER, block)
       : `${content.trim()}\n\n${block}`;
   }
   const disclosureMode =

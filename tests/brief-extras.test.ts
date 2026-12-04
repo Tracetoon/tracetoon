@@ -250,6 +250,22 @@ describe('the entry point', () => {
     count: 6,
   });
 
+  test('omits the entry for a tiny one-hunk change whose review path is obvious', () => {
+    const tiny = hunkNode('H4', 'src/comic/providers.ts', {
+      scope: 'providerInfo',
+      touched: ['providerInfo'],
+      code: ['- return oldName;', '+ return newName;'],
+    });
+    const graph = graphOf(
+      [files[1]!, tiny, changes[0]!, headRef],
+      [
+        R('OF', ['Hunk', 'H4'], ['File', 'src/comic/providers.ts']),
+        R('HAS', ['Change', 'CH1'], ['Hunk', 'H4']),
+      ],
+    );
+    expect(withGraph(graph, (g) => entryRow(g))).toBeUndefined();
+  });
+
   test("the source function calling other files' changed functions, not the most referenced helper", () => {
     const row = withGraph(graphOf([...files, ...hunks, ...changes, headRef], rels), (g) =>
       entryRow(g),
@@ -263,11 +279,20 @@ describe('the entry point', () => {
   });
 
   test('with no function calling across files, the most-referenced source symbol', () => {
-    const lone = hunks.filter((h) => h.id !== 'H2');
+    const extra = hunkNode('H4', 'src/comic/providers.ts', {
+      scope: 'generateImages',
+      touched: ['generateImages'],
+      code: ['+ return providerInfo(id);'],
+    });
+    const lone = [...hunks.filter((h) => h.id !== 'H2'), extra];
     const row = withGraph(
       graphOf(
         [...files, ...lone, ...changes, headRef],
-        rels.filter((r) => !JSON.stringify(r).includes('"H2"')),
+        [
+          ...rels.filter((r) => !JSON.stringify(r).includes('"H2"')),
+          R('OF', ['Hunk', 'H4'], ['File', 'src/comic/providers.ts']),
+          R('HAS', ['Change', 'CH1'], ['Hunk', 'H4']),
+        ],
       ),
       (g) => entryRow(g),
     );

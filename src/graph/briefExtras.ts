@@ -507,7 +507,18 @@ export function entryRow(g: GraphEngine, ctx?: SentenceLinks): Row | undefined {
     )
     .rows.filter((h) => unitRole(String(h.file), String(h.role ?? '')) === 'src')
     .sort((a, b) => Number(String(a.id).slice(1)) - Number(String(b.id).slice(1)));
-  if (!hunks.length) return undefined;
+  // A single tiny hunk already gives the reviewer an obvious path. An entry
+  // note would add ceremony rather than navigation help (for example, a
+  // one-line README typo never reaches this source-only query at all).
+  const changedLines = hunks.reduce(
+    (total, h) =>
+      total +
+      String(h.code ?? '')
+        .split(/\r?\n/)
+        .filter((line) => /^[+-](?![+-])/.test(line)).length,
+    0,
+  );
+  if (!hunks.length || (hunks.length === 1 && changedLines <= 2)) return undefined;
   const definedIn = new Map<string, string>();
   for (const h of hunks)
     for (const s of [
@@ -764,7 +775,9 @@ export function ownerRows(
     // Sentences, not subjects: a subject sums up what its sentences detail.
     if (!s.ref.includes('#')) continue;
     const linked = new Set(ctx.links[s.ref] ?? []);
-    const linkedFiles = new Set(segs.filter((x) => linked.has(x.hunk)).map((x) => x.file));
+    const linkedFiles = new Set(
+      segs.filter((x) => linked.has(x.hunk)).map((x) => x.file),
+    );
     // Linked: the functions of the linked hunks' files, those hunks first.
     const pool = linked.size ? segs.filter((x) => linkedFiles.has(x.file)) : segs;
     const byFn = new Map<string, Seg[]>();
@@ -844,11 +857,14 @@ export function ownerRows(
     new Set(hits.filter((h) => h.change === ch).flatMap(fnsOf)).size;
   const ordered = hits
     .filter((h) => confused.has(h.change))
-    .sort((a, b) => owners(b.change) - owners(a.change) || a.change.localeCompare(b.change));
+    .sort(
+      (a, b) => owners(b.change) - owners(a.change) || a.change.localeCompare(b.change),
+    );
   const taken = new Set<string>();
   const take = (h: Hit) => {
     const n = perChange.get(h.change) ?? 0;
-    if (taken.has(`${h.ref} ${h.text}`) || n >= OWNERS_PER_CHANGE || out.length >= max) return;
+    if (taken.has(`${h.ref} ${h.text}`) || n >= OWNERS_PER_CHANGE || out.length >= max)
+      return;
     taken.add(`${h.ref} ${h.text}`);
     perChange.set(h.change, n + 1);
     for (const f of fnsOf(h)) seenFn.add(f);

@@ -84,15 +84,23 @@ as the PR needs (usually none to three); target 250–400 words. Reviewers mark 
   undone, a command that kept failing), each a clause, folded in where they
   belong or in one short paragraph. If you ran `tracetoon check` and it
   passed, don't repeat a "no passing run after the last commit" limit.
-- **Where to start and the feedback wanted**, in one or two lines at the end:
-  the function and file the `entry` process row names ("start at `fn` in
-  `file`"; without one, a file from `changes.where`), not the largest file or
-  the file most commit sentences name, and the decision or risk you want eyes on.
-  A review pointer names a function and only behaviors the brief ties to that
-  function: never "start at `fn`, especially <behavior>" unless the `entry`
-  row or a change or commit row ties that behavior to `fn`. A behavior the
-  `entry` row lists under "Not in `fn`" belongs to the function named there
-  (a caller, a callee): name that function with it, or leave it out.
+- **Where to start**, only when it saves a reviewer real navigation work: use
+  the function and file the `entry` process row names ("**Where to start:**
+  `fn` in `file`, …"), not the largest file or the file most commit sentences
+  name. Skip it for a tiny or obvious review path, such as a one-line README
+  typo. If there is no useful `entry`, omit the note rather than naming an
+  arbitrary file from `changes.where`. Tracetoon links a conventional pointer
+  to the exact submitted line at render time when the verified repository,
+  commit, file and symbol resolve unambiguously; write plain Markdown, not a
+  source URL. If it cannot link reliably, the useful pointer stays plain text.
+  A review pointer names only behaviors the brief ties to that function: never
+  "start at `fn`, especially <behavior>" unless the `entry` row or a change or
+  commit row ties that behavior to `fn`. A behavior the `entry` row lists under
+  "Not in `fn`" belongs to the function named there (a caller, a callee): name
+  that function with it, or leave it out.
+- **Feedback wanted**, only when the evidence shows a concrete decision or risk
+  where reviewer input would help. Do not invent a question merely to end the
+  description.
 - `housekeeping`: at most one closing clause.
 
 Omit any part that would be empty or say nothing new; never a heading over a
