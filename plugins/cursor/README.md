@@ -71,6 +71,17 @@ turned off:
 
 There are no affiliate or tracking links, and nothing else is added.
 
+## Comics are for pull requests
+
+A comic is drawn only for the pull request being opened, from that PR's own
+evidence. `tracetoon comic art` and the other comic commands refuse a run that
+is missing its digest, its diff or its context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (through GitHub's
+attachment upload, or, with `--hosting branch`, committed to a branch of the
+repository). Tracetoon doesn't offer it as a separate result, and its MCP server
+never draws one.
+
 ## Privacy
 
 Privacy policy: https://github.com/Tracetoon/tracetoon/blob/main/PRIVACY.md

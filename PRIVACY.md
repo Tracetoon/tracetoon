@@ -54,7 +54,10 @@ Tracetoon does not delete these automatically.
   privacy terms apply. The experimental Antigravity route starts the Antigravity
   CLI headless (`agy -p`) in an empty temporary folder that holds only the
   reference images, and runs it unattended there, away from your repository. The
-  exact command line is in `src/comic/providers.ts`.
+  exact command line is in `src/comic/providers.ts`. A comic is drawn only for
+  the pull request being opened, from that PR's evidence: the comic commands
+  refuse a run missing its digest, diff or context, and the image is attached to
+  the PR when it is published, not offered as a separate result.
 - **A second copy of your own coding agent, started by Tracetoon.** On Claude
   Code and Codex this is the default: `tracetoon review run` starts the
   reviewers and `tracetoon comic run` starts the comic author and judges. On
