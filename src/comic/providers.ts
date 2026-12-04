@@ -24,6 +24,7 @@ import { formatById } from './formats.ts';
 import { genreById, GENRES, type Genre } from './genres.ts';
 import {
   paletteText,
+  styleBackground,
   styleById,
   styleLettering,
   styleText,
@@ -336,7 +337,7 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
     const text = (p.dialogue ?? []).map(textLine);
     return [
       `Panel ${i + 1}: ${sentence(p.scene)}`,
-      p.background ? `${BACKGROUND_LOOK[p.background]}.` : '',
+      p.background ? `${styleBackground(script.style, p.background) ?? BACKGROUND_LOOK[p.background]}.` : '',
       people.length ? `Characters: ${people.join('; ')}.` : '',
       p.camera ? `${CAMERA_LOOK[p.camera] ?? `${p.camera} shot`}.` : '',
       p.effects?.length ? `Draw: ${p.effects.map((e) => EFFECT_LOOK[e]).join('; ')}.` : '',

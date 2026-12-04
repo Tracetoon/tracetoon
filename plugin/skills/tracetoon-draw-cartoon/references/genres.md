@@ -203,11 +203,11 @@ that genre's data files with its own manifest and any files it adds.
 
 ## `space-opera`: Space opera
 
-- **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, strange worlds and open space
+- **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
 - **Archetypes:** space-opera captains, crews, rivals and contacts from the archetype guide
-- **Props that carry the PR's words:** bridge viewscreen; red-alert panel; comms hail; cargo manifest; airlock warning sign; navigation star chart
-- **Styles that suit it:** `space-opera`, `superhero`, `ligne-claire`
-- **Cast:** generated from an archetype guide of 105 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Props that carry the PR's words:** giant main viewscreen; huge stenciled hull lettering; big stenciled cargo crate label; airlock door warning sign; bounty poster pasted on a wall; giant hanging banner
+- **Styles that suit it:** `space-modern`, `space-classic`, `space-anime`
+- **Cast:** generated from an archetype guide of 105 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 
 ## `spy-thriller`: Spy thriller
 

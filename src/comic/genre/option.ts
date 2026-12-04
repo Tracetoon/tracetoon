@@ -44,7 +44,10 @@ export function genreOption(g: Genre, i: OptionInputs = {}): GenreOption {
   if (engine?.guide) {
     const cooldown = i.cooldown;
     const crew = restedCast(engine, s, i.recentPresets ?? [], [...(cooldown?.characters ?? []), ...(cooldown?.leads ?? [])]);
-    const tropes = g.tropes === false ? undefined : tropeOffer(engine, [crew.lead, ...crew.companions, ...crew.contacts].map((m) => m.title), s, cooldown, i.prText ?? '');
+    // Without a style mix, the lead's era picks the style: the look of the works the cast is modelled on.
+    const eraStyle = style ? undefined : engine.rules.style_by_era?.[engine.archetypes[crew.lead.archetype]?.era ?? ''];
+    const members = [crew.lead, ...crew.companions, ...crew.contacts];
+    const tropes = g.tropes === false ? undefined : tropeOffer(engine, members.map((m) => m.title), s, cooldown, i.prText ?? '', { castIds: members.map((m) => m.archetype) });
     // Assigned, or (settings: choose) three distinct fresh settings to pick from, or (settings: free) none.
     const offer: CompiledSetting[] = [];
     for (let k = 0; g.settingChoice && engine.settings.length && offer.length < 3 && k < 30; k++) {
@@ -60,7 +63,8 @@ export function genreOption(g: Genre, i: OptionInputs = {}): GenreOption {
         : g.settingChoice
           ? { settingOffer: offer.map(settingOffer) }
           : { assignedSetting: settingOffer(settingPick(engine, s, i.recentSettings)) };
-    const extras = { ...(tropes?.length ? { tropeOffer: tropes } : {}), ...placing, ...(style ? { assignedStyle: style } : {}) };
+    const assigned = style ?? eraStyle;
+    const extras = { ...(tropes?.length ? { tropeOffer: tropes } : {}), ...placing, ...(assigned ? { assignedStyle: assigned } : {}) };
     if (g.brainstorm === false || !engine.scenes.length) return { ...base, generatedCast: crew, assignedLayout, ...extras };
     const pitches = drawPitches(engine, crew, s, cooldown);
     return {

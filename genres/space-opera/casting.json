@@ -48,10 +48,53 @@
         "atLeast": 1
       },
       "note": "A young crew member needs a guardian, mentor or friend on board; romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several pilots: give one the helm and the others a different job in this story (a gunner, a navigator, a mechanic) so their beats differ."
     }
   ],
   "on_page": {
     "companions": 2,
     "contacts": 1
-  }
+  },
+  "dependencies": [
+    {
+      "rule": "creed_hunter_ward",
+      "main": "M09",
+      "supporter": {
+        "ids_any": [
+          "P27"
+        ]
+      },
+      "message": "The creed-bound hunter's story is the tiny ward he protects: cast P27 beside M09."
+    },
+    {
+      "rule": "ship_ai_hands",
+      "main": "M15",
+      "supporter": {
+        "functions_any": [
+          "frontline",
+          "utility"
+        ]
+      },
+      "message": "A ship-AI lead can't leave the ship or hold a tool: cast a companion with hands (frontline or utility) who acts for it on the page."
+    }
+  ],
+  "retired_archetypes": [
+    "N20"
+  ],
+  "style_by_era": {
+    "modern": "space-modern",
+    "classic": "space-classic",
+    "anime": "space-anime"
+  },
+  "meme_offer": "weighted"
 }

@@ -13,7 +13,7 @@ import { validatePackage } from '../src/comic/genre/schema.ts';
 import { readGenrePath } from '../src/comic/genre/load.ts';
 import { parseGenreFile } from '../src/comic/genre/manifest.ts';
 import { MANIFEST, PACKAGE_FILES, type PackageFileName } from '../src/comic/genre/types.ts';
-import { GENRES, genreOptions } from '../src/comic/genres.ts';
+import { GENRES, genreOptions, prTopicText } from '../src/comic/genres.ts';
 import { promptLint } from '../src/comic/providers.ts';
 import { checkScript, errors } from '../src/comic/script.ts';
 import type { ComicScript } from '../src/comic/types.ts';
@@ -146,6 +146,63 @@ describe('a user package gets the whole engine', () => {
     expect(g.audience).toBe('a long-time anime fantasy fan');
     expect(genreOptions([], { pinned: 'cozy-isekai', catalog: [...GENRES, g], seed: 'x' })[0]!.assignedSetting!.id).toBe('teahouse');
     expect(parseGenreFile(readFileSync(join(ext, MANIFEST), 'utf8')).genre!.extends).toBe('anime-fantasy');
+  });
+});
+
+describe('package options the engine reads', () => {
+  const withEras = (edit: (files: Record<string, any>) => void = () => {}) => {
+    const dir = join(mkdtempSync(join(tmpdir(), 'tracetoon-genre-')), 'era-saga');
+    writePackage(dir);
+    const read = (f: string) => JSON.parse(readFileSync(join(dir, f), 'utf8'));
+    const files: Record<string, any> = { 'archetypes.json': read('archetypes.json'), 'casting.json': read('casting.json'), 'memes.json': read('memes.json') };
+    for (const a of files['archetypes.json'].archetypes) a.era = a.id === 'L2' ? 'classic' : 'modern';
+    files['casting.json'].style_by_era = { modern: 'space-modern', classic: 'space-classic' };
+    edit(files);
+    for (const [f, v] of Object.entries(files)) writeFileSync(join(dir, f), JSON.stringify(v));
+    return readGenrePath(dir, 'user');
+  };
+
+  test("style_by_era: the lead's era assigns the comic's style, and the check holds the script to it", () => {
+    const g = withEras().genre!;
+    const seen = new Map<string, string>();
+    for (let i = 0; i < 40; i++) {
+      const o = genreOptions([], { pinned: 'pocket-saga', catalog: [g], seed: `era${i}` })[0]!;
+      seen.set(o.generatedCast!.lead.archetype, o.assignedStyle!);
+    }
+    expect(Object.fromEntries(seen)).toEqual({ L1: 'space-modern', L2: 'space-classic' });
+  });
+
+  test('style_by_era: every castable lead needs a mapped era, and every style must exist', () => {
+    const noEra = withEras((f) => delete f['archetypes.json'].archetypes.find((a: { id: string }) => a.id === 'L1').era);
+    expect(noEra.problems.map((p) => `${p.where}: ${p.problem}`).join('\n')).toContain('L1.era: is required');
+    const badStyle = withEras((f) => (f['casting.json'].style_by_era.modern = 'no-such-style'));
+    expect(badStyle.problems.map((p) => p.problem).join(' ')).toContain('"no-such-style" isn\'t a Tracetoon style id');
+  });
+
+  test('meme_offer weighted: memes that suit the cast are offered more often', () => {
+    const g = withEras((f) => {
+      f['memes.json'] = Array.from({ length: 12 }, (_, i) => ({ id: `m-${i}`, name: `Meme ${i}`, allusion: 'An allusion.', series: 's', evidence: { tier: 't', url: 'https://example.com' }, suits: i === 0 ? ['C3'] : [], priority: 50 }));
+      f['casting.json'].meme_offer = 'weighted';
+    }).genre!;
+    let suited = 0;
+    let withC3 = 0;
+    for (let i = 0; i < 300; i++) {
+      const o = genreOptions([], { pinned: 'pocket-saga', catalog: [g], seed: `w${i}` })[0]!;
+      const cast = [o.generatedCast!.lead, ...o.generatedCast!.companions, ...o.generatedCast!.contacts].map((m) => m.archetype);
+      if (!cast.includes('C3')) continue;
+      withC3++;
+      if (o.tropeOffer!.some((t) => t.id === 'm-0')) suited++;
+    }
+    // Uniform would offer m-0 about 1 time in 12; suited and weighted, about 1 in 4.
+    expect(withC3).toBeGreaterThan(20);
+    expect(suited / withC3).toBeGreaterThan(0.15);
+  });
+
+  test("Tracetoon's own footer and comments never match staple topics", () => {
+    const g = readGenrePath(writePackage(join(mkdtempSync(join(tmpdir(), 'tracetoon-genre-')), 'g'), { 'staples.json': [{ id: 'the-storm', name: 'The storm', what: 'A storm hits.', cues: ['rain'], jokeHandles: ['the lamp blows out'], topics: ['session logs'], series: ['a', 'b', 'c'], sources: ['notes'] }] })).genre!;
+    const footer = 'Adds a lamp.\n<sub>Assisted-by: Codex · description drafted from the session logs with Tracetoon</sub>\n<!-- tracetoon:meta session logs -->';
+    expect(prTopicText(footer)).not.toContain('session logs');
+    expect(genreOptions([], { pinned: 'pocket-saga', catalog: [g], seed: 'f', prText: footer })[0]!.tropeOffer!.length).toBeGreaterThan(0);
   });
 });
 

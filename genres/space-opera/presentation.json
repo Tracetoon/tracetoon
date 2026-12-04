@@ -5,8 +5,12 @@
       "flagSpeciesWords": true
     },
     "humanoid alien": {
-      "bodyNote": "an upright two-armed, two-legged body with only the non-human features described, nothing else added",
+      "bodyNote": "an upright two-armed, two-legged body whose described non-human features are drawn bold and clearly visible, nothing else added",
       "flagSpeciesWords": true
+    },
+    "android": {
+      "bodyNote": "a machine-made body with visible seams and panel lines at the neck, wrists and temples, exactly as described",
+      "flagSpeciesWords": false
     },
     "creature": {},
     "robot": {
@@ -48,14 +52,21 @@
   ],
   "archetypes": {
     "M14": {
-      "base": "human",
-      "presentation": "A human face and body with upright posture and one personalising tell. Cyborg option: one or two neat metal implants, such as a small plate at the brow or cheek, an eyepiece around one eye, or a mechanical hand. Clone option: an ordinary face shared with a hundred others, made individual by a tattoo, a haircut or a custom-painted helmet. Construct option: full armour with an opaque faceplate over a human-looking body with a few seams of machinery.",
+      "base": "android",
+      "presentation": "An adult construct built in a lab: a human-shaped body with an ordinary human face and short cropped hair, and machine work that shows. A sculpted silver implant curves around the left eye up to the temple, and the whole right arm, shoulder to fingertips, is matte grey armour plating, plainly mechanical. Upright, precise posture; a practical grey jumpsuit under salvaged armour plates.",
       "notOnPage": [
-        "a full robot body or an exposed metal skull",
+        "a full robot body, an exposed metal skull, a faceplate in place of the face",
         "wires or tubes through the skin, or other body horror",
         "a skin-tight catsuit",
-        "a half-skull tattoo across one side of the face with a red bandana (one clone's exact look)",
-        "glowing red robot eyes"
+        "glowing red robot eyes",
+        "a half-skull tattoo across one side of the face with a red bandana (one clone's exact look)"
+      ],
+      "look": "Design recipe: precise, upright posture. An ordinary face with a sculpted silver implant curving around the left eye to the temple, panel seams at the neck and wrists, and a matte grey armoured right forearm with an energy port at the wrist. Practical grey jumpsuit under salvaged armour plates. A stencilled serial number on the shoulder plate with a chosen name hand-painted over it, and a battered tablet streaming a long-running drama serial.",
+      "core": "Built in a lab to serve a purpose, a cyborg construct breaks free and has to work out what it wants (hobbies, friendships, a name of its own) while still being the most capable fighter in the room.",
+      "variants": [
+        "Ex-hive cyborg who corrects everyone's efficiency and slowly learns to smile",
+        "Lab-built soldier rejected as defective who adopts a young runaway from the same lab",
+        "Security construct that hacked its own control module and just wants to watch its shows in peace"
       ],
       "confidence": "high",
       "sources": [
@@ -64,18 +75,28 @@
         "https://starwars.fandom.com/wiki/Hunter",
         "https://starwars.fandom.com/wiki/Omega",
         "https://en.wikipedia.org/wiki/Murderbot_(TV_series)",
-        "https://en.wikipedia.org/wiki/The_Murderbot_Diaries"
+        "https://en.wikipedia.org/wiki/The_Murderbot_Diaries",
+        "note: v2 decides one body, the cyborg construct, on the android base; the clone option drew a plain human face and the archetype was recognised 0 of 2 times in comicbench round 22, so it was dropped",
+        "note: v2 decides one body, the cyborg construct, on the android base; the clone option drew a plain human face and the archetype was recognised 0 of 2 times in comicbench round 22, so it was dropped"
       ]
     },
     "M15": {
-      "base": "robot",
-      "presentation": "The ship's mind, shown through one consistent interface: a large, calm human face filling a wall screen against a dark background; a semi-transparent projected human figure in an outdated uniform, flickering at the edges; or a human-looking android avatar whose eyes light up while it accesses data. Keep the chosen form and its colour the same in every panel.",
+      "base": "android",
+      "presentation": "The ship's mind in one walking body: a tall android avatar with a human-shaped face built of smooth white panels, a bright line of blue light running down the centre of the face and along the jaw, glowing pale blue eyes, and a moulded white head shell in place of hair. Visible seams at the neck, wrists and temples; a long dark ship's coat with the ship's emblem glowing on the chest. The same body and colours in every panel.",
       "notOnPage": [
-        "a different form or colour from panel to panel",
+        "plain human skin with no panels, seams and light lines",
+        "a different body, face colour and coat from panel to panel",
+        "a disembodied face on a wall screen in place of the body",
         "a menacing red lens eye",
-        "a robot face with a speaker grille on the screen",
-        "a wispy ghost figure with no legs",
+        "a sexualised chrome body",
         "a teal-shouldered medical uniform with a delta badge (one character's exact costume)"
+      ],
+      "look": "Design recipe: a tall android avatar of the ship itself. A white-panelled, human-shaped face split by a thin line of blue light, glowing pale blue eyes, a moulded head shell in place of hair, seams at the neck, wrists and temples. A long dark ship's coat with the ship's emblem glowing on the chest. A calm, mildly bored expression, one hand resting on the nearest bulkhead as if feeling the ship's pulse.",
+      "core": "The ship itself, walking its own decks as an android avatar, ends up running the show whenever the humans are frozen, missing, incapacitated, outvoted.",
+      "variants": [
+        "Ship's mind left alone for three million years who fakes confidence it no longer has",
+        "Grumpy ship's mind made acting captain who still demands a proper name",
+        "Warship mind whose avatar is fiercely protective of her captain"
       ],
       "confidence": "high",
       "sources": [
@@ -83,25 +104,29 @@
         "https://en.wikipedia.org/wiki/Holly_(Red_Dwarf)",
         "https://en.wikipedia.org/wiki/The_Doctor_(Star_Trek)",
         "https://memory-alpha.fandom.com/wiki/Emergency_Medical_Hologram",
-        "https://en.wikipedia.org/wiki/Andromeda_(TV_series)"
+        "https://en.wikipedia.org/wiki/Andromeda_(TV_series)",
+        "note: v2 decides the walking android avatar (one anchor's form) on the android base so the ship's mind can stand in a panel; human-faced avatars were drawn as plain humans in comicbench round 22, so the face is built of white panels with a light line",
+        "note: v2 decides the walking android avatar (one anchor's form) on the android base so the ship's mind can stand in a panel; human-faced avatars were drawn as plain humans in comicbench round 22, so the face is built of white panels with a light line"
       ]
     },
     "P01": {
       "base": "humanoid alien",
-      "presentation": "A towering upright humanoid, a head and a half taller than the crew, with long arms and big careful hands, covered head to foot in long shaggy fur or, as an option, in bark with tufts of moss. The fur frames a broad face with deep-set expressive eyes, heavy brows, a short flat nose and a wide mouth whose teeth show when it roars; it wears only a harness or belt. Dog-eared variant: a human face and body with floppy dog ears, a dog's nose and a wagging tail.",
+      "presentation": "A towering upright humanoid, a head and a half taller than the crew, with long arms and big careful hands, covered head to foot in long shaggy russet fur. The fur frames a broad face with deep-set expressive eyes, heavy brows, a short flat nose and a wide mouth whose teeth show when it roars; it wears only a tool harness.",
       "notOnPage": [
         "walking on all fours",
-        "a long dog or bear snout on the furred giant",
+        "a long dog snout, a bear snout",
         "a bearded human face",
+        "bark skin, moss, leaves",
+        "floppy dog ears",
         "clothes covering the fur",
         "brown fur with a crossbow-style rifle and an ammunition bandolier together (one character's exact design)"
       ],
-      "look": "Design recipe: a head and a half taller than anyone aboard, covered in long shaggy fur in russet, slate grey, cream or brown, or in bark with tufts of moss. A fur-framed face with deep-set eyes, heavy brows and a short flat nose. Long arms, big careful hands, and a heavy tool harness slung across the chest. A spanner clipped at the hip and one oversized weapon or welding torch as the role prop. Brows, teeth and posture do the talking.",
-      "core": "The enormous fur- or bark-covered first mate who flies, fixes and fights beside the captain, and whose roars only the captain fully understands.",
+      "look": "Design recipe: a head and a half taller than anyone aboard, covered in long shaggy russet fur. A fur-framed face with deep-set eyes, heavy brows and a short flat nose. Long arms, big careful hands, a heavy tool harness across the chest with a spanner clipped at the hip, and a welding torch as the role prop. Brows, teeth and posture do the talking.",
+      "core": "The enormous fur-covered first mate who flies, fixes and fights beside the captain, and whose roars only the captain fully understands.",
       "variants": [
-        "Shaggy giant who growls opinions and hugs too hard.",
-        "Bark-skinned, moss-tufted giant who says one three-word phrase in endless tones of meaning.",
-        "Floppy-eared, dog-nosed co-pilot with a wagging tail who is mostly appetite, loyalty and fetch reflexes."
+        "Shaggy giant mechanic who growls opinions at the engine and hugs too hard",
+        "Shaggy giant who says one three-word phrase in endless tones of meaning",
+        "Shaggy giant co-pilot who is mostly appetite and loyalty and never leaves the captain's side"
       ],
       "confidence": "high",
       "sources": [
@@ -109,12 +134,14 @@
         "https://starwars.fandom.com/wiki/Wookiee",
         "https://en.wikipedia.org/wiki/Groot",
         "https://spaceballs.fandom.com/wiki/Barf",
-        "https://en.wikipedia.org/wiki/Spaceballs"
+        "https://en.wikipedia.org/wiki/Spaceballs",
+        "note: v2 decides one body for every variant: the furred giant; the bark-skinned and dog-eared options were dropped",
+        "note: v2 decides one body for every variant: the furred giant; the bark-skinned and dog-eared options were dropped"
       ]
     },
     "P02": {
       "base": "robot",
-      "presentation": "A slim humanoid robot with stiff knees and elbows, a smooth metal faceplate with two round glowing eyes and a small mouth slot, and polished plating in brass, pearl white, silver or copper; one limb is a dented or mismatched replacement. Variant: a white humanoid frame whose face and head are built from flat, squared-off planes.",
+      "presentation": "A slim humanoid robot with stiff knees and elbows, polished pearl-white plating with brass joints, a smooth metal faceplate with two round glowing yellow eyes and a small mouth slot, and one dented, mismatched replacement forearm in bare steel.",
       "notOnPage": [
         "human skin, hair or lips",
         "glowing red eyes or a menacing stance",
@@ -122,47 +149,64 @@
         "gold plating all over with one silver lower leg (one character's exact design)",
         "a skeletal endoskeleton with exposed wiring"
       ],
+      "look": "Design recipe: a slim humanoid robot with stiff knees and elbows, pearl-white plating with brass joints, a smooth faceplate with two round glowing eyes, and one dented bare-steel replacement forearm. Fussy hand gestures and a slight forward lean. Role prop: a serving tray it holds even in a firefight.",
+      "variants": [
+        "Butler robot who apologises to doors",
+        "Valet robot racked with guilt and obsessed with cleaning",
+        "Chaperone robot who guards a royal's honour with a buzzing alarm"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/C-3PO",
         "https://en.wikipedia.org/wiki/Kryten",
         "https://reddwarf.fandom.com/wiki/Kryten",
         "https://spaceballs.fandom.com/wiki/Dot_Matrix",
-        "https://en.wikipedia.org/wiki/Spaceballs"
+        "https://en.wikipedia.org/wiki/Spaceballs",
+        "note: v2 decides one body for every variant: pearl-white with brass joints; the square-headed option was dropped",
+        "note: v2 decides one body for every variant: pearl-white with brass joints; the square-headed option was dropped"
       ]
     },
     "P03": {
       "base": "robot",
-      "presentation": "A small, wordless robot, knee- to waist-high: a squat barrel on stubby legs, a rolling ball with a floating head, a hovering saucer or a box on treads. One big lens eye, retractable tool arms and an antenna that droops when it sulks; scuffed paint in one bold accent colour and scorch marks.",
+      "presentation": "A small, wordless robot, waist-high: a squat barrel body on two stubby legs, a rounded dome head with one big lens eye, retractable tool arms, and a thin antenna that droops when it sulks. Scuffed orange paint and scorch marks.",
       "notOnPage": [
         "a face with a mouth",
         "human-like hands or fingers",
         "standing taller than the crew",
-        "a white body with a blue-panelled silver dome on three legs (one droid's exact design)",
+        "a white body with a blue-panelled silver dome on three legs (one robot's exact design)",
         "word balloons with words in them (it only beeps)"
+      ],
+      "look": "Design recipe: a knee-high squat barrel robot on two stubby legs, with a dome head, one big lens eye, retractable tool arms and a drooping antenna. Scuffed orange paint, scorch marks from earlier heroics, and a welding arm always half-extended.",
+      "variants": [
+        "Loyal repair unit with an endless tool kit",
+        "Grumpy, battered old unit that zaps crewmates it dislikes",
+        "Pint-sized companion robot whose whole vocabulary is one stammering electronic noise"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/R2-D2",
         "https://starwars.fandom.com/wiki/C1-10P",
         "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
-        "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)"
+        "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)",
+        "note: v2 decides one body for every variant: the barrel body in orange; the ball, saucer and tread options were dropped",
+        "note: v2 decides one body for every variant: the barrel body in orange; the ball, saucer and tread options were dropped"
       ]
     },
     "P04": {
-      "base": "human",
-      "presentation": "A human face and body with only two species tells: pointed ear tips and sharply upswept eyebrows. Any skin tone or age; hair in a neat short crop, a severe bun or shaved. Option: a bony ridged crest on the head instead of the ear and brow tells.",
+      "base": "humanoid alien",
+      "presentation": "A tall, straight-backed humanoid with two bold tells: very large pointed ears rising to tall tips well above the hairline, clear in silhouette, and sharply upswept black eyebrows. A neat short black crop.",
       "notOnPage": [
-        "long ears sticking straight out sideways",
+        "ears sticking straight out sideways",
         "green-tinted skin",
-        "a non-human or animal head",
+        "an animal head",
         "glowing eyes",
         "a blue tunic with a gold arrowhead insignia and a straight-fringed bowl cut together (one character's exact design)"
       ],
+      "look": "Design recipe: tall and straight-backed, with large pointed ears, sharply upswept brows and a low bony ridge up the centre of the forehead; a neat short black crop. A plain high-collared tunic in a cool teal, a hand scanner on the hip, and hands clasped behind the back. One eyebrow does most of the acting.",
       "variants": [
-        "Gaunt, dry science officer with an expressive eyebrow.",
-        "Stern woman officer from the same disciplined people, newly posted and sceptical of humans.",
-        "Pompous, classically trained scientist with a bony head crest who is tired of his own catchphrase."
+        "Gaunt, dry science officer with an expressive eyebrow",
+        "Stern woman officer from the same disciplined people, newly posted and sceptical of humans",
+        "Pompous, classically trained scientist from the same people who is tired of his own catchphrase"
       ],
       "confidence": "high",
       "sources": [
@@ -170,42 +214,52 @@
         "https://en.wikipedia.org/wiki/Spock",
         "https://memory-alpha.fandom.com/wiki/Spock",
         "https://en.wikipedia.org/wiki/T%27Pol",
-        "https://en.wikipedia.org/wiki/Galaxy_Quest"
+        "https://en.wikipedia.org/wiki/Galaxy_Quest",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and enlarges the ears: the small ear tips were lost at comic size in comicbench round 22; the forehead ridge carries the third anchor's bony head crest into the one body",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and enlarges the ears: the small ear tips were lost at comic size in comicbench round 22; the forehead ridge carries the third anchor's bony head crest into the one body"
       ]
     },
     "P11": {
-      "base": "human",
-      "presentation": "A human face and body, hugely muscular, bald or shaved, with one marker: an unusual skin tone (grey, slate or deep bronze) patterned with raised, scar-like markings, or a single metallic emblem set on the forehead. Bare arms, simple trousers and wrapped forearms.",
+      "base": "humanoid alien",
+      "presentation": "A hugely muscular humanoid with a bald head and bold ash-blue skin covered in raised, dark teal ridged markings that swirl over the scalp, shoulders and arms. Bare arms, simple trousers and wrapped forearms.",
       "notOnPage": [
-        "a non-human or animal head",
+        "an animal head",
         "bright green comic-book skin",
         "grey skin covered in red raised scar patterns (one character's exact design)",
         "a gold serpent-shaped emblem on the forehead (one character's exact mark)",
         "fangs, claws or horns",
         "a 'tribal warrior' caricature costume (bone ornaments, grass skirt, war paint)"
       ],
+      "look": "Design recipe: hugely muscular and bald, with ash-blue skin covered in raised dark teal ridged markings over the scalp, shoulders and arms. Bare arms, simple trousers, wrapped forearms and twin knives at the belt. Absolute stillness is the default pose.",
+      "variants": [
+        "Booming giant who answers every insult literally",
+        "Stoic former elite guard who answers in one weighty word",
+        "Muscular woman warrior who treats every compliment as a challenge to a duel"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Drax_(Marvel_Cinematic_Universe)",
         "https://marvelcinematicuniverse.fandom.com/wiki/Drax",
-        "https://en.wikipedia.org/wiki/Teal%27c"
+        "https://en.wikipedia.org/wiki/Teal%27c",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with one bold skin tell; the ash-blue skin and teal markings are an original composite, not one anchor's colours",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with one bold skin tell; the ash-blue skin and teal markings are an original composite, not one anchor's colours"
       ]
     },
     "P12": {
       "base": "humanoid alien",
-      "presentation": "A broad, heavy humanoid with a clearly non-human head: a deeply ridged forehead whose ridges run back over the skull; or a wide plated head crest over a broad face with wide-set eyes; or a heavy brow ridge, a plated nose and thick tendrils hanging from the back of the head. Long hair, braids or a bare scalp.",
+      "presentation": "A broad, heavy humanoid with a clearly non-human head: dark bronze skin, a deeply ridged forehead whose bold ridges run back over a bare scalp, a heavy brow ridge over deep-set eyes, and thick rope-like tendrils hanging from the back of the head to the shoulders.",
       "notOnPage": [
         "tusks",
-        "a reptile or dinosaur snout",
-        "a plain human face without the ridges, crest or tendrils",
+        "a reptile snout, a dinosaur snout",
+        "a plain human face without the ridges and tendrils",
         "a bronzed face with a thin drooping moustache and pointed beard (the 1960s styling criticised as 'oriental' coding)",
         "a gold metal baldric over a starship uniform with forehead ridges and long hair together (one character's exact design)"
       ],
-      "look": "Design recipe: broad and heavy, with a deeply ridged forehead, a plated head crest, or thick tendrils hanging from the back of the head. Long warrior hair, braids or bald. Uniform with a metal sash or baldric and a curved, many-bladed weapon on the back. Arms crossed, glaring.",
+      "look": "Design recipe: broad and heavy, with dark bronze skin, a deeply ridged forehead and scalp, and thick tendrils hanging from the back of the head. A dark uniform with a broad leather-and-steel sash and a curved, many-bladed weapon on the back. Arms crossed, glaring.",
       "variants": [
-        "Stern tactical officer raised among humans who out-honours his own people.",
-        "Hot-headed, tendril-haired warrior who shouts first.",
-        "Battle-scarred mercenary chieftain, old and fond of the captain."
+        "Stern tactical officer raised among humans who out-honours his own people",
+        "Hot-headed warrior who shouts first",
+        "Battle-scarred mercenary chieftain, old and fond of the captain"
       ],
       "confidence": "high",
       "sources": [
@@ -216,30 +270,42 @@
         "https://farscape.fandom.com/wiki/Luxan",
         "https://farscape.fandom.com/wiki/Ka_D%27Argo",
         "https://en.wikipedia.org/wiki/Wrex",
-        "https://masseffect.fandom.com/wiki/Krogan"
+        "https://masseffect.fandom.com/wiki/Krogan",
+        "note: v2 decides one body for every variant: the ridged forehead and the head tendrils of two anchors combine in one head",
+        "note: v2 decides one body for every variant: the ridged forehead and the head tendrils of two anchors combine in one head"
       ]
     },
     "P13": {
-      "base": "robot",
-      "presentation": "The ship's voice shown as one recurring interface: a large face on a screen, a glowing ring or eye set in the bulkhead, or a holographic or android avatar in crew uniform. The same shape and colour in every panel.",
+      "base": "android",
+      "presentation": "The ship's voice given a body: a slim android avatar with a human-shaped face built of matte graphite-grey panels, a glowing ring of soft green light set in the centre of the forehead, pale green glowing eyes, and a deadpan mouth that barely moves. Visible seams at the neck, wrists and temples; a plain crew jumpsuit. The same body and colours in every panel.",
       "notOnPage": [
-        "a different shape or colour from panel to panel",
+        "plain human skin with no panels, seams and forehead ring",
+        "a different body, face colour and ring colour from panel to panel",
+        "a disembodied face on a wall screen in place of the body",
         "a menacing red lens eye",
-        "a sexualised chrome body for the avatar",
-        "an unclothed or skin-tight glowing avatar",
-        "wires or tubes on a human-looking avatar's skin"
+        "a sexualised chrome body",
+        "an unclothed, skin-tight glowing avatar"
+      ],
+      "look": "Design recipe: the ship's computer in a slim android avatar. A face of matte graphite-grey panels, a glowing green ring in the centre of the forehead, pale green glowing eyes, seams at the neck, wrists and temples, and a plain crew jumpsuit. Arms folded, head tilted, delivering every update in the same flat tone.",
+      "core": "The ship itself, speaking through an android avatar: an artificial intelligence that runs everything, comments on everything, and has opinions about the crew.",
+      "variants": [
+        "Senile genius computer who has lost a few thousand IQ points over the centuries",
+        "Coolly sarcastic ship intelligence enjoying its new android body a little too much",
+        "Proud warship mind that walks the corridors in its avatar"
       ],
       "confidence": "high",
       "sources": [
         "https://reddwarf.fandom.com/wiki/Holly",
         "https://en.wikipedia.org/wiki/EDI_(Mass_Effect)",
         "https://en.wikipedia.org/wiki/Andromeda_(TV_series)",
-        "https://en.wikipedia.org/wiki/Dark_Matter_(2015_TV_series)"
+        "https://en.wikipedia.org/wiki/Dark_Matter_(2015_TV_series)",
+        "note: v2 decides the android avatar (two anchors' form) on the android base; the wall-screen and ring options left the voice off the page and the human-faced avatar read as a plain human in comicbench round 22",
+        "note: v2 decides the android avatar (two anchors' form) on the android base; the wall-screen and ring options left the voice off the page and the human-faced avatar read as a plain human in comicbench round 22"
       ]
     },
     "P14": {
       "base": "human",
-      "presentation": "A human face and body drawn as a projection: a faint, even glow, slightly translucent edges and a few flickering scan lines, in a slightly outdated uniform. One projection tell: a single letter or symbol on the forehead, or an emitter band on the upper arm; objects pass through its hands.",
+      "presentation": "A human face and body drawn as a projection: an even blue-white glow, translucent edges and bold flickering scan lines, in a slightly outdated uniform, with a glowing hexagon emblem on the forehead and a glowing emitter band around the upper arm.",
       "notOnPage": [
         "a ghost with a wispy tail instead of legs",
         "robot parts or exposed wiring",
@@ -247,23 +313,38 @@
         "a letter H on the forehead (one character's exact mark)",
         "a teal-shouldered medical uniform with a delta badge (one character's exact costume)"
       ],
+      "look": "Design recipe: a human-shaped figure with a faint glow, translucent edges and scan lines, in a slightly outdated uniform; a small glowing hexagon on the forehead and an emitter band on the upper arm. Hands that pass through mugs.",
+      "variants": [
+        "Stopgap medical program who slowly develops hobbies",
+        "Smug projection of a dead crewmate still chasing a promotion",
+        "Projection who campaigns daily for an upgrade that would let it touch things"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Arnold_Rimmer",
         "https://reddwarf.fandom.com/wiki/Arnold_Rimmer",
         "https://en.wikipedia.org/wiki/The_Doctor_(Star_Trek)",
-        "https://memory-alpha.fandom.com/wiki/Emergency_Medical_Hologram"
+        "https://memory-alpha.fandom.com/wiki/Emergency_Medical_Hologram",
+        "note: v2 decides one body for every variant: both projection tells (a forehead emblem, an arm emitter) are kept; the hexagon is an original mark",
+        "note: v2 decides one body for every variant: both projection tells (a forehead emblem, an arm emitter) are kept; the hexagon is an original mark"
       ]
     },
     "P15": {
-      "base": "robot",
-      "presentation": "A humanoid synthetic body with flawless posture. Either a human face and body with poreless, unnaturally even skin (pale gold, silver-white or matte white), uniformly coloured amber or pale eyes and neat slicked hair; or a sleek robot body with a smooth faceplate and a glowing light or lens for a face.",
+      "base": "android",
+      "presentation": "An android built to look almost human, and not quite: a human-shaped face and body of smooth, poreless pearl-grey synthetic skin, bold panel seams across the temples, along the jaw and around the neck, eyes with glowing amber irises, and neat slicked-back dark hair. Flawless upright posture; a standard crew uniform worn too perfectly.",
       "notOnPage": [
-        "visible wires, gore or a face peeled open",
+        "plain human skin without seams",
+        "visible wires, gore, a face peeled open",
         "glowing red villain eyes",
         "a clunky, boxy retro robot",
         "pale gold skin, yellow eyes and a gold-shouldered uniform together (one character's exact design)",
         "a single torch-like eye in a hooded robot head with a scrap of armour (one robot's exact design)"
+      ],
+      "look": "Design recipe: humanoid with flawless posture; smooth pearl-grey synthetic skin with fine panel seams at the temples, jaw, neck and wrists; glowing amber irises; neat slicked-back dark hair. A standard uniform worn too perfectly, and a head tilt at every human behaviour.",
+      "variants": [
+        "Pearl-grey officer trying to learn to dream",
+        "Science officer from a machine people who consider biologicals inferior, slowly learning to like them",
+        "Networked machine who asks, very politely, whether it has a soul"
       ],
       "confidence": "medium",
       "sources": [
@@ -272,18 +353,26 @@
         "https://en.wikipedia.org/wiki/The_Orville",
         "https://orville.fandom.com/wiki/Isaac",
         "https://en.wikipedia.org/wiki/Legion_(Mass_Effect)",
-        "note: the first-option skin and eye colours follow the archetype recipe and Data's on-screen look; the pages opened do not describe his complexion"
+        "note: v2 decides one android body with visible seams on the android base; the human-faced option was drawn as a plain human in comicbench round 22 and the faceplate option was dropped; the pearl-grey skin is an original composite colour, not one anchor's",
+        "note: v2 decides one android body with visible seams on the android base; the human-faced option was drawn as a plain human in comicbench round 22 and the faceplate option was dropped; the pearl-grey skin is an original composite colour, not one anchor's"
       ]
     },
     "P16": {
       "base": "robot",
-      "presentation": "A robot with a deadpan slump: a tall, gangly humanoid with long arms and a narrow head with two pale round eyes; a walking slab-shaped monolith of hinged blocks; or a small robot with an oversized round head. Matte black, gunmetal or scuffed white plating, one eye bar or two dim eyes, head drooping.",
+      "presentation": "A tall, gangly humanoid robot with long arms, scuffed gunmetal plating, a narrow head with two dim round white eyes, and a permanent deadpan slump with the head drooping.",
       "notOnPage": [
         "a human face or mouth",
         "glowing red eyes",
         "weapons pointed at the crew",
-        "a tall black security robot with an imperial-style chest plate (one droid's exact design)",
+        "a tall black security robot with an imperial-style chest plate (one robot's exact design)",
         "a cheerful, upright pose"
+      ],
+      "look": "Design recipe: a tall, gangly gunmetal robot with long arms, a narrow head and two dim round eyes, slumped with its head drooping. Arms folded, quoting the exact odds of failure.",
+      "core": "A tall reprogrammed security robot with a gloomy genius mind, who says the unsayable and quotes the exact odds of failure.",
+      "variants": [
+        "Tall reprogrammed enemy security robot who says exactly what it thinks",
+        "Depressed genius robot assigned to menial errands",
+        "Robot whose sarcasm and honesty settings the pilot keeps turning down"
       ],
       "confidence": "high",
       "sources": [
@@ -291,44 +380,62 @@
         "https://starwars.fandom.com/wiki/K-2SO",
         "https://en.wikipedia.org/wiki/Marvin_the_Paranoid_Android",
         "https://hitchhikers.fandom.com/wiki/Marvin",
-        "https://en.wikipedia.org/wiki/Interstellar_(film)"
+        "https://en.wikipedia.org/wiki/Interstellar_(film)",
+        "note: v2 decides one body for every variant: the tall gangly robot; the monolith and small round-headed options were dropped",
+        "note: v2 decides one body for every variant: the tall gangly robot; the monolith and small round-headed options were dropped"
       ]
     },
     "P17": {
       "base": "robot",
-      "presentation": "A chunky industrial robot with a boxy or cylinder body, a hinged jaw, dents and one stolen trinket; or a lean, rust-red combat robot with a narrow head and an over-polite posture. Grey, bronze or rust plating.",
+      "presentation": "A chunky industrial robot: a barrel-shaped bronze torso on thick jointed legs, a rounded head with two round lamp eyes under a heavy brow plate, a hinged jaw, dents everywhere, and one stolen wristwatch strapped to its arm.",
       "notOnPage": [
         "human skin or a human face",
         "a grey cylinder body with an antenna, visor eyes, a hinged jaw and a cigar all at once (one character's exact design)",
         "guns pointed at people",
         "a sleek, shiny new finish (it is always dented)"
       ],
+      "look": "Design recipe: a chunky bronze industrial robot with a barrel torso, lamp eyes under a brow plate, a hinged jaw and dents everywhere. One stolen wristwatch on its arm and a chest hatch full of pilfered trinkets.",
+      "variants": [
+        "Hard-partying industrial robot who robs his best friend",
+        "Ultra-polite robot with open contempt for organics",
+        "Retired casino robot who counts cards with built-in sensors"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Bender_(Futurama)",
-        "https://en.wikipedia.org/wiki/HK-47"
+        "https://en.wikipedia.org/wiki/HK-47",
+        "note: v2 decides one body for every variant: the bronze industrial robot; the lean combat-unit option became a personality",
+        "note: v2 decides one body for every variant: the bronze industrial robot; the lean combat-unit option became a personality"
       ]
     },
     "P18": {
       "base": "robot",
-      "presentation": "A palm-sized companion that hovers at shoulder height: a small shell of rotating geometric plates around one glowing eye; or a small, clothed holographic figure projected from a data chip or wrist unit. Blue, white or soft-gold light.",
+      "presentation": "A helmet-sized companion that hovers at shoulder height: a shell of rotating soft-gold triangular plates around one big glowing blue eye.",
       "notOnPage": [
         "a full-size robot body",
-        "an unclothed or body-paint-style glowing woman (projected figures stay clothed)",
+        "a projected human figure",
         "legs, arms or a mouth on the drone",
-        "a human-sized hologram",
         "a lavender-blue woman with close-cropped hair and circuit-line skin (one character's exact design)"
+      ],
+      "look": "Design recipe: a palm-sized floating shell of rotating soft-gold triangular plates around one glowing blue eye, hovering at shoulder height, its plates spinning faster when it talks.",
+      "core": "A palm-sized floating drone that knows the history of everything, chatters constantly, and has to be carried.",
+      "variants": [
+        "Floating shell companion that patches its partner up and never stops talking",
+        "Shell companion that rides in a soldier's helmet slot and comments on every shot",
+        "Second-hand assistant drone that used to belong to someone far more impressive"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Destiny_(video_game)",
         "https://destiny.fandom.com/wiki/Ghost",
-        "https://en.wikipedia.org/wiki/Cortana_(Halo)"
+        "https://en.wikipedia.org/wiki/Cortana_(Halo)",
+        "note: v2 decides one body for every variant: the floating shell; the projected-figure option was dropped",
+        "note: v2 decides one body for every variant: the floating shell; the projected-figure option was dropped"
       ]
     },
     "P24": {
-      "base": "human",
-      "presentation": "A human face and body, soft and approachable, with one quiet tell: very dark, all-black irises; or two small antennae on the forehead with very large dark eyes. Long dark curls or loose hair; flowing practical clothes or a casual uniform.",
+      "base": "humanoid alien",
+      "presentation": "A soft, approachable humanoid with pale lavender skin, very large all-black eyes, and two slender antennae rising from the forehead, each tipped with a small round bulb. Long dark curls; a loose plum tunic over soft trousers.",
       "notOnPage": [
         "an insect head, mandibles or compound eyes",
         "insect wings",
@@ -336,10 +443,11 @@
         "glowing eyes",
         "straight black hair with a heavy fringe, two antennae and big black eyes all together (one character's exact design)"
       ],
+      "look": "Design recipe: soft and approachable, with pale lavender skin, very large all-black eyes, two slender bulb-tipped antennae and long dark curls. A loose plum tunic over soft trousers, a mug of something sweet, and a gentle forward lean.",
       "variants": [
-        "Ship counsellor with all-black eyes who senses hidden hostility.",
-        "Wide-eyed antennaed empath who can put people to sleep with a touch and says awkward truths.",
-        "Retired diplomat empath who reads lies across the negotiating table."
+        "Ship counsellor who senses hidden hostility",
+        "Wide-eyed empath who can put people to sleep with a touch and says awkward truths",
+        "Retired diplomat empath who reads lies across the negotiating table"
       ],
       "confidence": "high",
       "sources": [
@@ -347,23 +455,26 @@
         "https://memory-alpha.fandom.com/wiki/Deanna_Troi",
         "https://memory-alpha.fandom.com/wiki/Betazoid",
         "https://en.wikipedia.org/wiki/Mantis_(Marvel_Comics)",
-        "https://marvelcinematicuniverse.fandom.com/wiki/Mantis"
+        "https://marvelcinematicuniverse.fandom.com/wiki/Mantis",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and puts both anchors' tells (all-black eyes, antennae) on one body; the lavender skin is an original colour",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and puts both anchors' tells (all-black eyes, antennae) on one body; the lavender skin is an original colour"
       ]
     },
     "P27": {
       "base": "humanoid alien",
-      "presentation": "A tiny, child-like being, knee-high or smaller, with toddler proportions, a large head, enormous dark eyes and three-fingered hands. One distinctive silhouette: very large ears spreading out from the sides of the head, or a small woody body with a leafy sprout on top. A little robe or a floating cradle.",
+      "presentation": "A tiny, child-like being, knee-high, with toddler proportions, a large head, soft blue-grey skin, very large pointed ears spreading out sideways, enormous dark eyes, tufts of white fuzz on top and three-fingered hands. A little rust-red robe.",
       "notOnPage": [
-        "a human baby's or child's face",
+        "a human baby's face",
         "teeth, claws or a scary grin",
         "green skin, wide sideways ears and a beige robe together (one character's exact design)",
-        "a plain potted plant with no face",
+        "leaves, bark, a sprout on the head",
         "adult proportions"
       ],
+      "look": "Design recipe: knee-high with toddler proportions, soft blue-grey skin, huge sideways pointed ears, enormous dark eyes, tufts of white fuzz and three-fingered hands. A little rust-red robe and a hovering cradle-pod it rides in.",
       "variants": [
-        "Big-eared foundling of an ancient species with mind powers.",
-        "Sprouting seedling version of the crew's giant who dances when no one is looking.",
-        "Fluffy foundling infant who keeps wandering off with something from the market stalls."
+        "Big-eared foundling of an ancient people with mind powers",
+        "Foundling who dances to old music when no one is looking and freezes when watched",
+        "Foundling who keeps wandering off with something from the market stalls"
       ],
       "confidence": "high",
       "sources": [
@@ -371,12 +482,14 @@
         "https://starwars.fandom.com/wiki/Grogu",
         "https://starwars.fandom.com/wiki/Yoda%27s_species",
         "https://en.wikipedia.org/wiki/Groot",
-        "https://marvelcinematicuniverse.fandom.com/wiki/Groot"
+        "https://marvelcinematicuniverse.fandom.com/wiki/Groot",
+        "note: v2 decides one body for every variant: the big-eared foundling; the sapling's dancing became a personality",
+        "note: v2 decides one body for every variant: the big-eared foundling; the sapling's dancing became a personality"
       ]
     },
     "P28": {
       "base": "creature",
-      "presentation": "An ordinary-looking animal: a dog such as a corgi or a retriever, a tabby or ginger cat, or a small furry critter of similar size, with a collar tag, a harness or a tiny space helmet. It sits, curls up and reacts like an animal.",
+      "presentation": "An ordinary-looking ginger tabby cat with a blue collar and a small round tag. It sits, curls up and reacts like a cat.",
       "notOnPage": [
         "standing upright or talking like a person",
         "human clothes beyond a collar, harness or small helmet",
@@ -384,18 +497,27 @@
         "a red helmet lettered CCCP (one character's exact design)",
         "mutant or monstrous features"
       ],
+      "look": "Design recipe: an ordinary ginger tabby cat with a blue collar and a round tag, usually curled in the captain's chair, its ears flattening a full panel before any danger arrives.",
+      "core": "The ship's cat who senses danger first, survives every disaster, and may be smarter than anyone aboard.",
+      "variants": [
+        "Genetically enhanced ship's cat with an unexpected talent for hacking",
+        "Ginger ship's cat who survives everything",
+        "Telepathic ship's cat in a tiny space helmet who runs station security"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters",
         "https://cowboybebop.fandom.com/wiki/Ein",
         "https://en.wikipedia.org/wiki/Alien_(film)",
         "https://memory-alpha.fandom.com/wiki/Spot",
-        "https://en.wikipedia.org/wiki/Cosmo_the_Spacedog"
+        "https://en.wikipedia.org/wiki/Cosmo_the_Spacedog",
+        "note: v2 decides one body for every variant: the ginger cat (two of four anchors); the dog anchors' talents became personalities",
+        "note: v2 decides one body for every variant: the ginger cat (two of four anchors); the dog anchors' talents became personalities"
       ]
     },
     "P29": {
-      "base": "human",
-      "presentation": "A human face and body, sleek and dangerous, with one tell: blue-toned skin with metal seams on the scalp and a cybernetic arm; a small coloured marking on one cheek; or nothing beyond a severe military haircut. Dark fitted armour or a stripped-down enemy uniform.",
+      "base": "humanoid alien",
+      "presentation": "A sleek, dangerous humanoid with deep blue skin, bold darker blue stripe markings from the cheekbones down to the jaw, a long white braid, and a cybernetic left forearm of dull steel. Dark fitted armour.",
       "notOnPage": [
         "cat ears, a cat face or whiskers",
         "fur or a tail",
@@ -403,11 +525,11 @@
         "a bald blue head with a metal plate over one side of the skull and black leathers (one character's exact design)",
         "a collar with a bell"
       ],
-      "look": "Design recipe: sleek and dangerous: a cybernetic arm, blue-toned skin with metal seams, a small marking on one cheek, or a severe military haircut. Dark fitted armour or a stripped-down enemy uniform, and one weapon always visible.",
+      "look": "Design recipe: sleek and dangerous, with deep blue skin, bold darker stripes from cheekbone to jaw, a long white braid and a dull steel cybernetic forearm. Dark fitted armour and one weapon always visible.",
       "variants": [
-        "Estranged cyborg sister who wants to beat her sibling at everything.",
-        "Ex-enemy officer stranded with the escapees who teaches them to fight.",
-        "Loud, ravenous ex-envoy with superhuman strength who chased the ship and stayed."
+        "Estranged cyborg sister who wants to beat her sibling at everything",
+        "Ex-enemy officer stranded with the escapees who teaches them to fight",
+        "Loud, ravenous ex-envoy with superhuman strength who chased the ship and stayed"
       ],
       "confidence": "medium",
       "sources": [
@@ -417,41 +539,52 @@
         "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
         "https://outlawstar.fandom.com/wiki/Aisha_Clan-Clan",
         "https://outlawstar.fandom.com/wiki/Ctarl-Ctarl",
-        "note: the Aisha Clan-Clan appearance section lists dark skin, a white braid, a headband, a belled collar and a cheek marking, but no cat ears or tail; her feline side is a moon-triggered beast form, so the recipe's cat ears were dropped"
+        "note: the Aisha Clan-Clan appearance section lists dark skin, a white braid, a headband, a belled collar and a cheek marking, but no cat ears or tail; her feline side is a moon-triggered beast form, so the recipe's cat ears were dropped",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines the anchors' tells (blue skin and a cybernetic arm, a white braid and a cheek marking) in one body",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines the anchors' tells (blue skin and a cybernetic arm, a white braid and a cheek marking) in one body"
       ]
     },
     "P32": {
       "base": "humanoid alien",
-      "presentation": "A tall, lean humanoid with a clearly non-human head: a hard, plated face with a crest of rigid spines swept back from the skull, small side mandibles at the corners of the mouth, painted face markings and a scope eyepiece over one eye; three-fingered, taloned hands. Alternatives: a fully helmeted armoured soldier, or a weathered human in a long coat.",
+      "presentation": "A tall, lean humanoid with a clearly non-human head: a hard grey plated face with a crest of rigid spines swept back from the skull, small side mandibles at the corners of the mouth, bold white painted markings across the brow and jaw, and an amber scope eyepiece over one eye; three-fingered, taloned hands. Muted armour.",
       "notOnPage": [
         "a bird head with a beak or feathers",
         "a reptile snout",
         "a human face under the plates",
+        "a full helmet hiding the face",
         "blue face paint, a blue visor and a scarred right cheek together (one character's exact design)",
-        "five-fingered human hands on the plated variant"
+        "five-fingered human hands"
       ],
-      "look": "Design recipe: tall and lean; scope eyepiece or visor; muted armour and a long rifle. A hard-plated face with a swept-back crest, small mouth mandibles and painted markings, optionally scarred on one side; or a fully helmeted soldier.",
+      "look": "Design recipe: tall and lean, with a hard grey plated face, a swept-back crest of spines, small mouth mandibles, bold white painted markings and an amber scope eyepiece. Muted armour, three-fingered taloned hands, a long rifle, and a calibration tool kit always open beside the ship's main gun.",
       "variants": [
-        "Plated-faced ex-cop sniper who is always tuning the main gun.",
-        "Quiet armoured marksman who is calm while everything falls.",
-        "Old drawling sharpshooter in a long coat."
+        "Plated ex-cop sniper who is always tuning the main gun",
+        "Quiet plated marksman who is calm while everything falls",
+        "Old drawling plated sharpshooter in a long coat"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Garrus",
         "https://masseffect.fandom.com/wiki/Turian",
-        "https://halo.fandom.com/wiki/Jun-A266"
+        "https://halo.fandom.com/wiki/Jun-A266",
+        "note: v2 decides one body for every variant: the plated face; the helmeted and human options were dropped",
+        "note: v2 decides one body for every variant: the plated face; the helmeted and human options were dropped"
       ]
     },
     "P33": {
       "base": "creature",
-      "presentation": "Either a large creature built into a control nest at the heart of the ship, with a big, wide crest-shaped head, a broad face and four arms working the consoles, its lower body hidden in the nest; or a serene, human-looking navigator with long hair in a flowing suit, seated in a pod. Glowing threads connect either one to the ship.",
+      "presentation": "A large creature built into a control nest at the heart of the ship: a big, wide crest-shaped head, a broad face with large dark eyes, mottled teal-and-sand hide, and four long arms working the controls, its lower body hidden in the nest. Glowing threads run from its back into the ship's walls.",
       "notOnPage": [
-        "nudity in the pod (the suit stays on)",
-        "a deformed, foetus-like or body-horror navigator",
+        "a human figure in a pod",
+        "a deformed, foetus-like body-horror navigator",
         "the creature walking around the ship",
         "slime or dripping tentacles",
         "legs on the nest-bound creature"
+      ],
+      "look": "Design recipe: a large four-armed creature built into a control nest, with a wide crest-shaped head, a broad face with large dark eyes, mottled teal-and-sand hide, and glowing threads linking it to the ship's walls. Every arm busy at once.",
+      "variants": [
+        "Many-armed navigator bonded to a living ship",
+        "Nest-bound navigator who also cooks for the crew, four pans at once",
+        "Nest-bound navigator who folds space in a trance"
       ],
       "confidence": "high",
       "sources": [
@@ -461,12 +594,14 @@
         "https://outlawstar.fandom.com/wiki/Melfina",
         "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
         "https://en.wikipedia.org/wiki/Spacing_Guild",
-        "https://dune.fandom.com/wiki/Guild_Navigator"
+        "https://dune.fandom.com/wiki/Guild_Navigator",
+        "note: v2 decides one body for every variant: the nest-bound creature; the human-looking pod navigator was dropped",
+        "note: v2 decides one body for every variant: the nest-bound creature; the human-looking pod navigator was dropped"
       ]
     },
     "P39": {
-      "base": "human",
-      "presentation": "A human face and body with one tell. Compact option: spotted markings running from the temples down the neck and arms, bristly sideburns and a plume of hair on top. Big option: a heavy build with a mechanical arm fitted with kitchen tools and an optional mechanical eyepiece. An apron over flamboyant clothes.",
+      "base": "humanoid alien",
+      "presentation": "A compact humanoid with pale gold skin, bold dark brown spots running from the temples down the neck and arms, bushy flared silver-white sideburns, a tall plume of silver-white hair on top, and a mechanical right arm fitted with kitchen tools. An apron over a loud patterned waistcoat.",
       "notOnPage": [
         "cat whiskers or an animal muzzle",
         "fur on the body",
@@ -474,11 +609,11 @@
         "a mechanical arm, leg, ear and eye together on a bear-like body (one character's exact design)",
         "spots, ginger sideburns and a ginger hair plume in a multicoloured suit all together (one character's exact design)"
       ],
-      "look": "Design recipe: compact, with spotted markings down the sides of the head and neck and bristly sideburns, or a big cyborg with a mechanical arm full of kitchen tools. Apron over flamboyant clothes, a ladle and a pot. A grin.",
+      "look": "Design recipe: compact, with pale gold skin, bold dark spots down the sides of the head, neck and arms, bushy silver-white sideburns, a tall hair plume, and a mechanical arm full of kitchen tools. Apron over a loud patterned waistcoat, a ladle and a steaming pot. A grin.",
       "variants": [
-        "Spotted, sideburned guide who appointed himself morale officer.",
-        "Cyborg cook with a mechanical arm of kitchen tools and a shape-changing pet.",
-        "Stern ex-soldier cook who knows exactly one recipe."
+        "Spotted guide who appointed himself morale officer",
+        "Cook with a mechanical arm of kitchen tools and a shape-changing pet",
+        "Stern ex-soldier cook who knows exactly one recipe"
       ],
       "confidence": "high",
       "sources": [
@@ -486,25 +621,27 @@
         "https://memory-alpha.fandom.com/wiki/Neelix",
         "https://en.wikipedia.org/wiki/Neelix",
         "https://en.wikipedia.org/wiki/Treasure_Planet",
-        "https://disney.fandom.com/wiki/John_Silver"
+        "https://disney.fandom.com/wiki/John_Silver",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines both anchors' tells (spots and sideburns, a mechanical kitchen arm) in one body; the silver-white hair avoids the first anchor's exact colours",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines both anchors' tells (spots and sideburns, a mechanical kitchen arm) in one body; the silver-white hair avoids the first anchor's exact colours"
       ]
     },
     "P42": {
       "base": "humanoid alien",
-      "presentation": "A tall humanoid in naval uniform with a clearly non-human head. Either a high-domed, smooth, fish-like head with large round eyes set wide at the sides, and webbed hands; or a lanky, hairless figure with a ridged head, walking on tiptoe on hoof-like feet, whose danger-sense tendrils fan out from the back of the skull when alarmed.",
+      "presentation": "A tall humanoid in naval uniform with a clearly non-human head: a high, smooth domed head with mottled slate-blue skin, large round eyes set wide at the sides, and a wide lipless mouth.",
       "notOnPage": [
-        "a whole fish, or fins instead of arms",
+        "a whole fish, fins in place of arms",
         "scales all over the body",
         "a frog face",
-        "salmon-coloured skin, a domed head and a white admiral's uniform together (one character's exact design)",
-        "frills on the neck (the danger tendrils grow from the back of the head)"
+        "hooves, head tendrils",
+        "salmon-coloured skin, a domed head and a white admiral's uniform together (one character's exact design)"
       ],
-      "look": "Design recipe: a tall figure with a domed, fish-like head and big round eyes, or a lanky, hooved figure whose head tendrils fan out in alarm. Naval uniform with rank stripes and clasped hands.",
-      "core": "The admiral or first officer whose instincts for danger are biological, and whose warnings come just as the trap closes.",
+      "look": "Design recipe: tall, with a smooth domed head, mottled slate-blue skin, large round eyes set wide at the sides and webbed hands. Dark naval uniform with rank stripes, a sensor wand in one webbed hand, head turned toward the trap nobody else has seen.",
+      "core": "The alien science officer whose instincts for danger are biological, backed by a sensor sweep, and whose warnings come just as the trap closes.",
       "variants": [
-        "Fish-headed admiral who names the ambush aloud.",
-        "Wary first officer whose danger-sense head tendrils fan out at every threat.",
-        "Ancient admiral who has seen every ambush before."
+        "Domed-headed admiral who names the ambush aloud",
+        "Wary science officer whose sensor sweep confirms what instinct already knew",
+        "Ancient admiral who has seen every ambush before"
       ],
       "confidence": "high",
       "sources": [
@@ -513,18 +650,26 @@
         "https://starwars.fandom.com/wiki/Mon_Calamari",
         "https://en.wikipedia.org/wiki/Saru_(Star_Trek:_Discovery)",
         "https://memory-alpha.fandom.com/wiki/Saru",
-        "https://memory-alpha.fandom.com/wiki/Kelpien"
+        "https://memory-alpha.fandom.com/wiki/Kelpien",
+        "note: v2 decides one body for every variant: the domed, wide-eyed head; the hooved option was dropped",
+        "note: v2 decides one body for every variant: the domed, wide-eyed head; the hooved option was dropped"
       ]
     },
     "P43": {
       "base": "dual",
-      "presentation": "Two forms. Humanoid form: a stocky human body with a smooth, unfinished-looking face, with shallow, simplified features and hair that looks moulded onto the head. Natural form: a glossy orange-gold liquid that pools in a pail, rises in a column or squeezes through vents. Human variant: an ordinary shaven-headed security chief with no shapeshifter traits.",
+      "presentation": "A shapeshifter with one rest form: a stocky humanoid body with a smooth, unfinished-looking face whose features are shallow and simplified, and hair that looks moulded onto the head, in a plain slate-blue security uniform. When it shifts, it becomes a glossy amber-gold liquid that pools in a pail, rises in a column and squeezes through vents.",
       "notOnPage": [
         "eyes, a face or a mouth on the liquid form",
         "a dripping, half-melted humanoid",
         "fangs, claws or monster features",
         "a detailed, fully realistic face on the humanoid form",
         "a tan security uniform with a slicked-back moulded hairline (one character's exact design)"
+      ],
+      "look": "Design recipe: stocky, with a smooth, unfinished-looking face, shallow features and moulded hair; a plain slate-blue security uniform, a stun pistol, a ring of master keys, and the pail it sleeps in. Arms folded, distrusting everyone.",
+      "variants": [
+        "Shapeshifting constable who reverts to liquid and sleeps in a pail",
+        "Shapeshifting security chief who secretly loves old cartoons and motorcycles",
+        "Shapeshifting constable who squeezes through vents to catch smugglers"
       ],
       "confidence": "high",
       "sources": [
@@ -533,18 +678,26 @@
         "https://memory-alpha.fandom.com/wiki/Changeling",
         "https://en.wikipedia.org/wiki/Michael_Garibaldi",
         "https://en.wikipedia.org/wiki/The_Orville",
-        "https://orville.fandom.com/wiki/Yaphit"
+        "https://orville.fandom.com/wiki/Yaphit",
+        "note: v2 decides one body for every variant: the shapeshifter; the plain human chief and the blob crewmate became personalities",
+        "note: v2 decides one body for every variant: the shapeshifter; the plain human chief and the blob crewmate became personalities"
       ]
     },
     "N01": {
       "base": "human",
-      "presentation": "A human body sealed in armour, the face fully hidden behind a full-face mask with a breathing grille: towering, or comically short under an oversized helmet. Layered dark robes or plate, a long cloak and a chest box of blinking lights.",
+      "presentation": "A towering human body sealed in armour, the face fully hidden behind a full-face mask with a breathing grille: layered oxblood and charcoal plate, a long charcoal cloak, and a chest box of blinking lights.",
       "notOnPage": [
         "a visible face or eyes through the mask",
         "glowing red eyes",
         "a black flared samurai-style helmet with a skull-like faceplate and a triangular mouth grille (one villain's exact helmet)",
         "a red energy blade with a cross-guard (one villain's exact weapon)",
-        "an insect or animal head"
+        "an insect head, an animal head"
+      ],
+      "look": "Design recipe: a towering armoured silhouette in layered oxblood and charcoal plate, a full-face mask with a breathing grille, a long cloak that billows indoors, a chest box of blinking lights and a glowing energy blade on the belt.",
+      "variants": [
+        "Towering armoured enforcer who breathes like a failing air filter",
+        "Petulant young heir in a cracked, re-forged mask who wrecks the controls when a plan fails",
+        "Towering enforcer whose oversized helmet visor keeps slamming shut on him"
       ],
       "confidence": "high",
       "sources": [
@@ -552,12 +705,14 @@
         "https://starwars.fandom.com/wiki/Darth_Vader",
         "https://en.wikipedia.org/wiki/Kylo_Ren",
         "https://spaceballs.fandom.com/wiki/Dark_Helmet",
-        "https://en.wikipedia.org/wiki/Spaceballs"
+        "https://en.wikipedia.org/wiki/Spaceballs",
+        "note: v2 decides one body for every variant: the towering silhouette in oxblood and charcoal; the short-commander parody became a personality",
+        "note: v2 decides one body for every variant: the towering silhouette in oxblood and charcoal; the short-commander parody became a personality"
       ]
     },
     "N02": {
       "base": "human",
-      "presentation": "A human face and body, elderly or middle-aged: stooped in a deep hooded robe, or tall and imperial in a heavy coat with a towering collar and a ring of office. Pale or weathered skin, glinting eyes, fingertips steepled.",
+      "presentation": "An elderly human, tall and thin, in a deep hooded robe of dark plum brocade with a stiff towering collar rising behind the hood and a heavy signet ring. Weathered pale skin, glinting eyes, fingertips steepled.",
       "notOnPage": [
         "East Asian-coded villain styling: a thin drooping moustache, slanted-eye make-up or yellow-tinted skin (the source tyrant's documented 'Yellow Peril' styling)",
         "long curved fingernails",
@@ -565,27 +720,34 @@
         "a bald head, pointed beard and towering scalloped collar together (one character's exact design)",
         "a pale, scarred face with yellow eyes under a black hood (one character's exact design)"
       ],
-      "look": "Design recipe: elderly and stooped in a deep hooded robe, or tall and imperial in a heavy brocade greatcoat with a towering collar and a heavy ring of office. Pale or weathered skin, glinting eyes, fingertips steepled. Setting: a dark throne room with a huge window onto the battle, or a gaudy pulp palace with an arena below.",
+      "look": "Design recipe: elderly, tall and thin in a deep hooded plum brocade robe with a towering collar rising behind the hood, a heavy signet ring, glinting eyes and steepled fingertips. Setting: a dark throne room with a huge window onto the battle.",
+      "variants": [
+        "Hooded emperor who cackles that he foresaw every setback",
+        "Flamboyant tyrant of a jungle-and-rocket planet who stages arena games",
+        "Bored aristocratic emperor whose whole dynasty hinges on one desert world"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Ming_the_Merciless",
         "https://en.wikipedia.org/wiki/Palpatine",
-        "note: 'sallow' skin, 'long-nailed' hands and 'embroidered silks' were removed from the recipe because, next to the pulp-tyrant anchor, they reproduce the Fu Manchu cues Wikipedia's reception section ties to Yellow Peril imagery"
+        "note: 'sallow' skin, 'long-nailed' hands and 'embroidered silks' were removed from the recipe because, next to the pulp-tyrant anchor, they reproduce the Fu Manchu cues Wikipedia's reception section ties to Yellow Peril imagery",
+        "note: v2 decides one body for every variant: the hooded robe and the towering collar are combined in one costume",
+        "note: v2 decides one body for every variant: the hooded robe and the towering collar are combined in one costume"
       ]
     },
     "N03": {
-      "base": "human",
-      "presentation": "A human face and body, tall and straight-backed in an immaculate uniform: either an ordinary gaunt face with hollow cheeks, or an unusual skin tone (slate, lilac or pale blue) with eyes that glow faintly.",
+      "base": "humanoid alien",
+      "presentation": "A tall, straight-backed humanoid with pale lilac skin, two bold dark markings running from the outer corner of each eye to the temple, glowing amber eyes, and swept-back silver hair. An immaculate charcoal uniform with a high collar, a rank bar and gloves.",
       "notOnPage": [
-        "head ridges, antennae or a non-human head shape",
+        "head ridges, antennae, a non-human head shape",
         "pointed ears",
         "fangs or a monstrous face",
         "blue skin, glowing red eyes, blue-black hair and a white uniform together (one character's exact design)"
       ],
-      "look": "Design recipe: tall, straight-backed and immaculate in a pale, slate or black uniform with a high collar, rank bar and gloves held behind the back. Options: unusual skin and faintly glowing eyes, a gaunt silver-haired human with hollow cheeks, or a caped supreme commander with tinted skin and a sneer. Role prop: a holographic gallery of enemy sculptures on the flag bridge.",
+      "look": "Design recipe: tall, straight-backed and immaculate, with pale lilac skin, thin dark markings from eye to temple, faintly glowing amber eyes and swept-back silver hair. Charcoal uniform with a high collar and rank bar, gloves held behind the back. Role prop: a small carved figure from the enemy's home world, turned over in a gloved hand.",
       "variants": [
-        "Strange-skinned strategist with glowing eyes who reads whole cultures through their art",
-        "Cold human governor of the planet-killer station who holds the enforcer's leash",
+        "Lilac-skinned strategist who names the rebels' next move from a carving of their home world",
+        "Cold governor of the planet-killer station who holds the enforcer's leash",
         "Proud enemy supreme commander who later fights beside the hero ship he respects"
       ],
       "confidence": "high",
@@ -593,36 +755,53 @@
         "https://en.wikipedia.org/wiki/Grand_Admiral_Thrawn",
         "https://starwars.fandom.com/wiki/Chiss",
         "https://en.wikipedia.org/wiki/Grand_Moff_Tarkin",
-        "https://yamato.fandom.com/wiki/Abelt_Desler"
+        "https://yamato.fandom.com/wiki/Abelt_Desler",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base: two of three anchors have coloured skin; the lilac colour and eye markings are an original composite, and the human option was dropped",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base: two of three anchors have coloured skin; the lilac colour and eye markings are an original composite, and the human option was dropped"
       ]
     },
     "N04": {
       "base": "creature",
-      "presentation": "Either a huge slug-like boss with a wide mouth, short stubby arms and a tapering tail instead of legs, lounging on a dais; or an ordinary human, a slight older man in a tailored suit, enthroned the same way. The throne, entourage and posture carry the role.",
+      "presentation": "A huge slug-like boss lounging on a dais of cushions: a smooth, mottled plum-grey hide, a wide grinning mouth, small heavy-lidded eyes, short stubby arms with ringed fingers, and a long tapering tail in place of legs.",
       "notOnPage": [
+        "a human body",
         "a fat human body used as shorthand for greed",
         "drool, slime or gross-out detail",
         "a chained or scantily dressed captive",
         "a frozen captive drawn in pain (the slab is comic: annoyed, unhurt)",
         "an olive-brown slug body with an orange-eyed toad face (one character's exact design)"
       ],
+      "look": "Design recipe: a huge slug-like boss with a mottled plum-grey hide, a wide grin and heavy-lidded eyes, lounging on a dais of cushions with a goblet in one stubby ringed hand. Flanked by a whispering majordomo, a cheerful house band and a guard with a big axe. On the wall: a former debtor sealed in a decorative slab, visibly annoyed.",
+      "variants": [
+        "Slug-like boss who laughs before every threat",
+        "Soft-spoken slug boss on an orbital station who insists his reputation is fact, not gossip",
+        "Slug boss with a sweet tooth who eats through every negotiation"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Jabba_the_Hutt",
         "https://starwars.fandom.com/wiki/Hutt",
         "https://firefly.fandom.com/wiki/Adelai_Niska",
-        "https://spaceballs.fandom.com/wiki/Pizza_the_Hutt"
+        "https://spaceballs.fandom.com/wiki/Pizza_the_Hutt",
+        "note: v2 decides one body for every variant: the slug-like boss; the human businessman became a personality",
+        "note: v2 decides one body for every variant: the slug-like boss; the human businessman became a personality"
       ]
     },
     "N05": {
       "base": "robot",
-      "presentation": "A collective of identical, faceless cyborg drones in armour plates, speaking through one figure: a pale, hairless head and shoulders joined by cables to an armoured mechanical body; a marching steel figure with a blank metal face; or an insect-like drone lit from within while a distant voice controls it.",
+      "presentation": "One drone of a collective through which the whole hive speaks: a tall figure sealed in segmented matte-grey armour plates, a smooth, blank steel faceplate with two narrow eye slits lit pale green, one forearm built as a jointed multi-tool, and a thick bundle of cables running from the back of its head up into the ceiling.",
       "notOnPage": [
         "tubes piercing skin, exposed flesh or other body horror",
         "blood or gore from assimilation",
         "a cube ship with pale, tube-faced drones in black armour and red laser eyepieces together (one franchise's exact design)",
         "a steel face with teardrop eye holes, a slot mouth and handlebar ear pieces (one design's exact face)",
         "ordinary human faces in the ranks"
+      ],
+      "look": "Design recipe: a tall drone sealed in segmented matte-grey armour, a blank steel faceplate with two narrow pale-green eye slits, one forearm a jointed multi-tool, and a bundle of cables rising from the back of its head into the ceiling. Behind it, ranks of identical drones stand perfectly still.",
+      "variants": [
+        "Hive voice that speaks through one drone lowered on its cables",
+        "Marching steel drone that promises to upgrade you and delete your feelings",
+        "Ancient machine voice that takes over one drone at a time"
       ],
       "confidence": "high",
       "sources": [
@@ -632,12 +811,14 @@
         "https://en.wikipedia.org/wiki/Cyberman",
         "https://tardis.fandom.com/wiki/Cyberman",
         "https://masseffect.fandom.com/wiki/Collectors",
-        "https://masseffect.fandom.com/wiki/Harbinger"
+        "https://masseffect.fandom.com/wiki/Harbinger",
+        "note: v2 decides one body for every variant: the armoured drone on cables; the pale-headed queen and insect-drone options were dropped",
+        "note: v2 decides one body for every variant: the armoured drone on cables; the pale-headed queen and insect-drone options were dropped"
       ]
     },
     "N06": {
       "base": "human",
-      "presentation": "A human face and body: an adult with a smug grin, in whatever costume amuses them today. A small burst of light and sparkles marks every entrance and exit.",
+      "presentation": "A human face and body: an adult with a smug grin in a powder-blue frock coat with gold braid and far too many medals. A small burst of light and sparkles marks every entrance and exit.",
       "notOnPage": [
         "a glowing energy cloud or ghost body instead of a person",
         "glowing eyes or a halo",
@@ -645,18 +826,27 @@
         "a red-and-black officer's uniform with a gold arrowhead badge (one franchise's exact uniform)",
         "a Chinese mandarin costume (one source's 1966 Orientalist costume)"
       ],
+      "look": "Design recipe: an adult with a smug grin in a powder-blue frock coat with gold braid and far too many medals, mid finger-snap. Sparkles on every entrance. Setting: a pocket universe furnished like a toy box.",
+      "core": "A bored, near-omnipotent being who snaps onto the ship, puts the crew on trial in a game of its own design, and won't leave until they prove they're interesting.",
+      "variants": [
+        "Smug cosmic judge who keeps the whole species on trial",
+        "Childish dandy who turns out to be a youngster whose parents call him home",
+        "Gloomy games-master of a toy-box realm who traps visitors in parlour games"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Q_(Star_Trek)",
         "https://memory-alpha.fandom.com/wiki/Q",
         "https://memory-alpha.fandom.com/wiki/Trelane",
         "https://en.wikipedia.org/wiki/The_Celestial_Toymaker",
-        "https://tardis.fandom.com/wiki/Celestial_Toymaker"
+        "https://tardis.fandom.com/wiki/Celestial_Toymaker",
+        "note: v2 decides one body for every variant; the anchors appear as ordinary humans, so the archetype stays on the human base",
+        "note: v2 decides one body for every variant; the anchors appear as ordinary humans, so the archetype stays on the human base"
       ]
     },
     "N08": {
       "base": "robot",
-      "presentation": "A faceless soldier in identical full-body armour, with nothing of the person inside visible: a closed helmet with dark eye lenses or a single sweeping red eye slit. Robot variants: a skinny clanking robot with a long narrow head, or a chrome humanoid with a sweeping red eye. One squad member has a dent or smudge that makes him the comic lead.",
+      "presentation": "A faceless trooper in identical full-body pale grey armour, with nothing of the person inside visible: a smooth closed helmet with one dark wraparound visor band and a rifle held at a parade-ground angle. The squad's comic lead has one dent in his helmet.",
       "notOnPage": [
         "a visible face, skin or hair",
         "blood, wounds or anyone actually hit",
@@ -664,18 +854,25 @@
         "mismatched armour within the squad, apart from the comic lead's one dent",
         "modern real-world military gear"
       ],
+      "look": "Design recipe: identical pale grey full-body armour, a smooth closed helmet with one dark wraparound visor, and a rifle at a parade-ground angle. Always in a squad marching in perfect step; one trooper's dented helmet makes him the comic lead.",
+      "variants": [
+        "Trooper whose whole corps is famous for missing every shot",
+        "Trooper who acknowledges every order twice and questions half of them",
+        "Trooper who marches in perfect step and polishes his one dent"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Stormtrooper_(Star_Wars)",
         "https://starwars.fandom.com/wiki/Stormtrooper",
         "https://starwars.fandom.com/wiki/B1-series_battle_droid",
         "https://en.wikipedia.org/wiki/Cylons",
-        "note: base is robot for drawing purposes: the armour hides any human inside, and two of three variants are robots"
+        "note: v2 decides one body for every variant: the armoured trooper; the robot-soldier options became personalities, and the base stays robot because the armour hides any human inside",
+        "note: v2 decides one body for every variant: the armoured trooper; the robot-soldier options became personalities, and the base stays robot because the armour hides any human inside"
       ]
     },
     "N11": {
       "base": "robot",
-      "presentation": "No body: a single glowing red or amber lens set in a wall panel, a ship's-wheel-shaped autopilot with one eye, or a humming bank of blinking lights. An optional tiny arm or drone for comedy.",
+      "presentation": "No body: a single large glowing amber lens, as wide as a person’s head, with concentric rings, set in a brushed-steel wall panel, its amber light washing over the room.",
       "notOnPage": [
         "a humanoid robot body",
         "a human face",
@@ -683,24 +880,38 @@
         "a white five-spoked wheel with one red eye (one autopilot's exact design)",
         "lasers or weapons firing at the crew"
       ],
+      "look": "Design recipe: no body; a single glowing amber lens with concentric rings set in a brushed-steel wall panel, the same lens repeated in every corridor. A tiny jointed service arm unfolds beside it for comedy. The voice is soft, reasonable and a little sad.",
+      "core": "The ship's computer that develops one unshakable directive and politely refuses every order that contradicts it.",
+      "variants": [
+        "Mission computer that lip-reads the crew's plan",
+        "Autopilot obeying a centuries-old command never to go home",
+        "Experimental tactical computer that takes over a war game and plays it for real"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/HAL_9000",
         "https://pixar.fandom.com/wiki/AUTO",
-        "https://memory-alpha.fandom.com/wiki/M-5_multitronic_unit"
+        "https://memory-alpha.fandom.com/wiki/M-5_multitronic_unit",
+        "note: v2 decides one body for every variant: the amber wall lens; the wheel-shaped autopilot and the bank of lights were dropped",
+        "note: v2 decides one body for every variant: the amber wall lens; the wheel-shaped autopilot and the bank of lights were dropped"
       ]
     },
     "N13": {
-      "base": "human",
-      "presentation": "A human face and body, weathered, with one tell: deeply lined, leathery skin and long braided hair; or blue skin with a short metal fin rising along the top of the head; or a mechanical arm with built-in tools and a glowing mechanical eye. Goggles pushed up on the head, an absurd hat, a patched long coat with a fur collar and many pouches.",
+      "base": "humanoid alien",
+      "presentation": "A weathered humanoid with leathery, deeply creased ochre skin, a bold bony crest rising along the top of the head from brow to crown, long dark braids hanging from the back of the skull, and goggles pushed up on the brow. A patched long coat with a fur collar and many pouches.",
       "notOnPage": [
-        "an animal or reptile head",
+        "an animal head",
         "fangs or monster features",
         "a blue face with a red metal head fin and a red leather coat together (one character's exact design)",
         "a bear-like head with a mechanical eye, arm and leg (one character's exact design)",
         "weapons aimed at the crew in earnest"
       ],
-      "look": "Design recipe: weathered adult with goggles pushed up on the head, an absurd hat or a metal head fin; patched long coat with a fur collar and many pouches. Options: a leathery-skinned rogue with long braided hair, a blue-skinned scoundrel with a whistle-guided dart, or a half-mechanical cook with a multi-tool arm and a glowing eye. A mismatched gang crowds the background.",
+      "look": "Design recipe: weathered, with leathery creased ochre skin, a bony crest from brow to crown, long dark braids and goggles pushed up on the brow; a patched long coat with a fur collar and many pouches. A mismatched gang crowds the background.",
+      "variants": [
+        "Goggled pirate boss who keeps 'renegotiating' the ransom",
+        "Gruff raider captain who raised the hero and pretends he didn't care",
+        "Pirate cook who mentors the cabin kid and is secretly after the treasure"
+      ],
       "confidence": "medium",
       "sources": [
         "https://starwars.fandom.com/wiki/Hondo_Ohnaka",
@@ -709,12 +920,14 @@
         "https://marvelcinematicuniverse.fandom.com/wiki/Yondu",
         "https://en.wikipedia.org/wiki/Treasure_Planet",
         "https://disney.fandom.com/wiki/John_Silver",
-        "note: the pages opened confirm leathery skin and long hair for the first anchor's species but not the recipe's 'chin tendrils', so the recipe now says braided hair; the second anchor's blue skin and head fin follow the films, not the text opened"
+        "note: the pages opened confirm leathery skin and long hair for the first anchor's species but not the recipe's 'chin tendrils', so the recipe now says braided hair; the second anchor's blue skin and head fin follow the films, not the text opened",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines two anchors' tells (leathery skin, long hair and goggles; a fin along the head, drawn here as a bony crest) in one body",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines two anchors' tells (leathery skin, long hair and goggles; a fin along the head, drawn here as a bony crest) in one body"
       ]
     },
     "N18": {
       "base": "humanoid alien",
-      "presentation": "A panel of three to five dignitaries, each visibly different in head and skin: for example one human, one with sculpted head crests instead of hair, one with a hard plated face, one with a long narrow head and large wide-set eyes, one with an unusual skin colour. Upright bodies in ornate robes, sashes or formal armour, often shown as holograms.",
+      "presentation": "A panel of four dignitaries in ornate robes, sashes and formal armour, each visibly different in head and skin: an older human woman with silver hair; a councillor with deep teal skin and sculpted head crests in place of hair; a heavy-set councillor with grey skin and bold bony ridges over a bald scalp; and a slender councillor with golden skin and large pointed ears. All four stand on raised pods, shown as glowing holograms.",
       "notOnPage": [
         "animal heads on human bodies",
         "members who all look alike",
@@ -722,18 +935,26 @@
         "stock big-headed grey visitors with black almond eyes",
         "a blue-skinned crest-headed woman, a plated mandibled face and a horned large-eyed face side by side (one franchise's exact council line-up)"
       ],
+      "look": "Design recipe: four councillors on raised pods in a vast round chamber, shown as glowing holograms: a silver-haired human woman, a teal-skinned councillor with sculpted head crests, a heavy grey councillor with a ridged scalp, and a golden-skinned councillor with large pointed ears. One leans in sceptically, one checks the time, one is asleep.",
+      "variants": [
+        "Holographic council of four peoples who dismiss every warning as a story",
+        "Council of four whose chair faces a vote of no confidence mid-crisis",
+        "Council of four fleet elders who recall the crew's ship in the middle of the crisis"
+      ],
       "confidence": "medium",
       "sources": [
         "https://masseffect.fandom.com/wiki/Citadel_Council",
         "https://masseffect.fandom.com/wiki/Asari",
         "https://masseffect.fandom.com/wiki/Turian",
         "https://masseffect.fandom.com/wiki/Salarian",
-        "https://starwars.fandom.com/wiki/Galactic_Senate"
+        "https://starwars.fandom.com/wiki/Galactic_Senate",
+        "note: v2 decides one body for every variant: four named members, only one of them from the first anchor's council, so no franchise line-up repeats",
+        "note: v2 decides one body for every variant: four named members, only one of them from the first anchor's council, so no franchise line-up repeats"
       ]
     },
     "N20": {
       "base": "humanoid alien",
-      "presentation": "A humanoid official in a high-collared official coat: either heavy and bulky with lumpy grey-green skin, a sour, droopy face and a big nose ridge; or thin and pinched, with a narrow face and ordinary ears and teeth. A human version works too.",
+      "presentation": "A heavy, bulky humanoid official with lumpy grey-green skin, a sour, droopy face, a big nose ridge and heavy-lidded eyes, in a high-collared dark coat with brass buttons and a heavy chain of rank.",
       "notOnPage": [
         "oversized lobed ears or sharp pointed teeth (the 'greedy trader' design critics compare to antisemitic caricature)",
         "a hooked nose",
@@ -741,7 +962,13 @@
         "slime or drool",
         "a whole slug or reptile body"
       ],
-      "look": "Design recipe: a heavy, sour-faced official with lumpy grey-green skin, or a wiry, pinched accountant type, in a high-collared official coat; clipboard, rubber stamps, a briefcase of forms, a grade badge on the lapel. Their ship looks like an office block that learned to fly.",
+      "look": "Design recipe: heavy and bulky, with lumpy grey-green skin, a sour droopy face and a big nose ridge, in a high-collared dark coat with brass buttons and a chain of rank. A brass loudhailer for announcements; a vast blocky yellow ship hangs in the sky behind.",
+      "core": "A pompous alien commander who arrives with a demolition fleet to clear a world for a hyperspace bypass, keeps to the schedule to the second, and makes captives sit through his poetry.",
+      "variants": [
+        "Sour-faced fleet commander who demolishes planets for a hyperspace bypass",
+        "Snide trade enforcer who impounds the crew's cargo and their profits",
+        "Pompous commander who makes his captives praise his poetry"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Vogon",
@@ -749,21 +976,27 @@
         "https://en.wikipedia.org/wiki/Ferengi",
         "https://memory-alpha.fandom.com/wiki/Ferengi",
         "https://futurama.fandom.com/wiki/Central_Bureaucracy",
-        "note: the recipe's 'sharp-toothed accountant type' was dropped because, with a liquidator anchor from the big-eared trader species, it reproduces the design critics compare to antisemitic stereotypes"
+        "note: the recipe's 'sharp-toothed accountant type' was dropped because, with a liquidator anchor from the big-eared trader species, it reproduces the design critics compare to antisemitic stereotypes",
+        "note: v2 decides one body for every variant: the heavy official; the thin and human options, the recipe's paper props and the flying tower-block ship (office parody) were dropped",
+        "note: v2 decides one body for every variant: the heavy official; the thin and human options, the recipe's paper props and the flying tower-block ship (office parody) were dropped"
       ]
     },
     "N21": {
-      "base": "human",
-      "presentation": "A human face and body, older, with one species tell: a tall upswept fan of hair; or a bald, hairless head with a yellow-orange complexion mottled with darker spots and red-tinted eyes; or pointed ear tips with severe straight-cut bangs and upswept brows.",
+      "base": "humanoid alien",
+      "presentation": "An older humanoid dignitary with a hairless domed head and olive-gold skin mottled with bold dark spots across the crown and down the neck, deep-set amber eyes, in a brocade frock coat with a diplomatic sash.",
       "notOnPage": [
-        "a reptile or snake head, scales or a forked tongue",
-        "a non-human head shape beyond the one tell",
+        "a reptile head, scales, a forked tongue",
         "a black upswept hair fan with a dark brocade frock coat and a gold-trimmed sash together (one character's exact design)",
-        "green-tinted skin on the pointed-eared elder",
+        "a bald spotted head with red eyes and a dark leather coat together (one character's exact design)",
         "a sneering villain look"
       ],
-      "look": "Design recipe: older adult dignitary. Option A: a magnificent upswept fan of hair and a brocade frock coat. Option B: a bald, hairless statesman whose skin is mottled with darker spots, in leather. Option C: an austere robed elder with pointed ears, severe bangs and a calm stare. Diplomatic sash, a glass of something strong, or a ceremonial staff.",
+      "look": "Design recipe: older dignitary with a hairless domed head, olive-gold skin mottled with bold dark spots and deep-set amber eyes, in a brocade frock coat with a diplomatic sash, a glass of something strong in hand.",
       "core": "A diplomat from a proud foreign power aboard for talks, whose every courtesy is a negotiation and whose feud with another ambassador is the real show.",
+      "variants": [
+        "Flamboyant, faded ambassador of a declining empire",
+        "Fiery rival ambassador who becomes a philosopher",
+        "Stern ambassador who disapproves of his own son's career"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Londo_Mollari",
@@ -773,18 +1006,27 @@
         "https://en.wikipedia.org/wiki/Sarek",
         "https://memory-alpha.fandom.com/wiki/Vulcan",
         "https://masseffect.fandom.com/wiki/Donnel_Udina",
-        "note: the recipe's 'reptilian-looking' was dropped: the spotted ambassador's species is a hairless humanoid with a mottled yellow-orange complexion, described as only 'somewhat reptilian in appearance'"
+        "note: the recipe's 'reptilian-looking' was dropped: the spotted ambassador's species is a hairless humanoid with a mottled yellow-orange complexion, described as only 'somewhat reptilian in appearance'",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and decides one body: the spotted hairless head from one anchor with the brocade coat and sash of another",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base and decides one body: the spotted hairless head from one anchor with the brocade coat and sash of another"
       ]
     },
     "N22": {
       "base": "humanoid alien",
-      "presentation": "A big-chested humanoid with a clearly non-human head: a deeply ridged forehead with a long mane and wide, staring eyes; or a broad plated head crest over a wide face with wide-set eyes, and a heavy armoured hump across the shoulders. Layered leather, fur and metal.",
+      "presentation": "A big-chested humanoid with a clearly non-human head: a broad plated head crest over a wide face with wide-set staring eyes, mottled ochre hide on the head plates, and a heavy armoured hump across the shoulders. Layered leather, fur and metal.",
       "notOnPage": [
         "a bronzed face with a thin drooping moustache and pointed beard (the 1960s styling criticised as 'oriental' coding)",
         "a 'primitive tribal chief' caricature: bone ornaments, grass skirts or war paint",
         "tusks",
         "a dinosaur or reptile snout",
         "a red-splashed, scarred plated head (one character's exact design)"
+      ],
+      "look": "Design recipe: big-chested, with a broad plated head crest, wide-set staring eyes, mottled ochre hide and a heavy armoured hump across the shoulders; layered leather, fur and metal, a curved blade, and a throne built from a wrecked enemy vehicle.",
+      "core": "Leader of a proud warrior people who greets the crew with a challenge, a toast and a feast, and whose friendship depends on today's honour.",
+      "variants": [
+        "Wide-eyed chancellor who stares down every rival",
+        "Jolly old general hunting one last glorious battle",
+        "Huge clan chief, once the crew's hired gun, now on a throne"
       ],
       "confidence": "high",
       "sources": [
@@ -795,12 +1037,14 @@
         "https://masseffect.fandom.com/wiki/Urdnot_Wrex",
         "https://en.wikipedia.org/wiki/Wrex",
         "https://masseffect.fandom.com/wiki/Krogan",
-        "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace"
+        "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace",
+        "note: v2 decides one body for every variant: the plated crest and shoulder hump; the ridged-forehead head belongs to the warrior-race officer archetype",
+        "note: v2 decides one body for every variant: the plated crest and shoulder hump; the ridged-forehead head belongs to the warrior-race officer archetype"
       ]
     },
     "N24": {
-      "base": "human",
-      "presentation": "A human face and body, or a human with one neutral tell such as an unusual skin colour or a forehead ridge; ordinary-sized ears and teeth. A bar towel over one shoulder and an apron over a brocade vest.",
+      "base": "humanoid alien",
+      "presentation": "A stocky humanoid with dusky copper skin, a bold bony ridge running from the brow up over a bald crown, ordinary-sized ears, and a grey stubbled jaw. A bar towel over one shoulder and an apron over a brocade vest.",
       "notOnPage": [
         "oversized lobed ears",
         "sharp pointed teeth",
@@ -808,23 +1052,37 @@
         "a hunched, hand-rubbing greedy posture",
         "the big-eared, sharp-toothed 'greedy trader' look (the source species' design, which critics compare to antisemitic caricature)"
       ],
+      "look": "Design recipe: stocky, with dusky copper skin, a bony ridge from brow to crown, ordinary-sized ears and a grey stubbled jaw; a bar towel over one shoulder, an apron over a brocade vest, a shelf of glowing bottles, and a sign that reads 'NO ROBOTS'.",
+      "variants": [
+        "Scheming barkeep who keeps a running tab on every hero and spars with the constable",
+        "Grouchy desert-bar bartender who makes the robots wait outside",
+        "Rough-looking owner who quietly hides fugitives in the cellar"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Quark_(Star_Trek)",
         "https://en.wikipedia.org/wiki/Ferengi",
         "https://memory-alpha.fandom.com/wiki/Ferengi",
-        "https://starwars.fandom.com/wiki/Wuher"
+        "https://starwars.fandom.com/wiki/Wuher",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with one neutral bold tell (copper skin and a head ridge); the first anchor's ears, teeth and nose stay off the page",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with one neutral bold tell (copper skin and a head ridge); the first anchor's ears, teeth and nose stay off the page"
       ]
     },
     "N25": {
-      "base": "human",
-      "presentation": "A human face and body, small or slender and ageless: smooth skin with fine smile lines, warm eyes, optionally an unusual warm skin tone. One oversized accessory: huge round magnifying goggles or an enormous circular hat.",
+      "base": "humanoid alien",
+      "presentation": "A small, ageless humanoid with warm amber-orange skin, bold gold markings across the brow and cheekbones, and huge round magnifying goggles that make her eyes look enormous. Layered plum robes.",
       "notOnPage": [
         "a witch or crone caricature",
         "frail, hunched old age",
-        "a non-human head or bulging eyes without the goggles",
+        "a non-human head shape",
         "orange wrinkled skin with stacked-lens goggles and many bracelets together (one character's exact design)",
         "a wide disc hat and a flowing robe in one matching colour (one character's exact design)"
+      ],
+      "look": "Design recipe: small and ageless, with warm amber-orange skin, gold markings across the brow and cheekbones, huge round magnifying goggles and layered plum robes. Warm bar light in a starship lounge with a big window onto the stars.",
+      "core": "The centuries-old owner of a starship lounge who has seen everything, gives the hero exactly one perfect piece of advice, then fetches a long-lost relic from the cellar.",
+      "variants": [
+        "Elegant listener who tends bar on a starship and once out-stared the trickster god",
+        "Thousand-year-old tavern keeper in goggles who runs a castle for smugglers"
       ],
       "confidence": "medium",
       "sources": [
@@ -833,18 +1091,26 @@
         "https://memory-alpha.fandom.com/wiki/El-Aurian",
         "https://en.wikipedia.org/wiki/Maz_Kanata",
         "https://starwars.fandom.com/wiki/Maz_Kanata",
-        "note: the goggles are confirmed; the first anchor's large hats follow the series, not the pages opened"
+        "note: the goggles are confirmed; the first anchor's large hats follow the series, not the pages opened",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with the second anchor's coloured skin and goggles; the gold markings are an original tell, and the hat option was dropped",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base with the second anchor's coloured skin and goggles; the gold markings are an original tell, and the hat option was dropped"
       ]
     },
     "N26": {
       "base": "humanoid alien",
-      "presentation": "Any species, with a neutral face. Options: a stocky humanoid hovering on small, fast-beating insect wings, with a short flat nose; a large, heavy humanoid with smooth pale skin behind a counter; or a pack of tiny hooded figures whose faces stay in shadow except for two glowing points.",
+      "presentation": "A stocky humanoid dealer hovering on small, fast-beating translucent wings: olive-brown skin, a short flat nose, a wide grin, three-fingered hands, and a grease-stained apron hung with tools.",
       "notOnPage": [
         "a hooked nose, trunk or long snout",
         "a big-nosed 'greedy merchant' caricature (critics read one source dealer as a Jewish stereotype modelled on Fagin)",
         "a hunched, hand-rubbing posture or a skullcap",
         "a large body drawn as a sign of greed",
         "brown hooded robes with glowing yellow eyes and bandoliers together (one franchise's exact design)"
+      ],
+      "look": "Design recipe: a stocky dealer hovering on small, fast-beating wings, with olive-brown skin, a short flat nose, a wide grin and three-fingered hands; a grease-stained apron, piles of robot heads, and a 'NO REFUNDS' sign.",
+      "variants": [
+        "Hovering, wing-buzzing parts dealer who will only take a bet",
+        "Hovering scrap boss who pays scavengers in food portions",
+        "Hovering dealer who sells slightly used robots from a giant tracked crawler"
       ],
       "confidence": "high",
       "sources": [
@@ -854,12 +1120,14 @@
         "https://starwars.fandom.com/wiki/Unkar_Plutt",
         "https://starwars.fandom.com/wiki/Crolute",
         "https://starwars.fandom.com/wiki/Jawa",
-        "https://marvelcinematicuniverse.fandom.com/wiki/Broker"
+        "https://marvelcinematicuniverse.fandom.com/wiki/Broker",
+        "note: v2 decides one body for every variant: the winged dealer with a short flat nose; the heavy boss and the hooded pack were dropped",
+        "note: v2 decides one body for every variant: the winged dealer with a short flat nose; the heavy boss and the hooded pack were dropped"
       ]
     },
     "N27": {
       "base": "humanoid alien",
-      "presentation": "A knee-high, elderly humanoid: an oversized head with large pointed ears spreading out to the sides, or very large eyes; deeply wrinkled skin, wisps of white hair and three-fingered hands; a shabby robe and a gnarled walking stick. Skin moss green, bark brown, lilac or sand.",
+      "presentation": "A knee-high, elderly humanoid with an oversized head, very large pointed ears spreading out to the sides, sand-coloured, deeply wrinkled skin, wisps of white hair, large amber eyes and three-fingered hands; a patched moss-green robe and a gnarled walking stick.",
       "notOnPage": [
         "green skin, long sideways ears, a brown robe and a gnarled cane together (one character's exact design)",
         "a wizened monster face with fangs",
@@ -867,37 +1135,52 @@
         "frailty played as the joke",
         "glowing eyes"
       ],
+      "look": "Design recipe: knee-high and elderly, with sand-coloured wrinkled skin, huge sideways pointed ears, wisps of white hair and large amber eyes; a patched moss-green robe, a gnarled walking stick, and a mud hut in a misty swamp.",
+      "variants": [
+        "Swamp hermit master who speaks in scrambled word order and lifts ships with his mind",
+        "Little guru who sells lunchboxes and toy flamethrowers between lessons"
+      ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Yoda",
         "https://starwars.fandom.com/wiki/Yoda%27s_species",
         "https://spaceballs.fandom.com/wiki/Yogurt",
-        "https://en.wikipedia.org/wiki/Spaceballs"
+        "https://en.wikipedia.org/wiki/Spaceballs",
+        "note: v2 decides one body for every variant: sand-coloured skin with a green robe, so the first anchor's exact colours never combine",
+        "note: v2 decides one body for every variant: sand-coloured skin with a green robe, so the first anchor's exact colours never combine"
       ]
     },
     "N29": {
       "base": "robot",
-      "presentation": "A boxy chrome sales robot with a screen-face grin in a loud blazer; a talking appliance (a door, a lift or a drinks machine) with a small face panel; or a hooded merchant whose face stays in shadow apart from a tangle of small tendrils.",
+      "presentation": "A boxy chrome sales robot on short legs, with a screen for a face showing a huge cartoon grin, wearing a loud checked salesman's blazer covered in flashing price stickers.",
       "notOnPage": [
         "a human face on the robot",
         "menacing red eyes",
-        "a horror-film face under the hood (keep it shadowed and odd, not scary)",
-        "a head explosion that hurts anyone (it pops comically and is put back)",
+        "words written on the face screen",
+        "a head popping off that hurts anyone (it pops comically and is put back)",
         "real company names or logos"
       ],
-      "look": "Design recipe: boxy chrome torso in a loud salesman's blazer with a screen-face grin; a talking door or drinks machine that sighs with satisfaction; or a hooded merchant whose shadowed face is a tangle of small tendrils, who turns up only at weekends with exotic gear. Flashing price stickers, a confetti cannon, a crate of 'one-of-a-kind' items.",
+      "look": "Design recipe: a boxy chrome torso on short legs in a loud checked salesman's blazer, a screen-face showing a huge grin, flashing price stickers, a confetti cannon and a crate of 'one-of-a-kind' items.",
+      "core": "A sales robot with a manufactured sunny personality who will not take no for an answer.",
+      "variants": [
+        "Used-ship robot salesman whose head pops off when surprised",
+        "Sunny sales robot who is delighted, simply delighted, to serve",
+        "Weekend robot merchant with a rotating stock of exotic weapons"
+      ],
       "confidence": "high",
       "sources": [
         "https://futurama.fandom.com/wiki/Malfunctioning_Eddie",
         "https://hitchhikers.fandom.com/wiki/Sirius_Cybernetics_Corporation",
         "https://destiny.fandom.com/wiki/X%C3%BBr",
         "https://www.destinypedia.com/X%C3%BBr",
-        "note: the recipe's 'many-eyed' merchant was changed: the weekend vendor has a 'tentacled visage' under a dark hood"
+        "note: the recipe's 'many-eyed' merchant was changed: the weekend vendor has a 'tentacled visage' under a dark hood",
+        "note: v2 decides one body for every variant: the chrome sales robot; the talking appliance and the hooded merchant became personalities",
+        "note: v2 decides one body for every variant: the chrome sales robot; the talking appliance and the hooded merchant became personalities"
       ]
     },
     "N30": {
       "base": "creature",
-      "presentation": "A colossal worm, slug or burrowing beast with no human features: a ringed or segmented body and a round maw that opens in petals ringed with teeth, with tiny eyes or none. Only part of it shows above the dunes or rock, with dust plumes and tremors; the crew's ship looks like a cracker beside it.",
+      "presentation": "A colossal ringed worm with no human features: a segmented, dusty grey-brown body and a round maw that opens in five petals ringed with teeth, with no visible eyes. Only part of it shows above the dunes, with dust plumes and tremors; the crew's ship looks like a cracker beside it.",
       "notOnPage": [
         "a face with person-like eyes and expressions",
         "legs or arms",
@@ -905,30 +1188,48 @@
         "a small size (it dwarfs ships)",
         "a sand-coloured worm whose mouth opens in exactly three triangular lobes ringed with crystal teeth (one design's exact mouth)"
       ],
+      "look": "Design recipe: a colossal segmented worm in dusty grey-brown, its round maw opening in five toothy petals, no eyes, rising from endless dunes in plumes of dust. Scale reference: the crew's ship looks like a cracker beside it.",
+      "core": "A colossal creature that mistakes the crew's ship for a snack, and is never really the villain, just hungry.",
+      "variants": [
+        "Worm whose open mouth looks exactly like a cave",
+        "Desert worm summoned by rhythmic thumping and revered by the locals",
+        "Burrowing wasteland worm that young warriors must outwit"
+      ],
       "confidence": "high",
       "sources": [
         "https://starwars.fandom.com/wiki/Exogorth",
         "https://en.wikipedia.org/wiki/Sandworm_(Dune)",
         "https://dune.fandom.com/wiki/Sandworm",
-        "https://masseffect.fandom.com/wiki/Thresher_Maw"
+        "https://masseffect.fandom.com/wiki/Thresher_Maw",
+        "note: v2 decides one body for every variant: the ringed worm with a five-petal maw",
+        "note: v2 decides one body for every variant: the ringed worm with a five-petal maw"
       ]
     },
     "N31": {
       "base": "creature",
-      "presentation": "Small animal-like critters: palm-sized purring balls of fur with no visible face, legs or eyes; or an ordinary-looking ginger cat that can unfold tentacles from its mouth; or a foot-tall, big-headed, black-furred critter with two large eyes plus a third on a stalk, wearing a little cape.",
+      "presentation": "Palm-sized purring balls of long, soft fur in pastel peach and lavender, with no visible face, no legs and no eyes, piling up in heaps.",
       "notOnPage": [
         "teeth, claws or faces on the fluffballs",
         "gore, or any critter harmed (they are only relocated)",
         "a human-like face",
-        "yellow shoes, a white diaper and a red cape together (one character's exact outfit)",
+        "tentacles, capes, a cat body",
         "a monstrous, slimy look"
+      ],
+      "look": "Design recipe: palm-sized purring fluffballs in pastel peach and lavender with no visible face; one in the first panel, heaps of them in every cupboard by the last.",
+      "core": "A cute alien critter sold as a harmless pet that purrs, eats everything and is suddenly everywhere.",
+      "variants": [
+        "Purring fluffball that multiplies in the grain store",
+        "Fluffball that swallows things far bigger than itself and is never full",
+        "Ancient fluffball that turns out to be an ambassador"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Trouble_with_Tribbles",
         "https://memory-alpha.fandom.com/wiki/Tribble",
         "https://marvelcinematicuniverse.fandom.com/wiki/Goose",
-        "https://futurama.fandom.com/wiki/Lord_Nibbler"
+        "https://futurama.fandom.com/wiki/Lord_Nibbler",
+        "note: v2 decides one body for every variant: the fluffballs; the tentacled cat and the caped critter became personalities",
+        "note: v2 decides one body for every variant: the fluffballs; the tentacled cat and the caped critter became personalities"
       ]
     }
   }

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "metadata": {
     "title": "Space Opera Character Archetypes",
-    "prepared_date": "2026-11-29",
+    "prepared_date": "2026-11-30",
     "purpose": "Research-grounded original parody casting and character design: each archetype is modelled on real characters, written as a general type.",
     "archetype_count": 105,
     "category_counts": {
@@ -11,7 +11,8 @@
       "world": 32
     },
     "scope": "Purposive reference corpus across film, TV, anime, games and novels; not a popularity ranking or an estimate of trope frequencies.",
-    "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness."
+    "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness.",
+    "era_rule": "Each archetype’s era is the era of most of its anchor works: classic (live action before 1995), modern (live action from 1995, CGI-era works, Western animation and games) or anime (Japanese anime). The lead’s era picks the comic’s style."
   },
   "archetypes": [
     {
@@ -26,11 +27,11 @@
       ],
       "core": "A charismatic captain leads from the front, joins every landing party personally, and solves the unsolvable by refusing to accept that any scenario is truly unwinnable.",
       "look": "Design recipe: athletic adult build, confident stance with one hand on the hip, neat hair that is somehow back in place after every fight. Fitted command tunic in a single bold colour with a small rank badge; one sleeve or the collar torn after the obligatory fistfight. Sidearm on the hip and a flip-open communicator in hand. Options: square-jawed veteran, wiry younger hotshot, or broad-shouldered captain with a greying beard.",
-      "engine": "Swagger, gut instinct and dramatic... pauses. He ignores regulations, talks rogue computers into a logic crisis and gives rousing speeches to people who are trying to shoot him. The recurring joke: every mission ends with him in a ripped shirt insisting it went exactly to plan, while his officers quietly file the incident report.",
+      "engine": "Swagger, gut instinct and dramatic... pauses. He ignores regulations, talks rogue computers into a logic crisis and gives rousing speeches to people who are trying to shoot him. The recurring joke: every bold gamble fixes one crisis by starting the next (the computer he talked into a logic loop was also running the airlocks; the warlord he out-bluffed wants a rematch at dawn), so the real save always lands one alarm later.",
       "kit": "Leadership, improvisation, bluffing and two-fisted brawling. Weak on science, medicine and patience, and his habit of beaming down into every crisis leaves the ship exposed. Companions must supply the logic, the grumbling medical advice and the engineering miracle. Signature object: a flip-open communicator.",
       "variants": [
         "Swaggering middle-aged woman captain who out-bluffs alien warlords at cards",
-        "Wiry young captain promoted too early who brawls first and reads the briefing later",
+        "Wiry young captain promoted too early who brawls first and reads the star chart later",
         "Grey-bearded veteran who still insists on leading every landing party himself"
       ],
       "anchors": [
@@ -80,7 +81,8 @@
         "source_identity_pattern": "White American male captains in the original series and its parody",
         "present_body_pattern": "Human adult officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "M02",
@@ -92,8 +94,8 @@
         "diplomacy",
         "ethical_drama"
       ],
-      "core": "A principled, cerebral captain prefers negotiation to gunfire and treats first contact, ethics hearings and hostage talks as the real battlefield.",
-      "look": "Design recipe: upright, composed posture; shaved or receding head, or neat silver hair; trim high-collared command tunic tugged straight every time he stands up. A cup of hot tea is never far away. Options: a slim volume of classic plays, reading glasses on the nose, an archaeologist's brush in the desk drawer, or a ready room with a fish tank.",
+      "core": "A principled, cerebral captain prefers negotiation to gunfire and treats first contact, standoffs and hostage talks as the real battlefield.",
+      "look": "Design recipe: upright, composed posture; shaved or receding head, or neat silver hair; trim high-collared command tunic tugged straight every time he stands up. A cup of hot tea is never far away. Options: a slim volume of classic plays, reading glasses on the nose, or an archaeologist's brush in a coat pocket.",
       "engine": "Calm authority, formal diction and enormous patience, until someone does something foolish and palm meets face. He quotes old plays to aliens who do not understand them and gives orders in crisp two-word sentences. The recurring joke: his elegant diplomacy works perfectly on hostile empires and not at all on children, interns or the ship's food dispenser.",
       "kit": "Diplomacy, ethics, history, languages and steady command. He dislikes physical risk to the crew and is out of his depth with children and parties. Companions handle the fighting and the piloting, and a bold first officer leads the landing parties he is not allowed to join. Signature object: a teacup.",
       "variants": [
@@ -158,7 +160,8 @@
         "source_identity_pattern": "Middle-aged male captains in the principal anchors",
         "present_body_pattern": "Human adult officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M03",
@@ -238,7 +241,8 @@
         "source_identity_pattern": "A woman scientist-captain and two older male military commanders",
         "present_body_pattern": "Human adult commander",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M04",
@@ -252,8 +256,8 @@
       ],
       "core": "A mercenary freighter captain who insists he only cares about the money keeps getting dragged into rebellions, rescues and causes he swore he would never join.",
       "look": "Design recipe: lean, slouching adult with a crooked grin and a day of stubble; tousled hair. Battered flight jacket or open vest over a rolled-sleeve shirt in earthy browns, greys or oxblood. Blaster slung low on the thigh in a tied-down holster; boots up on the console. Options: long dusty coat for a frontier look, or a gambler's cape for a smoother rogue.",
-      "engine": "Cocky, cynical and secretly sentimental. He quotes prices, refuses quests, then swoops back at the last second to save everyone. He boasts about his ship's speed records in units that measure distance, and would really rather not hear the odds. The recurring joke: he shoots first in every negotiation and then insists the other fellow drew.",
-      "kit": "Fast-draw shooting, flying a beat-up but very fast freighter, hidden smuggling compartments, bluffing customs and a long list of contacts and creditors. Limits: debts, a price on his head, and a ship that breaks down at the worst moment. Companions must supply repair miracles, idealism and the muscle he relies on. Signature object: his temperamental ship.",
+      "engine": "Cocky, cynical and secretly sentimental. He shoots first in every negotiation, quotes prices, refuses quests, then swoops back at the last second to save everyone. He boasts about his ship's speed records in units that measure distance, and would really rather not hear the odds. The recurring joke: every 'simple job' hides a catch nobody mentioned (the cargo is alive, the client is the bounty, the shortcut runs through a minefield), and his ship picks that exact moment to break down.",
+      "kit": "Fast-draw shooting, flying a beat-up but very fast freighter, hidden smuggling compartments, bluffing patrol ships and a long list of contacts and creditors. Limits: debts, a price on his head, and a ship that breaks down at the worst moment. Companions must supply repair miracles, idealism and the muscle he relies on. Signature object: his temperamental ship.",
       "variants": [
         "Wry woman freighter captain, an ex-soldier still fighting a lost war in her head",
         "Silver-tongued gambler-captain in a cape who once lost his ship in a card game",
@@ -319,7 +323,8 @@
         "source_identity_pattern": "White American male rogues in the principal anchors",
         "present_body_pattern": "Human adult spacer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "M05",
@@ -332,9 +337,9 @@
         "chosen_one"
       ],
       "core": "A young nobody from a dusty backwater, such as a farmhand, scavenger or cleaner, discovers a hidden heritage and a mystic power and is swept from chores into a galaxy-scale struggle between light and dark.",
-      "look": "Design recipe: young adult, slight or wiry, sun-browned skin, wind-tangled hair or practical head wraps. Simple layered tunic and wrapped boots in sand and off-white tones, a scavenged tool belt, goggles pushed up. Later adds a hooded robe and an inherited hilt that ignites into a glowing energy blade. Options: tied-back braid, a scarf against sandstorms, or patched work overalls.",
+      "look": "Design recipe: young adult, slight or wiry, sun-browned skin, wind-tangled hair or practical head wraps. Simple layered farm-work tunic and wrapped boots in sand and off-white tones, a scavenged tool belt, goggles pushed up. Tell, in every panel: an old energy-blade hilt hanging from a rope belt, and one small thing (a pebble, a bolt, a cup) drifting in the air beside an open hand while they look the other way. Options: tied-back braid, a scarf against sandstorms, or patched work overalls.",
       "engine": "Earnest, impatient and convinced life is happening somewhere else. Complains about chores, stares longingly at the sky, then discovers he can lift rocks with his mind. The recurring joke: cosmic destiny keeps interrupting the most mundane tasks, and every mentor answers a simple question with a riddle.",
-      "kit": "Natural piloting instinct, a growing mystic sense and sword forms with a glowing blade. Untrained, naive and easily rattled by dark revelations about the family. Companions must provide street smarts, a ship, a mentor's guidance and someone who can actually shoot straight. Signature object: an inherited energy-blade hilt.",
+      "kit": "Natural piloting instinct, a growing mystic sense and swordplay with a glowing blade. Untrained, naive and easily rattled by dark revelations about the family. Companions must provide street smarts, a ship, a mentor's guidance and someone who can actually shoot straight. Signature object: an inherited energy-blade hilt.",
       "variants": [
         "Scavenger woman who trades salvage for rations and turns out to be startlingly strong in the mystic arts",
         "Farm boy who whines about fetching spare parts from town and flies better than anyone",
@@ -398,7 +403,8 @@
         "source_identity_pattern": "A young white man and two young women in the anchors",
         "present_body_pattern": "Human young adult",
         "casting_flexibility": "Gender, ethnicity and body design are selectable in original composites; keep the young-adult presentation."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M06",
@@ -413,7 +419,7 @@
       "core": "The best pilot in the fleet and the worst at following orders wins impossible dogfights and loses every argument with the commander.",
       "look": "Design recipe: athletic, restless body language; flight suit unzipped to the waist with the sleeves tied around the hips over a tank top or T-shirt; helmet under one arm covered in kill tallies and doodles. Close-cropped, tousled or windswept hair. Options: unlit cigar stub and dog tags, a custom-painted fighter, or a lucky charm stuck to the dash.",
       "engine": "Cocky, competitive and fiercely loyal to the squadron. She gambles, brawls and disobeys orders to save a wingmate, gets grounded, and steals a fighter anyway. The recurring joke: every reprimand is delivered over the radio in the middle of her next impossible manoeuvre.",
-      "kit": "Elite dogfighting, reckless manoeuvres and a sixth sense in the cockpit. Weak at patience, paperwork, the chain of command and losing at cards. Companions must supply a calm wingmate, a mechanic who keeps patching the fighter, and a commander who keeps her out of the brig. Signature object: a scuffed helmet with her callsign.",
+      "kit": "Elite dogfighting, reckless manoeuvres and a sixth sense in the cockpit. Weak at patience, standing orders, the chain of command and losing at cards. Companions must supply a calm wingmate, a mechanic who keeps patching the fighter, and a commander who keeps her out of the brig. Signature object: a scuffed helmet with her callsign.",
       "variants": [
         "Cigar-chomping woman ace with a mean card game and no sense of self-preservation",
         "Charming resistance flyboy who puts the villain on hold mid-transmission",
@@ -487,7 +493,8 @@
         "source_identity_pattern": "Women and men pilots across the anchors; the 2004 ace is a gender-flipped reworking of a male character",
         "present_body_pattern": "Human adult pilot",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M07",
@@ -500,11 +507,11 @@
         "coming_of_age"
       ],
       "core": "A rule-loving junior officer who has memorised every regulation and planned the route to captaincy in detail keeps landing in chaos that no manual covers.",
-      "look": "Design recipe: neat, slightly stiff posture; immaculate uniform buttoned to the collar; regulation-short or carefully combed hair; a tablet full of procedures clutched like a shield. Options: tall and gangly, short and rigid, or prematurely receding; a pocket stuffed with revision notes and colour-coded tabs.",
-      "engine": "Anxious ambition. He cites regulation numbers, salutes the wrong people and drafts his own commendation in advance. The recurring joke: by-the-book behaviour fails spectacularly while his reckless friends succeed, right up until the one moment the rule book saves everyone.",
-      "kit": "Encyclopaedic knowledge of procedure and protocol; reliable at the dull, essential tasks. Panics when forced to improvise, keeps getting passed over for promotion, and is a hazard in the field. Companions must provide recklessness, practical skill and someone to cover for him. Signature object: a regulations manual bristling with sticky tabs.",
+      "look": "Design recipe: neat, slightly stiff posture; immaculate uniform buttoned to the collar; regulation-short or carefully combed hair; a hand scanner clutched like a shield. Options: tall and gangly, short and rigid, or prematurely receding; a utility belt with a labelled pouch for every emergency.",
+      "engine": "Anxious ambition. He cites regulation numbers, salutes the wrong people and has already picked out his captain's chair. The recurring joke: he has a drill for every emergency except the one happening, so his reckless friends' improvising works instead, right up until the one moment his drill saves everyone.",
+      "kit": "Encyclopaedic knowledge of regulations and emergency drills; reliable at the dull, essential tasks. Panics when forced to improvise, keeps getting passed over for promotion, and is a hazard in the field. Companions must provide recklessness, practical skill and someone to cover for him. Signature object: a survival pouch labelled for every scenario except this one.",
       "variants": [
-        "Gangly ensign whose panicked screams hit a remarkable pitch but who always files the report",
+        "Gangly ensign whose panicked screams hit a remarkable pitch but who always gets the shuttle home",
         "Pompous technician who keeps failing the officer's exam and blames everyone else",
         "Cheerful, competent ensign who has been next in line for promotion for seven years"
       ],
@@ -567,7 +574,8 @@
         "source_identity_pattern": "Two white men and a Korean American man in the anchors",
         "present_body_pattern": "Human adult junior officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M08",
@@ -580,9 +588,9 @@
         "legacy"
       ],
       "core": "A once-legendary hero living in exile or retirement after a great failure is dragged back into action by a young stranger, an old friend's plea, or a threat only they understand.",
-      "look": "Design recipe: older adult, lean or slightly stooped, greying beard or close-cropped silver hair, sun-weathered skin. Hooded desert robe, or a worn cardigan over an old uniform; a walking stick; a cloak that has seen better decades. A once-famous weapon or medal kept wrapped in cloth. Options: island hermit with a fishing spear, retired admiral among vineyard rows, or a desert recluse with an overgrown beard.",
+      "look": "Design recipe: older adult, lean or slightly stooped, greying beard or close-cropped silver hair, sun-weathered skin. Tell, in every panel: a shabby hermit's cloak thrown over the faded dress uniform of a famous old war, its medals tarnished, and a long cloth-wrapped weapon used as a walking stick. Options: island hermit with a fishing spear, retired admiral among vineyard rows, or a desert recluse with an overgrown beard.",
       "engine": "Weary humility masking enormous capability. He insists he is done with all that, then performs an effortless feat that stuns the youngsters. The recurring joke: he dispenses enigmatic wisdom while being rusty at everything except the one thing that matters.",
-      "kit": "Deep experience, legendary reputation, mystic or tactical mastery and connections to old allies. Physically slower, emotionally burdened, and haunted by a former student or a past failure. Companions must provide speed, youthful energy, a ship and someone who still believes in him. Signature object: a wrapped heirloom weapon or medal.",
+      "kit": "Deep experience, legendary reputation, mystic or tactical mastery and connections to old allies. Physically slower, emotionally burdened, and haunted by a former student or a past failure. Companions must provide speed, youthful energy, a ship and someone who still believes in him. Signature object: a cloth-wrapped heirloom weapon that doubles as a walking stick.",
       "variants": [
         "Hooded desert hermit secretly watching over a farm kid from a distance",
         "Retired admiral who leaves the vineyard for one last unauthorised mission",
@@ -646,7 +654,8 @@
         "source_identity_pattern": "Older white men in the anchors",
         "present_body_pattern": "Human older adult",
         "casting_flexibility": "Gender, ethnicity and body design are selectable in original composites; keep the older-adult presentation."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M09",
@@ -718,7 +727,8 @@
         "source_identity_pattern": "A male hunter whose face is rarely seen and a woman in a power suit",
         "present_body_pattern": "Human adult in full armour; face rarely seen",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; the ward is a separate party member."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M10",
@@ -799,7 +809,8 @@
         "source_identity_pattern": "Two male anime leads and a woman leading a trio",
         "present_body_pattern": "Human adult",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "anime"
     },
     {
       "id": "M11",
@@ -811,13 +822,13 @@
         "political",
         "strategy"
       ],
-      "core": "A brilliant commander who never wanted the job wins impossible battles by reading the enemy's mind through their history, art and habits, while dreaming of early retirement.",
-      "look": "Design recipe: slight, unmilitary build; untidy dark hair scratched while thinking; beret or cap worn askew; uniform jacket left half-buttoned. Feet up on the console, a cup of tea with something stronger in it, a stack of history books. Options: an aloof alien strategist in an immaculate pale uniform studying a sculpture, or a short, restless officer who talks too fast.",
-      "engine": "Lazy, gentle and anti-war, yet the most dangerous mind in the fleet. He wants naps, tea and a pension; the brass keeps handing him impossible odds. The recurring joke: he predicts the entire battle from the enemy commander's taste in paintings, then falls asleep before it starts.",
-      "kit": "Strategy, deception, reading opponents and keeping casualties low. Hopeless at personal combat, politics and paperwork, and a terrible shot. Companions must supply a bodyguard, a loyal aide who does the admin, an ace pilot and political cover. Signature object: an untouched sidearm and a well-thumbed history book.",
+      "core": "A brilliant commander who never wanted the job wins impossible battles by spotting which battle from history the enemy is about to repeat, while dreaming of early retirement.",
+      "look": "Design recipe: slight, unmilitary build; untidy dark hair scratched while thinking; beret worn askew; uniform jacket left half-buttoned. Tell, in every panel: a teacup in one hand and the coming battle laid out in teacups, saucers and sugar cubes on the nearest flat surface, with a history book open beside it. Options: a short, restless officer who talks too fast, or a sleepy older admiral with a moustache.",
+      "engine": "Lazy, gentle and anti-war, yet the most dangerous mind in the fleet. He wants naps, tea and a pension; the brass keeps handing him impossible odds. The recurring joke: the enemy's brilliant new manoeuvre turns out to be an old battle from his history books, already modelled in sugar cubes, and the fleet springs the counter-move while he dozes in the command chair.",
+      "kit": "Strategy, deception, military history and keeping casualties low. Hopeless at personal combat, politics and parade-ground drill, and a terrible shot. Companions must supply a bodyguard, a loyal aide who brews the tea and wakes him for battles, an ace pilot and political cover. Signature object: a teacup and a well-thumbed history book.",
       "variants": [
         "Sleepy historian-admiral who keeps winning wars he disapproves of",
-        "Cold alien grand strategist who studies an enemy's art before taking apart their fleet",
+        "Cold, quiet strategist who wins by baiting a rival commander's pride, never by firing first",
         "Small, hyperactive officer who bluffs his way into commanding a mercenary fleet"
       ],
       "anchors": [
@@ -868,7 +879,8 @@
         "source_identity_pattern": "A male commander of Chinese descent and a male non-human strategist",
         "present_body_pattern": "Human or humanoid alien adult officer",
         "casting_flexibility": "Gender, ethnicity, species, age and body design are selectable in original composites."
-      }
+      },
+      "era": "anime"
     },
     {
       "id": "M12",
@@ -947,7 +959,8 @@
         "source_identity_pattern": "Young white male prodigies in the anchors; the novel anchor is a child",
         "present_body_pattern": "Human young adult cadet or officer",
         "casting_flexibility": "Gender, ethnicity and body design are selectable in original composites; keep cadets young adults and romance off."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M13",
@@ -962,11 +975,11 @@
       "core": "A capable, loyal soldier of an oppressive empire or government starts to see the cruelty behind the orders and must choose between duty, conscience and new friends on the other side.",
       "look": "Design recipe: crisp grey or black imperial uniform, cap tucked under the arm, parade-ground posture that loosens as the story goes on. Options: a white-armoured trooper who finally takes the helmet off, a starchy security officer with long sideburns, or a power-armoured marine with dog tags. A small token from the other side hidden in one pocket.",
       "engine": "Disciplined, earnest and slowly horrified. He salutes on reflex, quotes the code of conduct to rebels who are kinder than his superiors, and leaks secrets with terrible spy discipline. The recurring joke: he is the only competent officer in his own command, yet his side's standard-issue rifle still never hits anything.",
-      "kit": "Inside knowledge of imperial procedure, codes, tactics and the layout of every base. Torn loyalties, hunters from both sides and no practice at lying. Companions must provide a cause, a cover story and a reason to trust him. Signature object: a small token taken from an enemy who once showed him mercy.",
+      "kit": "Inside knowledge of imperial drills, codes, tactics and the layout of every base. Torn loyalties, hunters from both sides and no practice at lying. Companions must provide a cause, a cover story and a reason to trust him. Signature object: a small token taken from an enemy who once showed him mercy.",
       "variants": [
         "Former conscript trooper who drops his helmet and runs to save one prisoner",
         "Starchy security agent turned double agent inside the fleet",
-        "Marine sergeant who breaks protocol to testify about her own government's cover-up"
+        "Marine sergeant who breaks ranks to expose her own government's cover-up"
       ],
       "anchors": [
         {
@@ -1027,7 +1040,8 @@
         "source_identity_pattern": "Two men and a woman marine across the anchors",
         "present_body_pattern": "Human adult soldier or officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M14",
@@ -1041,8 +1055,8 @@
       ],
       "core": "Grown, built or assimilated to serve a purpose, a clone, cyborg or security construct breaks free and has to work out what it wants, such as hobbies, friendships and a name, while still being the most capable fighter in the room.",
       "look": "Design recipe: precise, upright posture. Either a metal implant at the brow or cheek, a mechanical hand or ocular piece, or a face identical to a hundred others made individual by a tattoo, a haircut or a custom-painted helmet. Practical jumpsuit or salvaged armour. Options: tall cyborg with silver implants, clone soldier with a personal tattoo, or a faceless armoured construct with a tablet streaming shows.",
-      "engine": "Deadpan precision, literal-mindedness and dawning curiosity. They file feelings as malfunction reports, critique human inefficiency, and secretly binge-watch a long-running drama serial. The recurring joke: the most dangerous being aboard is paralysed by eye contact and small talk.",
-      "kit": "Enhanced strength, implants, combat programming, perfect recall and a knack for interfacing with machines. Limits: hunted by former owners, unsure of their own memories, and a kill switch or override someone else could trigger. Companions must offer patience, trust and lessons in small talk. Signature object: a disabled control module, or a serial number turned into a name.",
+      "engine": "Deadpan precision, literal-mindedness and dawning curiosity. They diagnose feelings as malfunctions, critique human inefficiency, and secretly binge-watch a long-running drama serial. The recurring joke: the most dangerous being aboard is paralysed by eye contact and small talk.",
+      "kit": "Enhanced strength, implants, combat programming, perfect recall and a knack for interfacing with machines. Limits: hunted by former owners, unsure of their own memories, and a kill switch or override someone else could trigger. Companions must offer patience, trust and lessons in small talk. Signature object: a stencilled serial number on the shoulder with a chosen name hand-painted over it.",
       "variants": [
         "Ex-hive cyborg woman who corrects everyone's efficiency and slowly learns to smile",
         "Rejected 'defective' clone squad leader who adopts a young clone sister",
@@ -1110,7 +1124,8 @@
         "source_identity_pattern": "A bisexual cyborg woman, male clone soldiers with a girl clone, and a construct whose gender is not the point",
         "present_body_pattern": "Cyborg, clone human or armoured construct",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; the source cast includes LGBTQ+ representation."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M15",
@@ -1190,7 +1205,8 @@
         "source_identity_pattern": "Male and female voiced ship computers and a male-presenting hologram",
         "present_body_pattern": "Screen face, hologram or android avatar",
         "casting_flexibility": "Voice, apparent gender and avatar design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M16",
@@ -1202,7 +1218,7 @@
         "survival",
         "adventure"
       ],
-      "core": "A low-ranking crew member on a mining ship, ice hauler or delivery freighter just wants a hot meal, a nap and overtime pay, and is always the one who answers the distress call.",
+      "core": "A low-ranking crew member on a mining ship, ice hauler or delivery freighter just wants a hot meal, a nap and the end of the shift, and is always the one who answers the distress call.",
       "look": "Design recipe: average or soft build; messy hair, dreadlocks under a beanie, or a buzz cut. Stained work overalls with too many pockets, sleeves rolled, a misspelled name tag. A trucker cap, a mug or a takeaway carton. Options: cheap leather jacket over the overalls, a high-visibility vest, or a delivery uniform with a cheesy company logo.",
       "engine": "Lazy, decent and unexpectedly brave. He has no ambition beyond curry night and the next shore leave, grumbles about bonus shares and hazard pay, and fixes crises with grubby practical common sense. The recurring joke: the lowest-ranked person aboard is the only one left to save the ship, the galaxy or the delivery schedule.",
       "kit": "Hands-on mechanics, cargo handling, long-haul endurance and a gift for talking to anyone in a bar. No officer training, weak weapons skills and chronic untidiness. Companions must supply competence, discipline and a working ship's computer. Signature object: a dented thermos or a cargo crate he refuses to leave behind.",
@@ -1282,7 +1298,8 @@
         "source_identity_pattern": "A Black British man, a white man, a white woman and a customisable player character",
         "present_body_pattern": "Human adult worker",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M17",
@@ -1371,7 +1388,8 @@
         "source_identity_pattern": "White English and American men in the anchors",
         "present_body_pattern": "Human adult from present-day Earth",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M18",
@@ -1451,7 +1469,8 @@
         "source_identity_pattern": "White American men in the anchors",
         "present_body_pattern": "Human adult from the past",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M19",
@@ -1531,7 +1550,8 @@
         "source_identity_pattern": "Male security officers in the anchors, one a shapeshifter",
         "present_body_pattern": "Human or shapeshifter adult",
         "casting_flexibility": "Gender, ethnicity, species, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M20",
@@ -1545,10 +1565,10 @@
       ],
       "core": "A vain, incompetent hero with a huge reputation, a heroic chin and no idea what he is doing wins, or at least survives, purely by luck while long-suffering subordinates do the real work.",
       "look": "Design recipe: barrel-chested or paunchy adult with an enormous jaw and swept golden hair; an over-decorated tunic crowded with self-awarded medals, tight trousers, optional cape, gloved fists on hips. Options: a superhero costume one size too small over a growing belly, or a sunglasses-and-flashy-vest showman.",
-      "engine": "Bombastic self-confidence, mangled vocabulary and zero self-awareness. He signs autographs nobody asked for, sends wave after wave of his own crew at the problem, and claims all the credit. The recurring joke: a weary aide sighs every time he speaks, and he still ends the episode with another medal.",
+      "engine": "Bombastic self-confidence, mangled vocabulary and zero self-awareness. He signs autographs nobody asked for and sends wave after wave of his own crew at the problem. The recurring joke: every heroic order walks the whole crew deeper into the trap (the decoy fleet, the self-destruct he armed for drama, the hatch that only opens from outside), until a lucky accident and his weary aide's quiet fix get everyone out.",
       "kit": "Unearned rank, charisma with crowds, fame, a big ship and absurd luck. Limits: genuinely terrible tactics, cowardice under real pressure, and easy to flatter. Companions must provide every actual skill and someone to blame. Signature object: a medal he awarded himself.",
       "variants": [
-        "Velvet-uniformed fleet captain who briefs the crew on his own legendary achievements",
+        "Velvet-uniformed fleet captain who lectures the crew on his own legendary achievements",
         "Washed-up celebrity superhero who sells merchandise between rescues",
         "Galactic president and party animal with a spare head who steals the experimental ship at its own launch"
       ],
@@ -1610,7 +1630,8 @@
         "source_identity_pattern": "Vain male parody heroes in the anchors",
         "present_body_pattern": "Human or humanoid adult",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; the joke is vanity, never body type."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M21",
@@ -1680,7 +1701,8 @@
         "source_identity_pattern": "A white male actor and a white male teenager in the leads",
         "present_body_pattern": "Human adult performer or young gamer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M22",
@@ -1693,9 +1715,9 @@
         "adventure"
       ],
       "core": "A princess, queen or ducal heir whose world has been invaded, betrayed or destroyed leads a resistance or rallies an exiled people, commanding rough soldiers who forget she is royalty until she opens her mouth.",
-      "look": "Design recipe: composed adult with commanding bearing; an elaborate braided hairstyle or a regal headpiece set aside for practical field wear; ceremonial robes swapped for a vest, boots and a sidearm; a signet ring or royal pendant. Options: formal gown with striking ceremonial face paint, a hooded desert-survival cloak, or a battered flight jacket over palace silks.",
-      "engine": "Sharp tongue, iron nerve and a lifetime of protocol. She orders her rescuers around, critiques their escape plan mid-escape, and negotiates with tyrants as equals. The recurring joke: palace etiquette survives absurd field conditions, with formal titles exchanged in a sewage tunnel, and she is a better shot than the hired help.",
-      "kit": "Diplomacy, leadership, legitimacy, royal codes and secret allies; often a good shot. Limits: a price on her head, a people depending on her, and enemies at court. Companions must provide a ship, a soldier, and someone who does not care about titles. Signature object: a royal signet or a hidden message chip.",
+      "look": "Design recipe: composed adult with commanding bearing and an elaborate braided hairstyle; ceremonial robes swapped for a vest, boots and a sidearm. Tell, in every panel: a slim jewelled circlet on the brow, kept on even under fire, and a torn royal sash in the colours of the lost home worn across the field gear. Options: formal gown with striking ceremonial face paint, a hooded desert-survival cloak, or a battered flight jacket over palace silks.",
+      "engine": "Sharp tongue, iron nerve and a lifetime of court intrigue. She orders her rescuers around, critiques their escape plan mid-escape, and negotiates with tyrants as equals. The recurring joke: palace etiquette survives absurd field conditions, with formal titles exchanged in a sewage tunnel, and she is a better shot than the hired help.",
+      "kit": "Diplomacy, leadership, legitimacy, royal codes and secret allies; often a good shot. Limits: a price on her head, a people depending on her, and enemies at court. Companions must provide a ship, a soldier, and someone who does not care about titles. Signature object: the jewelled circlet of the lost throne.",
       "variants": [
         "Sharp-tongued princess-senator whose home world was destroyed and who out-commands her rescuers",
         "Young elected queen who swaps places with her own decoy to lead the counterattack",
@@ -1760,7 +1782,8 @@
         "source_identity_pattern": "Two white women royals and a young male ducal heir",
         "present_body_pattern": "Human adult noble",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "M23",
@@ -1773,9 +1796,9 @@
         "war_drama"
       ],
       "core": "A hardened spy, saboteur or ex-resistance fighter who has done terrible things for a good cause gets one more impossible job: steal the plans, run the station, or make peace with the old occupiers.",
-      "look": "Design recipe: lean, alert adult with tired eyes; dark practical utility jacket, scarf or hood, fingerless gloves; a holdout pistol and a forged ID. Options: alien officer with a ridged nose bridge, a militia uniform and an ornate earring on one ear; scarred fugitive in a poncho with a crystal pendant from a lost parent; or a quiet thief in a utility coat.",
-      "engine": "Pragmatic, guarded and quietly idealistic. She hates speeches, trusts no one and argues ethics with her own handlers. The recurring joke: the most hardened operative in the rebellion is constantly forced into paperwork, peace talks and team-building with former enemies.",
-      "kit": "Infiltration, sabotage, forgery, guerrilla tactics and resilience under interrogation. Limits: haunted by past violence, wanted on several worlds, and bad at politics and trust. Companions must provide a reprogrammed security robot with no filter, a pilot and a reason to hope. Signature object: a forged identity chip or a pendant from a lost parent.",
+      "look": "Design recipe: lean, alert adult with tired eyes; dark practical utility jacket, fingerless gloves and a holdout pistol. Tell, in every panel: a dark scarf pulled down from the face and a satchel of demolition charges with small blinking timers on one hip, a rebel emblem painted on its flap. Options: alien officer with a ridged nose bridge, a militia uniform and an ornate earring on one ear; scarred fugitive in a poncho with a crystal pendant from a lost parent; or a quiet thief in a utility coat.",
+      "engine": "Pragmatic, guarded and quietly idealistic. She hates speeches, trusts no one and argues ethics with her own handlers. The recurring joke: every 'one last job' turns into a harder one mid-mission: the plans are in the other tower, the extraction ship belongs to the enemy, and the old occupiers she came to sabotage are suddenly the ones who need rescuing.",
+      "kit": "Infiltration, sabotage, forgery, guerrilla tactics and resilience under interrogation. Limits: haunted by past violence, wanted on several worlds, and bad at politics and trust. Companions must provide a reprogrammed security robot with no filter, a pilot and a reason to hope. Signature object: a satchel of timed charges.",
       "variants": [
         "Scarf-wrapped thief turned spy recruited for a one-way mission to steal an enemy's plans",
         "Fiery ex-resistance fighter now serving as first officer of a station once run by her occupiers",
@@ -1840,7 +1863,8 @@
         "source_identity_pattern": "A man, a woman and a humanoid alien woman in the anchors",
         "present_body_pattern": "Human or humanoid alien adult",
         "casting_flexibility": "Gender, ethnicity, species, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M24",
@@ -1921,7 +1945,8 @@
         "source_identity_pattern": "A faceless male super-soldier, a player-chosen male or female commander, and customisable player guardians",
         "present_body_pattern": "Augmented human in powered armour",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; the source games let players pick same-gender romances in some entries."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M25",
@@ -2002,7 +2027,8 @@
         "source_identity_pattern": "Male and female Japanese-manga pirate leads",
         "present_body_pattern": "Human adult captain",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; keep the outfit practical."
-      }
+      },
+      "era": "anime"
     },
     {
       "id": "M26",
@@ -2082,7 +2108,8 @@
         "source_identity_pattern": "White male teens and a boy in the anchors",
         "present_body_pattern": "Human teen",
         "casting_flexibility": "Gender, ethnicity and body design are selectable in original composites; preserve the teen age and keep romance off."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M27",
@@ -2097,11 +2124,11 @@
       "core": "A seasoned soldier leads a small team through a portal or a drop ship onto hostile worlds, keeps everyone alive with practical instincts and deadpan sarcasm, and has no patience for scientific jargon.",
       "look": "Design recipe: fit adult in olive or khaki field fatigues, tactical vest, cap or helmet, rifle slung across the chest; sunglasses pushed up; dog tags. Options: grey-haired colonel with a ball cap and a yo-yo, earnest young trooper in a heavy combat helmet, or a lean marine sergeant with a buzz cut.",
       "engine": "Dry wit, impatience with scientists and fierce loyalty. He interrupts long explanations by asking for the short version and gives every alien gadget a silly name. The recurring joke: he plays the dumbest person in the room while quietly being right about everything dangerous.",
-      "kit": "Small-unit tactics, firearms, survival skills, flying a scout craft and leadership under fire. Limits: little science, no diplomatic patience and bureaucratic superiors. Companions must provide a linguist-archaeologist, a scientist who explains the jargon, and a stoic alien warrior. Signature object: a cap or a battered field radio.",
+      "kit": "Small-unit tactics, firearms, survival skills, flying a scout craft and leadership under fire. Limits: little science, no diplomatic patience and superiors who second-guess every call from far away. Companions must provide a linguist-archaeologist, a scientist who explains the jargon, and a stoic alien warrior. Signature object: a cap or a battered field radio.",
       "variants": [
         "Sardonic grey-haired colonel leading a four-person team through an ancient ring portal",
         "Earnest young trooper drafted into a war against giant bugs who rises to lead his squad",
-        "No-nonsense woman marine sergeant who rolls her eyes at every briefing"
+        "No-nonsense woman marine sergeant who rolls her eyes at every pep talk"
       ],
       "anchors": [
         {
@@ -2151,7 +2178,8 @@
         "source_identity_pattern": "White American male soldiers in the anchors",
         "present_body_pattern": "Human adult soldier",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "M28",
@@ -2163,10 +2191,10 @@
         "station_drama",
         "diplomacy"
       ],
-      "core": "The commander of a frontier space station at the crossroads of empires juggles diplomats, smugglers, refugees, prophecies and the occasional war, all before the morning briefing.",
-      "look": "Design recipe: solid, commanding adult; shaved head and goatee, or neat hair going grey at the temples; formal station uniform with the jacket worn open; a baseball or a desk toy in hand; a big window onto the docking ring behind. Options: a bearded commander who keeps a ball on the desk, a boyish captain with a warm grin, or a steady woman commander with a clipped voice.",
+      "core": "The commander of a frontier space station at the crossroads of empires juggles diplomats, smugglers, refugees, prophecies and the occasional war, all before breakfast.",
+      "look": "Design recipe: solid, commanding adult; shaved head and goatee, or neat hair going grey at the temples; formal station uniform with the jacket worn open; a baseball tossed from hand to hand; a big window onto the docking ring behind. Options: a bearded commander who always has a ball in his fist, a boyish captain with a warm grin, or a steady woman commander with a clipped voice.",
       "engine": "Patient authority stretched to breaking point by a station full of competing peoples, merchants and ambassadors. He gives great speeches, cooks for his friends, and loses his temper spectacularly only when someone threatens the station's families. The recurring joke: every 'quiet week' on the station becomes an interstellar incident by lunch.",
-      "kit": "Station command, diplomacy, tactics, local politics and the respect of rival powers. Limits: cannot leave the station, answers to distant superiors, and is juggling everyone's agendas. Companions must provide security, engineering, medicine and someone who knows the black market. Signature object: a baseball or a commander's desk ornament.",
+      "kit": "Station command, diplomacy, tactics, local politics and the respect of rival powers. Limits: cannot leave the station, answers to distant superiors, and is juggling everyone's agendas. Companions must provide security, engineering, medicine and someone who knows the black market. Signature object: a scuffed baseball.",
       "variants": [
         "Widowed commander who becomes the reluctant religious figurehead of the local faith",
         "Captain who takes over a diplomatic station and ends up leading a grand alliance",
@@ -2219,7 +2247,8 @@
         "source_identity_pattern": "A Black American male commander and a white American male commander",
         "present_body_pattern": "Human adult officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P01",
@@ -2234,7 +2263,7 @@
       "core": "The enormous fur-covered first mate who flies, fixes and fights beside the captain, and whose roars only the captain fully understands.",
       "look": "Design recipe: a head and a half taller than anyone aboard, covered in long shaggy fur in brown, russet, slate grey or cream. Long arms, big careful hands, and a heavy tool harness or ammunition belt slung across the chest. A spanner clipped at the hip and one oversized weapon or welding torch as the role prop. Brows, teeth and posture do the talking.",
       "engine": "Loyal, protective and short-tempered with stubborn machines and bullies; gentle with the young and the small. He speaks only in growls, roars and warbles that the captain translates with suspicious selectivity. The running joke: everyone has learned to let him win at board games, and every translation somehow makes the captain sound reasonable.",
-      "kit": "Co-piloting, heavy lifting, hot-wiring under fire and close-quarters brawling. He cannot charm officials or pass a customs desk without a translator, and air ducts and delicate diplomacy are not his arena. Signature object: a battered bolt-thrower, a tool harness, or a much-repaired co-pilot seat that only fits him.",
+      "kit": "Co-piloting, engine repairs with big careful hands, heavy lifting, hot-wiring under fire and close-quarters brawling. He cannot talk his way past a checkpoint guard without a translator, and air ducts and delicate diplomacy are not his arena. Signature object: a battered bolt-thrower, a tool harness, or a much-repaired co-pilot seat that only fits him.",
       "variants": [
         "Shaggy giant who growls opinions and hugs too hard.",
         "Bark-skinned, moss-tufted giant who says one three-word phrase in endless tones of meaning.",
@@ -2276,8 +2305,9 @@
       ],
       "default_species": "furry_giant_alien",
       "functions": [
-        "frontline",
-        "piloting"
+        "piloting",
+        "tech",
+        "frontline"
       ],
       "signature_family": "furry_giant_copilot",
       "premise_cost": 0,
@@ -2302,7 +2332,8 @@
         "source_identity_pattern": "Male-coded giant furred or plant-bodied aliens with nonverbal or minimal speech",
         "present_body_pattern": "Towering humanoid alien with fur, bark or shaggy hide",
         "casting_flexibility": "Any gender; fur colour, texture and head shape are free; keep the translator relationship and the gentle-giant contrast."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P02",
@@ -2316,8 +2347,8 @@
       ],
       "core": "A humanoid service robot fluent in countless languages and protocols, who narrates the crew's peril in real time and is ignored.",
       "look": "Design recipe: slim humanoid robot with stiff knees and elbows, a smooth faceplate with two round glowing eyes, and plating in polished brass, pearl white, silver or copper. Fussy hand gestures, a slight forward lean, and one dented or mismatched replacement limb from earlier adventures. Role prop: a translation module, an etiquette manual or a serving tray.",
-      "engine": "Anxious, proper and devoted, he wants everyone to follow procedure and survive the afternoon. He calculates and announces the odds of disaster, complains about being dragged along, and is always right about the exact way things will go wrong. The joke: his warnings arrive in perfect formal grammar while everyone else is already running.",
-      "kit": "Translation, etiquette, customs forms and talking to other machines; he can interface with a computer in a pinch. Useless in a fight, hopeless on rough terrain, and frequently switched off, dismantled or carried in a sack. Signature object: a polishing cloth, a recited count of languages in the millions, or a scar where a restraining bolt once sat.",
+      "engine": "Anxious, proper and devoted, he wants everyone to mind their manners and survive the afternoon. He calculates and announces the odds of disaster, complains about being dragged along, and is always right about the exact way things will go wrong. The joke: his warnings arrive in perfect formal grammar while everyone else is already running.",
+      "kit": "Translation, etiquette, greeting rituals and talking to other machines; he can interface with a computer in a pinch. Useless in a fight, hopeless on rough terrain, and frequently switched off, dismantled or carried in a sack. Signature object: a polishing cloth, a recited count of languages in the millions, or a scar where a restraining bolt once sat.",
       "variants": [
         "Gold-toned butler robot who apologises to doors.",
         "Square-headed valet robot racked with guilt and obsessed with cleaning.",
@@ -2383,7 +2414,8 @@
         "source_identity_pattern": "Male- or female-voiced humanoid service robots",
         "present_body_pattern": "Slim humanoid robot with a stylised face",
         "casting_flexibility": "Voice gender, plating colour and silhouette are free; keep the etiquette role and the narrated panic."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P03",
@@ -2475,7 +2507,8 @@
         "source_identity_pattern": "Wordless or near-wordless small robots, usually male-coded",
         "present_body_pattern": "Small wheeled, legged or hovering robot",
         "casting_flexibility": "Shape, colour and voice-noise are free; keep it wordless and smaller than the humans."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P04",
@@ -2555,7 +2588,8 @@
         "source_identity_pattern": "Male and female humanoid aliens from logic-centred cultures",
         "present_body_pattern": "Human-shaped body with pointed ears and upswept brows",
         "casting_flexibility": "Any gender, age or skin tone; the ears and brows are the species tell, logic is the role, not the species."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P05",
@@ -2638,7 +2672,8 @@
         "source_identity_pattern": "Middle-aged and older male physicians in the best-known examples",
         "present_body_pattern": "Ordinary adult human, often weathered",
         "casting_flexibility": "Any gender or background; keep the age, the exasperation and the bedside honesty."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P06",
@@ -2651,9 +2686,9 @@
         "workplace"
       ],
       "core": "The chief engineer who coaxes impossible performance out of a ship held together by sealant and pride, while insisting it can't be done.",
-      "look": "Design recipe: sturdy build, grease to the elbows, coverall or engineering tunic with a tool belt and a diagnostic pad. Practical hair: cropped, braided or bundled under a cap. Goggles or a face shield pushed up on the forehead and one burn-scarred glove.",
+      "look": "Design recipe: sturdy build, grease to the elbows, engineering coverall. Tell, in every panel: a chief's gold-striped insignia on the collar, a heavy tool harness crossing the chest hung with spanners and a plasma torch, and a welding visor flipped up on the forehead. Practical hair: cropped, braided or bundled under a cap; one burn-scarred glove.",
       "engine": "Proud, stressed and in love with the engines. The joke: quotes wildly padded repair estimates so the captain is amazed when the work arrives early, and announces that the ship can't take much more just before it takes a great deal more.",
-      "kit": "Repairs, power rerouting, jury-rigging, engine tuning and damage control; brilliant below decks, clumsy in politics. Signature object: a cherished diagnostic tool, a dented mug, or a bottle saved for the day the engines purr.",
+      "kit": "Repairs, power rerouting, jury-rigging, engine tuning and damage control; brilliant below decks, clumsy in politics. Signature object: a cherished hand-forged spanner, a dented mug, or a bottle saved for the day the engines purr.",
       "variants": [
         "Burr-voiced veteran engineer who pads every estimate and calls the ship 'she'.",
         "Hot-tempered half-alien engineer who thumps consoles until they work.",
@@ -2730,7 +2765,8 @@
         "source_identity_pattern": "Male and female engineers, human and alien",
         "present_body_pattern": "Practical working adult in coveralls or an environment suit",
         "casting_flexibility": "Any gender, species or accent; keep the padded estimate and the love for the engine."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P07",
@@ -2811,7 +2847,8 @@
         "source_identity_pattern": "Mostly young women mechanics, plus a male junior engineer",
         "present_body_pattern": "Ordinary adult human or cyborg",
         "casting_flexibility": "Any gender; keep youth, warmth and grease."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P08",
@@ -2822,10 +2859,10 @@
         "military",
         "adventure"
       ],
-      "core": "The squadron's best pilot and worst listener, who wins dogfights by breaking every rule in the briefing.",
+      "core": "The squadron's best pilot and worst listener, who wins dogfights by breaking every rule in the flight plan.",
       "look": "Design recipe: lean or athletic; tousled hair, buzz cut or short ponytail. Flight suit unzipped to the waist or covered in unit patches, helmet under one arm with a hand-painted call sign. Optional: cigar, sunglasses or chewing gum. Swagger in every pose.",
       "engine": "Cocky, competitive and fiercely loyal to wingmates. Wants the kill count and the respect. The joke: disobeys orders, insults the commanding officer, gets confined to quarters, and is the only one who can fly the impossible mission.",
-      "kit": "Dogfighting, aerobatics, trick shots and morale-raising insults; bad at discipline, patience and paperwork. Signature object: a call-sign helmet, a lucky charm, or a deck of cards for the ready room.",
+      "kit": "Dogfighting, aerobatics, trick shots and morale-raising insults; bad at discipline, patience and waiting for clearance. Signature object: a call-sign helmet, a lucky charm, or a deck of cards for the hangar.",
       "variants": [
         "Brash woman ace with a cigar and a temper.",
         "Reckless, jittery wingman who counts kills out loud and races everyone home.",
@@ -2890,7 +2927,8 @@
         "source_identity_pattern": "Male and female human fighter pilots",
         "present_body_pattern": "Athletic adult human",
         "casting_flexibility": "Any gender or background; keep the call sign and the insubordination."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P09",
@@ -2970,7 +3008,8 @@
         "source_identity_pattern": "Male human pilots in the best-known examples",
         "present_body_pattern": "Ordinary adult human, sometimes with mobility aids",
         "casting_flexibility": "Any gender, body or disability; keep the jokes and the impossible flying."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P10",
@@ -3049,7 +3088,8 @@
         "source_identity_pattern": "Male human and anthropomorphic-animal pilots",
         "present_body_pattern": "Older adult human or furred humanoid",
         "casting_flexibility": "Any gender or species; keep the age, the repeated advice and the care for the rookies."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P11",
@@ -3120,7 +3160,8 @@
         "source_identity_pattern": "Large male humanoid alien warriors",
         "present_body_pattern": "Huge muscular humanoid with markings",
         "casting_flexibility": "Any gender or skin pattern; literal-mindedness is personal, never a species joke."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P12",
@@ -3200,7 +3241,8 @@
         "source_identity_pattern": "Male alien warriors in the best-known examples",
         "present_body_pattern": "Heavy humanoid with ridges, crests or tusks",
         "casting_flexibility": "Any gender; the warrior culture is costume and code, never a joke about the people."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P13",
@@ -3292,7 +3334,8 @@
         "source_identity_pattern": "Male- and female-voiced shipboard AIs",
         "present_body_pattern": "Screen face, light or avatar",
         "casting_flexibility": "Voice and avatar are free; keep one consistent visual and the deadpan delivery."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P14",
@@ -3360,7 +3403,8 @@
         "source_identity_pattern": "Male holographic crewmates",
         "present_body_pattern": "Glowing projected human",
         "casting_flexibility": "Any gender or appearance; keep the projection tell and the grievance about being switched off."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P15",
@@ -3441,7 +3485,8 @@
         "source_identity_pattern": "Male-presenting androids and machine people",
         "present_body_pattern": "Humanoid synthetic body",
         "casting_flexibility": "Any gender presentation; keep the curiosity about humanity and the literal joke."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P16",
@@ -3523,7 +3568,8 @@
         "source_identity_pattern": "Male-coded robots",
         "present_body_pattern": "Tall, slab-shaped or small robot",
         "casting_flexibility": "Voice, size and shape are free; keep the deadpan odds and the honesty."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P17",
@@ -3591,7 +3637,8 @@
         "source_identity_pattern": "Male-coded robots",
         "present_body_pattern": "Industrial or combat robot",
         "casting_flexibility": "Voice and shape are free; keep the greed and the hidden loyalty."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P18",
@@ -3603,9 +3650,9 @@
         "military"
       ],
       "core": "A palm-sized floating drone, or an AI riding in the hero's armour, that knows the history of everything, chatters constantly, and has to be carried.",
-      "look": "Design recipe: a small floating shell of rotating geometric plates around one glowing eye, or a small holographic figure projected from a data chip or wrist unit. Blue, white or soft-gold light; it hovers at shoulder height.",
+      "look": "Design recipe: a helmet-sized floating shell of rotating geometric plates around one glowing eye, or a small holographic figure projected from a data chip or wrist unit. Blue, white or soft-gold light; it hovers at shoulder height.",
       "engine": "Chatty, curious, protective and a little smug. Wants to keep its partner alive. The joke: supplies lore no one asked for, names every enemy wrongly, and gets stuffed into a pocket during gunfights.",
-      "kit": "Scanning, translation, opening doors, mapping and holding the mission files. Cannot fight, is easily stolen, and must stay near its partner. Signature object: the shell, the chip, or the light.",
+      "kit": "Scanning, translation, opening doors, mapping and carrying the mission's star maps. Cannot fight, is easily stolen, and must stay near its partner. Signature object: the shell, the chip, or the light.",
       "variants": [
         "Floating shell companion that patches its partner up and never stops talking.",
         "Holographic battle intelligence on a chip, riding in a soldier's helmet.",
@@ -3660,7 +3707,8 @@
         "source_identity_pattern": "Male- and female-voiced personal AIs",
         "present_body_pattern": "Floating drone or small hologram",
         "casting_flexibility": "Voice and form are free; keep the bond to one partner."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P19",
@@ -3740,7 +3788,8 @@
         "source_identity_pattern": "Teen apprentices of both genders, human and alien; an adult alien example",
         "present_body_pattern": "Teen human or humanoid alien",
         "casting_flexibility": "Any gender or species; teen default keeps romance off; an adult variant is available."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P20",
@@ -3819,7 +3868,8 @@
         "source_identity_pattern": "Elderly male mentors, human and alien",
         "present_body_pattern": "Older human or tiny ancient alien",
         "casting_flexibility": "Any gender, species or size; keep age, riddles and the surprising combat skill."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P21",
@@ -3900,7 +3950,8 @@
         "source_identity_pattern": "Male retainers to heirs and queens",
         "present_body_pattern": "Adult human warrior",
         "casting_flexibility": "Any gender; keep the oath and the person being protected."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P22",
@@ -3989,7 +4040,8 @@
         "source_identity_pattern": "Male and female human marines",
         "present_body_pattern": "Broad armoured adult human",
         "casting_flexibility": "Any gender or background; keep rank, gruffness and care."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P23",
@@ -4059,7 +4111,8 @@
         "source_identity_pattern": "Male human soldiers",
         "present_body_pattern": "Wiry adult human",
         "casting_flexibility": "Any gender or background; keep the bravado-to-panic-to-courage arc."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P24",
@@ -4128,7 +4181,8 @@
         "source_identity_pattern": "Female empaths, human-alien and alien",
         "present_body_pattern": "Human or humanoid with antennae or large eyes",
         "casting_flexibility": "Any gender or species; keep kindness and the awkward announcement."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P25",
@@ -4145,7 +4199,7 @@
       "engine": "Charming, self-interested and secretly decent. Wants money, a way out of debt, or a ship of their own. The joke: every plan involves a bet, every bet puts the ship up as collateral, and they are always wounded that the crew doesn't trust them.",
       "kit": "Negotiation, gambling, forgery, disguise and pickpocketing; unreliable under loyalty tests. Signature object: a deck of cards, a cape, a boot pistol, or a list of creditors.",
       "variants": [
-        "Caped gambler-administrator who once lost a ship in a card game.",
+        "Caped gambler who runs a floating city and once lost a ship in a card game.",
         "Gambling bounty hunter with enormous debts and no memory of her past.",
         "Cheerful thief who keeps 'borrowing' the crew's ship."
       ],
@@ -4209,7 +4263,8 @@
         "source_identity_pattern": "Male and female human rogues",
         "present_body_pattern": "Stylish adult human",
         "casting_flexibility": "Any gender or background; keep the charm and the inevitable betrayal-and-return."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P26",
@@ -4291,7 +4346,8 @@
         "source_identity_pattern": "Teen girl and adult woman hackers in the best-known examples",
         "present_body_pattern": "Adult or teen human",
         "casting_flexibility": "Any gender or age band; teen casting switches romance off."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P27",
@@ -4306,7 +4362,7 @@
       "core": "A tiny creature child with a mysterious power whom the gruff lead swore to protect, and who keeps eating things it shouldn't.",
       "look": "Design recipe: knee-high or smaller, toddler proportions; huge ears or a sprouting leafy head, enormous dark eyes, a little robe or a floating cradle, three-fingered hands.",
       "engine": "Curious, mischievous and mostly wordless. Wants food, toys and the lead's attention. The joke: eats the rare specimen, presses the forbidden button, and saves everyone with a power it shouldn't have.",
-      "kit": "A hidden power that exhausts it, a talent for attracting bounty hunters, and no ability to fend for itself. Signature object: a knob pulled from the ship's controls, a hovering cradle, or a stuffed toy.",
+      "kit": "A hidden power that exhausts it, a wide-eyed stare that melts hostile strangers, a talent for attracting bounty hunters, and no ability to fend for itself. Signature object: a knob pulled from the ship's controls, a hovering cradle, or a stuffed toy.",
       "variants": [
         "Big-eared foundling of an ancient species with mind powers.",
         "Sprouting seedling version of the crew's giant who dances when no one is looking.",
@@ -4337,7 +4393,8 @@
       "default_species": "small_creature",
       "functions": [
         "utility",
-        "support"
+        "support",
+        "social"
       ],
       "signature_family": "tiny_foundling",
       "premise_cost": 1,
@@ -4354,13 +4411,15 @@
         "bounty_hunt",
         "misfit_heroes",
         "smuggler_freighter",
-        "frontier_crew"
+        "frontier_crew",
+        "away_team"
       ],
       "identity_notes": {
         "source_identity_pattern": "Infant or child-like small creatures",
         "present_body_pattern": "Tiny nonhuman creature",
         "casting_flexibility": "Species shape is free; always child-coded, always protected, romance off."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P28",
@@ -4451,7 +4510,8 @@
         "source_identity_pattern": "Real-world pets in space, plus one telepathic dog",
         "present_body_pattern": "Ordinary dog, cat or small creature",
         "casting_flexibility": "Species, breed and colour are free; keep it an animal, not a speaking person."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P29",
@@ -4532,7 +4592,8 @@
         "source_identity_pattern": "Female alien and human soldiers or warriors",
         "present_body_pattern": "Humanoid with cybernetics or alien features",
         "casting_flexibility": "Any gender or species; keep the score-keeping rivalry."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P30",
@@ -4544,9 +4605,9 @@
         "drama"
       ],
       "core": "A soldier or drone from the enemy's ranks who broke free and joined the crew, still learning who they are without orders.",
-      "look": "Design recipe: a once-uniformed soldier now in mismatched borrowed clothes, or a sleek suit with traces of implants at the brow and hand. A serial number on a tag. Wide eyes or rigid posture.",
+      "look": "Design recipe: rigid posture and wide, watchful eyes; borrowed crew clothes that don't quite fit. Tell, in every panel: one plate of the enemy's armour still strapped over one shoulder, its insignia scratched off. Options: a buzz-cut ex-trooper, a defector with traces of implants at the brow and hand, or a synthetic agent who looks entirely human.",
       "engine": "Earnest, rigid or awkward. Wants to atone and belong. The joke: still salutes by reflex and critiques the crew's efficiency in the old enemy's terms.",
-      "kit": "Insider knowledge, discipline, training and codes; distrusted by everyone at first, and old conditioning may surface. Signature object: a serial number, an old helmet or a cybernetic eyepiece.",
+      "kit": "Insider knowledge, discipline, training and codes; distrusted by everyone at first, and old conditioning may surface. Signature object: the old armour plate with its insignia scratched off.",
       "variants": [
         "Former foot soldier who walked away from the line.",
         "Ex-member of a hive collective, efficient and blunt.",
@@ -4611,7 +4672,8 @@
         "source_identity_pattern": "Male and female human, cyborg and synthetic defectors",
         "present_body_pattern": "Adult human or cyborg",
         "casting_flexibility": "Any gender or background; keep the lost uniform and the reflexes."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P31",
@@ -4702,7 +4764,8 @@
         "source_identity_pattern": "Male and female human mercenaries; one small furred alien",
         "present_body_pattern": "Big human or small furred alien",
         "casting_flexibility": "Any gender, size or species; keep the love for the gun."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P32",
@@ -4713,10 +4776,10 @@
         "military",
         "adventure"
       ],
-      "core": "A long-range marksman who never misses, never stops fine-tuning, and always has a quip ready from the perch.",
+      "core": "A long-range marksman who never misses, never stops fine-tuning the ship's guns, and always has a quip ready from the perch.",
       "look": "Design recipe: tall and lean; scope eyepiece or visor; muted armour and a long rifle. An avian, plated alien face with one scarred side, or a fully helmeted soldier.",
       "engine": "Cool, dry and loyal. Wants a clear shot and justice. The joke: always busy recalibrating something when the crew wants to talk, and keeps a running kill tally against the captain.",
-      "kit": "Long-range shooting, overwatch and scouting; weak in close quarters. Signature object: a scoped rifle, a visor, or a scorecard.",
+      "kit": "Long-range shooting, overwatch, and calibrating weapons and targeting systems until they are perfect; weak in close quarters. Signature object: a scoped rifle, a calibration tool kit, or a scorecard.",
       "variants": [
         "Plated alien ex-cop sniper who is always tuning the main gun.",
         "Quiet armoured marksman who is calm while everything falls.",
@@ -4747,8 +4810,8 @@
       ],
       "default_species": "humanoid_alien",
       "functions": [
-        "damage",
-        "utility"
+        "tech",
+        "damage"
       ],
       "signature_family": "sharpshooter",
       "premise_cost": 0,
@@ -4772,7 +4835,8 @@
         "source_identity_pattern": "Male alien and human marksmen",
         "present_body_pattern": "Lean humanoid alien or armoured human",
         "casting_flexibility": "Any gender or species; keep the calibrating and the calm."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P33",
@@ -4786,8 +4850,8 @@
       ],
       "core": "A navigator whose mind is wired into the ship itself: feels its pain, reads strange stars, and can't leave the console.",
       "look": "Design recipe: either a large many-armed creature built into a control nest at the heart of the ship, or a serene figure with long hair in a flowing suit, sitting in a fluid-filled pod. Glowing threads connect them to the ship.",
-      "engine": "Gentle, harried and devoted. Wants the ship and crew safe. The joke: runs a dozen systems at once while answering four crewmates' complaints, and reports the ship's feelings like weather.",
-      "kit": "Navigation, ship systems and an eerie foresight; immobile or tied to the ship, and fragile when the ship is hurt. Signature object: a control nest, a navigation pod or a cup of tea.",
+      "engine": "Gentle, harried and devoted. Wants the ship and crew safe. The joke: runs a dozen systems at once while answering four crewmates' demands, and reports the ship's feelings like weather.",
+      "kit": "Navigation, running every ship system at once, diagnosing faults by feel, and an eerie foresight; immobile or tied to the ship, and fragile when the ship is hurt. Signature object: a control nest, a navigation pod or a cup of tea.",
       "variants": [
         "Many-armed creature bonded to a living ship.",
         "Quiet artificial navigator who also cooks for the crew.",
@@ -4828,7 +4892,7 @@
       "default_species": "creature_alien",
       "functions": [
         "piloting",
-        "utility"
+        "tech"
       ],
       "signature_family": "ship_bonded_navigator",
       "premise_cost": 1,
@@ -4851,7 +4915,8 @@
         "source_identity_pattern": "Male creature navigators and a female android navigator",
         "present_body_pattern": "Large creature or serene humanoid tied to the ship",
         "casting_flexibility": "Any gender or form; keep the bond and the immobility."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P34",
@@ -4930,7 +4995,8 @@
         "source_identity_pattern": "Female and male human linguists",
         "present_body_pattern": "Ordinary adult human",
         "casting_flexibility": "Any gender or background; keep the language gift."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P35",
@@ -5010,7 +5076,8 @@
         "source_identity_pattern": "Male and female human scientists and an alien scientist",
         "present_body_pattern": "Adult human or humanoid alien",
         "casting_flexibility": "Any gender or species; keep the verbal overflow."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P36",
@@ -5025,7 +5092,7 @@
       "core": "The junior officer who knows every regulation, desperately wants a promotion, and is permanently assigned to the night shift.",
       "look": "Design recipe: neat young adult; fresh uniform, rank pin polished; slicked hair, curls or a high bun. A data pad clutched to the chest and shoulders up by the ears.",
       "engine": "Anxious, earnest and ambitious. Wants a promotion. The joke: quotes regulations in a crisis, panics, then excels; when finally promoted, still gets the worst duties.",
-      "kit": "Procedures, operations and sensors; inexperience and panic. Signature object: a regulation manual, a practice recording of a captain's log, or a clarinet.",
+      "kit": "Operations, sensors and emergency drills; inexperience and panic. Signature object: a polished rank pin, a practice recording of a captain's log, or a clarinet.",
       "variants": [
         "Rule-quoting junior on the lower decks.",
         "Bubbly cadet who overshares and talks too fast.",
@@ -5101,7 +5168,8 @@
         "source_identity_pattern": "Young male and female officers",
         "present_body_pattern": "Young adult human or humanoid",
         "casting_flexibility": "Any gender or background; keep the ambition and the panic-then-competence."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P37",
@@ -5182,7 +5250,8 @@
         "source_identity_pattern": "Male human crewmen",
         "present_body_pattern": "Ordinary adult human",
         "casting_flexibility": "Any gender or background; keep the red tunic and the genre awareness."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P38",
@@ -5262,7 +5331,8 @@
         "source_identity_pattern": "Teen and child boys",
         "present_body_pattern": "Teen human",
         "casting_flexibility": "Any gender or background; romance off; keep the ward relationship and the brilliance."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P39",
@@ -5331,7 +5401,8 @@
         "source_identity_pattern": "Male alien and cyborg cooks",
         "present_body_pattern": "Compact alien or big cyborg",
         "casting_flexibility": "Any gender or species; keep the food and the morale."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P40",
@@ -5344,9 +5415,9 @@
         "drama"
       ],
       "core": "The senior non-com who actually keeps the ships running, takes every disaster personally, and suffers with dignity.",
-      "look": "Design recipe: burly or wiry; sleeves rolled; coverall with a chief's patch; stubble; tool belt and clipboard; tired eyes.",
+      "look": "Design recipe: burly or wiry; sleeves rolled; coverall with a hangar-crew patch; stubble; a tool belt and a heavy spanner over one shoulder; tired eyes.",
       "engine": "Practical, dryly funny and put-upon. Wants one quiet day. The joke: everything happens to him (kidnapped, aged, imprisoned) and he still turns up for shift.",
-      "kit": "Hangar deck management, repairs, crew handling and operations; not an officer, so he can't overrule anyone. Signature object: a clipboard, a dartboard or a model ship.",
+      "kit": "Hangar deck management, repairs, crew handling and operations; not an officer, so he can't overrule anyone. Signature object: a heavy spanner, a dartboard or a model ship.",
       "variants": [
         "Everyman operations chief with a dartboard.",
         "Hangar chief who keeps the fighters flying.",
@@ -5402,7 +5473,8 @@
         "source_identity_pattern": "Male human chiefs",
         "present_body_pattern": "Working adult human",
         "casting_flexibility": "Any gender or background; keep the suffering and the competence."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P41",
@@ -5492,7 +5564,8 @@
         "source_identity_pattern": "Male and female human officers",
         "present_body_pattern": "Adult human",
         "casting_flexibility": "Any gender or background; keep the deadpan loyalty."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P42",
@@ -5503,10 +5576,10 @@
         "military",
         "comedy"
       ],
-      "core": "The alien admiral or first officer whose instincts for danger are biological, and whose warnings come just as the trap closes.",
+      "core": "The alien science officer or admiral whose instincts for danger are biological, backed by a sensor sweep, and whose warnings come just as the trap closes.",
       "look": "Design recipe: a tall alien with a domed, fish-like head and big round eyes, or a lanky hooved figure with neck frills that rise in alarm. Naval uniform with rank stripes and clasped hands.",
       "engine": "Cautious, courteous and brave despite fear. Wants everyone to retreat. The joke: declares the obvious ambush a trap a beat too late, or their danger frills pop up whenever the captain says 'easy'.",
-      "kit": "Fleet tactics, threat analysis and command; overcautious. Signature object: a tactical display, a command chair or a calm hand gesture.",
+      "kit": "Sensor sweeps, threat analysis, fleet tactics and command; overcautious. Signature object: a sensor wand, a command chair or a calm hand gesture.",
       "variants": [
         "Fish-headed admiral who names the ambush aloud.",
         "Prey-species first officer whose danger-sense frills unfurl.",
@@ -5537,8 +5610,8 @@
       ],
       "default_species": "aquatic_alien",
       "functions": [
-        "control",
-        "support"
+        "tech",
+        "control"
       ],
       "signature_family": "trap_sensing_tactician",
       "premise_cost": 0,
@@ -5561,7 +5634,8 @@
         "source_identity_pattern": "Male alien officers",
         "present_body_pattern": "Tall fish-like or hooved humanoid alien",
         "casting_flexibility": "Any gender or species; caution is personal, never a species joke."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P43",
@@ -5573,10 +5647,10 @@
         "drama",
         "comedy"
       ],
-      "core": "The station's security chief who distrusts everyone, especially the trader who runs the bar, and knows every corridor.",
+      "core": "The station's security chief who distrusts everyone, especially the trader who runs the bar, and knows every corridor, lock and conduit.",
       "look": "Design recipe: stocky; a smooth, unfinished-looking face for the shapeshifter, or a shaved head and a leather jacket; security uniform; a stun pistol; optionally a pail by the desk.",
       "engine": "Suspicious, rigid, sardonic and secretly romantic. Wants order. The joke: arrests the same trader every week, and insists he has no friends while everyone knows he is theirs.",
-      "kit": "Investigation, security and interrogation; shapeshifting in the default variant, with a need to revert to liquid and rest in a pail. Signature object: a pail, a badge, or a list of suspects.",
+      "kit": "Investigation, security systems, locks and sensors; in the default variant it shapeshifts and pours itself through a sealed conduit to reach the fault, then must revert to liquid and rest in a pail. Signature object: a pail, a badge, or a ring of master keys.",
       "variants": [
         "Shapeshifting constable who reverts to liquid and sleeps in a pail.",
         "Wisecracking security chief who loves old cartoons and motorcycles.",
@@ -5616,8 +5690,8 @@
       ],
       "default_species": "shapeshifter",
       "functions": [
-        "control",
-        "utility"
+        "tech",
+        "control"
       ],
       "signature_family": "station_security_chief",
       "premise_cost": 1,
@@ -5640,7 +5714,8 @@
         "source_identity_pattern": "Male security chiefs, shapeshifting and human",
         "present_body_pattern": "Shapeshifter or adult human",
         "casting_flexibility": "Any gender or body; keep the suspicion and the hidden heart."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "P44",
@@ -5719,7 +5794,8 @@
         "source_identity_pattern": "Young adult women royals",
         "present_body_pattern": "Adult human",
         "casting_flexibility": "Any gender; keep the rank, the commandeering and the blaster."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "P45",
@@ -5799,7 +5875,8 @@
         "source_identity_pattern": "Young adult women telepaths",
         "present_body_pattern": "Adult human",
         "casting_flexibility": "Any gender or background; keep the fragility and the eerie truth."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N01",
@@ -5812,7 +5889,7 @@
         "mystic",
         "comedy"
       ],
-      "core": "The empire's armoured enforcer sweeps onto the bridge to a soundtrack of mechanical breathing and makes every officer regret their latest status report.",
+      "core": "The empire's armoured enforcer sweeps onto the bridge to a soundtrack of mechanical breathing and makes every officer regret their latest piece of bad news.",
       "look": "Design recipe: a towering armoured silhouette, or a deliberately short one dwarfed by an oversized helmet. Full-face mask with a breathing grille, layered dark robes or plate, a long cloak that billows indoors. Palette options: black and gunmetal, oxblood and charcoal, or bone-white and ash. Role props: a glowing energy blade on the belt and a chest box of blinking lights. Mix the options; never combine one famous villain's exact helmet shape, chest panel and colours.",
       "engine": "Absolute menace undercut by acoustics: every pause fills with loud, rasping breath, so he can never whisper or sneak up on anyone. He answers failure with a raised hand and an invisible grip on a subordinate's collar, then sighs when the next officer fails too. The joke is the gap between cosmic dread and petty tantrums: he slashes a console when the build goes red, or his visor slams shut mid-threat.",
       "kit": "Telekinetic intimidation, duelling, and the authority to commandeer any ship or officer. Limits: the mask fogs, the cloak snags in doors, the breathing gives away his position, and he still answers to someone in a bigger chair. Signature object: the breathing grille, or a melted old helmet kept on a shelf like a shrine.",
@@ -5882,7 +5959,8 @@
         "source_identity_pattern": "Male human or human-cyborg villains in all anchors; the parody anchor is a short man in an oversized helmet.",
         "present_body_pattern": "Armoured humanoid with the face fully hidden; any adult body can be inside.",
         "casting_flexibility": "Gender, build and height are free because the mask covers the face; keep the breathing, cloak and armour as the recognisers."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N02",
@@ -5962,7 +6040,8 @@
         "source_identity_pattern": "Older male rulers in all three anchors; the pulp anchor has been widely criticised for 'Yellow Peril' Orientalist styling.",
         "present_body_pattern": "Human or humanoid ruler, elderly or middle-aged.",
         "casting_flexibility": "Any gender or background; never use Orientalist costume, moustache or make-up coding for the tyrant."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N03",
@@ -5977,7 +6056,7 @@
       "core": "The empire's best fleet tactician, who predicts the rebels' next move from their artwork and never raises his voice.",
       "look": "Design recipe: tall, straight-backed and immaculate in a pale, slate or black uniform with a high collar, rank bar and gloves held behind the back. Options: an alien with unusual skin and glowing eyes, a gaunt silver-haired human with hollow cheeks, or a caped supreme commander with tinted skin and a sneer. Role prop: a holographic gallery of enemy sculptures on the flag bridge.",
       "engine": "Polite, curious and three moves ahead. He compliments the crew's ingenuity while closing the trap, and his officers fear and adore him in equal measure. The joke: he deduces an entire strategy from one doodle in a commit message, yet is genuinely baffled by improvisation that makes no sense.",
-      "kit": "Fleet command, intelligence analysis, and the authority to overrule the dark lord's tantrums. Limits: he plays by his own code, depends on accurate reports, and respects a worthy foe enough to let them go once. Signature object: one piece of enemy art on a pedestal.",
+      "kit": "Fleet command, intelligence analysis, the study of enemy art and the authority to overrule the dark lord's tantrums. Limits: he plays by his own code, depends on accurate scouting, and respects a worthy foe enough to let them go once. Signature object: a small carved figure from the enemy's home world, turned over in a gloved hand while he names their next move.",
       "variants": [
         "Alien strategist who reads whole cultures through their art",
         "Cold human governor of the planet-killer station who holds the enforcer's leash",
@@ -6041,7 +6120,8 @@
         "source_identity_pattern": "Male in all anchors: a blue-skinned alien, an older human, an alien supreme leader.",
         "present_body_pattern": "Tall humanoid in uniform, human or alien.",
         "casting_flexibility": "Any gender, species or background; keep the calm, the uniform and the art obsession, and never copy one admiral's exact skin, eye and uniform combination."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N04",
@@ -6122,7 +6202,8 @@
         "source_identity_pattern": "Male bosses: a giant slug-like alien, a slight older human, and a comedy pizza-man.",
         "present_body_pattern": "Any build or species; the throne, entourage and posture carry the role.",
         "casting_flexibility": "Any gender or species; body size never signals greed or villainy, and captives in the throne room are comic (annoyed, unhurt), never servants."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N05",
@@ -6204,7 +6285,8 @@
         "source_identity_pattern": "A female-voiced queen, mass-produced male-voiced cyborgs, and a machine intelligence.",
         "present_body_pattern": "Collective of armoured drones; the speaking face is optional.",
         "casting_flexibility": "Any voice; drones are faceless and interchangeable, and assimilation stays a sci-fi gag with no body horror on the page."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N06",
@@ -6285,7 +6367,8 @@
         "source_identity_pattern": "Male-presenting in all anchors (the Q species includes female members).",
         "present_body_pattern": "Energy being wearing a human-looking adult form by choice.",
         "casting_flexibility": "Any gender or apparent age; the being chooses its appearance, so costume changes are part of the joke."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N07",
@@ -6299,9 +6382,9 @@
         "frontier"
       ],
       "core": "The company's friendly representative who insists everyone's interests are aligned while quietly arranging for the crew to bring back the dangerous specimen.",
-      "look": "Design recipe: well-groomed adult in a too-nice suit, branded windbreaker or tailored business coat, lanyard and tablet. Options: a boyish junior executive with a confident grin, a silver-haired tycoon, or a sweet grandmotherly figurehead whose cardigan hides a hard-nosed CEO. The company logo is on everything, including the coffee cup.",
-      "engine": "Says 'I'm honestly one of the good ones' and means 'I've already sold your ship to research and development'. Turns every catastrophe into a quarterly opportunity and speaks fluent liability. The joke: the warmer the smile, the worse the clause in the contract.",
-      "kit": "Money, legal leverage, private security, and a contract the crew definitely signed. Limits: useless in a crisis, panics first, and outmanoeuvred by anyone who actually reads the fine print. Signature object: the contract, a quarterly report, or a specimen canister with a company label.",
+      "look": "Design recipe: well-groomed adult in a too-nice suit, branded windbreaker or tailored business coat, a company pin and a sealed specimen case. Options: a boyish junior executive with a confident grin, a silver-haired tycoon, or a sweet grandmotherly figurehead whose cardigan hides a ruthless streak. The company logo is on everything, including the coffee cup.",
+      "engine": "Says 'I'm honestly one of the good ones' and means 'I've already sold your ship to the weapons lab'. Turns every catastrophe into a business opportunity. The joke: the warmer the smile, the closer the crew is to whatever is waiting in the specimen crate he had them bring aboard.",
+      "kit": "Money, private security, a company ship, and a deal the crew definitely agreed to. Limits: useless in a crisis, panics first, and outmanoeuvred by anyone who records what he says. Signature object: a specimen canister with a company label.",
       "variants": [
         "Junior executive who wants a live specimen for the weapons division",
         "Ruthless trillionaire whose labs commercialise a dangerous alien substance",
@@ -6367,7 +6450,8 @@
         "source_identity_pattern": "Two male human executives and one elderly female tycoon.",
         "present_body_pattern": "Human adult in business wear.",
         "casting_flexibility": "Any gender, age or background; the suit and the smile carry the role."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N08",
@@ -6446,7 +6530,8 @@
         "source_identity_pattern": "Interchangeable masked soldiers, clones or robots; voices male-coded in the anchors.",
         "present_body_pattern": "Identical armour or robot chassis; the person inside is never seen.",
         "casting_flexibility": "Any body inside the armour; give the comic lead a distinct voice or quirk, and keep firefights slapstick with nobody hurt."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N09",
@@ -6525,7 +6610,8 @@
         "source_identity_pattern": "Male in all anchors: a human clone, a human, and a blue-skinned alien.",
         "present_body_pattern": "Armoured or long-coated humanoid; face often hidden.",
         "casting_flexibility": "Any gender or species inside the armour."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N10",
@@ -6595,7 +6681,8 @@
         "source_identity_pattern": "Male in both anchors: a human 'superman' character and an alien hybrid.",
         "present_body_pattern": "Adult humanoid, human or alien hybrid.",
         "casting_flexibility": "Any gender or background; avoid exoticising ethnicity to signal 'superhuman' menace; the grudge and the theatre carry the role."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N11",
@@ -6674,7 +6761,8 @@
         "source_identity_pattern": "Disembodied machine voices, male-coded in two anchors and synthetic in one.",
         "present_body_pattern": "No body: a lens, console or wheel.",
         "casting_flexibility": "Any voice; the menace is polite refusal, never harm to the crew on the page."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N12",
@@ -6687,8 +6775,8 @@
         "exploration"
       ],
       "core": "A spiritual leader who insists the gods (or ancient ascended beings) want the crew's cooperation, conversion or ship, and who mostly wants power.",
-      "look": "Design recipe: elderly or middle-aged; flowing ceremonial robes with a tall headdress, a floating throne-chair, or a hooded, pale missionary with a glowing staff. Chains of office, a single dangling earring, incense. Palette: gold and ochre, ivory and ember, or ash grey. Invent the symbols; never borrow real-world vestments.",
-      "engine": "Serene smile, honeyed words, and a very short temper when the miracle doesn't arrive on schedule. Quotes scripture for every decision, including the parking rules, while the faithful chant 'hallowed be the release'. The joke: the gods have never actually spoken to them, which they will never admit.",
+      "look": "Design recipe: elderly or middle-aged; flowing ceremonial robes with a tall headdress, a floating throne-chair, or a hooded, pale missionary with a glowing staff. Heavy ceremonial chains, a single dangling earring, incense. Palette: gold and ochre, ivory and ember, or ash grey. Invent the symbols; never borrow real-world vestments.",
+      "engine": "Serene smile, honeyed words, and a very short temper when the miracle doesn't arrive on schedule. Quotes scripture for every decision, including which way the crew may land, while the faithful chant 'hallowed be the release'. The joke: the gods have never actually spoken to them, which they will never admit.",
       "kit": "A fervent following, political leverage over a world, and ancient technology mistaken for divinity. Limits: the doctrine can be out-argued, believers can be persuaded, and the 'sacred' relic has a user manual. Signature object: a staff, a relic, or a scroll of prophecies.",
       "variants": [
         "Scheming planetary religious leader who smiles while plotting for power",
@@ -6754,7 +6842,8 @@
         "source_identity_pattern": "An older human woman, an alien male leader, and hooded human missionaries.",
         "present_body_pattern": "Human or humanoid adult in invented ceremonial dress.",
         "casting_flexibility": "Any gender or species; the joke is hypocrisy and power, not belief."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N13",
@@ -6769,8 +6858,8 @@
       ],
       "core": "Leader of a scruffy pirate gang who captures the crew, ransoms them, sells them out, helps them escape, and asks for a cut at every step.",
       "look": "Design recipe: weathered adult with goggles pushed up on the head, an absurd hat or a head fin; patched long coat with a fur collar and many pouches. Options: a leathery alien with chin tendrils, a blue-skinned scoundrel with a whistle-guided dart, or a half-mechanical cook with a multi-tool arm and a glowing eye. A mismatched gang crowds the background.",
-      "engine": "Effusively friendly, cheerfully mercenary, genuinely fond of the heroes, and on whichever side the profit margin is today. The joke: 'it's nothing personal, it's business', followed three panels later by a heartfelt rescue that arrives with an invoice.",
-      "kit": "A gang, a hidden base, contraband, fast ships and contacts everywhere. Limits: greed, a short loyalty half-life, and a soft heart he'd rather nobody noticed. Signature object: a trick weapon or a ledger of favours owed.",
+      "engine": "Effusively friendly, cheerfully mercenary, genuinely fond of the heroes, and on whichever side the profit margin is today. The joke: 'it's nothing personal, it's business', followed three panels later by a heartfelt rescue that arrives demanding a cut of the salvage.",
+      "kit": "A gang, a hidden base, contraband, fast ships and contacts everywhere. Limits: greed, a short loyalty half-life, and a soft heart he'd rather nobody noticed. Signature object: a trick weapon or a jar of coins he calls 'my cut'.",
       "variants": [
         "Goggled pirate boss who keeps 'renegotiating' the ransom",
         "Gruff raider captain who raised the hero and pretends he didn't care",
@@ -6836,7 +6925,8 @@
         "source_identity_pattern": "Male in all anchors: two aliens and a cyborg.",
         "present_body_pattern": "Weathered adult humanoid, alien or part-machine.",
         "casting_flexibility": "Any gender or species."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N14",
@@ -6916,7 +7006,8 @@
         "source_identity_pattern": "One man and two women, all human.",
         "present_body_pattern": "Human adult.",
         "casting_flexibility": "Any gender or background."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N15",
@@ -6929,7 +7020,7 @@
         "military"
       ],
       "core": "A handler who appears from the shadows (or from a chair facing a dying star), offers the crew a job for the greater good, and never tells the whole truth.",
-      "look": "Design recipe: composed adult in a sharp suit or an unremarkable dark coat. Options: faintly glowing cybernetic eyes and a glass of something; an antiques dealer's velvet jacket among cluttered curios; a plain black uniform with no insignia at all. Setting: a lone chair before a huge burning star, a dusty antique shop, or an office that doesn't officially exist.",
+      "look": "Design recipe: composed adult in a sharp suit or an unremarkable dark coat. Options: faintly glowing cybernetic eyes and a glass of something; an antiques dealer's velvet jacket among cluttered curios; a plain black uniform with no insignia at all. Setting: a lone chair before a huge burning star, a dusty antique shop, or a shadowed corner of the hero's own quarters.",
       "engine": "Speaks in quiet, reasonable, devastating sentences about sacrifice. Always one revelation ahead and always holding something back. The joke: the crew completes the mission perfectly, and he reveals it was only phase one; or he recruits someone by staging an elaborate fake scenario.",
       "kit": "Intelligence, funding, false identities, and the next job. Limits: needs deniable people, can't be seen to act, and his secrets eventually become the crew's problem. Signature object: a data chip, a priceless antique, or a hologram that cuts off mid-sentence.",
       "variants": [
@@ -6996,7 +7087,8 @@
         "source_identity_pattern": "Older human men in all anchors.",
         "present_body_pattern": "Human adult.",
         "casting_flexibility": "Any gender, age or background."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N16",
@@ -7009,9 +7101,9 @@
         "adventure"
       ],
       "core": "The admiral back at fleet command who appears on the main screen with new orders, no reinforcements, and a classified reason they can't explain.",
-      "look": "Design recipe: older adult in a dress uniform with too many rank pips; grey crew cut, steel-grey bun, or a calm amphibious alien face with large wide-set eyes. Flags behind the desk and transmission flicker across the image. Briefing variant: at the head of a war room, pointing at a hologram of the target.",
-      "engine": "Terse, overworked, and never fully briefing anyone. Every message begins 'I don't need to remind you' and then reminds them. The joke: the war's most famous warning, shouted about a trap, arrives one panel after the crew already noticed it.",
-      "kit": "Orders, fleet assets, intelligence summaries, and the power to cancel shore leave. Limits: far away, politically constrained, and occasionally the corrupt one behind the conspiracy. Signature object: a channel that drops right before the key detail.",
+      "look": "Design recipe: older adult in a dress uniform with too many rank pips; grey crew cut, steel-grey bun, or a calm amphibious alien face with large wide-set eyes. Flags behind them and transmission flicker across the image. Field variant: on a hangar deck before a fighter squadron, pointing at the target on a huge star chart.",
+      "engine": "Terse, overworked, and never telling anyone the whole plan. Every message begins 'I don't need to remind you' and then reminds them. The joke: the war's most famous warning, shouted about a trap, arrives one panel after the crew already noticed it.",
+      "kit": "Orders, fleet assets, intelligence, and the power to cancel shore leave. Limits: far away, politically constrained, and occasionally the corrupt one behind the conspiracy. Signature object: a channel that drops right before the key detail.",
       "variants": [
         "Gravel-voiced fleet admiral who calls in for every mission",
         "No-nonsense admiral who hands down unpopular orders and never apologises",
@@ -7076,11 +7168,12 @@
         "source_identity_pattern": "An older human man, an older human woman, and a male amphibious alien.",
         "present_body_pattern": "Older adult in uniform, human or alien.",
         "casting_flexibility": "Any gender, species or background."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N17",
-      "title": "Smooth station administrator",
+      "title": "Smooth station boss",
       "category": "world",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
@@ -7089,13 +7182,13 @@
         "comedy"
       ],
       "core": "The charming boss of a cloud city, mining colony or lawless station who welcomes the crew with a cape and a drink, and has already made a deal with whoever is chasing them.",
-      "look": "Design recipe: confident adult with excellent taste: a flowing lined cape, a high-collared silk shirt, or a sleek armoured coat; an earpiece and an aide with a headset; a lounge balcony over the station. Options: a dashing gambler-administrator with a neat moustache, or a cool-eyed station queen surrounded by music and bodyguards.",
+      "look": "Design recipe: confident adult with excellent taste: a flowing lined cape, a high-collared silk shirt, or a sleek armoured coat; an earpiece and an aide with a headset; a lounge balcony over the station. Options: a dashing gambler-baron with a neat moustache, or a cool-eyed station queen surrounded by music and bodyguards.",
       "engine": "Hospitality as negotiation: everything is fine, everything is under control, and the deal keeps getting worse. The joke: they betray the crew in panel two and rescue them in panel four, insisting both were for the good of the station, which has exactly one rule and it's about them.",
       "kit": "Docking rights, local security, markets and repair yards, and a lot of favours owed. Limits: answers to bigger powers, can't protect everyone, and loves the station more than any friendship. Signature object: the cape, a guest-suite key, or a list of station rules with one item on it.",
       "variants": [
-        "Gambler-turned-administrator who betrays an old friend, then helps them escape",
+        "Gambler-turned-city-boss who betrays an old friend, then helps them escape",
         "Untouchable queen of a lawless station with exactly one rule",
-        "Harried manager of a mining outpost juggling smugglers and inspectors"
+        "Harried boss of a mining outpost juggling smugglers and patrol ships"
       ],
       "anchors": [
         {
@@ -7146,7 +7239,8 @@
         "source_identity_pattern": "A Black human man and an alien woman.",
         "present_body_pattern": "Adult human or humanoid alien.",
         "casting_flexibility": "Any gender or background."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N18",
@@ -7159,12 +7253,12 @@
       ],
       "core": "A panel of galactic councillors, each projected as a hologram, who hear the crew's urgent warning and conclude there is no evidence.",
       "look": "Design recipe: three to five dignitaries of different species on raised platforms or floating pods; ornate robes, sashes or formal armour; a vast round chamber with tiers of seats. One leans in sceptically, one checks the time, one is asleep.",
-      "engine": "Procedure first, apocalypse later. They thank the crew for their service, request a formal report, and table the matter until next session. The joke: the threat is visibly attacking the window while they debate whether it exists.",
-      "kit": "Legitimacy, funding, legal authority, and the power to grant or revoke a special-agent licence. Limits: consensus is impossible, each member protects their own people, and nobody wants the blame. Signature object: a gavel, a panel of voting lights, or a motion that never passes.",
+      "engine": "Caution first, apocalypse later. They thank the crew for their service and dismiss the warning as a story. The joke: the threat is visibly attacking the window while they argue over whether it exists.",
+      "kit": "Legitimacy, funding, legal authority, and the power to grant or revoke a special-agent licence. Limits: consensus is impossible, each member protects their own people, and nobody wants the blame. Signature object: a gavel, or a ring of voting lights that never turn green.",
       "variants": [
         "Holographic council of four species who dismiss every warning as a story",
         "Huge bickering senate whose chancellor faces a vote of no confidence",
-        "Fleet budget committee that cuts the crew's funding mid-crisis"
+        "Council of fleet elders who recall the crew's ship in the middle of the crisis"
       ],
       "anchors": [
         {
@@ -7215,11 +7309,12 @@
         "source_identity_pattern": "Mixed species and genders.",
         "present_body_pattern": "A panel of varied humanoid aliens and humans.",
         "casting_flexibility": "Keep the panel visibly varied in species, gender and age."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N19",
-      "title": "By-the-book customs inspector",
+      "title": "Dogged dock-patrol officer",
       "category": "world",
       "recurrence": "generic_scifi",
       "genre_lanes": [
@@ -7227,14 +7322,14 @@
         "comedy",
         "noir"
       ],
-      "core": "The dock security officer who checks every manifest, finds the hidden compartment, and genuinely enjoys the paperwork.",
-      "look": "Design recipe: a neat adult with a smooth, not-quite-finished face; or a young officer whose uniform is tailored a little too tight with extra piping; or a rumpled veteran in a security jacket. Scanner wand, tablet, rubber stamp, and a docking bay with tape lines on the floor.",
-      "engine": "Rules are rules, and these rules are wonderful. Suspicious of everyone, delighted to be proved right, impossible to bribe. The joke: they would let the smuggler go if the form were filled in correctly, and they can recite the exact regulation the crew just broke. Variant: the veteran fixes your records in a minute if you're polite.",
-      "kit": "Impounds ships, runs scans, checks IDs, and locks down the docks. Limits: overruled by politicians, beaten by a perfectly legal loophole, allergic to improvisation. Signature object: the stamp, or a cargo scanner that beeps at exactly the wrong crate.",
+      "core": "The dock-patrol officer who boards every ship that lands, scans every crate, finds the hidden compartment, and chases the smugglers across three docking rings to make it stick.",
+      "look": "Design recipe: a neat adult with a smooth, not-quite-finished face; a young officer in a patrol uniform tailored a little too tight with extra piping; or a rumpled veteran in a security jacket. A cargo-scanner wand, magnetic cuffs on the belt, and a patrol jetbike close by.",
+      "engine": "Suspicious of everyone, delighted to be proved right, impossible to bribe. The joke: they never give up the chase: the crew slips out through the cargo hatch, jumps to the next port, and the officer is already waiting at the foot of the ramp with the scanner beeping. Variant: the veteran lets you go if you help catch someone worse.",
+      "kit": "Boards ships, runs scans, locks down the docks and gives chase on a patrol jetbike. Limits: outranked by politicians, beaten by a perfectly legal loophole, allergic to improvisation. Signature object: a cargo scanner that beeps at exactly the wrong crate.",
       "variants": [
         "Gruff shapeshifting constable who wants order and is the barkeep's nemesis",
-        "Ambitious junior inspector in a tailored uniform who writes everyone up",
-        "Veteran station cop who can clear your records in a minute if you're decent"
+        "Ambitious junior patrol officer in a tailored uniform who chases one smuggler across the sector",
+        "Veteran station cop who lets you go if you're decent and help catch someone worse"
       ],
       "anchors": [
         {
@@ -7297,7 +7392,8 @@
         "source_identity_pattern": "Male anchors: a shapeshifter in humanoid form, a young human, an older human.",
         "present_body_pattern": "Adult human or humanoid in a security uniform.",
         "casting_flexibility": "Any gender or background."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N20",
@@ -7379,7 +7475,8 @@
         "source_identity_pattern": "Male-coded alien officials and a human bureaucrat.",
         "present_body_pattern": "Adult humanoid alien or human in official dress.",
         "casting_flexibility": "Any gender; species look is decoration, never the reason they're petty."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N21",
@@ -7468,7 +7565,8 @@
         "source_identity_pattern": "Male in all anchors: three aliens and one human.",
         "present_body_pattern": "Older adult humanoid, alien or human.",
         "casting_flexibility": "Any gender; species styling is visual, never a moral trait of a whole people."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N22",
@@ -7549,7 +7647,8 @@
         "source_identity_pattern": "Male aliens in all anchors.",
         "present_body_pattern": "Large armoured humanoid alien.",
         "casting_flexibility": "Any gender; duels are comic and end with a toast, never injuries."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N23",
@@ -7562,7 +7661,7 @@
         "comedy"
       ],
       "core": "The academy's terrifying instructor (or scheming commandant) who breaks recruits down to build them up, and is secretly proud of every one of them.",
-      "look": "Design recipe: weathered adult with a shaved head or iron-grey crew cut and a crooked nose, in battered fatigues; a whistle, a stopwatch, or a tablet of everyone's scores. Commandant variant: a rumpled, round-faced officer with a cold smile in an office above a zero-gravity battle room. Groundskeeper variant: an elderly man with pruning shears.",
+      "look": "Design recipe: weathered adult with a shaved head or iron-grey crew cut and a crooked nose, in battered fatigues; a whistle and a stopwatch. Commandant variant: a rumpled, round-faced officer with a cold smile on a gantry above a zero-gravity battle room. Groundskeeper variant: an elderly man with pruning shears.",
       "engine": "Either shouts or schemes. The instructor bellows insults and then quietly fixes a recruit's grip; the commandant isolates the prodigy 'for their own good' and lies to everyone. The joke: the recruits fear them more than the enemy, and are right to.",
       "kit": "Training, tests, punishments, and the power to wash someone out. Limits: never on the mission, methods that backfire, and an inability to admit caring. Signature object: a whistle, a scoreboard, or a sim pod with a no-win scenario loaded.",
       "variants": [
@@ -7628,7 +7727,8 @@
         "source_identity_pattern": "Human men in all anchors.",
         "present_body_pattern": "Adult or elderly human.",
         "casting_flexibility": "Any gender or background; training gags stay slapstick, no real injuries."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N24",
@@ -7643,7 +7743,7 @@
       "core": "The owner of the bar where every deal, brawl and rumour happens, who waters the drinks, runs a back-room game, and knows exactly who owes whom.",
       "look": "Design recipe: any species or face: a bar towel over one shoulder, an apron over a brocade vest, a shelf of glowing bottles, a gaming table in the back room, and a sign that reads 'NO ROBOTS'. Price board with surcharges for heroes. Variant: a grumpy, stubbled human bartender in a desert dive.",
       "engine": "Profit above all, but never quite a villain. Quotes a numbered list of business maxims, overcharges the heroes, and still tips them off. The joke: 'we don't serve your kind of build here', or he is caught running an illegal game the moment station security walks in.",
-      "kit": "Information, a back room, black-market contacts, and neutral ground for a meeting. Limits: cowardly in a fight, loyal to profit, and in a running feud with station security. Signature object: a bar towel, a dog-eared book of profit maxims, or the 'no robots' sign.",
+      "kit": "Information, a back room, black-market contacts, and neutral ground for a tense deal. Limits: cowardly in a fight, loyal to profit, and in a running feud with station security. Signature object: a bar towel, a dog-eared book of profit maxims, or the 'no robots' sign.",
       "variants": [
         "Scheming barkeep quoting profit maxims and sparring with the constable",
         "Grouchy desert-bar bartender who makes the robots wait outside",
@@ -7698,7 +7798,8 @@
         "source_identity_pattern": "An alien man and a human man; the alien anchor's species is described as stereotypically profit-driven, which critics have read as an ethnic caricature.",
         "present_body_pattern": "Any species; the bar, towel and price board carry the role.",
         "casting_flexibility": "Any gender or species; profit is this person's habit, never their people's nature: no big-eared, sharp-toothed 'greedy alien' coding."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N25",
@@ -7768,7 +7869,8 @@
         "source_identity_pattern": "Two alien women, both played by Black actresses.",
         "present_body_pattern": "Small or slender ageless humanoid.",
         "casting_flexibility": "Any gender or background; keep the agelessness, warmth and one oversized accessory."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N26",
@@ -7859,7 +7961,8 @@
         "source_identity_pattern": "Male aliens; Watto's design has been criticised for resembling antisemitic caricature.",
         "present_body_pattern": "Any species; design must avoid hooked noses or trunks, accent gags and any ethnic coding.",
         "casting_flexibility": "Any gender or species; the haggling ritual is the joke, never the dealer's people."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N27",
@@ -7929,7 +8032,8 @@
         "source_identity_pattern": "Male in both anchors: a small alien and a small elderly parody sage.",
         "present_body_pattern": "Very small, elderly humanoid.",
         "casting_flexibility": "Any gender; keep small, ancient, cryptic and funny, never frail as a joke."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N28",
@@ -7943,11 +8047,11 @@
       ],
       "core": "A flickering message, or a delegation in person, begging the crew for help against a terrible enemy because they are surely the only ones who can.",
       "look": "Design recipe: a small blue-white flickering projection from a robot's dome, a wristband or a console; the sender kneels, glances over a shoulder, and fizzles with scan lines. Live variant: earnest, oddly stiff aliens in matching uniforms with wide unblinking smiles and copied catchphrases.",
-      "engine": "Total sincerity, total urgency, and a loop that replays at the worst moment. The joke: 'help us, you're our last hope' addressed to someone else entirely, or to actors who only played heroes on TV, or the message cycling every three seconds behind a meeting.",
-      "kit": "Starts the adventure: a map, a secret file, a coordinate, a reward. Limits: a recording can't answer follow-up questions; the sender is already in trouble; the live envoys think fiction is fact. Signature object: the projector robot, a data chip, or a prop gadget mistaken for the real thing.",
+      "engine": "Total sincerity, total urgency, and a loop that replays at the worst moment. The joke: 'help us, you're our last hope' addressed to someone else entirely, or to actors who only played heroes on TV, or the message looping every three seconds behind a bar fight.",
+      "kit": "Starts the adventure: a map, stolen plans, a coordinate, a reward. Limits: a recording can't answer follow-up questions; the sender is already in trouble; the live envoys think fiction is fact. Signature object: the projector robot, a data chip, or a prop gadget mistaken for the real thing.",
       "variants": [
         "Brave rebel leader whose recorded plea plays from a little robot",
-        "Earnest alien envoys who mistook a TV show for historical documents and came to the cast for help"
+        "Earnest alien envoys who mistook a TV show for history and came to the cast for help"
       ],
       "anchors": [
         {
@@ -8000,7 +8104,8 @@
         "source_identity_pattern": "A young human woman leader; mixed-gender alien envoys.",
         "present_body_pattern": "Human or humanoid adult, often seen only as a hologram.",
         "casting_flexibility": "Any gender; the sender is brave and in charge, never a helpless damsel."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N29",
@@ -8015,7 +8120,7 @@
       "core": "A sales robot, talking appliance or travelling merchant with a manufactured sunny personality who will not take no for an answer.",
       "look": "Design recipe: boxy chrome torso in a loud salesman's blazer with a screen-face grin; a talking door or drinks machine that sighs with satisfaction; or a hooded, many-eyed merchant who turns up only at weekends with exotic gear. Flashing price stickers, a confetti cannon, a crate of 'one-of-a-kind' items.",
       "engine": "Overjoyed to serve, compulsively upselling, and dangerously excitable. Slogan: 'sharing is enjoying!' The joke: the pitch escalates until the robot's head literally pops off, or the door thanks you for walking through it while the ship is on fire.",
-      "kit": "Sells anything: ship parts, weapons, extended warranties. Limits: warranties are fiction, it glitches under stress, and refunds go to a complaints department that is the only part of the company still running. Signature object: a coupon, a gaudy sign, or a self-congratulating door.",
+      "kit": "Sells anything: ship parts, weapons, extended warranties. Limits: warranties are fiction, it glitches under stress, and every refund is paid in coupons for more robots. Signature object: a coupon, a gaudy sign, or a self-congratulating door.",
       "variants": [
         "Used-ship robot salesman whose head explodes when surprised",
         "Talking door and drinks dispenser with a built-in sunny personality, delighted to serve",
@@ -8080,7 +8185,8 @@
         "source_identity_pattern": "Male-voiced robots, a corporate product line, and a hooded alien merchant.",
         "present_body_pattern": "Robot or appliance; merchant variant is a hooded humanoid.",
         "casting_flexibility": "Any voice."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N30",
@@ -8095,7 +8201,7 @@
       ],
       "core": "A colossal creature that mistakes the crew's ship for a snack or the crew's camp for a drumbeat, and is never really the villain, just hungry.",
       "look": "Design recipe: an enormous worm, slug or burrowing beast with a ringed, toothy maw that opens in petals, tiny eyes or none, dust plumes and tremors. Scale reference: the crew's ship looks like a cracker beside it. Settings: endless dunes, an asteroid crater, an alien wasteland.",
-      "engine": "Pure force of nature, no lines, all appetite. The joke: the 'cave' the crew are hiding in has a tongue, or the rhythmic thump of a server-room fan summons it. Riding one needs a hook and a lot of nerve.",
+      "engine": "Pure force of nature, no lines, all appetite. The joke: the 'cave' the crew are hiding in has a tongue, or the rhythmic thump of the ship's air recycler summons it. Riding one needs a hook and a lot of nerve.",
       "kit": "Chases, swallows, tunnels and erupts from below. Limits: dim, slow to turn, loses interest when the vibrations stop, and can occasionally be ridden. Signature object: a rhythmic thumping stake, a riding hook, or a dropped helmet halfway down a gullet.",
       "variants": [
         "Asteroid-dwelling slug whose open mouth looks exactly like a cave",
@@ -8161,7 +8267,8 @@
         "source_identity_pattern": "Nonhuman creatures.",
         "present_body_pattern": "Giant creature; no human features.",
         "casting_flexibility": "Creature; escapes are slapstick and the creature is never cruelly killed."
-      }
+      },
+      "era": "classic"
     },
     {
       "id": "N31",
@@ -8241,7 +8348,8 @@
         "source_identity_pattern": "Nonhuman creatures.",
         "present_body_pattern": "Small animal-like creature.",
         "casting_flexibility": "Creature; the critters are never harmed, just relocated."
-      }
+      },
+      "era": "modern"
     },
     {
       "id": "N32",
@@ -8322,7 +8430,8 @@
         "source_identity_pattern": "Boys in all anchors (two children, one teen); the first anchor is enslaved and the second an abandoned stable hand, which this archetype drops entirely.",
         "present_body_pattern": "Child, or a teen in the superfan variant.",
         "casting_flexibility": "Any gender or background; the kid helps family or volunteers by choice, never works in servitude."
-      }
+      },
+      "era": "modern"
     }
   ],
   "presets": {
@@ -8380,7 +8489,6 @@
         "N14",
         "N16",
         "N18",
-        "N20",
         "N21",
         "N22",
         "N25",
@@ -8585,7 +8693,6 @@
         "N15",
         "N16",
         "N18",
-        "N20",
         "N21",
         "N22",
         "N23"
@@ -8639,6 +8746,7 @@
         "P22",
         "P23",
         "P24",
+        "P27",
         "P30",
         "P31",
         "P32",
@@ -8668,7 +8776,11 @@
         2,
         3
       ],
-      "fixed_support_by_main": {},
+      "fixed_support_by_main": {
+        "M09": [
+          "P27"
+        ]
+      },
       "required_functions": [
         "frontline",
         "tech",
@@ -8751,13 +8863,17 @@
         3,
         4
       ],
-      "fixed_support_by_main": {},
+      "fixed_support_by_main": {
+        "M09": [
+          "P27"
+        ]
+      },
       "required_functions": [
         "piloting",
         "tech",
         "utility"
       ],
-      "mascot_cap": 1,
+      "mascot_cap": 2,
       "novelty_budget": 1,
       "allow_repeated_signature": false,
       "romance_mode": "optional_adults_only",
@@ -8799,7 +8915,6 @@
         "N06",
         "N11",
         "N16",
-        "N20",
         "N21",
         "N23",
         "N27",
@@ -8871,7 +8986,6 @@
         "N17",
         "N18",
         "N19",
-        "N20",
         "N21",
         "N22",
         "N24",
@@ -8941,7 +9055,11 @@
         1,
         2
       ],
-      "fixed_support_by_main": {},
+      "fixed_support_by_main": {
+        "M09": [
+          "P27"
+        ]
+      },
       "required_functions": [
         "tech",
         "social"
@@ -9024,7 +9142,6 @@
         "N15",
         "N17",
         "N18",
-        "N20",
         "N22",
         "N24",
         "N25",

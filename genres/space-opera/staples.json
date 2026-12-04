@@ -17,17 +17,17 @@
     ],
     "topics": [
       "startup",
-      "boot*",
       "cold start",
-      "spin up",
-      "hang*",
-      "stuck",
+      "boot",
+      "hang",
+      "hangs",
+      "hung",
       "stall*",
-      "won't start",
-      "fails to start",
+      "stuck",
       "unresponsive",
-      "slow start",
-      "init*"
+      "no input",
+      "won't start",
+      "fails to start"
     ],
     "series": [
       "Star Wars: The Empire Strikes Back",
@@ -78,9 +78,9 @@
       "noisy",
       "noise",
       "pager*",
-      "critical",
       "monitor*",
-      "log level*"
+      "log level*",
+      "overreact*"
     ],
     "series": [
       "Star Trek",
@@ -118,17 +118,17 @@
     ],
     "topics": [
       "lock-in",
-      "vendor*",
+      "vendor lock*",
+      "vendored",
       "coupling",
-      "coupled",
+      "tightly coupled",
       "dependenc*",
-      "capture*",
+      "transitive",
       "sticky",
-      "pinned",
       "intercept*",
-      "hook*",
-      "attach*",
-      "trap*"
+      "trap*",
+      "pulled in",
+      "can't escape"
     ],
     "series": [
       "Star Wars",
@@ -170,14 +170,14 @@
       "vulnerab*",
       "exploit*",
       "cve*",
-      "weak*",
       "root cause",
-      "critical path",
       "bottleneck*",
       "hotspot*",
       "one-line fix",
       "targeted fix",
-      "precise*"
+      "minimal fix",
+      "minimal diff",
+      "hardening"
     ],
     "series": [
       "Star Wars",
@@ -271,13 +271,13 @@
       "deserializ*",
       "duplicat*",
       "dedup*",
-      "clone*",
-      "copy*",
+      "round trip*",
       "transfer*",
-      "round-trip",
       "corrupt*",
       "mangled",
-      "fused",
+      "garbled",
+      "truncat*",
+      "lose output",
       "materializ*"
     ],
     "series": [
@@ -365,15 +365,15 @@
       "the voice keeps counting politely after it has been cancelled"
     ],
     "topics": [
-      "timeout*",
-      "deadline",
       "countdown",
-      "expir*",
+      "deadline",
+      "watchdog",
+      "kill switch",
       "ttl",
-      "timer*",
+      "expir*",
       "abort*",
       "cancel*",
-      "kill switch",
+      "self-destruct",
       "shutdown",
       "teardown",
       "graceful*"
@@ -469,17 +469,17 @@
     ],
     "topics": [
       "third-party",
-      "plugin*",
       "integration*",
       "ecosystem",
       "community",
       "contributor*",
-      "external",
       "heterogen*",
       "interop*",
       "polyglot",
       "multi-language",
-      "marketplace"
+      "marketplace",
+      "plugin ecosystem",
+      "multi-provider"
     ],
     "series": [
       "Star Wars",
@@ -517,18 +517,18 @@
       "the villains forgot to make the call sound even slightly convincing"
     ],
     "topics": [
+      "user report*",
+      "bug report*",
+      "issue report*",
       "webhook*",
       "callback*",
       "inbound",
-      "incoming",
       "untrusted",
       "spoof*",
       "phishing",
       "honeypot",
       "prompt injection",
-      "injection",
-      "lure",
-      "bait"
+      "lure"
     ],
     "series": [
       "Star Trek II: The Wrath of Khan",
@@ -620,18 +620,18 @@
       "the safest rock to hide on turns out to be nothing of the sort"
     ],
     "topics": [
-      "navigat*",
       "dodg*",
-      "avoid*",
       "obstacle*",
       "collision*",
       "race condition*",
       "concurren*",
       "parallel*",
+      "retries",
       "retry*",
       "backoff",
       "chaos",
-      "evasive"
+      "evasive",
+      "near miss*"
     ],
     "series": [
       "Star Wars: The Empire Strikes Back",
@@ -674,13 +674,13 @@
       "invert*",
       "revers*",
       "opposite",
-      "negat*",
+      "negation*",
       "flip*",
       "inverse",
       "staging",
       "fork*",
-      "twin",
-      "shadow*",
+      "evil twin",
+      "upside down",
       "parallel environment"
     ],
     "series": [
@@ -722,14 +722,14 @@
       "cosmetic",
       "reskin*",
       "theme*",
-      "skin*",
-      "variant*",
-      "tweak*",
-      "style*",
+      "styles",
+      "styling",
+      "palette*",
       "css",
       "rebrand*",
       "look and feel",
-      "near-duplicate",
+      "near-duplicate*",
+      "lookalike*",
       "boilerplate"
     ],
     "series": [
@@ -768,17 +768,17 @@
     ],
     "topics": [
       "parse*",
-      "parser",
-      "command*",
-      "prompt*",
-      "natural language",
-      "ambigu*",
+      "parsing",
+      "quoting",
+      "misquot*",
       "literal*",
+      "heredoc*",
+      "split on",
+      "ambigu*",
       "misinterpret*",
       "misunderst*",
-      "intent*",
-      "assistant",
-      "voice"
+      "natural language",
+      "voice command*"
     ],
     "series": [
       "Red Dwarf",
@@ -824,11 +824,10 @@
       "idle",
       "stale",
       "outdated",
+      "out of date",
       "wake*",
       "cold storage",
-      "frozen",
-      "freez*",
-      "pause*"
+      "long-dormant"
     ],
     "series": [
       "Alien",
@@ -870,7 +869,8 @@
     ],
     "topics": [
       "first run",
-      "first-run",
+      "first setup",
+      "guided setup",
       "onboard*",
       "welcome",
       "new user*",
@@ -879,7 +879,6 @@
       "greet*",
       "hello",
       "introduc*",
-      "protocol",
       "first time"
     ],
     "series": [
@@ -926,10 +925,10 @@
       "uncaught",
       "stack trace*",
       "segfault",
+      "segmentation fault",
       "error handling",
-      "throw*",
+      "throws",
       "blows up",
-      "explod*",
       "fatal"
     ],
     "series": [
@@ -1021,16 +1020,16 @@
     "topics": [
       "simulat*",
       "emulat*",
-      "sandbox*",
-      "fixture*",
       "test environment",
-      "replay*",
       "dry run",
-      "dry-run",
       "playground",
       "virtual*",
-      "safety",
-      "guardrail*"
+      "safeties",
+      "safety switch*",
+      "guardrail*",
+      "training mode",
+      "practice run",
+      "make-believe"
     ],
     "series": [
       "Star Trek: The Next Generation",
@@ -1120,17 +1119,17 @@
     ],
     "topics": [
       "bypass*",
-      "skip*",
-      "ignor*",
-      "suppress*",
       "override*",
+      "overridable",
       "allowlist*",
       "exempt*",
       "waive*",
+      "suppress*",
       "silenc*",
-      "force",
       "no-verify",
-      "disable check*"
+      "disable check*",
+      "skip the check",
+      "talks its way"
     ],
     "series": [
       "Star Wars",
@@ -1172,14 +1171,13 @@
       "merge conflict*",
       "competing",
       "versus",
-      "vs",
-      "ab test",
-      "split test",
+      "against each other",
       "head-to-head",
+      "ab test*",
+      "split test*",
       "duel",
       "contention",
       "rival*",
-      "compar*",
       "showdown"
     ],
     "series": [
@@ -1268,18 +1266,18 @@
       "after firing, the whole ship goes dark for a full minute"
     ],
     "topics": [
-      "build*",
-      "compil*",
-      "warmup",
-      "warm-up",
-      "preload*",
-      "precomput*",
+      "compile time*",
+      "compilation",
+      "compiler*",
+      "build time*",
+      "slow build*",
       "long-running",
-      "progress*",
+      "warm-up",
+      "warmup",
+      "precomput*",
+      "progress bar*",
       "spinner",
-      "loading",
-      "bundle size",
-      "heavy"
+      "wall time"
     ],
     "series": [
       "Space Battleship Yamato",
@@ -1318,7 +1316,6 @@
       "the captain hangs up in the middle of the threat"
     ],
     "topics": [
-      "message*",
       "notif*",
       "broadcast*",
       "announce*",
@@ -1326,10 +1323,11 @@
       "popup*",
       "toast*",
       "modal*",
-      "display*",
+      "displayed",
       "status line",
       "statusline",
-      "screen*"
+      "screen*",
+      "error message*"
     ],
     "series": [
       "Star Trek: The Original Series",
@@ -1368,16 +1366,16 @@
     "topics": [
       "impersonat*",
       "proxy*",
-      "mock*",
-      "stub*",
-      "fake*",
       "alias*",
       "wrapper*",
       "user agent",
-      "user-agent",
       "sudo",
-      "run as",
-      "disguis*"
+      "run as root",
+      "disguis*",
+      "masquerad*",
+      "pretend*",
+      "posing as",
+      "on behalf of"
     ],
     "series": [
       "Star Wars",
@@ -1418,14 +1416,14 @@
       "intruder*",
       "unauthori*",
       "access control",
-      "permission*",
+      "permission rule*",
+      "permission check*",
       "takeover",
       "hijack*",
       "xss",
       "csrf",
       "breach*",
-      "sanitiz*",
-      "untrusted input"
+      "sanitiz*"
     ],
     "series": [
       "Star Wars",
@@ -1467,16 +1465,16 @@
     "topics": [
       "float*",
       "floating point",
-      "floating-point",
       "null*",
       "undefined",
       "nan",
       "drift*",
-      "zero",
       "unset",
       "rounding",
       "precision loss",
-      "gravity"
+      "gravity",
+      "weightless",
+      "unmoored"
     ],
     "series": [
       "Star Trek: Enterprise",
@@ -1516,16 +1514,16 @@
     "topics": [
       "container*",
       "docker*",
-      "host*",
-      "runtime",
-      "embed*",
-      "nested",
-      "iframe*",
       "virtual machine",
       "vm",
+      "vms",
       "wasm",
-      "inside",
-      "sidecar*"
+      "iframe*",
+      "sidecar*",
+      "wsl",
+      "nested container*",
+      "inside a container",
+      "host process"
     ],
     "series": [
       "Star Wars: The Empire Strikes Back",
@@ -1567,17 +1565,17 @@
     ],
     "topics": [
       "redirect*",
-      "rout*",
-      "path*",
       "symlink*",
-      "link*",
-      "url*",
+      "shortcut*",
       "dns",
       "endpoint*",
-      "shortcut*",
-      "jump*",
       "goto",
-      "navigation"
+      "jump*",
+      "wormhole",
+      "wrong directory",
+      "wrong folder",
+      "resolves to",
+      "lands in"
     ],
     "series": [
       "Stargate SG-1",
@@ -1666,18 +1664,18 @@
       "everyone launches and nobody knows where the enemy is"
     ],
     "topics": [
-      "launch*",
-      "release*",
       "deploy*",
-      "publish*",
       "rollout",
       "roll out",
       "go live",
       "ship it",
-      "shipping",
-      "pipeline*",
-      "ci",
-      "workflow*"
+      "release pipeline*",
+      "release job*",
+      "release workflow*",
+      "release build*",
+      "publishes",
+      "launch day",
+      "hotfix release*"
     ],
     "series": [
       "Battlestar Galactica",
@@ -1718,15 +1716,15 @@
       "changelog",
       "change log",
       "release notes",
-      "logs",
       "logging",
       "logger",
       "journal*",
-      "history",
-      "recap",
-      "summary",
+      "recap*",
       "transcript*",
-      "timeline"
+      "log entr*",
+      "diary",
+      "chronicle*",
+      "audit log*"
     ],
     "series": [
       "Star Trek",
@@ -1772,9 +1770,9 @@
       "rfc",
       "sign-off",
       "compliance",
-      "process",
-      "procedur*",
-      "committee"
+      "proposal*",
+      "committee",
+      "stakeholder*"
     ],
     "series": [
       "The Hitchhiker's Guide to the Galaxy",

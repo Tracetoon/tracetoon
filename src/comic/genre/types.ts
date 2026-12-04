@@ -49,6 +49,8 @@ export interface Archetype {
   source_ids?: string[];
   design_status?: string;
   identity_notes?: Record<string, string>;
+  /** The era of the works it is modelled on (e.g. classic, modern, anime): picks the comic's style when it leads (casting.json `style_by_era`). */
+  era?: string;
 }
 
 export interface Preset {
@@ -154,6 +156,10 @@ export interface CastingRules {
   cooldowns?: Partial<Cooldowns>;
   /** The note every generated cast carries. */
   generation_note?: string;
+  /** The comic's style, by the lead archetype's `era` (style ids from styles.ts); a genre `styleMix` takes precedence. */
+  style_by_era?: Record<string, string>;
+  /** How the trope offer picks its meme: `uniform` (default) or `weighted` by priority and by suiting the cast. */
+  meme_offer?: 'uniform' | 'weighted';
 }
 
 export type NoteCondition =
