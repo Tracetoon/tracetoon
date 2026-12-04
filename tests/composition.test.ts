@@ -28,6 +28,8 @@ import { makeRepo, tempDir } from './helpers.ts';
 setDefaultTimeout(90_000);
 const CLI = process.env.TRACETOON_TEST_CLI ?? resolve(import.meta.dir, '../src/cli.ts');
 const example = (id: string): ComicScript => anchoredStory(id);
+/** Whether any art was drawn in a run folder. */
+const r_existsArt = (run: string) => existsSync(join(run, 'art', 'page.png')) || existsSync(join(run, 'out', 'comic.png'));
 
 describe('story-led compositions', () => {
   test('a hidden art title is absent everywhere readers see lettering, while metadata stays named', () => {
@@ -389,9 +391,65 @@ describe('genre first, rotated', () => {
 });
 
 describe('composition CLI and cache', () => {
-  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+  test('a comic needs a pull request behind it: no evidence, or a story about something else, is refused', () => {
     const repo = makeRepo();
     repo.commit('feature.ts', 'export const ready = true;', 'feat: ready');
+    const scratch = tempDir();
+    const env = {
+      ...process.env,
+      TRACETOON_CONFIG: join(scratch, 'config.json'),
+      CLAUDE_CONFIG_DIR: scratch,
+      CODEX_HOME: scratch,
+      GEMINI_HOME: scratch,
+      ANTIGRAVITY_HOME: scratch,
+      TRACETOON_GH_SCRIPT: resolve(import.meta.dir, 'fake-gh.ts'),
+      TRACETOON_CODEX_BIN: resolve(import.meta.dir, 'fake-codex.ts'),
+      FAKE_CODEX_LOG: join(scratch, 'codex.jsonl'),
+    };
+    writeFileSync(env.TRACETOON_CONFIG, JSON.stringify({ imageConsent: ['codex'] }));
+    const cli = (...args: string[]) => {
+      const r = spawnSync(process.execPath, [CLI, '--json', ...args], {
+        cwd: repo.root,
+        env,
+        encoding: 'utf8',
+      });
+      let json: any;
+      try {
+        json = JSON.parse(r.stdout);
+      } catch {
+        json = undefined;
+      }
+      return { code: r.status, json };
+    };
+    // A bare run: no digest, no diff, no context. Any script is refused.
+    const bare = cli('task', 'begin');
+    expect(bare.code).toBe(0);
+    writeFileSync(join(bare.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    for (const verb of ['art', 'prompts', 'render', 'reroll']) {
+      const r = cli('comic', verb, '--run', bare.json.run);
+      expect({ verb, code: r.code, errorCode: r.json?.errorCode }).toEqual({
+        verb,
+        code: 1,
+        errorCode: 'NO_PR_EVIDENCE',
+      });
+    }
+    expect(r_existsArt(bare.json.runDir)).toBe(false);
+    // A real run, but the story's terms never appear in the change: `comic art` won't draw it.
+    const d = cli('digest', '--offline');
+    expect(cli('context', '--offline').code).toBe(0);
+    writeFileSync(join(d.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    const about = cli('comic', 'art', '--provider', 'codex');
+    expect(about.code).toBe(1);
+    expect(about.json.errorCode).toBe('COMIC_NOT_ABOUT_THIS_PR');
+    expect(about.json.error).toContain('anchor terms');
+    expect(r_existsArt(d.json.runDir)).toBe(false);
+  });
+
+  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+    const repo = makeRepo();
+    // A comic is drawn only for a change it is about: the change uses the story's anchor term.
+    const term = example('comparison').anchor!.terms[0]!;
+    repo.commit('feature.ts', `export const ready = true; // ${term}`, 'feat: ready');
     const scratch = tempDir();
     const env = {
       ...process.env,

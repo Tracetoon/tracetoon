@@ -411,6 +411,21 @@ export function anchorProblems(s: ComicScript, evidenceText?: string): ScriptPro
   return out;
 }
 
+/**
+ * The anchor terms when none of them appears in the PR's digest or diff, else null.
+ * A comic is about one change: a script whose terms the change never uses was not
+ * written for this PR, so drawing it is refused (the script check only warns).
+ */
+export function anchorOutsideEvidence(s: ComicScript, evidenceText: string): string[] | null {
+  const raw = (s.anchor as { terms?: unknown } | undefined)?.terms;
+  const terms = Array.isArray(raw)
+    ? raw.filter((t): t is string => typeof t === 'string' && !!t.trim())
+    : [];
+  if (!terms.length) return null; // no terms to compare; the script check reports that
+  const evidence = loose(evidenceText);
+  return terms.some((t) => evidence.includes(loose(t))) ? null : terms;
+}
+
 /** A plain-text transcript of the comic for the PR body (accessibility). */
 export function transcript(script: ComicScript): string {
   const shown = script.composition ? visibleHeadline(script) : script.headline;

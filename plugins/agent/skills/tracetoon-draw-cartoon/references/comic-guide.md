@@ -456,7 +456,8 @@ See contribution-workflow.md. Structural checks and a matching transcript do
 not certify comic quality.
 
 **Using your own image tool.** `tracetoon comic prompts` prints the whole-page
-prompt and where to save it (`art/page.png`). After a script change, request
+prompt and where to save it (`art/page.png`), for this PR's run only: it refuses
+a run missing its digest, diff or context. After a script change, request
 prompts again, save fresh images at the listed paths, then render. Printing
 prompts alone does not make an old cached drawing current.
 

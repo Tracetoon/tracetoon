@@ -415,6 +415,15 @@ add `export OPENAI_API_KEY="<key>"` to your shell profile.
 > remove it with `tracetoon config set imageConsent <list>`, or turn a CLI route
 > off with `TRACETOON_CODEX_BIN=none` or `TRACETOON_AGY_BIN=none`.
 
+Comics are for pull requests. A comic is drawn only for the PR being opened,
+from that PR's own evidence: `tracetoon comic art` and the other comic commands
+refuse a run missing its digest, diff or context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (GitHub's
+attachment upload, or, with `--hosting branch`, a commit to a branch of the
+repository). It isn't offered as a separate result, and the MCP server never
+draws one.
+
 ---
 
 ## 🤝 Fits your workflow: it knows the house rules
