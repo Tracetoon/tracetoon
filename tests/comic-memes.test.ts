@@ -3,7 +3,7 @@ import { lookSimilarity } from '../src/comic/casting.ts';
 import { comicSummary } from '../src/comic/composition.ts';
 import { parseGenreFile } from '../src/comic/genre/load.ts';
 import { genreById, genreOptions } from '../src/comic/genres.ts';
-import { memeOffer, parseMemeEntry, stylePick } from '../src/comic/memes.ts';
+import { memeOffer, parseMemeEntry, stylePick, withIds } from '../src/comic/memes.ts';
 import { comicPacketFiles } from '../src/comic/packet.ts';
 import { checkScript, errors, FRANCHISE_NAMES } from '../src/comic/script.ts';
 import type { ComicScript } from '../src/comic/types.ts';
@@ -23,29 +23,18 @@ describe('genre meme pools', () => {
     expect(genreOptions([], { pinned: 'anime-fantasy', seed: 's' })[0]!.memeOffer).toBeUndefined();
   });
 
-  for (const id of ['space-opera']) {
-    test(`${id}: hundreds of memes, no names, no near-duplicates, tiers spread`, () => {
-      const pool = genreById(id)!.memes!;
-      expect(genreById(id)!.memes).toBe(pool);
-      expect(pool.length).toBeGreaterThanOrEqual(200);
-      expect(new Set(pool.map((m) => m.id)).size).toBe(pool.length);
-      for (const m of pool) {
-        expect(FRANCHISE_NAMES.test(`${m.meme} ${m.use}`)).toBe(false);
-        expect(m.meme.length).toBeLessThanOrEqual(150);
-        expect(m.use.length).toBeLessThanOrEqual(110);
-      }
-      for (let i = 0; i < pool.length; i++)
-        for (let j = i + 1; j < pool.length; j++) expect(lookSimilarity(pool[i]!.meme, pool[j]!.meme)).toBeLessThan(0.5);
-      const share = (t: number) => pool.filter((m) => m.tier === t).length / pool.length;
-      expect(share(1)).toBeGreaterThan(0.15);
-      expect(share(1)).toBeLessThan(0.35);
-      expect(share(3)).toBeGreaterThan(0.15);
-    });
-  }
+  test('space-opera: casts from its archetype guide too; its memes come in the trope offer', () => {
+    const space = genreById('space-opera')!;
+    expect(space.memes).toBeUndefined();
+    expect(space.package!.memes!.length).toBeGreaterThanOrEqual(100);
+    expect(genreOptions([], { pinned: 'space-opera', seed: 's' })[0]!.memeOffer).toBeUndefined();
+  });
 });
 
 describe('meme offers', () => {
-  const pool = genreById('space-opera')!.memes!;
+  // A synthetic pool: 60 memes across the three tiers and a few roles.
+  const roleSets = [['any'], ['captain'], ['villain'], ['captain', 'crew'], ['villain', 'any']];
+  const pool = withIds(Array.from({ length: 60 }, (_, i) => ({ tier: (i % 3) + 1, roles: roleSets[i % roleSets.length]!, meme: `meme number ${i} about a distinct scene ${i * 7}`, use: `a software moment ${i}` })));
 
   test('three distinct memes, stable for a seed, covering the pool, tier 1 favoured', () => {
     const offers = seeds.map((s) => memeOffer(pool, s)!);

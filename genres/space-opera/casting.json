@@ -1,0 +1,57 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} robot or creature sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    }
+  ],
+  "preset_weights": {
+    "bridge_crew": 2,
+    "smuggler_freighter": 2,
+    "rebel_squadron": 2,
+    "away_team": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (cover fire, a shield, a brawl, a dodge) instead of the same blaster shot."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A young crew member needs a guardian, mentor or friend on board; romance never touches them."
+    }
+  ],
+  "on_page": {
+    "companions": 2,
+    "contacts": 1
+  }
+}

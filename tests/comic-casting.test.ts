@@ -65,12 +65,14 @@ describe('casting by rotation', () => {
   });
 });
 
-describe('space opera fights', () => {
-  test('the genre offers fight recipes and comic combat without franchise names', () => {
+describe('space opera', () => {
+  test('casts fighter aces and dark lords from its guide, offers fight staples, and keeps comic combat harmless', () => {
     const g = genreById('space-opera')!;
-    expect(g.jokeHooks.some((h) => /fighters/.test(h))).toBe(true);
-    expect(g.archetypes).toContain('hotshot fighter ace');
+    const titles = g.package!.archetypes!.archetypes.map((a) => a.title.toLowerCase());
+    expect(titles.some((t) => /\bace\b/.test(t))).toBe(true);
+    expect(titles.some((t) => /dark lord/.test(t))).toBe(true);
+    expect(g.package!.staples!.some((s) => /fighters|dogfight|duel/i.test(`${s.name} ${s.what}`))).toBe(true);
     expect(g.notes).toContain('nobody gets hurt');
-    expect(FRANCHISE_NAMES.exec([g.setting, ...g.archetypes, ...g.jokeHooks, g.notes].join(' | '))).toBeNull();
+    expect(FRANCHISE_NAMES.exec([g.setting, ...g.archetypes, ...g.props, g.notes].join(' | '))).toBeNull();
   });
 });

@@ -23,6 +23,12 @@ import m11 from '../../../genres/pirates/genre.md' with { type: 'text' };
 import m12 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m13 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
 import m14 from '../../../genres/space-opera/genre.md' with { type: 'text' };
+import f14_0 from '../../../genres/space-opera/archetypes.json' with { type: 'json' };
+import f14_1 from '../../../genres/space-opera/casting.json' with { type: 'json' };
+import f14_2 from '../../../genres/space-opera/settings.json' with { type: 'json' };
+import f14_3 from '../../../genres/space-opera/staples.json' with { type: 'json' };
+import f14_4 from '../../../genres/space-opera/memes.json' with { type: 'json' };
+import f14_5 from '../../../genres/space-opera/presentation.json' with { type: 'json' };
 import m15 from '../../../genres/spy-thriller/genre.md' with { type: 'text' };
 import m16 from '../../../genres/superhero/genre.md' with { type: 'text' };
 import m17 from '../../../genres/time-travel/genre.md' with { type: 'text' };
@@ -44,7 +50,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'pirates', manifest: m11, files: {  } },
   { dir: 'post-apocalyptic', manifest: m12, files: {  } },
   { dir: 'retro-rpg', manifest: m13, files: {  } },
-  { dir: 'space-opera', manifest: m14, files: {  } },
+  { dir: 'space-opera', manifest: m14, files: { 'archetypes.json': f14_0, 'casting.json': f14_1, 'settings.json': f14_2, 'staples.json': f14_3, 'memes.json': f14_4, 'presentation.json': f14_5 } },
   { dir: 'spy-thriller', manifest: m15, files: {  } },
   { dir: 'superhero', manifest: m16, files: {  } },
   { dir: 'time-travel', manifest: m17, files: {  } },
