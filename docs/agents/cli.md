@@ -181,6 +181,8 @@ prepare digest and contribution context from one repository snapshot
 | `--budget <tokens>` | approximate digest token budget |
 | `--offline` | disable GitHub lookups and external contributor research |
 | `--layout <layout>` | evidence brief layout for this run: toon (default), neighborhood or neighborhood-wide; later commands use it |
+| `--kind <kind>` | pr (default) or release: a release PR is described from the pull requests it ships since the previous release (tracetoon release prs), not from the session; refreshes keep it |
+| `--since <ref>` | with --kind release: start after this tag or commit instead of the newest version tag |
 | `--graph-search <mode>` | search links in the evidence graph (SKILL "Graph search:"): fulltext (default; bm25 is an alias) or none; refreshes of the run keep it |
 | `--review-passes <n>` | review plan (SKILL "Review passes:"): fresh reviewer passes from distinct reviewer agents that publish requires (default 1) |
 | `--review-lenses <list>` | review plan (SKILL "Review lenses:"): a, b, c or none; one reviewer pass per lens |
@@ -327,6 +329,19 @@ list the pull requests merged since the previous release tag (or --since), group
 
 | Option | Description |
 | --- | --- |
+| `--since <ref>` | start after this tag or commit instead of the newest version tag |
+| `--to <ref>` | end at this commit (default HEAD) |
+| `--offline` | use commit subjects only; no GitHub calls |
+
+## `tracetoon release notes`
+
+release notes from the pull requests a release ships: github (a release body), changelog (an entry) or reason (one paragraph, e.g. release-promotion.json's decision.reason)
+
+| Option | Description |
+| --- | --- |
+| `--run <id>` | a release run's PRs (prepare --kind release) instead of the range now |
+| `--format <format>` | github (default), changelog or reason |
+| `--release-version <version>` | the version for the changelog heading (default Unreleased) |
 | `--since <ref>` | start after this tag or commit instead of the newest version tag |
 | `--to <ref>` | end at this commit (default HEAD) |
 | `--offline` | use commit subjects only; no GitHub calls |

@@ -1,4 +1,5 @@
 /** `tracetoon query`: ask a run's evidence graph a named question or read-only Cypher. */
+import { runRelease } from '../release/evidence.ts';
 import { GraphError, withGraph } from '../graph/engine.ts';
 import { graphBrief, loadGraph } from '../graph/evidence.ts';
 import { passOnSubmittedContent } from '../workflow/checks.ts';
@@ -49,8 +50,9 @@ export function runBriefText(
   const graph = loadGraph(run);
   if (!graph) return undefined;
   const freshPass = passOnSubmittedContent(run, root);
-  if (isNeighborhood(layout)) return graphBrief(graph, { layout, freshPass });
-  const sections = withGraph(graph, (g) => brief(g, { freshPass }));
+  const release = runRelease(run);
+  if (isNeighborhood(layout) && !release) return graphBrief(graph, { layout, freshPass });
+  const sections = withGraph(graph, (g) => brief(g, { freshPass, release }));
   return toToon(sections, { rowCap: ROW_CAP });
 }
 
@@ -99,13 +101,14 @@ export function queryCmd(cwd: string, words: string[], opts: QueryOpts): void {
   const layout = named?.name === 'brief' ? (asked ?? runLayout(run)) : 'toon';
   // A check that passed on the submitted content since the graph was built.
   const freshPass = named?.name === 'brief' && passOnSubmittedContent(run, repo.root);
+  const release = named?.name === 'brief' ? runRelease(run) : undefined;
   let sections: Section[];
   try {
     sections = withGraph(graph, (g) =>
-      isNeighborhood(layout)
+      isNeighborhood(layout) && !release
         ? briefParts(g, { layout, freshPass }).sections
         : named?.name === 'brief'
-          ? brief(g, { freshPass })
+          ? brief(g, { freshPass, release })
           : named
             ? named.run(g, args)
             : rawQuery(g, opts.cypher!, params),
@@ -115,7 +118,7 @@ export function queryCmd(cwd: string, words: string[], opts: QueryOpts): void {
     throw e;
   }
   count('graph.queries');
-  const briefText = isNeighborhood(layout)
+  const briefText = isNeighborhood(layout) && !release
     ? graphBrief(graph, { layout, freshPass })
     : undefined;
   emit(

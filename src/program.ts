@@ -21,7 +21,7 @@ import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
 import { genreCheckCmd, genreListCmd, repoRoot, unknownGenres } from './commands/genre.ts';
 import { genreCatalog } from './comic/genre/load.ts';
-import { releasePrsCmd } from './commands/release.ts';
+import { releaseNotesCmd, releasePrsCmd } from './commands/release.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -318,6 +318,11 @@ export function buildProgram(cwd: string = process.cwd()): {
       'evidence brief layout for this run: toon (default), neighborhood or neighborhood-wide; later commands use it',
     )
     .option(
+      '--kind <kind>',
+      'pr (default) or release: a release PR is described from the pull requests it ships since the previous release (tracetoon release prs), not from the session; refreshes keep it',
+    )
+    .option('--since <ref>', 'with --kind release: start after this tag or commit instead of the newest version tag')
+    .option(
       '--graph-search <mode>',
       'search links in the evidence graph (SKILL "Graph search:"): fulltext (default; bm25 is an alias) or none; refreshes of the run keep it',
     )
@@ -552,6 +557,18 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option('--to <ref>', 'end at this commit (default HEAD)')
     .option('--offline', 'use commit subjects only; no GitHub calls')
     .action((o) => releasePrsCmd(cwd, { ...g(), ...o }));
+  release
+    .command('notes')
+    .description(
+      "release notes from the pull requests a release ships: github (a release body), changelog (an entry) or reason (one paragraph, e.g. release-promotion.json's decision.reason)",
+    )
+    .option('--run <id>', "a release run's PRs (prepare --kind release) instead of the range now")
+    .option('--format <format>', 'github (default), changelog or reason')
+    .option('--release-version <version>', 'the version for the changelog heading (default Unreleased)')
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releaseNotesCmd(cwd, { ...g(), ...o }));
 
   const genre = program
     .command('genre')

@@ -7,6 +7,7 @@
  * which symbol owns each hunk, and the diff (whole when small; otherwise the
  * hunks the body cites, every branching hunk and the test assertion lines).
  */
+import { runRelease } from '../release/evidence.ts';
 import { createHash } from 'node:crypto';
 import { git } from '../util/exec.ts';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -494,7 +495,7 @@ function storedBrief(
   graph: EvidenceGraph | undefined,
 ): { sections: Section[]; hunkLinks: Record<string, string[]> } | undefined {
   return graph
-    ? graphBriefParts(graph, runLayout(run), passOnSubmittedContent(run))
+    ? graphBriefParts(graph, runLayout(run), passOnSubmittedContent(run), runRelease(run))
     : undefined;
 }
 
