@@ -237,7 +237,8 @@ image service) apply throughout.
    Then it checks each independent factual clause against the diff and source snapshots, including fallbacks and the owning symbols of review pointers, looking for counter-evidence,
    and lists behavior the body leaves out. Re-render to
    validate and display the assessment. Return draftable findings, including
-   claims that aren't `supported` and omissions, to the drafter
+   claims that aren't `supported` and omissions a reviewer needs (not
+   internal mechanics or test names; each one short clause), to the drafter
    for up to **two correction rounds** (one when the run has a brief), each followed by a render and fresh review.
    With a brief, the follow-up after the correction round goes to the **same
    reviewer**, not a new one: after the drafter's fix, `render --json`, then

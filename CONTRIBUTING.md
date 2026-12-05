@@ -237,6 +237,12 @@ admission, development, held-out) recorded as not run, with no experiment IDs.
 The release notes say no evaluation was run and that no score or performance
 gain is established; artifact identity and byte verification still apply.
 
+Describe the release itself from the PRs it ships. Open the prep PR with
+`tracetoon prepare --kind release`, which drafts the PR description from those
+PRs. For the request's reason in the promotion record, start from `tracetoon
+release notes --format reason`, which names each PR merged since the previous
+release, and add why the release was asked for.
+
 The repository marketplaces serve the text-only packages: Claude Code and Codex
 take `claude/` and `codex/` from the `plugins` branch, and Cursor takes
 `plugins/cursor/` from `main`, which pins the released npm version. The release

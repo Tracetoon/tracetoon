@@ -97,6 +97,9 @@ not switch to another run.
    in [references/full-path.md](references/full-path.md) once, before
    drafting. `ambiguous` sessions are left out (`--include <refs>` only if the
    user says one belongs). No sessions matched: say so and describe the diff.
+   A release PR (a version bump; prepare's `next` suggests it): prepare again
+   with `--kind release` so it is described from the PRs it ships
+   ([references/release.md](references/release.md)).
    With a `brief`, take 2b unless the user's own message asks for the quickest PR
    ([references/quick-path.md](references/quick-path.md)) or the most thorough
    one ([references/full-path.md](references/full-path.md)).
@@ -181,8 +184,11 @@ not switch to another run.
       contradicted, overstated or unsupported is fixed (narrowed, attributed,
       removed) or rejected with the diff
       line or row that supports it; never silently left. Write fixes from the
-      patch: never paste its wording unchecked. Add an omission only when an
-      added (`+`) diff line or brief row shows it.
+      patch: never paste its wording unchecked. Omissions are advisory: add
+      one as a short clause only when a reviewer needs it (user-visible
+      behavior, API/CLI/output contract, removed option, security, data,
+      migration or risk) and an added (`+`) diff line or brief row shows it;
+      skip internal mechanics and test names without a rejection.
    8. `Review recheck:` `once` → the same reviewers get the changed lines and
       your rejections (SendMessage / `followup_task`, or `tracetoon review run
       --all --recheck --run <id>`), re-import; `contested` → only those you

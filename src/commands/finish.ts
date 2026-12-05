@@ -40,6 +40,8 @@ import {
   loadPasses,
   openRun,
   writeLeanPacket,
+  OMISSION_RULE,
+  onlyOmissions,
   writeMergedList,
 } from './review.ts';
 import {
@@ -159,15 +161,23 @@ export function finishCmd(cwd: string, opts: FinishOpts): void {
         .at(-1)?.bodySha256;
       const uncorrected = latestBody === sha(bodyNow);
       const missing = missingNow();
+      if (!missing.length && uncorrected) merged = writeMergedList(run);
+      // Only omissions on the reviewed body: they are advisory, so the body may
+      // stand as reviewed; adding one is an ordinary correction round.
+      const advisory = merged && onlyOmissions(merged.items) ? merged : undefined;
       if (missing.length) {
         next = `${tracetoonRuns(plan) ? `\`tracetoon review run --all --run ${run.id}\` (runs only the missing passes). ${BLOCKING_RULE}` : `import the missing reviewer pass(es) with tracetoon review import --run ${run.id} --agent-id <its id>`}; then ${again}. Review plan still needs: ${missing.join('; ')}`;
-      } else if (uncorrected) {
-        merged = writeMergedList(run);
+      } else if (merged && !advisory) {
         if (merged.items.length) {
           lines.push(merged.text.trimEnd());
-          next = `apply ${merged.path.split(/[\\/]/).pop()} in ONE edit pass of body.md (check each finding against the lines it cites; fix or reject every flagged claim; write fixes from the patch, not the reviewer's wording), then ${again}`;
+          next = `apply ${merged.path.split(/[\\/]/).pop()} in ONE edit pass of body.md (check each finding against the lines it cites; fix or reject every flagged claim; ${OMISSION_RULE}; write fixes from the patch, not the reviewer's wording), then ${again}`;
         } else next = publish;
       } else {
+        if (advisory)
+          lines.push(
+            advisory.text.trimEnd(),
+            `Only omissions: ${OMISSION_RULE}. To add one, edit body.md in ONE pass and run ${again}.`,
+          );
         if (reviewOutOfDate(run)) {
           const why = rebindProblem(run, root, currentBody(run), approval.sourceSha);
           if (!why) {
