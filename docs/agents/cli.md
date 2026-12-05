@@ -317,6 +317,20 @@ create or update the PR with exactly what was rendered
 | `--accept-open` | publish although the last render listed sentences to fix or brief rows to cover (recorded) |
 | `--dry-run` | check everything and print what publishing would do (gh calls, target, title), without pushing or posting |
 
+## `tracetoon release`
+
+a release's pull requests: what it carries since the previous release
+
+## `tracetoon release prs`
+
+list the pull requests merged since the previous release tag (or --since), grouped like release notes
+
+| Option | Description |
+| --- | --- |
+| `--since <ref>` | start after this tag or commit instead of the newest version tag |
+| `--to <ref>` | end at this commit (default HEAD) |
+| `--offline` | use commit subjects only; no GitHub calls |
+
 ## `tracetoon genre`
 
 comic genres: the built-in ones plus your own genre files and packages

@@ -19,6 +19,7 @@ import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
 import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
+import { releasePrsCmd } from './commands/release.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -536,6 +537,19 @@ export function buildProgram(cwd: string = process.cwd()): {
       'check everything and print what publishing would do (gh calls, target, title), without pushing or posting',
     )
     .action((o) => publishCmd(cwd, { ...g(), ...o, noReview: o.review === false }));
+
+  const release = program
+    .command('release')
+    .description("a release's pull requests: what it carries since the previous release");
+  release
+    .command('prs')
+    .description(
+      'list the pull requests merged since the previous release tag (or --since), grouped like release notes',
+    )
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releasePrsCmd(cwd, { ...g(), ...o }));
 
   const genre = program
     .command('genre')
