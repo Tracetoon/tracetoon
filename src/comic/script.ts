@@ -5,7 +5,7 @@ import { misleadingSpeciesWord, presentationOf } from './genre/presentation.ts';
 import { settingById } from './genre/settings.ts';
 import { formatById, FORMATS } from './formats.ts';
 import { styleById } from './styles.ts';
-import { EVERYDAY, GENRES, genreById, genreKey, MAX_GENRE_CHARS, type Genre, type GenreOption } from './genres.ts';
+import { GENRES, genreById, genreKey, MAX_GENRE_CHARS, type Genre, type GenreOption } from './genres.ts';
 import { PANEL_BACKGROUNDS } from './types.ts';
 import {
   ASPECTS,
@@ -450,19 +450,23 @@ export function transcript(script: ComicScript): string {
 }
 
 /**
- * The genre is chosen first and rotates: a composed script names one, and it
- * can't repeat either of the repo's last two comics. The user's explicit
- * request or the repo's pinned genre is always allowed.
+ * The genre comes first and is assigned: genres take turns, so a composed
+ * script names the genre in `genreOptions` (the rotation's pick for this
+ * comic). The repo's pinned genre and the user's explicit request decide
+ * instead when given. Without an offer (a check outside any packet) any genre
+ * id or a short phrase passes.
  */
 export function genreProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
   const out: ScriptProblem[] = [];
   const bad = (problem: string) => out.push({ where: 'genre', problem });
-  const warn = (problem: string) => out.push({ where: 'genre', problem, severity: 'warning' });
-  const ids = (opts.genres ?? GENRES).map((g) => g.id).join(', ');
+  const catalog = opts.genres ?? GENRES;
+  const offered = opts.genreOptions ?? [];
   if (s.genre === undefined) {
     if (s.composition)
       bad(
-        `is required: pick it first from context.comic.genreOptions (or one of ${ids}, or a short phrase of your own)`,
+        offered.length
+          ? `is required: use "${offered[0]!.id}", this comic's genre in context.comic.genreOptions`
+          : `is required: a genre id (${catalog.map((g) => g.id).join(', ')}) or a short phrase`,
       );
     return out;
   }
@@ -470,11 +474,11 @@ export function genreProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
     bad('must be a genre id or a short phrase');
     return out;
   }
-  const key = genreKey(s.genre);
+  const key = genreKey(s.genre, catalog);
   // The repo's pin decides first, whatever its length: a long pinned phrase
   // must not make every comic fail.
   if (opts.pinnedGenre) {
-    if (key !== genreKey(opts.pinnedGenre))
+    if (key !== genreKey(opts.pinnedGenre, catalog))
       bad(`this repo pins the genre "${opts.pinnedGenre}" (config genre)`);
     return out;
   }
@@ -482,15 +486,12 @@ export function genreProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
     bad(`keep it under ${MAX_GENRE_CHARS} characters`);
     return out;
   }
-  if (s.request?.trim()) return out;
-  const recent = (opts.recentComics ?? []).map((r) => r.genre);
-  if (recent.slice(0, 2).includes(key))
+  if (s.request?.trim() || !offered.length) return out;
+  if (!offered.some((g) => genreKey(g.id, catalog) === key))
     bad(
-      `"${s.genre}" repeats one of the last two comics; pick another genre from context.comic.genreOptions`,
-    );
-  else if (key === EVERYDAY && recent.slice(0, 4).filter((g) => g === EVERYDAY).length >= 2)
-    warn(
-      'Recent comics were already set in everyday life. A genre world (space opera, fantasy quest, heist, ...) usually lands harder; keep everyday only if nothing else fits.',
+      offered.length === 1
+        ? `this comic's genre is "${offered[0]!.id}": genres take turns, and context.comic.genreOptions holds this comic's`
+        : `use one of the offered genres: ${offered.map((g) => g.id).join(', ')}`,
     );
   return out;
 }
@@ -527,7 +528,7 @@ function engineOf(id: string, opts: CheckOpts): Engine | undefined {
 export function generatedCastProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
   const out: ScriptProblem[] = [];
   if (typeof s.genre !== 'string') return out;
-  const option = opts.genreOptions?.find((g) => genreKey(g.id) === genreKey(s.genre!));
+  const option = opts.genreOptions?.find((g) => genreKey(g.id, opts.genres) === genreKey(s.genre!, opts.genres));
   const cast = option?.generatedCast;
   if (!cast) return out;
   const engine = engineOf(option.id, opts);
@@ -571,7 +572,7 @@ export function generatedCastProblems(s: ComicScript, opts: CheckOpts = {}): Scr
 export function offerProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
   const out: ScriptProblem[] = [];
   if (typeof s.genre !== 'string') return out;
-  const option = opts.genreOptions?.find((g) => genreKey(g.id) === genreKey(s.genre!));
+  const option = opts.genreOptions?.find((g) => genreKey(g.id, opts.genres) === genreKey(s.genre!, opts.genres));
   if (!option) return out;
   if (option.pick) {
     // A brainstormed comic is the idea the judge picked: its anchor words, its meme (or none), and the players of any pitch it borrowed.
@@ -650,7 +651,7 @@ export function offerProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProbl
 export function personaProblems(s: ComicScript, opts: CheckOpts = {}): ScriptProblem[] {
   const out: ScriptProblem[] = [];
   if (typeof s.genre !== 'string') return out;
-  const option = opts.genreOptions?.find((g) => genreKey(g.id) === genreKey(s.genre!));
+  const option = opts.genreOptions?.find((g) => genreKey(g.id, opts.genres) === genreKey(s.genre!, opts.genres));
   const offer = option?.castOffer;
   const required = option?.requiredCast ?? offer?.personas.find((p) => p.required);
   const lead = option?.lead ?? offer?.personas.find((p) => p.lead);

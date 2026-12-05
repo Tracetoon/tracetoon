@@ -156,7 +156,7 @@ image service) apply throughout.
      the image route needs the user it prints a `COMIC SETUP:` line to relay;
    - once `body.md` is drafted, run `tracetoon comic packet --run <id>`. It
      writes the author's packet (the evidence brief, the description, the
-     genres to choose from and recent comics) and prints a spawn line. Start
+     comic's genre and recent comics) and prints a spawn line. Start
      ONE fresh subagent, as it says (not a fork, no PR or drafting context;
      Claude Code: `Agent`, general-purpose; Codex: `spawn_agent` with
      `fork_turns: "none"`), whose whole instruction is the packet's

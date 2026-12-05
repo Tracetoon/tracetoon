@@ -5,6 +5,7 @@
 import { homedir } from 'node:os';
 import { Command, InvalidArgumentError, type Option } from 'commander';
 import {
+  genreList,
   loadConfig,
   setUserConfig,
   COMIC_MODES,
@@ -18,7 +19,8 @@ import {
 import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
-import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
+import { genreCheckCmd, genreListCmd, repoRoot, unknownGenres } from './commands/genre.ts';
+import { genreCatalog } from './comic/genre/load.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -788,6 +790,14 @@ export function buildProgram(cwd: string = process.cwd()): {
       !['true', 'false'].includes(value)
     )
       throw new UserError(`${key} is true or false.`);
+    if (key === 'genres') {
+      const catalog = genreCatalog(repoRoot(process.cwd()));
+      const unknown = unknownGenres(genreList(value), catalog);
+      if (unknown.length)
+        throw new UserError(
+          `genres lists ${unknown.map((u) => `"${u}"`).join(', ')}, not a genre here; use ids from tracetoon genre list (comma-separated), or auto.`,
+        );
+    }
     const c = setUserConfig(
       key as keyof Config,
       key === 'comic'

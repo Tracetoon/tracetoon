@@ -22,7 +22,9 @@ describe('genre-true diverse archetypes', () => {
   test('anime-fantasy: casts from the isekai guide, with no diverse list, leads, roster, memes or style mix', () => {
     const anime = genreById('anime-fantasy')!;
     expect(!!anime.package?.archetypes).toBe(true);
-    for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
+    for (const key of ['cast', 'diverseCast', 'leads', 'memes'] as const) expect(anime[key]).toBeUndefined();
+    // Its one house style is assigned to every comic.
+    expect(anime.styleMix).toEqual({ 'anime-fantasy': 1 });
     // The shelved lists still on disk keep to the same rules.
     for (const r of animeRaw as { name: string; details: string }[]) {
       const text = `${r.name} ${r.details}`;

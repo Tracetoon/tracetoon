@@ -370,17 +370,24 @@ export function contextCmd(
   const config = loadConfig(truth.toplevel);
   // Compact creative choices help this comic differ. Skipped when comics are off.
   // The repo's comic history (cooldowns) and its latest few (creative context).
+  // This PR's own earlier comic isn't history: a refresh keeps its genre instead.
   const history =
-    config.comic !== 'off' ? comicHistory(truth, { offline: opts.offline }) : [];
+    config.comic !== 'off'
+      ? comicHistory(truth, { offline: opts.offline, ...(truth.pr ? { exclude: truth.pr.number } : {}) })
+      : [];
   const recent = history.slice(0, 5);
   const recentGenres = recent.flatMap((c) => (c.genre ? [c.genre] : []));
   const pinnedGenre =
     config.genre && config.genre !== 'auto' ? config.genre.trim() : undefined;
   const catalog = genreCatalog(truth.toplevel);
+  const previousGenre = truth.pr ? decodeMeta(truth.pr.body)?.comic?.genre : undefined;
+  // Genres take turns: this comic gets the genre the repo used longest ago.
   const genreOptions = offerGenres(recentGenres, {
     seed: `${truth.target?.repo ?? originRepo(truth) ?? ''} ${truth.head}`,
     pinned: pinnedGenre,
     catalog,
+    allowed: config.genres,
+    ...(typeof previousGenre === 'string' && previousGenre.trim() ? { keep: previousGenre } : {}),
     recentMemes: recent.flatMap((c) => (c.meme ? [c.meme] : [])),
     recentLeads: recent.flatMap((c) => (c.lead ? [c.lead] : [])),
     history,
@@ -418,8 +425,8 @@ export function contextCmd(
       recentStyles: recent.flatMap((c) => (c.style ? [c.style] : [])),
       recentComics: recent,
       recentGenres,
-      // Pick the genre first, from these: the least recently used, shuffled
-      // per branch. A pinned genre replaces them.
+      // This comic's genre: the next in the rotation (or the PR's earlier
+      // comic's, or the pinned one), as a one-entry list.
       genreOptions,
       // Each generated-cast genre's rotation state, for `tracetoon comic packet`.
       cooldowns: genreCooldowns(history, catalog),
@@ -463,8 +470,8 @@ export function contextCmd(
           config.comic === 'off'
             ? ''
             : config.style && config.style !== 'auto'
-              ? `Comic style: pinned to ${config.style}; pick the genre first (${genreOptions.map((g) => g.id).join(', ')})`
-              : `Comic: pick the genre first (${genreOptions.map((g) => g.id).join(', ')}), then the story, composition and cast; compare recent creative choices (${
+              ? `Comic style: pinned to ${config.style}; this comic's genre: ${genreOptions.map((g) => g.id).join(', ')}`
+              : `Comic: this comic's genre is ${genreOptions.map((g) => g.id).join(', ')} (genres take turns); then the story, composition and cast; compare recent creative choices (${
                   recent
                     .map((c) => c.style)
                     .filter(Boolean)

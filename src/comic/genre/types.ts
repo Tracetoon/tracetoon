@@ -376,6 +376,14 @@ export interface Genre {
   settingFree?: boolean;
   /** false: the comic is offered no genre staples or memes. */
   tropes?: boolean;
+  /**
+   * `ready`: a finished package (archetypes, presentation, memes, an enforced style) that
+   * takes turns in the genre rotation. `backlog`: awaiting conversion; never assigned, but
+   * a repo can still pin it. Absent (a user's or repo's genre): takes turns.
+   */
+  status?: 'ready' | 'backlog';
+  /** Genre ids this one replaced: a pin or a past comic naming one counts as this genre. */
+  replaces?: string[];
   /** Where it came from: shipped with Tracetoon, the user's genres folder, or the repo's. */
   source?: 'built-in' | 'user' | 'repo';
   /** The genre file or folder it was read from (user and repo genres). */

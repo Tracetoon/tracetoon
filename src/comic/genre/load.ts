@@ -42,12 +42,14 @@ export function repoGenresDir(root: string): string {
 
 /**
  * A manifest's genre with its package: its own data files, over those of the
- * built-in genre it extends. `extends` reuses the built-in's audience too
- * unless the manifest names one.
+ * built-in genre it extends. `extends` reuses the built-in's audience and
+ * style mix too unless the manifest names its own. A `ready` genre must have
+ * an archetype guide and an enforced style.
  */
 export function withPackage(genre: Genre, own: GenrePackage | undefined, builtins: Genre[] = GENRES): { genre?: Genre; problems: GenreFileProblem[] } {
   let pkg = own && Object.keys(own).length ? own : undefined;
   let audience = genre.audience;
+  let styleMix = genre.styleMix;
   if (genre.extends) {
     const base = builtins.find((g) => g.id === genre.extends && g.package);
     if (!base) {
@@ -56,9 +58,16 @@ export function withPackage(genre: Genre, own: GenrePackage | undefined, builtin
     }
     pkg = { ...base.package, ...(pkg ?? {}) };
     audience ??= base.audience;
+    // The base's assigned style comes along, so extending a genre keeps its look enforced.
+    styleMix ??= base.styleMix;
   }
   if (pkg?.casting && !pkg.archetypes) return { problems: [{ where: 'casting.json', problem: 'needs archetypes.json' }] };
-  return { genre: { ...genre, ...(audience ? { audience } : {}), ...(pkg ? { package: pkg } : {}) }, problems: [] };
+  if (genre.status === 'ready') {
+    if (!pkg?.archetypes) return { problems: [{ where: 'status', problem: 'ready needs a genre package with archetypes.json; use backlog until it has one' }] };
+    if (!styleMix && !pkg.casting?.style_by_era)
+      return { problems: [{ where: 'status', problem: 'ready needs an enforced style: a styleMix in genre.md or style_by_era in casting.json' }] };
+  }
+  return { genre: { ...genre, ...(audience ? { audience } : {}), ...(styleMix ? { styleMix } : {}), ...(pkg ? { package: pkg } : {}) }, problems: [] };
 }
 
 /** Reads one package folder: its manifest and data files, validated. */

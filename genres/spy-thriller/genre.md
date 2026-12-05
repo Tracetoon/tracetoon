@@ -1,6 +1,8 @@
 ---
 id: spy-thriller
 name: Spy thriller
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a secret lair, a briefing room, a rooftop chase
 archetypes:
   - suave secret agent

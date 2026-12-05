@@ -1,4 +1,6 @@
 import { loadGenreCatalog } from '../comic/genre/load.ts';
+import { genreById } from '../comic/genres.ts';
+import { unknownGenres } from './genre.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { graphEngineAvailable } from '../graph/engine.ts';
 import { homedir } from 'node:os';
@@ -159,6 +161,18 @@ export function describeRuntime(
 
 export { skillInstalls };
 
+/** Pinned or listed genres awaiting conversion, and listed ids that name no genre here. */
+export function genreRotationReport(root?: string): { backlog: string[]; unknown: string[] } {
+  const config = loadConfig(root);
+  const catalog = loadGenreCatalog(root).genres;
+  const named = [...(config.genre && config.genre !== 'auto' ? [config.genre] : []), ...config.genres];
+  const backlog = [...new Set(named.flatMap((n) => {
+    const g = genreById(n, catalog);
+    return g?.status === 'backlog' ? [g.id] : [];
+  }))];
+  return { backlog, unknown: unknownGenres(config.genres, catalog) };
+}
+
 export interface DoctorCheck {
   /** Stable id agents can branch on. */
   id: string;
@@ -268,6 +282,7 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
     push:
       top.ok && ghAuth ? (pushAccess(cwd, target?.origin ?? target?.repo) ?? null) : null,
     evidenceGraph: graphEngineAvailable(),
+    genreRotation: genreRotationReport(top.ok ? top.stdout.trim() : undefined),
     invalidGenres: loadGenreCatalog(top.ok ? top.stdout.trim() : undefined)
       .files.filter((f) => !f.genre)
       .map((f) => ({
@@ -304,6 +319,8 @@ type Found = {
   unknownRecordTypes?: Record<string, ProbeResult>;
   /** Genre files that were skipped because they have errors. */
   invalidGenres?: { path: string; problems: string[] }[];
+  /** The genre rotation's settings that need a word: a pinned or listed backlog genre, unknown ids. */
+  genreRotation?: { backlog: string[]; unknown: string[] };
 };
 
 /** The pass/fail list agents read from `doctor --json`, built from what doctor found. */
@@ -451,6 +468,22 @@ function doctorChecks(
       ? { fix: `tracetoon genre check ${badGenres[0]!.path}` }
       : {}),
   });
+  const rotation = report.genreRotation;
+  if (rotation?.unknown.length)
+    add({
+      id: 'genre-config',
+      ok: false,
+      severity: 'warn',
+      message: `config genres lists ${rotation.unknown.map((u) => `"${u}"`).join(', ')}, not a genre here; those are ignored`,
+      fix: 'tracetoon genre list, then tracetoon config set genres <ids>',
+    });
+  if (rotation?.backlog.length)
+    add({
+      id: 'genre-backlog',
+      ok: true,
+      severity: 'info',
+      message: `${rotation.backlog.join(', ')} ${rotation.backlog.length === 1 ? 'is a classic genre' : 'are classic genres'} awaiting conversion to a full package; pinned or listed comics still use ${rotation.backlog.length === 1 ? 'it' : 'them'}`,
+    });
   if (report.unknownRecordTypes) {
     const entries = Object.entries(report.unknownRecordTypes);
     const unknown = entries.filter(([, p]) => Object.keys(p.unknownTypes).length);

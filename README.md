@@ -766,7 +766,8 @@ Windows; override with `TRACETOON_CONFIG`). A repo can set shared defaults in
 | `enabled`       | `true`        | Use Tracetoon for PRs (also `tracetoon on`/`off`)                                                         |
 | `comic`         | `allowed`     | `off`, `allowed` (follow the repo's rules) or `always`. Your `off`/`always` beats the repo's. `true`/`false` mean `allowed`/`off` |
 | `style`         | `auto`        | Pin one art style for every comic (an idea from `references/styles.md` or any description)                |
-| `genre`         | `auto`        | Pin one genre for every comic (an id from `references/genres.md` or a short phrase); `auto` rotates genres |
+| `genre`         | `auto`        | Pin one genre for every comic (an id from `references/genres.md` or a short phrase); `auto` lets genres take turns |
+| `genres`        | `auto`        | The genres that take turns (comma-separated ids, e.g. `space-opera,anime-fantasy`); `auto` rotates every finished genre |
 | `comicCredit`   | `true`        | `false` leaves off the "made with Tracetoon" footer under each comic                                       |
 | `reviewLinks`   | `true`        | Link the Where to start line to the submitted code; set `false` to keep it plain                           |
 | `promptQuoting` | `paraphrase`  | `verbatim` quotes your prompts in the PR                                                                  |

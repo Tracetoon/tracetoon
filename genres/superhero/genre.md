@@ -1,6 +1,8 @@
 ---
 id: superhero
 name: Superhero
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: city rooftops, a secret base, a villain lair
 archetypes:
   - caped hero

@@ -41,10 +41,14 @@ export function recentComics(
   return comicHistory(truth, opts).slice(0, RECENT);
 }
 
-/** Every comic in this repo's last LOOK_BACK PRs, newest first: the per-repo cooldowns. */
+/**
+ * Every comic in this repo's last LOOK_BACK PRs, newest first: the genre
+ * rotation and the per-repo cooldowns. `exclude` leaves out one PR's own
+ * comic (the PR being refreshed).
+ */
 export function comicHistory(
   truth: PrTruth,
-  opts: { offline?: boolean } = {},
+  opts: { offline?: boolean; exclude?: number } = {},
 ): ComicSummary[] {
   if (opts.offline) return [];
   const r = gh(truth.toplevel, [
@@ -64,6 +68,7 @@ export function comicHistory(
   try {
     const rows = JSON.parse(r.stdout) as { number: number; body: string }[];
     return rows
+      .filter((p) => p.number !== opts.exclude)
       .sort((a, b) => b.number - a.number)
       .flatMap((p): ComicSummary[] => {
         const meta = decodeMeta(p.body);
