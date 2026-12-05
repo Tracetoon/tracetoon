@@ -102,11 +102,16 @@ export interface GridPanel {
   frame: PanelFrame;
 }
 
-/** A slanted gutter: the panels on either side, and which way its top leans. */
+/**
+ * A slanted gutter: the panels on either side, and which way it leans. A
+ * vertical gutter's top leans left or right; a horizontal one (`axis`) rises
+ * toward the left or right.
+ */
 export interface GridSlant {
   before: number[];
   after: number[];
   lean: 'left' | 'right';
+  axis?: 'horizontal';
 }
 
 export interface GridLayout {
@@ -124,8 +129,10 @@ export interface GridLayout {
  *   arrangement of a tall panel beside a stack (Cohn 2013; Shanower);
  * - stacked bands never line their gutters up into a four-way crossing: the
  *   cuts of neighbouring bands sit at least STAGGER apart;
- * - only vertical gutters on the page may slant, and only one per page: the
- *   one beside the peak action panel (impact first, then move). A second slant
+ * - one gutter per page slants: the one beside the peak action panel (impact
+ *   first, then move), vertical when the panel shares its band, else the
+ *   horizontal gutter beside it, so a full-width action panel still gets its
+ *   angle (round 24: level action pages lost 4–22–4 on medium). A second slant
  *   only for a second impact beat in another band. Calm pages have none (R1, R2);
  * - every gutter is the same width in pixels, rows and columns alike, on any
  *   page shape (owner's decision, round 19; `aspect` is width / height).
@@ -178,24 +185,30 @@ export function gridLayout(sig: string, motions: (PanelMotion | undefined)[], se
     const b = bandIndex(p);
     const c = bandOf[b]!.indexOf(p);
     const dir = lean(motions[p]);
-    if (!cols) {
-      // Rows: the vertical gutters are the cuts within a band.
-      const count = s.bands[b]!;
-      if (count < 2) return;
-      const cut = c < count - 1 ? c + 1 : c; // the gutter to its right, else to its left
-      const key = `w${b}:${cut}`;
-      if (slantAt.has(key)) return;
-      slantAt.set(key, dir);
-      slants.push({ before: [bandOf[b]![cut - 1]!], after: [bandOf[b]![cut]!], lean: dir > 0 ? 'right' : 'left' });
-    } else {
-      // Columns: the vertical gutters are between bands.
+    const leanWord = dir > 0 ? 'right' : 'left';
+    // A gutter between bands (`a`), or within one (`w`): the one after the panel, else the one before.
+    const between = (horizontal: boolean) => {
       const cut = b < s.bands.length - 1 ? b + 1 : b;
-      if (cut <= 0 || cut >= s.bands.length) return;
+      if (cut <= 0 || cut >= s.bands.length) return false;
       const key = `a${cut}`;
-      if (slantAt.has(key)) return;
+      if (slantAt.has(key)) return true;
       slantAt.set(key, dir);
-      slants.push({ before: bandOf[cut - 1]!, after: bandOf[cut]!, lean: dir > 0 ? 'right' : 'left' });
-    }
+      slants.push({ before: bandOf[cut - 1]!, after: bandOf[cut]!, lean: leanWord, ...(horizontal ? { axis: 'horizontal' as const } : {}) });
+      return true;
+    };
+    const within = (horizontal: boolean) => {
+      const count = s.bands[b]!;
+      if (count < 2) return false;
+      const cut = c < count - 1 ? c + 1 : c;
+      const key = `w${b}:${cut}`;
+      if (slantAt.has(key)) return true;
+      slantAt.set(key, dir);
+      slants.push({ before: [bandOf[b]![cut - 1]!], after: [bandOf[b]![cut]!], lean: leanWord, ...(horizontal ? { axis: 'horizontal' as const } : {}) });
+      return true;
+    };
+    // Rows: vertical gutters are within a band; columns: between bands. Failing that, the horizontal one.
+    if (!cols) within(false) || between(true);
+    else between(false) || within(true);
   };
   pick(peak);
   pick(second);
@@ -359,10 +372,11 @@ export function describeSignature(sig: string, layout: GridLayout, motions: (Pan
   const unit = s.orientation === 'rows' ? 'row' : 'column';
   const lead = `${n} panels in ${s.bands.length} ${unit}${s.bands.length > 1 ? 's' : ''}${s.bands.length > 1 ? `: ${s.bands.join(', then ')}` : ''}${even && s.bands.length > 1 ? `, the ${unit}s of equal ${s.orientation === 'rows' ? 'height' : 'width'}` : ''}`;
   const why = (i: number) => (motions[i]?.kind === 'impact' ? 'for the impact' : 'for the motion');
+  const angle = (g: GridSlant) => (g.axis === 'horizontal' ? `runs at a slant, rising toward the ${g.lean}` : `slants, its top leaning ${g.lean}`);
   const borders = layout.slants.length
     ? `All panel borders are straight and level except ${layout.slants.length === 1 ? 'one' : 'two'}: ${layout.slants
-        .map((g) => `the gutter between panel${g.before.length > 1 ? 's' : ''} ${nums(g.before)} and panel${g.after.length > 1 ? 's' : ''} ${nums(g.after)} slants, its top leaning ${g.lean}, ${why([...g.before, ...g.after].find((i) => motions[i] && motions[i]!.kind !== 'still') ?? g.after[0]!)}`)
-        .join('; ')}. The rows themselves stay level.`
+        .map((g) => `the gutter between panel${g.before.length > 1 ? 's' : ''} ${nums(g.before)} and panel${g.after.length > 1 ? 's' : ''} ${nums(g.after)} ${angle(g)}, ${why([...g.before, ...g.after].find((i) => motions[i] && motions[i]!.kind !== 'still') ?? g.after[0]!)}`)
+        .join('; ')}.${layout.slants.some((g) => g.axis === 'horizontal') ? '' : ' The rows themselves stay level.'}`
     : 'All panel borders are straight and level.';
   return `${lead}. ${parts.join('. ')}. ${borders} The panels fill the page edge to edge, with the same narrow white gap between every pair of neighbouring panels: no empty areas, no overlapping panels, no inset panels.`;
 }

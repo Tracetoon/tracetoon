@@ -61,8 +61,7 @@
     },
     "suits": [
       "P42",
-      "N16",
-      "M11"
+      "N16"
     ],
     "priority": 92
   },
@@ -135,7 +134,8 @@
       "P20",
       "M08",
       "N10",
-      "N01"
+      "N01",
+      "N36"
     ],
     "priority": 88
   },
@@ -270,7 +270,6 @@
       "M04",
       "N09",
       "N24",
-      "M10",
       "N04"
     ],
     "priority": 78
@@ -475,7 +474,9 @@
       "N01",
       "N02",
       "N03",
-      "N08"
+      "N08",
+      "N33",
+      "N34"
     ],
     "priority": 90
   },
@@ -499,7 +500,8 @@
       "P37",
       "P02",
       "M05",
-      "P42"
+      "P42",
+      "M34"
     ],
     "priority": 78
   },
@@ -523,7 +525,9 @@
       "M04",
       "M06",
       "P09",
-      "P01"
+      "P01",
+      "P47",
+      "P52"
     ],
     "priority": 78
   },
@@ -546,7 +550,8 @@
       "M04",
       "M05",
       "P01",
-      "N30"
+      "N30",
+      "M34"
     ],
     "priority": 76
   },
@@ -592,7 +597,8 @@
       "P08",
       "M05",
       "P10",
-      "P26"
+      "P26",
+      "P51"
     ],
     "requires": [
       "planet_killer_superweapon"
@@ -734,7 +740,8 @@
       "P06",
       "P40",
       "M27",
-      "M02"
+      "M02",
+      "M33"
     ],
     "requires": [
       "teleporter"
@@ -806,7 +813,8 @@
       "M01",
       "M02",
       "M20",
-      "M21"
+      "M21",
+      "M29"
     ],
     "priority": 86
   },
@@ -1209,7 +1217,6 @@
     "suits": [
       "P41",
       "M04",
-      "M10",
       "P09"
     ],
     "priority": 62
@@ -1255,7 +1262,11 @@
       "M18",
       "M16",
       "M17",
-      "P37"
+      "P37",
+      "M30",
+      "M32",
+      "M36",
+      "M42"
     ],
     "priority": 86
   },
@@ -1413,7 +1424,8 @@
       "M15",
       "N11",
       "P35",
-      "M17"
+      "M17",
+      "M31"
     ],
     "priority": 90
   },
@@ -1454,8 +1466,10 @@
     },
     "suits": [
       "M17",
-      "M10",
-      "M16"
+      "M16",
+      "M36",
+      "M38",
+      "M42"
     ],
     "priority": 78
   },
@@ -1710,9 +1724,7 @@
     },
     "suits": [
       "M04",
-      "M25",
       "M23",
-      "M10",
       "N13"
     ],
     "priority": 58
@@ -1805,8 +1817,9 @@
       "M04",
       "P09",
       "N26",
-      "M25",
-      "N13"
+      "N13",
+      "M38",
+      "N38"
     ],
     "priority": 42
   },
@@ -1851,7 +1864,8 @@
       "P45",
       "N06",
       "P24",
-      "N25"
+      "N25",
+      "N35"
     ],
     "priority": 55
   },
@@ -1936,7 +1950,9 @@
     "suits": [
       "M21",
       "M20",
-      "M01"
+      "M01",
+      "M29",
+      "M35"
     ],
     "priority": 62
   },
@@ -1979,7 +1995,8 @@
       "M21",
       "P37",
       "P35",
-      "M20"
+      "M20",
+      "M35"
     ],
     "priority": 55
   },
@@ -2091,7 +2108,10 @@
       "N08",
       "N01",
       "P23",
-      "N03"
+      "N03",
+      "N33",
+      "N34",
+      "N37"
     ],
     "priority": 58
   },
@@ -2112,7 +2132,8 @@
     "suits": [
       "P01",
       "P31",
-      "P27"
+      "P27",
+      "P47"
     ],
     "priority": 92
   },
@@ -2131,9 +2152,7 @@
       "url": "https://knowyourmeme.com/memes/im-mary-poppins-yall"
     },
     "suits": [
-      "N13",
-      "M25",
-      "M10"
+      "N13"
     ],
     "priority": 68
   },
@@ -2177,8 +2196,7 @@
       "P31",
       "P11",
       "P29",
-      "M04",
-      "M11"
+      "M04"
     ],
     "priority": 60
   },
@@ -2221,7 +2239,8 @@
       "M24",
       "N26",
       "N24",
-      "N17"
+      "N17",
+      "N38"
     ],
     "priority": 70
   },
@@ -2242,7 +2261,8 @@
     "suits": [
       "P32",
       "P06",
-      "P40"
+      "P40",
+      "P49"
     ],
     "priority": 64
   },
@@ -2264,7 +2284,8 @@
       "M24",
       "M27",
       "M02",
-      "P32"
+      "P32",
+      "P48"
     ],
     "priority": 62
   },
@@ -2285,7 +2306,8 @@
     "suits": [
       "N05",
       "M24",
-      "N11"
+      "N11",
+      "N35"
     ],
     "priority": 52
   },
@@ -2440,7 +2462,10 @@
       "M22",
       "M05",
       "M17",
-      "N30"
+      "N30",
+      "M40",
+      "M41",
+      "N36"
     ],
     "priority": 68
   },
@@ -2466,51 +2491,6 @@
       "M14"
     ],
     "priority": 54
-  },
-  {
-    "id": "so-111",
-    "name": "The jazzy cowboy sign-off",
-    "allusion": "A jazz-scored bounty hunting episode ends with a lone sign-off card ('See you, space coder').",
-    "cues": [
-      "Lanky bounty hunter with a cigarette or toothpick",
-      "Jazzy music notes",
-      "End card with a cowboy sign-off"
-    ],
-    "series": "Cowboy Bebop",
-    "evidence": {
-      "tier": "famous_line",
-      "url": "https://en.wikipedia.org/wiki/Cowboy_Bebop"
-    },
-    "suits": [
-      "M10",
-      "P25",
-      "P26",
-      "P28",
-      "N09"
-    ],
-    "priority": 72
-  },
-  {
-    "id": "so-112",
-    "name": "Bell peppers and beef, hold the beef",
-    "allusion": "The ship's cook serves 'bell peppers and beef' again, except they're broke, so there is no beef.",
-    "cues": [
-      "Big bowl of peppers",
-      "Crew poking around for the meat",
-      "Cook defensive in an apron"
-    ],
-    "series": "Cowboy Bebop",
-    "evidence": {
-      "tier": "famous_line",
-      "url": "https://en.wikiquote.org/wiki/Cowboy_Bebop"
-    },
-    "suits": [
-      "P39",
-      "M10",
-      "P25",
-      "M16"
-    ],
-    "priority": 48
   },
   {
     "id": "so-113",
@@ -2577,7 +2557,8 @@
       "P29",
       "P33",
       "P12",
-      "M18"
+      "M18",
+      "P53"
     ],
     "priority": 42
   },
@@ -2662,7 +2643,9 @@
     "suits": [
       "M17",
       "M26",
-      "M18"
+      "M18",
+      "M30",
+      "M32"
     ],
     "requires": [
       "bigger_inside_ship"
@@ -2796,7 +2779,9 @@
       "M06",
       "P09",
       "P35",
-      "P16"
+      "P16",
+      "P46",
+      "P48"
     ],
     "requires": [
       "time_dilation"
@@ -2842,7 +2827,6 @@
     "suits": [
       "M18",
       "M17",
-      "M10",
       "P45"
     ],
     "priority": 66
@@ -2867,7 +2851,8 @@
       "M24",
       "M27",
       "N22",
-      "P11"
+      "P11",
+      "P50"
     ],
     "priority": 90
   },
@@ -2889,7 +2874,8 @@
       "P26",
       "P35",
       "M06",
-      "P08"
+      "P08",
+      "P50"
     ],
     "priority": 64
   },
@@ -2912,7 +2898,9 @@
       "M12",
       "P38",
       "N32",
-      "M26"
+      "M26",
+      "M37",
+      "M40"
     ],
     "priority": 48
   },
@@ -2934,7 +2922,8 @@
       "N28",
       "M28",
       "N16",
-      "M03"
+      "M03",
+      "M41"
     ],
     "priority": 42
   },
@@ -2957,7 +2946,8 @@
       "N23",
       "P38",
       "M07",
-      "P36"
+      "P36",
+      "M37"
     ],
     "priority": 50
   },
@@ -2979,7 +2969,9 @@
       "P02",
       "P38",
       "M26",
-      "P03"
+      "P03",
+      "P46",
+      "P49"
     ],
     "priority": 80
   },
@@ -3000,7 +2992,8 @@
     "suits": [
       "P10",
       "M06",
-      "P08"
+      "P08",
+      "P51"
     ],
     "priority": 86
   },
@@ -3022,7 +3015,8 @@
       "P29",
       "M06",
       "P08",
-      "N10"
+      "N10",
+      "N36"
     ],
     "priority": 62
   },
@@ -3043,7 +3037,8 @@
     "suits": [
       "P18",
       "M24",
-      "P13"
+      "P13",
+      "M39"
     ],
     "priority": 62
   },
@@ -3065,79 +3060,496 @@
       "N12",
       "N23",
       "M24",
-      "N19"
+      "N19",
+      "M39"
     ],
     "priority": 66
   },
   {
-    "id": "so-138",
-    "name": "Red means three times faster",
-    "allusion": "A masked rival ace pilots a red-painted custom machine that is famously three times faster than the standard model.",
+    "id": "so-141",
+    "name": "A little short for a trooper",
+    "allusion": "A rescuer bursts into a detention cell in borrowed enemy armour that plainly doesn't fit, and the captive's first words are a dry jab at the disguise instead of a thank-you ('Aren't you a little junior for a code owner?').",
     "cues": [
-      "Red custom mecha or fighter",
-      "Masked ace in the cockpit",
-      "Speed comparison caption"
+      "Rescuer in baggy faceless armour, helmet tucked under one arm",
+      "Unimpressed captive sitting on a cell bench",
+      "Dry one-line jab where the thank-you should be"
     ],
-    "series": "Mobile Suit Gundam",
+    "series": "Star Wars: Episode IV – A New Hope",
     "evidence": {
-      "tier": "fandom_trope",
-      "url": "https://en.wikipedia.org/wiki/Char_Aznable"
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Star_Wars_Episode_IV:_A_New_Hope"
     },
     "suits": [
-      "N10",
-      "P29",
-      "N01",
-      "M06"
+      "P44",
+      "M05",
+      "M04",
+      "P01",
+      "P30",
+      "M34"
     ],
-    "priority": 52
+    "priority": 80
   },
   {
-    "id": "so-139",
-    "name": "The missile circus",
-    "allusion": "A fighter dodges through a swarm of dozens of corkscrewing missiles with curling smoke trails.",
+    "id": "so-142",
+    "name": "There is no 'I'll try'",
+    "allusion": "An apprentice promises to 'give it a try'; a tiny, ancient swamp master answers flatly that there is only doing or not doing, then lifts the sunken ship himself while the apprentice gapes ('Do or do not. There is no retry').",
     "cues": [
-      "Dozens of missiles corkscrewing",
-      "Curling smoke trails",
-      "Fighter weaving through"
+      "Tiny wrinkled master leaning on a walking stick",
+      "Apprentice shrugging 'I'll try'",
+      "Ship rising out of a swamp under the master's raised hand"
     ],
-    "series": "The Super Dimension Fortress Macross",
+    "series": "Star Wars: Episode V – The Empire Strikes Back",
     "evidence": {
-      "tier": "fandom_trope",
-      "url": "https://en.wikipedia.org/wiki/Itano_Circus"
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Empire_Strikes_Back"
     },
     "suits": [
-      "M06",
-      "P10",
-      "P08",
-      "P09"
+      "N27",
+      "P19",
+      "M05",
+      "P20"
     ],
-    "priority": 48
+    "requires": [
+      "mystic_power"
+    ],
+    "priority": 88
   },
   {
-    "id": "so-140",
-    "name": "The bow-mounted superweapon",
-    "allusion": "A battleship charges its giant bow cannon for a single overwhelming shot, with a long countdown while everyone braces.",
+    "id": "so-143",
+    "name": "The record run in the wrong unit",
+    "allusion": "A rogue captain brags that his battered freighter made a legendary run in under twelve of a unit that measures distance, not time; pedants have objected ever since, and when the logbook is finally checked, the boast only holds if you round down ('Shipped it in under twelve story points').",
     "cues": [
-      "Glowing muzzle in the ship's bow",
-      "Countdown and energy gauge",
-      "Crew bracing in their seats"
+      "Smug captain leaning on a battered freighter's landing strut",
+      "Bystander raising a finger to object to the unit",
+      "Logbook number that only works rounded down"
     ],
-    "series": "Space Battleship Yamato",
+    "series": "Star Wars: Episode IV – A New Hope (callback in Solo: A Star Wars Story)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Millennium_Falcon"
+    },
+    "suits": [
+      "M04",
+      "P01",
+      "M20",
+      "P09",
+      "P25"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-144",
+    "name": "Talking into the mouse",
+    "allusion": "An engineer from the future greets an antique computer by speaking politely into its mouse; told to just use the keyboard, he sniffs 'how quaint' and then types faster than anyone in the room ('Hello, legacy codebase').",
+    "cues": [
+      "Engineer holding a computer mouse up like a microphone",
+      "Bemused local pointing at the keyboard",
+      "Fingers blurring over the keys with smug speed"
+    ],
+    "series": "Star Trek IV: The Voyage Home",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Star_Trek_IV:_The_Voyage_Home"
+    },
+    "suits": [
+      "P06",
+      "M18",
+      "P35",
+      "P40",
+      "P26",
+      "P50"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "so-145",
+    "name": "Talking the computer into a meltdown",
+    "allusion": "A boastful master computer proclaims itself flawless and moves to take charge; the captain, instead of fighting, points out one contradiction in its own prime rule, and it stammers 'error... error...' until it smokes to a halt ('You are a linter. You flagged yourself. Therefore...').",
+    "cues": [
+      "Giant boxy computer with blinking lights and a speaker grille",
+      "Captain calmly pointing out one paradox",
+      "Smoke curling from the console as it repeats 'error'"
+    ],
+    "series": "Star Trek: The Original Series ('The Changeling', 'The Ultimate Computer', 'I, Mudd')",
     "evidence": {
       "tier": "fandom_trope",
-      "url": "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+      "url": "https://allthetropes.org/wiki/Logic_Bomb"
+    },
+    "suits": [
+      "M01",
+      "N11",
+      "P04",
+      "P15",
+      "M15",
+      "M33"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-146",
+    "name": "The bellowed 'he's alive?!'",
+    "allusion": "Everyone has given up on the reckless hero, until a huge bearded warlord with great feathered wings bellows in delighted disbelief that he's alive, and the whole hall erupts ('The hotfix is ALIVE?!').",
+    "cues": [
+      "Huge bearded warlord with feathered wings, mid-bellow",
+      "Hero striding back in, scorched but grinning",
+      "Whole crowd turning in shock"
+    ],
+    "series": "Flash Gordon (1980 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Flash_Gordon_(film)"
+    },
+    "suits": [
+      "N22",
+      "M22",
+      "P12",
+      "M08",
+      "P22",
+      "M31",
+      "N37"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-147",
+    "name": "The three-word acknowledgement",
+    "allusion": "Armoured robot soldiers with glowing visors answer every order, however daft, with the same flat 'By your command', then carry it out exactly to the letter, to their commander's growing regret.",
+    "cues": [
+      "Armoured robot soldier with a glowing visor slit",
+      "Flat three-word acknowledgement balloon",
+      "Order carried out literally while the commander winces"
+    ],
+    "series": "Battlestar Galactica (1978)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.battlestarwiki.org/wiki/By_your_command"
+    },
+    "suits": [
+      "N08",
+      "N03",
+      "N02",
+      "N05",
+      "N33",
+      "N34",
+      "N35",
+      "N37"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "so-148",
+    "name": "Oh, the pain!",
+    "allusion": "A pompous stowaway boasts of his bravery, then ducks behind the youngest crewmember at the first sign of trouble and swoons 'Oh, the pain!' over the tiniest scrape, while trading alliterative insults with the family robot.",
+    "cues": [
+      "Pompous figure in a high-collared tunic clutching one fingertip",
+      "Swooning wail balloon",
+      "Kid crewmate and clunky robot exchanging a look"
+    ],
+    "series": "Lost in Space",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Dr._Zachary_Smith"
+    },
+    "suits": [
+      "P25",
+      "N14",
+      "P38",
+      "P02",
+      "P03",
+      "P46",
+      "P49"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-149",
+    "name": "The legendary outlaw nobody's heard of",
+    "allusion": "A swaggering rogue announces himself by his self-chosen legendary outlaw title and waits for the gasp; the thug holding him at gunpoint just says 'Who?' ('Release manager, man! Legendary?').",
+    "cues": [
+      "Rogue in a long coat striking a heroic pose",
+      "Thug's flat one-word 'Who?'",
+      "Rogue's pose deflating"
+    ],
+    "series": "Guardians of the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    "suits": [
+      "M17",
+      "M20",
+      "M04",
+      "N09",
+      "N13",
+      "M31",
+      "M33"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "so-150",
+    "name": "There's coffee in that nebula",
+    "allusion": "Stranded, low on power and deprived of her morning coffee, a captain points at a nebula on the viewscreen and declares there's coffee in it, turning a risky detour into a caffeine run ('There's coffee in that build cache').",
+    "cues": [
+      "Captain pointing at a glowing nebula on the main viewscreen",
+      "Empty mug in her other hand",
+      "Crew exchanging knowing looks"
+    ],
+    "series": "Star Trek: Voyager ('The Cloud')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Cloud_(Star_Trek:_Voyager)"
     },
     "suits": [
       "M03",
-      "P06",
+      "P39",
       "P41",
-      "M25",
+      "P35",
+      "M02",
+      "P53"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-151",
+    "name": "The final word: 'I have spoken'",
+    "allusion": "A stubby, gruff old rancher states his decision and seals it with 'I have spoken', after which the matter is closed and not even an armoured bounty hunter gets a reply in ('It will be squash-merged. I have spoken').",
+    "cues": [
+      "Short, elderly rancher in goggles and a work apron",
+      "Closing balloon: 'I have spoken'",
+      "Armoured hunter with a reply half-formed"
+    ],
+    "series": "The Mandalorian",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Mandalorian"
+    },
+    "suits": [
+      "P20",
+      "N26",
+      "M09",
       "P40",
-      "M11"
+      "N22",
+      "N38"
     ],
-    "requires": [
-      "planet_killer_superweapon"
+    "priority": 80
+  },
+  {
+    "id": "so-152",
+    "name": "One way out... I can't swim",
+    "allusion": "A floor boss who insisted escape was impossible seizes the prison comm, roars the same chant over and over ('One way out!') and leads everyone to the exit, then stops at the edge as they all jump and quietly admits he can't swim ('One way out!... I can't rebase').",
+    "cues": [
+      "Prisoners in matching jumpsuits chanting with raised fists",
+      "Leader bellowing into a wall comm",
+      "Leader frozen at the edge while everyone else leaps"
     ],
-    "priority": 52
+    "series": "Andor",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Andor_(TV_series)"
+    },
+    "suits": [
+      "P40",
+      "M23",
+      "P22",
+      "P43"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-153",
+    "name": "Rescued, please do not resist",
+    "allusion": "A towering, blunt reprogrammed security droid holds the person he's saving firmly in place and announces flatly 'Congratulations, you are being rescued. Please do not resist', then later promises to be there for her, adding that the captain said he had to.",
+    "cues": [
+      "Very tall, lanky security droid with a blank face",
+      "Flat 'you are being rescued' balloon",
+      "Rescued crewmate held in place, unimpressed"
+    ],
+    "series": "Rogue One: A Star Wars Story",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Rogue_One"
+    },
+    "suits": [
+      "P16",
+      "P30",
+      "M23",
+      "P13"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "so-154",
+    "name": "The proudly worn handmade hat",
+    "allusion": "The crew's hulking hired gun receives a lumpy hand-knitted earflap hat from his mother and models it with fierce pride ('Pretty cunning, don't you think?'); the pilot answers deadpan that anyone wearing that hat is clearly afraid of nothing.",
+    "cues": [
+      "Hulking gunman in a lumpy knitted earflap hat with a pom-pom",
+      "Proud chin-up pose",
+      "Pilot's perfectly straight-faced compliment"
+    ],
+    "series": "Firefly ('The Message')",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Jayne_Cobb"
+    },
+    "suits": [
+      "P31",
+      "P09",
+      "P07",
+      "M04"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "so-155",
+    "name": "Everybody's gone",
+    "allusion": "A slobby technician wakes from stasis and asks the ship's computer where everyone is; it says everybody's gone, and as he names the crew one by one it flatly answers 'Everybody' every single time (in the comic they have all simply gone home).",
+    "cues": [
+      "Huge deadpan face filling a wall screen",
+      "Scruffy crewman counting names off on his fingers",
+      "Same flat answer in every balloon"
+    ],
+    "series": "Red Dwarf ('The End')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Red_Dwarf"
+    },
+    "suits": [
+      "P13",
+      "M16",
+      "M18",
+      "P14",
+      "N11",
+      "M30",
+      "M32"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-156",
+    "name": "The falling flowerpot's 'Oh no, not again'",
+    "allusion": "A wildly improbable engine jump conjures a bowl of petunias miles above a planet, and as it falls its only thought is a weary 'Oh no, not again', which nobody ever explains (the same bug, clearly not for the first time).",
+    "cues": [
+      "Bowl of flowers tumbling through open sky",
+      "Small weary thought balloon",
+      "Startled crew peering down from a ship's hatch"
+    ],
+    "series": "The Hitchhiker's Guide to the Galaxy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    },
+    "suits": [
+      "M17",
+      "P16",
+      "P35",
+      "N06",
+      "M16",
+      "M36",
+      "M38",
+      "M42",
+      "P47",
+      "P52"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "so-157",
+    "name": "The officer whose only job is repeating the computer",
+    "allusion": "The ship's computer announces a problem, and the communications officer turns to the captain and repeats it word for word; teased for it, she insists it's her one job on this ship and she's going to do it.",
+    "cues": [
+      "Computer's announcement in a boxed caption",
+      "Officer turning to repeat it verbatim",
+      "Captain nodding as if it were news"
+    ],
+    "series": "Galaxy Quest",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Galaxy_Quest"
+    },
+    "suits": [
+      "P34",
+      "P13",
+      "M21",
+      "M20",
+      "M35"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "so-158",
+    "name": "The aide's long-suffering sigh",
+    "allusion": "A vain, swaggering fleet captain delivers another grandiose boast or ridiculous order, and his small, put-upon aide answers with nothing but a long, weary sigh.",
+    "cues": [
+      "Vain captain posing heroically, chest out",
+      "Small aide with drooping shoulders",
+      "Long 'sigh' lettered across the panel"
+    ],
+    "series": "Futurama",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://theinfosphere.org/Kif_Kroker"
+    },
+    "suits": [
+      "M20",
+      "P41",
+      "P36",
+      "P40",
+      "M21",
+      "M37",
+      "M40",
+      "M41",
+      "P53"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "so-159",
+    "name": "The call-and-response before launch",
+    "allusion": "Before every launch the old commander asks his best pilot the same ritual question ('What do you hear?'), she answers 'Nothing but the rain', and he gives the same closing order; the ritual returns word for word when it matters most.",
+    "cues": [
+      "Grizzled commander and pilot facing each other on a flight deck",
+      "Ritual question and answer in two balloons",
+      "Pilot grinning as she turns to launch"
+    ],
+    "series": "Battlestar Galactica (2004)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.battlestarwiki.org/wiki/Nothing_but_the_rain"
+    },
+    "suits": [
+      "M03",
+      "M06",
+      "P08",
+      "P10",
+      "P41",
+      "M29",
+      "P51"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "so-160",
+    "name": "Wake me when you need me",
+    "allusion": "Fight finished, the armoured super-soldier climbs into a stasis pod and tells his AI partner to wake him when he's needed; in the callback, he's woken almost at once, for something small.",
+    "cues": [
+      "Armoured super-soldier stepping into a frosted stasis pod",
+      "Calm parting line as the lid closes",
+      "Pod reopened for a trivial request"
+    ],
+    "series": "Halo 3",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.halopedia.org/Wake_me_when_you_need_me"
+    },
+    "suits": [
+      "M24",
+      "P18",
+      "M18",
+      "P22",
+      "M39",
+      "P52"
+    ],
+    "priority": 64
   }
 ]
