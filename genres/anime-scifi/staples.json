@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "catapult-launch",
+    "name": "The catapult launch call",
+    "what": "The robot crouches on the carrier's catapult rail, the launch lights run green down the deck, the pilot calls out name, machine and 'launching!', and the catapult flings them into battle.",
+    "cues": [
+      "a mecha crouched on a glowing catapult rail",
+      "a row of launch lights running down the deck",
+      "the pilot calling out to the bridge with one hand raised",
+      "the carrier's open hangar mouth framing the starfield"
+    ],
+    "jokeHandles": [
+      "the rookie announces 'launching!' with perfect bravado; last panel, the catapult fires and he is still strapped to the deck, because nobody pressed the button",
+      "the pilot launches heroically and the mechanic radios, dry, that the robot's rifle is still on the rack",
+      "every pilot tries to out-do the last one's launch call until the call takes longer than the battle",
+      "the launch officer insists on reading the whole pre-flight checklist aloud while the enemy waits outside"
+    ],
+    "topics": [
+      "deploy*",
+      "rollout",
+      "roll out",
+      "go live",
+      "ship it",
+      "launch*",
+      "release job*",
+      "release workflow*",
+      "continuous deploy*",
+      "cd pipeline*",
+      "push to prod*",
+      "publish*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam SEED",
+      "Mobile Suit Zeta Gundam",
+      "The Super Dimension Fortress Macross"
+    ],
+    "sources": [
+      "https://ciatr.jp/topics/35305",
+      "https://www.animenewsnetwork.com/interest/2015-11-21/recreate-the-gundam-launch-sequence-with-this-catapult-deck-model/.95619",
+      "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam"
+    ],
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ]
+  },
+  {
+    "id": "missile-circus",
+    "name": "The missile circus",
+    "what": "A fighter loops and corkscrews through a sky full of missiles whose curling smoke trails tangle into a giant knot, and somehow slips out the other side.",
+    "cues": [
+      "dozens of missiles trailing curling white smoke",
+      "one small fighter threading the gaps",
+      "smoke trails knotted like spaghetti",
+      "the pilot's calm face in the canopy"
+    ],
+    "jokeHandles": [
+      "the ace boasts nothing can touch her; last panel, she has dodged every missile, and they have all tied themselves into a neat bow behind her",
+      "the pilot dodges a hundred missiles and the wingman asks, dry, why she didn't just turn the radar off",
+      "the missiles politely queue and come in one at a time after someone adds a rate limit",
+      "every missile turns out to be a retry of the same missile"
+    ],
+    "topics": [
+      "retr*",
+      "backoff",
+      "race condition*",
+      "concurren*",
+      "parallel*",
+      "burst*",
+      "fan-out",
+      "thundering herd",
+      "flood*",
+      "dodg*",
+      "exponential backoff",
+      "request storm*"
+    ],
+    "series": [
+      "The Super Dimension Fortress Macross",
+      "Robotech",
+      "Macross Plus",
+      "Mobile Suit Gundam Wing",
+      "Eureka Seven"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Macross_Missile_Massacre",
+      "https://en.wikipedia.org/wiki/Ichir%C5%8D_Itano",
+      "https://allthetropes.org/wiki/Beam_Spam"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M09",
+      "M12",
+      "M17",
+      "M18"
+    ]
+  },
+  {
+    "id": "combining-sequence",
+    "name": "The combining sequence",
+    "what": "Several vehicles or beast-shaped machines fly together, each calls out the limb it will become, and they slot together with clangs and sparks into one giant robot.",
+    "cues": [
+      "five colourful machines flying in formation",
+      "each one slotting into an arm, a leg or the torso",
+      "huge clanging lock effects at every joint",
+      "the completed giant robot striking a pose"
+    ],
+    "jokeHandles": [
+      "the leader proudly claims he'll form the head; last panel, the robot is complete and the head is on backwards",
+      "the team combines flawlessly and the base commander asks, dry, which of them was supposed to bring the sword",
+      "one machine arrives late and the robot stands there hopping on one leg",
+      "the combine needs every pilot to agree, so it stalls on a vote"
+    ],
+    "topics": [
+      "merge*",
+      "combin*",
+      "integrat*",
+      "monorepo",
+      "consolidat*",
+      "bundl*",
+      "aggregat*",
+      "assembl*",
+      "compose",
+      "unif*",
+      "join*",
+      "stitch*"
+    ],
+    "series": [
+      "Voltron: Defender of the Universe",
+      "Beast King GoLion",
+      "Getter Robo",
+      "Chōdenji Robo Combattler V",
+      "The King of Braves GaoGaiGar",
+      "Gurren Lagann"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Combining_Mecha",
+      "https://allthetropes.org/wiki/Stock_Footage",
+      "https://en.wikipedia.org/wiki/Voltron_(TV_series)",
+      "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V"
+    ],
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "N04"
+    ]
+  },
+  {
+    "id": "attack-name-shout",
+    "name": "Shouting the attack name",
+    "what": "The pilot bellows the full name of every attack at the top of their lungs, often with a poetic preamble, before the move actually lands.",
+    "cues": [
+      "a pilot screaming into the cockpit microphone",
+      "the attack name lettered across the whole panel",
+      "the robot's fist or beam glowing",
+      "the enemy patiently waiting for the speech to end"
+    ],
+    "jokeHandles": [
+      "the pilot shouts a ten-word attack name; last panel, the enemy has filed a bug report while waiting",
+      "the hero yells the attack and the quiet teammate replies, dry, that the button also works",
+      "two pilots argue over what the attack is actually called mid-fight",
+      "the attack only fires if the name is spelled exactly right"
+    ],
+    "topics": [
+      "logging",
+      "log message*",
+      "verbose",
+      "console.log",
+      "print*",
+      "announce*",
+      "debug output",
+      "named*",
+      "label*",
+      "naming",
+      "explicit name*",
+      "shout*"
+    ],
+    "series": [
+      "Mazinger Z",
+      "Getter Robo",
+      "Mobile Fighter G Gundam",
+      "The King of Braves GaoGaiGar",
+      "Gurren Lagann"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Calling_Your_Attacks",
+      "https://knowyourmeme.com/memes/shining-finger-sword",
+      "https://allthetropes.org/wiki/Rocket_Punch"
+    ],
+    "suits": [
+      "M05",
+      "M06",
+      "P13",
+      "P14",
+      "P15",
+      "M13",
+      "M21",
+      "M30"
+    ]
+  },
+  {
+    "id": "beam-saber-clash",
+    "name": "The beam-blade clash",
+    "what": "Two robots lock glowing beam blades together, sparks and light spraying between them, while the pilots shout at each other across the crossed blades.",
+    "cues": [
+      "two robots with crossed glowing blades",
+      "a burst of sparks at the contact point",
+      "pilots' faces split-screened, shouting",
+      "the light of the blades on both machines' armour"
+    ],
+    "jokeHandles": [
+      "both pilots swear they'll never give ground; last panel, they are still locked together and the hangar crew has set up chairs to watch",
+      "the rivals clash dramatically and the operator notes, dry, that they are on the same side",
+      "the blades tangle and neither can pull free",
+      "a third robot walks between them and the blades switch off"
+    ],
+    "topics": [
+      "conflict*",
+      "merge conflict*",
+      "rebase*",
+      "competing",
+      "contention",
+      "deadlock*",
+      "mutex",
+      "versus",
+      "collision*",
+      "head-to-head",
+      "clash*",
+      "lock contention"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam SEED Destiny",
+      "Mobile Suit Gundam 00",
+      "Voltron: Defender of the Universe"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Laser_Blade",
+      "https://allthetropes.org/wiki/Blade_Lock",
+      "https://en.wikipedia.org/wiki/Gundam_(fictional_robot)"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M13",
+      "M21",
+      "M30"
+    ]
+  },
+  {
+    "id": "red-ace-custom",
+    "name": "The red ace's custom machine",
+    "what": "The rival ace flies the same model as every grunt, only painted in a personal colour and tuned by hand, and it is famously several times faster for it.",
+    "cues": [
+      "one red machine among identical drab ones",
+      "speed lines far longer behind the red one",
+      "a personal emblem on its shoulder",
+      "grunts gaping at their radar"
+    ],
+    "jokeHandles": [
+      "the mechanic swears the red paint changes nothing; last panel, they paint the slow test runner red and it finishes three times faster",
+      "the rival boasts his machine is three times faster and the hero's mechanic answers, dry, that it's three times as expensive to fix",
+      "everyone in the squad paints their machine red and nobody can tell who's who",
+      "the custom tuning is one hand-painted stencil on the engine that says 'go faster'"
+    ],
+    "topics": [
+      "perf*",
+      "speedup",
+      "faster",
+      "optimi*",
+      "latency",
+      "benchmark*",
+      "throughput",
+      "hot path",
+      "fast path",
+      "tuning",
+      "3x",
+      "custom build*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "The Super Dimension Fortress Macross",
+      "Neon Genesis Evangelion",
+      "Code Geass"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Red_Ones_Go_Faster",
+      "https://allthetropes.org/wiki/Ace_Custom",
+      "https://en.wikipedia.org/wiki/Char_Aznable"
+    ],
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "M15",
+      "P06",
+      "P23",
+      "M11"
+    ]
+  },
+  {
+    "id": "bow-superweapon-charge",
+    "name": "The bow superweapon charge",
+    "what": "The battleship opens the giant cannon in its prow, the energy gauge climbs past a hundred percent while the gunner counts down, everyone braces, and the shot whites out the screen.",
+    "cues": [
+      "a glowing muzzle opening in the ship's bow",
+      "an energy gauge climbing past 100%",
+      "crew in goggles bracing in their seats",
+      "a countdown called over the intercom"
+    ],
+    "jokeHandles": [
+      "the captain promises one shot will end it; last panel, the beam fires and hits the one asteroid that was in the way",
+      "the gunner counts down from ten and the operator asks, dry, whether the enemy is going to wait",
+      "after firing, every light on the ship goes out for a full minute",
+      "the charge takes so long the crew orders lunch"
+    ],
+    "topics": [
+      "build time*",
+      "compil*",
+      "slow build*",
+      "warm-up",
+      "warmup",
+      "precomput*",
+      "long-running",
+      "progress bar*",
+      "cache warm*",
+      "preload*",
+      "spin-up",
+      "batch job*"
+    ],
+    "series": [
+      "Space Battleship Yamato",
+      "Space Battleship Yamato 2199",
+      "The Super Dimension Fortress Macross",
+      "Neon Genesis Evangelion"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wave_Motion_Gun",
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato",
+      "https://en.wikipedia.org/wiki/Rei_II"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M32",
+      "P01",
+      "M15",
+      "P06"
+    ]
+  },
+  {
+    "id": "idol-song-mid-battle",
+    "name": "The idol song in the middle of battle",
+    "what": "In the thick of a space battle, an idol or a rock singer performs over every speaker, and the song itself turns the fight, confusing the enemy or rallying the fleet.",
+    "cues": [
+      "a singer on a floating stage amid the battle",
+      "music notes drifting across enemy ships",
+      "speaker pods stuck to enemy robots",
+      "stunned soldiers lowering their weapons"
+    ],
+    "jokeHandles": [
+      "the singer promises one song will end the war; last panel, the enemy fleet is holding up lighters",
+      "the singer refuses to fire a single shot and the squadron leader answers, dry, that he'll take that as a no on covering fire",
+      "the enemy only surrenders after the encore",
+      "the song works on everyone except the one soldier wearing earplugs"
+    ],
+    "topics": [
+      "copy",
+      "wording",
+      "ux copy",
+      "ui text",
+      "tone",
+      "friendly error*",
+      "error message*",
+      "de-escalat*",
+      "welcome message*",
+      "message*",
+      "empath*",
+      "harmon*"
+    ],
+    "series": [
+      "The Super Dimension Fortress Macross",
+      "Macross 7",
+      "Macross Frontier",
+      "Macross Plus",
+      "Martian Successor Nadesico"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Idol_Singer",
+      "https://allthetropes.org/wiki/Magic_Music",
+      "https://en.wikipedia.org/wiki/Lynn_Minmay",
+      "https://en.wikipedia.org/wiki/Macross_7"
+    ],
+    "suits": [
+      "M23",
+      "M24",
+      "N07",
+      "N08",
+      "M01",
+      "M02",
+      "M06",
+      "M14"
+    ]
+  },
+  {
+    "id": "chief-mechanic-scolding",
+    "name": "The chief mechanic's scolding",
+    "what": "The pilot limps the robot back into the hangar, scraped and smoking, and the chief mechanic is waiting with a wrench and a list of everything that was broken this time.",
+    "cues": [
+      "a battered robot kneeling in the hangar",
+      "the chief mechanic with a wrench and a clipboard",
+      "the pilot sheepishly climbing down the ladder",
+      "sparks and spare parts everywhere"
+    ],
+    "jokeHandles": [
+      "the pilot swears she was careful this time; last panel, the robot's arm falls off as she says it",
+      "the ace boasts about his victory and the mechanic answers, dry, by handing him the list of every part he broke",
+      "the mechanic scolds the robot, not the pilot",
+      "the mechanic quietly adds every dent to a long-running tally on the wall"
+    ],
+    "topics": [
+      "lint*",
+      "linter",
+      "code review",
+      "review comment*",
+      "nit*",
+      "style guide",
+      "format*",
+      "prettier",
+      "eslint",
+      "clippy",
+      "warnings",
+      "static analysis"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam Wing",
+      "Neon Genesis Evangelion",
+      "Gurren Lagann",
+      "Mobile Police Patlabor",
+      "Cowboy Bebop"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wrench_Wench",
+      "https://allthetropes.org/wiki/Grease_Monkey",
+      "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
+    ],
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M09"
+    ]
+  },
+  {
+    "id": "battle-stations",
+    "name": "All hands, battle stations",
+    "what": "The alert klaxon blares, the bridge lights go red, the operators call out the condition level and every crew member sprints to their post.",
+    "cues": [
+      "red light flooding the bridge",
+      "operators calling out from rows of consoles",
+      "crew sprinting down corridors with helmets under arms",
+      "the captain gripping the arms of the command chair"
+    ],
+    "jokeHandles": [
+      "the operator calls condition red for an incoming enemy; last panel, it's the supply shuttle with lunch",
+      "the captain orders battle stations and the first officer replies, dry, that everyone is already at their stations, it's three in the afternoon",
+      "the klaxon is so old nobody knows how to switch it off",
+      "each new series reuses the same alarm sound and the crew hums along"
+    ],
+    "topics": [
+      "alert*",
+      "alarm*",
+      "incident*",
+      "on-call",
+      "oncall",
+      "pager*",
+      "sev*",
+      "outage*",
+      "emergency",
+      "war room",
+      "escalat*",
+      "klaxon"
+    ],
+    "series": [
+      "The Super Dimension Fortress Macross",
+      "Mobile Suit Gundam",
+      "Neon Genesis Evangelion",
+      "Space Battleship Yamato",
+      "Legend of the Galactic Heroes"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Red_Alert",
+      "https://en.wikipedia.org/wiki/Super_Dimension_Fortress_Macross",
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M32",
+      "P01",
+      "P30"
+    ]
+  },
+  {
+    "id": "pilot-suit-sortie",
+    "name": "Suiting up for the sortie",
+    "what": "Before every sortie the pilot changes into a sleek pilot suit with a big helmet, checks every seal and strides down the gantry to the cockpit.",
+    "cues": [
+      "a pilot zipping up a sleek suit in a locker room",
+      "a big round helmet tucked under one arm",
+      "a gantry walkway to the cockpit hatch",
+      "seal indicators lighting up green"
+    ],
+    "jokeHandles": [
+      "the rookie boasts he can suit up in thirty seconds; last panel, the battle is over and he is still stuck in one sleeve",
+      "the pilot strides out heroically and the operator says, dry, that the suit is on inside out",
+      "every pilot has a ritual and the rituals take longer than the fight",
+      "the suit's seal check fails on the one zip nobody can reach"
+    ],
+    "topics": [
+      "setup",
+      "prerequisite*",
+      "env var*",
+      "environment setup",
+      "config*",
+      "dotfiles",
+      "dev container*",
+      "devcontainer",
+      "toolchain",
+      "install*",
+      "bootstrap*",
+      "preflight"
+    ],
+    "series": [
+      "Neon Genesis Evangelion",
+      "Mobile Suit Gundam SEED",
+      "Mobile Suit Gundam: Char's Counterattack",
+      "Darling in the Franxx"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evangelion_(mecha)",
+      "https://allthetropes.org/wiki/Super_Robot_Genre",
+      "https://en.wikipedia.org/wiki/Asuka_Langley_Soryu"
+    ],
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ]
+  },
+  {
+    "id": "colony-drop",
+    "name": "The colony drop",
+    "what": "The villains steer a whole space colony or asteroid toward the planet, and the heroes race to stop it, push it aside or break it apart before it falls.",
+    "cues": [
+      "a huge cylinder or rock tilting toward the planet",
+      "mecha bracing their palms against it",
+      "re-entry fire around its leading edge",
+      "the planet's curve filling the bottom of the panel"
+    ],
+    "jokeHandles": [
+      "the villain announces nothing can stop the drop; last panel, the rock is nudged a metre to the left and lands in the ocean",
+      "the hero pushes against the falling colony alone and the rival grumbles, dry, 'fine', and starts pushing too",
+      "the colony turns out to be scheduled for demolition anyway",
+      "the drop is cancelled because someone forgot to fill out the trajectory form"
+    ],
+    "topics": [
+      "delet*",
+      "drop table",
+      "drop database",
+      "rm -rf",
+      "purg*",
+      "wip*",
+      "destructive",
+      "mass delete*",
+      "bulk delete*",
+      "truncat*",
+      "cascade delete*",
+      "data loss"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam 0083: Stardust Memory",
+      "Mobile Suit Gundam: Char's Counterattack",
+      "Mobile Suit Gundam Wing",
+      "Getter Robo"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Colony_Drop",
+      "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Char%27s_Counterattack",
+      "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_0083:_Stardust_Memory"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "N03",
+      "N04",
+      "N10",
+      "M13"
+    ]
+  },
+  {
+    "id": "flash-of-insight",
+    "name": "The flash of insight",
+    "what": "A pilot with heightened intuition feels a sudden ping, a crackle of light behind the eyes, and knows exactly where the enemy will be a split second before it happens.",
+    "cues": [
+      "a lightning-flash effect behind the pilot's eyes",
+      "a glowing streak connecting two pilots across space",
+      "the enemy's shot missing by a hair",
+      "the pilot's eyes wide with sudden certainty"
+    ],
+    "jokeHandles": [
+      "the psychic ace insists she can sense exactly where the bug is; last panel, she points straight at the line everyone already suspected",
+      "the gifted pilot announces a premonition and the veteran replies, dry, that the radar also says that",
+      "two gifted pilots sense each other across the battlefield and both say 'you!' at the same time",
+      "the flash of insight turns out to be a lamp flickering in the cockpit"
+    ],
+    "topics": [
+      "root cause*",
+      "heuristic*",
+      "detect*",
+      "predict*",
+      "anomaly detect*",
+      "prefetch*",
+      "anticipat*",
+      "intuiti*",
+      "inference",
+      "auto-detect*",
+      "smart default*",
+      "guess*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Zeta Gundam",
+      "Mobile Suit Gundam 00",
+      "Code Geass",
+      "After War Gundam X"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newtype",
+      "https://allthetropes.org/wiki/Psychic_Powers",
+      "https://en.wikipedia.org/wiki/Amuro_Ray"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M13",
+      "M21",
+      "M30"
+    ]
+  },
+  {
+    "id": "hangar-paint-job-argument",
+    "name": "The hangar paint-job argument",
+    "what": "In the hangar the pilots argue over their machines' colour schemes, personal emblems and nose art while the mechanics just want to finish the repairs.",
+    "cues": [
+      "a mecha half-masked with painter's tape",
+      "paint cans and colour swatches on a crate",
+      "a pilot pointing at a swatch book",
+      "a mechanic with a spray gun rolling his eyes"
+    ],
+    "jokeHandles": [
+      "the pilot insists the new colour will make her unstoppable; last panel, she's unstoppable because nobody can see the camouflage robot to stop it",
+      "the ace demands red; the chief mechanic answers, dry, that red is taken",
+      "the squadron finally agrees on a colour and the paint dries a slightly different shade",
+      "the paint argument outlasts the war"
+    ],
+    "topics": [
+      "color*",
+      "colour*",
+      "palette*",
+      "theme*",
+      "branding",
+      "rebrand*",
+      "dark mode",
+      "light mode",
+      "icon*",
+      "logo*",
+      "styling",
+      "cosmetic*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "The Super Dimension Fortress Macross",
+      "Neon Genesis Evangelion",
+      "Gundam Build Fighters"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Ace_Custom",
+      "https://en.wikipedia.org/wiki/Zaku",
+      "https://en.wikipedia.org/wiki/Gunpla"
+    ],
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M13"
+    ]
+  },
+  {
+    "id": "stock-footage-transformation",
+    "name": "The same transformation every episode",
+    "what": "Every episode replays the identical launch, transformation or combining sequence, shot for shot, down to the same flash of light and the same pose.",
+    "cues": [
+      "a sequence of identical frames like film strip",
+      "the robot hitting the exact same pose",
+      "the same lightning flash in the same corner",
+      "a background crowd frozen mid-cheer"
+    ],
+    "jokeHandles": [
+      "the pilot swears today's launch will be different; last panel, it's the same footage, including the bird that flies past",
+      "the team performs the sequence perfectly and the commander says, dry, that the enemy has memorised it too",
+      "a background extra notices he's been cheering in the same frame for forty episodes",
+      "the sequence is so long the episode runs out before the fight"
+    ],
+    "topics": [
+      "reus*",
+      "reusable",
+      "template*",
+      "boilerplate",
+      "snippet*",
+      "copy-paste",
+      "duplicat*",
+      "dry",
+      "shared component*",
+      "macro*",
+      "scaffold*",
+      "generat*"
+    ],
+    "series": [
+      "Voltron: Defender of the Universe",
+      "The King of Braves GaoGaiGar",
+      "Mobile Suit Gundam SEED Destiny",
+      "Mobile Fighter G Gundam",
+      "Macross 7"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Stock_Footage",
+      "https://allthetropes.org/wiki/Transformation_Sequence",
+      "https://en.wikipedia.org/wiki/Stock_footage"
+    ],
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "M05"
+    ]
+  },
+  {
+    "id": "training-simulator",
+    "name": "The training simulator",
+    "what": "Pilots train in a cockpit simulator or a virtual battlefield until they can beat any scenario, and the real thing never goes quite like the simulation.",
+    "cues": [
+      "a cockpit pod on hydraulic legs",
+      "a wraparound screen showing a virtual battle",
+      "an instructor watching scores on a monitor",
+      "a high-score board on the wall"
+    ],
+    "jokeHandles": [
+      "the rookie boasts a perfect score in the simulator; last panel, the real enemy doesn't follow the simulator's script",
+      "the cadet aces every run and the instructor notes, dry, that the simulator was set to easy",
+      "the simulator is more realistic than the real battle and the pilots start preferring it",
+      "the high score belongs to the janitor"
+    ],
+    "topics": [
+      "simulat*",
+      "mock*",
+      "stub*",
+      "fake*",
+      "fixture*",
+      "sandbox*",
+      "test double*",
+      "emulat*",
+      "staging",
+      "dry run",
+      "e2e",
+      "integration test*"
+    ],
+    "series": [
+      "Neon Genesis Evangelion",
+      "Mobile Suit Gundam SEED",
+      "Knights of Sidonia",
+      "Zoids: New Century"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Virtual_Training_Simulation",
+      "https://en.wikipedia.org/wiki/Knights_of_Sidonia",
+      "https://allthetropes.org/wiki/Falling_Into_the_Cockpit"
+    ],
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ]
+  },
+  {
+    "id": "rivals-mask",
+    "name": "The rival's mask",
+    "what": "The rival ace hides behind a sleek mask or visor, gives a different name, and everybody spends the series wondering who he really is (it's usually obvious).",
+    "cues": [
+      "a sleek helmet-mask covering the upper face",
+      "a cape or long officer's coat",
+      "a dramatic unmasking with the mask clattering to the floor",
+      "the hero's shocked face"
+    ],
+    "jokeHandles": [
+      "the masked rival announces a new name and swears nobody will recognise him; last panel, his old teammates greet him by his real name",
+      "the rival unmasks dramatically and the hero replies, dry, 'yes, we knew'",
+      "the mask comes off and there's another mask underneath",
+      "the rival's mask fogs up mid-speech"
+    ],
+    "topics": [
+      "alias*",
+      "wrapper*",
+      "facade*",
+      "proxy*",
+      "obfuscat*",
+      "anonymi*",
+      "mask*",
+      "redact*",
+      "disguis*",
+      "hide*",
+      "identity",
+      "rename*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Zeta Gundam",
+      "Mobile Suit Gundam Wing",
+      "Mobile Suit Gundam SEED",
+      "Code Geass",
+      "Mobile Suit Gundam Unicorn"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cool_Mask",
+      "https://allthetropes.org/wiki/Char_Clone",
+      "https://allthetropes.org/wiki/Dramatic_Unmask"
+    ],
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "N03",
+      "N04",
+      "N10",
+      "N25"
+    ]
+  },
+  {
+    "id": "transforming-fighter",
+    "name": "The transforming fighter",
+    "what": "A fighter jet folds out legs and becomes a walking hybrid, then unfolds arms and a head to become a robot, switching mode mid-dogfight.",
+    "cues": [
+      "a jet half-unfolded with legs swinging down",
+      "a stomping hybrid mode with wings still attached",
+      "a full robot mode holding a gun pod",
+      "the pilot yanking a mode lever"
+    ],
+    "jokeHandles": [
+      "the rookie pulls the wrong lever and yells that the plane turned into a robot; last panel, he's still in robot mode at the pilots' dinner",
+      "the ace switches modes flawlessly and the mechanic answers, dry, that the landing gear is still down",
+      "the fighter gets stuck halfway and has to waddle home",
+      "each mode has its own manual and nobody has read the third one"
+    ],
+    "topics": [
+      "mode*",
+      "toggl*",
+      "switch*",
+      "feature flag*",
+      "responsive",
+      "layout*",
+      "breakpoint*",
+      "mobile view",
+      "view mode*",
+      "convert*",
+      "transform*",
+      "multi-mode"
+    ],
+    "series": [
+      "The Super Dimension Fortress Macross",
+      "Robotech",
+      "Macross Plus",
+      "Macross Frontier",
+      "Mobile Suit Zeta Gundam"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Transforming_Mecha",
+      "https://en.wikipedia.org/wiki/VF-1_Valkyrie",
+      "https://allthetropes.org/wiki/Transformation_Sequence"
+    ],
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ]
+  },
+  {
+    "id": "rocket-punch",
+    "name": "The rocket punch",
+    "what": "The giant robot fires its forearm at the enemy, fist first, with a shouted attack name, then waits for it to fly back, or goes to fetch it.",
+    "cues": [
+      "a detached fist rocketing across the sky",
+      "the robot standing with a stump at the elbow",
+      "a flame trail curving back toward the robot",
+      "the pilot yelling the attack name"
+    ],
+    "jokeHandles": [
+      "the pilot boasts his fist always comes back; last panel, it comes back with someone else's lunch",
+      "the punch flies off and the scientist asks, dry, who is going to pick it up this time",
+      "the fist and the robot get separated on opposite sides of town",
+      "both fists are fired at once and the robot has to wait with nothing"
+    ],
+    "topics": [
+      "detach*",
+      "decoupl*",
+      "offload*",
+      "extract*",
+      "async",
+      "background job*",
+      "fire and forget",
+      "worker*",
+      "queue*",
+      "callback*",
+      "remote call*",
+      "rpc"
+    ],
+    "series": [
+      "Mazinger Z",
+      "Great Mazinger",
+      "Grendizer",
+      "Getter Robo",
+      "The King of Braves GaoGaiGar"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Rocket_Punch",
+      "https://allthetropes.org/wiki/Calling_Your_Attacks",
+      "https://en.wikipedia.org/wiki/Mazinger_Z"
+    ],
+    "suits": [
+      "M05",
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "M06",
+      "P13",
+      "P14"
+    ]
+  },
+  {
+    "id": "mid-season-upgrade",
+    "name": "The mid-season upgrade",
+    "what": "Halfway through the series the hero's battered machine is replaced by a gleaming new model with more wings, more weapons and a new name.",
+    "cues": [
+      "a new robot unveiled under spotlights",
+      "the old robot in the background, patched and dented",
+      "a sheet being pulled off dramatically",
+      "the pilot staring up in awe"
+    ],
+    "jokeHandles": [
+      "the scientist promises the upgrade fixes everything; last panel, the new robot has the same dent in the same place",
+      "the pilot unveils the shiny new model and the mechanic answers, dry, that it still runs on the old engine",
+      "the old robot keeps getting called back because the new one needs a manual",
+      "the upgrade is the same robot with wings glued on"
+    ],
+    "topics": [
+      "upgrad*",
+      "migrat*",
+      "major version*",
+      "bump*",
+      "v2",
+      "rewrit*",
+      "new version",
+      "dependency update*",
+      "renovate",
+      "dependabot",
+      "replac*",
+      "successor"
+    ],
+    "series": [
+      "Mazinger Z",
+      "Great Mazinger",
+      "Mobile Fighter G Gundam",
+      "Zoids",
+      "Gurren Lagann",
+      "Turn A Gundam"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mid-Season_Upgrade",
+      "https://allthetropes.org/wiki/Mecha_Expansion_Pack",
+      "https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam"
+    ],
+    "suits": [
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "M05",
+      "M15",
+      "P06"
+    ]
+  },
+  {
+    "id": "falling-into-the-cockpit",
+    "name": "Falling into the cockpit",
+    "what": "A civilian kid stumbles into the secret prototype during an attack, reads the manual in seconds, and turns out to be the only one who can pilot it.",
+    "cues": [
+      "a teenager in a school uniform climbing into an open cockpit",
+      "a thick manual open on his lap",
+      "an enemy attack exploding outside",
+      "soldiers shouting 'who is in that thing?'"
+    ],
+    "jokeHandles": [
+      "the kid swears he's never piloted anything; last panel, he lands perfectly and asks where the brakes were",
+      "the civilian saves the base and the commander says, dry, that he's now enlisted",
+      "the manual is mostly blank pages",
+      "the kid can pilot the prototype perfectly but can't open the hatch to get out"
+    ],
+    "topics": [
+      "first contribution",
+      "first pr",
+      "newcomer*",
+      "onboard*",
+      "new contributor*",
+      "good first issue",
+      "beginner*",
+      "junior*",
+      "intern*",
+      "quickstart",
+      "getting started",
+      "accidental*"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam SEED",
+      "Mazinger Z",
+      "Code Geass",
+      "Zoids",
+      "Gurren Lagann"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Falling_Into_the_Cockpit",
+      "https://allthetropes.org/wiki/Instant_Expert",
+      "https://en.wikipedia.org/wiki/Amuro_Ray"
+    ],
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "P05",
+      "N04"
+    ]
+  },
+  {
+    "id": "secret-launch-base",
+    "name": "The secret launch base",
+    "what": "The robot lives in a hidden base under a mountain, a lab or a whole city, and launches through a sliding pool, a parting hillside or a rising building.",
+    "cues": [
+      "a hillside or swimming pool sliding open",
+      "the robot rising on a giant lift",
+      "a launch bunker full of blinking lights",
+      "a launch shaft lit by warning lamps"
+    ],
+    "jokeHandles": [
+      "the professor boasts the base is perfectly secret; last panel, the base's tour bus pulls up outside",
+      "the robot rises majestically and the commander notes, dry, that someone left a pool float on its head",
+      "the city reconfigures for battle and traps the commuters in a skyscraper elevator",
+      "the launch doors jam and the robot has to use the front gate"
+    ],
+    "topics": [
+      "infrastructure",
+      "infra",
+      "terraform",
+      "kubernetes",
+      "k8s",
+      "helm",
+      "provision*",
+      "server*",
+      "hosting",
+      "platform",
+      "ops",
+      "underlying"
+    ],
+    "series": [
+      "Mazinger Z",
+      "Neon Genesis Evangelion",
+      "Mobile Suit Gundam",
+      "The Super Dimension Fortress Macross"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Elaborate_Underground_Base",
+      "https://allthetropes.org/wiki/Humongous_Mecha",
+      "https://en.wikipedia.org/wiki/Mazinger_Z"
+    ],
+    "suits": [
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "N04",
+      "M05"
+    ]
+  },
+  {
+    "id": "mass-produced-grunts",
+    "name": "The mass-produced grunt squad",
+    "what": "A squad of identical, cheap, one-eyed grunt robots marches in, a single sensor eye sweeping left and right, and the hero cuts through them by the dozen.",
+    "cues": [
+      "a line of identical green one-eyed robots",
+      "a single glowing eye sweeping sideways",
+      "a commander unit with a horn",
+      "scrap piles from earlier waves"
+    ],
+    "jokeHandles": [
+      "the commander promises a hundred grunts will be enough; last panel, the hero is buried under a hundred grunts politely queuing for their turn",
+      "the grunts march in and their pilot radios, dry, that they're the same model as last week",
+      "one grunt is secretly a famous ace and nobody can tell",
+      "the grunts' eyes all sweep in sync like a stadium wave"
+    ],
+    "topics": [
+      "replica*",
+      "instance*",
+      "worker pool*",
+      "horizontal scal*",
+      "autoscal*",
+      "cluster*",
+      "pods",
+      "shard*",
+      "clone*",
+      "fleet",
+      "identical",
+      "horde"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Zeta Gundam",
+      "Armored Trooper VOTOMS",
+      "Voltron: Defender of the Universe",
+      "Zoids"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mecha-Mooks",
+      "https://en.wikipedia.org/wiki/Zaku",
+      "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8E%E3%82%A2%E3%82%A4"
+    ],
+    "suits": [
+      "N03",
+      "N04",
+      "N10",
+      "N25",
+      "M01",
+      "M04",
+      "M12",
+      "M29"
+    ]
+  },
+  {
+    "id": "super-mode-overdrive",
+    "name": "The overdrive mode with a time limit",
+    "what": "The robot glows red or gold and enters a secret overdrive mode that multiplies its speed and power, but only for a few minutes before it burns out or the battery dies.",
+    "cues": [
+      "the robot's armour glowing and splitting open",
+      "a countdown timer in the cockpit",
+      "after-images trailing behind it",
+      "steam venting from every joint"
+    ],
+    "jokeHandles": [
+      "the pilot boasts overdrive will finish it in seconds; last panel, overdrive ends mid-swing and the robot keels over",
+      "the ace triggers the secret mode and the operator replies, dry, that it also drains the coffee machine",
+      "overdrive works perfectly but nobody can turn it off",
+      "the robot enters its berserk mode and starts tidying the hangar"
+    ],
+    "topics": [
+      "boost*",
+      "turbo",
+      "burst*",
+      "jit",
+      "max mode",
+      "unlock*",
+      "unthrottl*",
+      "timeout*",
+      "time limit*",
+      "cooldown*",
+      "overheat*",
+      "limit*"
+    ],
+    "series": [
+      "Mobile Suit Gundam 00",
+      "Mobile Suit Gundam Unicorn",
+      "Neon Genesis Evangelion",
+      "Mobile Fighter G Gundam",
+      "Mobile Suit Gundam SEED"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Super_Mode",
+      "https://allthetropes.org/wiki/Unstoppable_Rage",
+      "https://en.wikipedia.org/wiki/Evangelion_(mecha)"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M05",
+      "M32",
+      "P01"
+    ]
+  },
+  {
+    "id": "sync-ratio",
+    "name": "The sync ratio",
+    "what": "The machine only moves as well as the pilot syncs with it, or as well as two pilots sync with each other, and a big gauge shows the synchronisation number to everyone.",
+    "cues": [
+      "a big percentage gauge on the launch bunker wall",
+      "pilots in a tandem cockpit or a fluid-filled capsule",
+      "the robot stalling when the number drops",
+      "an operator calling out the ratio"
+    ],
+    "jokeHandles": [
+      "the pair insists they're perfectly in sync; last panel, they both reach for the same lever and the gauge reads zero",
+      "one pilot boasts a record sync ratio and her rival says, dry, that the gauge is upside down",
+      "the robot syncs better with the cat than with either pilot",
+      "the two pilots rehearse a routine until their sync is perfect, and then argue about the choreography"
+    ],
+    "topics": [
+      "sync*",
+      "synchroni*",
+      "pair programming",
+      "pairing",
+      "handshake*",
+      "consensus",
+      "replicat*",
+      "compatib*",
+      "coordinat*",
+      "lockstep",
+      "two-factor",
+      "in step"
+    ],
+    "series": [
+      "Neon Genesis Evangelion",
+      "Darling in the Franxx",
+      "Eureka Seven",
+      "Chōdenji Robo Combattler V"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evangelion_(mecha)",
+      "https://en.wikipedia.org/wiki/Angels_(Neon_Genesis_Evangelion)",
+      "https://www.cbr.com/darling-in-the-franxx-anime-guide/"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "P05",
+      "M32",
+      "P01",
+      "M14"
+    ]
+  },
+  {
+    "id": "debris-hazard",
+    "name": "The orbital debris hazard",
+    "what": "In crowded orbit even a stray screw or paint chip moves fast enough to hole a ship, so a scrappy crew goes out in suits to net, tag and clear the junk.",
+    "cues": [
+      "a tiny screw glinting against the black",
+      "a crew in worn suits with nets and tethers",
+      "a patched cleanup craft with a grabber arm",
+      "a debris tracking board crowded with dots"
+    ],
+    "jokeHandles": [
+      "the manager calls the junk run trivial busywork; last panel, a single screw the crew caught would have holed the executives' shuttle",
+      "the rookie asks what one little bolt could do and the veteran answers, dry, by pointing at the patched window",
+      "the crew finally clears an orbit and a satellite immediately sheds a new part",
+      "the debris log is longer than the ship's inventory"
+    ],
+    "topics": [
+      "cleanup",
+      "clean up",
+      "dead code",
+      "unused",
+      "garbage collect*",
+      "gc",
+      "orphan*",
+      "leak*",
+      "leftover*",
+      "stale",
+      "temp file*",
+      "tech debt"
+    ],
+    "series": [
+      "Planetes",
+      "Mobile Suit Gundam",
+      "Knights of Sidonia"
+    ],
+    "sources": [
+      "https://sf-encyclopedia.com/entry/planetes",
+      "https://en.wikipedia.org/wiki/Planetes",
+      "https://martindevans.github.io/EphemerisNotes/Media/Film/Planetes/S1E1%20-%20Outside%20The%20Atmosphere"
+    ],
+    "suits": [
+      "P27",
+      "P35",
+      "N20"
+    ]
+  },
+  {
+    "id": "bounty-board",
+    "name": "The bounty board",
+    "what": "A wanted poster or a cheesy bounty TV show lists the head with the big number, and the broke crew argues over whether this one is worth the fuel.",
+    "cues": [
+      "a wanted poster with a huge number of zeroes",
+      "a TV with hosts in cowboy hats",
+      "the crew crowded around a small screen",
+      "a fuel gauge near empty"
+    ],
+    "jokeHandles": [
+      "the captain promises this bounty will finally pay the bills; last panel, the bounty is paid and it exactly covers the damage they caused catching him",
+      "the hunter boasts the target is easy money and the kid answers, dry, that the bounty was already claimed this morning",
+      "the most wanted outlaw turns out to be harmless and broke",
+      "the crew catches the bounty and the TV show announces it a day late"
+    ],
+    "topics": [
+      "bounty",
+      "bug bounty",
+      "issue*",
+      "backlog",
+      "triag*",
+      "ticket*",
+      "wanted",
+      "reward*",
+      "open issue*",
+      "priorit*",
+      "assign*",
+      "label*"
+    ],
+    "series": [
+      "Cowboy Bebop",
+      "Trigun",
+      "Outlaw Star",
+      "Space Dandy"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bounty_Hunter",
+      "https://allthetropes.org/wiki/Space_Western",
+      "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
+    ],
+    "suits": [
+      "M31",
+      "N23",
+      "M03",
+      "M17",
+      "M30",
+      "N16"
+    ]
+  },
+  {
+    "id": "broke-crew-empty-fridge",
+    "name": "The broke crew's empty fridge",
+    "what": "The bounty-hunting crew is permanently broke: the fridge is empty, dinner is peppers without the beef, and every reward vanishes into repairs and debts.",
+    "cues": [
+      "an open fridge with one sad pepper inside",
+      "a crew member counting a tiny pile of coins",
+      "a list of unpaid repairs pinned to the wall",
+      "a stomach growl lettered big"
+    ],
+    "jokeHandles": [
+      "the cook proudly announces a feast; last panel, the feast is the one pepper, sliced very thin",
+      "the hunter asks where the beef is and the cook answers, dry, that it was in the budget",
+      "the crew lands a huge reward and it is gone by the next panel",
+      "the dog eats better than the crew"
+    ],
+    "topics": [
+      "cost*",
+      "budget*",
+      "billing",
+      "quota*",
+      "free tier",
+      "cheap*",
+      "spend*",
+      "credits",
+      "pricing",
+      "savings",
+      "frugal",
+      "resource limit*"
+    ],
+    "series": [
+      "Cowboy Bebop",
+      "Trigun",
+      "Outlaw Star",
+      "Space Dandy"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/Cowboy_Bebop",
+      "https://en.wikipedia.org/wiki/Cowboy_Bebop",
+      "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
+    ],
+    "suits": [
+      "N23",
+      "P05",
+      "M31"
+    ]
+  },
+  {
+    "id": "next-episode-preview",
+    "name": "The next-episode preview",
+    "what": "At the end of the episode the narrator breathlessly previews the next one with a catchphrase, promising thrills that rarely happen as described.",
+    "cues": [
+      "a narrator's dramatic voice-over box",
+      "a montage of quick flashes",
+      "a big catchphrase lettered at the bottom",
+      "a 'next time' title card"
+    ],
+    "jokeHandles": [
+      "the preview promises an epic final battle; last panel, next week's episode is the crew doing laundry",
+      "the narrator promises more thrills and a character replies, dry, that last week's promises are still pending",
+      "the preview spoils the whole twist",
+      "the narrator is so excited he forgets to say the episode title"
+    ],
+    "topics": [
+      "changelog",
+      "release notes",
+      "roadmap",
+      "todo*",
+      "coming soon",
+      "preview*",
+      "deprecat*",
+      "planned",
+      "follow-up",
+      "next release",
+      "teaser",
+      "upcoming"
+    ],
+    "series": [
+      "Neon Genesis Evangelion",
+      "Martian Successor Nadesico",
+      "The King of Braves GaoGaiGar",
+      "Aim for the Top! Gunbuster",
+      "Planetes"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/%22On_the_Next...%22",
+      "https://allthetropes.org/wiki/Eyecatch",
+      "https://allthetropes.org/wiki/Star_Blazers"
+    ],
+    "suits": [
+      "M32",
+      "P01",
+      "N04"
+    ]
+  },
+  {
+    "id": "robot-buddy-in-cockpit",
+    "name": "The robot buddy in the cockpit",
+    "what": "A small robot or a polite AI rides along in the cockpit, chirping warnings, offering tactical advice and occasionally having opinions of its own.",
+    "cues": [
+      "a round little robot bouncing on the console",
+      "a calm AI voice box on the cockpit display",
+      "the pilot arguing with it",
+      "warning lights it is pointing at"
+    ],
+    "jokeHandles": [
+      "the AI promises it has calculated a perfect plan; last panel, the plan's first step is 'ask the pilot to stop panicking'",
+      "the pilot shouts for a solution and the robot replies, dry, that it suggested this an hour ago",
+      "the little robot repeats its own name until someone listens",
+      "the AI gets bored during patrol and starts a quiz"
+    ],
+    "topics": [
+      "assistant*",
+      "agent*",
+      "ai",
+      "copilot",
+      "llm",
+      "bot*",
+      "chatbot*",
+      "automation",
+      "autocomplet*",
+      "suggest*",
+      "helper*",
+      "companion"
+    ],
+    "series": [
+      "Mobile Suit Gundam",
+      "Mobile Suit Gundam SEED",
+      "Mobile Suit Gundam 00",
+      "Gargantia on the Verdurous Planet",
+      "Full Metal Panic!"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Robot_Buddy",
+      "https://en.wikipedia.org/wiki/Gargantia_on_the_Verdurous_Planet",
+      "https://en.wikipedia.org/wiki/Lacus_Clyne"
+    ],
+    "suits": [
+      "P08",
+      "P25",
+      "P28",
+      "M02",
+      "M04",
+      "M05",
+      "M06",
+      "M11"
+    ]
+  },
+  {
+    "id": "city-battle",
+    "name": "The giant-robot city battle",
+    "what": "Two giant robots slug it out downtown, toppling billboards and skyscraper signs, while the evacuation sirens wail and the civilians are already safely in shelters.",
+    "cues": [
+      "two giant robots grappling between skyscrapers",
+      "a toppling billboard",
+      "evacuation sirens and empty streets",
+      "a shelter door with a big arrow"
+    ],
+    "jokeHandles": [
+      "the pilot promises to keep the damage minimal; last panel, the only building left standing is the one he was supposed to protect, and it's leaning",
+      "the hero wins and the insurance agent answers, dry, with a clipboard",
+      "the robots carefully step around a parked bicycle while flattening a bank",
+      "the city rebuilds overnight every week and nobody asks how"
+    ],
+    "topics": [
+      "blast radius",
+      "side effect*",
+      "regression*",
+      "breaking change*",
+      "collateral",
+      "downstream",
+      "cascad*",
+      "impact*",
+      "fallout",
+      "ripple",
+      "damage*",
+      "breakage"
+    ],
+    "series": [
+      "Neon Genesis Evangelion",
+      "The Big O",
+      "Mobile Police Patlabor",
+      "The King of Braves GaoGaiGar",
+      "Dirty Pair"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Humongous_Mecha",
+      "https://en.wikipedia.org/wiki/The_Big_O",
+      "https://en.wikipedia.org/wiki/Dirty_Pair"
+    ],
+    "suits": [
+      "M05",
+      "P22",
+      "M02",
+      "M32",
+      "N20",
+      "P10"
+    ]
+  },
+  {
+    "id": "theme-song-power-up",
+    "name": "The theme song kicks in",
+    "what": "Just when all seems lost, the opening theme starts playing over the battle and the heroes, suddenly unstoppable, turn the fight around.",
+    "cues": [
+      "music notes flooding the panel",
+      "the hero's eyes blazing as he stands back up",
+      "the enemy recoiling",
+      "the robot's silhouette against a burst of light"
+    ],
+    "jokeHandles": [
+      "the hero swears he isn't beaten yet; last panel, the theme song kicks in and the build goes green",
+      "everyone stands up when the theme plays and the villain asks, dry, whether he gets a song too",
+      "the theme starts too early and the hero has to stall until the chorus",
+      "the song plays but the volume knob is broken"
+    ],
+    "topics": [
+      "green build*",
+      "all green",
+      "ci passing",
+      "tests pass*",
+      "turnaround",
+      "comeback",
+      "recover*",
+      "last-minute",
+      "clutch",
+      "rally",
+      "unblock*",
+      "breakthrough"
+    ],
+    "series": [
+      "Gurren Lagann",
+      "The King of Braves GaoGaiGar",
+      "Super Robot Wars",
+      "Turn A Gundam",
+      "The Super Dimension Fortress Macross"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Theme_Music_Power-Up",
+      "https://allthetropes.org/wiki/The_Power_of_Rock",
+      "https://en.wikipedia.org/wiki/Super_Robot_Wars"
+    ],
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "M23",
+      "M24",
+      "N07"
+    ]
+  },
+  {
+    "id": "full-burst",
+    "name": "The full burst",
+    "what": "The robot opens every hatch, pod and barrel at once and fires everything it has in a single screen-filling barrage of beams and missiles.",
+    "cues": [
+      "a robot with every weapon pod open",
+      "beams and missiles fanning out in all directions",
+      "the cockpit's weapon list all lit up",
+      "enemy targets bracketed by a dozen lock-ons"
+    ],
+    "jokeHandles": [
+      "the pilot promises one full burst will clear the field; last panel, the smoke clears and he has hit everything except the target",
+      "the robot fires everything and the mechanic says, dry, that it will take a week to reload",
+      "the full burst knocks the robot backwards into its own carrier",
+      "every shot is aimed to disable, not destroy, and the enemy walks home annoyed"
+    ],
+    "topics": [
+      "batch*",
+      "bulk*",
+      "all at once",
+      "mass update*",
+      "sweeping",
+      "codemod*",
+      "global replace*",
+      "big bang",
+      "mega pr",
+      "monster pr",
+      "across the board",
+      "everything at once"
+    ],
+    "series": [
+      "Mobile Suit Gundam SEED",
+      "Mobile Suit Gundam Wing",
+      "Mobile Suit Gundam ZZ",
+      "Macross Plus",
+      "Gurren Lagann"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Beam_Spam",
+      "https://mechabay.com/kira-yamato",
+      "https://allthetropes.org/wiki/Macross_Missile_Massacre"
+    ],
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M05",
+      "M15",
+      "P06",
+      "P23"
+    ]
+  },
+  {
+    "id": "drill-breakthrough",
+    "name": "The drill breakthrough",
+    "what": "When a wall, a shield or the sky itself is in the way, the hero's robot grows a giant spinning drill and bores straight through it.",
+    "cues": [
+      "a giant spiral drill spinning on a robot's arm",
+      "rock and sparks spraying away",
+      "a hole punched clean through a wall",
+      "the pilot leaning forward, shouting"
+    ],
+    "jokeHandles": [
+      "the hero promises his drill will get through anything; last panel, he drills straight through the wall and into the room with the open door",
+      "the robot drills through the mountain and the scientist notes, dry, that there was a tunnel",
+      "the drill goes through the enemy shield and keeps going for three planets",
+      "the drill gets stuck and the robot spins instead"
+    ],
+    "topics": [
+      "firewall*",
+      "tunnel*",
+      "ssh",
+      "port forward*",
+      "bypass*",
+      "workaround*",
+      "breakthrough",
+      "dig*",
+      "deep dive",
+      "drill down",
+      "penetrat*",
+      "punch through"
+    ],
+    "series": [
+      "Gurren Lagann",
+      "Getter Robo",
+      "The King of Braves GaoGaiGar",
+      "Chōdenji Robo Combattler V"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Drill_Tank",
+      "https://en.wikiquote.org/wiki/Gurren_Lagann",
+      "https://en.wikipedia.org/wiki/Gurren_Lagann"
+    ],
+    "suits": [
+      "M05",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M06",
+      "M19",
+      "N26"
+    ]
+  },
+  {
+    "id": "mission-control-countdown",
+    "name": "The launch countdown",
+    "what": "Before a launch, the launch director polls every station for go or no-go, the countdown clock ticks down on the big screen, and one hesitant voice can hold everything.",
+    "cues": [
+      "rows of controllers in headsets",
+      "a giant countdown clock on the wall",
+      "a flight director polling stations one by one",
+      "a rocket or robot on the pad in the window"
+    ],
+    "jokeHandles": [
+      "the flight director promises a smooth launch; last panel, every station says go except the one person who has to visit the restroom",
+      "each station calls go and the newest controller answers, dry, 'no-go: the door is open'",
+      "the countdown reaches one and restarts from ten",
+      "the launch is perfect and nobody remembers to start the camera"
+    ],
+    "topics": [
+      "checklist*",
+      "preflight check*",
+      "gate*",
+      "approval*",
+      "required check*",
+      "status check*",
+      "release checklist*",
+      "countdown",
+      "sign-off",
+      "launch window",
+      "merge queue",
+      "go no go"
+    ],
+    "series": [
+      "Royal Space Force: The Wings of Honnêamise",
+      "Space Brothers",
+      "Planetes",
+      "Mazinger Z",
+      "The King of Braves GaoGaiGar"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mission_Control",
+      "https://en.wikipedia.org/wiki/Royal_Space_Force:_The_Wings_of_Honn%C3%AAamise",
+      "https://en.wikipedia.org/wiki/Space_Brothers_(manga)"
+    ],
+    "suits": [
+      "N04",
+      "M27",
+      "N17",
+      "N18",
+      "P26",
+      "M32",
+      "P01"
+    ]
+  }
+]

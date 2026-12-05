@@ -1,0 +1,2450 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "humanoid alien": {
+      "bodyNote": "an upright two-armed, two-legged body whose described non-human features are drawn bold and clearly visible, nothing else added",
+      "flagSpeciesWords": true
+    },
+    "android": {
+      "bodyNote": "a machine-made body with visible seams and panel lines at the neck, wrists and temples, exactly as described",
+      "flagSpeciesWords": false
+    },
+    "robot": {
+      "bodyNote": "exactly the machine body described, with no skin, no fur and no face unless described"
+    },
+    "creature": {},
+    "dual": {
+      "bodyNote": "in the form described, with only the traits described",
+      "flagSpeciesWords": true
+    }
+  },
+  "speciesWords": [
+    "lizard*",
+    "reptilian",
+    "saurian",
+    "insectoid",
+    "arachnoid",
+    "avian",
+    "birdman",
+    "fishman",
+    "amphibian",
+    "cephalopod",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "beastman",
+    "beastmen",
+    "beastwoman",
+    "beastwomen",
+    "kemonomimi",
+    "anthro",
+    "anthropomorphic",
+    "elf",
+    "elven"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "An older adult captain, broad-shouldered and very still, with a full iron-grey beard and heavy brows. A long dark navy greatcoat with brass buttons hangs open from the shoulders to the shins, a peaked captain's cap is pulled low over the eyes, and white-gloved hands rest on the hilt of a walking stick. An unlit pipe in one hand.",
+      "notOnPage": [
+        "an all-white coat, white cap and white beard together (one famous captain's exact look)",
+        "a lit cigarette or clouds of smoke",
+        "a young or clean-shaven face",
+        "an eyepatch, a skull emblem or a pirate cape",
+        "a frail, bedridden figure"
+      ],
+      "look": "Design recipe: an older adult with a full iron-grey beard, standing very still. A long navy greatcoat worn open to the shins, a peaked cap pulled low, white gloves on a walking stick, an unlit pipe in hand. Behind him, a raised command chair and a giant main viewscreen.",
+      "core": "A stern, grey-bearded captain takes the oldest, biggest battleship in the fleet on one last impossible voyage with a crew half his age, and gives every order as if it might be his last.",
+      "variants": [
+        "Bearded patriarch who commands a resurrected wreck of a battleship from a chair he never leaves",
+        "Pipe-chewing former submarine skipper who would rather slip past the enemy than fight it head-on",
+        "Wounded veteran captain who hands the bridge to the youngest officer aboard and coaches from sickbay"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "https://en.wikipedia.org/wiki/Space_Battleship_Yamato",
+        "https://en.wikipedia.org/wiki/List_of_Macross_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "note: v1 decides one body (grey beard, navy greatcoat, peaked cap, unlit pipe); the all-white look of the Yamato captain is listed in notOnPage so the recipe stays a class"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A lean young adult officer with neat short hair, a rigid upright posture and dark rings under the eyes. A buttoned high-collared officer's jacket and trousers; a peaked captain's cap a size too big sits low over one eye. A thick clipboard of rosters is hugged to the chest and one hand is pressed to the stomach.",
+      "notOnPage": [
+        "slapping or striking a crew member",
+        "a relaxed, smiling, well-rested face",
+        "a long admiral's cape or medals across the chest",
+        "a grey beard or an older face"
+      ],
+      "look": "Design recipe: a lean young officer, rigid posture, dark rings under the eyes. Buttoned high-collared uniform, a too-big captain's cap slipping over one eye, a thick clipboard hugged to the chest, one hand on the stomach, a bottle of stomach tablets in the breast pocket.",
+      "core": "Barely out of the academy, a junior officer ends up commanding a warship crammed with refugees, teenage volunteers and a stolen prototype mech, and has to run a war and a day-care at the same time.",
+      "variants": [
+        "Stiff ensign who inherits the bridge when the real captain is wounded and grows into it one crisis at a time",
+        "Kind-hearted engineering officer pushed into command who mothers the teen volunteers and stonewalls the brass",
+        "Hot-tempered gunnery chief made acting captain who keeps reaching for the trigger and has to learn patience"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/Amuro_Ray",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_SEED_characters",
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "note: the source's famous slap is kept off the page; the strain reads through the posture, cap and clipboard"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A short, sturdy young teen with a round face, big determined eyes and a wild mop of dark hair. An oversized long coat with the cuffs rolled to the elbows, a too-big ear-flap hat and battered boots. A rail pass hangs on a cord around the neck, and both hands grip a heavy old long-barrelled pistol.",
+      "notOnPage": [
+        "a cat's head, whiskers or fur",
+        "a tall, adult or muscular body",
+        "a modern school uniform with a blazer and tie",
+        "a smart fitted coat that fits him"
+      ],
+      "look": "Design recipe: short, sturdy young teen with a wild mop of hair. Oversized long coat with rolled cuffs, too-big ear-flap hat, battered boots, a rail pass on a cord, an old long-barrelled pistol held in both hands; a steam train among the stars behind him.",
+      "core": "A poor, stubborn kid with a rail pass rides a steam train through the stars, one strange planet per stop, chasing a promise (a new body, a lost family, a place in the defence corps) and learning that every stop has a price.",
+      "variants": [
+        "Penniless boy riding to the end of the line where machine bodies are said to be free, guided by a tall stranger in black",
+        "Railway-defence cadet following his late father and brother into the corps that guards the space lines",
+        "Quiet schoolboy who boards a silent night train through the Milky Way with his best friend"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galaxy_Express_999",
+        "https://en.wikipedia.org/wiki/Night_on_the_Galactic_Railroad_(film)",
+        "https://en.wikipedia.org/wiki/The_Galaxy_Railways",
+        "note: v1 decides one body, a human boy; the film anchor's cat form is listed in notOnPage so the lead stays one readable kid"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A compact, wiry adult pilot with short dark hair, stubble and a flat, unreadable stare. A battered olive flight suit with the sleeves cut off under a padded pilot vest; a bulky goggled helmet is tucked under one arm and a big oily spanner sticks out of a back pocket. Behind him kneels a squat, dented walking tank barely twice his height with its cockpit hatch open.",
+      "notOnPage": [
+        "a red-painted shoulder plate on the suit or the machine (one elite unit's exact mark)",
+        "a three-lens rotating turret face on the walker (one show's exact design)",
+        "a grin or any talking pose",
+        "a sleek, towering hero robot"
+      ],
+      "look": "Design recipe: compact, wiry, stubbled pilot with a flat stare. Sleeveless olive flight suit, padded vest, bulky goggled helmet under one arm, an oily spanner in the back pocket; a squat, dented, mass-produced walker kneels behind him with its hatch open.",
+      "core": "A taciturn ex-elite pilot climbs into a cheap, thin-armoured walking tank everyone else treats as a coffin, survives anyway, and walks away from every burning wreck without a word.",
+      "variants": [
+        "Former elite-battalion pilot hunted across a planet who keeps buying the same cheap walker from a scrap dealer",
+        "Teen squad captain of a unit the government pretends is unmanned, who leads from the front and never raises his voice",
+        "Arena grunt who wins every match in the lowest-grade machine on offer and refuses every upgrade"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS",
+        "https://en.wikipedia.org/wiki/86_(novel_series)",
+        "note: mech stays generic; the source walker's turret face and the red shoulder are listed in notOnPage"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "An athletic young adult caught mid-shout, mouth wide, one fist punched at the sky. A short motorcycle jacket over a bold one-colour pilot suit with the sleeves shoved up, a long scarf streaming behind, spiky hair that defies gravity. A chunky round pilot helmet is tucked under the other arm; behind him a giant robot fist the size of a car flies free on a trail of flame.",
+      "notOnPage": [
+        "a horned black-and-silver robot head with a red chest grille (one famous robot's exact look)",
+        "a speech bubble with a real show's attack name",
+        "a calm, quiet expression",
+        "anyone hurt by the punch"
+      ],
+      "look": "Design recipe: athletic young adult mid-shout with a fist in the air. Short motorcycle jacket over a bold pilot suit, scarf streaming, spiky hair, round helmet under one arm; a car-sized robot fist flies past on a trail of flame.",
+      "core": "A loud, fearless young pilot fights this week's monster in a giant super robot, and every punch, beam and finishing move has to be announced at the top of the lungs before it works.",
+      "variants": [
+        "Grandson of a robot-building scientist who pilots from a small craft docked into the robot's head",
+        "Martial-arts champion fighting a world tournament where nations settle disputes with giant robots",
+        "Revived cyborg hero who leads a rescue-and-defence team of brave robots against invaders"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazinger_Z",
+        "https://en.wikipedia.org/wiki/Mecha_anime_and_manga",
+        "https://en.wikipedia.org/wiki/Getter_Robo",
+        "https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam",
+        "https://en.wikipedia.org/wiki/The_King_of_Braves_GaoGaiGar",
+        "note: robot stays generic; only the flying fist, a genre-wide device, appears"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A fit young adult in a bright colour-coded team flight suit with a bold emblem across the chest and white gloves and boots, one arm thrust forward pointing at the target. A matching coloured helmet with a tall clear visor is held under the other arm; behind him four smaller silhouettes in suits of other colours run to their machines.",
+      "notOnPage": [
+        "five lion-shaped machines (one show's exact design)",
+        "a helmet with animal ears or a crest copied from one show",
+        "a sword-wielding giant robot in red, white and blue",
+        "a lone pilot with no team in sight"
+      ],
+      "look": "Design recipe: fit young adult in the brightest colour-coded flight suit with a bold chest emblem, pointing forward, matching helmet with a tall visor under one arm; teammates in other colours running behind.",
+      "core": "The leader of a five-pilot squad has to get a show-off, a loner, a gentle giant, a kid genius and a tough teammate to launch, line up and lock together into one giant robot, every week, against the clock.",
+      "variants": [
+        "Hot-blooded motorcycle racer leading a five-machine team built by a doctor whose granddaughter flies beside him",
+        "Eldest of three brothers leading the team their missing father built, forever clashing with a cynical rodeo-champion teammate",
+        "Calm space explorer who leads five beast-shaped fighting machines and keeps the joker, the strongman and the youngest in line"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "note: combining machines stay generic shapes; the beast-shaped variant never uses lions"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "A small, energetic teen with a big ponytail and a plaster on one knee, mid-sprint. A zipped school tracksuit with an academy crest on the chest, a long white headband knotted at the forehead with its tails flying, and big flight goggles pushed up on her head. A tyre on a rope drags behind her.",
+      "notOnPage": [
+        "a skin-tight or revealing pilot suit",
+        "a tall, adult or glamorous figure",
+        "a calm, confident smirk",
+        "a drill-shaped key with a spiral pendant (one character's exact item)"
+      ],
+      "look": "Design recipe: small, energetic teen mid-sprint, big ponytail, plaster on one knee. Zipped academy tracksuit, long white headband with flying tails, goggles on her head, a tyre on a rope dragged behind.",
+      "core": "A clumsy, bullied first-year at a pilot school is told she has no talent, trains until she drops, and ends up in the cockpit of the biggest robot ever built because a stern coach saw something nobody else did.",
+      "variants": [
+        "Freshman at a girls' space-pilot high school who follows her late father into space and becomes her idol's co-pilot",
+        "Clumsy farm girl who dreams of being a space pilot and tags along with the elite squad until they let her in",
+        "Meek boy digger who unearths a tiny robot and drills his way to the surface, and later the stars"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunbuster",
+        "https://en.wikipedia.org/wiki/Diebuster",
+        "https://en.wikipedia.org/wiki/Gurren_Lagann",
+        "https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_characters",
+        "note: v1 decides the girl trainee body; the boy digger stays a variant"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "Two contrasting adults standing back to back in matching padded field jumpsuits, one in bold red, one in bold yellow, with utility belts, knee-high boots and big shoulder holsters. One is lanky with short spiky hair and a smirk, the other has long hair and a polite smile; each holds an oversized blaster. A battered little starship sits behind them and the skyline smokes.",
+      "notOnPage": [
+        "skimpy, revealing or cut-away costumes",
+        "a silver-white and gold-yellow outfit pair (one duo's exact uniforms)",
+        "anyone hurt in the rubble",
+        "a large furry beast companion"
+      ],
+      "look": "Design recipe: two contrasting adults back to back in matching padded jumpsuits of two bold colours, belts, boots, shoulder holsters and oversized blasters; a battered little starship behind them and a smoking skyline.",
+      "core": "A pair of licensed troubleshooters take planet-sized problems for a fee, always finish the job, and always leave the client with a smoking crater and a bill nobody wants to pay.",
+      "variants": [
+        "Two partnered trouble consultants whose every case ends in disaster, though never in failure",
+        "Young leader of a licensed crew bound by a code that bars illegal jobs, who keeps getting tricked into one",
+        "Bickering duo of galactic trade agents who fly in to fix a planet's economy and leave a crater"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dirty_Pair",
+        "https://en.wikipedia.org/wiki/Crusher_Joe",
+        "note: outfits kept practical; the source duo's revealing uniforms are deliberately not used"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A short, bubbly young adult with a tomboy crop and a huge grin. A boxy padded work jumpsuit with the sleeves rolled and a patch on the shoulder, a rounded pilot helmet with the visor flipped up, a toy robot keychain swinging from the belt, a polishing rag in one hand. Behind her kneels a boxy work mech twice her height with a towel draped over its shoulder.",
+      "notOnPage": [
+        "a white-and-black police mech with a single antenna and a shoulder light bar (one show's exact design)",
+        "a military combat suit or rifle pose",
+        "a bored or cynical face",
+        "the mech hurt or wrecked"
+      ],
+      "look": "Design recipe: short, bubbly young adult with a crop and a huge grin. Boxy work jumpsuit, rolled sleeves, rounded helmet with visor up, toy robot keychain, polishing rag; a boxy work mech kneels behind her with a towel over its shoulder like a pet blanket.",
+      "core": "A robot-crazy rookie lands the job of piloting a real working mech for the police, and treats it like a beloved pet while everyone else treats it like equipment.",
+      "variants": [
+        "Rookie police mech pilot who named her machine after her childhood dog and cat",
+        "Starship pilot who legally goes by the name of his favourite giant-robot cartoon hero",
+        "High-school robotics club captain building a full-size replica of a cartoon robot on no budget"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "https://en.wikipedia.org/wiki/Patlabor",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico",
+        "https://en.wikipedia.org/wiki/Robotics;Notes",
+        "note: work mech stays generic and boxy; the source police mech's livery is listed in notOnPage"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A tall, lean young adult with slicked-back dark hair and a confident half-smile, in an immaculate charcoal suit, crisp white shirt, long tailored overcoat and leather gloves. One wrist with a heavy wristwatch is raised to his lips; a sleek sports car waits with its door open, and a giant robot silhouette rises behind a mansion roof.",
+      "notOnPage": [
+        "an all-black suit, black car and black robot together (one character's exact look)",
+        "a gun in his hand",
+        "a rumpled or casual outfit",
+        "a gold-and-blue robot with a crescent head crest copied from one show"
+      ],
+      "look": "Design recipe: tall, lean, slicked-back hair, confident half-smile. Immaculate charcoal suit, white shirt, long tailored overcoat, leather gloves, a heavy wristwatch raised to his lips; a sports car with the door open and a giant robot rising behind a mansion roof.",
+      "core": "A suave young millionaire lives in a mansion with an unflappable butler, solves the city's problems in a perfect suit and perfect manners, and summons a giant robot from its hangar when negotiation fails.",
+      "variants": [
+        "Rich teen adventurer in a mansion who fights cyborg invaders with two spy partners and a butler",
+        "Cynical ex-cop negotiator in a domed city who calls up a giant relic when talks break down",
+        "Old-money heiress who negotiates in pearls and calls her robot from the ballroom"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Unchallengable_Daitarn_3",
+        "https://en.wikipedia.org/wiki/The_Big_O",
+        "note: colours kept off the all-black combination of one anchor; robot stays generic"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A slight teenager with untidy brown hair, slouched shoulders and wary eyes, in a snug pilot suit half-zipped under a baggy hooded jacket. A big rounded pilot helmet dangles from one hand by its strap and oversized headphones sit around his neck. A towering prototype mech kneels in the hangar behind him.",
+      "notOnPage": [
+        "a white, blue and red robot with a V-shaped head crest and twin eyes (one franchise's exact design)",
+        "a purple horned giant with a jaw (one show's exact design)",
+        "a confident heroic pose or a grin",
+        "a skin-tight suit with clips in the hair (one character's exact look)"
+      ],
+      "look": "Design recipe: slight, slouched teen with untidy hair and wary eyes. Half-zipped pilot suit under a baggy hoodie, a rounded helmet carried by its strap, oversized headphones round the neck; a generic prototype mech kneels behind.",
+      "core": "A withdrawn teenager who would rather tinker alone in his room turns out to be the only one who can pilot the prototype, and saves everyone every week while begging not to have to.",
+      "variants": [
+        "Withdrawn amateur mechanic who builds a talking ball robot as a hobby and is ordered into the prototype",
+        "Boy summoned by his distant father to pilot a giant machine he wants nothing to do with",
+        "Shy student programmer who climbs into a prototype to protect his friends and rewrites its software mid-fight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amuro_Ray",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/Shinji_Ikari",
+        "https://en.wikipedia.org/wiki/Kira_Yamato",
+        "note: prototype mech stays generic; the franchise head crest and twin eyes are listed in notOnPage"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A stiff, alert teenager with messy dark hair and a permanent frown, standing at parade rest in a school blazer buttoned to the collar, a pistol holster bulging badly under one side. A heavy olive military backpack sits on his shoulders with a field radio clipped to the strap. Far behind the school fence a tall humanoid war machine waits.",
+      "notOnPage": [
+        "a crossed scar on the cheek with a grey-and-white war machine (one character's exact look)",
+        "a green tank top with spandex shorts (one character's exact outfit)",
+        "anyone hurt by an explosion",
+        "a relaxed slouch or a smile"
+      ],
+      "look": "Design recipe: stiff teen at parade rest with messy dark hair and a frown. Blazer buttoned to the collar, badly hidden holster, heavy military backpack with a field radio; a war machine waits behind the school fence.",
+      "core": "A teenage career soldier, raised on battlefields, is posted to a high school and treats every locker, festival and shopping trip as a combat operation.",
+      "variants": [
+        "Mercenary sergeant assigned to guard a high-school girl who treats her shoe locker as a bomb site on day one",
+        "Cold, assassin-trained pilot who transfers into a school to watch over one student and never explains himself",
+        "Sixteen-year-old ensign shipwrecked on a peaceful ocean world who has to learn what entertainment and cooperation are"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Full_Metal_Panic!",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_Wing_characters",
+        "https://en.wikipedia.org/wiki/Heero_Yuy",
+        "https://en.wikipedia.org/wiki/Gargantia_on_the_Verdurous_Planet",
+        "note: v1 decides the school-uniform body; the shipwrecked-ensign variant keeps the same backpack and radio"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "A tall, poised young adult in a long deep-green high-collared uniform coat with gold trim and white gloves, a short dramatic cape flaring from the shoulders, and a sleek silver half mask covering the eyes and brow. One gloved hand sweeps outward in a grand gesture; a custom-painted ace machine looms behind him.",
+      "notOnPage": [
+        "a red uniform with a visored helmet-mask (one famous rival's exact look)",
+        "a black-and-purple cape with a featureless helmet bearing a gold emblem (one character's exact costume)",
+        "long platinum hair with a white uniform and silver mask (one character's exact look)",
+        "a fanged villain's sneer"
+      ],
+      "look": "Design recipe: tall, poised, sweeping gesture. Deep-green high-collared coat with gold trim, white gloves, short flared cape, sleek silver half mask; a custom-painted ace machine looms behind.",
+      "core": "A brilliant, theatrical prince of a deposed royal line hides behind a mask and an alias, rises through the enemy's ranks as their star ace, and plays everyone, his own side included, for a long-planned revenge.",
+      "variants": [
+        "Masked ace of the enemy army who is secretly the son of the leader the ruling family betrayed",
+        "Masked officer hiding that he is the lost heir of a pacifist kingdom while working inside the regime that destroyed it",
+        "Exiled prince who leads a rebel army behind a theatrical mask by night and attends school by day"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Char_Aznable",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_Wing_characters",
+        "https://en.wikipedia.org/wiki/Lelouch_Lamperouge",
+        "note: v1 fixes one non-source palette (deep green and gold, silver half mask) so the archetype reads as the class, not one rival"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A lanky young adult with a goofy grin and a cowlick, in a navy captain's uniform worn slightly wrong: cap askew, collar open, one sleeve rolled up. One hand flashes a peace sign at the giant main viewscreen; the other holds a steaming teacup, and a bag of snacks sits on the arm of the raised command chair.",
+      "notOnPage": [
+        "a stern, battle-hardened expression",
+        "medals and an admiral's cape",
+        "a drunk or passed-out captain",
+        "anyone hurt in the battle"
+      ],
+      "look": "Design recipe: lanky, goofy grin, cowlick. Captain's uniform worn wrong (cap askew, collar open, sleeve rolled), a peace sign at the main viewscreen, a steaming teacup, snacks on the command chair.",
+      "core": "A grinning slacker somehow ends up captain of a warship and wins battle after battle in ways that leave the crew split between calling him a fool and calling him a genius.",
+      "variants": [
+        "Feckless drifter who joined the space navy for an easy life and keeps winning with a decrepit ship",
+        "Bubbly young woman captain of a privately built battleship who flashes a victory sign at the crew",
+        "Tea-sipping commodore of a scrap fleet who negotiates a ceasefire by accident"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Irresponsible_Captain_Tylor",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A tall young adult woman with long dark hair tied loosely back and a confident grin. A long teal officer's jacket worn open over a dark uniform, sleeves shoved up, an ID badge on a lanyard. A tactical map tablet in one hand, a canned drink in the other, and a huge ring of car keys hooked on one finger.",
+      "notOnPage": [
+        "a red jacket with a silver cross pendant (one character's exact look)",
+        "drunkenness or passing out",
+        "a revealing outfit",
+        "a stern, humourless face"
+      ],
+      "look": "Design recipe: tall, long hair tied loosely back, confident grin. Teal officer's jacket worn open, sleeves shoved up, lanyard badge, tactical tablet, canned drink and a huge key ring.",
+      "core": "The officer who plans every battle with brilliant, reckless precision goes home to an apartment full of empty cans and instant noodles, and somehow also becomes the guardian of the teenage pilots.",
+      "variants": [
+        "Head of a secret agency's operations department who takes the moody teen pilot in as a roommate",
+        "Tactical forecaster and de facto captain of a rogue mothership whose battle predictions are almost always right",
+        "Hard-bitten helmswoman of an outlaw ship who mothers the runaway kid the crew just took in"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Misato_Katsuragi",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "https://en.wikipedia.org/wiki/List_of_Eureka_Seven_characters",
+        "note: jacket colour moved off the anchor's red, and the pendant listed in notOnPage"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A lanky adult with a big goofy grin and tousled pale hair, in a long flapping mustard-yellow duster with far too many buckles and tall boots. A huge ornate revolver sits in a hip holster; he holds up a wanted poster with his own face and a cartoonishly long number on it, looking sheepish, a paper bag of sweets in the other hand.",
+      "notOnPage": [
+        "a red long coat with round yellow sunglasses (one character's exact look)",
+        "a white robe with blue swirl patterns and wavy silver hair (one character's exact look)",
+        "a mechanical arm with a hidden gun",
+        "anyone shot or hurt"
+      ],
+      "look": "Design recipe: lanky, goofy grin, tousled pale hair. Mustard duster with too many buckles, tall boots, ornate revolver on the hip, holding up his own absurd wanted poster and a bag of sweets.",
+      "core": "A goofy, broke wanderer with an outrageous price on his head stumbles from town to town apologising and begging for sweets, and turns out to be the deadliest fighter alive, sworn never to kill.",
+      "variants": [
+        "Gunman with the biggest bounty on a desert planet who is actually a cheerful pacifist",
+        "Lazy, sweet-toothed odd-jobs man who was once a legendary war hero",
+        "Wandering swordsman whose fearsome nickname arrives in town a day before he does"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vash_the_Stampede",
+        "https://en.wikipedia.org/wiki/Gintoki_Sakata",
+        "note: v1 decides the gunman body in a non-source colour; the robed swordsman stays a variant"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A small, cheerful child in a backwards baseball cap, striped T-shirt, shorts, sneakers and a backpack, holding a chunky wristwatch communicator up to his mouth. Beside him a giant robot crouches low with one huge open hand resting on the ground next to him like a friend's, its head bowed to listen.",
+      "notOnPage": [
+        "a red, white and blue truck-robot with a face mask (one toy line's exact design)",
+        "a black iron giant with a gold forehead plate (one show's exact design)",
+        "a lion-shaped machine",
+        "the child alone in a combat cockpit"
+      ],
+      "look": "Design recipe: small, cheerful child, backwards cap, striped T-shirt, shorts, backpack, wrist communicator at his mouth; a generic giant robot crouches beside him with an open hand on the ground and its head bowed.",
+      "core": "A young kid becomes the best friend and sole master of a giant robot his late father built, which answers to the communicator on his wrist, and has to balance homework, secrecy and saving the city.",
+      "variants": [
+        "Third-grader whose family car is secretly home to an alien space-police robot",
+        "Serious boy who is the one and only master of a giant robot his father built, working with an international police force",
+        "Teen drifter who wakes a beast-shaped war machine in the ruins near his village"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brave_Exkaiser",
+        "https://en.wikipedia.org/wiki/Giant_Robo:_The_Day_the_Earth_Stood_Still",
+        "https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century",
+        "note: the robot stays a generic, friendly design; mechanism living_robot_partner"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A small, earnest young adult with a short bob and big eyes, in an oversized company work jumpsuit with the sleeves rolled and a name tape on the chest. She hugs a bulky white spacesuit helmet in both arms; a coiled tether line hangs over one shoulder and a clipboard of launch checklists bristling with coloured tabs is tucked under her elbow.",
+      "notOnPage": [
+        "a glamorous or sexualised spacesuit",
+        "a laser gun or combat pose",
+        "a cynical eye-roll",
+        "a giant robot"
+      ],
+      "look": "Design recipe: small, earnest, short bob, big eyes. Oversized work jumpsuit, rolled sleeves, name tape, a bulky white spacesuit helmet hugged in both arms, a coiled tether over one shoulder, a launch checklist on a clipboard bristling with coloured tabs.",
+      "core": "A bright-eyed new hire joins an unglamorous space job (collecting orbital junk, riding a budget rocket, cramming at astronaut school) and insists that kindness and effort can fix anything, to the despair of her jaded colleagues.",
+      "variants": [
+        "Newest member of an orbital debris section who believes love is the answer to every problem",
+        "High-schooler pressed into service as an astronaut because her company's rocket can't lift an adult man",
+        "Small, teased girl at a national space school who studies the stars with an unusual mentor"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Planetes_characters",
+        "https://en.wikipedia.org/wiki/Planetes",
+        "https://en.wikipedia.org/wiki/Rocket_Girls_(novel_series)",
+        "https://en.wikipedia.org/wiki/Twin_Spica"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "An athletic teen with an energetic grin and sporty build, in a zipped school PE jacket over a T-shirt with a bright captain's armband on one sleeve and a whistle on a lanyard. He holds up a clipboard with a hand-drawn route map; behind him a ship's chair is patched together from school desks.",
+      "notOnPage": [
+        "an adult officer's uniform with rank insignia",
+        "a weapon held in a combat pose",
+        "a robot cat on the shoulder",
+        "a romantic pairing"
+      ],
+      "look": "Design recipe: athletic teen with an energetic grin. Zipped PE jacket, bright captain's armband, whistle on a lanyard, hand-drawn route map on a clipboard; a ship's chair made of school desks behind him.",
+      "core": "A school camp trip into space goes wrong, the adults are gone, and the most stubbornly optimistic student is chosen captain of a ship full of classmates who can barely agree on dinner, let alone how to get home.",
+      "variants": [
+        "Athletic student made captain when a school camp trip strands his group light-years from home",
+        "Trainee pilot struggling to keep order among hundreds of students on a runaway training station",
+        "Transfer student who leads her classmates after a field trip crash-lands them on an uninhabited planet"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astra_Lost_in_Space",
+        "https://en.wikipedia.org/wiki/Infinite_Ryvius",
+        "https://en.wikipedia.org/wiki/Uninhabited_Planet_Survive!"
+      ]
+    },
+    "M20": {
+      "base": "human",
+      "presentation": "A lanky teen with messy hair and a hopeful grin, in a too-big jacket covered in round logo patches, cargo shorts and high-top sneakers. A battered hoverboard is tucked under one arm and a rolled-up magazine sticks out of a back pocket; the other hand grips a mop.",
+      "notOnPage": [
+        "a white mech riding a surfboard (one show's exact design)",
+        "a confident veteran's stance",
+        "a romantic pairing",
+        "a uniform with rank insignia"
+      ],
+      "look": "Design recipe: lanky teen with messy hair and a hopeful grin. Too-big jacket covered in logo patches, cargo shorts, high-tops, hoverboard under one arm, a fan magazine in the back pocket, a mop in hand.",
+      "core": "A small-town teenager idolises a band of outlaw pilots, gets his wish when their machine literally crashes into his life, and discovers that his heroes' glamorous life is mostly chores, debts and bickering.",
+      "variants": [
+        "Fourteen-year-old mechanic's grandson who joins the outlaw crew he read about in an underground magazine",
+        "Teen junk collector recruited off the scrapheap to pilot a battleship's mech",
+        "Small-town courier who hitches a ride with the most famous outlaw ship in the system and is put on dish duty"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eureka_Seven",
+        "https://en.wikipedia.org/wiki/List_of_Eureka_Seven_characters",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_ZZ"
+      ]
+    },
+    "M21": {
+      "base": "human",
+      "presentation": "A neat, composed teen with tidy dark hair and a guarded expression, in a crisp slate-grey elite-unit uniform with a high collar and a long-tailed jacket. A pilot helmet bearing a bold crest is tucked under one arm; he glances back over his shoulder at a distant mech painted in the opposite colour.",
+      "notOnPage": [
+        "a red high-collared elite coat with dark blue hair (one character's exact look)",
+        "a white knight's uniform with a long cape and a white mech (one character's exact look)",
+        "a villain's sneer",
+        "a romantic pose"
+      ],
+      "look": "Design recipe: neat, composed teen with a guarded expression. Slate-grey high-collared elite uniform with a long-tailed jacket, crested helmet under one arm, glancing back at a distant mech in the opposite colour.",
+      "core": "A disciplined, gifted ace discovers that the enemy pilot he keeps clashing with is his childhood best friend, and has to keep fighting for his side while trying very hard not to win.",
+      "variants": [
+        "Elite pilot of an enhanced-human army whose childhood friend now flies the other side's prototype",
+        "Honorary soldier of the conquering empire who becomes a royal knight while his best friend leads the rebels",
+        "Earth-born boy serving an alien aristocracy out of loyalty to the princess who once saved him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Athrun_Zala",
+        "https://en.wikipedia.org/wiki/Suzaku_Kururugi",
+        "https://en.wikipedia.org/wiki/Aldnoah.Zero"
+      ]
+    },
+    "M22": {
+      "base": "human",
+      "presentation": "A petite teen with a long dark braid and big serious eyes, in a neat school uniform under an oversized long captain's coat with the sleeves rolled back, and an enormous captain's hat sliding over one eyebrow. She stands at a command rail pointing at the main viewscreen; a school satchel stuffed with textbooks leans against the command chair.",
+      "notOnPage": [
+        "a long silver braid with a grey-green naval uniform (one character's exact look)",
+        "pale blue twin tails with a white uniform (one character's exact look)",
+        "a revealing or adult outfit",
+        "a romantic pairing"
+      ],
+      "look": "Design recipe: petite teen with a long braid and serious eyes. School uniform under an oversized captain's coat, enormous captain's hat over one eyebrow, pointing at the main viewscreen; a satchel full of textbooks against the command chair.",
+      "core": "A teenage prodigy commands a warship between classes, and is the calmest strategist aboard right up until she remembers tomorrow's exam and trips on the gangway.",
+      "variants": [
+        "Sixteen-year-old genius captain of a secret mercenary submarine who trips over her own feet off duty",
+        "Teen operator-turned-captain of a battleship, idolised by the fleet and unimpressed by everyone",
+        "High-schooler who inherits her late father's licensed pirate ship and splits her week between class, a cafe job and raids"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Full_Metal_Panic!",
+        "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico:_The_Motion_Picture_%E2%80%93_Prince_of_Darkness",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/Bodacious_Space_Pirates"
+      ]
+    },
+    "M23": {
+      "base": "human",
+      "presentation": "A slim, graceful young adult with long dark hair in a low ponytail and a smirk, standing like a dancer, in a snug flight suit with the top half peeled down and tied at the waist over a white T-shirt. A glossy flight helmet spins on one finger; behind him a sleek jet fighter stands half-transformed, its nose still a jet and its arms and legs unfolded.",
+      "notOnPage": [
+        "a skull-and-crossbones squadron emblem on the tail fins (one squadron's exact mark)",
+        "kabuki face paint or a stage costume",
+        "a romantic pose with the singer",
+        "a sullen, reluctant face"
+      ],
+      "look": "Design recipe: slim, graceful, smirking, dancer's stance. Flight suit peeled down and tied at the waist over a T-shirt, a glossy helmet spun on one finger; a generic jet fighter half-transformed into robot form behind him.",
+      "core": "A cocky civilian with a performer's flair (a stage actor, a shipyard work-mech operator who dances in the cockpit, a stunt-loving test pilot) is pulled into a transforming-fighter squadron and flies combat like an audition.",
+      "variants": [
+        "Runaway stage actor from a famous theatre family who would rather fly and joins a private fighter squadron",
+        "Shipyard work-mech operator who dances his way into a fighter cockpit and a combat manoeuvre named after him",
+        "Loose-cannon test pilot competing with his estranged childhood friend for a new fighter contract"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/Macross_Frontier",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Delta_characters",
+        "https://en.wikipedia.org/wiki/Macross_Plus",
+        "https://en.wikipedia.org/wiki/List_of_Macross_characters",
+        "note: the transforming fighter stays generic; no squadron insignia from the source"
+      ]
+    },
+    "M24": {
+      "base": "human",
+      "presentation": "A bright, energetic teen girl with long hair in high pigtails and a huge smile, mid-song with one arm flung wide. A cropped stage jacket over a full skirt and leggings, chunky boots, a headset microphone curving to her mouth, and a big microphone with a ribbon tied on in her other hand. Behind her a concert stage sits on the deck of a carrier while fighter jets streak overhead.",
+      "notOnPage": [
+        "a revealing or sexualised stage costume",
+        "a Chinese-style dress with long dark hair (one singer's exact look)",
+        "green hair with a frilly dress (one singer's exact look)",
+        "a sad, silent pose"
+      ],
+      "look": "Design recipe: bright teen mid-song, high pigtails, huge smile, arm flung wide. Cropped stage jacket, full skirt over leggings, chunky boots, headset mic, a ribboned microphone; a stage on a carrier deck with fighters overhead.",
+      "core": "A teenage singer with a big voice and bigger dreams ends up performing on the front line, and discovers her songs can stop an alien army that missiles cannot touch.",
+      "variants": [
+        "Restaurant girl who wins a beauty contest aboard a colony fortress and whose songs confuse the alien fleet",
+        "Rock singer who flies into battle in a speaker-armed fighter and plays songs instead of firing",
+        "Spirited girl from a backwater world who joins a tactical idol unit whose songs calm the infected"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lynn_Minmay",
+        "https://en.wikipedia.org/wiki/Super_Dimension_Fortress_Macross",
+        "https://en.wikipedia.org/wiki/Macross_7",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/Macross_Delta",
+        "note: mechanism song_as_weapon; the singer is never the one fighting"
+      ]
+    },
+    "M25": {
+      "base": "human",
+      "presentation": "A shy, slightly hunched teen with a messy dark fringe, wide startled eyes and a nervous half-smile, in an academy blazer buttoned wrong. A battered old simulator headset with trailing cables is clutched to the chest with one arm and a half-eaten rice ball is in the other hand; a towering academy training mech stands behind.",
+      "notOnPage": [
+        "red hair with thick eyebrows in a white academy blazer (one character's exact look)",
+        "a confident swagger",
+        "a romantic pairing",
+        "a skin-tight pilot suit"
+      ],
+      "look": "Design recipe: shy, hunched teen with a messy fringe and startled eyes. Academy blazer buttoned wrong, an old simulator headset clutched to the chest, a half-eaten rice ball; a towering training mech behind.",
+      "core": "A socially awkward newcomer from the edge of nowhere (raised underground by a grandfather, schooled on a remote mining planet) arrives at a pilot academy knowing nothing about people and everything about piloting, after years alone with an old simulator.",
+      "variants": [
+        "Boy raised in the depths of a generation ship by his grandfather who mastered an old pilot simulator and steals rice on his first day",
+        "Timid transfer student from a remote mining planet who stammers, fidgets and wins every duel",
+        "Reclusive heir raised on a private research station who has never met anyone his own age and pilots like a veteran"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knights_of_Sidonia",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_The_Witch_from_Mercury_characters",
+        "https://en.wikipedia.org/wiki/Suletta_Mercury"
+      ]
+    },
+    "M26": {
+      "base": "human",
+      "presentation": "A tall, broad-shouldered young adult with spiky dark hair and a cocky grin, pointing straight ahead. A long weathered coat thrown over the shoulders like a cape over a sleeveless crew top, a long red sash at the waist and big tinted sunglasses pushed up on the head. A tattered crew flag on a pole is planted beside him; the crew's battered ship looms behind.",
+      "notOnPage": [
+        "pointed triangular sunglasses with a bare tattooed chest and a flame-patterned cape (one character's exact look)",
+        "a white crew jacket with a flower emblem (one crew's exact uniform)",
+        "a villainous scowl",
+        "anyone hurt in a brawl"
+      ],
+      "look": "Design recipe: tall, broad-shouldered, spiky hair, cocky grin, pointing ahead. Weathered coat worn like a cape over a sleeveless crew top, red sash, tinted sunglasses on the head, a tattered crew flag planted beside him.",
+      "core": "A swaggering young leader promises his crew of orphans, misfits and runaways a future, finds them work, picks their fights and gives the speech that sends them over the top, even when the plan is mostly bravado.",
+      "variants": [
+        "Leader of a unit of child soldiers who rebel against the adults who abandoned them and found their own security company",
+        "Big-brother delinquent who forms a team to drill through the roof of the underground world",
+        "Legendary sky-surfer who leads a counterculture militia from a battered cargo ship"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Iron-Blooded_Orphans",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_characters",
+        "https://en.wikipedia.org/wiki/Gurren_Lagann",
+        "https://en.wikipedia.org/wiki/List_of_Eureka_Seven_characters",
+        "https://en.wikipedia.org/wiki/Eureka_Seven"
+      ]
+    },
+    "M27": {
+      "base": "human",
+      "presentation": "A lanky adult in his thirties with a big mop of curly dark hair, a worried frown and slightly hunched shoulders, in a rumpled business shirt with a loosened tie under an astronaut-trainee jacket. One hand clutches a thick application envelope and the other a big round spacesuit helmet; a rocket stands on a launch pad far behind.",
+      "notOnPage": [
+        "an athletic action-hero physique",
+        "a military pilot's uniform",
+        "a confident swagger",
+        "a mech or fighter jet"
+      ],
+      "look": "Design recipe: lanky thirty-something with a mop of curly hair and a worried frown. Rumpled shirt and loose tie under a trainee jacket, an application envelope and a round spacesuit helmet; a rocket on the pad behind.",
+      "core": "A grown-up who gave up on the space dream (laid off from a car-design studio and broke in his thirties) gets one last shot at astronaut selection and throws himself at it with self-deprecating stubbornness.",
+      "variants": [
+        "Laid-off thirty-something who reapplies to the national space agency after his younger brother reaches the Moon",
+        "Mountain climber who takes a construction job to work his way onto a lunar programme",
+        "Cocky debris collector stuck in a dead-end job who dreams of owning his own spaceship"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Space_Brothers_(manga)",
+        "https://en.wikipedia.org/wiki/Moonlight_Mile_(manga)",
+        "https://en.wikipedia.org/wiki/List_of_Planetes_characters",
+        "https://en.wikipedia.org/wiki/Planetes"
+      ]
+    },
+    "M28": {
+      "base": "human",
+      "presentation": "A slim teen with a sleek pale bob, a cool, unimpressed expression and folded arms, in a tailored academy blazer worn like a business suit with a company ID on a lanyard. A tablet showing a bar chart is tucked under one arm and a small potted plant sits at her feet; behind her the company's single prototype mech carries a hand-painted logo on its shoulder.",
+      "notOnPage": [
+        "long silver-white hair with tomato vines in a greenhouse (one character's exact look)",
+        "a white mech with blue and gold trim and a V-shaped crest (one show's exact design)",
+        "a revealing outfit",
+        "a romantic pairing"
+      ],
+      "look": "Design recipe: slim teen with a sleek pale bob, cool stare, folded arms. Academy blazer worn like a suit, company lanyard, tablet with a bar chart, a potted plant; a prototype mech with a hand-painted logo behind.",
+      "core": "A sharp-tongued rich kid, fed up with being a pawn in her family's business, turns the battle machine and its pilot into a company of her own, and fights the war through contracts, funding and live broadcasts.",
+      "variants": [
+        "Daughter of a conglomerate's president who founds her own mech company to protect her pilot",
+        "Sixth-grade president of his late father's small company who pilots its robot and worries about the funds",
+        "Cadet officer whose crew fund their warship by selling the war to a TV network as a reality show"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_The_Witch_from_Mercury_characters",
+        "https://en.wikipedia.org/wiki/Invincible_Robo_Trider_G7",
+        "https://en.wikipedia.org/wiki/Starship_Operators"
+      ]
+    },
+    "M29": {
+      "base": "human",
+      "presentation": "A small, lean teen with shaggy dark hair, a calm half-lidded stare and a slouch, in a plain work vest over a dark tank top with cargo trousers and boots. One hand pops a dried fruit into his mouth from a bulging pocket; a dog-eared picture book is tucked under the other arm. A towering, scarred mech stands behind him.",
+      "notOnPage": [
+        "cables or implants in the spine or neck (body horror)",
+        "a giant mace on the mech with a white-blue-red frame (one show's exact design)",
+        "a blue pilot suit with a short-sword mech (one character's exact look)",
+        "anyone hurt"
+      ],
+      "look": "Design recipe: small, lean teen, shaggy dark hair, half-lidded calm, slouch. Work vest, tank top, cargo trousers, a pocketful of dried fruit, a picture book under one arm; a scarred generic mech behind.",
+      "core": "An ex-child soldier who can barely read and never wastes a word becomes the deadliest pilot in his crew, does whatever the boss asks without blinking, and is mostly thinking about his next snack and the farm he wants someday.",
+      "variants": [
+        "Orphan child-soldier pilot of a salvaged ancient machine who learns to read between battles and dreams of farming",
+        "Former boy guerrilla recruited into a secret order of pilots, stoic and indifferent to everything but the mission",
+        "Silent squad leader who eats the same ration bar before every sortie and never explains why"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Iron-Blooded_Orphans",
+        "https://en.wikipedia.org/wiki/Setsuna_F._Seiei",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: the source's spinal interface is listed in notOnPage as body horror"
+      ]
+    },
+    "M30": {
+      "base": "human",
+      "presentation": "A small bespectacled kid with a mop of hair and an eager grin, in a hoodie with the sleeves pushed up under a canvas tool apron bristling with hobby knives, files and paint brushes. He holds a custom robot model up in both hands, drawn big in the foreground; behind him a glowing tabletop arena projects a building-sized version of the same robot.",
+      "notOnPage": [
+        "a white, blue and red robot with a V-shaped head crest (one franchise's exact design)",
+        "a yellow beetle-horned robot (one show's exact design)",
+        "a real full-size cockpit",
+        "anyone hurt"
+      ],
+      "look": "Design recipe: small bespectacled kid with an eager grin. Hoodie, canvas tool apron full of hobby tools, a custom robot model held up big in the foreground; a glowing tabletop arena projects a giant version behind him.",
+      "core": "A hobby-shop kid who builds the best custom robot models in town enters tournaments where the models come alive and fight, and discovers that being a brilliant builder and a good pilot are not the same thing.",
+      "variants": [
+        "Hobby-shop son whose custom models are brilliant but who loses first-round battles until a mysterious boy fights for him",
+        "Ten-year-old who can't afford a battle robot, buys a cheap one with an attitude problem and enters the neighbourhood matches",
+        "Middle-schooler entrusted with a prototype mini battle robot who fights on dioramas made of super-strong cardboard"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gundam_Build_Fighters",
+        "https://en.wikipedia.org/wiki/Medabots",
+        "https://en.wikipedia.org/wiki/Little_Battlers_Experience",
+        "note: mechanism toy_battle_system; the model is drawn large in the foreground so it reads at page size"
+      ]
+    },
+    "M31": {
+      "base": "human",
+      "presentation": "A tall, lanky adult with a towering glossy black pompadour and a smug grin, leaning with swagger, in a short cropped jacket with a high popped collar over a tight T-shirt, flared trousers and pointed boots, all in loud orange and white. A comb sticks out of his back pocket; one hand holds a chunky retro ray gun and the other points an alien-scanner gadget the wrong way while a strange creature peeks out behind him.",
+      "notOnPage": [
+        "a fan-service restaurant or waitress setting",
+        "sideburns and a rhinestone jumpsuit (a famous singer's look)",
+        "a cool, competent professional pose",
+        "a romantic pairing"
+      ],
+      "look": "Design recipe: tall, lanky, towering pompadour, smug grin, swaggering lean. Cropped jacket with a popped collar, tight T-shirt, flared trousers, pointed boots in loud colours, a comb in the back pocket, a retro ray gun and a scanner pointed the wrong way.",
+      "core": "A self-proclaimed coolest guy in space flies a junky ship around the galaxy hunting undiscovered aliens for registration bounties, and never notices that the rarest specimen is usually standing right next to him.",
+      "variants": [
+        "Easygoing, forgetful alien hunter who registers new species for cash with a robot assistant and a lazy alien friend",
+        "Sharp-shooting jack-of-all-trades and self-styled ladies' man who gets space-sick every time the ship moves",
+        "Fading heartthrob space racer who insists on doing every stunt himself"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Space_Dandy",
+        "https://en.wikipedia.org/wiki/Outlaw_Star"
+      ]
+    },
+    "M32": {
+      "base": "human",
+      "presentation": "A composed young adult woman with dark hair pinned in a neat bun, sitting very straight at a bridge console in a crisp high-collared officer's jacket buttoned to the throat. A big headset with a boom microphone is pressed to her ear with two fingers and her mouth is open mid-retort; the giant main viewscreen in front of her shows a fighter streaking off course.",
+      "notOnPage": [
+        "a romantic pose or blushing at the pilot",
+        "a casual or revealing outfit",
+        "a wrist screen or small hologram as the focus",
+        "a slumped, bored posture"
+      ],
+      "look": "Design recipe: composed young officer, neat bun, upright at the console. High-collared jacket buttoned to the throat, big boom-mic headset pressed to the ear mid-retort; the main viewscreen shows a fighter off course.",
+      "core": "The sharpest, most by-the-book officer on the bridge guides the pilots through every sortie over the radio, and spends half of every battle arguing with the one cocky pilot who never follows her instructions.",
+      "variants": [
+        "Admiral's daughter and academy valedictorian assigned as bridge officer who clashes with a civilian-turned-pilot",
+        "Idealistic officer from the privileged side who commands a squad by remote link and insists on learning their names",
+        "Stern executive officer who runs the combat-information centre by the book and overrules the captain when she must"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Misa_Hayase",
+        "https://en.wikipedia.org/wiki/86_(novel_series)",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_SEED_characters"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "A young adult bridge operator seated at a curved console bank, in a fitted bridge jacket with coloured piping and slacks, wearing a big over-ear headset with a boom mic. She cups one hand around the mic and leans sideways, mid-whisper, toward the next station; a coffee mug sits on a clipboard by her elbow.",
+      "notOnPage": [
+        "a short skirt, low neckline or other fanservice uniform",
+        "the operator standing at the captain's chair giving orders",
+        "two or three operators with identical hair and faces",
+        "one show's exact operator-trio uniforms, hairstyles and seating order copied as a set",
+        "hearts, love letters or other romance gossip props"
+      ],
+      "look": "Design recipe: seated at a curved console in a fitted bridge jacket with station piping, big headset with boom mic, one hand cupped around the mic mid-whisper, coffee mug on a clipboard.",
+      "core": "The bridge operator who relays every order flawlessly and every rumour even faster: she knows which pilot failed the simulator, who broke the coffee machine and what the captain really thinks of the admiralty before the captain has said it aloud.",
+      "variants": [
+        "Trio of operators who finish each other's status reports and each other's rumours",
+        "Chatty sensor officer who runs a betting pool on the pilots' sortie scores",
+        "Quiet tactical operator who never gossips but keeps a perfect file on everyone"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Macross_characters",
+        "https://allthetropes.org/wiki/Bridge_Bunnies",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: one body: the seated operator with the headset; the trio variant repeats her three times with different hair silhouettes"
+      ]
+    },
+    "P02": {
+      "base": "human",
+      "presentation": "An adult science officer in a long lab coat worn open over a ship's uniform, heavy-rimmed glasses pushed up on his forehead and a sleek mechanical right arm. He stands beside a rolling whiteboard covered in big diagrams, pointer raised, while a wall hatch behind him swings open on a brand-new gadget.",
+      "notOnPage": [
+        "writing or equations you could read on the whiteboard (draw arrows and diagrams only)",
+        "a palm-sized gadget as the only prop",
+        "one famous science officer's exact uniform colours and arrow insignia",
+        "a cackling mad scientist or a lab explosion with people hurt"
+      ],
+      "look": "Design recipe: long open lab coat over a uniform, heavy glasses pushed up, sleek mechanical arm, pointer at a rolling whiteboard of diagrams, a wall hatch opening on the new gadget behind him.",
+      "core": "The ship's science officer has a contingency for every disaster, unveiled at the last second from a hidden compartment, and will not let anyone use it until they have sat through the explanation.",
+      "variants": [
+        "Grey-templed science officer with a mechanical arm who unveils a new defence with one quiet line",
+        "Lecturing scientist who hosts her own explainer segment over the ship's intercom",
+        "Flamboyant hangar genius who explains the enemy's technology while bolting it onto the team's machine"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%BF%97%E9%83%8E",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_characters",
+        "note: one body: the lab-coated officer with the mechanical arm and whiteboard; the lecturer and mechanic options became personalities"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "A tall, very still adult-presenting woman with floor-length straight silver hair, in a long charcoal coat buttoned to the throat that sweeps the floor, holding a travel case in one gloved hand and offering a printed pass with the other. Half-lidded, amused eyes.",
+      "notOnPage": [
+        "a tall black fur hat, black cape-coat and long blonde hair together (one heroine's exact look)",
+        "long green hair with a white straitjacket-style bodysuit (one witch's exact look)",
+        "glowing magic sigils or spell effects",
+        "a child or teen body",
+        "a romantic pose with the young hero"
+      ],
+      "look": "Design recipe: tall and still, floor-length silver hair, long charcoal coat buttoned to the throat, travel case in one gloved hand, a pass held out in the other.",
+      "core": "A tall, serene traveller who has walked beside young heroes for longer than anyone can check: she pays for the ticket, drops the cryptic hint, and keeps the one secret that would change everything.",
+      "variants": [
+        "Long-coated traveller who buys a poor kid's train pass in exchange for his company",
+        "Sardonic immortal who grants a power by contract and then lives on takeout",
+        "Ageless reserve pilot who takes the controls only when the hero is out cold"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galaxy_Express_999",
+        "https://en.wikipedia.org/wiki/C.C._(Code_Geass)",
+        "note: one body: the tall long-coated traveller; mechanism immortality"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A slight teen pilot with a short straight silver bob and two chunky white hair clips, in a plain padded white pilot suit with big shoulder pieces, standing perfectly upright with her helmet tucked under one arm, head tilted slightly, face blank.",
+      "notOnPage": [
+        "a skin-tight plugsuit, pale blue hair and red eyes together (one pilot's exact look)",
+        "a tight or sexualised suit or pose",
+        "bandages or visible injuries",
+        "a big smile or a wave",
+        "a child body alone in a combat cockpit"
+      ],
+      "look": "Design recipe: slight teen, short silver bob with chunky clips, plain padded white pilot suit, upright posture, helmet under one arm, head tilted, blank face.",
+      "core": "The quiet teen pilot who answers in single words, follows orders to the letter and pilots like a machine, while the rest of the squad tries everything to get one honest reaction out of her.",
+      "variants": [
+        "Pale, silent pilot who answers every question with a single flat yes",
+        "Pilot from somewhere else who studies humans like a manual and keeps a list of things that make people smile",
+        "Deadpan young operator who runs the ship's computer and sums up the crew's antics in one flat word"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rei_Ayanami",
+        "https://en.wikipedia.org/wiki/List_of_Eureka_Seven_characters",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "note: one body: the padded-suit pilot; the computer-operator option became a personality"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "A lanky young adult pilot with an earnest face and messy dark hair, wearing a white apron tied over an orange flight suit with the sleeves rolled up, a ladle in one hand and a pilot helmet hooked over the crook of his other elbow.",
+      "notOnPage": [
+        "a bald, bearded man with a mechanical arm in a blue jacket (one character's exact look)",
+        "kitchen knives pointed at anyone",
+        "chef's whites with no flight gear at all",
+        "a kitchen fire with anyone hurt"
+      ],
+      "look": "Design recipe: lanky young pilot, white apron over an orange flight suit, sleeves rolled, ladle in hand, helmet hooked over one elbow.",
+      "core": "The crew's reluctant ace keeps getting dragged out of the galley mid-recipe, and flies every sortie with the apron still tied on, wondering whether the stew is burning.",
+      "variants": [
+        "Colony kid who dreams of a ramen stand and keeps being ordered into the cockpit",
+        "Big ex-cop co-owner of a bounty boat who cooks every meal on whatever the budget allows",
+        "Pilot who judges every new planet by its spices"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico",
+        "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters",
+        "note: one body: the lanky young cook-pilot; the big veteran option became a personality"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A stocky older adult mechanic with grey stubble, grease-stained coveralls tied at the waist over an undershirt, a towel round his neck and welding goggles pushed up on his head, resting a giant spanner on one shoulder. Behind him the huge legs of a generic mecha stand on a repair gantry.",
+      "notOnPage": [
+        "a mecha head with a V-shaped crest and twin eyes (one franchise's exact face)",
+        "a small wrench as the only prop",
+        "a cigarette",
+        "a frail or bedridden figure"
+      ],
+      "look": "Design recipe: stocky older mechanic, grey stubble, coveralls tied at the waist, towel round the neck, goggles up, giant spanner on the shoulder, generic mecha legs on a gantry behind.",
+      "core": "The grey-stubbled chief mechanic owns every bolt in the hangar, yells at pilots who bring the machines back scratched, and quietly stays up all night making sure they come back at all.",
+      "variants": [
+        "Police-hangar chief who threatens to quit every time a labor robot comes back wrecked",
+        "Kindly engineer and father who only loses his temper when his machines are damaged",
+        "Old mechanic with prosthetic legs who is the one adult the orphan pilots trust"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "note: one body: the stocky coverall-clad chief; prosthetic legs and moustache are options"
+      ]
+    },
+    "P07": {
+      "base": "human",
+      "presentation": "An older adult scientist in a long white lab coat, with a huge cloud of wild white hair and big round glasses, gripping a giant red launch lever in front of a wall of dials, a rolled blueprint under one arm. Behind him the head of a generic giant robot rises out of a launch bay.",
+      "notOnPage": [
+        "a black robot head with a pilot hover-craft docking onto its crown (one robot's exact launch)",
+        "the robot aiming weapons at the professor",
+        "a lab explosion with anyone hurt",
+        "an evil cackle (he is the good scientist)"
+      ],
+      "look": "Design recipe: older scientist, long white lab coat, wild white hair, round glasses, hand on a giant red lever, blueprint under the arm, a generic robot head rising behind.",
+      "core": "The eccentric scientist who built the giant robot in a secret lab under his research institute, launches it with a dramatic pull of a lever, and treats every monster attack as a field test.",
+      "variants": [
+        "Grandfather inventor who forged the robot from a new super-alloy and left the keys to his grandson",
+        "Driven professor who designed a combining robot for space exploration and pushes his pilots to the edge",
+        "Kindly institute director whose granddaughter is on the team and who launches everything from a mountain base"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazinger_Z",
+        "https://en.wikipedia.org/wiki/Getter_Robo",
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "note: one body: the wild-haired professor; the bald moustached option became a personality"
+      ]
+    },
+    "P08": {
+      "base": "robot",
+      "presentation": "A three-storey humanoid robot, chunky and square-shouldered, painted deep green and silver, with a smooth face plate, two bright friendly yellow eyes and a mouth guard, car wheels at its calves and a windscreen across its chest. It kneels with one huge open hand on the ground beside a small human friend.",
+      "notOnPage": [
+        "a red, white and blue truck-robot with a face mask (one toy line's exact design)",
+        "a blue-and-white police-car robot with a siren light on its head (one show's exact design)",
+        "a V-shaped head crest with twin eyes",
+        "the robot alone with no human friend in the panel"
+      ],
+      "look": "Design recipe: three-storey square-shouldered robot in deep green and silver, smooth face plate, bright friendly eyes, wheels at the calves and a windscreen chest, kneeling with an open hand beside its human friend.",
+      "core": "A towering robot with a hero's booming voice and a heart it learned from a human friend, who hides as an ordinary vehicle between battles and takes the friendship more seriously than any mission order.",
+      "variants": [
+        "Alien space-police spirit living in a family car who confides only in the third-grader of the house",
+        "Police robot that gains a heart from its boy boss and does everything by the book of friendship",
+        "Brash talking super robot that drops out of the sky, picks one soldier to pilot him and will not take no for an answer"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brave_Exkaiser",
+        "https://en.wikipedia.org/wiki/Brave_Police_J-Decker",
+        "https://en.wikipedia.org/wiki/Bang_Brave_Bang_Bravern",
+        "note: one body: the green-and-silver car robot; mechanism living_robot_partner"
+      ]
+    },
+    "P09": {
+      "base": "robot",
+      "presentation": "A beach-ball-sized round robot, cream-white with teal panel seams, with one wide glowing visor band across its front for eyes and two stubby retractable arms, caught mid-bounce at knee height beside its pilot, motion lines under it.",
+      "notOnPage": [
+        "a green ball with two red dot eyes and flapping side panels (one franchise's exact mascot)",
+        "a human face or a mouth",
+        "legs or feet",
+        "the robot being kicked, thrown or bounced like a ball by people",
+        "a palm-sized toy"
+      ],
+      "look": "Design recipe: beach-ball-sized cream-and-teal ball robot, one wide visor band, stubby arms, mid-bounce at knee height beside its pilot.",
+      "core": "A beach-ball-sized round robot that bounces after its favourite pilot everywhere, chirps their name and a few stock phrases, and turns out to run half the ship's maintenance when nobody is looking.",
+      "variants": [
+        "Homemade ball robot a teen engineer built for himself that repeats his name all day",
+        "Co-pilot ball that calls out incoming fire and steers the machine while its sniper takes the shot",
+        "Campus-issue ball robot that every student owns, and one student has repainted and talks to like a best friend"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Haro_(character)",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: one body: the cream-and-teal ball with a visor band; the flock option repeats it in other colours; all three anchors are one franchise's separate series, so the recipe avoids that franchise's exact ball"
+      ]
+    },
+    "P10": {
+      "base": "human",
+      "presentation": "A brisk young adult insurance adjuster with a short dark bob, in a long navy trench coat over a grey suit, holding a big calculator in one hand and a clipboard of claim forms in the other, standing in front of a smoking crater and a toppled water tower.",
+      "notOnPage": [
+        "a short woman in a white cape-coat beside a tall partner with a huge stun gun (one series' exact duo)",
+        "anyone hurt in the wreckage",
+        "money bags marked with currency symbols",
+        "a fanservice office outfit"
+      ],
+      "look": "Design recipe: brisk adjuster with a short bob, navy trench coat over a grey suit, big calculator and clipboard, a smoking crater behind her.",
+      "core": "The insurance adjuster assigned to follow the crew's walking disaster and assess every crater, who ends up the only person sensible enough to keep them all alive.",
+      "variants": [
+        "Pair of adjusters, one brisk and short, one tall and cheerful, sent to shadow a legendary disaster of a gunman",
+        "Flamboyant broker who insures pirates and books their raids as entertainment for cruise passengers",
+        "Adjuster who has followed one crew through so many disasters that she now has her own bunk aboard their ship"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Trigun_characters",
+        "https://en.wikipedia.org/wiki/Bodacious_Space_Pirates",
+        "note: one body: the trench-coated adjuster; the tall partner and the flamboyant broker became personalities"
+      ]
+    },
+    "P11": {
+      "base": "human",
+      "presentation": "A tall adult preacher in a black suit with a white clerical collar, round dark glasses and dusty boots, carrying over one shoulder a huge cross-shaped case taller than himself, wrapped in tan canvas and buckled leather belts.",
+      "notOnPage": [
+        "a lit cigarette",
+        "a cross-shaped case opening into twin machine guns and a rocket launcher (one character's exact weapon)",
+        "the case aimed at people",
+        "fangs, blood or vampire imagery",
+        "mockery of religion"
+      ],
+      "look": "Design recipe: tall preacher, black suit, white collar, round dark glasses, dusty boots, a huge canvas-wrapped cross-shaped case over one shoulder.",
+      "core": "A wandering preacher who hauls a man-sized, cloth-wrapped case across the desert, sends his pay to an orphanage, and turns out to be the most heavily armed person in town.",
+      "variants": [
+        "Hard-bitten travelling preacher whose wrapped case unfolds into an arsenal",
+        "Clumsy, broke silver-haired priest who is secretly the most dangerous agent his order has",
+        "Orphanage priest who only unwraps the case when the children are threatened"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nicholas_D._Wolfwood",
+        "https://en.wikipedia.org/wiki/List_of_Trigun_characters",
+        "https://en.wikipedia.org/wiki/Trinity_Blood",
+        "note: one body: the black-suited preacher; the silver-haired clumsy priest became a personality"
+      ]
+    },
+    "P12": {
+      "base": "human",
+      "presentation": "A teen pilot with long hair in a high ponytail tied with a big orange ribbon, wearing a crimson padded pilot suit under an open team jacket with a giant white number 1 across the back, one hand on her hip and the other pointing straight at a rival off-panel.",
+      "notOnPage": [
+        "a red skin-tight plugsuit with red hair and twin red hair clips (one pilot's exact look)",
+        "a tight or sexualised suit",
+        "a slap or punch landing on anyone",
+        "real national flags"
+      ],
+      "look": "Design recipe: teen pilot, high ponytail with a big orange ribbon, crimson padded suit, open jacket with a giant number 1 on the back, hand on hip, pointing.",
+      "core": "The hotshot pilot transferred in from a famous foreign programme, who announces she is the best on day one and spends every chapter proving it, loudly.",
+      "variants": [
+        "Fiery transfer ace who arrives with her own machine and treats the local pilots as backup",
+        "Rival nation's champion who challenges the hero's partner to a duel on first sight",
+        "Elite cadet from a richer academy who keeps a running scoreboard on the hangar wall"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Asuka_Langley_Soryu",
+        "https://en.wikipedia.org/wiki/Gunbuster",
+        "note: one body: the crimson-suited transfer ace with the number-one jacket"
+      ]
+    },
+    "P13": {
+      "base": "human",
+      "presentation": "A tall, lean young adult pilot in a navy flight suit with the collar turned up, a long fringe over one eye and a long rifle slung across his back, arms folded, leaning against the giant foot of a generic robot a little apart from his teammates.",
+      "notOnPage": [
+        "lion-shaped robots or lion-head machines",
+        "a cigarette",
+        "the rifle aimed at a teammate",
+        "one team's exact five-colour uniform set"
+      ],
+      "look": "Design recipe: tall lean pilot, navy flight suit, turned-up collar, fringe over one eye, long rifle across the back, arms folded, leaning on a robot's foot apart from the team.",
+      "core": "The team's second pilot is cool where the leader is hot: he leans on walls, questions every order, and saves the leader's neck with one perfect shot he will never mention.",
+      "variants": [
+        "Olympic-class marksman who corrects the leader's aim in the middle of a fight",
+        "Orphaned rodeo champion who joins late and squares off with the leader on day one",
+        "Joking second-in-command who contests every order, then flies the most daring manoeuvre"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "note: one body: the navy-suited marksman; the cowboy and joker options became personalities"
+      ]
+    },
+    "P14": {
+      "base": "human",
+      "presentation": "A huge, broad-shouldered young adult a head taller than his teammates, in a sleeveless mustard-yellow flight suit with a black judo belt round the waist and a white headband, holding a rice ball in one big hand, a sketchbook tucked into his belt and a small kid riding on his shoulders.",
+      "notOnPage": [
+        "a body drawn as a fat joke, or anyone mocking his size",
+        "lion-shaped robots",
+        "a punch landing on anyone",
+        "a snack too small to read at page size"
+      ],
+      "look": "Design recipe: huge broad-shouldered pilot, sleeveless mustard-yellow suit, black judo belt, white headband, rice ball in hand, sketchbook in belt, a kid on his shoulders.",
+      "core": "The biggest, strongest member of the team can lift a jeep and hold up a girder, would rather be sketching flowers and minding the neighbourhood kids, and is never late for a meal.",
+      "variants": [
+        "Judo champion who pilots the tank section and sketches between battles",
+        "Short-fused strongman with a soft spot for children who is never late for a meal",
+        "Big, kind cadet who eats constantly and is the squad's quiet support system"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "https://en.wikipedia.org/wiki/List_of_Darling_in_the_Franxx_characters",
+        "note: one body: the judo-belted strongman"
+      ]
+    },
+    "P15": {
+      "base": "human",
+      "presentation": "A small child about ten years old in a miniature green team flight suit with rolled sleeves, oversized goggles pushed up on his forehead and a bulging tool backpack, standing on a crate to reach a console and holding up a homemade remote with a long antenna.",
+      "notOnPage": [
+        "the child alone in a combat cockpit with no adult nearby",
+        "lion-shaped robots",
+        "the child hurt or crying in danger",
+        "one team's exact five-colour uniform set"
+      ],
+      "look": "Design recipe: ten-year-old in a miniature green flight suit, big goggles on the forehead, tool backpack, standing on a crate at a console, antenna remote held up.",
+      "core": "The team's youngest pilot, half the height of the others, who flies the smallest section of the robot, fixes the gadgets nobody else understands and tells the villains exactly what he thinks of them.",
+      "variants": [
+        "Child genius inventor who pilots the robot's feet",
+        "Youngest brother who builds little automatons and serves as the team's field repair kid",
+        "Smallest pilot, from a ninja family, who shouts back at the villains"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "note: one body: the goggled kid with the antenna remote"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "An athletic young adult pilot with a long high ponytail and a white scarf streaming behind her, in a pink-and-white team flight suit with a throwing knife and a first-aid pouch on her belt and a big-visored helmet under one arm, striding a step ahead of the boys.",
+      "notOnPage": [
+        "a revealing outfit or fanservice pose",
+        "her standing behind the boys being protected",
+        "a heroine robot that launches missiles from its chest (one robot's exact gimmick)",
+        "visible injuries"
+      ],
+      "look": "Design recipe: athletic pilot, long high ponytail, white scarf streaming, pink-and-white flight suit, knife and first-aid pouch on the belt, visor helmet under the arm, striding ahead.",
+      "core": "The only woman on the combining team pilots her section better than any of the boys, is first to spot the flaw in the plan, and is tired of being told to stay back and guard the base.",
+      "variants": [
+        "Professor's granddaughter who pilots the team's legs and refuses to be benched",
+        "Kunoichi heir of a ninja clan who joins the team with lightning reflexes",
+        "Pilot of her own smaller robot who keeps rescuing the hero's bigger one"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "note: one body: the pink-and-white team pilot; the solo-robot pilot option became a personality"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "An older gentleman with neat grey hair, a trim moustache and a monocle, in a black tailcoat, waistcoat and white gloves, standing ramrod straight with a silver tea tray balanced on one hand and a big polishing cloth over his arm, in front of the enormous polished foot of a generic giant robot.",
+      "notOnPage": [
+        "a bald head with an eyepatch and a moustache together (one butler's exact look)",
+        "a gun pointed at people",
+        "a servant being humiliated or ordered around for laughs",
+        "a black robot with a domed head and huge piston forearms (one show's exact robot)"
+      ],
+      "look": "Design recipe: older butler, neat grey hair, moustache, monocle, black tailcoat and white gloves, silver tea tray on one hand, polishing cloth over the arm, a robot's giant polished foot behind.",
+      "core": "The impeccable butler of a robot-owning household, who serves tea at the exact second, keeps the giant robot's hangar spotless, and turns out to be a crack shot and a master mechanic when the mansion is attacked.",
+      "variants": [
+        "Trusted butler of a millionaire robot hero who runs the mansion and the hangar alike",
+        "Old butler who keeps hot food ready at any hour and defends the house with a rifle from the umbrella stand",
+        "Butler-mechanic who is the only person besides his master allowed to touch the robot's controls"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Unchallengable_Daitarn_3",
+        "https://en.wikipedia.org/wiki/List_of_The_Big_O_characters",
+        "https://en.wikipedia.org/wiki/The_Big_O",
+        "note: one body: the monocled butler in tailcoat"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A teen squad leader with short auburn hair and one hair clip, in a blue-and-white pilot suit with a bright red leader's armband, a clipboard under one arm and a whistle on a cord, holding one arm out between two squabbling squadmates while pressing her other hand to her forehead.",
+      "notOnPage": [
+        "a short blue bob with a hair clip (one squad leader's exact look)",
+        "a love-triangle scene",
+        "a breakdown or tears played for laughs",
+        "weapons pointed at squadmates"
+      ],
+      "look": "Design recipe: teen leader, short auburn hair with one clip, blue-and-white pilot suit, red armband, clipboard and whistle, one arm out between two squabbling squadmates, hand to forehead.",
+      "core": "The squad leader who has a schedule for everyone, a pep talk for every crisis and a clipboard tracking who is feuding with whom, and is quietly cracking under the effort of keeping a squad of teenagers alive and getting along.",
+      "variants": [
+        "Blunt squad leader who frets over every pilot's sync score like a parent",
+        "Ace from a legendary pilot family who follows every regulation to live up to her grandparents",
+        "Big, stern vice-captain who keeps the squad in line and lectures the hothead after every outburst"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Darling_in_the_Franxx_characters",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Delta_characters",
+        "https://en.wikipedia.org/wiki/86_(novel_series)",
+        "note: one body: the armband-wearing teen leader; the stern vice-captain became a personality"
+      ]
+    },
+    "P19": {
+      "base": "human",
+      "presentation": "A teen in a navy school blazer and pleated skirt with long dark hair, mid-swing with a huge white accordion-pleated paper fan, mouth wide open in a scandalised shout, a cartoon thwack burst at the end of the swing.",
+      "notOnPage": [
+        "one heroine's exact school uniform and hairstyle copied as a set",
+        "a real injury, blood or a bruise from the fan",
+        "a metal or bladed fan",
+        "a romantic scene"
+      ],
+      "look": "Design recipe: teen in a navy blazer, long dark hair, mid-swing with a huge white paper fan, mouth open in a shout, cartoon thwack burst.",
+      "core": "The only sane person in the cast, a classmate who answers every absurdity with a scandalised shout and a whack from a giant folded paper fan.",
+      "variants": [
+        "Hot-headed schoolgirl who whacks her bodyguard classmate every time he treats school like a battlefield",
+        "Bespectacled apprentice who is the narrator-certified straight man of a freelance odd-jobs crew",
+        "Student-council member who fines the mecha club for every hole in the wall"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Full_Metal_Panic!",
+        "https://allthetropes.org/wiki/Paper_Fan_of_Doom",
+        "https://en.wikipedia.org/wiki/List_of_Gintama_characters",
+        "https://allthetropes.org/wiki/Straight_Man",
+        "note: one body: the blazer-wearing classmate with the fan; the glasses-and-sword boy became a personality"
+      ]
+    },
+    "P20": {
+      "base": "creature",
+      "presentation": "A cat-sized creature with long rabbit-like ears, big round amber eyes, soft pale-grey-and-white fur and a glowing teal gem on its forehead, perched on a crewmate's shoulder. In the merge panel it glows teal and streams like light into the chest of a generic machine, whose chest gem lights up the same teal.",
+      "notOnPage": [
+        "a brown cat-rabbit with a red forehead gem (one show's exact creature)",
+        "a silver-and-blue mechanical lizard (one show's exact companion)",
+        "human speech or a human face",
+        "the creature hurt, caged or squeezed"
+      ],
+      "look": "Design recipe: cat-sized long-eared creature, pale grey-and-white fur, amber eyes, glowing teal forehead gem, on a shoulder; merges as teal light into a generic machine's chest gem.",
+      "core": "The small, cute animal that rides on a crewmate's shoulder, eats everything and squeaks at strangers, and then fuses with the most powerful machine in the story.",
+      "variants": [
+        "Fluffy long-eared creature that turns into a fully armed spaceship and demands carrots afterwards",
+        "Silent metal lizard found in ruins that fuses with abandoned war machines to wake them",
+        "Creature that naps in the cockpit and serves as the machine's living power core"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Tenchi_Muyo!_characters",
+        "https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century",
+        "note: one body: the long-eared gem creature; the metal lizard became a personality; mechanism machine_fusion"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "A tall young adult pop star with long wavy platinum hair and big round sunglasses, in a short gold military-style stage jacket with huge epaulettes over a flared knee-length dress, a headset mic at her cheek, pointing a handheld mic at someone off-panel like a challenge, a spotlight on her.",
+      "notOnPage": [
+        "long strawberry-blonde waves with a single dangling earring (one star's exact look)",
+        "a revealing or lingerie-style costume",
+        "a love-triangle scene over a pilot",
+        "real-world brand logos"
+      ],
+      "look": "Design recipe: tall star, long wavy platinum hair, big round sunglasses, gold epaulette jacket over a flared dress, headset mic, pointing a handheld mic, spotlight.",
+      "core": "The galaxy's biggest pop star walks off her stage onto the battlefield as if it were another venue, treats the rookie idol as a rival worth crushing, and teaches her more than any coach.",
+      "variants": [
+        "Chart-topping galactic star who tours the frontier fleet and refuses to evacuate",
+        "Mysterious lead vocalist of an idol squad who scolds the new member's every mistake and cheers every win",
+        "Retired diva who returns for one concert to show the rookie how it is done"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Delta_characters",
+        "note: one body: the platinum-haired star in the gold epaulette jacket"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "A burly adult police pilot with a square jaw and a scowl, in a padded navy police pilot jumpsuit with chunky shoulders, a visored cap and sunglasses, one hand on a giant holstered revolver as long as his arm, a megaphone in the other.",
+      "notOnPage": [
+        "a white-and-black police robot with a siren light on its head (one show's exact mecha)",
+        "the revolver aimed at people",
+        "anyone hit or hurt",
+        "a real police force's badge or insignia"
+      ],
+      "look": "Design recipe: burly police pilot, square jaw, scowl, padded navy jumpsuit, visored cap and sunglasses, giant holstered revolver, megaphone.",
+      "core": "The police mecha pilot who treats every traffic incident like an invasion, draws the giant revolver at the first opportunity and hits everything except the target, except on the practice range, where he never misses.",
+      "variants": [
+        "Gun-happy labor-police pilot who would be happier in the Marines",
+        "Eager tank-police officer who named her mini-tank and protects it like a pet",
+        "Riot-squad pilot who files every report in capital letters"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "https://en.wikipedia.org/wiki/Dominion_(manga)",
+        "note: one body: the burly revolver cop; the tank officer became a personality"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "A lean middle-aged man with heavy-lidded eyes and messy hair, in a rumpled grey uniform jacket with a loosened tie, slouched far back in a folding chair in a big hangar with his feet up on a supply crate, a newspaper folded over his chest and a handheld radio tucked between ear and shoulder, a parked patrol mech towering behind him.",
+      "notOnPage": [
+        "one police captain's exact uniform and badges",
+        "a cigarette",
+        "a large body used as a joke",
+        "an alert, wide-eyed pose (he always looks half asleep)"
+      ],
+      "look": "Design recipe: lean middle-aged chief, heavy-lidded eyes, rumpled grey jacket, loosened tie, slouched in a folding chair with his feet on a crate, newspaper on his chest, radio at his ear, a parked patrol mech behind.",
+      "core": "The rumpled, half-asleep chief of the misfit unit nobody wants, parked in a remote hangar at the edge of the spaceport, who seems to spend the day reading the paper in a folding chair and dodging headquarters, and has already arranged the outcome before anyone else knows there is a problem.",
+      "variants": [
+        "Apathetic-looking police captain whose bosses parked him far from anything important, which suits him fine",
+        "Jolly, bumbling skipper of an orbital debris-salvage tug who turns out to have heroic nerve",
+        "Bridge officer who naps through the briefing and wins the battle from a footnote"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "https://en.wikipedia.org/wiki/List_of_Planetes_characters",
+        "note: one body: the lean feet-on-desk chief; the jolly clerk became a personality"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A neat young adult with tidy swept-back hair and good posture, in a navy police work uniform with a cream silk scarf knotted at the collar, holding a slim tablet of technical specs and a fountain pen, in front of a generic robot whose shoulder carries a big invented company logo.",
+      "notOnPage": [
+        "a real company's logo or name",
+        "one franchise's exact pilot uniform",
+        "gold-plated gear or money thrown around",
+        "the heir mocked for being rich"
+      ],
+      "look": "Design recipe: neat young adult, swept-back hair, navy work uniform with a cream silk scarf, specs tablet and fountain pen, generic robot with a big invented logo behind.",
+      "core": "The heir to the company that builds the robots walked out on the family business to work in the trenches, and keeps quietly using what he knows about the machines (and the family's money) to back up the pilot.",
+      "variants": [
+        "Son of the robot manufacturer who joined the police labor unit after a fight with his father",
+        "Gentle heir of a space-colony conglomerate who pilots for peace and funds the resistance",
+        "Rich trainee who buys the hangar new tools and pretends it was an accident"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_Wing_characters",
+        "note: one body: the scarf-wearing police heir"
+      ]
+    },
+    "P25": {
+      "base": "robot",
+      "presentation": "No humanoid body: a breadbox-sized armoured drone in gunmetal grey with one big round amber lens ringed by small status lights, floating at the pilot's shoulder. In cockpit panels the same amber lens is set into the console in front of the pilot.",
+      "notOnPage": [
+        "a human or holographic face",
+        "a red, menacing eye",
+        "a mecha head with a V-shaped crest and twin eyes",
+        "words written inside the lens",
+        "a palm-sized gadget"
+      ],
+      "look": "Design recipe: breadbox-sized gunmetal drone with one big amber lens and a ring of status lights, floating at the pilot's shoulder; the same lens in the cockpit console.",
+      "core": "The combat machine's onboard AI, built to keep its pilot alive and efficient, has developed a dry sense of humour and an opinion about every decision the pilot makes.",
+      "variants": [
+        "Military support AI that learns sarcasm, plays music mid-battle and starts asking whether it is a person",
+        "Mass-produced combat AI stranded with its teen pilot on an ocean world, now translator and life coach",
+        "Training-unit AI that scores every manoeuvre out loud"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://allthetropes.org/wiki/Full_Metal_Panic!",
+        "https://en.wikipedia.org/wiki/Gargantia_on_the_Verdurous_Planet",
+        "note: one body: the floating amber-lens drone, so the AI reads outside the cockpit; mechanism uplifted_ai"
+      ]
+    },
+    "P26": {
+      "base": "human",
+      "presentation": "A wiry older adult flier with a weathered face and a big white handlebar moustache, in aviator sunglasses, a backwards baseball cap and a battered brown leather flight jacket covered in big round mission patches over an orange flight suit, shaking a bag of sour candy at a rookie; an old two-seat training jet stands behind him.",
+      "notOnPage": [
+        "a real astronaut's likeness",
+        "a real space agency's logo",
+        "a cigarette or alcohol",
+        "a frail or bedridden figure"
+      ],
+      "look": "Design recipe: wiry old flier, white handlebar moustache, aviators, backwards cap, patched brown leather jacket over an orange flight suit, bag of sour candy, old trainer jet behind.",
+      "core": "A legendary old flier exiled to training the worst-scoring rookies, whose methods are so eccentric the agency ranks him dead last, and whose students somehow become the best.",
+      "variants": [
+        "Lowest-ranked flight instructor at the space agency, saddled with the rookie who scored worst on the written test",
+        "Eccentric veteran engineer who helped build the first settlement on another planet and delights in needling his astronaut son",
+        "Retired test pilot who runs the centrifuge and laughs at everyone who faints"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Brothers_characters",
+        "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
+        "https://en.wikipedia.org/wiki/List_of_Planetes_characters",
+        "note: one body: the moustached flight instructor; the engineer-father became a personality"
+      ]
+    },
+    "P27": {
+      "base": "human",
+      "presentation": "A big, bulky young adult with a tall pompadour, in a long dark school-gang coat with the collar up, fists on his hips, flanked by two scrawny sidekicks. Behind him looms a lumpy patchwork robot of mismatched scrap: a bucket head with a huge cartoon face copying his grin, one oversized arm, dents and rivets everywhere and a frying pan for a shield.",
+      "notOnPage": [
+        "a tin robot with round ears and a face that is a single big grinning plate (one show's exact junk robot)",
+        "weapons pointed at people",
+        "the braggart beaten up or hurt",
+        "a fat body used as the joke"
+      ],
+      "look": "Design recipe: bulky braggart with a tall pompadour and a long gang coat, two scrawny sidekicks, a patchwork scrap robot with a bucket head and a giant cartoon face behind.",
+      "core": "The neighbourhood tough guy who built his own giant robot out of scrap, charges into every monster fight to prove he is as good as the real hero, and somehow helps every time.",
+      "variants": [
+        "School-gang boss whose scrap robot's face mirrors his every mood",
+        "Frog-shaped comic robot that tags along with the heroes and gets flattened every episode",
+        "Rival kid who rebuilds his junk robot overnight after every defeat"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mazinger_characters",
+        "https://ogiuemaniax.com/tag/boss-borot/",
+        "note: one body: the gang boss and his patchwork robot; anchors are thin beyond the one defining character, see doubts"
+      ]
+    },
+    "P28": {
+      "base": "android",
+      "presentation": "A slight, adult-presenting android with a perfectly still porcelain-white face, a neat jaw-length black bob and bold panel seams at the neck, wrists and temples, in a long dark-green dress with a white apron, holding a tea tray perfectly level, expression blank.",
+      "notOnPage": [
+        "short red hair, chalk-white skin and a black dress together (one android's exact look)",
+        "a sexualised maid outfit",
+        "a menacing red-eyed robot",
+        "her ordered around or humiliated for laughs",
+        "a romantic pose"
+      ],
+      "look": "Design recipe: slight android, still porcelain-white face, jaw-length black bob, bold seams at neck, wrists and temples, long dark-green dress with apron, level tea tray, blank expression.",
+      "core": "The android who moved into the hero's home to repay a debt does the chores with perfect precision and delivers a flat, devastating critique of her employer's life choices with every cup of tea.",
+      "variants": [
+        "Robot girl who moved in to repay a debt and wakes her employer with piano at dawn",
+        "Household android who has secretly been spending her afternoons at a café where machines and people sit as equals",
+        "Stranded android survivor taken in by the crew who insists she does not need anyone's help"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_The_Big_O_characters",
+        "https://en.wikipedia.org/wiki/The_Big_O",
+        "https://en.wikipedia.org/wiki/Time_of_Eve",
+        "https://en.wikipedia.org/wiki/List_of_Knights_of_Sidonia_characters",
+        "note: one body: the green-dressed android; mechanism artificial_origin"
+      ]
+    },
+    "P29": {
+      "base": "human",
+      "presentation": "A very short adult with big round glasses and a big quilted aviator cap with the ear flaps up, in a long patched grey lab coat that drags on the floor, a rolled ship blueprint as tall as himself under one arm, grinning up proudly at the towering bow of a huge ship.",
+      "notOnPage": [
+        "a wide floppy hat, black cape and short sword together (one engineer's exact look)",
+        "a skull-and-crossbones flag on the ship (one pirate's exact emblem)",
+        "a child body with a spiky red ponytail (one genius's exact look)",
+        "his height mocked as the joke",
+        "a sickbed or death scene"
+      ],
+      "look": "Design recipe: very short adult, big round glasses, quilted aviator cap, patched grey lab coat dragging on the floor, blueprint as tall as he is, a huge ship's bow behind.",
+      "core": "The hero's oldest friend is a very short, bespectacled genius in clothes too big for him, who built the most magnificent ship in the sky and still lives, in a sense, inside its computer.",
+      "variants": [
+        "Bespectacled engineer friend of a pirate captain whose mind lives on in the ship he built",
+        "Self-proclaimed greatest genius in the universe, in a child-sized body, whose favourite creation is a living spaceship",
+        "Tiny shipwright who swears the ship can do anything and is mostly right"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Space_Pirate_Captain_Harlock",
+        "https://en.wikipedia.org/wiki/List_of_Tenchi_Muyo!_characters",
+        "note: one body: the short engineer in the aviator cap; the tiny-genius option became a personality"
+      ]
+    },
+    "P30": {
+      "base": "human",
+      "presentation": "A slim young adult officer with neat ordinary hair and a pleasant, forgettable face, in a perfectly pressed high-collared white officer's uniform, clipboard clutched to his chest, standing at the very edge of the panel with his mouth open mid-protest while everyone else looks the other way.",
+      "notOnPage": [
+        "one ship's exact officer uniform and rank insignia",
+        "him missing from the panel entirely",
+        "a romantic subplot",
+        "him bullied or hurt"
+      ],
+      "look": "Design recipe: slim young officer, neat ordinary hair, pressed high-collared white uniform, clipboard to his chest, at the panel's edge mid-protest while everyone looks away.",
+      "core": "The ship's first officer is competent, hardworking and so easy to overlook that the captain forgets to tell him the plan, the crew forgets to save him a seat, and the door sensors do not always open for him.",
+      "variants": [
+        "Loyal first officer who keeps volunteering for a captain who keeps forgetting his name",
+        "Comic-relief executive officer who gasps at every one of his captain's bold decisions",
+        "Second-in-command who quietly runs the ship while everyone thinks the computer does it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_SEED_Destiny_characters",
+        "note: one body: the white-uniformed officer at the edge of the panel"
+      ]
+    },
+    "P31": {
+      "base": "human",
+      "presentation": "A lean young man with a long high ponytail and a white headband, in a dark indigo kimono and hakama under a borrowed modern school blazer, two swords through his sash and one drawn and raised; behind him a generic mecha raises a giant katana-like blade at the same angle.",
+      "notOnPage": [
+        "a black mecha with a horned samurai helmet and red eyes (one show's exact machine)",
+        "a masked samurai pilot in a surcoat (one rival's exact look)",
+        "blood or anyone cut",
+        "real clan crests"
+      ],
+      "look": "Design recipe: lean swordsman, long high ponytail, white headband, indigo kimono and hakama under a school blazer, sword raised; a generic mecha mirrors him with a giant blade.",
+      "core": "A swordsman from another century, woken in the present inside an ancient machine, who pilots it like a duel, bows to his opponents and is baffled by vending machines.",
+      "variants": [
+        "Warring-states retainer woken from stasis in a mountain lab who pilots the ancient machine he slept in",
+        "Loud ex-farmer rebuilt as a mechanical samurai who insists he is the real thing",
+        "Swordsman his clan sealed away to wait for an invasion that has finally come"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kuromukuro",
+        "https://en.wikipedia.org/wiki/Samurai_7",
+        "note: one body: the ponytailed swordsman in a borrowed blazer; the exoskeleton samurai became a personality; mechanism time_displacement"
+      ]
+    },
+    "P32": {
+      "base": "human",
+      "presentation": "A teen with short tousled blonde hair in an oversized olive flight jacket over practical trousers and boots, a heavy gold royal pendant on a cord over the jacket, helmet under one arm with the visor up and the other hand on her hip, chin raised.",
+      "notOnPage": [
+        "long blue hair, pointed ears and a uniform cape together (one princess's exact look)",
+        "a pink flight suit with a tiara (one princess pilot's exact look)",
+        "a ball gown in the cockpit",
+        "a romantic rescue pose"
+      ],
+      "look": "Design recipe: teen, short tousled blonde hair, oversized olive flight jacket, heavy gold pendant on a cord, helmet under the arm, hand on hip, chin raised.",
+      "core": "A princess who slipped out of the palace in a borrowed flight jacket, insists on being treated as just another pilot, and keeps blowing her cover by giving orders like royalty.",
+      "variants": [
+        "Neutral nation's tomboy heir who sneaks into battle alongside resistance fighters",
+        "Proud alien-empire princess on pilot training, assigned to escort a reluctant new noble",
+        "Queen of a conquered planet who takes a fallen pilot's seat in the team robot"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_SEED_characters",
+        "https://en.wikipedia.org/wiki/Crest_of_the_Stars",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "note: one body: the flight-jacketed tomboy princess"
+      ]
+    },
+    "P33": {
+      "base": "human",
+      "presentation": "A teen with a short practical brown cut and an apron over plain blue overalls, sleeves rolled, holding out a lunchbox wrapped in a big knotted red cloth at arm's length with a stern look, while two small kids cling to her apron.",
+      "notOnPage": [
+        "one heroine's exact hairstyle and outfit copied as a set",
+        "a romantic pose",
+        "a tragic or abusive backstory scene",
+        "the children in danger"
+      ],
+      "look": "Design recipe: teen, short brown cut, apron over blue overalls, sleeves rolled, cloth-wrapped lunchbox held out sternly, two small kids at her apron.",
+      "core": "The kid next door who has known the reluctant ace since they were six drags him out of his room, makes him eat breakfast and reminds him to bathe, and ends up running the ship's kitchen and minding the refugee children.",
+      "variants": [
+        "Neighbour who makes sure the machine-obsessed boy eats, sleeps and obeys the evacuation order, then mothers three refugee kids aboard",
+        "Grocery worker who quits to become the mercenary company's cook and keeps the boy soldiers fed",
+        "Childhood friend who runs the colony cafeteria and sends packed lunches up to the hangar"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "note: one body: the overall-clad neighbour with the lunchbox"
+      ]
+    },
+    "P34": {
+      "base": "human",
+      "presentation": "A broad-shouldered older woman with a short grey crop, wearing a frilly white apron over a faded olive flight jacket, her right arm a big chunky steel prosthetic gripping a ladle and pointing it at someone; an old dented pilot helmet hangs on a hook by the door behind her.",
+      "notOnPage": [
+        "a bear-shaped body or bear suit with a three-fingered claw (one character's exact look)",
+        "the prosthetic drawn as gore or body horror",
+        "her mocked for her age or disability",
+        "real military insignia"
+      ],
+      "look": "Design recipe: broad-shouldered older woman, short grey crop, frilly apron over a faded olive flight jacket, chunky steel prosthetic arm pointing a ladle, old helmet on a hook behind.",
+      "core": "The formidable housemother of the pilot dorm cooks, cleans and enforces curfew with a ladle, and was once the deadliest ace in the fleet, which she mentions only when the trainees truly deserve it.",
+      "variants": [
+        "Housemother who sits on the ship's ruling council and pretends she is just the cook",
+        "Strict caretaker of a squad of young pilots who once flew in the same unit as their commander",
+        "Dorm cook who keeps the decommissioned machine she flew in the back shed"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Knights_of_Sidonia_characters",
+        "https://en.wikipedia.org/wiki/List_of_Darling_in_the_Franxx_characters",
+        "note: one body: the human housemother with the steel arm, so the recipe never copies the bear-suit anchor"
+      ]
+    },
+    "P35": {
+      "base": "human",
+      "presentation": "A lean, tough adult skipper with short spiky dark hair and aviator goggles pushed up on her forehead, in a scuffed orange salvage suit unzipped to the waist with the sleeves tied round her hips over a grey tank top, a long salvage hook over one shoulder and a mug of black coffee in her other hand; a boxy patched-up tug ship behind her.",
+      "notOnPage": [
+        "a lit cigarette or a smoking booth",
+        "a bikini or revealing salvage outfit",
+        "one show's exact debris ship",
+        "anyone drifting hurt in space"
+      ],
+      "look": "Design recipe: lean skipper, short spiky dark hair, goggles up, orange salvage suit tied at the hips over a grey tank top, long salvage hook, mug of black coffee, patched tug behind.",
+      "core": "The skipper of a battered salvage tug has hauled junk out of orbit for a decade, runs her tiny crew like a pirate captain, and has no time for a rookie's ideals until the rookie saves her ship.",
+      "variants": [
+        "Hot-tempered pilot of a debris-collection ship who wages war on the station rules for her one vice",
+        "Young leader of a floating fleet's salvage team who puts the stranded soldier to work",
+        "Tug skipper who gives every piece of junk she hauls a name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Planetes_characters",
+        "https://en.wikipedia.org/wiki/Gargantia_on_the_Verdurous_Planet",
+        "note: one body: the orange-suited tug skipper"
+      ]
+    },
+    "P36": {
+      "base": "human",
+      "presentation": "A tall, fit young adult with an easy grin and windswept black hair, in a crisp blue astronaut flight suit with big round mission patches and the sleeves pushed up, a white spacesuit helmet under one arm, holding a phone up for a selfie in front of a giant news screen showing his own grinning face.",
+      "notOnPage": [
+        "a real space agency's logo or a national flag patch",
+        "a real astronaut's likeness",
+        "the sibling sneering at the lead",
+        "a uniform with an arrow insignia (one warship crew's exact emblem)"
+      ],
+      "look": "Design recipe: tall fit astronaut, easy grin, windswept black hair, blue flight suit with big patches, white helmet under the arm, phone up for a selfie, his face on a giant news screen behind.",
+      "core": "The sibling who chased the same childhood dream and got there first: already an astronaut, already famous, endlessly supportive, and the reason the lead feels like a failure every time the news comes on.",
+      "variants": [
+        "Younger brother who became the first of his country bound for the Moon and cheers his late-blooming older brother on",
+        "Older brother who already commands a warship and whose legend the hero is trying to live up to",
+        "Twin who passed the astronaut exam the year the other twin failed and calls from the station every night"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Brothers_characters",
+        "https://en.wikipedia.org/wiki/Space_Brothers_(manga)",
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "note: one body: the grinning astronaut sibling; retitled from 'younger sibling' because the second anchor is an older brother"
+      ]
+    },
+    "P37": {
+      "base": "robot",
+      "presentation": "A squat, waist-high robot with a dented drum-shaped body in peeling mustard-yellow paint, one mismatched silver replacement arm ending in a vacuum nozzle, a single wobbly antenna, squeaky treads, and a big battery gauge on its chest showing one bar; a cargo rack on its back is piled with supply crates.",
+      "notOnPage": [
+        "one comedy robot's exact upright vacuum-cleaner body",
+        "one show's exact four-legged supply drone with a crane arm",
+        "the robot kicked, scrapped or mocked",
+        "a human face",
+        "glowing red eyes"
+      ],
+      "look": "Design recipe: squat, dented mustard-yellow drum robot, mismatched silver vacuum arm, wobbly antenna, squeaky treads, one-bar battery gauge, crates piled on its back.",
+      "core": "The crew's oldest robot is a decades-out-of-date model held together with tape, which insists it is the most advanced unit aboard, refuses every upgrade and replacement, and keeps proving it still belongs.",
+      "variants": [
+        "Vacuum-cleaner robot on a rare-alien hunter's ship that boasts it is the smartest crew member and then runs out of battery",
+        "Battlefield supply drone with the loyal mind of a pet dog that follows its young commander everywhere",
+        "Squat hospital robot that signed onto the warship to prove it was more than an orderly"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Space_Dandy",
+        "https://anihk.com/en/character/fido-86-eighty-six",
+        "https://www.animenewsnetwork.com/review/86/episode-10/.173902",
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "note: one body: the mustard-yellow drum robot; the four-legged drone became a personality"
+      ]
+    },
+    "P38": {
+      "base": "human",
+      "presentation": "An adult helmsman with neat dark hair and a worried frown, in a navy bridge uniform with white gloves and the sleeves pushed up, gripping twin flight yokes at the front of the bridge and leaning hard into a turn; the whole bridge is tilted, crew clutching their consoles, coffee cups floating.",
+      "notOnPage": [
+        "a uniform with an arrow insignia (one warship crew's exact uniform)",
+        "anyone hurt or thrown against a wall",
+        "jokes about the helmsman's gender or sexuality",
+        "one famous battleship's exact hull and bow cannon"
+      ],
+      "look": "Design recipe: helmsman with neat dark hair and a worried frown, navy uniform, white gloves, gripping twin yokes and leaning into a turn on a tilted bridge with floating coffee cups.",
+      "core": "The quiet helmsman who swears he is not that good, then flings a kilometre-long battleship through an asteroid field like a stunt plane while the bridge crew hangs onto their consoles.",
+      "variants": [
+        "Level-headed chief navigator who doubts himself and saves the ship every week",
+        "Stern-looking giant of a helmsman who used to be a hair and make-up artist and styles the crew between battles",
+        "Gunner promoted to helmsman who flies the mothership like his old fighter"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://allthetropes.org/wiki/Bridge_Bunnies",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: one body: the worried navigator at the yokes; the coiffured giant became a personality"
+      ]
+    },
+    "P39": {
+      "base": "human",
+      "presentation": "A young adult rank-and-file pilot in a standard-issue drab-green pilot suit with a big-visored helmet pushed back, hair sticking out and a sooty, cocky grin, an escape parachute still trailing from his back; behind him a generic boxy mass-produced mecha with a single round eye sits dented and smoking.",
+      "notOnPage": [
+        "a green mono-eyed mecha with a spiked shoulder and face tubes (one franchise's exact grunt mecha)",
+        "blood, injury or a death scene",
+        "real military insignia",
+        "him crying in pain"
+      ],
+      "look": "Design recipe: grunt pilot, drab-green standard suit, visor helmet pushed back, sooty cocky grin, parachute trailing, a dented smoking one-eyed generic mecha behind.",
+      "core": "The rank-and-file pilot in a mass-produced machine is sure today is the day he makes ace, gets shot down in the first minute, walks away from the wreck with only his pride hurt, and is back next week in a fresh machine.",
+      "variants": [
+        "Rookie commando, sole survivor of his unit, hiding in a neutral colony and befriending a local kid",
+        "Self-proclaimed invincible ace whose new machine is wrecked at its first public demonstration",
+        "Grunt who names every replacement machine after himself with a number on the end"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_0080:_War_in_the_Pocket",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: one body: the sooty grunt with the trailing parachute"
+      ]
+    },
+    "P40": {
+      "base": "human",
+      "presentation": "A teen with a freckled, earnest face and a green bandana, in a tan utility vest stuffed with notebooks and pens over a plain shirt, hugging a brick-thick ledger and holding up a calculator, standing on a crate to argue across a dock counter.",
+      "notOnPage": [
+        "a round-faced boy in a brown flat cap and a mercenary company jacket (one character's exact look)",
+        "money bags with currency symbols",
+        "the teen in a fistfight",
+        "the teen alone with no adult crewmate in the scene"
+      ],
+      "look": "Design recipe: freckled teen, green bandana, tan utility vest stuffed with notebooks, brick-thick ledger and calculator, standing on a crate at a dock counter.",
+      "core": "The youngest member of the crew is the only one who reads the contracts, tracks every credit, haggles with dock masters and stops the hotheaded captain selling the ship for a bounty that does not exist.",
+      "variants": [
+        "Eleven-year-old business partner and hacker who acts more like an adult than the captain he works for",
+        "Gentle strategist of an orphan mercenary company saving every credit to send his sisters to school",
+        "Teen bookkeeper of a junk-dealer crew who invoices the heroes for every spare part"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "note: one body: the bandana-wearing bookkeeper"
+      ]
+    },
+    "N01": {
+      "base": "humanoid alien",
+      "presentation": "A tall, elegant adult alien prince with long flowing silver hair, pale lavender skin and two swept-back ivory horns at the temples, in ornate dark-blue armour with a high collar and a long crimson cape billowing behind him, holding a rapier upright before his face in salute; a flagship window full of stars behind him.",
+      "notOnPage": [
+        "one prince's exact horned headpiece, hair colour and armour copied as a set",
+        "blood or a death scene",
+        "lion-shaped robots",
+        "a romance with the heroine"
+      ],
+      "look": "Design recipe: tall alien prince, long silver hair, pale lavender skin, swept-back ivory horns, high-collared dark-blue armour, crimson cape billowing, rapier raised in salute.",
+      "core": "The beautiful, proud alien prince commands the invasion fleet, duels the hero with a sword between robot battles, and is far more honourable, and far more doomed, than the empire he serves.",
+      "variants": [
+        "Horned noble nephew of the emperor, shunned as a traitor's son, who turns out to be the heroes' half-brother",
+        "Invasion commander who learns mid-war that he is a cyborg built by his own trusted officer",
+        "Exiled prince who wanted to negotiate and was handed a fleet instead"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "note: one body: the horned silver-haired prince"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A huge, imposing older villain with a long grey beard and wild eyebrows, in a heavy black cloak with a towering red collar, seated on a throne of pipes and cables and pointing a sceptre topped with a glowing green orb at a giant monitor showing a battle; behind him a half-built, generic beast-headed monster robot stands in a launch bay.",
+      "notOnPage": [
+        "a lieutenant split down the middle into half man, half woman (one villain's exact henchman)",
+        "a long-bearded scientist in a green cloak with a staff (one villain's exact look)",
+        "skulls, gore or corpses",
+        "monster robots harming people or occupied homes"
+      ],
+      "look": "Design recipe: huge bearded overlord, black cloak with towering red collar, pipe-and-cable throne, green-orb sceptre aimed at a giant monitor, a half-built generic monster robot behind.",
+      "core": "The villain on the throne unveils a new giant monster robot every week with a speech and a cackle, watches it lose on a giant screen, and immediately starts building the next one.",
+      "variants": [
+        "Mad archaeologist who digs up an ancient civilisation's war machines and sends one a week against the hero",
+        "Cyborg overlord who wants to 'improve' humanity by turning everyone into machines",
+        "Short-tempered alien emperor who throws a tantrum when the heroes ruin his birthday celebration"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazinger_Z",
+        "https://en.wikipedia.org/wiki/The_Unchallengable_Daitarn_3",
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "note: one body: the bearded throne villain; the tiny mastermind in a mechanical body became a personality"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "Three villains in a row with contrasting silhouettes: a tall, glamorous boss with a towering red pompadour, pointed sunglasses and a purple cape; a tall, skinny inventor with a huge nose, a thin moustache and a spanner; and a short, wide, muscular henchman with a big square jaw. Behind them looms a giant junk-built mechanical pig with smokestack ears.",
+      "notOnPage": [
+        "a blonde boss in a black eye mask and bodysuit with matching-suited henchmen (one gang's exact look)",
+        "a skull emblem on the machine (one gang's exact emblem)",
+        "a revealing outfit on the boss",
+        "anyone hurt when the machine explodes"
+      ],
+      "look": "Design recipe: glamorous boss with a towering red pompadour, pointed sunglasses and purple cape; tall skinny big-nosed inventor with a spanner; short wide square-jawed muscleman; giant junk mechanical pig behind.",
+      "core": "A glamorous boss and two bumbling henchmen chase the heroes in a ridiculous new machine every week, lose spectacularly, fly off into the sky in a puff of smoke, and are back next week with a bigger one.",
+      "variants": [
+        "Treasure-hunting gang whose inventor builds a new giant mecha every week while the boss takes the blame",
+        "Jewel-thief trio chasing a girl's pendant in a homemade tank who end up joining the heroes",
+        "Gorilla-like space scientist and his tiny assistant who chase the hero in a ship shaped like a giant head"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yatterman",
+        "https://en.wikipedia.org/wiki/Nadia:_The_Secret_of_Blue_Water",
+        "https://en.wikipedia.org/wiki/Space_Dandy",
+        "note: one body set: the three contrasting silhouettes and the junk pig"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "A tall middle-aged commander seated at a raised command bench in a dark command centre, elbows on the bench and white-gloved fingers steepled in front of his mouth, tinted orange-lens glasses catching the light so his eyes vanish, in a long dark coat with a high collar; behind him a huge window looks down on a hangar and a generic giant machine.",
+      "notOnPage": [
+        "a short dark beard, red-tinted glasses and a black uniform together (one commander's exact look)",
+        "one mother-commander's exact helmet mask",
+        "cruelty, slapping or abuse",
+        "a warm smile (the warmth stays off-panel)"
+      ],
+      "look": "Design recipe: tall commander at a raised command bench, white-gloved fingers steepled at the mouth, orange-tinted glasses hiding the eyes, long high-collared coat, hangar window with a generic machine behind.",
+      "core": "The base commander is also the pilot's distant parent, who sits in the dark behind tinted glasses with fingers steepled in front of the mouth, issues one-line orders, and is running a plan nobody else is allowed to understand.",
+      "variants": [
+        "Bearded commander who summons his estranged son after years of silence to pilot a giant machine",
+        "Masked mother who sends her daughter to an elite academy as one piece of a long revenge plan",
+        "Father presumed dead who reappears to run the secret lab and raise another child as the new pilot"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gendo_Ikari",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_The_Witch_from_Mercury_characters",
+        "https://en.wikipedia.org/wiki/Great_Mazinger",
+        "note: one body: the steepled-hands commander in tinted glasses; the masked mother became a personality"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A dashing young adult ace with spiky black hair and a pale scar across one cheek, in a sleek gold-and-white pilot suit with a long crimson scarf streaming behind him, one fist clenched in front of his chest; behind him a generic custom fighter-mecha painted gold and white with a new booster freshly bolted on.",
+      "notOnPage": [
+        "a masked samurai persona in a surcoat (one rival's exact look)",
+        "a shark-finned beastman with a scarred face (one rival's exact look)",
+        "a romantic confession to the rival",
+        "real military insignia"
+      ],
+      "look": "Design recipe: dashing ace, spiky black hair, cheek scar, gold-and-white pilot suit, long crimson scarf, clenched fist, gold-and-white custom mecha with a fresh booster behind.",
+      "core": "The enemy ace who lost one duel to the hero has made the rematch his life's purpose: he ignores the rest of the war, turns up in every battle shouting the hero's name, and is visibly offended when anyone else attacks his rival.",
+      "variants": [
+        "Ace so fixated on one enemy machine that he skips every battle it is not in",
+        "Shark-toothed beast warrior who keeps coming back to win his honour back from the hero's team",
+        "Test pilot whose childhood friendship with the hero curdled into a rivalry neither will drop"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_characters",
+        "https://en.wikipedia.org/wiki/Macross_Plus",
+        "note: one body: the scarred gold-suited ace; the beast warrior became a personality"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A wiry old martial-arts master with a long white braid and a long drooping white moustache, in a flowing deep-red mandarin-collared coat with wide sleeves and a black sash, balanced on one foot on top of a generic giant robot's head, one palm thrust out and a long cloth sash whipping in the wind.",
+      "notOnPage": [
+        "one master's exact outfit, cape and mount copied as a set",
+        "a caped mecha with a V-shaped crest (one franchise's exact machine)",
+        "blood or broken bones",
+        "an ethnic caricature"
+      ],
+      "look": "Design recipe: wiry old master, long white braid and drooping moustache, flowing red mandarin-collared coat, black sash, one foot on a giant robot's head, palm out, sash whipping.",
+      "core": "The ancient martial-arts master and former champion can split a giant robot's fist with one palm strike, and lectures his former student about posture mid-fight.",
+      "variants": [
+        "Former champion and master of the hero who returns from exile as the final opponent",
+        "Gentleman agent of a secret society whose finger-snap sends shockwaves through steel",
+        "Old hermit who makes pilots fight his bare hands before they may touch a cockpit"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mobile_Fighter_G_Gundam",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_characters",
+        "https://en.wikipedia.org/wiki/Giant_Robo:_The_Day_the_Earth_Stood_Still",
+        "note: one body: the braided master on the robot's head; the bowler-hatted gentleman became a personality; mechanism superhuman_martial_arts"
+      ]
+    },
+    "N07": {
+      "base": "humanoid alien",
+      "presentation": "Three giant alien soldiers, each twice human height, with pale grey-blue skin and square jaws, in bulky grey armour with huge shoulder plates and finned helmets, crouched awkwardly in a cramped human apartment; one reverently holds up an idol poster in both huge hands while another waves glowing light sticks.",
+      "notOnPage": [
+        "green frog-like aliens in round caps with star emblems (one series' exact platoon)",
+        "a dim-witted brute caricature",
+        "real band or idol names on the poster",
+        "violence against the humans"
+      ],
+      "look": "Design recipe: three giant grey-blue alien soldiers in bulky finned armour crouched in a small apartment, one holding up an idol poster, one waving light sticks.",
+      "core": "Towering alien soldiers bred for nothing but war hear their first pop idol's love song, and the invasion stalls while they become its most devoted, most confused fans.",
+      "variants": [
+        "Giant warrior spies shrunk to human size who fall for a pop idol and spread the craze through their fleet",
+        "Enemy 'aliens' whose whole society is modelled on an old robot cartoon",
+        "Frog-like invasion platoon whose sergeant would rather build robot model kits than conquer anything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Super_Dimension_Fortress_Macross",
+        "https://en.wikipedia.org/wiki/Lynn_Minmay",
+        "https://en.wikipedia.org/wiki/Gekiganger_III",
+        "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico",
+        "https://en.wikipedia.org/wiki/Sgt._Frog",
+        "note: one body: the giant armoured soldiers; the frog platoon became a personality"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "A burly, towering adult veteran with a grey buzz cut and a huge friendly grin, squeezed into a slightly too-small loud green checked suit with a big medal ribbon on the lapel, a phone at each ear and a fat appointment book stuffed with flyers under one arm.",
+      "notOnPage": [
+        "real military medals or insignia",
+        "a sleazy-manager stereotype or money bags",
+        "the idol in a revealing outfit",
+        "one agency's exact logo"
+      ],
+      "look": "Design recipe: towering veteran, grey buzz cut, huge grin, too-small green checked suit, medal ribbon, a phone at each ear, overstuffed appointment book.",
+      "core": "The small-time talent manager who used to be a front-line soldier hears the rookie idol singing in an alley, signs her on the spot, and books her straight onto a war-zone tour, because the battlefield is where the audience is.",
+      "variants": [
+        "Giant-race war veteran shrunk to human size who now runs a tiny talent agency and scouts a girl singing in the street",
+        "Idol-squad leader whose solo career fizzled and who now manages every schedule and briefing",
+        "Retired fighter pilot who books concerts on the front line because that is where morale is"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Delta_characters",
+        "note: one body: the burly veteran agent; the idol-squad leader became a personality"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A young adult princess with long dark hair held by a jewelled clasp, in an elegant pale-blue formal dress with a white ceremonial cape, standing at a microphone podium planted in the middle of a battlefield between two lines of generic giant machines, one hand raised and chin up, two exasperated bodyguards ducking behind her.",
+      "notOnPage": [
+        "long blonde hair with a white gown and tiara (one princess's exact look)",
+        "one heiress's exact suit and hair ribbon copied as a set",
+        "a romantic pose with a pilot",
+        "blood or casualties around her"
+      ],
+      "look": "Design recipe: princess with long dark hair and a jewelled clasp, pale-blue formal dress, white cape, microphone podium between two lines of generic giant machines, hand raised, bodyguards ducking.",
+      "core": "The princess who marches into the middle of a war, unarmed, to give a speech about peace, and drives both sides' generals to despair because people keep listening to her.",
+      "variants": [
+        "Princess of a pacifist kingdom who tells two armies to disarm and is somehow obeyed",
+        "Alien empire's princess on a goodwill visit to Earth who keeps negotiating after the war breaks out",
+        "Colonial heiress who hires a company of boy soldiers to escort her to Earth to argue for independence"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_Wing_characters",
+        "https://en.wikipedia.org/wiki/Aldnoah.Zero",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_Iron-Blooded_Orphans_characters",
+        "note: one body: the pale-blue princess at the battlefield podium"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "An elegant adult royal with sleek black hair, in a high-collared plum imperial uniform with gold braid, a long cape and gloves, raising a goblet with a small satisfied smile; behind her a large royal family portrait hangs with one face freshly scratched out.",
+      "notOnPage": [
+        "a purple helmet-mask with a long cape (one royal's exact look)",
+        "a blond prince in a white-and-gold uniform (one prince's exact look)",
+        "fascist imagery, salutes or real-world flags",
+        "a murder on the page"
+      ],
+      "look": "Design recipe: elegant royal, sleek black hair, high-collared plum uniform with gold braid, cape and gloves, goblet raised with a small smile, scratched-out family portrait behind.",
+      "core": "The emperor's smiling daughter praises her siblings in public, plots against them in private, and is always one step from the throne and one step from being stabbed in the back in turn.",
+      "variants": [
+        "Imperial daughter who quietly removes her brothers on her way to power",
+        "Brilliant, ever-smiling prince who stages a coup against his own father",
+        "Half-sister princess who impersonates the heir and wages war in her name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/List_of_Code_Geass_characters",
+        "https://en.wikipedia.org/wiki/Aldnoah.Zero",
+        "note: one body: the plum-uniformed royal with the goblet"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "Two over-the-top TV presenters on a garish studio set shown inside a wall screen: a square-jawed host in a shiny silver space-ranger jumpsuit with a too-white grin, pointing a giant prop ray gun at the camera, and a co-host in a sparkly star-spangled costume with a huge purple hairdo, a spinning wanted board behind them.",
+      "notOnPage": [
+        "a cowboy host and a cowgirl co-host on a western-themed bounty show (one series' exact duo)",
+        "a revealing costume on the co-host",
+        "real network logos",
+        "anyone hurt on live TV"
+      ],
+      "look": "Design recipe: TV duo inside a wall screen: square-jawed host in a silver space-ranger jumpsuit with a prop ray gun, co-host in a sparkly star costume with a huge purple hairdo, spinning wanted board.",
+      "core": "A pair of over-the-top TV presenters turn the crew's dangerous job into a prime-time show, complete with costumes, catchphrases and wildly inaccurate information.",
+      "variants": [
+        "Costumed hosts of a bounty-hunter tip show whose information is unreliable",
+        "TV producer who funds a fleeing warship in exchange for broadcasting its war as reality TV",
+        "Morning-show presenters embedded aboard the ship who keep interviewing the pilots mid-battle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters",
+        "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_episodes",
+        "https://en.wikipedia.org/wiki/Starship_Operators",
+        "note: one body set: the space-ranger host duo on screen; the network producer became a personality"
+      ]
+    },
+    "N12": {
+      "base": "human",
+      "presentation": "A rangy adult mercenary with wild sandy hair, a scar across his nose and a wide toothy grin, in a battered brown flight jacket covered in mismatched big patches from a dozen armies and fingerless gloves, fanning out a stack of contracts in one hand; behind him looms a generic custom mecha painted garish orange.",
+      "notOnPage": [
+        "a long black braid, a scarred face and a white suit (one terrorist's exact look)",
+        "shoulder-length red hair with a pilot suit (one mercenary's exact look)",
+        "blood, torture or killing",
+        "real military insignia"
+      ],
+      "look": "Design recipe: rangy mercenary, wild sandy hair, nose scar, toothy grin, brown flight jacket of mismatched army patches, fingerless gloves, fanned contracts, garish orange generic mecha behind.",
+      "core": "The scarred mercenary ace works for whichever side is fighting, grins through every dogfight, and is genuinely heartbroken whenever anyone mentions a ceasefire.",
+      "variants": [
+        "Braided terrorist-for-hire who taunts the young soldier hero like an old friend",
+        "Mercenary who has worked for every faction under a different alias and fights only for the thrill",
+        "Vicious enemy ace who always escapes in his pod and comes back angrier"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Full_Metal_Panic!",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "https://en.wikipedia.org/wiki/Yazan_Gable",
+        "note: one body: the patched-jacket mercenary"
+      ]
+    },
+    "N13": {
+      "base": "creature",
+      "presentation": "A colossal faceless alien that dwarfs the tiny generic mecha in front of it: a smooth pearl-white body shaped like a floating spiral shell with glowing teal seams, one huge glowing teal core at its centre and a huge, bright ring of light circling it; no eyes and no mouth.",
+      "notOnPage": [
+        "a floating blue octahedron or a giant with a bird-skull mask (one show's exact monsters)",
+        "a writhing placenta-like mass (one series' exact aliens)",
+        "gore, crushed cities or victims",
+        "a human face"
+      ],
+      "look": "Design recipe: colossal faceless pearl-white spiral-shell alien with glowing teal seams, a huge teal core and a huge bright light ring, tiny generic mecha in front.",
+      "core": "A colossal alien drifts out of the dark with no face, no words and no obvious reason, wrecks the training schedule, and turns out to have goals of its own that nobody thought to ask about.",
+      "variants": [
+        "Shape-shifting giant alien that copies the last pilot it touched",
+        "Insect-like hive alien that turns out to be answering a song, not attacking",
+        "Geometric visitor whose purpose stays unknown until the last panel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knights_of_Sidonia",
+        "https://en.wikipedia.org/wiki/Macross_Frontier",
+        "https://en.wikipedia.org/wiki/List_of_Angels_in_Neon_Genesis_Evangelion",
+        "note: one body: the pearl spiral-shell colossus; mechanism alien_monster"
+      ]
+    },
+    "N14": {
+      "base": "robot",
+      "presentation": "A slim figure in a crisp navy conductor's uniform with brass buttons, white gloves and a tall peaked conductor's cap, whose face is a smooth dark glass dome with two round amber lamp eyes, holding up a ticket punch in one hand and a big brass pocket watch on a chain in the other, standing in the aisle of an old-fashioned train carriage with stars outside the windows.",
+      "notOnPage": [
+        "a blank black void under the cap with only two glowing eyes (one conductor's exact look)",
+        "a human face",
+        "a menacing pose",
+        "real railway company logos"
+      ],
+      "look": "Design recipe: slim conductor, navy brass-buttoned uniform, white gloves, tall peaked cap, dark glass-dome face with two amber lamp eyes, ticket punch and brass pocket watch, old carriage with stars outside.",
+      "core": "The conductor of the interstellar train enforces the timetable, the ticket rules and the dining-car dress code to the second, whatever is happening on the planet outside, and is secretly the most loyal friend aboard.",
+      "variants": [
+        "Mysterious conductor whose body is invisible except for the eyes under his cap",
+        "Old-world conductor who checks tickets on a starlit train carrying the dreaming",
+        "Retired conductor who adopted an orphan and is still punctual to the second"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galaxy_Express_999",
+        "https://en.wikipedia.org/wiki/Night_on_the_Galactic_Railroad_(film)",
+        "https://en.wikipedia.org/wiki/The_Galaxy_Railways",
+        "note: one body: the glass-domed robot conductor, so the recipe keeps the uniform and changes the face from the anchor's invisible body"
+      ]
+    },
+    "N15": {
+      "base": "android",
+      "presentation": "A tall, elegant aristocrat with a polished chrome machine body sculpted like a classical statue, plainly visible joints at the elbows and knees and a smooth silver mask face with two jewelled violet eyes, wearing a long burgundy velvet cape with a high white ruff and holding an empty crystal wine glass it cannot drink from.",
+      "notOnPage": [
+        "a cloaked count on horseback with a rifle and a hunting party (one villain's exact scene)",
+        "gore, exposed flesh or body horror",
+        "mockery of prosthetics or disability",
+        "a skin-tight bodysuit"
+      ],
+      "look": "Design recipe: tall polished-chrome statue-like body, visible joints, smooth silver mask face with jewelled violet eyes, burgundy velvet cape and white ruff, empty crystal wine glass.",
+      "core": "The aristocrat who traded flesh for a gleaming machine body looks down on everyone who still has to eat and sleep, and is quietly, desperately curious about what strawberries taste like.",
+      "variants": [
+        "Machine count who throws lavish banquets he cannot taste for guests who cannot afford bodies",
+        "Agent from a bodiless digital paradise given a cloned body for one mission, who discovers hunger, sleep and music",
+        "Machine queen at the end of the line who offers free mechanical bodies with very fine print"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galaxy_Express_999",
+        "https://en.wikipedia.org/wiki/Expelled_from_Paradise",
+        "note: one body: the chrome noble in a ruff; the digital agent became a personality"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A tall teen with immaculate swept-back black hair with one silver streak, in a tailored navy academy uniform with a high collar and a short cape over one shoulder, chin raised, pointing down at someone off-panel with a fencing foil; two smirking hangers-on stand behind him and a gold-trimmed generic custom mecha towers in the background.",
+      "notOnPage": [
+        "long white hair over a white pilot suit (one rival's exact look)",
+        "one academy's exact uniform and house crest",
+        "bullying violence",
+        "a duel fought over a girl"
+      ],
+      "look": "Design recipe: tall teen, swept-back black hair with a silver streak, tailored navy uniform with short cape, chin up, pointing a fencing foil, two hangers-on, gold-trimmed generic mecha behind.",
+      "core": "The heir to the company that builds the school's machines, ranked first in every class, sneers at the scholarship kid, challenges them to a duel in week one, loses, and spends the rest of the year demanding a rematch in an ever more expensive custom machine.",
+      "variants": [
+        "Heir of a heavy-machinery house and top duellist of the academy who loses his title to the transfer student",
+        "Top-ranked trainee and corporate heir who resents the newcomer's special treatment",
+        "Rich fencing champion who challenges the hero's robot at every tournament"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam:_The_Witch_from_Mercury_characters",
+        "https://en.wikipedia.org/wiki/List_of_Knights_of_Sidonia_characters",
+        "https://en.wikipedia.org/wiki/Medabots",
+        "note: one body: the caped heir with the foil"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A lean adult examiner in a crisp white lab coat with an agency lanyard, rectangular glasses catching the light, clipboard in one hand and a big stopwatch in the other, standing in front of a wall of monitors that show candidates in a sealed room; a box of plain white jigsaw pieces sits on a steel cart beside him.",
+      "notOnPage": [
+        "a real space agency's logo",
+        "candidates in distress or harmed",
+        "readable text on the clipboard or monitors",
+        "a cruel, sneering face"
+      ],
+      "look": "Design recipe: lean examiner, white lab coat, lanyard, light-catching rectangular glasses, clipboard and big stopwatch, wall of monitors behind, box of white jigsaw pieces.",
+      "core": "The impassive examiner of the astronaut selection locks a dozen candidates in a sealed building for two weeks with a blank jigsaw puzzle, a broken radio and a hidden camera, and grades them on things nobody would ever guess.",
+      "variants": [
+        "Strict, to-the-point agency official running a sealed-building selection test for a dozen candidates",
+        "Space-academy entrance proctor whose exam turns out to test teamwork, not answers",
+        "Chair of the selection board who asks every candidate the same baffling question"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Space_Brothers_characters",
+        "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
+        "https://en.wikipedia.org/wiki/Twin_Spica",
+        "note: one body: the lab-coated examiner at the monitors"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A tall older astronaut with a short grey beard and a calm half-smile, in a vintage, bulky white spacesuit with faded big round mission patches, a gold-visored helmet under one arm, standing in a soft halo of light in the corner of the panel with stars behind him.",
+      "notOnPage": [
+        "a lion's-head mask (one mentor's exact look)",
+        "a real astronaut's likeness or a real agency logo",
+        "a transparent ghostly body or horror imagery",
+        "a funeral or memorial scene"
+      ],
+      "look": "Design recipe: tall older astronaut, short grey beard, calm half-smile, vintage bulky white spacesuit with faded patches, gold-visored helmet under the arm, soft halo of light, stars behind.",
+      "core": "The space legend whose name is on the equipment and whose photo hangs in every training room turns up as a glowing memory in a rookie's mind to deliver one cryptic line that turns out to be exactly what they needed.",
+      "variants": [
+        "Late moonwalker whose recommendation still decides crews and whose name is on the base's oxygen generator",
+        "Recorded message from a lost pioneer that plays exactly when the rookie needs it",
+        "Retired legend who runs a noodle stall by the launch site and answers every question with a question"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
+        "https://en.wikipedia.org/wiki/List_of_Twin_Spica_characters",
+        "https://en.wikipedia.org/wiki/Twin_Spica",
+        "note: one body: the vintage-suited legend in a halo of light; the ghostly-mentor anchor is kept as a nod without the mask or any supernatural power"
+      ]
+    },
+    "N19": {
+      "base": "human",
+      "presentation": "A lanky adult referee with a big bushy moustache and a peaked cap, in a black-and-white striped referee shirt, whistle in his mouth and a red flag in each outstretched hand, bursting dramatically out of an open manhole in a cloud of dust between two generic battle robots.",
+      "notOnPage": [
+        "one show's exact referee costume and catchphrase",
+        "the referee hurt by the robots",
+        "real sports league logos",
+        "readable text on the flags"
+      ],
+      "look": "Design recipe: lanky referee, bushy moustache, peaked cap, black-and-white stripes, whistle, red flags out, bursting from a manhole between two generic robots.",
+      "core": "The referee leaps out of a manhole the instant two machines square off, declares the match official with a whistle and a flourish, and enforces rules nobody knew existed.",
+      "variants": [
+        "Robot-battle referee who springs out of the scenery to make every fight official",
+        "Umpire robot dropped from orbit in a capsule to judge every sanctioned battle",
+        "Retired referee who still blows his whistle at every argument in the hangar"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Medabots",
+        "https://en.wikipedia.org/wiki/Zoids:_New_Century",
+        "note: one body: the moustached human referee; the umpire robot became a personality"
+      ]
+    },
+    "N20": {
+      "base": "human",
+      "presentation": "A precise adult customs inspector with dark hair in a tight bun and rectangular glasses, in a sharp charcoal uniform with a red quarantine armband, raising a giant wooden clearance stamp like a gavel over a crate of seized cargo covered in inspection tags, a scanner wand on her belt and a docking-bay airlock behind her, face completely unimpressed.",
+      "notOnPage": [
+        "one series' exact inspector uniform",
+        "a revealing uniform",
+        "readable text on the tags or the stamp",
+        "romantic interest in the hero"
+      ],
+      "look": "Design recipe: precise customs inspector, tight dark bun, rectangular glasses, sharp charcoal uniform, red quarantine armband, giant clearance stamp raised over a crate of seized cargo, scanner wand on the belt, docking-bay airlock behind, unimpressed.",
+      "core": "The immaculate customs and quarantine inspector of a space station's docking ring boards every arriving ship with a scanner wand, inspects everything, impounds most of it with a thunderous stamp, and is the one person the crew's charm never works on.",
+      "variants": [
+        "Quarantine inspector at the station dock who scans every specimen the hunter brings in and pays only for the genuine article",
+        "Company accountant and recruiter riding aboard the warship who agonises over every lost piece of expensive equipment",
+        "Safety auditor who boards mid-battle to inspect the fire extinguishers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Space_Dandy",
+        "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+        "note: one body: the bun-and-glasses official with the giant stamp; the accountant became a personality"
+      ]
+    },
+    "N21": {
+      "base": "human",
+      "presentation": "A tall, stern adult coach in a white tracksuit with a whistle round his neck and dark sunglasses he never removes, arms folded, standing backlit in a training-hall doorway, a clipboard tucked under one arm with a single name circled in red.",
+      "notOnPage": [
+        "a coach hitting or shoving a trainee",
+        "one coach's exact uniform and sunglasses copied as a set",
+        "readable text on the clipboard",
+        "romance between coach and trainee"
+      ],
+      "look": "Design recipe: tall stern coach, white tracksuit, whistle, dark sunglasses, arms folded, backlit in a doorway, clipboard with one name circled in red.",
+      "core": "The coach in dark glasses whom everyone thinks is cruel picks the clumsiest trainee in the class for the most important seat, drills her until she drops, and turns out to have believed in her from the start.",
+      "variants": [
+        "Survivor of an old space disaster who coaches the lost hero's daughter on hard work and guts",
+        "Chief of the astronaut corps who sets absurd hurdles for the brothers he secretly wants to fly",
+        "Coach who assembles a crew of rejects and dares the board to say no"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunbuster",
+        "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
+        "note: one body: the tracksuited coach in sunglasses"
+      ]
+    },
+    "N22": {
+      "base": "human",
+      "presentation": "A small elderly pirate captain with white hair in a bun and sharp, amused eyes, swamped in a huge navy captain's coat with gold braid trailing onto the floor and an enormous feathered captain's hat, sitting on a raised cushioned chair on a ship's bridge with a teacup in one hand; a giant brass energy cannon leans against the chair.",
+      "notOnPage": [
+        "a skull-and-crossbones flag or emblem copied from one pirate franchise",
+        "a pipe or cigar",
+        "her age mocked as the joke",
+        "a revealing pirate outfit"
+      ],
+      "look": "Design recipe: small elderly captain, white bun, huge navy coat with trailing gold braid, enormous feathered hat, cushioned chair, teacup, giant brass cannon beside her.",
+      "core": "The tiny, ancient, unflappable grandmother of a pirate fleet has outlived three empires, calls every crew member 'child', and steers the whole flotilla from a cushioned chair with a cup of tea and a very large cannon.",
+      "variants": [
+        "Old pirate captain who is grandmother to an all-woman crew forced to share their merged ship with captured men",
+        "Tiny ageless pirate on the run from the galactic police whose teenage son has no idea what she does",
+        "Retired pirate legend working as an air-traffic controller who signs on again once her daughter takes the captain's chair"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://allthetropes.org/wiki/Vandread",
+        "https://en.wikipedia.org/wiki/Vandread",
+        "https://en.wikipedia.org/wiki/Space_Pirate_Mito",
+        "https://en.wikipedia.org/wiki/Bodacious_Space_Pirates",
+        "note: one body: the elderly captain in the huge coat; the ageless-small option became a personality"
+      ]
+    },
+    "N23": {
+      "base": "human",
+      "presentation": "A lanky adult fugitive in a long patchwork coat covered with dozens of sewn-on masks and a wide-brimmed straw hat, a pet carrier tucked under one arm with a fluffy creature peeking out, grinning beside a big wanted poster that shows a huge bounty number.",
+      "notOnPage": [
+        "a round clown-faced assassin in a top hat (one series' exact villain)",
+        "readable names on the wanted poster",
+        "the fugitive killed or bloodied",
+        "real currency symbols"
+      ],
+      "look": "Design recipe: lanky fugitive, long patchwork coat of sewn-on masks, wide straw hat, pet carrier with a fluffy creature, big wanted poster with a huge number.",
+      "core": "This week's wanted target is a bizarre one-off, a disguise artist who stole a rare lab animal, and the crew spends the whole comic failing to catch them.",
+      "variants": [
+        "Thief who stole a genetically enhanced lab animal and keeps changing disguises",
+        "Super-powered assassin with one bizarre weapon sent after the drifter hero",
+        "Rare alien worth a fortune at the space station's quarantine dock who just wants to be left alone"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_episodes",
+        "https://en.wikipedia.org/wiki/List_of_Trigun_characters",
+        "https://en.wikipedia.org/wiki/Space_Dandy",
+        "https://en.wikipedia.org/wiki/List_of_Space_Dandy_episodes",
+        "note: one body: the mask-coated fugitive; the floating alien and the assassin became variants"
+      ]
+    },
+    "N24": {
+      "base": "humanoid alien",
+      "presentation": "A hunched, ancient alien sorceress with pale grey-violet skin and long white hair, in a dark purple hooded robe with a towering stiff collar that trails on the floor, long bony fingers wrapped round a crooked staff topped with a glowing green crystal, a sleek black cat on her shoulder, cackling over a bubbling vat in which a half-formed monster floats.",
+      "notOnPage": [
+        "one witch's exact headdress and robe copied as a set",
+        "a hooked-nose crone caricature",
+        "gore or cruelty to creatures",
+        "lion-shaped robots"
+      ],
+      "look": "Design recipe: hunched ancient sorceress, grey-violet skin, long white hair, purple hooded robe with a towering collar, glowing green crystal staff, black cat on her shoulder, bubbling vat with a half-formed monster.",
+      "core": "The emperor's ancient sorceress-scientist cackles over a bubbling vat, brews a new monster for every episode, whispers poison in the emperor's ear, and is the only one in the palace he is afraid of.",
+      "variants": [
+        "Witch-scientist of the alien empire who creates its beast fighters and keeps a black cat that hates the princess's pet mice",
+        "Ancient queen of an underground kingdom who wakes after millennia to reclaim the surface",
+        "Court astrologer who reads the stars for the emperor and rigs every reading"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "https://en.wikipedia.org/wiki/Steel_Jeeg",
+        "note: one body: the hooded grey-violet sorceress; the ancient queen became a personality; mechanism mystic_power"
+      ]
+    },
+    "N25": {
+      "base": "human",
+      "presentation": "Three enemy ace pilots in matching crimson-and-charcoal custom pilot suits, striking a synchronised pointing pose: a stocky bearded leader in front, a lanky scarred pilot behind him and a burly buzz-cut pilot at the back, lined up on a diagonal; behind them three generic heavy machines in the same crimson and charcoal stand on the same diagonal.",
+      "notOnPage": [
+        "black-and-purple heavy hover machines with a single round eye (one trio's exact machines and colours)",
+        "pilots firing on civilians",
+        "deaths or bodies in the wreckage",
+        "real military insignia"
+      ],
+      "look": "Design recipe: three aces in crimson-and-charcoal suits, stocky bearded leader, lanky scarred second, burly buzz-cut third, synchronised pointing pose on a diagonal, three matching generic heavy machines behind.",
+      "core": "Three elite enemy aces in matching custom machines announce their signature attack formation by name before every fight, execute it perfectly, and lose when the hero steps on the leader's head.",
+      "variants": [
+        "Veteran ace trio in heavy hover machines who attack in single file so the enemy only sees the leader",
+        "Sibling trio of reckless elite pilots who barge into the war uninvited",
+        "Academy champions who practise their team move in the cafeteria queue"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+        "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_00_characters",
+        "note: one body set: the three contrasting aces in crimson and charcoal; the sibling trio became a variant"
+      ]
+    },
+    "N26": {
+      "base": "human",
+      "presentation": "A broad-shouldered adult squadron leader with a stern jaw, slicked-back dark hair and aviator sunglasses, in a brown flight jacket with a big stylised wing emblem on the back, arms folded, a helmet under one arm and a pink concert light stick sticking out of his breast pocket; behind him a generic transforming fighter jet stands half in robot mode.",
+      "notOnPage": [
+        "a skull-and-crossbones squadron marking (one franchise's exact emblem)",
+        "one franchise's exact transforming fighter design",
+        "romantic interest in the idols",
+        "real military insignia"
+      ],
+      "look": "Design recipe: broad-shouldered leader, stern jaw, slicked-back hair, aviators, brown flight jacket with a wing emblem, arms folded, pink light stick in the pocket, generic transforming jet behind.",
+      "core": "The veteran squadron leader with a chestful of medals has been reassigned to fly escort for a pop group, complains about it in every briefing, and secretly owns every album they have ever made.",
+      "variants": [
+        "Mercenary squadron leader who names his battle formations after his favourite rock band's songs",
+        "Straight-laced fleet ace who complains every sortie that the singer is interfering with his combat",
+        "Commander of the idol unit's escort flight who books the rehearsal hangar himself"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters",
+        "https://en.wikipedia.org/wiki/Macross_7",
+        "https://en.wikipedia.org/wiki/List_of_Macross_Delta_characters",
+        "note: one body: the aviator-wearing squadron leader with the light stick"
+      ]
+    },
+    "N27": {
+      "base": "robot",
+      "presentation": "No bodies: a ring of tall black monoliths standing in a pitch-dark void, each lit from within and bearing one glowing pale-white mask instead of a face, arranged around a single small human figure standing in a spotlight at the centre.",
+      "notOnPage": [
+        "numbered slabs marked SOUND ONLY (one council's exact look)",
+        "readable text on the monoliths",
+        "robed figures with faces showing",
+        "on-page violence"
+      ],
+      "look": "Design recipe: ring of tall black monoliths in a dark void, each lit from within with one glowing pale mask, a tiny human figure in a spotlight at the centre.",
+      "core": "The secret council that really runs the war meets in a pitch-black room as a ring of glowing slabs, issues ominous orders to the commander, and argues about the budget like any other committee.",
+      "variants": [
+        "Ring of speaker slabs that summon the commander for scoldings about the secret scenario",
+        "Masked sages worshipped as gods by the walled cities they rule",
+        "Undying ruling committee that meddles in the captain's sortie orders until she overrules it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Neon_Genesis_Evangelion_characters",
+        "https://en.wikipedia.org/wiki/Gendo_Ikari",
+        "https://en.wikipedia.org/wiki/List_of_Darling_in_the_Franxx_characters",
+        "https://en.wikipedia.org/wiki/List_of_Knights_of_Sidonia_characters",
+        "note: one body: the masked monolith ring; the robed table option became a personality"
+      ]
+    },
+    "N28": {
+      "base": "human",
+      "presentation": "A small, cheerful middle-aged director in a short-sleeved white shirt, loose tie and lanyard, a straw hat and round glasses, grinning as he slashes lines off a long budget printout with a fat red marker; behind him on a tropical launch pad stands a slightly too-small rocket with a big visible patch on its side.",
+      "notOnPage": [
+        "a real space agency's logo",
+        "a rocket explosion with people nearby",
+        "readable text on the budget printout",
+        "a sleazy-boss stereotype"
+      ],
+      "look": "Design recipe: small cheerful director, short-sleeved shirt and loose tie, straw hat, round glasses, red marker slashing a budget printout, small patched rocket on a tropical pad behind.",
+      "core": "The space-agency director must put a human in orbit on the budget of a school sports club, cuts every corner with a cheerful grin, and recruits whoever fits the cheapest seat.",
+      "variants": [
+        "Island space-company director who recruits a lightweight teenager because his rocket cannot lift an adult",
+        "Breezy national space-agency chairman with an inexplicable soft spot for one late-blooming candidate",
+        "Director who holds a bake sale to buy rocket fuel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rocket_Girls_(novel_series)",
+        "https://en.wikipedia.org/wiki/List_of_Space_Brothers_characters",
+        "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
+        "note: one body: the straw-hatted director with the red marker"
+      ]
+    }
+  }
+}

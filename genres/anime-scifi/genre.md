@@ -1,0 +1,25 @@
+---
+id: anime-scifi
+name: Anime sci-fi
+# Backlog until its style probe and benchmark round pass (docs/genres/backlog.md); then ready.
+status: backlog
+setting: anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime
+audience: a long-time anime sci-fi and mecha fan
+# Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
+brainstorm: off
+archetypes:
+  - anime sci-fi pilots, crews, captains, mechanics, rivals and contacts from the archetype guide
+props:
+  - giant hangar banner
+  - huge stenciled hull lettering
+  - launch deck warning sign
+  - big bridge main screen
+  - mech maintenance board
+  - bounty poster pasted on a wall
+# The lead's era picks one of these (casting.json style_by_era).
+styles:
+  - anime-scifi-retro
+  - anime-scifi-nineties
+  - anime-scifi-modern
+---
+Every character is a story role plus a visible silhouette plus a capability plus a behavioral contradiction; the joke is the contradiction inside real competence, and the payoff turns on the PR's change. Mecha are vehicles, not characters: the pilots, crews, mechanics and commanders act, and every mech is a generic design, never one show's exact silhouette, head crest, chest vents, color scheme or transformation. Letter the PR's words large on physical things in the scene (hull stencils, hangar banners, launch deck signs, bounty posters); when the PR changes something shown on a screen, the bridge's big main screen may show it, never a cockpit console, wrist screen or hologram. The action beat is drawn at full energy: a shouted line in a burst balloon, a dynamic angle and one huge sound effect. Plant a want or a boast in the first panel and pay it off in the last, or let a second voice answer it dry; never end on a pun. Parody the trope, never the property: a nod a fan smiles at, never one character's exact costume, mask, insignia, ship or line. Comic combat is welcome and nobody gets hurt: missiles that miss, beam-blade duels, a combining sequence, a fleet in formation. Robots, AIs and aliens are crew and contacts with their own goals, never servants or punchlines for what they are. Young pilots always have an adult aboard; outfits stay practical; romance stays off.

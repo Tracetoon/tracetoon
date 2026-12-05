@@ -1,0 +1,384 @@
+{
+  "settings": [
+    {
+      "id": "bridge",
+      "label": "a space battleship's bridge",
+      "examples": [
+        "the captain's raised seat under a red condition light",
+        "rows of operators' consoles facing a giant main screen",
+        "the gunnery station with its targeting scope folded down",
+        "the forward windows filling with an enemy fleet"
+      ],
+      "words": [
+        "bridge",
+        "battleship",
+        "warship",
+        "carrier",
+        "flagship",
+        "command seat",
+        "captain's seat",
+        "operator*",
+        "main screen",
+        "condition red",
+        "battle stations",
+        "helm"
+      ]
+    },
+    {
+      "id": "hangar",
+      "label": "a mecha hangar",
+      "examples": [
+        "a row of giant robots in maintenance gantries",
+        "a battered robot kneeling with its chest hatch open",
+        "the chief mechanic's cluttered workbench under a robot's foot",
+        "a catapult deck glowing at the end of the hangar"
+      ],
+      "words": [
+        "hangar*",
+        "mobile suit deck",
+        "mecha deck",
+        "gantry",
+        "gantries",
+        "maintenance bay",
+        "repair bay",
+        "catapult*",
+        "launch deck",
+        "flight deck",
+        "workbench",
+        "robot bay"
+      ]
+    },
+    {
+      "id": "cockpit",
+      "label": "a giant robot's cockpit",
+      "examples": [
+        "a wraparound screen showing the battlefield",
+        "the pilot gripping twin control sticks",
+        "warning lights and a countdown on the dash",
+        "a hatch opening onto a dizzying drop"
+      ],
+      "words": [
+        "cockpit*",
+        "pilot seat",
+        "control stick*",
+        "joystick*",
+        "canopy",
+        "hatch",
+        "entry plug",
+        "capsule",
+        "pilot's chair",
+        "hud",
+        "heads-up",
+        "wraparound screen"
+      ]
+    },
+    {
+      "id": "colony",
+      "label": "inside a space colony cylinder",
+      "examples": [
+        "a town curving up the inside of the cylinder overhead",
+        "long window strips showing the stars beyond",
+        "a park where the horizon bends upward",
+        "the hub's zero-gravity elevator shaft"
+      ],
+      "words": [
+        "colony",
+        "colonies",
+        "cylinder",
+        "habitat",
+        "space town",
+        "rotating",
+        "window strip*",
+        "spin gravity",
+        "hub",
+        "suburb*",
+        "neighbourhood",
+        "neighborhood"
+      ]
+    },
+    {
+      "id": "asteroidbase",
+      "label": "an asteroid mining base",
+      "examples": [
+        "a fortress dug into the face of a giant rock",
+        "a cavern hangar full of ore carriers",
+        "drills and conveyor arms biting into the rock",
+        "a dusty canteen with a view of the belt"
+      ],
+      "words": [
+        "asteroid*",
+        "mining base",
+        "mine",
+        "mines",
+        "ore",
+        "quarry",
+        "belt",
+        "rock base",
+        "drill rig*",
+        "excavat*",
+        "mineral*",
+        "tunnel*"
+      ]
+    },
+    {
+      "id": "galley",
+      "label": "a bounty boat's galley",
+      "examples": [
+        "a cramped kitchen with one wok and an empty fridge",
+        "a beat-up couch in front of an old TV",
+        "a card table with a pot of chips and unpaid bills",
+        "the dog asleep on a stack of wanted posters"
+      ],
+      "words": [
+        "galley",
+        "kitchen",
+        "fridge",
+        "refrigerator",
+        "mess hall",
+        "dinner",
+        "lunch",
+        "cook*",
+        "couch",
+        "living room",
+        "lounge",
+        "wanted poster*"
+      ]
+    },
+    {
+      "id": "academy",
+      "label": "a pilot academy",
+      "examples": [
+        "a classroom with a robot schematic on the board",
+        "a row of cockpit simulators in a training hall",
+        "the duel arena under a dome",
+        "a dormitory corridor full of cadets"
+      ],
+      "words": [
+        "academy",
+        "school",
+        "cadet*",
+        "classroom",
+        "lecture*",
+        "training hall",
+        "simulator*",
+        "dorm*",
+        "campus",
+        "graduat*",
+        "exam*",
+        "student*"
+      ]
+    },
+    {
+      "id": "debrislane",
+      "label": "an orbital debris lane",
+      "examples": [
+        "a patched cleanup craft netting a spinning satellite",
+        "suited workers tethered to a cloud of junk",
+        "a tracking board crowded with debris dots",
+        "the planet's bright curve below the debris field"
+      ],
+      "words": [
+        "debris",
+        "orbit*",
+        "junk",
+        "space junk",
+        "satellite*",
+        "low orbit",
+        "cleanup",
+        "salvage",
+        "tether*",
+        "spacewalk*",
+        "eva",
+        "net*"
+      ]
+    },
+    {
+      "id": "citybattle",
+      "label": "a city battlefield",
+      "examples": [
+        "two giant robots grappling between skyscrapers",
+        "a toppled billboard across an empty avenue",
+        "evacuation shelter doors with big arrows",
+        "a robot rising from beneath the city streets"
+      ],
+      "words": [
+        "city",
+        "downtown",
+        "street*",
+        "skyscraper*",
+        "avenue",
+        "billboard*",
+        "shelter*",
+        "evacuat*",
+        "intersection",
+        "rooftop*",
+        "urban",
+        "metropolis"
+      ]
+    },
+    {
+      "id": "launchbase",
+      "label": "a secret launch base inside a mountain",
+      "examples": [
+        "a mountainside sliding open to reveal a launch shaft",
+        "a pool that drains away above a rising robot",
+        "a control room full of blinking lights and a professor",
+        "a giant lift platform in a cavern"
+      ],
+      "words": [
+        "base",
+        "launch base",
+        "mountain",
+        "lab",
+        "laboratory",
+        "research institute",
+        "launch shaft",
+        "silo",
+        "control room",
+        "lift",
+        "secret base",
+        "underground"
+      ]
+    },
+    {
+      "id": "fortress",
+      "label": "inside a space fortress",
+      "examples": [
+        "a vast command hall with a hologram of the fleet",
+        "a ruler's throne before a giant window onto space",
+        "the fortress's great cannon chamber charging",
+        "an endless corridor of identical bulkheads"
+      ],
+      "words": [
+        "fortress",
+        "citadel",
+        "stronghold",
+        "command hall",
+        "throne*",
+        "war room",
+        "great cannon",
+        "space fortress",
+        "enemy base",
+        "headquarters",
+        "hq",
+        "bulkhead*"
+      ]
+    },
+    {
+      "id": "desertcamp",
+      "label": "a desert repair camp",
+      "examples": [
+        "a tarp-roofed workshop beside a half-buried robot",
+        "a sand-crawler carrier parked by the dunes",
+        "a mechanic welding under twin awnings",
+        "a campfire beside a scavenged mech arm"
+      ],
+      "words": [
+        "desert",
+        "dune*",
+        "sand*",
+        "camp",
+        "campsite",
+        "workshop",
+        "scrapyard",
+        "junkyard",
+        "wasteland",
+        "oasis",
+        "tent*",
+        "salvage yard"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "personnel office",
+      "admin office",
+      "registry",
+      "registration center",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "briefing room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "requisitions",
+      "quartermaster*",
+      "supply office",
+      "insurance office",
+      "claims office",
+      "bounty office",
+      "mission control",
+      "control room",
+      "console*",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "corporate tower"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "requisition form*",
+      "repair request*",
+      "maintenance log*",
+      "sortie report*",
+      "after-action report*",
+      "damage claim*",
+      "insurance claim*",
+      "repair bill*",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "duty roster*",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "sign-off sheet*"
+    ]
+  }
+}

@@ -58,7 +58,8 @@ Reorder freely; merges are suggestions to decide when the genre comes up.
 
 | # | Genre | Notes |
 | --- | --- | --- |
-| — | `mecha` | Being absorbed by the new `anime-scifi` package (space anime, super and real robot mecha, near-future anime sci-fi); `replaces: [mecha]` keeps old pins working. |
+| — | `anime-scifi` | **In progress**: a full package (100 archetypes across retro, nineties and modern anime; 120 memes; 35 staples) waiting on its style probe and benchmark round. |
+| — | `mecha` | Absorbed by `anime-scifi` once that is ready; `replaces: [mecha]` will keep old pins working. |
 | 1 | `superhero` | Western capes and teams, golden age to modern; era styles likely (`silver-age`, modern). |
 | 2 | `fantasy-quest` | Western sword and sorcery, the counterpart to `anime-fantasy`; could absorb `dungeon-crawl`. |
 | 3 | `cyberpunk` | Western and anime cyberpunk together (anime cyberpunk stays out of `anime-scifi`). |

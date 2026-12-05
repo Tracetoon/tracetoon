@@ -10,8 +10,9 @@ comic check` refuses any other genre, unless the user asked for one
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
 Only finished genre packages take turns: the 2 below. The
-17 classic one-file genres listed at the end await conversion
-and are used only when pinned or listed in `config genres`.
+18 genres listed at the end don't take turns yet (packages still
+being benchmarked, and classic one-file genres awaiting conversion); each is
+used only when pinned or listed in `config genres`.
 
 **Parody the trope, not the property.** Evoke the familiar settings and
 character types of a genre's famous works (a cantina of odd aliens, an away
@@ -112,11 +113,17 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 105 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (modern `space-modern`, classic `space-classic`, anime `space-anime`) in `assignedStyle`.
 
-## Classic genres awaiting conversion
+## Genres not taking turns yet
 
 Used only when a repo pins one (`config genre`) or lists it in `config
-genres`; each will be rebuilt as a full package
+genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
+
+Packages still being benchmarked:
+
+- `anime-scifi` (Anime sci-fi): anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime; a generated cast from 100 archetypes; styles `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern`.
+
+Classic one-file genres awaiting conversion:
 
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
 - `dungeon-crawl` (Dungeon crawl): torchlit dungeon corridors, trapped rooms, a boss chamber; styles `pixel-16bit`, `fantasy-adventure`, `chibi-anime`.
