@@ -18,10 +18,10 @@ storytelling craft, never the creator's characters, jokes or page artwork.
 References reviewed October 25–26, 2026. This is a representative creative sample,
 not a claim about which cast or layout is statistically most successful.
 
-## Pick the genre, then make three distinct proposals, then draw one
+## The genre first, then three distinct proposals, then draw one
 
-The genre comes first: one of `context.comic.genreOptions`
-([genres.md](genres.md)). All three proposals are set in it; they differ in
+The genre comes first: the one in `context.comic.genreOptions`
+([genres.md](genres.md)); genres take turns. All three proposals are set in it; they differ in
 premise. A genre's own tropes (red alert, the prophecy, the heist briefing,
 the showdown) give a joke big stakes to hang on a small, real software
 moment, and its stock characters and famous scenes can be parodied without

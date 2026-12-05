@@ -40,6 +40,7 @@ const LISTS = {
   leads: { min: 0, max: 80 },
   memes: { min: 0, max: 400 },
   styleMix: { min: 0, max: 6 },
+  replaces: { min: 0, max: 8 },
 } as const;
 type ListKey = keyof typeof LISTS;
 const SCALARS = ['id', 'name', 'setting'] as const;
@@ -50,9 +51,12 @@ const SCALARS = ['id', 'name', 'setting'] as const;
  * `brainstorm: off` writes the comics directly instead of brainstorming ideas
  * first; `settings: choose` offers three settings to pick from instead of
  * assigning one, `settings: free` lets the author choose any place (the
- * office check still applies); `tropes: off` offers no genre staples or memes.
+ * office check still applies); `tropes: off` offers no genre staples or memes;
+ * `status: ready` marks a finished package that takes turns in the genre
+ * rotation, `status: backlog` one that is never assigned but can still be
+ * pinned (config `genre`). A genre without a status takes turns.
  */
-const OPTIONAL_SCALARS = ['extends', 'audience', 'brainstorm', 'settings', 'tropes'] as const;
+const OPTIONAL_SCALARS = ['extends', 'audience', 'brainstorm', 'settings', 'tropes', 'status'] as const;
 /** Fields an earlier Tracetoon read, with what replaced them. */
 const RETIRED_FIELDS: Record<string, string> = { casting: 'reuse a built-in genre’s archetype guide with `extends: <genre id>`' };
 const KNOWN = new Set<string>([...SCALARS, ...OPTIONAL_SCALARS, ...Object.keys(LISTS)]);
@@ -176,6 +180,8 @@ export function parseGenreFile(
   if (settings !== undefined && settings !== 'choose' && settings !== 'assigned' && settings !== 'free') bad('settings', 'must be assigned, choose or free');
   const tropes = fields.get('tropes');
   if (tropes !== undefined && tropes !== 'on' && tropes !== 'off') bad('tropes', 'must be on or off');
+  const status = fields.get('status');
+  if (status !== undefined && status !== 'ready' && status !== 'backlog') bad('status', 'must be ready or backlog');
   const archetypes = list('archetypes');
   const props = list('props');
   const jokeHooks = list('jokeHooks');
@@ -225,6 +231,12 @@ export function parseGenreFile(
   styles.forEach((s, i) => {
     if (!styleById(s)) bad(`styles[${i}]`, `"${s}" is not a Tracetoon style id (see references/styles.md)`);
   });
+  // Genre ids this one replaced: pins and comic history naming them count as this genre.
+  const replaces = list('replaces').map((r) => r.toLowerCase());
+  replaces.forEach((r, i) => {
+    if (!ID.test(r)) bad(`replaces[${i}]`, 'must be a genre id (lowercase letters, digits and dashes)');
+    else if (r === id) bad(`replaces[${i}]`, "is this genre's own id");
+  });
   if (body.length > LIMITS.notes) bad('body', `keep the notes under ${LIMITS.notes} characters`);
 
   const texts: [string, string][] = [
@@ -269,6 +281,8 @@ export function parseGenreFile(
       ...(brainstorm === 'off' ? { brainstorm: false } : brainstorm === 'on' ? { brainstorm: true } : {}),
       ...(settings === 'choose' ? { settingChoice: true } : settings === 'free' ? { settingFree: true } : {}),
       ...(tropes === 'off' ? { tropes: false } : {}),
+      ...(status === 'ready' || status === 'backlog' ? { status } : {}),
+      ...(replaces.length ? { replaces } : {}),
       ...(rawMemes.length ? { memes: withIds(rawMemes) } : {}),
       ...(Object.keys(styleMix).length ? { styleMix } : {}),
       ...(opts.source ? { source: opts.source } : {}),

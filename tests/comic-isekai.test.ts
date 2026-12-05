@@ -152,7 +152,9 @@ describe('anime fantasy cast from the guide', () => {
   test('the genre is rebuilt on the guide: no old roster, leads, diverse cast, memes or style mix', () => {
     const g = genreById('anime-fantasy')!;
     expect(!!g.package?.archetypes).toBe(true);
-    for (const k of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(g[k]).toBeUndefined();
+    for (const k of ['cast', 'diverseCast', 'leads', 'memes'] as const) expect(g[k]).toBeUndefined();
+    // Its one house style is assigned to every comic.
+    expect(g.styleMix).toEqual({ 'anime-fantasy': 1 });
     expect(g.setting).not.toMatch(/guild halls?, taverns/);
   });
 

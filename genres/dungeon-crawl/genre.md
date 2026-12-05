@@ -1,6 +1,8 @@
 ---
 id: dungeon-crawl
 name: Dungeon crawl
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: torchlit dungeon corridors, trapped rooms, a boss chamber
 archetypes:
   - adventuring party

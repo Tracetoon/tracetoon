@@ -1,6 +1,8 @@
 ---
 id: fantasy-quest
 name: Fantasy quest
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a road through enchanted woods, a castle gate, a wizard tower
 archetypes:
   - weary wizard

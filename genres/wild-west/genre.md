@@ -1,6 +1,8 @@
 ---
 id: wild-west
 name: Wild West
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a dusty frontier town, a saloon, a train robbery
 archetypes:
   - laconic sheriff

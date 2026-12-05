@@ -9,25 +9,23 @@ change.
 
 The genre comes first. Then the joke is found inside it.
 
-## 1. Pick the genre first
+## 1. The genre comes first
 
-Before looking for the joke, pick the world it happens in. `tracetoon prepare`
-offers three genres in `context.comic.genreOptions`: the ones this repo used
-least recently, in an order shuffled per branch. Each comes with a setting,
-stock characters, props and joke hooks ([genres.md](genres.md) lists them
-all). Pick the one where this PR's real moment maps most naturally onto the
+Before looking for the joke, know the world it happens in. Genres take turns:
+`tracetoon prepare` assigns each comic the genre this repo used longest ago,
+and `context.comic.genreOptions` holds it (a refreshed PR keeps its comic's
+genre; a repo can pin one with `config genre` or narrow the turns with
+`config genres`). It comes with a setting, its cast, props and joke hooks
+([genres.md](genres.md) lists them). Map this PR's real moment onto the
 genre's stakes:
 - a hook that blocks a command becomes an airlock that won't open;
 - a cache becomes a dragon's hoard;
 - a flaky test becomes a showdown at high noon;
 - a retry with backoff becomes a heist crew waiting for the guard to turn.
 
-Set `"genre"` to its id. A genre that isn't listed can be a short phrase of
-your own ("submarine disaster movie"). `tracetoon comic check` refuses a genre
-used by either of the repo's last two comics, unless the user asked for it or
-the repo pins one (`config genre`). `everyday` (an office, a kitchen) is one
-genre among the others, not the default: use it only when it is offered and
-nothing else fits. Record what stands for what in `anchor.mapping`.
+Set `"genre"` to its id. `tracetoon comic check` refuses any other genre
+unless the user asked for one (`request`) or the repo pins one. Record what
+stands for what in `anchor.mapping`.
 
 ## 2. Find the joke inside the genre
 
@@ -362,10 +360,9 @@ Rules (checked by `tracetoon comic check`; warnings don't block):
   few plain words, at most 80 characters ("wiry old man, bald, orange flight
   suit"); never paste the cast entry's full look. `comic check`
   warns when it matches a recent comic's lead.
-- **`genre`** (required with `composition`): a genre id from
-  `context.comic.genreOptions` / [genres.md](genres.md), or a short phrase (at
-  most 40 characters). It can't repeat either of the repo's last two comics
-  unless `request` asks for it or the repo pins one.
+- **`genre`** (required with `composition`): the genre id in
+  `context.comic.genreOptions` (genres take turns), or the genre `request`
+  asks for or the repo pins (at most 40 characters).
 - **`request`** (optional): what the user explicitly asked for, in their words.
   It is sent to the image model and lifts the parody-only default.
 - **`anchor`** (required with `composition`; local, never posted):
