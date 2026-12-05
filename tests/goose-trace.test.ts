@@ -1,6 +1,14 @@
 import { afterAll, beforeAll, expect, setDefaultTimeout, test } from 'bun:test';
 import { Database, constants } from 'bun:sqlite';
-import { existsSync, mkdirSync, mkdtempSync, renameSync, rmSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  mkdtempSync,
+  renameSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
+import { randomBytes } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildDigest } from '../src/digest/build.ts';
@@ -191,6 +199,27 @@ test('a closed Goose database in WAL mode is still found and read', () => {
     const s = gooseAdapter.read(refs[0]!);
     expect(s.warnings).toEqual([]);
     expect(models(s)).toEqual(['gpt-5.6-sol', 'gpt-5.6-sol']);
+    expect(gooseAdapter.problem?.()).toBeUndefined();
+  } finally {
+    if (before === undefined) delete process.env.GOOSE_DATA_DIR;
+    else process.env.GOOSE_DATA_DIR = before;
+  }
+});
+
+test('an unreadable Goose database reads as empty, and says why', () => {
+  const data = join(root, 'corrupt');
+  mkdirSync(join(data, 'sessions'), { recursive: true });
+  writeFileSync(join(data, 'sessions', 'sessions.db'), randomBytes(8192));
+  const before = process.env.GOOSE_DATA_DIR;
+  process.env.GOOSE_DATA_DIR = data;
+  try {
+    expect(gooseAdapter.home()).toBe(data);
+    expect(gooseAdapter.count()).toBe(0);
+    expect(
+      gooseAdapter.discover({ roots: [root], sinceMs: 0, all: true } as any),
+    ).toEqual([]);
+    // Not "0 sessions": doctor and prepare report the store as unreadable.
+    expect(gooseAdapter.problem?.()).toMatch(/^sessions\.db could not be read: \S/);
   } finally {
     if (before === undefined) delete process.env.GOOSE_DATA_DIR;
     else process.env.GOOSE_DATA_DIR = before;
