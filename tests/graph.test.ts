@@ -1199,7 +1199,7 @@ describe('evidence graph', () => {
         .map((f) => [f.severity, f.problem.slice(0, 30)]),
     ).toEqual([
       ['fix', '`ImageJob` already existed (no'],
-      ['fix', 'only a commit message says thi'],
+      ['check', 'only a commit message says thi'],
     ]);
     expect(r.untagged).toEqual([
       'This sentence has no tag and states something about the code.',

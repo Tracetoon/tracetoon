@@ -1,5 +1,12 @@
 /** Resolve shared source from a locked checkout, never a mutable sibling repo. */
-import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  realpathSync,
+  rmSync,
+} from 'node:fs';
 import { dirname, join, resolve, relative } from 'node:path';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -59,12 +66,33 @@ function hasCommit(revision: string, cwd: string): boolean {
     return false;
   }
 }
+const CHECKOUT_DIFFERS =
+  'Pinned Showtail checkout differs from build-dependencies.json. Preserve it for inspection and recreate the dependency checkout.';
+/** Detached checkout of `revision`, with line endings left exactly as committed. */
+function checkoutPinned(revision: string, cwd: string) {
+  git(['-c', 'core.autocrlf=false', 'checkout', '--quiet', '--detach', revision], cwd);
+}
+/** True when `dir` is the top of its own Git work tree, not a folder inside another one. */
+function isOwnWorkTree(dir: string): boolean {
+  try {
+    return (
+      resolve(git(['rev-parse', '--show-toplevel'], dir)) ===
+      resolve(realpathSync.native(dir))
+    );
+  } catch {
+    return false;
+  }
+}
 /**
  * Check out the pinned Showtail source under `<base>/.tracetoon-deps/Showtail`.
  * `source` (or, in a linked worktree, the main checkout's copy) is only a fast
  * local clone source: it may predate the pin, so a missing pinned commit is
  * fetched from the locked repository. A clone that fails is removed, so the
  * next run starts over instead of finding a half-made checkout.
+ *
+ * When the pin moves (after a pull or merge), an existing checkout that is
+ * clean is moved to the new pin, like `git submodule update`; one with local
+ * changes or untracked files is never touched and still fails verification.
  */
 export function prepareDependencies(source?: string, base = root) {
   const lock = JSON.parse(readFileSync(join(base, 'build-dependencies.json'), 'utf8'));
@@ -96,21 +124,27 @@ export function prepareDependencies(source?: string, base = root) {
         );
       git(['config', 'core.autocrlf', 'false'], target);
       git(['sparse-checkout', 'set', 'packages/agent-traces'], target);
-      git(
-        [
-          '-c',
-          'core.autocrlf=false',
-          'checkout',
-          '--quiet',
-          '--detach',
-          lock.showtail.revision,
-        ],
-        target,
-      );
+      checkoutPinned(lock.showtail.revision, target);
     } catch (error) {
       rmSync(target, { recursive: true, force: true });
       throw error;
     }
+  } else if (!isOwnWorkTree(target)) {
+    // Git would walk up to an enclosing repository (this one) and act on it.
+    throw new Error(CHECKOUT_DIFFERS);
+  } else if (
+    git(['rev-parse', 'HEAD'], target) !== lock.showtail.revision &&
+    !git(['status', '--porcelain', '--untracked-files=all'], target)
+  ) {
+    // The pin moved and nothing local would be lost: fetch it if this clone
+    // (or the stale source it came from) predates it, then move. The checks
+    // below still verify the revision, package tree and a clean tree.
+    if (!hasCommit(lock.showtail.revision, target))
+      git(['fetch', '--quiet', lock.showtail.repository, lock.showtail.revision], target);
+    checkoutPinned(lock.showtail.revision, target);
+    process.stderr.write(
+      `Moved the pinned Showtail checkout to ${lock.showtail.revision} (build-dependencies.json changed).\n`,
+    );
   }
   // Keep dependency bytes stable across developer machines and release hosts.
   if (git(['config', '--get', 'core.autocrlf'], target) !== 'false')
@@ -121,9 +155,7 @@ export function prepareDependencies(source?: string, base = root) {
       lock.showtail.packageTree ||
     git(['status', '--porcelain', '--untracked-files=all'], target)
   )
-    throw new Error(
-      'Pinned Showtail checkout differs from build-dependencies.json. Preserve it for inspection and recreate the dependency checkout.',
-    );
+    throw new Error(CHECKOUT_DIFFERS);
   return {
     name: '@showtail/agent-traces',
     revision: lock.showtail.revision as string,

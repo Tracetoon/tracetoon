@@ -278,7 +278,7 @@ run the lean reviewers on the host's own agent (a toolless claude -p on Claude C
 
 ## `tracetoon review merge`
 
-merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md), capped at 12 lines
+merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md): every claim finding, then omissions up to 12 lines; omissions over that are listed under "Also reported"
 
 | Option | Description |
 | --- | --- |
@@ -316,6 +316,20 @@ create or update the PR with exactly what was rendered
 | `--no-review` | publish a checked brief-path draft without the slim review (only when the user asked for the cheapest run; recorded) |
 | `--accept-open` | publish although the last render listed sentences to fix or brief rows to cover (recorded) |
 | `--dry-run` | check everything and print what publishing would do (gh calls, target, title), without pushing or posting |
+
+## `tracetoon release`
+
+a release's pull requests: what it carries since the previous release
+
+## `tracetoon release prs`
+
+list the pull requests merged since the previous release tag (or --since), grouped like release notes
+
+| Option | Description |
+| --- | --- |
+| `--since <ref>` | start after this tag or commit instead of the newest version tag |
+| `--to <ref>` | end at this commit (default HEAD) |
+| `--offline` | use commit subjects only; no GitHub calls |
 
 ## `tracetoon genre`
 

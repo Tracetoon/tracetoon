@@ -610,6 +610,12 @@ const tagRefs = (inner: string) => inner.split(/\s*[,;]\s*|\s+/).filter(Boolean)
 /** Patch ranges and session ids: citable without a brief row. */
 const LOOSE_REF = /^(?:diff:\d+(?:-\d+)?|h:[0-9a-f]{6,40})$/;
 
+/** A commit ref (`<sha>`, `<sha>#n`, `commit:<sha>#n`). */
+const COMMIT_REF = /^(?:commit:)?[0-9a-f]{7,40}(?:#\d+)?$/;
+/** Prose that credits a statement to the commit message. */
+const ATTRIBUTED =
+  /\bcommit message|\b(?:per|according to) the commit\b|\bthe commit (?:says|notes|reports|states|records|adds|explains)\b/i;
+
 /** Run, test or check results stated in prose. */
 const VALIDATION_CLAIM =
   /\b(\d+\s*(pass|passed|fail|failed|failures?)\b|tests? (pass|passed|fail|failed|ran|run)\b|(passed|passes|passing|failed|failing)\b|untested|not tested|exercised|typecheck(s|ed)?\b|no recorded run)/i;
@@ -726,13 +732,27 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
   for (const unit of proseUnits(body)) {
     const found = [...unit.matchAll(TAG)];
     const clean = unit.replace(TAG, '').trim();
-    if (VALIDATION_CLAIM.test(clean)) validationClaims.push(clean);
     if (!found.length) {
+      if (VALIDATION_CLAIM.test(clean)) validationClaims.push(clean);
       // Short labels and lead-ins ("Changes:", "Start here") state nothing.
       if (clean.split(/\s+/).length >= 5 && !clean.endsWith(':')) untagged.push(clean);
       continue;
     }
     const refs = found.flatMap((m) => tagRefs(m[1]!));
+    // Cited only to commit messages: the PR author's own words. A result or
+    // reason they wrote there may be stated; it never blocks, and an
+    // unattributed one only asks to say it comes from the commit message.
+    const commitOnly = refs.every((r) => COMMIT_REF.test(r));
+    if (VALIDATION_CLAIM.test(clean)) {
+      if (!commitOnly) validationClaims.push(clean);
+      else if (!ATTRIBUTED.test(clean))
+        flags.push({
+          sentence: clean,
+          severity: 'check',
+          problem:
+            'this result comes only from a commit message: say so ("the commit message reports …") so it isn\'t read as a run Tracetoon saw.',
+        });
+    }
     for (const ref of refs) {
       tags++;
       if (!LOOSE_REF.test(ref) && !knownRef(known, ref)) unknown.add(ref);
@@ -834,18 +854,17 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
             '"Previously …" needs a cited row that shows the old code (a change row with `was` or `before`, or the commit sentence that says it); cite it or drop the old behavior.',
         });
     }
-    // PR or issue links, and scope statements, that only a commit message makes.
-    const commitOnly = refs.every((r) => /^(commit:)?[0-9a-f]{7,40}(#\d+)?$/.test(r));
+    // PR or issue links, and scope statements, that only a commit message makes:
+    // the author's words, so a reminder to attribute them, never a block.
     if (
       commitOnly &&
       /(#\d+|\bPR\s*\d+|\bissue\b|not part of)/i.test(clean) &&
-      !/commit message/i.test(clean)
+      !ATTRIBUTED.test(clean)
     )
       flags.push({
         sentence: clean,
-        severity: 'fix',
-        problem:
-          'only a commit message says this: write "the commit message says…" or leave it out.',
+        severity: 'check',
+        problem: 'only a commit message says this: write "the commit message says…".',
       });
   }
   // An absence ("not tested", "no … was run") with no row behind it: the logs

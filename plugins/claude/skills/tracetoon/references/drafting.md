@@ -207,8 +207,10 @@ strips tags and lists untagged sentences and unknown refs.
   the runs or checks.
 - Quote run results exactly as rows give them; never add a count, suite or file
   that no row has (not from a process fact, not a total of rows).
-- Results only in a commit message (rows marked "asserted") are not runs:
-  attribute them to that commit or leave them out.
+- Results only in a commit message (rows marked "asserted") are not runs.
+  The commit message is the author's own account, so you may state one,
+  attributed ("the commit message reports …") and tagged with that commit's
+  ref; the check doesn't block it. Never present it as a run.
 - A check listed with files edited after it did not see those edits. A check
   dated after the last captured edit ran after the last edit the logs show:
   never write "on the final code" or "after all changes".
@@ -258,9 +260,11 @@ strips tags and lists untagged sentences and unknown refs.
   absolute local path or a home directory.
 - Write "the session logs" for what was recorded, never "the logs Tracetoon
   read" or any phrasing about the tool that made the brief.
-- A commit message's or a code comment's claim (a reason, a result, a
-  guarantee) is not a fact: state it only when the diff shows it, else
-  attribute it ("the commit message says …") or drop it.
+- A commit message's claim (a reason, a result, history such as earlier CI
+  failures) is the author's own words: state it attributed ("the commit
+  message says …") and tagged with that commit's ref, or leave it out. Only
+  the diff makes it a fact about the code. A code comment's claim is stated
+  only when the diff shows it, else attributed or dropped.
 - Line matching (matched %, unmatched lines, commits made in sessions) is not
   authorship: no who-wrote-what percentages or counts. Counts of runs or
   failures from `process` are fine as provenance.

@@ -21,6 +21,7 @@ import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
 import { genreCheckCmd, genreListCmd, repoRoot, unknownGenres } from './commands/genre.ts';
 import { genreCatalog } from './comic/genre/load.ts';
+import { releasePrsCmd } from './commands/release.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -481,7 +482,7 @@ export function buildProgram(cwd: string = process.cwd()): {
   review
     .command('merge')
     .description(
-      'merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md), capped at 12 lines',
+      'merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md): every claim finding, then omissions up to 12 lines; omissions over that are listed under "Also reported"',
     )
     .option('--run <id>', 'run id (default: latest)')
     .action((o) => reviewMergeCmd(cwd, { ...g(), ...o }));
@@ -538,6 +539,19 @@ export function buildProgram(cwd: string = process.cwd()): {
       'check everything and print what publishing would do (gh calls, target, title), without pushing or posting',
     )
     .action((o) => publishCmd(cwd, { ...g(), ...o, noReview: o.review === false }));
+
+  const release = program
+    .command('release')
+    .description("a release's pull requests: what it carries since the previous release");
+  release
+    .command('prs')
+    .description(
+      'list the pull requests merged since the previous release tag (or --since), grouped like release notes',
+    )
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releasePrsCmd(cwd, { ...g(), ...o }));
 
   const genre = program
     .command('genre')
