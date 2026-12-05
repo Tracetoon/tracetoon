@@ -161,6 +161,12 @@ export interface TraceAdapter {
   count(): number;
   discover(q: DiscoverQuery): SessionRef[];
   read(ref: SessionRef): TraceSession;
+  /**
+   * Why this agent's store could not be read the last time this process tried
+   * (count and discover still return nothing then), or undefined when it could.
+   * Only adapters over a database have one.
+   */
+  problem?(): string | undefined;
 }
 
 /** The command of a test-runner result whose call is not in the log. */

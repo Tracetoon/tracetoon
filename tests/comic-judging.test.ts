@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import {
   BLIND_DIMENSIONS,
   canonicalPair,
+  checkerPrompt,
   checkProblems,
   creativeGoalMet,
   displayIndex,
@@ -340,6 +341,16 @@ describe('record validation', () => {
     expect(
       checkProblems({ ...check(), issues: [{ severity: 'huge', target: 'x' }] }).length,
     ).toBeGreaterThan(0);
+  });
+});
+
+describe('checker prompt', () => {
+  test('gives the answer as one object with prMeaning and issues beside gates', () => {
+    const p = checkerPrompt('FACTS');
+    expect(p).toContain(
+      'Return ONE JSON object with exactly these top-level keys: {"gates": {"factualIntegrity": {state, reason}, "criticalCommunication": {state, reason}, "essentialText": {state, reason}}, "prMeaning": {state, score, reason}, "issues": [at most 3 of',
+    );
+    expect(p).toContain('prMeaning and issues are siblings of gates, not inside it.');
   });
 });
 

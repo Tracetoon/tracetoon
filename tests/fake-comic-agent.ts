@@ -5,6 +5,8 @@
  *
  * FAKE_COMIC_AUTHOR_FIRST=bad: the author's first reply fails comic check, so
  * a correction round is exercised.
+ * FAKE_COMIC_CHECK=nested-gates: the checker replies in the broken shape seen
+ * on real runs (prMeaning and issues nested in gates, one closing brace short).
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -61,6 +63,14 @@ export function comicReply(prompt: string): string | undefined {
       items: pageText(script).map((words) => ({ panel: null, words, legible: 'yes' })),
       unreadable: [],
     });
+  }
+  if (stage === 'check' && process.env.FAKE_COMIC_CHECK === 'nested-gates') {
+    // The shape real checkers sent: prMeaning and issues inside gates, one closing brace short.
+    const gates = Object.fromEntries(GATES.map((g) => [g, { state: 'pass', reason: 'r' }]));
+    const nested = JSON.stringify({
+      gates: { ...gates, prMeaning: { state: 'assessed', score: 4, reason: 'r' }, issues: [] },
+    });
+    return nested.slice(0, -1);
   }
   if (stage === 'check')
     return JSON.stringify({

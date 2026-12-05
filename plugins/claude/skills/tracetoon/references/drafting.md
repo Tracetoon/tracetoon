@@ -166,7 +166,10 @@ section-per-topic template down as "inventory-like".
   no symbol), not the largest file or the file most commit sentences name.
   At render time Tracetoon links each named function to its lines at the
   submitted commit and each file to the PR's diff, so write plain backticked
-  names, never URLs. What it cannot link reliably stays plain text.
+  names, never URLs. What it cannot link reliably stays plain text. The
+  links Tracetoon generates there are exempt from the leak scan because it
+  built them; a URL you type is scanned like any text, so don't paste
+  source URLs.
 - **Feedback wanted** (required): one line, "Feedback wanted: …?", one
   concrete question for reviewers about a decision or risk in this change
   (a trade-off, a default, a case the change handles one way). `render`

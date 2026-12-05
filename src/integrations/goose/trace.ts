@@ -31,7 +31,7 @@ import type {
   TraceSession,
 } from '../../trace/types.ts';
 import { sawToolCall, sawUnknownTool } from '../../trace/toolCalls.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { openReadOnly, storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 type CommandRecord = Extract<TraceRecord, { kind: 'command' }>;
@@ -204,30 +204,23 @@ const within = (dir: string, root: string) => {
 function mentions(ids: string[], query: DiscoverQuery): Set<string> {
   const found = new Set<string>();
   if (!ids.length) return found;
-  try {
-    const db = openReadOnly(dbPath());
-    if (!db) return found;
-    try {
-      for (const id of ids) {
-        const text = db
-          .all<{ content_json: string }>(
-            'select content_json from messages where session_id = ?',
-            id,
-          )
-          .map((m) => m.content_json)
-          .join('\n');
-        if (
-          mentionsAnyRoot(text, query.roots) ||
-          (query.needles ?? []).some((n) => text.toLowerCase().includes(n.toLowerCase()))
+  // Unreadable: only sessions started in the repository are used.
+  withStore(dbPath(), undefined, (db) => {
+    for (const id of ids) {
+      const text = db
+        .all<{ content_json: string }>(
+          'select content_json from messages where session_id = ?',
+          id,
         )
-          found.add(id);
-      }
-    } finally {
-      db.close();
+        .map((m) => m.content_json)
+        .join('\n');
+      if (
+        mentionsAnyRoot(text, query.roots) ||
+        (query.needles ?? []).some((n) => text.toLowerCase().includes(n.toLowerCase()))
+      )
+        found.add(id);
     }
-  } catch {
-    /* unreadable: only sessions started in the repository are used */
-  }
+  });
   return found;
 }
 
@@ -238,34 +231,17 @@ export const gooseAdapter: TraceAdapter = {
   id: 'goose',
   label: 'Goose',
   home: () => (existsSync(dbPath()) ? gooseDataDir() : undefined),
-  count() {
-    try {
-      const db = existsSync(dbPath()) ? openReadOnly(dbPath()) : undefined;
-      if (!db) return 0;
-      try {
-        return Number(
-          db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0,
-        );
-      } finally {
-        db.close();
-      }
-    } catch {
-      return 0;
-    }
-  },
+  count: () =>
+    withStore(dbPath(), 0, (db) =>
+      Number(db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0),
+    ),
+  problem: () => storeProblem(dbPath()),
   discover(query) {
-    let rows: { id: string; working_dir: string; updated_at: string }[] = [];
-    try {
-      const db = existsSync(dbPath()) ? openReadOnly(dbPath()) : undefined;
-      if (!db) return [];
-      try {
-        rows = db.all('select id, working_dir, updated_at from sessions');
-      } finally {
-        db.close();
-      }
-    } catch {
-      return [];
-    }
+    const rows = withStore<{ id: string; working_dir: string; updated_at: string }[]>(
+      dbPath(),
+      [],
+      (db) => db.all('select id, working_dir, updated_at from sessions'),
+    );
     const recent = rows.filter((r) => {
       const mtimeMs = utc(r.updated_at);
       return !(Number.isFinite(mtimeMs) && mtimeMs < query.sinceMs);
