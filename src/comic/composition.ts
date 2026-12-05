@@ -228,6 +228,20 @@ function corners(f: PanelFrame): string {
     .map(([x, y]) => `(${percent(f.x + x * f.w)}, ${percent(f.y + y * f.h)})`)
     .join(', ');
 }
+/**
+ * The panels with a slanted border, by index: those beside a grid page's
+ * slanted gutter, or with a clipped frame. Undefined for a script without a
+ * composition.
+ */
+export function slantedPanels(script: ComicScript): Set<number> | undefined {
+  const c = resolveComposition(script);
+  if (!c) return undefined;
+  if (c.family !== 'grid') return new Set(c.frames.flatMap((f, i) => (f.clip ? [i] : [])));
+  const motions = script.panels.map((p) => p.motion);
+  const layout = gridLayout(c.signature ?? '', motions, `${c.signature}\0${script.title ?? ''}`, c.title.mode === 'heading' ? 0.14 : 0.025, aspectRatio(pageAspect(script)));
+  return new Set(layout.slants.flatMap((g) => [...g.before, ...g.after]));
+}
+
 export function compositionPrompt(script: ComicScript): string {
   const c = resolveComposition(script);
   if (!c) return '';
