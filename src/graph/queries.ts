@@ -18,6 +18,7 @@ import {
 } from './runHistory.ts';
 import { fileRole as pathRole } from '../digest/build.ts';
 import { PROSE_FILE } from './build.ts';
+import { releaseDoNotSay, releaseSections, type ReleaseEvidence } from '../release/evidence.ts';
 import { isNeighborhood, type BriefLayout } from './layout.ts';
 import { addSearchEvidence, fillSearchLinks } from './searchBrief.ts';
 import { markCommitValues } from './codeEvidence.ts';
@@ -1594,7 +1595,10 @@ export function behaviorRows(
   return out;
 }
 
-export function brief(g: GraphEngine, opts: { freshPass?: boolean } = {}): Section[] {
+export function brief(
+  g: GraphEngine,
+  opts: { freshPass?: boolean; release?: ReleaseEvidence } = {},
+): Section[] {
   return briefParts(g, opts).sections;
 }
 
@@ -1613,6 +1617,8 @@ export function briefParts(
      * read: the graph may predate the check.
      */
     freshPass?: boolean;
+    /** A release run's evidence (`prepare --kind release`): the PRs it ships. */
+    release?: ReleaseEvidence;
   } = {},
 ): {
   sections: Section[];
@@ -2623,6 +2629,15 @@ export function briefParts(
       })),
     ]),
   );
+  // A release PR: the PRs it ships are its content, after the open points and
+  // doNotSay; the session's requests are context, never the PR's purpose.
+  if (opts.release) {
+    sections.splice(2, 0, ...releaseSections(opts.release));
+    sections.find((x) => x.title === 'doNotSay')?.rows.push(...releaseDoNotSay());
+    for (const r of sections.find((x) => x.title === 'requests')?.rows ?? [])
+      if (String(r.kind).startsWith('goal'))
+        r.kind = String(r.kind).replace(/^goal(?:; )?/, '') || 'context';
+  }
   // Key code lines under commit sentences, and commit-vs-code doNotSay rows.
   addSearchEvidence(g, sections, hunkLinks, { codeCells: !isNeighborhood(opts.layout) });
   // A number or name only the commit message states (no added line holds it).

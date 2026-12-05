@@ -3,6 +3,7 @@
  * engine cannot start, the digest is still written (with the trimming rules it
  * had before the graph) and says what is missing.
  */
+import type { ReleaseEvidence } from '../release/evidence.ts';
 import { existsSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
 import { submission } from '../contribution/guidance.ts';
@@ -273,9 +274,13 @@ export function graphBriefParts(
   layout: BriefLayout = 'toon',
   /** A check receipt passed on the submitted content (checks.ts `passOnSubmittedContent`). */
   freshPass = false,
+  /** A release run's evidence (release/evidence.ts `runRelease`). */
+  release?: ReleaseEvidence,
 ): (BriefParts & { hunkLinks: Record<string, string[]> }) | undefined {
   try {
-    return withGraph(graph, (g) => briefParts(g, { layout, freshPass }));
+    return withGraph(graph, (g) =>
+      briefParts(g, { layout: release ? 'toon' : layout, freshPass, release }),
+    );
   } catch {
     return undefined;
   }
@@ -289,11 +294,13 @@ export function graphBrief(
     freshPass?: boolean;
     /** Rethrow a failing brief query instead of returning undefined. */
     strict?: boolean;
+    /** A release run's evidence: the brief lists the PRs it ships (always the toon layout). */
+    release?: ReleaseEvidence;
   } = {},
 ): string | undefined {
   const rowCap = opts.rowCap ?? 60;
   try {
-    if (isNeighborhood(opts.layout))
+    if (isNeighborhood(opts.layout) && !opts.release)
       return withGraph(graph, (g) => {
         const { sections } = briefParts(g, {
           layout: 'neighborhood',
@@ -309,7 +316,9 @@ export function graphBrief(
           : undefined;
         return renderNeighborhood(sections, { budgetTokens: budget.tokens, targetChars });
       }).trimEnd();
-    const sections = withGraph(graph, (g) => brief(g, { freshPass: opts.freshPass }));
+    const sections = withGraph(graph, (g) =>
+      brief(g, { freshPass: opts.freshPass, release: opts.release }),
+    );
     return toToon(sections, { rowCap }).trimEnd();
   } catch (e) {
     if (opts.strict) throw e;

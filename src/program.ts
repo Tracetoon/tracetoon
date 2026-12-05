@@ -316,6 +316,11 @@ export function buildProgram(cwd: string = process.cwd()): {
       'evidence brief layout for this run: toon (default), neighborhood or neighborhood-wide; later commands use it',
     )
     .option(
+      '--kind <kind>',
+      'pr (default) or release: a release PR is described from the pull requests it ships since the previous release (tracetoon release prs), not from the session; refreshes keep it',
+    )
+    .option('--since <ref>', 'with --kind release: start after this tag or commit instead of the newest version tag')
+    .option(
       '--graph-search <mode>',
       'search links in the evidence graph (SKILL "Graph search:"): fulltext (default; bm25 is an alias) or none; refreshes of the run keep it',
     )

@@ -729,6 +729,21 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
   const validationClaims: string[] = [];
   const unbackedNames: BriefApplied['unbackedNames'] = [];
   const rows = refTexts(b);
+  // A release PR's title or summary can carry result words ("Fix a failing
+  // test"): restating it, cited to that PR or its group, is not a run claim.
+  const releaseRows = [...rowsOf(b, 'releasedPrs'), ...rowsOf(b, 'releaseGroups')];
+  const quotesReleasedPr = (clean: string, found: RegExpMatchArray[]) => {
+    const refs = found.flatMap((m) => tagRefs(m[1]!));
+    if (!refs.length || !refs.every((r) => /^R[PG]\d+$/.test(r))) return false;
+    const said = VALIDATION_CLAIM.exec(clean)?.[0].toLowerCase();
+    if (!said) return false;
+    const groupPrs = releaseRows
+      .filter((r) => refs.includes(String(r.ref)) && Array.isArray(r.prs))
+      .flatMap((r) => (r.prs as unknown[]).map(String));
+    return releaseRows
+      .filter((r) => refs.includes(String(r.ref)) || groupPrs.includes(String(r.ref)))
+      .some((r) => `${String(r.title ?? '')} ${String(r.summary ?? '')}`.toLowerCase().includes(said));
+  };
   for (const unit of proseUnits(body)) {
     const found = [...unit.matchAll(TAG)];
     const clean = unit.replace(TAG, '').trim();
@@ -744,7 +759,7 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
     // unattributed one only asks to say it comes from the commit message.
     const commitOnly = refs.every((r) => COMMIT_REF.test(r));
     if (VALIDATION_CLAIM.test(clean)) {
-      if (!commitOnly) validationClaims.push(clean);
+      if (!commitOnly && !quotesReleasedPr(clean, found)) validationClaims.push(clean);
       else if (!ATTRIBUTED.test(clean))
         flags.push({
           sentence: clean,
@@ -1034,9 +1049,28 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
   for (const r of rowsOf(b, 'requests'))
     if (String(r.kind ?? '').startsWith('goal') && !cited(r.ref))
       uncovered.push(`${String(r.ref)} (the goal): ${clipped(String(r.text ?? ''))}`);
+  // A release PR: the range row, and each released PR itself or through its group.
+  const released = rowsOf(b, 'releasedPrs');
+  if (released.length) {
+    if (!cited('RV1')) uncovered.push('RV1 (the release): say what it carries and since when');
+    const groupOfPr = new Map<string, string>();
+    for (const g of rowsOf(b, 'releaseGroups'))
+      for (const pr of Array.isArray(g.prs) ? g.prs : []) groupOfPr.set(String(pr), String(g.ref));
+    for (const r of released) {
+      const group = groupOfPr.get(String(r.ref));
+      if (!cited(r.ref) && !(group && cited(group)))
+        uncovered.push(`${String(r.ref)}: ${clipped(String(r.title ?? ''))}`);
+    }
+  }
   flags.push(...bodyFlags(body, b, cites));
   flags.push(...requestFlags(body, b));
-  let text = body.replace(TAG, '');
+  // Tags never reach readers, except a released PR's, which becomes its link: [RP12] → (#12).
+  let text = body.replace(TAG, (_m, inner: string) => {
+    const prs = tagRefs(inner)
+      .filter((r) => /^RP\d+$/.test(r))
+      .map((r) => `#${r.slice(2)}`);
+    return prs.length ? ` (${prs.join(', ')})` : '';
+  });
   // The section brings its own heading: drop a writer's heading right above the marker.
   text = text.replace(
     new RegExp(String.raw`^#{1,6}[^\n]*\n(\s*\n)*(?=${VALIDATION_MARKER})`, 'm'),
