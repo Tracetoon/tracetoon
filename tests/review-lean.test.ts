@@ -748,7 +748,14 @@ describe('review plan', () => {
   });
 
   test('lens c and d packets keep omissions to what a reviewer needs', () => {
-    const base = { runId: 'r1', title: 'Greet', body: 'Adds greet.', patch: branchy + '\n', fingerprint: 'f', brief: [] as any };
+    const base = {
+      runId: 'r1',
+      title: 'Greet',
+      body: 'Adds greet.',
+      patch: branchy + '\n',
+      fingerprint: 'f',
+      brief: [] as any,
+    };
     for (const lens of ['c', 'd'] as const) {
       const t = leanPacket({ ...base, lens }).text;
       expect(t).toContain(OMISSION_SCOPE);
@@ -775,7 +782,9 @@ describe('review plan', () => {
     const mixed = recheckNext(run, plan, [claim, omission]);
     expect(mixed).toMatch(/^apply review-findings-merged\.md in ONE edit pass/);
     expect(mixed).toContain('fix or reject every flagged claim; omissions are advisory');
-    expect(recheckNext(run, plan, [])).toBe('tracetoon finish --run r1 (it says when to publish)');
+    expect(recheckNext(run, plan, [])).toBe(
+      'tracetoon finish --run r1 (it says when to publish)',
+    );
   });
 
   test('prepare-style plan: lens passes from distinct reviewers, model and effort enforced', () => {
