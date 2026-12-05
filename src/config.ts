@@ -40,6 +40,8 @@ export interface Config {
   genre: string;
   /** Draw the "made with Tracetoon" footer bar under each comic. `false` leaves it off. */
   comicCredit: boolean;
+  /** Link the "Where to start" line to the submitted code. `false` keeps it plain. */
+  reviewLinks: boolean;
   /** Use Tracetoon for PRs at all. Off here, or in any other switch, wins. */
   enabled: boolean;
   /** Updates: `off` never looks, `notify` says so when a newer release exists, `install` also installs it. */
@@ -64,6 +66,7 @@ export const DEFAULTS: Config = {
   style: 'auto',
   genre: 'auto',
   comicCredit: true,
+  reviewLinks: true,
   autoUpdate: 'notify',
   updateChannel: 'latest',
 };
@@ -135,6 +138,10 @@ export function loadConfig(root?: string): Config {
     // Either the user or the repo can turn the comic credit off; hand-written
     // config files may say "false" as a string.
     comicCredit: ![user.comicCredit, repo.comicCredit].some(
+      (v) => (v as unknown) === false || (v as unknown) === 'false',
+    ),
+    // Likewise either can keep the "Where to start" line plain.
+    reviewLinks: ![user.reviewLinks, repo.reviewLinks].some(
       (v) => (v as unknown) === false || (v as unknown) === 'false',
     ),
     imageConsent: user.imageConsent ?? DEFAULTS.imageConsent,

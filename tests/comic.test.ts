@@ -579,6 +579,28 @@ describe('comic end to end', () => {
     expect(pub.json.message).not.toContain('Comic');
   });
 
+  test('render links the Where to start line to the submitted code unless reviewLinks is false', () => {
+    const { repo, runDir } = prepared();
+    expect(cli(repo.root, 'config', 'set', 'comic', 'off').code).toBe(0);
+    // The verified target repository, as `context` records it online.
+    const ctxPath = join(runDir, 'context.json');
+    const ctx = JSON.parse(readFileSync(ctxPath, 'utf8'));
+    writeFileSync(ctxPath, JSON.stringify({ ...ctx, target: { repo: 'acme/demo' } }));
+    const pointer = 'Where to start: `greet` in `src/greet.ts`.';
+    writeFileSync(
+      join(runDir, 'body.md'),
+      `## Summary\nAdds a greeting helper.\n\n${pointer}\n`,
+    );
+    const head = git(repo.root, ['rev-parse', 'HEAD']).stdout.trim();
+    expect(cli(repo.root, 'render').code).toBe(0);
+    expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(
+      `Where to start: [\`greet\`](https://github.com/acme/demo/blob/${head}/src/greet.ts#L1-L3) in [\`src/greet.ts\`](https://github.com/acme/demo/blob/${head}/src/greet.ts).`,
+    );
+    expect(cli(repo.root, 'config', 'set', 'reviewLinks', 'false').code).toBe(0);
+    expect(cli(repo.root, 'render').code).toBe(0);
+    expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(pointer);
+  });
+
   test('an expected comic with a ready route must be drawn or skipped with a reason', () => {
     const { repo } = prepared();
     env.TRACETOON_CODEX_BIN = FAKE_CODEX;

@@ -21,7 +21,6 @@ import { hookTargets, installHooks, type HookChange } from '../hook/install.ts';
 import { INTEGRATIONS, integration, skillTargets } from '../integrations/registry.ts';
 import { findSh, fixSh, type ShFix } from '../hook/windowsSh.ts';
 import { selfProgram } from '../util/userCommand.ts';
-import { skillInstalls } from './doctor.ts';
 import { codedError, emit, UserError, type OutOpts } from './output.ts';
 
 export interface SetupOpts extends OutOpts {
@@ -43,8 +42,7 @@ const CACHED_BINARY = /^bin\/tracetoon-(?:windows|linux|darwin)-/;
 /** The skill folder this runtime shipped with: next to it, or an installed copy of the same build. */
 export function skillSource(): string | undefined {
   const here = skillDir();
-  if (here && existsSync(join(here, 'SKILL.md'))) return here;
-  return skillInstalls().find((i) => i.matchesRuntime)?.dir;
+  return here && existsSync(join(here, 'SKILL.md')) ? here : undefined;
 }
 
 /** Each file under `dir` (forward-slash relative path) with its SHA-256. */
