@@ -5,8 +5,14 @@
  *
  * Findings are deduplicated by normalized quote (near-duplicate quotes too;
  * omissions without a quote by their evidence refs), the strongest verdict
- * wins, claims come before omissions (contradicted > overstated > unsupported
- * > missing), and the list is capped.
+ * wins, and claims come before omissions (contradicted > overstated >
+ * unsupported > missing).
+ *
+ * The cap keeps the one edit pass short, but it never hides a finding: every
+ * claim finding (a sentence a reviewer says is wrong) is always in the list,
+ * however many there are, and omissions fill what is left of the cap. The
+ * omissions over it are written below the list under "Also reported", one
+ * line each, and counted in the head line, so the drafter still sees them.
  */
 import type { LeanFinding } from './leanReview.ts';
 
@@ -36,12 +42,15 @@ export interface MergedFinding {
 }
 
 export interface MergedList {
+  /** Findings to apply this pass: every claim, then omissions up to the cap. */
   items: MergedFinding[];
+  /** Omissions over the cap, written under "Also reported"; never a claim. */
+  deferred: MergedFinding[];
   /** Findings across all passes before dedupe (already-fixed claims excluded). */
   total: number;
   /** Duplicates folded into another line. */
   duplicates: number;
-  /** Lines left out over the cap. */
+  /** How many findings are in `deferred` (over the cap, still written to the file). */
   dropped: number;
   /** Claim findings whose quote is no longer in the body. */
   fixed: number;
@@ -140,11 +149,18 @@ export function mergeFindings(
         a.i - b.i,
     )
     .map((x) => x.m);
+  // Claims are never cut by the cap: a wrong sentence left in the body costs
+  // more than a longer list. Omissions fill what is left of it.
+  const claims = order.filter((m) => m.kind !== 'omission');
+  const omissions = order.filter((m) => m.kind === 'omission');
+  const room = Math.max(0, cap - claims.length);
+  const deferred = omissions.slice(room);
   return {
-    items: order.slice(0, cap),
+    items: [...claims, ...omissions.slice(0, room)],
+    deferred,
     total,
     duplicates,
-    dropped: Math.max(0, order.length - cap),
+    dropped: deferred.length,
     fixed,
     passes: sources.map((s) => s.label),
     cap,
@@ -176,12 +192,26 @@ export function mergedLine(m: MergedFinding, i: number): string {
     .join(' — ');
 }
 
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+
+/** `3 claims, 9 omissions`: findings counted by kind. */
+export function countByKind(items: MergedFinding[]): string {
+  const omissions = items.filter((m) => m.kind === 'omission').length;
+  const claims = items.length - omissions;
+  return [claims ? plural(claims, 'claim') : '', omissions ? plural(omissions, 'omission') : '']
+    .filter(Boolean)
+    .join(', ');
+}
+
 export function mergedMarkdown(runId: string, list: MergedList): string {
+  const kinds = countByKind(list.items);
   const head = [
-    `${list.items.length} finding(s) from ${list.passes.length} pass(es) (${list.passes.join(', ') || 'none'})`,
+    `${list.items.length} finding(s)${kinds ? ` (${kinds})` : ''} from ${list.passes.length} pass(es) (${list.passes.join(', ') || 'none'})`,
     list.duplicates ? `${list.duplicates} duplicate(s) merged` : '',
     list.fixed ? `${list.fixed} already fixed (quote gone from the body)` : '',
-    list.dropped ? `${list.dropped} more dropped over the cap of ${list.cap}` : '',
+    list.deferred.length
+      ? `${list.deferred.length} more over the cap of ${list.cap} (${countByKind(list.deferred)}), listed under "Also reported"`
+      : '',
   ]
     .filter(Boolean)
     .join('; ');
@@ -194,6 +224,16 @@ export function mergedMarkdown(runId: string, list: MergedList): string {
       : 'Nothing to fix.',
     '',
     ...list.items.map(mergedLine),
+    ...(list.deferred.length
+      ? [
+          '',
+          '## Also reported (not required this pass)',
+          '',
+          `Omissions over the cap of ${list.cap}. Read each; add one only when it matters more than an omission above and an added (\`+\`) diff line or brief row shows it.`,
+          '',
+          ...list.deferred.map((m, i) => mergedLine(m, list.items.length + i)),
+        ]
+      : []),
     '',
   ].join('\n');
 }
