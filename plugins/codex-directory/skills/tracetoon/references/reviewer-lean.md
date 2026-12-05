@@ -21,7 +21,8 @@ symbol's callers). Do not read other run files, the brief query, or guides.
    - conditions and defaults the body drops or states wrongly;
    - a file or function named for a behavior vs the hunk's owning symbol;
    - "new"/"added" for a symbol missing from `new:` (newSymbols);
-   - a fact only a commit message states (commitMessages) written as fact;
+   - a fact only a commit message states (commitMessages) written as fact
+     (attributed to the commit message, it is the author's account: fine);
    - "the user asked for…" vs the verbatim requests (background rows are
      context, not this PR's request);
    - test claims vs the assertion lines actually shown;
