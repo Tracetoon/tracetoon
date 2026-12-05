@@ -932,6 +932,7 @@ async function reviewRunAll(cwd: string, opts: ReviewRunOptions): Promise<void> 
             mergedPath: merged.path,
             merged: {
               items: merged.items,
+              deferred: merged.deferred,
               total: merged.total,
               duplicates: merged.duplicates,
               dropped: merged.dropped,
