@@ -72,7 +72,8 @@ describe('genres take turns', () => {
   });
 
   test('a refreshed PR keeps its genre while it still takes turns', () => {
-    const history = [{ genre: 'anime-fantasy' }];
+    // Every ready genre but space opera was used recently, so space opera is next.
+    const history = [{ genre: 'anime-fantasy' }, { genre: 'anime-scifi' }];
     expect(genreOptions([], { history })[0]!.id).toBe('space-opera');
     expect(genreOptions([], { history, keep: 'anime-fantasy' })[0]!.id).toBe('anime-fantasy');
     // A kept genre that left the rotation gives way to the next turn.

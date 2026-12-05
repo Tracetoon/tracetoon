@@ -1,0 +1,3192 @@
+[
+  {
+    "id": "as-001",
+    "name": "The red one is three times faster",
+    "allusion": "A rival ace's custom machine is the same model as everyone else's, only painted red, and it is famously three times faster for it ('Same build, red paint: three times the throughput').",
+    "cues": [
+      "One red mecha streaking past a line of identical drab ones",
+      "Speed lines three times longer behind the red machine",
+      "A grunt pilot gaping at a radar readout"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Red_Ones_Go_Faster"
+    },
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "M11",
+      "N25",
+      "P34",
+      "M15",
+      "U13",
+      "U15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "as-002",
+    "name": "The missile circus",
+    "allusion": "A fighter loops and corkscrews through dozens of missiles whose smoke trails curl into a giant tangle of spaghetti, and comes out the other side.",
+    "cues": [
+      "Dozens of missiles with curling white smoke trails",
+      "One small fighter threading through the gaps",
+      "Pilot's calm face in the canopy"
+    ],
+    "series": "The Super Dimension Fortress Macross",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Ichir%C5%8D_Itano"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M05",
+      "M09",
+      "M12",
+      "M17",
+      "U03",
+      "U04",
+      "U16"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "as-003",
+    "name": "The idol song that stops a war",
+    "allusion": "In the middle of a space battle a young idol sings a pop song over every speaker, and the giant alien warriors drop their weapons in confusion.",
+    "cues": [
+      "Idol on a stage floating amid battle",
+      "Musical notes drifting over enemy fleets",
+      "Huge warriors frozen mid-attack, baffled"
+    ],
+    "series": "Macross: Do You Remember Love?",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Lynn_Minmay"
+    },
+    "suits": [
+      "M23",
+      "M24",
+      "N07",
+      "N08",
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "U24"
+    ],
+    "requires": [
+      "song_as_weapon"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "as-004",
+    "name": "Name, machine, launching!",
+    "allusion": "Strapped onto the carrier's catapult, the rookie announces himself to the bridge with a cheery 'launching!' and is flung into space ('Hotfix, launching!').",
+    "cues": [
+      "Robot crouched on a glowing catapult rail",
+      "Launch lights running down the deck",
+      "Pilot calling out with one hand raised"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ciatr.jp/topics/35305"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "as-005",
+    "name": "Not even my father ever scolded me",
+    "allusion": "A gifted teenage pilot who skipped a sortie is called out by his young captain and protests that nobody, not even his own father, has ever disciplined him; the captain is unmoved.",
+    "cues": [
+      "Young captain glaring with a rolled-up report",
+      "Rookie pilot recoiling in wounded disbelief",
+      "Bridge crew pretending not to watch"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Amuro_Ray"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "P05",
+      "M01",
+      "M02"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "as-006",
+    "name": "The visit just to laugh at you",
+    "allusion": "A smug man in sunglasses visits a beaten rival only to announce that he came specifically to laugh at him.",
+    "cues": [
+      "Smirking figure in dark sunglasses",
+      "Arms folded, leaning in a doorway",
+      "Rival slumped beside a failed project"
+    ],
+    "series": "Mobile Suit Zeta Gundam",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-came-here-to-laugh-at-you"
+    },
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "N03",
+      "N04",
+      "N10",
+      "N25"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "as-007",
+    "name": "The rival in sunglasses with a new name",
+    "allusion": "The famous masked rival returns with a new name and a pair of sunglasses, and everyone on his new team politely pretends not to recognise him ('Totally different contributor').",
+    "cues": [
+      "The same officer, now in dark sunglasses",
+      "A name tag with an obviously new name",
+      "Teammates exchanging knowing side-eye"
+    ],
+    "series": "Mobile Suit Zeta Gundam",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Char_Aznable"
+    },
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "P30"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "as-008",
+    "name": "The legs are just decoration",
+    "allusion": "A pilot complains his new machine was delivered without legs; the mechanic insists it already runs at full performance, the legs are just decoration, and the brass simply don't understand that ('Tests are just decoration').",
+    "cues": [
+      "Legless mecha floating on a gantry, wires dangling at the hips",
+      "Mechanic with a clipboard shrugging confidently",
+      "Ace pilot pointing at the missing legs"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%AA%E3%83%B3%E3%82%B0"
+    },
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M13",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "as-009",
+    "name": "Everyone pushes the falling rock",
+    "allusion": "One stubborn pilot braces his robot against a falling asteroid to shove it away, and one by one pilots from both sides fly in and push beside him.",
+    "cues": [
+      "A lone mecha with both palms flat against a huge rock",
+      "More mecha, friend and foe, arriving to push too",
+      "Glowing planet below"
+    ],
+    "series": "Mobile Suit Gundam: Char's Counterattack",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Char%27s_Counterattack"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M13",
+      "M21",
+      "M30",
+      "M01"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-010",
+    "name": "No one likes to admit the mistakes of their youth",
+    "allusion": "A suave rival, told his raw recruits blundered, sighs that nobody wants to admit the mistakes of their own youth ('...like my first commit').",
+    "cues": [
+      "Masked officer turning away with a rueful smile",
+      "Gloved hand raised to his helmet",
+      "A smoking wreck on a screen behind him"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ciatr.jp/topics/35305"
+    },
+    "suits": [
+      "M13",
+      "N03",
+      "N04",
+      "N10",
+      "N25",
+      "M01",
+      "M04",
+      "M12"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-011",
+    "name": "The rally chant roared back",
+    "allusion": "A ruler on a giant stage ends a fiery speech with a two-word chant, and a stadium of soldiers roars it back with raised fists.",
+    "cues": [
+      "Speaker at a podium under a gigantic banner",
+      "A sea of raised fists",
+      "The chant lettered huge across the crowd"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Suit_Gundam"
+    },
+    "suits": [
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N03",
+      "N04",
+      "N10",
+      "N25"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-012",
+    "name": "The plane turned into a robot!",
+    "allusion": "A rookie pulls the wrong lever mid-flight and his fighter jet unfolds legs, then arms, while he yells that the plane just turned into a robot.",
+    "cues": [
+      "Jet fighter half-unfolded into a walking robot",
+      "Startled pilot gripping the stick",
+      "Legs stomping down on a city street"
+    ],
+    "series": "The Super Dimension Fortress Macross",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Transforming_Mecha"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "U07",
+      "U16",
+      "U19"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-013",
+    "name": "The last shot without a head",
+    "allusion": "The hero's robot, missing its head and an arm, stands in the wreckage and fires its rifle straight up for the winning shot, a pose so famous a life-size statue copied it.",
+    "cues": [
+      "Headless one-armed robot aiming a rifle straight upward",
+      "Beam lancing into the sky",
+      "Sparks pouring from the empty neck"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%28%E6%9E%B6%E7%A9%BA%E3%81%AE%E5%85%B5%E5%99%A8%29"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M15",
+      "P06",
+      "P23",
+      "U12",
+      "U14"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-014",
+    "name": "Shrieking at culture shock",
+    "allusion": "Giant alien warriors raised without art or music witness something as ordinary as a pop song or a cup of tea and recoil, shrieking their own word for 'this culture is unbelievable' in horror and awe.",
+    "cues": [
+      "Hulking soldiers clutching their heads in shock",
+      "A tiny pop-culture item glowing on a screen",
+      "Shock lines all around"
+    ],
+    "series": "The Super Dimension Fortress Macross",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%83%87%E3%82%A3"
+    },
+    "suits": [
+      "N03",
+      "N04",
+      "N10",
+      "N25",
+      "N22",
+      "M23",
+      "M24",
+      "N07"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "as-015",
+    "name": "A grunt variant for every terrain",
+    "allusion": "The humble mass-produced grunt robot comes in an endless line of variants: desert, snow, underwater, high-mobility, commander horn, every one a fan favourite.",
+    "cues": [
+      "A row of near-identical green grunt mecha in different gear",
+      "One wearing flippers, one wearing skis",
+      "A commander version with a single horn"
+    ],
+    "series": "Mobile Suit Gundam",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Zaku"
+    },
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M01",
+      "M04",
+      "M12",
+      "M29",
+      "M09",
+      "U12",
+      "U13",
+      "U14",
+      "U29"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-016",
+    "name": "The soldier who keeps surviving",
+    "allusion": "A silent, stone-faced trooper is left behind, betrayed and written off in every episode, and walks out of the wreckage every time.",
+    "cues": [
+      "Expressionless soldier climbing out of a smoking cockpit",
+      "A 'missing, presumed lost' notice behind him",
+      "Squadmates staring in disbelief"
+    ],
+    "series": "Armored Trooper VOTOMS",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Armored_Trooper_VOTOMS"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M01",
+      "M12"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-017",
+    "name": "All hail the new ruler",
+    "allusion": "A fervent officer and a hall full of nobles chant 'All hail!' at a new ruler on a throne, even when the ruler is plainly up to something.",
+    "cues": [
+      "Masked or caped ruler on a raised throne",
+      "Rows of nobles with arms thrown up",
+      "Banner reading ALL HAIL"
+    ],
+    "series": "Code Geass: Lelouch of the Rebellion",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Code_Geass"
+    },
+    "suits": [
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N03",
+      "N04",
+      "N10",
+      "N25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "as-018",
+    "name": "The pilot who fights with his song",
+    "allusion": "A rock singer flies into battle in a fighter steered with a guitar, refuses to fire a single shot and blasts the enemy with speakers instead ('Listen to my changelog!').",
+    "cues": [
+      "Fighter pilot strumming a guitar-shaped control stick",
+      "Speaker pods stuck to enemy robots",
+      "Furious squadron leader on the radio"
+    ],
+    "series": "Macross 7",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Macross_7"
+    },
+    "suits": [
+      "M24",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M06",
+      "M19",
+      "N26",
+      "P21",
+      "U29"
+    ],
+    "requires": [
+      "song_as_weapon"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-019",
+    "name": "An order that works only once per person",
+    "allusion": "A schemer can make anyone obey one spoken command by meeting their eyes, but only once per person, so every order has to be chosen very carefully.",
+    "cues": [
+      "Schemer pointing at a guard with one eye glowing",
+      "Guard's eyes ringed with red, nodding blankly",
+      "A ledger of names already ticked off"
+    ],
+    "series": "Code Geass: Lelouch of the Rebellion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Code_Geass"
+    },
+    "suits": [
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N03",
+      "N04",
+      "N10",
+      "N25"
+    ],
+    "requires": [
+      "one_shot_command_power"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-020",
+    "name": "The mascot suit that is secretly a war machine",
+    "allusion": "A soldier stuck at a civilian job builds a fluffy theme-park mascot costume that is secretly fully armoured, and it only ever says one squeaky word.",
+    "cues": [
+      "Round teddy-bear mascot holding a riot shield",
+      "Speech bubble with a single squeaky word",
+      "Thugs fleeing in terror"
+    ],
+    "series": "Full Metal Panic? Fumoffu",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Full_Metal_Panic%3F_Fumoffu"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M01",
+      "M12",
+      "M15",
+      "P06"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-021",
+    "name": "The immortal witch who lives on pizza",
+    "allusion": "An ancient, all-knowing immortal moves into a schemer's room and mostly orders pizza on his account while hugging a plush mascot.",
+    "cues": [
+      "Lounging immortal with a stack of pizza boxes",
+      "A big round plush toy under one arm",
+      "Takeout boxes piling up on the schemer's command table"
+    ],
+    "series": "Code Geass: Lelouch of the Rebellion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/C.C._(Code_Geass)"
+    },
+    "suits": [
+      "P08",
+      "P25",
+      "P28"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-022",
+    "name": "The suspicious locker gets blown up",
+    "allusion": "A soldier attending high school finds his shoe locker has been tampered with and, assuming a bomb, detonates it; it held a fan letter.",
+    "cues": [
+      "Stern student crouched behind cover with a detonator",
+      "Shoe locker door blasted open",
+      "Fluttering scraps of a fan-letter envelope"
+    ],
+    "series": "Full Metal Panic? Fumoffu",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Full_Metal_Panic%3F_Fumoffu_episodes"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M01",
+      "M12"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "as-023",
+    "name": "Self-destructing is not a bad plan either",
+    "allusion": "A stoic teenage pilot treats blowing up his own machine as a perfectly reasonable option, presses the button, and somehow turns up again a few episodes later.",
+    "cues": [
+      "Calm pilot thumbing a self-destruct switch",
+      "Huge explosion with the pilot's silhouette walking out",
+      "Teammates facepalming"
+    ],
+    "series": "Mobile Suit Gundam Wing",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Suit_Gundam_Wing"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "as-024",
+    "name": "If the king doesn't lead",
+    "allusion": "A young commander insists on taking the front line himself because a king who will not move first cannot expect anyone to follow.",
+    "cues": [
+      "Chess king piece in a gloved hand",
+      "Commander striding ahead of his troops",
+      "Advisers trying to pull him back"
+    ],
+    "series": "Code Geass: Lelouch of the Rebellion",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Code_Geass"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "M01",
+      "M02",
+      "M14"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "as-025",
+    "name": "Disable, never destroy",
+    "allusion": "A gentle ace with flawless aim fires a volley that removes every enemy robot's head, arms and weapons at once without touching a single cockpit.",
+    "cues": [
+      "Winged robot firing all weapons in a fan of beams",
+      "Enemy robots losing heads and arms, pilots unhurt",
+      "Floating severed rifles"
+    ],
+    "series": "Mobile Suit Gundam SEED",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://mechabay.com/kira-yamato"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "P05",
+      "U10",
+      "U18",
+      "U20"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-026",
+    "name": "The bouncing ball robot",
+    "allusion": "A round little robot ball with flapping ear lids bounces around the ship repeating its own name, and somehow always knows where the trouble is.",
+    "cues": [
+      "Basketball-sized round robot with flapping lids",
+      "Bouncing off a console",
+      "Speech bubble repeating its name"
+    ],
+    "series": "Mobile Suit Gundam SEED (and the original Mobile Suit Gundam)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Lacus_Clyne"
+    },
+    "suits": [
+      "M02",
+      "M04",
+      "M05",
+      "M06",
+      "P08",
+      "P25",
+      "P28",
+      "M09"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-027",
+    "name": "The referee drops from orbit",
+    "allusion": "Before every sanctioned robot battle a referee capsule slams down from the sky, a little umpire robot pops out and declares the rules, then calls the result.",
+    "cues": [
+      "Glowing capsule crater in the middle of the arena",
+      "Small umpire robot raising a flag",
+      "Two beast-shaped mecha squaring off"
+    ],
+    "series": "Zoids: New Century",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Zoids:_New_Century"
+    },
+    "suits": [
+      "N19",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M06",
+      "M19",
+      "N26",
+      "U05",
+      "U25"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-028",
+    "name": "I am the robot",
+    "allusion": "A grim young pilot answers every question about his purpose by declaring that he is, himself, the robot ('I am the build').",
+    "cues": [
+      "Stern teen pilot hand on his chest",
+      "His mecha looming behind him like a shadow",
+      "Baffled questioner"
+    ],
+    "series": "Mobile Suit Gundam 00",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Suit_Gundam_00"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M20"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "as-029",
+    "name": "Keep going, don't you stop",
+    "allusion": "An exhausted gang leader collapses face down, one arm stretched forward, and tells his crew to keep going no matter what ('...so don't stop the pipeline').",
+    "cues": [
+      "Leader sprawled face down, finger pointing ahead",
+      "A small flower motif behind him",
+      "Crew members charging past"
+    ],
+    "series": "Mobile Suit Gundam: Iron-Blooded Orphans",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dont-you-ever-stop"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "N23",
+      "M09",
+      "M12",
+      "M17",
+      "M25",
+      "U24"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "as-030",
+    "name": "Not this again",
+    "allusion": "A towering emperor's weary scowl, captioned as a groan that the same thing is happening yet again.",
+    "cues": [
+      "Huge stern monarch glaring down",
+      "Subtitle bar with a tired groan",
+      "The same disaster repeating behind him"
+    ],
+    "series": "Code Geass: Lelouch of the Rebellion R2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/notto-disu-shitto-agen"
+    },
+    "suits": [
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N04"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-031",
+    "name": "Another masked rival in red",
+    "allusion": "Every new saga introduces a mysterious masked ace in a red or custom machine, and fans sigh that it is the same kind of rival yet again.",
+    "cues": [
+      "Masked pilot with a cape in a red mecha",
+      "A lineup of near-identical masked rivals behind him",
+      "Hero groaning 'not another one'"
+    ],
+    "series": "Gundam metaseries (Unicorn, SEED, Wing, 00 and others)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Char_Clone"
+    },
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "M11",
+      "N25",
+      "P34",
+      "U15"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "as-032",
+    "name": "Retreat gains one, advancing gains two",
+    "allusion": "A shy pilot repeats her mother's motto that running away earns one thing but pressing forward earns two, and uses it to charge into every bad idea.",
+    "cues": [
+      "Timid pilot clenching her fists",
+      "Motto written large behind her",
+      "Robot stepping forward into a duel"
+    ],
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E6%B0%B4%E6%98%9F%E3%81%AE%E9%AD%94%E5%A5%B3"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "P05"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-033",
+    "name": "The model kit is the mecha",
+    "allusion": "Hobbyists pit their plastic robot kits against each other on a battle arena, and how carefully each kit was built, sanded and painted decides how well it fights.",
+    "cues": [
+      "Hand-sized robot kit on a glowing arena table",
+      "Leftover plastic runners and a hobby knife",
+      "Two builders leaning over the arena"
+    ],
+    "series": "Gundam Build Fighters",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Gundam_Build_Fighters"
+    },
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "U11",
+      "U15"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-034",
+    "name": "The idol's sparkle pose",
+    "allusion": "A pop idol on a space colony throws a signature hand sign beside one eye with a sparkle sound effect, and the whole fleet copies it.",
+    "cues": [
+      "Idol winking with a three-finger hand sign by her eye",
+      "A star-shaped sparkle effect",
+      "A row of pilots awkwardly copying the pose"
+    ],
+    "series": "Macross Frontier",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ranka-lees-kira-pose"
+    },
+    "suits": [
+      "M23",
+      "M24",
+      "N07",
+      "N08",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "P21",
+      "U05",
+      "U09",
+      "U25",
+      "U30"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-035",
+    "name": "Settle it with a robot duel",
+    "allusion": "At a pilot academy every dispute between students is settled by a formal robot duel with stakes agreed up front; whoever snaps the other machine's head antenna first wins, and the loser must do what the winner asks.",
+    "cues": [
+      "Two robots facing off in an arena dome",
+      "A snapped-off head antenna spinning through the air",
+      "Students betting from the observation gallery"
+    ],
+    "series": "Mobile Suit Gundam: The Witch from Mercury",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E6%B0%B4%E6%98%9F%E3%81%AE%E9%AD%94%E5%A5%B3"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "M25",
+      "P12",
+      "U25"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-036",
+    "name": "Armed intervention to end all wars",
+    "allusion": "A secret organisation announces it will end every war on Earth by attacking anyone who starts one, which makes it the busiest combatant on the planet.",
+    "cues": [
+      "Four sleek robots descending through clouds",
+      "A global broadcast announcement",
+      "World leaders staring at the screen in dismay"
+    ],
+    "series": "Mobile Suit Gundam 00",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Suit_Gundam_00"
+    },
+    "suits": [
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "P32",
+      "N27"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "as-037",
+    "name": "The ace who lives in his cockpit",
+    "allusion": "The ship's top fighter pilot eats, sleeps and hides in his cockpit because it is the only place nobody bothers him, and he is interrupted every single time.",
+    "cues": [
+      "Pilot curled up in a cockpit with snacks and a pillow",
+      "Hatch being yanked open by a crewmate",
+      "His annoyed expression"
+    ],
+    "series": "Space Battleship Tiramisu",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Space_Battleship_Tiramisu"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M20",
+      "N12"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "as-038",
+    "name": "The handler who never meets the squad",
+    "allusion": "An officer directs a front-line squad entirely over a voice link from a tidy bunker far away, while the public is told the war has no human casualties at all.",
+    "cues": [
+      "Officer in a bunker chair with a headset and a map screen",
+      "The squad's walkers in a ruined field on the other end",
+      "A banner proclaiming a 'war without casualties'"
+    ],
+    "series": "86 -Eighty-Six-",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/86_(novel_series)"
+    },
+    "suits": [
+      "N04",
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "M06",
+      "M19",
+      "N26",
+      "P09",
+      "U19"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "as-039",
+    "name": "The pilot trained only on the simulator",
+    "allusion": "A loner who grew up in the basement played the same old pilot simulator every day for years, emerges, and turns out to be the best pilot on the ship.",
+    "cues": [
+      "Battered arcade-style cockpit simulator in a dark basement",
+      "High-score screen showing a ridiculous number",
+      "Veteran pilots staring at the newcomer"
+    ],
+    "series": "Knights of Sidonia",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Knights_of_Sidonia"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "as-040",
+    "name": "The sniper's cocky shot call",
+    "allusion": "A laid-back sniper narrates his own shot with a cocky catchphrase as he squeezes the trigger from impossible range.",
+    "cues": [
+      "Sniper mecha prone with a long rifle",
+      "Targeting reticle locked on a tiny dot",
+      "Pilot grinning with one eye shut"
+    ],
+    "series": "Mobile Suit Gundam 00",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Suit_Gundam_00"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M01",
+      "M04",
+      "M12",
+      "M29",
+      "M20",
+      "P31",
+      "P39",
+      "N12"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "as-041",
+    "name": "The mech's AI keeps giving tactical advice",
+    "allusion": "A soldier stranded on a peaceful ocean world keeps consulting his robot's polite combat AI, which calmly offers military solutions to fishing-fleet problems.",
+    "cues": [
+      "Tall sleek robot standing on a ship's deck",
+      "Its chest panel lit as it speaks",
+      "Fishermen and a cargo crane in the background"
+    ],
+    "series": "Gargantia on the Verdurous Planet",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Gargantia_on_the_Verdurous_Planet"
+    },
+    "suits": [
+      "P08",
+      "P25",
+      "P28",
+      "M04",
+      "M29",
+      "P04",
+      "M01",
+      "M12",
+      "P09",
+      "P37"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "as-042",
+    "name": "The calm kid in the training mech",
+    "allusion": "While his squad climbs into heavy armoured walkers, an unflappable student sticks to a flimsy orange training unit and beats godlike enemies by quietly working out their one weakness.",
+    "cues": [
+      "Bright orange lightweight training mecha",
+      "Teen with a blank expression doing sums",
+      "A towering ornate enemy machine"
+    ],
+    "series": "Aldnoah.Zero",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Aldnoah.Zero"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "U14"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "as-043",
+    "name": "The crew that photosynthesises",
+    "allusion": "Aboard a vast generation ship the crew have been engineered to photosynthesise, so lunch break means standing under the grow lamps, and the one newcomer who needs a real meal empties the canteen.",
+    "cues": [
+      "Pilots in flight suits standing in a row under bright lamps, eyes closed",
+      "One newcomer wolfing down a towering tray of rice",
+      "An empty canteen counter with a startled cook"
+    ],
+    "series": "Knights of Sidonia",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Knights_of_Sidonia"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "P05",
+      "M11",
+      "N05",
+      "N25"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "as-044",
+    "name": "And I'll form the head!",
+    "allusion": "Five pilots call out which limb each of their machines will become, ending with the leader's triumphant claim to the most important part ('...and I'll form the merge commit!').",
+    "cues": [
+      "Five colourful machines flying in formation",
+      "Each docking into an arm, leg or torso",
+      "Leader in the top machine pointing proudly at himself"
+    ],
+    "series": "Voltron: Defender of the Universe",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Stock_Footage"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "U01",
+      "U02",
+      "U04",
+      "U12"
+    ],
+    "requires": [
+      "combining_mecha"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "as-045",
+    "name": "Why not form the sword first?",
+    "allusion": "Every battle, the giant robot struggles for twenty minutes before finally forming the glowing sword that wins instantly, and fans ask why it never forms the sword first.",
+    "cues": [
+      "Giant robot raising a blazing sword",
+      "Clock on the wall showing the episode nearly over",
+      "Bruised enemy monster looking relieved it's ending"
+    ],
+    "series": "Voltron: Defender of the Universe",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Finishing_Move"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "N04",
+      "U10"
+    ],
+    "requires": [
+      "combining_mecha"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "as-046",
+    "name": "The rocket punch",
+    "allusion": "The giant robot fires its own forearm at the enemy, fist first, then has to wait for it to fly back (or go and pick it up).",
+    "cues": [
+      "Detached fist rocketing across the sky with a flame trail",
+      "Robot standing with a stump where the forearm was",
+      "Pilot yelling the attack name in big letters"
+    ],
+    "series": "Mazinger Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Rocket_Punch"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "P13",
+      "P14",
+      "P15",
+      "U01",
+      "U13"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "as-047",
+    "name": "The attack only fires if you shout its name",
+    "allusion": "The robot's weapons are voice-activated, so the pilots have to bellow every attack name at full volume or nothing happens.",
+    "cues": [
+      "Pilot screaming into a cockpit microphone",
+      "Attack name lettered across the whole panel",
+      "Robot firing a beam from its forehead"
+    ],
+    "series": "Getter Robo",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Calling_Your_Attacks"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "P13",
+      "P14",
+      "P15",
+      "M14",
+      "P02",
+      "P07",
+      "U21"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "as-048",
+    "name": "The arms-crossed hero pose",
+    "allusion": "The giant robot (or its pilot) stands tall, feet planted, arms folded across the chest, glaring into the distance as if victory were already filed.",
+    "cues": [
+      "Robot silhouette with arms folded, feet apart",
+      "Low camera angle looking up",
+      "Wind-blown scarf or cape"
+    ],
+    "series": "Aim for the Top! Gunbuster",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/gainax-pose"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "M11",
+      "N05",
+      "N25",
+      "U17"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-049",
+    "name": "The pilot docks into the robot's head",
+    "allusion": "The hero flies a tiny hover-car onto the top of a giant robot's head and docks with a shouted command, and only then does the robot wake up.",
+    "cues": [
+      "Small flying car descending onto a robot's head",
+      "Robot's eyes lighting up on contact",
+      "Pilot shouting the docking word with a fist raised"
+    ],
+    "series": "Mazinger Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Combining_Mecha"
+    },
+    "suits": [
+      "M05",
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "U01",
+      "U10",
+      "U12",
+      "U16"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-050",
+    "name": "The robot that launches from the same mountain lab",
+    "allusion": "Every episode the giant robot rises out of the same hidden bay under a professor's lab on the slopes of a famous mountain, as the lab's pool or roof slides open.",
+    "cues": [
+      "Sliding pool or roof opening on a mountainside lab",
+      "Giant robot rising on a lift platform",
+      "Professor watching from the launch base's observation window"
+    ],
+    "series": "Mazinger Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Elaborate_Underground_Base"
+    },
+    "suits": [
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "M05",
+      "N04",
+      "N02",
+      "N13"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-051",
+    "name": "Welcome home, twelve thousand years later",
+    "allusion": "Pilots return from a mission that took months for them but millennia on Earth, and the planet's city lights spell out 'welcome home' with one letter drawn backwards.",
+    "cues": [
+      "Night-side of a planet with lights spelling a message",
+      "One letter visibly flipped",
+      "Two pilots in a tiny capsule, tearful"
+    ],
+    "series": "Aim for the Top! Gunbuster",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://gwern.net/doc/www/animekritik.wordpress.com/a72831bbc077c56483d627e75d1a8d167bee7ac4.html"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M09",
+      "M12",
+      "M17",
+      "M18"
+    ],
+    "requires": [
+      "time_dilation"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "as-052",
+    "name": "The little robot that approves the combine",
+    "allusion": "A small red helper robot watches the team's mood and will only shout 'Combine OK!' when all five pilots are in sync; one grumpy pilot and nobody combines.",
+    "cues": [
+      "Small round red robot with a flashing light",
+      "Mood meters for five pilots on a wall",
+      "Four happy pilots glaring at the fifth"
+    ],
+    "series": "Chōdenji Robo Combattler V",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V"
+    },
+    "suits": [
+      "M02",
+      "M04",
+      "M05",
+      "M06",
+      "P13",
+      "P14",
+      "P15",
+      "M19",
+      "U04"
+    ],
+    "requires": [
+      "combining_mecha"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-053",
+    "name": "Hard work and guts",
+    "allusion": "A clumsy cadet is promised that hard work and guts alone will make her the best pilot of the giant robot, and her coach makes her prove it with absurd training.",
+    "cues": [
+      "Cadet in a gym uniform doing endless drills",
+      "Coach in shades with arms folded",
+      "Banner reading HARD WORK AND GUTS"
+    ],
+    "series": "Aim for the Top! Gunbuster",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Gunbuster"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M05"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-054",
+    "name": "Whoever holds the remote controls the robot",
+    "allusion": "A huge iron robot obeys whoever holds its chunky remote controller, so every fight turns into a scramble to grab the box with the antenna.",
+    "cues": [
+      "Boy clutching a big box remote with an extended antenna",
+      "Giant iron robot standing obediently behind him",
+      "A villain lunging for the remote"
+    ],
+    "series": "Tetsujin 28-go",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Tetsujin_28-go"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "N03",
+      "N04",
+      "N10",
+      "N25",
+      "U07"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-055",
+    "name": "My hand is glowing!",
+    "allusion": "Before every finishing blow the pilot delivers a full poetic chant about his hand burning with power, shouted over flashing colours, before the attack actually lands.",
+    "cues": [
+      "Robot hand glowing bright with a halo of light",
+      "Pilot screaming the chant in big letters",
+      "Enemy patiently waiting for him to finish"
+    ],
+    "series": "Mobile Fighter G Gundam",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/shining-finger-sword"
+    },
+    "suits": [
+      "M05",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "U22"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "as-056",
+    "name": "The combine needs the commander's approval",
+    "allusion": "Before the hero's robot may combine, he must request permission and the commander slams a glass-covered button with a roar of 'Approved!' ('Merge: APPROVED!').",
+    "cues": [
+      "Commander smashing a fist down on a glass-covered button",
+      "Big APPROVED lettering",
+      "Hero's robot waiting mid-air in a tornado of light"
+    ],
+    "series": "The King of Braves GaoGaiGar",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/%22On_the_Next...%22"
+    },
+    "suits": [
+      "N04",
+      "M05",
+      "M32",
+      "P01",
+      "U05",
+      "U26"
+    ],
+    "requires": [
+      "combining_mecha"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "as-057",
+    "name": "Big robot, action!",
+    "allusion": "A suave man in black calls his giant robot like a director starting a scene, and it rises from under the city streets on cue.",
+    "cues": [
+      "Man in a black suit with one arm raised",
+      "Giant black robot erupting through the pavement",
+      "Old-movie clapperboard style lettering"
+    ],
+    "series": "The Big O",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Big_O"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "U08",
+      "U23"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-058",
+    "name": "Fight! Ready... GO!",
+    "allusion": "Every tournament bout between nations' giant robots starts with both fighters bellowing the start call together, the last word stretched out as long as their lungs allow.",
+    "cues": [
+      "Two fighting robots in martial-arts stances",
+      "Both pilots screaming the start call",
+      "The final word stretched across the panel"
+    ],
+    "series": "Mobile Fighter G Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/G_Gundam"
+    },
+    "suits": [
+      "M05",
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "N19",
+      "U02",
+      "U03",
+      "U27"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "as-059",
+    "name": "The master and student shout-off",
+    "allusion": "A martial arts master and his student fire their school's creed back and forth in rapid alternating lines while trading punches, ending in one huge shout together.",
+    "cues": [
+      "Two fighters mid-punch, fists meeting",
+      "Speech bubbles alternating left and right",
+      "Sunset or exploding background"
+    ],
+    "series": "Mobile Fighter G Gundam",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mobile_Fighter_G_Gundam"
+    },
+    "suits": [
+      "M05",
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "U07",
+      "U21"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-060",
+    "name": "The sword-thrust-at-camera pose",
+    "allusion": "The giant robot strikes a pose with its huge sword thrust toward the viewer in exaggerated perspective, the blade tip enormous in the foreground.",
+    "cues": [
+      "Sword tip huge in the foreground",
+      "Robot small behind it, legs wide",
+      "Speed lines radiating outward"
+    ],
+    "series": "Brave series (The King of Braves GaoGaiGar and others)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/brave-perspective"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "U23"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-061",
+    "name": "The negotiator whose talks end in a robot fight",
+    "allusion": "The city's top negotiator insists on calm, civilised talks, and every single negotiation ends with him summoning a giant robot.",
+    "cues": [
+      "Man in black at a negotiating table, hands steepled",
+      "Giant robot looming in the window behind him",
+      "The other side's lawyer fleeing"
+    ],
+    "series": "The Big O",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_The_Big_O_characters"
+    },
+    "suits": [
+      "P08",
+      "P25",
+      "P28",
+      "U28"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-062",
+    "name": "The 'who do you think I am' boast",
+    "allusion": "A swaggering hero answers every impossible odds with a roared 'Just who do you think I am?!', and later the whole crew roars it together ('...we're the team that ships on Friday!').",
+    "cues": [
+      "Hero pointing a thumb at his chest, cape flying",
+      "Pointed shades glinting",
+      "Crew behind him striking poses"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/who-the-hell-do-you-think-i-am-who-the-hell-do-you-think-we-are"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "U01",
+      "U02",
+      "U04"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "as-063",
+    "name": "The nested believe-in-me pep talk",
+    "allusion": "A big brother figure tells the shy hero not to believe in himself, but in the big brother who believes in him, and the line keeps nesting as the story goes on.",
+    "cues": [
+      "Older hero's hand on the shy kid's shoulder",
+      "Kid holding a small drill",
+      "Dawn light behind them"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Gurren_Lagann"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M25"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "as-064",
+    "name": "Row, row, fight the power",
+    "allusion": "A battle anthem's lyrics are famously misheard as 'Row, row, fight the power!', and fans sing it that way over every heroic charge.",
+    "cues": [
+      "Giant robot charging with a drill raised",
+      "Lyrics in huge letters across the sky",
+      "Crew singing along off-key"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/row-row-fight-the-powah"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "U05",
+      "U06"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "as-065",
+    "name": "The pointed triangle shades",
+    "allusion": "A loud hero's huge pointed sunglasses become a symbol of pure confidence, passed on and worn by anyone about to do something reckless.",
+    "cues": [
+      "Oversized pointed triangle sunglasses",
+      "Someone sliding them on dramatically",
+      "A crowd gasping at the gesture"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/kamina-glasses"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-066",
+    "name": "Every robot is bigger than the last",
+    "allusion": "Each new arc the heroes' robot combines with something bigger, a tank, a battleship, a moon, until they are fighting with galaxies.",
+    "cues": [
+      "A robot standing on a robot standing on a robot",
+      "A planet used as a shoulder pad",
+      "Tiny pilots waving from the top"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Gurren_Lagann"
+    },
+    "suits": [
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "M05",
+      "P13",
+      "P14",
+      "P15",
+      "M10",
+      "P16",
+      "N06",
+      "U28"
+    ],
+    "requires": [
+      "combining_mecha"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-067",
+    "name": "The drill that will pierce the heavens",
+    "allusion": "A boy who digs tunnels for a living is told his little drill will one day pierce the heavens, and by the finale it literally does.",
+    "cues": [
+      "Tiny hand drill held up like a sword",
+      "Spiral lines rising into the sky",
+      "A hole punched in the clouds"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Gurren_Lagann"
+    },
+    "suits": [
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "M05",
+      "U06",
+      "U26"
+    ],
+    "requires": [
+      "drill_mecha"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-068",
+    "name": "Kick reason to the curb",
+    "allusion": "The hero's gang motto is to go beyond the impossible and kick reason to the curb, which is exactly as sound an engineering plan as it sounds.",
+    "cues": [
+      "Hero mid-stride kicking an imaginary obstacle",
+      "Cape and pointed shades",
+      "Crew cheering behind a cobbled-together robot"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Gurren_Lagann"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-069",
+    "name": "The robot that sings its own theme song",
+    "allusion": "A gleaming, hyper-enthusiastic giant robot blasts its own anime theme song mid-battle and insists its pilot yell the attack names properly.",
+    "cues": [
+      "Shining robot with a speaker grille blaring music",
+      "Pilot reluctantly shouting into the mic",
+      "Musical notes and sparkles everywhere"
+    ],
+    "series": "Brave Bang Bravern!",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.animenewsnetwork.com/preview-guide/2024/winter/bang-brave-bang-bravern/.205884"
+    },
+    "suits": [
+      "P08",
+      "P25",
+      "P28",
+      "M11",
+      "P05",
+      "M05",
+      "P27"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-070",
+    "name": "The pig-mole in the hero's pocket",
+    "allusion": "A tiny pig-mole mascot rides in the hero's hair or pocket through every battle, unharmed and unimpressed.",
+    "cues": [
+      "Palm-sized round pig-mole peeking from a jacket",
+      "Tiny star marking on its back",
+      "Giant explosions behind, the pet yawning"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Gurren_Lagann_characters"
+    },
+    "suits": [
+      "M07",
+      "M09",
+      "M12",
+      "M17",
+      "M18"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "as-071",
+    "name": "The borrowed signature move",
+    "allusion": "A teammate borrows the hero's signature drill 'as a good-luck charm', then fires off the hero's finishing move with his own name stuck on the front.",
+    "cues": [
+      "Side character holding an oversized drill",
+      "Attack name with a new name bolted on the front",
+      "Hero gaping from the sidelines"
+    ],
+    "series": "Gurren Lagann",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Gurren_Lagann"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M19",
+      "N26",
+      "P18",
+      "P13",
+      "P14",
+      "P15",
+      "M10",
+      "P16",
+      "N06",
+      "U02",
+      "U06",
+      "U10",
+      "U16",
+      "U21"
+    ],
+    "requires": [
+      "drill_mecha"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "as-072",
+    "name": "The perfect and ultimate robot",
+    "allusion": "Fans sing a sparkly idol pop song's chorus at a famously brutal, ever-evolving robot, praising it as 'perfect and ultimate'.",
+    "cues": [
+      "Hulking demonic robot with a tiny idol microphone",
+      "Pastel sparkles around it",
+      "Pilots looking deeply unsettled"
+    ],
+    "series": "Getter Robo (2023 fan meme)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/perfect-and-ultimate-getter"
+    },
+    "suits": [
+      "M05",
+      "M23",
+      "M24",
+      "N07",
+      "N08",
+      "M06",
+      "P13",
+      "P14",
+      "M10",
+      "P16",
+      "P21",
+      "N06",
+      "N19"
+    ],
+    "priority": 46
+  },
+  {
+    "id": "as-073",
+    "name": "Get in the robot",
+    "allusion": "A reluctant teenager is summoned to a secret base and ordered by his cold father to pilot a giant robot right now, with no training, and everyone just wants him to get in ('Just get in the deploy').",
+    "cues": [
+      "Teen in a school shirt staring up at a giant horned robot",
+      "Stern father on a gantry far above",
+      "Gantry crew holding the cockpit hatch open, waiting"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/get-in-the-fucking-robot-shinji"
+    },
+    "suits": [
+      "M11",
+      "P05",
+      "N04",
+      "P30"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "as-074",
+    "name": "The steepled-hands commander",
+    "allusion": "A commander sits at a raised command bench with fingers laced in front of his mouth, glasses glinting, saying almost nothing while everything goes according to some plan.",
+    "cues": [
+      "Hands laced in front of the mouth",
+      "Light glinting off tinted glasses",
+      "Huge dim command chamber with a single raised bench"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-gendo-pose"
+    },
+    "suits": [
+      "N04",
+      "N03",
+      "N10",
+      "N25",
+      "U07"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "as-075",
+    "name": "Congratulations!",
+    "allusion": "At the end of a long ordeal, the whole cast stands in a circle around the hero and applauds, each saying 'Congratulations!' in turn, which is either profound or deeply anticlimactic.",
+    "cues": [
+      "Ring of people clapping around one bewildered person",
+      "Speech bubbles all saying CONGRATULATIONS",
+      "Even a penguin applauding"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/congratulations-omedetou"
+    },
+    "suits": [
+      "M11",
+      "P05",
+      "P30",
+      "N04",
+      "U20"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "as-076",
+    "name": "The don't-run-away mantra",
+    "allusion": "Gripping the controls, the reluctant pilot repeats 'I mustn't run away' three times as a mantra before launching anyway ('I mustn't revert, I mustn't revert, I mustn't revert').",
+    "cues": [
+      "Pilot hunched in the cockpit, eyes squeezed shut",
+      "The mantra repeated three times in shrinking letters",
+      "Launch lights turning green"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Neon_Genesis_Evangelion"
+    },
+    "suits": [
+      "M11",
+      "P05",
+      "M09",
+      "M12",
+      "M17",
+      "M18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "as-077",
+    "name": "The council of black slabs",
+    "allusion": "A secret council meets as a ring of tall black monoliths in the dark, each labelled only with a number and 'SOUND ONLY', judging the commander who stands alone in the middle ('Cameras off, everyone?').",
+    "cues": [
+      "Circle of tall black slabs glowing red text",
+      "SOUND ONLY lettered on each",
+      "Lone commander standing in a spotlight"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://wiki.evageeks.org/Seele"
+    },
+    "suits": [
+      "N04",
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N03",
+      "N10",
+      "N25",
+      "P32",
+      "N02",
+      "N13",
+      "N27"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "as-078",
+    "name": "The whole country's power for one shot",
+    "allusion": "To fire one giant rifle shot, the base diverts the electricity of the entire nation, the lights go out city by city, and the countdown begins.",
+    "cues": [
+      "Giant rifle on a hilltop cabled to a field of transformers",
+      "City skyline going dark block by block",
+      "Countdown numbers on a big screen"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Rei_II"
+    },
+    "suits": [
+      "N04",
+      "M11",
+      "P05",
+      "M32",
+      "P01",
+      "M14",
+      "P02",
+      "P07",
+      "U17",
+      "U28"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "as-079",
+    "name": "Five minutes of battery once the cable's cut",
+    "allusion": "The giant robot runs on a long power cable plugged into its back; the moment the cable snaps, a countdown starts on its internal battery and the pilot has only minutes left.",
+    "cues": [
+      "Thick power cable trailing from a robot's back",
+      "Severed cable sparking on the ground",
+      "Huge countdown clock in the cockpit"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Evangelion_(mecha)"
+    },
+    "suits": [
+      "M11",
+      "P05",
+      "M32",
+      "P01",
+      "M14",
+      "P02",
+      "P07",
+      "P23",
+      "U17",
+      "U22",
+      "U23",
+      "U27",
+      "U28"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-080",
+    "name": "Are you stupid?",
+    "allusion": "A brilliant, fiery ace pilot greets every slow or timid remark with a scornful 'Are you stupid?', usually right before being proved correct.",
+    "cues": [
+      "Fiery ace leaning in, hands on hips",
+      "A scornful speech bubble",
+      "Timid pilot shrinking back"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Asuka_Langley_Soryu"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M13",
+      "M21",
+      "M30",
+      "U11",
+      "U22"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-081",
+    "name": "The silent elevator ride",
+    "allusion": "Two rival pilots share an elevator in total silence for an excruciatingly long, unbroken shot, until one finally speaks.",
+    "cues": [
+      "Two pilots standing apart in a cramped elevator",
+      "Floor indicator crawling",
+      "A clock showing a full minute has passed"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/neon-genesis-evangelion-elevator-scene"
+    },
+    "suits": [
+      "M13",
+      "M21",
+      "M30",
+      "N05",
+      "M04",
+      "M29",
+      "P04",
+      "P25",
+      "P09",
+      "P12",
+      "P31",
+      "P37",
+      "P39",
+      "N12"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "as-082",
+    "name": "The synchronized two-pilot routine",
+    "allusion": "An enemy that splits in two can only be beaten by two pilots attacking in perfect unison, so the bickering pair must rehearse a routine to music until every move matches.",
+    "cues": [
+      "Two robots leaping in mirror-image poses",
+      "A music beat counter on screen",
+      "The two pilots glaring at each other while matching steps"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Angels_(Neon_Genesis_Evangelion)"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "P05",
+      "N04",
+      "U03"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-083",
+    "name": "The penguin roommate in the fridge",
+    "allusion": "An officer's flatmate is a warm-water penguin who reads the paper, takes baths and lives in his own fridge in the kitchen.",
+    "cues": [
+      "Penguin with a crest stepping out of a fridge",
+      "Tiny newspaper in its flippers",
+      "Beer cans everywhere"
+    ],
+    "series": "Neon Genesis Evangelion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://wiki.evageeks.org/Pen_Pen"
+    },
+    "suits": [
+      "M07",
+      "P30"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-084",
+    "name": "You can (not) title it",
+    "allusion": "A remake series gives every film a parenthetical 'can (not)' title, and fans parody the format for everything ('You Can (Not) Merge').",
+    "cues": [
+      "Movie-poster title with a word in parentheses",
+      "Same robot silhouette on four posters",
+      "Fan holding up a parody title card"
+    ],
+    "series": "Rebuild of Evangelion",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Rebuild_of_Evangelion"
+    },
+    "suits": [
+      "M11",
+      "P05",
+      "N04"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-085",
+    "name": "The machine that needs two pilots in sync",
+    "allusion": "Each giant robot needs a compatible pair of pilots who must trust each other completely, so a pair that bickers cannot even make it stand up.",
+    "cues": [
+      "Two pilots in a tandem cockpit, one ahead of the other",
+      "Compatibility gauge stuck near zero",
+      "Robot on its knees in the hangar"
+    ],
+    "series": "Darling in the Franxx",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.cbr.com/darling-in-the-franxx-anime-guide/"
+    },
+    "suits": [
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "P12",
+      "P31",
+      "P39",
+      "U03",
+      "U18",
+      "U26",
+      "U27"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "as-086",
+    "name": "It wasn't our fault",
+    "allusion": "Two trouble consultants always complete their mission, and always leave a planet-sized trail of collateral damage that the computer rules was not their fault.",
+    "cues": [
+      "Two agents striking a victory pose",
+      "A smoking crater city behind them",
+      "A printout stamped NOT AT FAULT"
+    ],
+    "series": "Dirty Pair",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Dirty_Pair"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M02",
+      "M32",
+      "N20",
+      "P10",
+      "N04",
+      "P40",
+      "N11"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-087",
+    "name": "The drifter's sign-off card",
+    "allusion": "Each episode of the jazzy bounty-hunter saga ends with a lone sign-off card bidding the audience farewell like a drifter riding off ('See you, space reviewer...').",
+    "cues": [
+      "Black end card with a single line of white text",
+      "Lanky bounty hunter walking away, hands in pockets",
+      "Trailing saxophone notes"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.slashfilm.com/828025/cowboy-bebops-ending-might-not-be-so-tragic-after-all/"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "U11",
+      "U19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "as-088",
+    "name": "The peace-sign gunman",
+    "allusion": "A lanky gunman in a long duster coat flashes a peace sign and cries that the world is made of love and peace, while bullets fly past his grin.",
+    "cues": [
+      "Tall gunman in a flapping duster coat flashing a peace sign",
+      "A wide goofy grin",
+      "Bullets missing him in every direction"
+    ],
+    "series": "Trigun",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Vash_the_Stampede"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M11",
+      "N05",
+      "N25",
+      "P34"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "as-089",
+    "name": "Bell peppers and beef, hold the beef",
+    "allusion": "The broke crew's cook proudly serves 'bell peppers and beef' that contains no beef, and the crew complains it can hardly be called that ('Performance fix, hold the performance').",
+    "cues": [
+      "Plate of green peppers and nothing else",
+      "Chef in an apron insisting it's complete",
+      "Hungry bounty hunter poking at it with chopsticks"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Cowboy_Bebop"
+    },
+    "suits": [
+      "N23",
+      "P05",
+      "M31"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "as-090",
+    "name": "The finger-gun 'Bang'",
+    "allusion": "A laconic bounty hunter caps a showdown by pointing two fingers like a pistol and saying a single quiet 'Bang'.",
+    "cues": [
+      "Hand shaped like a pistol, thumb cocked",
+      "One small word in a speech bubble",
+      "Long shadow on a stairway"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Cowboy_Bebop"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "U29"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-091",
+    "name": "The monster from the forgotten fridge",
+    "allusion": "Something in the ship's attic fridge, left there a year ago and forgotten, has evolved into a creature stalking the crew one by one ('Who left this cache in here?').",
+    "cues": [
+      "Dusty old fridge door creaking open",
+      "Green glow and a blob inside",
+      "Crew member holding a flashlight and a lobster tag"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_episodes"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "P05"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-092",
+    "name": "The big-band countdown opener",
+    "allusion": "The big-band opening counts down and shouts 'Let's jam!' as the crew of bounty hunters bursts into silhouette-and-colour-block motion.",
+    "cues": [
+      "Bold colour-block silhouettes of a crew",
+      "Brass section blaring",
+      "A countdown 3-2-1 lettered big"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.slashfilm.com/800162/the-hidden-meaning-in-the-cowboy-bebop-animes-opening-credits/"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M03",
+      "M17",
+      "M30",
+      "N16"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-093",
+    "name": "The genius data dog",
+    "allusion": "The crew adopts a corgi that is secretly a genetically enhanced genius, and nobody but the kid notices it is smarter than all of them.",
+    "cues": [
+      "Corgi calmly operating a keyboard with its paw",
+      "Adults ignoring it, arguing",
+      "Kid giving the dog a knowing look"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
+    },
+    "suits": [
+      "M07",
+      "M03",
+      "M17",
+      "M30",
+      "N16",
+      "M31",
+      "N23"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-094",
+    "name": "The sixty-billion bounty on a harmless goof",
+    "allusion": "The most feared outlaw on the planet, with a bounty bigger than any town's budget, turns out to be a doughnut-loving goof who refuses to hurt anyone.",
+    "cues": [
+      "Wanted poster with a huge number of zeroes",
+      "The goof underneath it eating a doughnut",
+      "Townspeople cowering anyway"
+    ],
+    "series": "Trigun",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Trigun"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M02",
+      "M32",
+      "N20",
+      "P10",
+      "P40",
+      "N11",
+      "U20",
+      "U30"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-095",
+    "name": "The hacker kid with a self-chosen epic name",
+    "allusion": "A barefoot genius hacker introduces herself with an absurdly long, grandiose full name of her own invention and hacks a satellite with her toes.",
+    "cues": [
+      "Skinny kid with goggles typing with hands and feet",
+      "A very long name scrolling off the panel",
+      "Laptop wired to a satellite dish"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Ed_(Cowboy_Bebop)"
+    },
+    "suits": [
+      "M03",
+      "M17",
+      "M30",
+      "N16",
+      "M31",
+      "N23"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-096",
+    "name": "The insurance agents tailing a walking disaster",
+    "allusion": "Two insurance company employees follow the planet's most destructive outlaw from town to town, clipboards out, trying to keep the wreckage to a minimum.",
+    "cues": [
+      "Two agents in travel cloaks holding clipboards",
+      "A town in ruins behind them",
+      "One agent stamping a claim form"
+    ],
+    "series": "Trigun",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Trigun"
+    },
+    "suits": [
+      "M02",
+      "M32",
+      "N20",
+      "P10",
+      "M31",
+      "N23",
+      "P40",
+      "N11"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-097",
+    "name": "The bounty show that's always behind",
+    "allusion": "A cheesy cowboy-themed TV show announces bounties with yee-haws, but the crew barely watches, and its info is usually stale by the time it airs.",
+    "cues": [
+      "TV with two hosts in cowboy hats",
+      "Big 'WANTED' graphic with an old photo",
+      "Crew asleep in front of it"
+    ],
+    "series": "Cowboy Bebop",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M16",
+      "P11"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-098",
+    "name": "Registering a rare alien",
+    "allusion": "A pompadoured alien hunter roams the galaxy for undiscovered aliens to register at the registration centre for a bounty, then waits in a very long queue.",
+    "cues": [
+      "Man with a towering pompadour holding a numbered ticket",
+      "Queue of aliens at a registration counter",
+      "Customs inspector slamming a giant clearance stamp on a crate"
+    ],
+    "series": "Space Dandy",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Space_Dandy"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M02",
+      "M04",
+      "M05",
+      "M06",
+      "N20",
+      "M08",
+      "M16",
+      "P11",
+      "U30"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-099",
+    "name": "The narrator's solemn 'in space'",
+    "allusion": "The narrator solemnly introduces a forgetful, vain alien hunter as a dandy guy... in space, as if that settled everything.",
+    "cues": [
+      "Hunter posing with a comb at his pompadour",
+      "Little vacuum-cleaner robot sighing",
+      "A cat-like alien rolling his eyes"
+    ],
+    "series": "Space Dandy",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Space_Dandy"
+    },
+    "suits": [
+      "M31",
+      "N23",
+      "M02",
+      "M04",
+      "M05",
+      "M06",
+      "M08",
+      "M16",
+      "P11"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "as-100",
+    "name": "The bow cannon's long charge",
+    "allusion": "The battleship opens the giant cannon in its bow, everyone braces while the energy gauge climbs past a hundred percent and the gunner calls out the countdown, and the single shot wipes the screen white.",
+    "cues": [
+      "Glowing muzzle opening in a battleship's prow",
+      "Energy gauge climbing past 100%",
+      "Crew in goggles bracing in their seats"
+    ],
+    "series": "Space Battleship Yamato",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Wave_Motion_Gun"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M32",
+      "P01",
+      "M15",
+      "P06",
+      "P33",
+      "U08",
+      "U09",
+      "U19",
+      "U27",
+      "U29"
+    ],
+    "requires": [
+      "ship_superweapon"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "as-101",
+    "name": "The engineer who prepared for exactly this",
+    "allusion": "Every time disaster strikes, the ship's calm chief engineer produces a ready-made fix with a modest 'I thought something like this might happen', as if he had read the script.",
+    "cues": [
+      "Engineer in a lab coat whipping a sheet off a gadget",
+      "Crew staring in disbelief",
+      "Blueprint dated weeks earlier"
+    ],
+    "series": "Space Battleship Yamato",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E7%94%B0%E5%BF%97%E9%83%8E"
+    },
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M14",
+      "P02",
+      "P07",
+      "P30"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "as-102",
+    "name": "Only X days left!",
+    "allusion": "Every episode closes with the narrator announcing how many days remain before the home planet is lost, and the number drops a little each week ('Only 3 days left before the freeze!').",
+    "cues": [
+      "Big number of days lettered over a starfield",
+      "The battleship far away and tiny",
+      "A worried planet in the corner"
+    ],
+    "series": "Space Battleship Yamato (Star Blazers)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Star_Blazers"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "N22",
+      "M32",
+      "P01",
+      "M22",
+      "P19"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "as-103",
+    "name": "The pirate's flag of freedom",
+    "allusion": "A brooding pirate captain flies a skull-and-crossbones banner from his space galleon, rippling in a breeze that space does not have, and answers to no government.",
+    "cues": [
+      "Skull banner rippling on a spaceship's mast",
+      "Captain in a long cape at the helm wheel",
+      "Stars streaming past"
+    ],
+    "series": "Space Pirate Captain Harlock",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Captain_Harlock"
+    },
+    "suits": [
+      "N22",
+      "P29",
+      "M01",
+      "M02",
+      "M06",
+      "M14"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-104",
+    "name": "The admiral who just wants to retire",
+    "allusion": "The fleet's undefeated genius admiral only enlisted for the free tuition, wants to be a historian, and wins every battle mainly so the war will end and he can retire.",
+    "cues": [
+      "Rumpled admiral napping with a beret over his face",
+      "Fleet battle raging on the screen behind",
+      "A stack of history books beside his command chair"
+    ],
+    "series": "Legend of the Galactic Heroes",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Legend_of_Galactic_Heroes"
+    },
+    "suits": [
+      "N22",
+      "P30",
+      "P38",
+      "U06",
+      "U09"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "as-105",
+    "name": "The rusted wreck is the battleship",
+    "allusion": "Enemy scouts fly over a rusted, half-buried hulk on a dead seabed and ignore it, not knowing a brand-new warship is being built underneath the camouflage.",
+    "cues": [
+      "Rusted battleship wreck half-sunk in dry sand",
+      "Scaffolds and welding sparks glimpsed beneath",
+      "An enemy scout flying past unbothered"
+    ],
+    "series": "Space Battleship Yamato (and Yamato 2199)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Star_Blazers:_Space_Battleship_Yamato_2199"
+    },
+    "suits": [
+      "M15",
+      "P06",
+      "P23",
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "P02",
+      "P33",
+      "U20"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "as-106",
+    "name": "The ruler's trapdoor",
+    "allusion": "A haughty space ruler listens to a subordinate's failed report or bad joke, presses a button, and the officer vanishes through a trapdoor in the throne-room floor.",
+    "cues": [
+      "Ruler with a raised wine glass, finger on a button",
+      "Square hole opening in a polished floor",
+      "Remaining officers standing very still"
+    ],
+    "series": "Space Battleship Yamato",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Star_Blazers"
+    },
+    "suits": [
+      "M13",
+      "N01",
+      "N09",
+      "N24",
+      "N03",
+      "N04",
+      "N10",
+      "N25",
+      "P17",
+      "P32",
+      "N02",
+      "N13",
+      "N27",
+      "U08"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "as-107",
+    "name": "The steam train to the stars",
+    "allusion": "A full-size steam locomotive with passenger carriages lifts off its rails into space, stopping at a new planet each week and coming to Earth only once a year.",
+    "cues": [
+      "Steam locomotive rising off the end of the track into the sky",
+      "Carriage windows lit against the stars",
+      "Conductor in a peaked cap checking tickets"
+    ],
+    "series": "Galaxy Express 999",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Galaxy_Express_999"
+    },
+    "suits": [
+      "M03",
+      "M07",
+      "N14",
+      "P26",
+      "M09",
+      "M12",
+      "M17",
+      "M18",
+      "P03",
+      "P20",
+      "N15"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-108",
+    "name": "The best friend living in the ship's computer",
+    "allusion": "The genius who built the ship is gone, but his mind lives on in the main computer, quietly steering the ship and overruling the crew when he knows better.",
+    "cues": [
+      "Huge humming computer core in a dim chamber",
+      "A single eye-like light glowing",
+      "Captain talking to it like an old friend"
+    ],
+    "series": "Space Pirate Captain Harlock",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Captain_Harlock_(manga)"
+    },
+    "suits": [
+      "P08",
+      "P25",
+      "P28",
+      "N22",
+      "P29",
+      "M15",
+      "P06",
+      "P23",
+      "P03",
+      "P17",
+      "P20",
+      "P27",
+      "P37",
+      "N14",
+      "N15",
+      "U09",
+      "U11",
+      "U13",
+      "U18",
+      "U23",
+      "U24",
+      "U26",
+      "U30"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-109",
+    "name": "Idiot or genius?",
+    "allusion": "A carefree captain given the worst ship in the fleet keeps winning by what looks like dumb luck, and his crew can never decide whether he is an idiot or a genius.",
+    "cues": [
+      "Grinning captain with his feet on the console",
+      "Battered little warship",
+      "Crew members arguing, one pointing at a chalkboard"
+    ],
+    "series": "The Irresponsible Captain Tylor",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Irresponsible_Captain_Tylor"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "P30",
+      "M22",
+      "P19",
+      "P38"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-110",
+    "name": "The pirate raid booked as a show",
+    "allusion": "Licensed space pirates stage flashy raids on cruise liners that the passengers paid to see, with an agent negotiating the schedule and the photo opportunities.",
+    "cues": [
+      "Pirate ship in a skull livery docking with a cruise liner",
+      "Passengers taking photos excitedly",
+      "A booking schedule on a clipboard"
+    ],
+    "series": "Bodacious Space Pirates",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Bodacious_Space_Pirates"
+    },
+    "suits": [
+      "N22",
+      "P29",
+      "M32",
+      "P01",
+      "P03"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "as-111",
+    "name": "Every machine is named the same thing",
+    "allusion": "A police robot pilot names her machine after her old cat and dog, who had the same name, and treats the robot exactly like the family pet.",
+    "cues": [
+      "Pilot patting her police robot like a dog",
+      "Same name painted on its shoulder",
+      "Old photos of a cat and dog with the same name tag"
+    ],
+    "series": "Mobile Police Patlabor",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
+    },
+    "suits": [
+      "P22"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "as-112",
+    "name": "The trigger-happy officer",
+    "allusion": "A loud, gung-ho police robot pilot begs permission to fire at every incident and, when finally allowed, hits everything except the target.",
+    "cues": [
+      "Police robot with an oversized revolver drawn",
+      "Pilot shouting 'permission to fire?'",
+      "Damaged billboards all around a perfectly intact suspect"
+    ],
+    "series": "Mobile Police Patlabor",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
+    },
+    "suits": [
+      "P22",
+      "N04",
+      "U08",
+      "U18",
+      "U21",
+      "U22"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-113",
+    "name": "The sleepy captain who's secretly sharp",
+    "allusion": "The unit's captain seems lazy, half-asleep and indifferent, but is quietly the most capable, politically savvy officer in the whole force.",
+    "cues": [
+      "Captain slumped in his command chair with half-closed eyes",
+      "A chessboard mid-game beside him",
+      "Subordinates bickering in front of him"
+    ],
+    "series": "Mobile Police Patlabor",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
+    },
+    "suits": [
+      "N04",
+      "P22",
+      "U14"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "as-114",
+    "name": "The space program nobody takes seriously",
+    "allusion": "A tiny royal space force, demoralised by failure after failure and mocked by everyone, decides to actually launch a man into orbit.",
+    "cues": [
+      "Shabby hangar with a hand-painted 'SPACE FORCE' sign",
+      "A rocket on the pad that looks held together with tape",
+      "Officials sneering from a viewing stand"
+    ],
+    "series": "Royal Space Force: The Wings of Honnêamise",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Royal_Space_Force:_The_Wings_of_Honn%C3%AAamise"
+    },
+    "suits": [
+      "M27",
+      "N17",
+      "N18",
+      "P26",
+      "N04",
+      "M14",
+      "P02",
+      "P07",
+      "P17",
+      "P20",
+      "P36",
+      "N14",
+      "N21"
+    ],
+    "priority": 44
+  },
+  {
+    "id": "as-115",
+    "name": "A bunch of fools",
+    "allusion": "The ship's young operator watches the adult crew's antics, sighs, and sums them up in three flat words: 'A bunch of fools.'",
+    "cues": [
+      "Young operator at her console, chin on hand, deadpan",
+      "Adults behind her doing something absurd",
+      "A tiny sigh cloud"
+    ],
+    "series": "Martian Successor Nadesico",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters"
+    },
+    "suits": [
+      "M32",
+      "P01",
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M03",
+      "M17",
+      "M22",
+      "M26",
+      "P19",
+      "N15",
+      "N21",
+      "U17",
+      "U24"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "as-116",
+    "name": "The crew quotes their favourite robot cartoon",
+    "allusion": "A cook-turned-pilot and a hot-blooded ace on a warship are obsessed with a cheesy old super robot cartoon, and keep reenacting its heroics in real battles.",
+    "cues": [
+      "Pilots watching a retro robot cartoon on a small TV",
+      "Matching action poses from the show",
+      "An exasperated captain behind them"
+    ],
+    "series": "Martian Successor Nadesico",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters"
+    },
+    "suits": [
+      "M05",
+      "P05",
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M08",
+      "M26",
+      "P38"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "as-117",
+    "name": "The best in their field, with slight personality issues",
+    "allusion": "A corporation staffs its warship with the top civilian experts in every field, chosen for skill alone, and each has some slight personality problem.",
+    "cues": [
+      "Line-up of crew in mismatched uniforms",
+      "Recruitment poster: 'skills first'",
+      "Each crew member doing something odd"
+    ],
+    "series": "Martian Successor Nadesico",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M06",
+      "M14",
+      "M15",
+      "P06",
+      "P23",
+      "M32",
+      "M26",
+      "P33"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-118",
+    "name": "The debris section, bottom of the company",
+    "allusion": "The crew who clear space junk from orbit keep satellites and stations alive, and the rest of the corporation still treats them as the bottom rung of the company ladder.",
+    "cues": [
+      "Patched little cleanup craft with a net and arm",
+      "Glossy executive ring gleaming across the station",
+      "Crew in worn spacesuits eating in a cluttered locker room"
+    ],
+    "series": "Planetes",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://sf-encyclopedia.com/entry/planetes"
+    },
+    "suits": [
+      "P27",
+      "P35",
+      "N20",
+      "M28",
+      "P24",
+      "N28"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "as-119",
+    "name": "The younger brother got there first",
+    "allusion": "Two brothers promise as kids to go to space; decades later the younger is a famous astronaut headed for the Moon, and the older has only just started applying.",
+    "cues": [
+      "Two boys pointing at the sky",
+      "Same two as adults: one in a flight suit on a poster, one in a rumpled design-studio shirt",
+      "An application envelope"
+    ],
+    "series": "Space Brothers",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Space_Brothers_(manga)"
+    },
+    "suits": [
+      "M27",
+      "N17",
+      "N18",
+      "P26",
+      "M11",
+      "N05",
+      "N25",
+      "P34",
+      "M28",
+      "P24",
+      "P35",
+      "P36",
+      "N21",
+      "N28",
+      "U15"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "as-120",
+    "name": "Two weeks in the sealed box",
+    "allusion": "Astronaut candidates are locked in a sealed habitat for two weeks, nominally to pass tests, actually so the judges can watch who cracks and who keeps the team working.",
+    "cues": [
+      "Small sealed habitat with a viewing window",
+      "Candidates arguing over a puzzle",
+      "Examiners watching on monitors outside"
+    ],
+    "series": "Space Brothers",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Space_Brothers_episodes"
+    },
+    "suits": [
+      "M27",
+      "N17",
+      "N18",
+      "P26",
+      "M28",
+      "P24",
+      "P35",
+      "P36",
+      "N28",
+      "U25"
+    ],
+    "priority": 48
+  }
+]

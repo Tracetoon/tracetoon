@@ -18,8 +18,9 @@ comic check\` refuses any other genre, unless the user asked for one
 narrow the turns to some genres with \`config genres\` (comma-separated ids).
 
 Only finished genre packages take turns: the ${READY.length} below. The
-${BACKLOG.length} classic one-file genres listed at the end await conversion
-and are used only when pinned or listed in \`config genres\`.
+${BACKLOG.length} genres listed at the end don't take turns yet (packages still
+being benchmarked, and classic one-file genres awaiting conversion); each is
+used only when pinned or listed in \`config genres\`.
 
 **Parody the trope, not the property.** Evoke the familiar settings and
 character types of a genre's famous works (a cantina of odd aliens, an away
@@ -86,7 +87,10 @@ genres (which live as packages in Tracetoon's \`genres/\` folder):
   Each comic then gets a \`generatedCast\` (a lead, companions and contacts);
   cast from it as the packet says.
 - \`casting.json\`: the cast rules (dependencies, caps, editorial notes, preset
-  weights, retired archetypes, how many appear on the page, cooldowns).
+  weights, retired archetypes, how many appear on the page, cooldowns), a
+  style per era (\`style_by_era\`: the lead's era picks the comic's style) and
+  \`match_lead_era\` (cast the companions and contacts from the lead's era, so
+  the look fits everyone on the page).
 - \`settings.json\`: settings, one assigned per comic (\`assignedSetting\`),
   and \`officeParody\` words the check refuses.
 - \`staples.json\` and \`memes.json\`: genre staples and documented fan memes;
@@ -111,13 +115,19 @@ ${READY.map(
 ${g.jokeHooks.length ? `- **Joke hooks:** ${g.jokeHooks.join('; ')}\n` : ''}- **Styles that suit it:** ${g.styles.map((s) => `\`${s}\``).join(', ')}
 ${g.package?.archetypes ? `- **Cast:** generated from an archetype guide of ${g.package.archetypes.archetypes.length} archetypes in ${Object.keys(g.package.archetypes.presets).length} presets; each comic gets a \`generatedCast\`${g.package.settings ? `, one of ${g.package.settings.settings.length} settings in \`assignedSetting\`` : ''}${g.package.staples || g.package.memes ? ' and a \`tropeOffer\`' : ''}.\n` : ''}${g.cast?.length ? `- **Cast:** a roster of ${g.cast.length} personas; each comic is offered five in \`castOffer\`. Cast from those.\n` : ''}${g.memes?.length ? `- **Memes:** ${g.memes.length} famous scenes and lines; each comic is offered three in \`memeOffer\`.\n` : ''}${g.package?.casting?.style_by_era && !g.styleMix ? `- **Style:** assigned by the lead's era (${Object.entries(g.package.casting.style_by_era).map(([era, st]) => `${era} \`${st}\``).join(', ')}) in \`assignedStyle\`.\n` : ''}${g.styleMix ? `- **Style mix:** ${Object.entries(g.styleMix).map(([k, v]) => `\`${k}\` ${v}`).join(', ')}; each comic's style is assigned in \`assignedStyle\`.\n` : ''}`,
 ).join('\n')}
-## Classic genres awaiting conversion
+## Genres not taking turns yet
 
 Used only when a repo pins one (\`config genre\`) or lists it in \`config
-genres\`; each will be rebuilt as a full package
+genres\`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
+${BACKLOG.some((g) => g.package?.archetypes) ? `
+Packages still being benchmarked:
 
-${BACKLOG.map((g) => `- \`${g.id}\` (${g.name}): ${g.setting}; styles ${g.styles.map((s) => `\`${s}\``).join(', ')}.`).join('\n')}
+${BACKLOG.filter((g) => g.package?.archetypes).map((g) => `- \`${g.id}\` (${g.name}): ${g.setting}; a generated cast from ${g.package!.archetypes!.archetypes.length} archetypes; styles ${g.styles.map((s) => `\`${s}\``).join(', ')}.`).join('\n')}
+` : ''}
+Classic one-file genres awaiting conversion:
+
+${BACKLOG.filter((g) => !g.package?.archetypes).map((g) => `- \`${g.id}\` (${g.name}): ${g.setting}; styles ${g.styles.map((s) => `\`${s}\``).join(', ')}.`).join('\n')}
 `;
 export const GENRES_MD = md;
 if (import.meta.main)

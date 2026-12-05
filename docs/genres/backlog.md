@@ -14,6 +14,7 @@ This page is the plan for converting them, one at a time.
 | --- | --- | --- |
 | `space-opera` | archetypes, casting, presentation, memes, settings, staples | by the lead's era: `space-modern`, `space-classic` |
 | `anime-fantasy` | archetypes, casting, presentation, memes, settings, staples, scenes | `anime-fantasy` (style mix) |
+| `anime-scifi` | archetypes (100 people, 30 mecha), casting, presentation, memes, settings, staples | by the lead's era: `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern` |
 
 ## The bar for `status: ready`
 
@@ -58,7 +59,7 @@ Reorder freely; merges are suggestions to decide when the genre comes up.
 
 | # | Genre | Notes |
 | --- | --- | --- |
-| — | `mecha` | Being absorbed by the new `anime-scifi` package (space anime, super and real robot mecha, near-future anime sci-fi); `replaces: [mecha]` keeps old pins working. |
+| — | `mecha` | Absorbed by `anime-scifi` (ready); `replaces: [mecha]` keeps old pins and comics working. |
 | 1 | `superhero` | Western capes and teams, golden age to modern; era styles likely (`silver-age`, modern). |
 | 2 | `fantasy-quest` | Western sword and sorcery, the counterpart to `anime-fantasy`; could absorb `dungeon-crawl`. |
 | 3 | `cyberpunk` | Western and anime cyberpunk together (anime cyberpunk stays out of `anime-scifi`). |

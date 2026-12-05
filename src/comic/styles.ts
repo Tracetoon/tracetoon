@@ -250,16 +250,53 @@ export const STYLES: Style[] = [
       detailed: 'Detailed background in loose brush-and-pen ink and flat printed color',
     },
   },
+  // Anime sci-fi's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  // Probed in round 28 (retro funniest, modern clearest); each era keeps its own look.
   {
-    id: 'space-anime',
-    name: 'Space anime',
+    id: 'anime-scifi-retro',
+    name: 'Retro anime sci-fi',
     family: 'manga',
     prompt:
-      'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
+      'late 1970s and 1980s television anime science fiction drawn as a comic page, thick even black outlines, hand-inked cel shading in two flat tones, saturated primary colors on uniforms and machines, airbrushed gradients only in starfields, engine glows and explosions, angular faces with large glossy eyes and sharp highlights, chunky hard-edged mechanical design with visible panel lines and rivets, hand-drawn speed lines and impact flashes, figures clear against simple backgrounds',
     palettes: ['full-color'],
-    moods: ['sci-fi', 'space', 'anime', 'space-opera'],
+    moods: ['sci-fi', 'space', 'mecha', 'anime', 'retro', 'anime-scifi'],
     lettering:
-      'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
+      'clean anime-style balloons with thin borders, bold block captions, words in the scene stenciled large on hulls, hangar walls and launch decks, huge hand-drawn sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat color field with a few clean lines, kept sharp',
+      'speed-lines': 'Hand-drawn speed lines behind the characters in bold strokes, the figures kept sharp',
+    },
+  },
+  {
+    id: 'anime-scifi-nineties',
+    name: 'Nineties anime sci-fi',
+    family: 'manga',
+    prompt:
+      '1990s cel anime science fiction drawn as a comic page, crisp fine black ink lines, flat cel colors with one hard shadow tone and a small highlight, muted palettes of teal, amber and dusty red, lanky realistic proportions and expressive faces with smaller eyes, lived-in ships, grimy machinery and cluttered hangars in thinner line behind the characters, strong silhouettes, deadpan acting in close-ups and loose energetic action poses',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'mecha', 'anime', 'noir', 'anime-scifi'],
+    lettering:
+      'clean anime-style balloons, small caption boxes, words in the scene lettered large on hull markings, bounty posters and warning signs, bold hand-drawn sound effects in the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      'speed-lines': 'Clean speed lines behind the characters in the scene\'s main color, the figures kept sharp',
+    },
+  },
+  {
+    id: 'anime-scifi-modern',
+    name: 'Modern anime sci-fi',
+    family: 'manga',
+    prompt:
+      'modern digital anime science fiction drawn as a comic page, clean thin uniform line art, two-tone cel shading with crisp rim highlights, bright clean colors, glowing light on thrusters, beam weapons and screens, sleek machines with sharp panel lines and glowing joints, large expressive eyes and clear acting, dynamic foreshortened action poses, figures standing out sharply from detailed but quieter sets',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'mecha', 'anime', 'epic', 'anime-scifi'],
+    lettering:
+      'clean anime-style balloons with thin borders, sleek caption boxes, words in the scene lettered large on hull plating, hangar banners and launch gantries, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean, the figures kept sharp',
+    },
   },
   {
     id: 'fantasy-adventure',
@@ -300,6 +337,12 @@ export const STYLES: Style[] = [
  * the same prompt; they are no longer offered or picked on reroll.
  */
 const LEGACY_STYLES: Style[] = [
+  [
+    'space-anime',
+    'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
+    'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
+    ['full-color'],
+  ],
   [
     'mecha-anime',
     'mecha anime style, detailed robots and cockpits, holographic HUD panels, cinematic lighting',

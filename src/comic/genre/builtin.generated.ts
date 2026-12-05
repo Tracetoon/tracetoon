@@ -9,14 +9,20 @@ import f0_4 from '../../../genres/anime-fantasy/memes.json' with { type: 'json' 
 import f0_5 from '../../../genres/anime-fantasy/presentation.json' with { type: 'json' };
 import f0_6 from '../../../genres/anime-fantasy/scenes.json' with { type: 'json' };
 import f0_7 from '../../../genres/anime-fantasy/scene-premises.json' with { type: 'json' };
-import m1 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
-import m2 from '../../../genres/dungeon-crawl/genre.md' with { type: 'text' };
-import m3 from '../../../genres/everyday/genre.md' with { type: 'text' };
-import m4 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
-import m5 from '../../../genres/haunted-house/genre.md' with { type: 'text' };
-import m6 from '../../../genres/heist/genre.md' with { type: 'text' };
-import m7 from '../../../genres/kaiju/genre.md' with { type: 'text' };
-import m8 from '../../../genres/mecha/genre.md' with { type: 'text' };
+import m1 from '../../../genres/anime-scifi/genre.md' with { type: 'text' };
+import f1_0 from '../../../genres/anime-scifi/archetypes.json' with { type: 'json' };
+import f1_1 from '../../../genres/anime-scifi/casting.json' with { type: 'json' };
+import f1_2 from '../../../genres/anime-scifi/settings.json' with { type: 'json' };
+import f1_3 from '../../../genres/anime-scifi/staples.json' with { type: 'json' };
+import f1_4 from '../../../genres/anime-scifi/memes.json' with { type: 'json' };
+import f1_5 from '../../../genres/anime-scifi/presentation.json' with { type: 'json' };
+import m2 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
+import m3 from '../../../genres/dungeon-crawl/genre.md' with { type: 'text' };
+import m4 from '../../../genres/everyday/genre.md' with { type: 'text' };
+import m5 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
+import m6 from '../../../genres/haunted-house/genre.md' with { type: 'text' };
+import m7 from '../../../genres/heist/genre.md' with { type: 'text' };
+import m8 from '../../../genres/kaiju/genre.md' with { type: 'text' };
 import m9 from '../../../genres/mission-control/genre.md' with { type: 'text' };
 import m10 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
 import m11 from '../../../genres/pirates/genre.md' with { type: 'text' };
@@ -37,14 +43,14 @@ import type { BuiltInGenreFiles } from './builtins.ts';
 
 export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-fantasy', manifest: m0, files: { 'archetypes.json': f0_0, 'casting.json': f0_1, 'settings.json': f0_2, 'staples.json': f0_3, 'memes.json': f0_4, 'presentation.json': f0_5, 'scenes.json': f0_6, 'scene-premises.json': f0_7 } },
-  { dir: 'cyberpunk', manifest: m1, files: {  } },
-  { dir: 'dungeon-crawl', manifest: m2, files: {  } },
-  { dir: 'everyday', manifest: m3, files: {  } },
-  { dir: 'fantasy-quest', manifest: m4, files: {  } },
-  { dir: 'haunted-house', manifest: m5, files: {  } },
-  { dir: 'heist', manifest: m6, files: {  } },
-  { dir: 'kaiju', manifest: m7, files: {  } },
-  { dir: 'mecha', manifest: m8, files: {  } },
+  { dir: 'anime-scifi', manifest: m1, files: { 'archetypes.json': f1_0, 'casting.json': f1_1, 'settings.json': f1_2, 'staples.json': f1_3, 'memes.json': f1_4, 'presentation.json': f1_5 } },
+  { dir: 'cyberpunk', manifest: m2, files: {  } },
+  { dir: 'dungeon-crawl', manifest: m3, files: {  } },
+  { dir: 'everyday', manifest: m4, files: {  } },
+  { dir: 'fantasy-quest', manifest: m5, files: {  } },
+  { dir: 'haunted-house', manifest: m6, files: {  } },
+  { dir: 'heist', manifest: m7, files: {  } },
+  { dir: 'kaiju', manifest: m8, files: {  } },
   { dir: 'mission-control', manifest: m9, files: {  } },
   { dir: 'noir-detective', manifest: m10, files: {  } },
   { dir: 'pirates', manifest: m11, files: {  } },
