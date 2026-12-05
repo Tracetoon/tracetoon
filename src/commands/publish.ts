@@ -4,6 +4,7 @@
  * something changed since or the leak scan found something. The only edits
  * after rendering fill in where the comic image is hosted.
  */
+import { runRelease } from '../release/evidence.ts';
 import { toolchainMismatch } from '../graph/toolchain.ts';
 import { digestCmd } from './digest.ts';
 import {
@@ -80,7 +81,11 @@ import type { AiPolicy } from '../github/repoContext.ts';
 import { defaultBase, prTruth, resolveBase, type PrTruth } from '../git/pr.ts';
 import { findRun, readJson, readText, writeJson, type Run } from '../run.ts';
 import { repoWeb } from '../github/history.ts';
-import { linkReviewPointer } from '../github/reviewPointer.ts';
+import {
+  linkReviewPointerWithLinks,
+  ownLinkUrl,
+  type ReviewLink,
+} from '../github/reviewPointer.ts';
 import {
   prHead,
   repoArgs,
@@ -468,7 +473,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   // A check that passed on the submitted content retires "no pass after the last commit".
   const freshPass = passOnSubmittedContent(run, truth.toplevel);
   const parts = storedGraph
-    ? graphBriefParts(storedGraph, runLayout(run), freshPass)
+    ? graphBriefParts(storedGraph, runLayout(run), freshPass, runRelease(run))
     : undefined;
   // A fresh check that failed: a pinned toolchain other than the one here may be why.
   if (
@@ -534,8 +539,8 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   // "Where to start" line links to the verified target repository's submitted
   // commit and the PR's diff (`reviewLinks`); what cannot be proved stays the
   // writer's plain text.
-  const linkedDraft = config.reviewLinks
-    ? linkReviewPointer(draft, {
+  const linked = config.reviewLinks
+    ? linkReviewPointerWithLinks(draft, {
         repo: targetRepo,
         revision: captured.headSha,
         root: truth.toplevel,
@@ -545,7 +550,8 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
           return blob.ok ? blob.stdout : undefined;
         },
       })
-    : draft;
+    : { body: draft, links: [] };
+  const linkedDraft = linked.body;
   let content = defuseMentions(linkedDraft).replace(COMIC_MARKER, '');
   if (comic && script) {
     const block = comicBlock(script);
@@ -579,10 +585,14 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   };
   const block = managedBlock(content, meta);
   const body = mergeIntoBody(ctx.existingPr?.body, block);
+  // The links Tracetoon put on the "Where to start" line are set aside by
+  // exact URL; everything the writer typed, link text included, is scanned.
+  const generated = { generated: linked.links };
   const findings = scanPrText(
     `${title}\n${body.replace(/<!-- tracetoon:meta [\s\S]*? -->/, '')}`,
+    generated,
   );
-  const findingAt = findings.length ? leakLocations(title, body) : [];
+  const findingAt = findings.length ? leakLocations(title, body, generated) : [];
   const comicSha = comic ? sha(comic.data) : undefined;
   const approval: Approval = {
     ...(readTask(run) || receipts(run).length
@@ -726,7 +736,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   const outline = evidenceNotes(
     readJson<TraceDigest>(run, 'digest-full.json') ?? digest,
     storedGraph
-      ? graphBrief(storedGraph, { layout: runLayout(run), freshPass })
+      ? graphBrief(storedGraph, { layout: runLayout(run), freshPass, release: runRelease(run) })
       : undefined,
   );
   writeFileSync(join(run.dir, 'evidence-notes.md'), outline, 'utf8');
@@ -1559,19 +1569,51 @@ function publishImpl(cwd: string, opts: PublishOpts): void {
 const GITHUB_ATTACHMENT =
   /https:\/\/github\.com\/user-attachments\/assets\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?![0-9a-zA-Z_-])/g;
 
+export interface ScanPrTextOptions {
+  /**
+   * The links `linkReviewPointerWithLinks` inserted into this text in this
+   * render. A blob permalink holds a commit id and a diff anchor holds the
+   * SHA-256 of a path; neither is secret, but the opaque-token filter can't
+   * tell them from one.
+   */
+  generated?: readonly ReviewLink[];
+}
+
+/**
+ * Set aside the review links Tracetoon generated, by provenance rather than by
+ * pattern: only a URL handed over by the linker, whose parts rebuild to exactly
+ * that URL, and only where it stands as a whole markdown link target
+ * (`](url)`). A URL the writer typed, even one shaped like a permalink, and the
+ * link text beside it are scanned as before, so a secret that merely looks like
+ * a commit id or path hash cannot slip through.
+ */
+function withoutGeneratedLinks(text: string, generated: readonly ReviewLink[]): string {
+  for (const link of generated) {
+    if (ownLinkUrl(link) !== link.url) continue;
+    text = text.split(`](${link.url})`).join('](review-link)');
+  }
+  return text;
+}
+
 /** The leak scan of PR text, with GitHub attachment links set aside. */
-export function scanPrText(text: string): ReturnType<typeof scanComment> {
+export function scanPrText(
+  text: string,
+  opts: ScanPrTextOptions = {},
+): ReturnType<typeof scanComment> {
   return scanComment(
-    text.replace(GITHUB_ATTACHMENT, 'https://github.com/user-attachments/assets/'),
+    withoutGeneratedLinks(text, opts.generated ?? []).replace(
+      GITHUB_ATTACHMENT,
+      'https://github.com/user-attachments/assets/',
+    ),
   );
 }
 
 /** Lines of the rendered PR text where the leak scan finds something. */
-function leakLocations(title: string, body: string): string[] {
+function leakLocations(title: string, body: string, opts: ScanPrTextOptions): string[] {
   const at: string[] = [];
-  if (scanPrText(title).length) at.push('title');
+  if (scanPrText(title, opts).length) at.push('title');
   body.split(/\r?\n/).forEach((line, i) => {
-    if (!line.startsWith('<!-- tracetoon:meta') && scanPrText(line).length)
+    if (!line.startsWith('<!-- tracetoon:meta') && scanPrText(line, opts).length)
       at.push(`final-body.md:${i + 1}`);
   });
   return at;

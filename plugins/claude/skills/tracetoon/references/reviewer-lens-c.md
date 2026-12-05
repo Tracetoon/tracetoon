@@ -17,6 +17,11 @@ Look for:
 - **unverified paths**: behavior no test or receipt covers, described as
   verified; a branching hunk whose behavior the body omits.
 
+Not an omission: internal mechanics (helpers, parameters, data structures,
+call chains), individual test names, cases or assertions, or detail the diff
+shows and a reviewer needs no warning about. Each omission must be fixable
+with one short clause.
+
 An omission that adds a code fact (a value, a number, a behavior) must cite
 an added (`+`) diff line that shows it (`diff:N`); removed lines and commit
 messages are not the code. Without such a line it is a suggestion, not a

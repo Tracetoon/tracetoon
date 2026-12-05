@@ -21,7 +21,7 @@ import { join, resolve, sep } from 'node:path';
 import { isSyntheticPrompt } from '@showtail/agent-traces/prompts/synthetic';
 import { sawToolCall } from '../../trace/toolCalls.ts';
 import type { SessionRef, TraceAdapter, TraceSession } from '../../trace/types.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 const isObj = (v: unknown): v is Obj =>
@@ -151,19 +151,7 @@ export function parseWarp(
 }
 
 function query<T>(sql: string, ...params: unknown[]): T[] {
-  const file = warpDbPath();
-  if (!existsSync(file)) return [];
-  try {
-    const db = openReadOnly(file);
-    if (!db) return [];
-    try {
-      return db.all<T>(sql, ...params);
-    } finally {
-      db.close();
-    }
-  } catch {
-    return [];
-  }
+  return withStore<T[]>(warpDbPath(), [], (db) => db.all<T>(sql, ...params));
 }
 
 const within = (dir: string, root: string) => {
@@ -193,6 +181,7 @@ export const warpAdapter: TraceAdapter = {
     Number(
       query<{ n: number }>('select count(*) as n from agent_conversations')[0]?.n ?? 0,
     ),
+  problem: () => storeProblem(warpDbPath()),
   discover(q) {
     const blocks = agentBlocks();
     const out: SessionRef[] = [];

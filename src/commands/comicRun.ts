@@ -33,6 +33,7 @@ import { recordJudgeProvenance } from './comicLoop.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
 import { printAgent, runPrint, type PrintAgent, type PrintReply } from './printAgent.ts';
 import { extractJson } from './reviewRun.ts';
+import { ANSWER_KEYS, parseComicAnswer } from '../comic/answerJson.ts';
 
 export const RESULT_FILE = 'comic-run.json';
 const LOCK_FILE = 'comic-run.lock';
@@ -123,6 +124,14 @@ const firstLine = (s: unknown) =>
   String(s ?? '')
     .split('\n')[0]!
     .trim();
+
+/** The top-level keys a judge task (`check:c1`, `observe:c2`, …) answers with, for a correction prompt. */
+const expectedKeys = (task: string) => {
+  const keys = ANSWER_KEYS[task.split(':')[0]!];
+  return keys
+    ? `exactly these top-level keys: ${keys.map((k) => `"${k}"`).join(', ')}${task.startsWith('check:') ? ' (prMeaning and issues are siblings of gates, not inside it)' : ''}`
+    : "the schema's top-level keys";
+};
 
 const alive = (pid: number) => {
   try {
@@ -413,17 +422,17 @@ async function drive(root: string, run: Run, opts: ComicRunOpts): Promise<ComicR
     }
     const task = String(n.task);
     const importAnswer = async (reply: string) => {
-      let parsed = true;
+      let parseError = '';
       try {
-        writeFileSync(String(n.result), JSON.stringify(extractJson(reply), null, 2) + '\n');
-      } catch {
+        writeFileSync(String(n.result), JSON.stringify(parseComicAnswer(reply), null, 2) + '\n');
+      } catch (e) {
         writeFileSync(String(n.result), reply);
-        parsed = false;
+        parseError = firstLine((e as Error).message) || 'not JSON';
       }
       const imported = await tt(['comic', 'loop-import', '--task', task, '--agent-id', r.sessionId]);
-      return { parsed, imported };
+      return { parseError, imported };
     };
-    let { parsed, imported } = await importAnswer(r.reply);
+    let { parseError, imported } = await importAnswer(r.reply);
     if (imported.code !== 0) {
       // One correction in the same judge session: a reply that wasn't the JSON
       // answer (the live run asked a checker six times), or one the loop rejected.
@@ -431,9 +440,10 @@ async function drive(root: string, run: Run, opts: ComicRunOpts): Promise<ComicR
         r = await call(
           'judge',
           {
-            prompt: parsed
+            prompt: !parseError
               ? `Tracetoon could not use that answer:\n${firstLine(imported.json.error)}\n${String(imported.json.error ?? '').split('\n').slice(1).join('\n')}\nReply with ONLY the corrected JSON answer (no prose, no code fence, no files).`
-              : 'Your reply was not the JSON answer. Reply with ONLY the JSON object in the schema the packet gives (no prose, no code fence, no files, no commands).',
+              : // Name the parse error and the expected shape: without them a judge resent the same broken text.
+                `Your reply was not valid JSON: ${parseError}\nReply with ONLY one JSON object in the schema the packet gives, with ${expectedKeys(task)} (no prose, no code fence, no files, no commands). Check that every { and [ is closed.`,
             cwd: dir,
             timeoutMs: timeoutMs(),
             tag: task.replace(/:/g, '-'),

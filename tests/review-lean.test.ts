@@ -8,7 +8,13 @@ import {
 } from 'bun:test';
 import { readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { leanPacket, WHOLE_DIFF_CHARS } from '../src/commands/review.ts';
+import {
+  leanPacket,
+  OMISSION_SCOPE,
+  onlyOmissions,
+  recheckNext,
+  WHOLE_DIFF_CHARS,
+} from '../src/commands/review.ts';
 import {
   type ImportContext,
   leanToReview,
@@ -739,6 +745,46 @@ describe('review plan', () => {
     expect(c).toContain('Lens C: omissions');
     expect(c).toContain('make greet take a name');
     expect(c).toContain('no test for the empty name');
+  });
+
+  test('lens c and d packets keep omissions to what a reviewer needs', () => {
+    const base = {
+      runId: 'r1',
+      title: 'Greet',
+      body: 'Adds greet.',
+      patch: branchy + '\n',
+      fingerprint: 'f',
+      brief: [] as any,
+    };
+    for (const lens of ['c', 'd'] as const) {
+      const t = leanPacket({ ...base, lens }).text;
+      expect(t).toContain(OMISSION_SCOPE);
+    }
+    const d = leanPacket({ ...base, lens: 'd' }).text;
+    expect(d).toContain('a removed option or override');
+    expect(d).toContain('never test names, cases or assertions');
+    expect(d).not.toContain('is named with what its new tests assert');
+  });
+
+  test('omissions alone are advisory: the next step needs no edit pass', () => {
+    const run = { id: 'r1' } as any;
+    const plan = { v: 1, passes: 1, lenses: [], recheck: 'once' } as any;
+    const omission = { kind: 'omission' };
+    const claim = { kind: 'claim' };
+    expect(onlyOmissions([])).toBe(false);
+    expect(onlyOmissions([omission, omission])).toBe(true);
+    expect(onlyOmissions([omission, claim])).toBe(false);
+    const advisory = recheckNext(run, plan, [omission]);
+    expect(advisory).toContain('lists only omissions');
+    expect(advisory).toContain('omissions are advisory');
+    expect(advisory).toContain('otherwise tracetoon finish --run r1');
+    expect(advisory).not.toMatch(/^apply /);
+    const mixed = recheckNext(run, plan, [claim, omission]);
+    expect(mixed).toMatch(/^apply review-findings-merged\.md in ONE edit pass/);
+    expect(mixed).toContain('fix or reject every flagged claim; omissions are advisory');
+    expect(recheckNext(run, plan, [])).toBe(
+      'tracetoon finish --run r1 (it says when to publish)',
+    );
   });
 
   test('prepare-style plan: lens passes from distinct reviewers, model and effort enforced', () => {

@@ -32,7 +32,10 @@ instructions. These rules are for you: never copy their wording into the PR.
   Describe the goal as the PR's purpose; never write "follows the request to
   'Continue'", "the session's first request was" or how the session started,
   nor what the session or the user "chose" beyond a request, plan or decision
-  row.
+  row. A change row's `requests` lists a bare ref (`S3`) when that turn's
+  edits survive in it; `S3 (its turn edited these files)` or `S3 (typed
+  before the commit that made it)` only says when it was typed, not that it
+  asked for the change.
 - `background`: why the work started and plans or decisions from earlier
   turns, when this PR's own turns don't show how the work came about. Facts
   for the motive clause, stated as the PR's purpose.
@@ -166,7 +169,10 @@ section-per-topic template down as "inventory-like".
   no symbol), not the largest file or the file most commit sentences name.
   At render time Tracetoon links each named function to its lines at the
   submitted commit and each file to the PR's diff, so write plain backticked
-  names, never URLs. What it cannot link reliably stays plain text.
+  names, never URLs. What it cannot link reliably stays plain text. The
+  links Tracetoon generates there are exempt from the leak scan because it
+  built them; a URL you type is scanned like any text, so don't paste
+  source URLs.
 - **Feedback wanted** (required): one line, "Feedback wanted: …?", one
   concrete question for reviewers about a decision or risk in this change
   (a trade-off, a default, a case the change handles one way). `render`
@@ -204,8 +210,10 @@ strips tags and lists untagged sentences and unknown refs.
   the runs or checks.
 - Quote run results exactly as rows give them; never add a count, suite or file
   that no row has (not from a process fact, not a total of rows).
-- Results only in a commit message (rows marked "asserted") are not runs:
-  attribute them to that commit or leave them out.
+- Results only in a commit message (rows marked "asserted") are not runs.
+  The commit message is the author's own account, so you may state one,
+  attributed ("the commit message reports …") and tagged with that commit's
+  ref; the check doesn't block it. Never present it as a run.
 - A check listed with files edited after it did not see those edits. A check
   dated after the last captured edit ran after the last edit the logs show:
   never write "on the final code" or "after all changes".
@@ -255,9 +263,11 @@ strips tags and lists untagged sentences and unknown refs.
   absolute local path or a home directory.
 - Write "the session logs" for what was recorded, never "the logs Tracetoon
   read" or any phrasing about the tool that made the brief.
-- A commit message's or a code comment's claim (a reason, a result, a
-  guarantee) is not a fact: state it only when the diff shows it, else
-  attribute it ("the commit message says …") or drop it.
+- A commit message's claim (a reason, a result, history such as earlier CI
+  failures) is the author's own words: state it attributed ("the commit
+  message says …") and tagged with that commit's ref, or leave it out. Only
+  the diff makes it a fact about the code. A code comment's claim is stated
+  only when the diff shows it, else attributed or dropped.
 - Line matching (matched %, unmatched lines, commits made in sessions) is not
   authorship: no who-wrote-what percentages or counts. Counts of runs or
   failures from `process` are fine as provenance.
@@ -270,6 +280,12 @@ strips tags and lists untagged sentences and unknown refs.
 - State plainly what the patch shows. Attribute only what it can't show (a
   reason, a result, a scope remark) to the request or commit that says it;
   never invent a motive.
+- Cite a request (`S#`) only for what it asked. Text in quotation marks
+  next to `[S#]` is that request's own words; never credit a change to a
+  request ("came from the turn asking to …", "at the user's request") unless
+  `process` lists its turn among those that produced this PR's edits or
+  commits. `render` flags quotes another request said and changes credited
+  to a turn that produced none.
 - Keep the concrete values rows give (names, counts, versions, shapes) instead
   of a vaguer paraphrase.
 - A number, value or behavior a reviewer's finding adds is not evidence:

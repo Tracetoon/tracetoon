@@ -79,6 +79,16 @@ export const TOOLS: ToolDefinition[] = [
           enum: [...LAYOUTS],
           description: 'Evidence brief layout (default: toon)',
         },
+        kind: {
+          type: 'string',
+          enum: ['pr', 'release'],
+          description:
+            'release: describe a release PR from the pull requests it ships since the previous release, not from the session (default: pr)',
+        },
+        since: {
+          type: 'string',
+          description: 'With kind release: start after this tag or commit instead of the newest version tag',
+        },
         offline: {
           type: 'boolean',
           description: 'Do not ask GitHub for an existing PR or contributor guidance',
@@ -139,7 +149,7 @@ export const TOOLS: ToolDefinition[] = [
 
 /** The skill files served as resources: SKILL.md and references/*.md. */
 export function skillResources(
-  dir = process.env.TRACETOON_SKILL_DIR || skillDir(),
+  dir = skillDir(),
 ): { uri: string; name: string; path: string }[] {
   if (!dir || !existsSync(join(dir, 'SKILL.md'))) return [];
   const out = [
@@ -303,6 +313,8 @@ async function prepare(args: {
   base?: string;
   run?: string;
   layout?: string;
+  kind?: string;
+  since?: string;
   offline?: boolean;
   cwd?: string;
 }): Promise<ToolResult> {
@@ -311,6 +323,8 @@ async function prepare(args: {
     ...(args.base ? ['--base', args.base] : []),
     ...(args.run ? ['--run', args.run] : []),
     ...(args.layout ? ['--layout', args.layout] : []),
+    ...(args.kind ? ['--kind', args.kind] : []),
+    ...(args.since ? ['--since', args.since] : []),
     ...(args.offline ? ['--offline'] : []),
   ];
   const r = await runCli(cwd, ['prepare', ...flags]);

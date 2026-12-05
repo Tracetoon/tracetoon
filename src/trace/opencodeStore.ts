@@ -13,7 +13,7 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { isSyntheticPrompt } from '@showtail/agent-traces/prompts/synthetic';
-import { openReadOnly, type ReadOnlyDb } from '../util/sqlite.ts';
+import { storeProblem, withStore, type ReadOnlyDb } from '../util/sqlite.ts';
 import { headTail, parseApplyPatch, splitLines } from './diffLines.ts';
 import { mentionsAnyRoot } from './pathMatch.ts';
 import type { SessionRef, TraceAdapter, TraceRecord, TraceSession } from './types.ts';
@@ -52,20 +52,6 @@ const splitRef = (path: string) => {
   const i = path.lastIndexOf('#');
   return { db: path.slice(0, i), id: path.slice(i + 1) };
 };
-
-function withDb<T>(path: string, fallback: T, use: (db: ReadOnlyDb) => T): T {
-  if (!existsSync(path)) return fallback;
-  let db: ReadOnlyDb | undefined;
-  try {
-    // A file that exists but isn't a readable database reads as empty too.
-    db = openReadOnly(path);
-    return db ? use(db) : fallback;
-  } catch {
-    return fallback;
-  } finally {
-    db?.close();
-  }
-}
 
 /** Records from one session's messages and parts. Exported for tests. */
 export function opencodeRecords(
@@ -194,10 +180,11 @@ export function opencodeStoreAdapter(
     id,
     label,
     home: () => (existsSync(dbPath()) ? dbPath() : undefined),
-    count: () => withDb(dbPath(), 0, (db) => sessions(db).length),
+    count: () => withStore(dbPath(), 0, (db) => sessions(db).length),
+    problem: () => storeProblem(dbPath()),
     discover(query) {
       const path = dbPath();
-      return withDb<SessionRef[]>(path, [], (db) => {
+      return withStore<SessionRef[]>(path, [], (db) => {
         const out: SessionRef[] = [];
         for (const s of sessions(db)) {
           const active = query.currentSessionPath === refPath(path, s.id);
@@ -234,7 +221,7 @@ export function opencodeStoreAdapter(
         warnings: [],
       };
       const { db: path, id: sessionId } = splitRef(ref.path);
-      const ok = withDb(path, false, (db) => {
+      const ok = withStore(path, false, (db) => {
         const [s] = db.all<{
           title: string;
           parent_id: string | null;
