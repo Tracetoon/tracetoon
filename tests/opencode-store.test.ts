@@ -148,6 +148,7 @@ describe('OpenCode-format store', () => {
     expect(adapter.home()).toBeUndefined();
     expect(adapter.count()).toBe(0);
     expect(adapter.discover({ roots: ['/r'], sinceMs: 0 })).toEqual([]);
+    expect(adapter.problem?.()).toBeUndefined();
   });
 });
 
@@ -158,5 +159,7 @@ describe('OpenCode-format store robustness', () => {
     const adapter = opencodeStoreAdapter('opencode', 'OpenCode', () => path);
     expect(adapter.count()).toBe(0);
     expect(adapter.discover({ roots: ['/r'], sinceMs: 0 })).toEqual([]);
+    // Empty, but not silently: doctor and prepare say the store was unreadable.
+    expect(adapter.problem?.()).toMatch(/^opencode\.db could not be read: \S/);
   });
 });

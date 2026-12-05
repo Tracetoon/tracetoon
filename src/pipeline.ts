@@ -15,7 +15,10 @@ import { ensureStateDir } from './util/stateDir.ts';
 export interface ScanResult {
   truth: PrTruth;
   matches: SessionMatch[];
+  /** Everything the readers warned about, once each (includes `unreadable`). */
   warnings: string[];
+  /** Agents' session stores that could not be read, so their sessions were not considered. */
+  unreadable: string[];
 }
 
 /**
@@ -45,6 +48,7 @@ export function scan(cwd: string, opts: TruthOptions = {}): ScanResult {
   const window = windowFor(truth);
   const prLines = prLineIndex(truth);
   const warnings: string[] = [];
+  const unreadable: string[] = [];
   const needles = truth.commits.map((c) => c.sha.slice(0, 7));
   const sessions: TraceSession[] = [];
   const activeTranscript = tasks(truth.stateDir).find(
@@ -64,10 +68,21 @@ export function scan(cwd: string, opts: TruthOptions = {}): ScanResult {
       warnings.push(...session.warnings);
       sessions.push(session);
     }
+    // discover() reads an unreadable store as empty; say so instead.
+    const problem = adapter.problem?.();
+    if (problem)
+      unreadable.push(
+        `${adapter.label} sessions could not be read (${problem}), so none from that store were considered.`,
+      );
   }
   const matches = foldSubagents(sessions).map((s) =>
     matchSession(s, truth, window, prLines),
   );
   matches.sort((a, b) => b.score - a.score);
-  return { truth, matches, warnings };
+  return {
+    truth,
+    matches,
+    warnings: [...new Set([...unreadable, ...warnings])],
+    unreadable,
+  };
 }

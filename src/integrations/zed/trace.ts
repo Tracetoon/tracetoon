@@ -32,7 +32,7 @@ import type {
   TraceRecord,
   TraceSession,
 } from '../../trace/types.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 const isObj = (v: unknown): v is Obj =>
@@ -248,19 +248,7 @@ interface Row {
 }
 
 function rows(sql: string, ...params: unknown[]): Row[] {
-  const file = dbPath();
-  if (!existsSync(file)) return [];
-  try {
-    const db = openReadOnly(file);
-    if (!db) return [];
-    try {
-      return db.all<Row>(sql, ...params);
-    } finally {
-      db.close();
-    }
-  } catch {
-    return [];
-  }
+  return withStore<Row[]>(dbPath(), [], (db) => db.all<Row>(sql, ...params));
 }
 
 const within = (dir: string, root: string) => {
@@ -295,6 +283,7 @@ export const zedAdapter: TraceAdapter = {
   label: 'Zed',
   home: () => (existsSync(dbPath()) ? zedDataDir() : undefined),
   count: () => rows('select id from threads').length,
+  problem: () => storeProblem(dbPath()),
   discover(q) {
     const out: SessionRef[] = [];
     const since = new Date(q.sinceMs).toISOString();

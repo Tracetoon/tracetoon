@@ -139,7 +139,7 @@ export const TOOLS: ToolDefinition[] = [
 
 /** The skill files served as resources: SKILL.md and references/*.md. */
 export function skillResources(
-  dir = process.env.TRACETOON_SKILL_DIR || skillDir(),
+  dir = skillDir(),
 ): { uri: string; name: string; path: string }[] {
   if (!dir || !existsSync(join(dir, 'SKILL.md'))) return [];
   const out = [

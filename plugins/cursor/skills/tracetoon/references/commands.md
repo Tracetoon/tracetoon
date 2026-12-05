@@ -12,7 +12,8 @@
   next step; `--approve <route>` (after the user agrees) and `--test`.
 - `tracetoon config set <key> <value>`: `style` (pin a house style, or `auto`),
   `comic` (`off`, `allowed`, `always`), `comicCredit` (`false` drops the
-  "made with Tracetoon" comic footer), `disclosure` (`none` drops the PR's
+  "made with Tracetoon" comic footer), `reviewLinks` (`false` keeps the
+  Where to start line plain), `disclosure` (`none` drops the PR's
   Tracetoon credit line), `promptQuoting`, `hosting`. Change these only when
   the user asks.
 - `tracetoon render --check --run <id>`, `tracetoon render --run <id>`,

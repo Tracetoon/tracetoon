@@ -10,6 +10,12 @@
  * for shell, `structuredContent.exit_code`). Goose's own context notes arrive as
  * user text starting `<turn-context>`. Tools: `shell` (`command`), `write`
  * (`path`, `content`) and `edit` (`path`, `before`, `after`).
+ *
+ * The model: newer Goose keeps the session's `provider_name` (e.g.
+ * `chatgpt_codex`) and `model_config_json` (`{"model_name": "gpt-5.6-sol", ...}`)
+ * on `sessions`, and each assistant message's `metadata_json` names the model
+ * that answered it (`inference.requestedModel`), which can change mid-session.
+ * Older databases lack these columns, so they are only read when present.
  */
 import { existsSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -25,7 +31,7 @@ import type {
   TraceSession,
 } from '../../trace/types.ts';
 import { sawToolCall, sawUnknownTool } from '../../trace/toolCalls.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { openReadOnly, storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 type CommandRecord = Extract<TraceRecord, { kind: 'command' }>;
@@ -69,13 +75,30 @@ export interface GooseMessage {
   role: string;
   created_timestamp: number;
   content_json: string;
+  /** Absent in older Goose databases. */
+  metadata_json?: string | null;
 }
 
-/** Turn one session's messages into records. Exported for tests. */
+/** A JSON column's object, or undefined when it is missing or not JSON. */
+function parseObj(json: unknown): Obj | undefined {
+  if (typeof json !== 'string') return undefined;
+  try {
+    const v = JSON.parse(json);
+    return isObj(v) ? v : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/**
+ * Turn one session's messages into records. Exported for tests. `sessionModel`
+ * (from `model_config_json`) stands in when a message doesn't name its model.
+ */
 export function parseGooseMessages(
   rows: GooseMessage[],
   into: TraceSession,
   cwd?: string,
+  sessionModel?: string,
 ): void {
   const pending = new Map<string, CommandRecord>();
   for (const row of rows) {
@@ -90,6 +113,8 @@ export function parseGooseMessages(
       typeof row.created_timestamp === 'number'
         ? new Date(row.created_timestamp * 1000).toISOString()
         : undefined;
+    const model =
+      str(parseObj(row.metadata_json)?.inference?.requestedModel) ?? sessionModel;
     for (const b of Array.isArray(blocks) ? blocks.filter(isObj) : []) {
       if (b.type === 'text') {
         const text = str(b.text)?.trim();
@@ -98,7 +123,7 @@ export function parseGooseMessages(
           if (!text.startsWith('<turn-context>') && !isSyntheticPrompt(text))
             into.records.push({ kind: 'prompt', text, ts, cwd });
         } else if (row.role === 'assistant')
-          into.records.push({ kind: 'assistant', text, ts, cwd });
+          into.records.push({ kind: 'assistant', text, ts, cwd, model });
       } else if (b.type === 'toolRequest') {
         const call = b.toolCall?.value;
         if (!isObj(call)) continue;
@@ -114,6 +139,7 @@ export function parseGooseMessages(
             cmd: args.command,
             ts,
             cwd,
+            model,
             pending: true,
           };
           into.records.push(record);
@@ -126,6 +152,7 @@ export function parseGooseMessages(
             removed: [],
             ts,
             cwd,
+            model,
           });
         } else if (name === 'edit' && file) {
           into.records.push({
@@ -135,6 +162,7 @@ export function parseGooseMessages(
             removed: splitLines(str(args.before) ?? ''),
             ts,
             cwd,
+            model,
           });
         } else if (!QUIET.has(name)) {
           sawUnknownTool(into, name);
@@ -176,30 +204,23 @@ const within = (dir: string, root: string) => {
 function mentions(ids: string[], query: DiscoverQuery): Set<string> {
   const found = new Set<string>();
   if (!ids.length) return found;
-  try {
-    const db = openReadOnly(dbPath());
-    if (!db) return found;
-    try {
-      for (const id of ids) {
-        const text = db
-          .all<{ content_json: string }>(
-            'select content_json from messages where session_id = ?',
-            id,
-          )
-          .map((m) => m.content_json)
-          .join('\n');
-        if (
-          mentionsAnyRoot(text, query.roots) ||
-          (query.needles ?? []).some((n) => text.toLowerCase().includes(n.toLowerCase()))
+  // Unreadable: only sessions started in the repository are used.
+  withStore(dbPath(), undefined, (db) => {
+    for (const id of ids) {
+      const text = db
+        .all<{ content_json: string }>(
+          'select content_json from messages where session_id = ?',
+          id,
         )
-          found.add(id);
-      }
-    } finally {
-      db.close();
+        .map((m) => m.content_json)
+        .join('\n');
+      if (
+        mentionsAnyRoot(text, query.roots) ||
+        (query.needles ?? []).some((n) => text.toLowerCase().includes(n.toLowerCase()))
+      )
+        found.add(id);
     }
-  } catch {
-    /* unreadable: only sessions started in the repository are used */
-  }
+  });
   return found;
 }
 
@@ -210,34 +231,17 @@ export const gooseAdapter: TraceAdapter = {
   id: 'goose',
   label: 'Goose',
   home: () => (existsSync(dbPath()) ? gooseDataDir() : undefined),
-  count() {
-    try {
-      const db = existsSync(dbPath()) ? openReadOnly(dbPath()) : undefined;
-      if (!db) return 0;
-      try {
-        return Number(
-          db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0,
-        );
-      } finally {
-        db.close();
-      }
-    } catch {
-      return 0;
-    }
-  },
+  count: () =>
+    withStore(dbPath(), 0, (db) =>
+      Number(db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0),
+    ),
+  problem: () => storeProblem(dbPath()),
   discover(query) {
-    let rows: { id: string; working_dir: string; updated_at: string }[] = [];
-    try {
-      const db = existsSync(dbPath()) ? openReadOnly(dbPath()) : undefined;
-      if (!db) return [];
-      try {
-        rows = db.all('select id, working_dir, updated_at from sessions');
-      } finally {
-        db.close();
-      }
-    } catch {
-      return [];
-    }
+    const rows = withStore<{ id: string; working_dir: string; updated_at: string }[]>(
+      dbPath(),
+      [],
+      (db) => db.all('select id, working_dir, updated_at from sessions'),
+    );
     const recent = rows.filter((r) => {
       const mtimeMs = utc(r.updated_at);
       return !(Number.isFinite(mtimeMs) && mtimeMs < query.sinceMs);
@@ -289,18 +293,27 @@ export const gooseAdapter: TraceAdapter = {
         return session;
       }
       try {
-        const name = db.all<{ name: string }>(
-          'select name from sessions where id = ?',
+        // Older Goose databases lack the model columns; ask only for those present.
+        const has = (table: string, column: string) =>
+          db
+            .all<{ name: string }>(`pragma table_info(${table})`)
+            .some((c) => c.name === column);
+        const withModel = has('sessions', 'model_config_json');
+        const row = db.all<{ name: string; model_config_json?: string | null }>(
+          `select name${withModel ? ', model_config_json' : ''} from sessions where id = ?`,
           ref.sessionId,
-        )[0]?.name;
-        if (name) session.title = name;
+        )[0];
+        if (row?.name) session.title = row.name;
         parseGooseMessages(
           db.all<GooseMessage>(
-            'select role, created_timestamp, content_json from messages where session_id = ? order by id',
+            `select role, created_timestamp, content_json${
+              has('messages', 'metadata_json') ? ', metadata_json' : ''
+            } from messages where session_id = ? order by id`,
             ref.sessionId,
           ),
           session,
           ref.cwd,
+          str(parseObj(row?.model_config_json)?.model_name),
         );
       } finally {
         db.close();

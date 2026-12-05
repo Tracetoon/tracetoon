@@ -198,6 +198,43 @@ describe('CLI contract', () => {
     delete env.TRACETOON_HOST_AGENT;
   });
 
+  test('an unreadable session store is reported by doctor and prepare, not shown as empty', () => {
+    const repo = makeRepo();
+    const goose = join(home, 'goose');
+    mkdirSync(join(goose, 'sessions'), { recursive: true });
+    writeFileSync(join(goose, 'sessions', 'sessions.db'), 'x'.repeat(8192));
+    env.GOOSE_DATA_DIR = goose;
+    const doc = cli(repo.root, '--json', 'doctor');
+    const entry = doc.json.agents.find((a: any) => a.id === 'goose');
+    expect(entry).toMatchObject({ found: true, sessions: 0 });
+    expect(entry.unreadable).toMatch(/^sessions\.db could not be read: /);
+    const check = doc.json.checks.find((c: any) => c.id === 'agent-logs');
+    expect(check).toMatchObject({ ok: false, severity: 'warn' });
+    expect(check.message).toContain('Goose');
+    expect(check.fix).toContain('close and reopen Goose');
+    expect(cli(repo.root, 'doctor', '--verbose').stdout).toContain(
+      'logs found (unreadable: sessions.db could not be read',
+    );
+
+    const GREET = 'export const greet = () => 1;\n';
+    new ClaudeLog(repo.root)
+      .prompt('Add greeting')
+      .write(join(repo.root, 'src/greet.ts'), GREET)
+      .save(env.CLAUDE_CONFIG_DIR!, 's1');
+    repo.commit('src/greet.ts', GREET, 'feat: greeting helper');
+    const prep = cli(repo.root, '--json', 'prepare', '--offline');
+    expect(prep.code).toBe(0);
+    expect(prep.json.unreadable).toEqual([
+      expect.stringMatching(
+        /^Goose sessions could not be read \(sessions\.db could not be read: /,
+      ),
+    ]);
+    // The drafter reads it in digest.json's notes.
+    const digest = JSON.parse(readFileSync(prep.json.digestPath, 'utf8'));
+    expect(digest.notes).toContain(prep.json.unreadable[0]);
+    delete env.GOOSE_DATA_DIR;
+  });
+
   test('publish --dry-run reports what it would post without pushing or posting', () => {
     const repo = makeRepo();
     const remote = tempDir('tracetoon-remote-');
