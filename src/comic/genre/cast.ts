@@ -305,6 +305,24 @@ function sample<T>(rng: () => number, xs: readonly T[], k: number): T[] {
   return out;
 }
 
+/**
+ * `k` ids from a pool. With the casting rule `match_lead_era`, the lead's own era comes first,
+ * so the page's look (the era's style) fits every member; other eras fill only what that era
+ * can't, and on later attempts (a required function the era lacks) they mix in.
+ */
+function eraSample(engine: Engine, rng: () => number, mainId: string, pool: readonly string[], k: number, attempt: number): string[] {
+  const era = engine.rules.match_lead_era ? engine.archetypes[mainId]?.era : undefined;
+  if (!era) return sample(rng, pool, k);
+  const same = pool.filter((id) => engine.archetypes[id]?.era === era);
+  const other = pool.filter((id) => engine.archetypes[id]?.era !== era);
+  // Half the attempts stay in the era; after that, other eras may fill a role it can't.
+  if (attempt < ATTEMPTS / 2 || same.length >= k) {
+    const picked = sample(rng, same, k);
+    return picked.length >= k ? picked : [...picked, ...sample(rng, other, k - picked.length)];
+  }
+  return sample(rng, pool, k);
+}
+
 /** A seeded cast sketch for a preset, as the guide's generate_cast (up to 500 attempts). */
 export function generateCast(engine: Engine, presetName: string, seed: string): Cast {
   const preset = engine.guide?.presets[presetName];
@@ -318,7 +336,7 @@ export function generateCast(engine: Engine, presetName: string, seed: string): 
     const count = Math.max(randint(rng, low, high), selected.length);
     const remaining = preset.party_pool.filter((id) => !selected.includes(id));
     if (remaining.length < count - selected.length) continue;
-    selected.push(...sample(rng, remaining, count - selected.length));
+    selected.push(...eraSample(engine, rng, mainId, remaining, count - selected.length, attempt));
     const members = [makeMember(engine, mainId, 'main', mainId, presetName), ...selected.map((id) => makeMember(engine, id, 'party', mainId, presetName))];
     members.forEach((m, i) => (m.character_id = `character_${i + 1}`));
     const cast: Cast = {
@@ -336,7 +354,7 @@ export function generateCast(engine: Engine, presetName: string, seed: string): 
     if (!result.mechanically_valid || !result.passes_selected_editorial_policies) continue;
     const candidateWorld = preset.world_pool ?? cfg.world_pool_by_preset?.[presetName] ?? engine.rules.world_pools?.[presetName] ?? cfg.world_pool ?? [];
     const worldPool = candidateWorld.filter((id) => engine.archetypes[id]);
-    cast.world_contacts = sample(rng, worldPool, Math.min(2, worldPool.length)).map((id) => makeMember(engine, id, 'world', mainId, presetName));
+    cast.world_contacts = eraSample(engine, rng, mainId, worldPool, Math.min(2, worldPool.length), 0).map((id) => makeMember(engine, id, 'world', mainId, presetName));
     cast.editorial_review_notes = editorialNotes(engine, cast);
     cast.validation = validateCast(engine, cast);
     cast.sampling_attempts = attempt + 1;

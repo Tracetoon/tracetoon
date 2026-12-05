@@ -14,10 +14,13 @@ const guide = pkg.archetypes!;
 const eraStyle = AS.rules.style_by_era!;
 
 describe('anime sci-fi: a full package for anime science fiction and mecha', () => {
-  test('a full package with an archetype guide, waiting in the backlog until its round passes', () => {
+  test('a full package with an archetype guide, ready: it takes turns and replaces the one-file mecha genre', () => {
     for (const part of ['archetypes', 'casting', 'presentation', 'memes', 'staples', 'settings'] as const) expect([part, !!pkg[part]]).toEqual([part, true]);
     expect(guide.archetypes.length).toBeGreaterThanOrEqual(100);
-    expect(GENRE.status).toBe('backlog');
+    expect(GENRE.status).toBe('ready');
+    expect(GENRE.replaces).toEqual(['mecha']);
+    expect(genreById('mecha')?.id).toBe('anime-scifi');
+    expect(genreOptions([], { pinned: 'mecha' })[0]!.id).toBe('anime-scifi');
   });
 
   test("the lead's era picks that era's anime style, and every lead's era has one", () => {
@@ -53,6 +56,22 @@ describe('anime sci-fi: a full package for anime science fiction and mecha', () 
     const squads = Array.from({ length: 40 }, (_, i) => genreOptions([], { pinned: 'anime-scifi', seed: `mecha-${i}` })[0]!);
     const withMecha = squads.filter((o) => [o.generatedCast!.lead, ...o.generatedCast!.companions, ...o.generatedCast!.contacts].some((m) => m.archetype.startsWith('U')));
     expect(withMecha.length).toBeGreaterThan(10);
+  });
+
+  test("the cast matches the lead's era, so the era's look fits every character and machine on the page", () => {
+    expect(AS.rules.match_lead_era).toBe(true);
+    let members = 0, same = 0, machines = 0, machinesSame = 0;
+    for (let i = 0; i < 200; i++) {
+      const cast = genreOptions([], { pinned: 'anime-scifi', seed: `era-${i}` })[0]!.generatedCast!;
+      const era = AS.archetypes[cast.lead.archetype]!.era;
+      for (const m of [...cast.companions, ...cast.contacts]) {
+        const mine = AS.archetypes[m.archetype]!.era;
+        members++; if (mine === era) same++;
+        if (m.archetype.startsWith('U')) { machines++; if (mine === era) machinesSame++; }
+      }
+    }
+    expect(same / members).toBeGreaterThan(0.85);
+    expect(machinesSame / machines).toBeGreaterThan(0.95);
   });
 
   test('no office parody in page-facing text, no open choices in a body, and tells that read at page size', () => {

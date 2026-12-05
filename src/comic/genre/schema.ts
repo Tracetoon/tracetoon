@@ -242,6 +242,7 @@ const castingFile = obj({
   cooldowns: obj(Object.fromEntries(Object.keys(DEFAULT_COOLDOWNS).map((k) => [k, num({ min: 0, max: MAX_COOLDOWN, int: true })]))),
   generation_note: text(),
   style_by_era: rec(str({ max: 40, pattern: /^[a-z0-9][a-z0-9-]*$/ }), { key: /^[a-z][a-z0-9-]*$/, keyHint: 'eras are short lowercase words', max: 12 }),
+  match_lead_era: bool,
   meme_offer: str({ oneOf: ['uniform', 'weighted'] }),
 });
 

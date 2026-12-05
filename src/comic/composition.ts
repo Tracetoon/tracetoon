@@ -308,6 +308,8 @@ const LEGACY_STYLE_GROUPS: [StyleFamily, string[]][] = [
   ['print', ['risograph', 'ukiyo-e']],
   ['dimensional', ['claymation']],
   ['technical', ['blueprint']],
+  // Space opera's anime era, retired when anime science fiction became its own genre.
+  ['manga', ['space-anime']],
 ];
 function presetFamily(style: string): StyleFamily | undefined {
   return (

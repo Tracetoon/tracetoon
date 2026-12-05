@@ -87,7 +87,10 @@ genres (which live as packages in Tracetoon's \`genres/\` folder):
   Each comic then gets a \`generatedCast\` (a lead, companions and contacts);
   cast from it as the packet says.
 - \`casting.json\`: the cast rules (dependencies, caps, editorial notes, preset
-  weights, retired archetypes, how many appear on the page, cooldowns).
+  weights, retired archetypes, how many appear on the page, cooldowns), a
+  style per era (\`style_by_era\`: the lead's era picks the comic's style) and
+  \`match_lead_era\` (cast the companions and contacts from the lead's era, so
+  the look fits everyone on the page).
 - \`settings.json\`: settings, one assigned per comic (\`assignedSetting\`),
   and \`officeParody\` words the check refuses.
 - \`staples.json\` and \`memes.json\`: genre staples and documented fan memes;

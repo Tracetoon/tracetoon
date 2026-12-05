@@ -251,7 +251,7 @@ export const STYLES: Style[] = [
     },
   },
   // Anime sci-fi's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
-  // Candidates for the style probe; the user picks which ship.
+  // Probed in round 28 (retro funniest, modern clearest); each era keeps its own look.
   {
     id: 'anime-scifi-retro',
     name: 'Retro anime sci-fi',
@@ -299,17 +299,6 @@ export const STYLES: Style[] = [
     },
   },
   {
-    id: 'space-anime',
-    name: 'Space anime',
-    family: 'manga',
-    prompt:
-      'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
-    palettes: ['full-color'],
-    moods: ['sci-fi', 'space', 'anime', 'space-opera'],
-    lettering:
-      'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
-  },
-  {
     id: 'fantasy-adventure',
     name: 'Fantasy adventure comic',
     family: 'american',
@@ -348,6 +337,12 @@ export const STYLES: Style[] = [
  * the same prompt; they are no longer offered or picked on reroll.
  */
 const LEGACY_STYLES: Style[] = [
+  [
+    'space-anime',
+    'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
+    'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
+    ['full-color'],
+  ],
   [
     'mecha-anime',
     'mecha anime style, detailed robots and cockpits, holographic HUD panels, cinematic lighting',

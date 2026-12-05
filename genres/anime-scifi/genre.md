@@ -1,8 +1,11 @@
 ---
 id: anime-scifi
 name: Anime sci-fi
-# Backlog until its style probe and benchmark round pass (docs/genres/backlog.md); then ready.
-status: backlog
+# Ready: chosen by the user's human judges over the one-file mecha genre (round 29, v1.3).
+status: ready
+# The one-file mecha genre it absorbed: old pins and comics naming it count as this genre.
+replaces:
+  - mecha
 setting: anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime
 audience: a long-time anime sci-fi and mecha fan
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
