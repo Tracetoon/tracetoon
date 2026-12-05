@@ -193,7 +193,10 @@ test('a closed Goose database in WAL mode is still found and read', () => {
   const before = process.env.GOOSE_DATA_DIR;
   process.env.GOOSE_DATA_DIR = data;
   try {
-    expect(gooseAdapter.count()).toBe(1);
+    const n = gooseAdapter.count();
+    // The store's own error, so a failure here says why it couldn't be read.
+    expect(gooseAdapter.problem?.()).toBeUndefined();
+    expect(n).toBe(1);
     const refs = gooseAdapter.discover({ roots: [root], sinceMs: 0, all: true } as any);
     expect(refs.map((r) => r.sessionId)).toEqual(['s1']);
     const s = gooseAdapter.read(refs[0]!);

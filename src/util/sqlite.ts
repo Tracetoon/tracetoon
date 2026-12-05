@@ -78,7 +78,11 @@ const immutable = (path: string) => `${pathToFileURL(path).href}?immutable=1`;
  */
 function openWith(open: (name: string) => ReadOnlyDb, path: string): ReadOnlyDb {
   if (walSize(path) === 0 && !existsSync(`${path}-shm`) && isWalFile(path))
-    return checked(open, immutable(path));
+    try {
+      return checked(open, immutable(path));
+    } catch {
+      /* a SQLite build that refuses the URI: the normal open below */
+    }
   try {
     return checked(open, path);
   } catch (error) {
