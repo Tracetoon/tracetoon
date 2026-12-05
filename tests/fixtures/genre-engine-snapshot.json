@@ -2,7 +2,7 @@
  "note": "Hashes of the genre pipeline output recorded on origin/main 50e0866 (isekai code) before the genre-engine refactor; the space-opera entries were regenerated when space opera moved to its own package. See tests/genreSnapshot.ts.",
  "genres": {
   "anime-fantasy": "8894844da29c4e1af8e2",
-  "anime-scifi": "2560cc936b3be4c3b0ca",
+  "anime-scifi": "51e335ffc80170a024fa",
   "cyberpunk": "e5047a14aa1ffd3717e9",
   "dungeon-crawl": "d49bdae92ed486d7bc53",
   "everyday": "f2797b4ccf0786d380c5",

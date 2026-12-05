@@ -38,10 +38,21 @@ describe('anime sci-fi: a full package for anime science fiction and mecha', () 
     }
   });
 
-  test('mecha are generic vehicles, never one show’s design; the cast are the people', () => {
-    expect(GENRE.notes).toContain('Mecha are vehicles, not characters');
-    expect(GENRE.notes).toContain("never one show's exact silhouette, head crest, chest vents, color scheme or transformation");
-    expect(AS.rules.editorial_notes?.some((n) => n.note.includes('keep every mech design generic'))).toBe(true);
+  test('mecha are cast like characters: nods to classic design families, never one show’s exact machine', () => {
+    expect(GENRE.notes).toContain('Mecha are cast like characters');
+    expect(GENRE.notes).toContain("never one show's exact machine, name, emblem or complete color scheme");
+    const units = guide.archetypes.filter((a) => a.functions?.includes('mecha'));
+    expect(units.length).toBeGreaterThanOrEqual(30);
+    for (const u of units) {
+      const p = pkg.presentation!.archetypes[u.id];
+      expect([u.id, !!p, (p?.notOnPage ?? []).length > 0]).toEqual([u.id, true, true]);
+    }
+    // Presets built around a machine always cast one; the crossover preset can cast two lineages.
+    for (const preset of ['mech_squad', 'combining_team', 'super_robot_crossover'])
+      expect([preset, guide.presets[preset]!.required_functions]).toEqual([preset, expect.arrayContaining(['mecha'])]);
+    const squads = Array.from({ length: 40 }, (_, i) => genreOptions([], { pinned: 'anime-scifi', seed: `mecha-${i}` })[0]!);
+    const withMecha = squads.filter((o) => [o.generatedCast!.lead, ...o.generatedCast!.companions, ...o.generatedCast!.contacts].some((m) => m.archetype.startsWith('U')));
+    expect(withMecha.length).toBeGreaterThan(10);
   });
 
   test('no office parody in page-facing text, no open choices in a body, and tells that read at page size', () => {

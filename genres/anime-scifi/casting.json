@@ -10,20 +10,29 @@
       },
       "message": "This preset prefers at most {cap} robot or creature sidekicks; found {count}.",
       "coverage": "sidekick_count"
+    },
+    {
+      "rule": "mecha_cap",
+      "count": {
+        "ids_in": "mecha_ids"
+      },
+      "message": "This preset prefers at most {cap} mecha on the page; found {count}.",
+      "coverage": "mecha_count"
     }
   ],
   "preset_weights": {
     "battleship_bridge": 2,
     "mech_squad": 2,
     "bounty_boat": 2,
-    "combining_team": 2
+    "combining_team": 2,
+    "super_robot_crossover": 2
   },
   "editorial_notes": [
     {
       "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
     },
     {
-      "note": "Mecha are vehicles: draw the pilots, crews and mechanics as the characters, and keep every mech design generic (no one show's head crest, chest vents, colour scheme or transformation)."
+      "note": "Each cast mecha nods to its classic design family with one or two signature cues from its presentation, in its own invented colours and markings; never one show's exact machine, name, emblem or complete colour scheme. Pilots, crews and mechanics still do the talking."
     },
     {
       "when": {
@@ -77,6 +86,41 @@
         "atLeast": 2
       },
       "note": "Two hot-blooded or team-leader types: give one the shout and the other the plan, so the finishing move has a set-up and a payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mecha"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two machines from different lineages: give each its own signature move (the flying fist, the drone swarm, the drill) and one beat where their systems clash or combine; keep their silhouettes and colours clearly different."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mecha"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast machine needs a pilot, operator or mechanic on the page with it, and it is drawn at its own scale: an armoured trooper or knight-frame is a few times a person's height, a super robot towers over buildings."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "U13",
+            "U14",
+            "U29"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Grunt machines come in squads, but draw at most three, and nobody inside is hurt when they go down."
     }
   ],
   "on_page": {

@@ -2445,6 +2445,723 @@
         "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E5%85%84%E5%BC%9F",
         "note: one body: the straw-hatted director with the red marker"
       ]
+    },
+    "U01": {
+      "base": "robot",
+      "presentation": "A towering iron super robot many times a person's height, barrel-chested and broad-shouldered, painted gunmetal grey with burnt-orange forearms, with a heavy jaw-plate face, two narrow amber eyes and a big fin-shaped radiator plate across its chest. One forearm has launched: the fist rockets away on a flame trail while the robot stands with a smoking stump at the elbow.",
+      "notOnPage": [
+        "a black-and-silver robot with a red V-shaped chest plate, pointed silver head fins and a small craft docked in its head, all together (one show's exact super robot)",
+        "the same lab's darker successor robot with red wings unfolding from its back (one show's exact machine)",
+        "a horned robot riding inside a flying saucer (one show's exact machine)",
+        "lips, teeth or a human face on the robot"
+      ],
+      "look": "Design recipe: towering barrel-chested robot in gunmetal and burnt orange, jaw-plate face, fin-shaped radiator plate on the chest, one fist rocketing off on a flame trail.",
+      "core": "A towering iron super robot built in a hilltop lab and piloted from a little craft docked in its head, which settles every battle with a flying fist, a heat ray from its chest plate and beams from its eyes, and then has to go and fetch its own arm.",
+      "variants": [
+        "Original iron giant from a hilltop research lab whose fist sometimes forgets to come back",
+        "Sterner successor model from the same lab, with jet wings and a lightning strike, built for a tougher war",
+        "Horned robot built by aliens that rides a flying saucer into battle and launches its fists with a spin"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazinger_Z",
+        "https://allthetropes.org/wiki/Rocket_Punch",
+        "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%B3%E3%82%AC%E3%83%BCZ",
+        "https://en.wikipedia.org/wiki/Great_Mazinger",
+        "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%88%E3%83%9E%E3%82%B8%E3%83%B3%E3%82%AC%E3%83%BC",
+        "https://en.wikipedia.org/wiki/UFO_Robo_Grendizer",
+        "note: one body: the gunmetal-and-orange giant; nods used: the radiator chest plate and the rocket fist; the head-docked craft, head fins and the original colours are left out"
+      ]
+    },
+    "U02": {
+      "base": "robot",
+      "presentation": "A towering combined super robot many times a person's height, assembled from five machines whose seams show: a teal jet forms its chest and crested head, two orange tanks form its legs, and a white submarine and a white drill tank form its arms, with a big sunburst emblem on the chest. It draws a long sword from its chest with both hands.",
+      "notOnPage": [
+        "a red, blue and white robot with a big V on its chest and a V-shaped head crest (two shows' exact combiners)",
+        "five lion robots forming one giant (a different family)",
+        "all five pilots drawn in the panel"
+      ],
+      "look": "Design recipe: towering teal-orange-white giant with visible seams of five vehicles, crested helmet, sunburst chest emblem, drawing a sword from its chest.",
+      "core": "Five colour-coded machines (a jet, a tank, a submarine, a truck and a drill tank), each with its own pilot, fly in formation, call out their places and lock together into one towering super robot that finishes the fight with a giant sword.",
+      "variants": [
+        "Five vehicles that lock together only after a little robot at the base shouts its approval",
+        "Five-pilot robot that draws its great sword from its chest to finish every fight",
+        "Fifteen-vehicle team that forms one giant out of a whole motor pool"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ch%C5%8Ddenji_Robo_Combattler_V",
+        "https://ja.wikipedia.org/wiki/%E8%B6%85%E9%9B%BB%E7%A3%81%E3%83%AD%E3%83%9C_%E3%82%B3%E3%83%B3%E3%83%BB%E3%83%90%E3%83%88%E3%83%A9%E3%83%BCV",
+        "https://allthetropes.org/wiki/Combining_Mecha",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "https://en.wikipedia.org/wiki/Voltron_(TV_series)",
+        "note: one body: the teal, orange and white five-vehicle giant; nods used: team-colour seams and the sword from the chest; no V emblem, no one show's vehicle line-up"
+      ]
+    },
+    "U03": {
+      "base": "robot",
+      "presentation": "Three chunky fighter jets in plum, lime and slate collide in mid-air to form a towering robot many times a person's height; the plum jet is on top this time, so the giant is a lean winged flier in plum with lime and slate limbs, a crested helmet and a beam glowing on its brow, while three spiralling contrails show where the jets met.",
+      "notOnPage": [
+        "a red horned robot with a white face and red cape-like wings (one show's exact machine)",
+        "a white robot with a drill for a hand and a claw for the other (one show's exact machine)",
+        "a yellow robot on treads with stretching arms (one show's exact machine)",
+        "all three forms drawn at once"
+      ],
+      "look": "Design recipe: three jets in plum, lime and slate merging into one lean winged plum flier with a crested helmet and a glowing brow, spiral contrails behind.",
+      "core": "Three small fighter jets ram together in mid-air into one of three completely different giant robots (a flier, a speedster and a heavy bruiser), depending on whose jet goes on top, so every fight starts with an argument about the order.",
+      "variants": [
+        "Three-jet team whose bruiser form tunnels and swims while its speedster form spins a drill",
+        "Three-plane team of gifted students whose robot gains a new power depending on which plane forms the head",
+        "Hot-tempered trio whose order changes every round of the fight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Getter_Robo",
+        "https://allthetropes.org/wiki/Combining_Mecha",
+        "https://en.wikipedia.org/wiki/Genesis_of_Aquarion",
+        "note: one body: the plum flier form; nod used: three jets whose order decides the shape; no horns, cape, drill hand or treads"
+      ]
+    },
+    "U04": {
+      "base": "robot",
+      "presentation": "A towering combined super robot many times a person's height built from four mechanical beasts in bronze and teal: a roaring bronze bear's head forms its chest, a hawk's spread wings form its back, and its forearms end in snarling wolf heads with steel fists pushing out of their jaws.",
+      "notOnPage": [
+        "five lions in black, red, green, blue and yellow forming one giant (one show's exact team)",
+        "a black robot formed from an eagle, a cougar, a tiger and a mammoth (one show's exact machine)",
+        "real animals, fur or blood"
+      ],
+      "look": "Design recipe: towering bronze-and-teal giant with a roaring bear head for a chest, hawk wings on its back and wolf-head forearms with fists coming out of the jaws.",
+      "core": "Five robot beasts (lions, a wolf, an eagle, a mammoth) prowl and fight on their own, then leap together into one giant whose chest wears the leader beast's face and whose fists open out of the smaller beasts' jaws.",
+      "variants": [
+        "Five robot lions that become one giant with a blazing sword",
+        "Four beast machines that are vehicles, animals and humanoids by turns, and combine only when their pilots stop fighting each other",
+        "Beast team whose biggest member grumbles about always being the legs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beast_King_GoLion",
+        "https://allthetropes.org/wiki/Animal_Mecha",
+        "https://en.wikipedia.org/wiki/Voltron_(TV_series)",
+        "https://en.wikipedia.org/wiki/Dancouga_%E2%80%93_Super_Beast_Machine_God",
+        "https://allthetropes.org/wiki/Combining_Mecha",
+        "note: one body: the bear-hawk-wolf giant; nods used: beast face on the chest and beast heads at the hands; no lions, no one show's colours"
+      ]
+    },
+    "U05": {
+      "base": "robot",
+      "presentation": "A towering heroic super robot many times a person's height in white and teal with gold trim, a snarling silver wolf's face across its chest and a locomotive's nose and smokestack forming its left forearm, swinging a giant gold sledgehammer overhead in both hands with sparks flying.",
+      "notOnPage": [
+        "a robot with a lion's face on its chest, a crown-like crest and drill knees, all together (one show's exact machine)",
+        "a red, white and blue truck robot with a face mask (one toy line's exact design)",
+        "a V-shaped head crest with twin eyes"
+      ],
+      "look": "Design recipe: towering white-teal-gold robot, silver wolf face on the chest, a locomotive for one forearm, giant gold sledgehammer overhead.",
+      "core": "A heroic robot with a living machine at its heart (a beast-shaped robot with a mind of its own) calls in its support vehicles, merges with them into one gold-trimmed king of a robot and ends the fight with a giant hammer.",
+      "variants": [
+        "Cyborg-piloted lion robot that merges with a drill tank, a bullet train and a stealth jet into a hammer-swinging king",
+        "Train-loving young tycoon's robot that combines with an express locomotive and draws a giant sword",
+        "Rescue robot that merges with a fire engine and a ladder truck and puts out fires between battles"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_King_of_Braves_GaoGaiGar",
+        "https://allthetropes.org/wiki/Combining_Mecha",
+        "https://en.wikipedia.org/wiki/The_Brave_Express_Might_Gaine",
+        "https://en.wikipedia.org/wiki/Brave_series",
+        "note: one body: the white-and-teal wolf-chested king; nods used: beast face on the chest, vehicle limbs and the gold hammer; no lion, no drill knees, no crown"
+      ]
+    },
+    "U06": {
+      "base": "robot",
+      "presentation": "A robot many times a person's height whose whole torso is one big grinning face in sea-green with gold fangs and huge glaring eyes, a small round face-shaped head riding on top, short stubby legs, and a giant spinning silver drill erupting from its right fist with rock and sparks flying.",
+      "notOnPage": [
+        "a red robot whose chest is a grinning face with bladed sunglasses across it and a small blue face-shaped head on top (one show's exact machine)",
+        "a white robot with a drill for a left hand (one show's exact machine)",
+        "a face with human skin, lips or hair"
+      ],
+      "look": "Design recipe: sea-green robot whose torso is a gold-fanged grinning face, small face-head on top, stubby legs, giant silver drill out of one fist.",
+      "core": "A robot whose whole body is one big grinning face drives drills into anything in its way, takes over bigger machines by drilling into them, and grows a bigger drill every time the pilot shouts louder.",
+      "variants": [
+        "Tiny face-shaped robot dug up under a village that drills into a bigger machine's head and takes it over",
+        "Bruiser with a grin on its belly whose drill grows with every shout of its pilot's big-brother figure",
+        "Old three-jet robot whose speedster form trades a hand for a drill"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gurren_Lagann",
+        "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%85%83%E7%AA%81%E7%A0%B4%E3%82%B0%E3%83%AC%E3%83%B3%E3%83%A9%E3%82%AC%E3%83%B3%E3%81%AE%E7%99%BB%E5%A0%B4%E5%85%B5%E5%99%A8",
+        "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%83%AD%E3%83%9C",
+        "https://allthetropes.org/wiki/Drill_Tank",
+        "note: one body: the sea-green face robot; nods used: the face-bodied silhouette and the growing drill; no sunglasses blades, no red-and-blue pairing"
+      ]
+    },
+    "U07": {
+      "base": "robot",
+      "presentation": "A towering retro iron robot many times a person's height, barrel-bodied and rivet-studded in matte olive and cream, with a beaked face, two round lamp eyes and twin rocket nozzles on its back, striding past a rooftop where its young operator in a cap works the two levers of a chunky controller box with a long antenna.",
+      "notOnPage": [
+        "a blue-grey robot with a pointed nose cone, round shoulders and small hip fins (one show's exact iron giant)",
+        "a giant with a pharaoh-like mask and a crown-shaped head (one show's exact robot)",
+        "the operator sitting inside the robot",
+        "the robot talking"
+      ],
+      "look": "Design recipe: towering olive-and-cream riveted barrel robot with a beaked face and lamp eyes; its young operator on a rooftop working a two-lever controller box with an antenna.",
+      "core": "A huge rivet-studded iron robot with no pilot and no mind of its own obeys whoever holds its controller, so its young operator stands on a rooftop working two levers while the giant fights, and every villain's plan is to steal the remote.",
+      "variants": [
+        "Wartime iron giant inherited by a ten-year-old detective along with its remote",
+        "Weapon-laden giant that obeys only the voice of the one boy who spoke to it first, later through a wristwatch radio",
+        "Flying guardian robot that follows whoever holds the box, hero and villain alike"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tetsujin_28-go",
+        "https://ja.wikipedia.org/wiki/%E9%89%84%E4%BA%BA28%E5%8F%B7",
+        "https://en.wikipedia.org/wiki/Gigantor",
+        "https://en.wikipedia.org/wiki/Giant_Robo",
+        "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88%E3%83%AD%E3%83%9C",
+        "https://en.wikipedia.org/wiki/Giant_Robo:_The_Day_the_Earth_Stood_Still",
+        "note: one body: the olive-and-cream riveted giant plus its operator; nod used: the two-lever remote and the riveted retro body; no pointed nose cone or hip fins"
+      ]
+    },
+    "U08": {
+      "base": "robot",
+      "presentation": "A colossal retro robot many times a person's height in polished midnight blue with brass art-deco trim, a domed head with a single glowing slit visor, and slim upper arms that flare into enormous forearms, rising out of a cracked city street in a cloud of steam while a tiny figure in a dark suit raises a wristwatch to his mouth.",
+      "notOnPage": [
+        "a black colossus with exposed pistons on huge forearms and a chest grille, all together (one show's exact machine)",
+        "a red, white and blue robot that also turns into a tank and a jet (one show's exact machine)",
+        "the robot wearing clothes or a hat"
+      ],
+      "look": "Design recipe: colossal midnight-blue robot with brass deco trim, domed slit-visor head, slim upper arms flaring into huge forearms, rising from the street in steam.",
+      "core": "A colossal retro robot from a forgotten age, kept polished beneath a millionaire's mansion by an unflappable butler, rises through the street when its owner calls it on his wristwatch, and settles the dispute its owner could not talk his way out of with crushing elbow-driven punches and a barrage of missiles from its belly.",
+      "variants": [
+        "Negotiator's colossus that answers a wristwatch call in a city that has lost its memories",
+        "Millionaire hero's giant robot that his butler launches from beneath the mansion between pots of tea",
+        "Rival collector's colossus from the same lost age, polished in a different colour and just as vain"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_O",
+        "https://ja.wikipedia.org/wiki/THE_%E3%83%93%E3%83%83%E3%82%B0%E3%82%AA%E3%83%BC",
+        "https://en.wikipedia.org/wiki/The_Unchallengable_Daitarn_3",
+        "note: one body: the midnight-blue colossus; nods used: flared forearms and domed visor head; no exposed pistons, no red visor; Daitarn 3's design is described from general knowledge, not from a source"
+      ]
+    },
+    "U09": {
+      "base": "robot",
+      "presentation": "A colossal humanoid super robot the size of a battleship in ivory and deep violet armour, with a towering crested head, hull numbers stencilled across its chest and long gun turrets on its shoulders, standing in open space while a tiny ordinary robot hovers beside its fist for scale.",
+      "notOnPage": [
+        "one show's exact battleship-sized robot standing with its arms folded across its chest",
+        "three red excavated tanks combined into a blocky ancient giant (one show's exact machine)",
+        "a white space fortress whose twin cannon booms rise over its shoulders as it stands up (one show's exact ship)",
+        "planets or cities being destroyed"
+      ],
+      "look": "Design recipe: colossal ivory-and-violet humanoid robot the size of a battleship, crested head, hull numbers and shoulder turrets, a tiny ordinary robot beside its fist.",
+      "core": "A super robot so huge that ordinary mecha look like toys beside it, unfolded from a whole battle fortress, which moves only through its pilots' sheer effort, fires weapons that rearrange star systems, and has to stand up into a giant humanoid just to aim its main gun.",
+      "variants": [
+        "Two training spaceships that combine into a battleship-sized robot flown by a pilot who runs on sheer effort",
+        "Three excavated alien tanks that combine into a godlike giant whose power gauge rises with no one's permission",
+        "Space fortress that unfolds into a humanoid every time it needs to fire its main cannon"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunbuster",
+        "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC",
+        "https://allthetropes.org/wiki/Combining_Mecha",
+        "https://en.wikipedia.org/wiki/Space_Runaway_Ideon",
+        "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%87%E3%82%AA%E3%83%B3_(%E6%9E%B6%E7%A9%BA%E3%81%AE%E5%85%B5%E5%99%A8)",
+        "https://allthetropes.org/wiki/Humongous_Mecha",
+        "https://allthetropes.org/wiki/Transforming_Mecha",
+        "note: one body: the ivory-and-violet giant; nod used: battleship scale with hull numbers and turrets; no folded-arms pose, no one show's colours"
+      ]
+    },
+    "U10": {
+      "base": "robot",
+      "presentation": "A towering monster robot many times a person's height shaped like a horned rhinoceros beetle in rust-red and bone-white plating, with six spiked legs, a huge drill-tipped horn as its one gimmick weapon, glowing green eyes and a small glass cockpit dome on its back, rearing up over a harbour.",
+      "notOnPage": [
+        "a skull-faced robot with sickle blades on its head (one show's exact monster robot)",
+        "real animals, gore or body horror",
+        "civilians in danger"
+      ],
+      "look": "Design recipe: towering rust-red and bone-white beetle robot, six spiked legs, one huge drill-tipped horn, glowing green eyes, small cockpit dome on its back.",
+      "core": "The villain's newest giant monster robot (a mechanical beetle, a two-headed hound, a skull knight) stomps out of the sea with one devastating gimmick, wins round one against the hero, and loses round two the moment somebody spots its weak point.",
+      "variants": [
+        "Mechanical beast shaped like a deep-sea creature, sent by a cackling scientist to attack the lab",
+        "Invading empire's beast fighter with its pilot riding in a dome on its head",
+        "Possessed city machine (a crane, a bridge, a bulldozer) turned into a monster for one episode"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazinger_Z",
+        "https://allthetropes.org/wiki/Monster_of_the_Week",
+        "https://allthetropes.org/wiki/Animal_Mecha",
+        "https://en.wikipedia.org/wiki/Voltes_V",
+        "note: one body: the beetle monster robot; nod used: the animal-motif monster with one gimmick; the motif changes every comic"
+      ]
+    },
+    "U11": {
+      "base": "creature",
+      "presentation": "A building-sized mechanical tiger in gunmetal and hazard-orange plating over a visible steel skeleton, with a glass cockpit canopy in its head, long saber fangs and a pair of swappable blade wings bolted to its shoulders, caught in mid-pounce with dust flying.",
+      "notOnPage": [
+        "a white lion machine with blue-trimmed armour (one show's exact machine)",
+        "a blue lion machine with a round shield on its back (one show's exact machine)",
+        "fur, real animals or blood"
+      ],
+      "look": "Design recipe: building-sized gunmetal-and-orange mechanical tiger with a visible skeleton, cockpit canopy in the head, saber fangs and bolt-on blade wings, mid-pounce.",
+      "core": "A battle machine built in the shape of a great beast (a lion, a tiger, a wolf, a dinosaur) runs, pounces and bites instead of walking upright, carries its pilot in a canopy in its head, and bolts on a different armour kit for every fight.",
+      "variants": [
+        "Lion-shaped battle machine with a will of its own that changes armour for speed, blades and artillery in a battle league",
+        "Mass-produced four-legged war machine that skims across the desert on treads in its feet",
+        "Ancient beast machine found by a boy and a mysterious girl that wakes only for them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zoids",
+        "https://en.wikipedia.org/wiki/Zoids:_New_Century",
+        "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%82%AC%E3%83%BC%E3%82%BC%E3%83%AD",
+        "https://en.wikipedia.org/wiki/Zoids:_Chaotic_Century",
+        "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%AF%E3%82%A5",
+        "https://allthetropes.org/wiki/Animal_Mecha",
+        "note: one body: the gunmetal tiger; nods used: four-legged beast machine with a canopy and swappable armour; no lion"
+      ]
+    },
+    "U12": {
+      "base": "robot",
+      "presentation": "A slender, heroic humanoid war robot many times a person's height in charcoal grey, coral and ivory panels, with a coral V-shaped antenna crest on its brow and two bright eyes above a slatted faceplate, holding a long beam rifle in one hand, a hex-patterned ivory shield on the other arm and a sword hilt over its shoulder.",
+      "notOnPage": [
+        "a white robot with a blue chest, red-and-yellow chest vents, a yellow V-fin and a red shield with a yellow cross, all together (one show's exact hero machine)",
+        "the exact white, blue and red colour scheme with yellow trim",
+        "a human mouth or nose on the faceplate"
+      ],
+      "look": "Design recipe: slender charcoal, coral and ivory war robot, coral V-fin and twin eyes, beam rifle, hex-patterned shield, sword hilt over the shoulder.",
+      "core": "The experimental prototype the heroes end up flying: a sleek humanoid war machine with a V-shaped antenna on its brow, twin eyes, a beam rifle, a shield and a beam sword, which outclasses every mass-produced machine on the field and spends most of its life back in the hangar.",
+      "variants": [
+        "Prototype a civilian teenager climbs into when his colony is attacked",
+        "Second-generation hero machine with swappable backpacks for swords, cannons and flight",
+        "Rebel prototype that drops from orbit and refuses to be captured"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RX-78-2_Gundam",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_SEED",
+        "note: one body: the charcoal-coral-ivory prototype; nods used: the V-fin and twin eyes only; colours, chest, vents and shield emblem are all changed"
+      ]
+    },
+    "U13": {
+      "base": "robot",
+      "presentation": "A hunched, round-shouldered war robot many times a person's height in sand yellow and maroon, with a single glowing cyan eye gliding along a horizontal rail slot across its head and a glow streak behind it, ribbed hoses running from its jaw to its chest, a plain rectangular shield on one shoulder and a drum-fed machine gun in its hands.",
+      "notOnPage": [
+        "a green robot with a spiked left shoulder, a plain right shield, jaw hoses and a pink rail eye, all together (one show's exact grunt)",
+        "a red one-eyed robot with a single horn (one show's exact ace machine)",
+        "two eyes"
+      ],
+      "look": "Design recipe: hunched sand-and-maroon war robot, one cyan eye gliding on a rail, ribbed jaw hoses, plain shield, drum-fed machine gun.",
+      "core": "The rugged, cheap, endlessly mass-produced enemy war machine: a hunched machine with a single glowing eye that slides along a rail across its face, hoses at its jaw and a big machine gun, fielded in squads, loved by its pilots and blown up by the dozen.",
+      "variants": [
+        "First-war grunt whose squad leader gets a horn and a fresh coat of paint",
+        "Later-generation grunt with a crest on the back of its head and wing-shaped thrusters",
+        "Rebuilt veteran model still one-eyed and still loyal decades later"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zaku",
+        "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%B3_(%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA)",
+        "note: one body: the sand-and-maroon grunt; nods used: the rail eye and the jaw hoses; no spiked shoulder, no green, no pink eye"
+      ]
+    },
+    "U14": {
+      "base": "robot",
+      "presentation": "A plain, upright humanoid war robot many times a person's height in olive drab and off-white, with one horizontal glowing goggle visor across its face, no head crest, boxy shoulders, a basic rifle and a square shield with a big stencilled unit number, standing in a neat row with two identical robots.",
+      "notOnPage": [
+        "a red-and-white or red-and-pale-green robot with a goggle visor (one show's exact grunt)",
+        "a V-shaped head crest or twin eyes",
+        "a crowd of more than three robots"
+      ],
+      "look": "Design recipe: plain olive-and-off-white war robot, one goggle visor, no crest, basic rifle, square shield with a stencilled unit number, in a row of three.",
+      "core": "The heroes' own mass-produced war machine: a stripped-down copy of the famous prototype with a slit goggle visor where the twin eyes should be, no crest, a basic rifle and a square shield, built by the thousand and sent out in neat formations to do the unglamorous work.",
+      "variants": [
+        "First-generation budget copy of the hero prototype, fielded by the hundred",
+        "Long-serving successor still on the front line decades later with a bigger goggle",
+        "Training-school version with learner plates and a dented visor"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A0_(%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA)",
+        "https://en.wikipedia.org/wiki/RX-78-2_Gundam",
+        "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%AC%E3%83%B3",
+        "note: one body: the olive-and-white budget copy; nod used: the goggle visor on a bare head; no red-and-white"
+      ]
+    },
+    "U15": {
+      "base": "robot",
+      "presentation": "A war robot many times a person's height in deep crimson with rose trim and a visored head, a single blade-shaped commander's antenna rising from its brow and a stylised falcon emblem on its shoulder, streaking past with thruster flames twice as long as those of the drab grey robots behind it.",
+      "notOnPage": [
+        "a red one-eyed robot with a single horn, a spiked shoulder and jaw hoses (one show's exact ace machine)",
+        "a huge red flagship robot with a bulbous chest and a drone pod on its back (one show's exact flagship)",
+        "a mask drawn on the robot"
+      ],
+      "look": "Design recipe: crimson-and-rose war robot with a visored head, one blade antenna, a falcon shoulder emblem, thruster flames twice as long as the grey robots behind it.",
+      "core": "The rival ace's personal machine: the same model the grunts fly, painted a signature red, crowned with a commander's blade antenna and tuned by hand until it is faster than anything else on the field.",
+      "variants": [
+        "Mass-production frame like the grunts', painted red, with a horn and a reputation",
+        "Bespoke flagship built for the same ace years later, still red, now huge and drone-armed",
+        "Academy rival whose red machine is red only because the paint shop ran out of everything else"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Char_Aznable",
+        "https://allthetropes.org/wiki/Red_Ones_Go_Faster",
+        "https://en.wikipedia.org/wiki/Zaku",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Char%27s_Counterattack",
+        "note: one body: the crimson visored ace machine; nods used: personal red and the commander's blade antenna; no rail eye, no spikes, no hoses"
+      ]
+    },
+    "U16": {
+      "base": "robot",
+      "presentation": "A grey-and-tangerine swing-wing fighter jet many times a person's height caught halfway into a robot: its two legs swung down beneath the wings like landing struts, arms unfolding from its belly, a small sensor head with a single visor stripe and a long gun pod gripped in one hand, with curling white missile trails looping behind it.",
+      "notOnPage": [
+        "a white jet with black-and-yellow stripes and a skull-and-crossbones on its tail (one squadron's exact markings)",
+        "a V-shaped head crest with twin eyes",
+        "the pilot's face on the robot"
+      ],
+      "look": "Design recipe: grey-and-tangerine swing-wing jet half-transformed, legs swung down, arms unfolding, visor-stripe head, gun pod, looping missile trails.",
+      "core": "A swing-wing jet fighter that swings its legs down into a walking half-plane and then unfolds its arms and head into a full robot holding a gun pod, switching shape mid-dogfight and filling the sky with looping missile trails.",
+      "variants": [
+        "Swing-wing carrier fighter from the first space war, nose art and all",
+        "Next-generation fighter flown by a private military squadron decades later",
+        "Real-robot war machine that folds itself into a sleek re-entry glider"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/VF-1_Valkyrie",
+        "https://allthetropes.org/wiki/Transforming_Mecha",
+        "https://allthetropes.org/wiki/Macross_Missile_Massacre",
+        "https://en.wikipedia.org/wiki/Macross_Frontier",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Zeta_Gundam",
+        "note: one body: the grey-and-tangerine fighter in its half-transformed mode; nod used: the three-mode jet with the legs swung down; no squadron skull, no original colours"
+      ]
+    },
+    "U17": {
+      "base": "robot",
+      "presentation": "A short, boxy war machine about twice a person's height in rust-brown armour, hunched and dented, its head a rotating turret of three camera lenses of different sizes, sparks spraying from wheels in the soles of its chunky feet as it skids sideways, and a heavy rifle in one hand.",
+      "notOnPage": [
+        "an olive-green trooper with a red right shoulder (one show's exact machine and unit marking)",
+        "a towering giant robot",
+        "a human face"
+      ],
+      "look": "Design recipe: short boxy rust-brown walking tank, three-lens turret head, sparks from sole wheels as it skids, heavy rifle.",
+      "core": "A cramped, ugly, disposable walking tank only about twice a person's height: a squat armoured box with a rotating turret of three camera lenses for a face, feet that skate across the ground on hidden wheels, a pile-driver punch, and a hatch its pilot climbs into with a sigh.",
+      "variants": [
+        "Disposable walking tank of an endless interstellar war, scrapped and replaced after every battle",
+        "Near-future tactical armour carried to the front folded up in a truck",
+        "Garage-built armoured trooper raced in illegal arena fights"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%89%E3%83%88%E3%83%AB%E3%83%BC%E3%83%91%E3%83%BC",
+        "https://en.wikipedia.org/wiki/Armored_Trooper_Votoms",
+        "https://en.wikipedia.org/wiki/Gasaraki",
+        "note: one body: the rust-brown trooper; nods used: the three-lens turret and the wheel-skating; no olive green, no red shoulder"
+      ]
+    },
+    "U18": {
+      "base": "robot",
+      "presentation": "A sturdy humanoid police robot many times a person's height in a blue-and-white patrol-car livery with yellow checks along its shins, a red-and-blue siren light bar across its shoulders, big POLICE lettering on its chest plate, a tall clear riot shield on its left forearm and an oversized revolver holstered at its hip.",
+      "notOnPage": [
+        "a white-and-black two-tone police robot with a single red dome light on its head and one city's exact police emblem (one show's exact patrol robot)",
+        "the robot aiming at people",
+        "a crowd of police officers"
+      ],
+      "look": "Design recipe: sturdy blue-and-white police robot with yellow checks, siren light bar on its shoulders, POLICE lettering, clear riot shield, holstered revolver.",
+      "core": "A near-future police robot built on a construction-robot frame, wearing patrol-car livery and a siren light, carrying a riot shield, a stun baton and an oversized revolver it is almost never allowed to fire, and parked at the end of every shift in a cramped municipal hangar.",
+      "variants": [
+        "Patrol robot whose rookie pilot talks to it like a beloved pet",
+        "Second patrol unit whose trigger-happy pilot keeps drawing the revolver",
+        "Patrol robot kept running out of sheer stubbornness in a future where robots work themselves"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mobile_Police_Patlabor",
+        "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%A0_(%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC)",
+        "note: one body: the blue-and-white patrol robot; nods used: patrol livery, siren light and riot shield; no white-and-black two-tone with a head dome light"
+      ]
+    },
+    "U19": {
+      "base": "robot",
+      "presentation": "A war robot many times a person's height in khaki and dark sand, its humanoid torso mounted on a wide caterpillar-tread base, two long cannon barrels over its shoulders recoiling in a puff of smoke, stubby arms ending in clusters of missile tubes and a slit-visored head, rumbling through mud.",
+      "notOnPage": [
+        "one show's exact tread robot with twin shoulder cannons, missile hands and a glass-canopy head together",
+        "a crew drawn on top of the robot",
+        "legs on the tread version"
+      ],
+      "look": "Design recipe: khaki-and-sand robot torso on wide treads, twin shoulder cannons recoiling, missile-tube hands, slit-visored head.",
+      "core": "A support war machine that is a robot from the waist up and a tank below: caterpillar treads, two long cannons over its shoulders and missile launchers for hands, lobbing shells from the back line while the heroes duel up front.",
+      "variants": [
+        "Early tread-based support robot crewed by two in stacked cockpits",
+        "Super robot's heavy form that rolls on treads through mud and water",
+        "Faceless walking artillery tank of a space fortress's ground defence force"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%82%BF%E3%83%B3%E3%82%AF",
+        "https://ja.wikipedia.org/wiki/%E3%82%B2%E3%83%83%E3%82%BF%E3%83%BC%E3%83%AD%E3%83%9C",
+        "https://en.wikipedia.org/wiki/Getter_Robo",
+        "https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B9%E3%83%88%E3%83%AD%E3%82%A4%E3%83%89",
+        "note: one body: the khaki half-tank; nods used: treads and twin shoulder cannons; no glass canopy head; Guntank's exact colours are not given in the sources, so the colour rule is only to keep sober tank tones"
+      ]
+    },
+    "U20": {
+      "base": "robot",
+      "presentation": "A colossal non-humanoid war machine dwarfing the robots around it: a wide bruise-purple disc body with bone-white armour plates walking on two thick clawed legs, a ring of glowing cannon ports around its rim and one huge cannon muzzle at its front, while a small robot dashes in underneath it.",
+      "notOnPage": [
+        "one show's exact disc-bodied giant on two clawed legs",
+        "a white winged drone-bird with a long bladed tail (one show's exact machine)",
+        "tentacles, gore or body horror"
+      ],
+      "look": "Design recipe: colossal bruise-purple and bone disc on two clawed legs, a ring of glowing cannon ports, one huge front cannon, a small robot dashing beneath.",
+      "core": "A colossal non-humanoid war machine (a disc on two clawed legs, a crab, a winged drone-bird) many times bigger than an ordinary robot, crammed with beam cannons and claws, piloted by an enemy general, and stopped only by a hero who gets inside its guard.",
+      "variants": [
+        "Enemy general's disc-bodied fortress walking on two clawed legs",
+        "Ancient unmanned killer drone-bird dug up after centuries and still following its last orders",
+        "Late-war prototype that is mostly a giant beam cannon with a cockpit attached"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%83%93%E3%82%B0%E3%83%BB%E3%82%B6%E3%83%A0",
+        "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%93%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%BC",
+        "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E9%89%84%E8%A1%80%E3%81%AE%E3%82%AA%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E3%82%BA",
+        "note: one body: the purple disc walker; nod used: a non-humanoid giant with a cannon ring; the disc-on-legs shape is itself a nod, so colours, plating and the front cannon are invented"
+      ]
+    },
+    "U21": {
+      "base": "robot",
+      "presentation": "An elegant war robot many times a person's height in pearl and violet, with tall swept shoulder binders and a fan of eight blade-shaped drones racked on its back; five of them have flown free and hang in a ring around an enemy, each firing a thin beam line at it, while the robot stands still with one hand raised.",
+      "notOnPage": [
+        "a white-and-black machine with six fin-shaped drones folded on its left back and a V-fin (one show's exact machine)",
+        "a white machine with four huge wing-like shoulders and drones in its skirt (one show's exact machine)",
+        "a V-shaped head crest with twin eyes"
+      ],
+      "look": "Design recipe: elegant pearl-and-violet war robot, swept shoulder binders, a fan of eight blade drones on its back, five flying free in a ring firing beams.",
+      "core": "An ace's war machine that never needs to point a gun: a fan of fin-shaped beam drones racked on its back flies off at a thought, surrounds the target and fires from every angle at once while the machine itself barely moves.",
+      "variants": [
+        "Enemy leader's elegant machine whose drones swarm out of its waist like gnats",
+        "Hero ace's final machine with a cape of folding fin drones on one side",
+        "Mass-produced copy whose drones are flown by a computer and keep missing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A5%E3%83%99%E3%83%AC%E3%82%A4",
+        "https://allthetropes.org/wiki/Attack_Drone",
+        "https://ja.wikipedia.org/wiki/%CE%BD%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Char%27s_Counterattack",
+        "note: one body: the pearl-and-violet drone machine; nod used: the drone rack and all-range beams; no V-fin, no one-sided cape of six fins"
+      ]
+    },
+    "U22": {
+      "base": "robot",
+      "presentation": "A sleek, heroic war robot many times a person's height in gold and midnight blue, with four great feathered wing panels spread wide behind it against the sun, loose metal feathers drifting down, and glowing cannon muzzles at its hips and wing tips about to fire.",
+      "notOnPage": [
+        "a white-and-blue machine with four white feathered wings and a twin-barrelled giant rifle (one show's exact machine)",
+        "a white, blue and gold machine with blue wings carrying eight drones (one show's exact machine)",
+        "a V-shaped head crest with twin eyes"
+      ],
+      "look": "Design recipe: sleek gold-and-midnight-blue war robot, four feathered wing panels spread against the sun, metal feathers drifting, cannons glowing at hips and wing tips.",
+      "core": "A hero's ultimate machine with great wings on its back (blades of light) that it spreads wide like an angel before unleashing everything at once: cannons, wing-mounted drones and guns at the hips.",
+      "variants": [
+        "Redesigned ultimate machine with four feathered wings, unveiled in a later film",
+        "Hero's second machine whose wings carry eight flying beam drones",
+        "Knight-frame that grows wings of light in the final war"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0%E3%82%BC%E3%83%AD",
+        "https://en.wikipedia.org/wiki/Gundam_Wing:_Endless_Waltz",
+        "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AF%E3%83%95%E3%83%AA%E3%83%BC%E3%83%80%E3%83%A0%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_SEED_Destiny",
+        "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88_(%E3%82%B3%E3%83%BC%E3%83%89%E3%82%AE%E3%82%A2%E3%82%B9)",
+        "note: one body: the gold-and-midnight-blue winged machine; nod used: the angel wings; no V-fin, no white-and-blue"
+      ]
+    },
+    "U23": {
+      "base": "robot",
+      "presentation": "A slim, knightly war robot about three times a person's height in jade green and silver, with a crested helmet head and pointed pauldrons, sparks spraying from the wheels at its heels as it skates round a corner, a grappling anchor on a taut cable fired from its chest into a building, and a long sword in its right hand.",
+      "notOnPage": [
+        "a white-and-gold knight robot with twin glowing swords (one show's exact machine)",
+        "a crimson robot with one huge silver clawed right hand (one show's exact machine)",
+        "a towering giant robot"
+      ],
+      "look": "Design recipe: slim jade-and-silver knight robot about three times a person's height, crested helmet, sparks from heel wheels, chest grappling anchor on a cable, long sword.",
+      "core": "A compact humanoid war machine only a few times a person's height, built like an armoured knight, that skates through the city on wheels at its heels, fires grappling anchors on cables to swing between buildings, and carries one signature weapon (a sword, a huge glowing claw) that makes it an ace.",
+      "variants": [
+        "Empire's prototype knight-frame flown by a soldier serving the side he hates",
+        "Resistance ace's knight-frame with one huge glowing clawed hand",
+        "Mass-produced knight-frames filling the city streets, their sensor pods snapping open in unison"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88_(%E3%82%B3%E3%83%BC%E3%83%89%E3%82%AE%E3%82%A2%E3%82%B9)",
+        "https://en.wikipedia.org/wiki/Code_Geass",
+        "https://ja.wikipedia.org/wiki/%E7%B4%85%E8%93%AE_(%E3%82%B3%E3%83%BC%E3%83%89%E3%82%AE%E3%82%A2%E3%82%B9)",
+        "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%83%88%E3%83%A1%E3%82%A2%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0",
+        "note: one body: the jade-and-silver knight-frame; nods used: heel wheels and the cable anchor; no white-and-gold, no crimson claw"
+      ]
+    },
+    "U24": {
+      "base": "robot",
+      "presentation": "A lean, battered humanoid war robot many times a person's height in gunmetal with mismatched salvage-yellow armour plates and crew stencils, exposed frame struts at its waist, a narrow slit-eyed head with a small crest, swinging a huge dented iron mace two-handed, scorch marks across its shoulders.",
+      "notOnPage": [
+        "a white, blue and red robot with a yellow V-fin and a slender mace (one show's exact machine)",
+        "a V-shaped head crest with twin eyes",
+        "blood or gore"
+      ],
+      "look": "Design recipe: lean gunmetal war robot with salvage-yellow plates, exposed waist struts, slit-eyed head, swinging a giant dented mace.",
+      "core": "An ancient war machine that spent centuries as a base's generator, hastily woken by a desperate young crew and flown by a pilot wired straight into it, which fights not with beams but by swinging a huge iron mace at anything in reach.",
+      "variants": [
+        "Relic that powered a mercenary base until a child soldier woke it in an attack",
+        "Rebuilt form with a bladed tail and claws after the crew tear it down and build it back meaner",
+        "Rival relic owned by an old noble house and polished like an heirloom"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E9%89%84%E8%A1%80%E3%81%AE%E3%82%AA%E3%83%AB%E3%83%95%E3%82%A7%E3%83%B3%E3%82%BA",
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Iron-Blooded_Orphans",
+        "note: one body: the gunmetal-and-yellow relic; nods used: the giant mace and exposed frame; only one anchor work exists for this family, so the recipe leans on the general salvage-brawler idea"
+      ]
+    },
+    "U25": {
+      "base": "robot",
+      "presentation": "A sleek, light war robot many times a person's height in pearl white and teal on an academy duelling ground, its big kite-shaped shield splitting into a swarm of small blade-shaped bits that fly around it, a slim glowing beam sword raised in salute, and a duel number painted on its shoulder.",
+      "notOnPage": [
+        "a white-and-blue machine with a V-fin and a shield that splits into bits (one show's exact machine)",
+        "a V-shaped head crest with twin eyes",
+        "a crowd of students"
+      ],
+      "look": "Design recipe: sleek pearl-and-teal duel robot, kite shield splitting into flying blade bits, slim beam sword in salute, duel number on the shoulder.",
+      "core": "A sleek new-generation machine that turns up at a pilots' academy where disputes, club budgets and class rankings are settled by robot duels; its shield breaks apart into a swarm of flying blade-shaped bits, it wins every duel with a flourish, and everyone on campus suspects it of breaking a rule.",
+      "variants": [
+        "Transfer student's machine whose shield of flying bits wins its first duel almost by accident",
+        "Hero machine summoned from beneath an island school to duel in a frozen moment of time",
+        "Student council president's rival duelling machine, gold-trimmed and immaculate"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_The_Witch_from_Mercury",
+        "https://ja.wikipedia.org/wiki/%E6%A9%9F%E5%8B%95%E6%88%A6%E5%A3%AB%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0_%E6%B0%B4%E6%98%9F%E3%81%AE%E9%AD%94%E5%A5%B3",
+        "https://en.wikipedia.org/wiki/Star_Driver",
+        "https://ja.wikipedia.org/wiki/STAR_DRIVER_%E8%BC%9D%E3%81%8D%E3%81%AE%E3%82%BF%E3%82%AF%E3%83%88",
+        "note: one body: the pearl-and-teal duel machine; nod used: the shield that breaks into bits on a duelling ground; no V-fin, no white-and-blue"
+      ]
+    },
+    "U26": {
+      "base": "robot",
+      "presentation": "A slender humanoid robot many times a person's height in coral and white with smooth, organic-looking armour and swept-back head fins, crouched surfer-style on a giant teal surfboard high above the clouds, one arm out for balance, glittering green wave trails curling behind it.",
+      "notOnPage": [
+        "one show's exact white sky-surfing robot with its exact board",
+        "a human surfer instead of a robot",
+        "romance between the pilots"
+      ],
+      "look": "Design recipe: slender coral-and-white robot with swept-back head fins, crouched on a giant teal surfboard above the clouds, green wave trails behind.",
+      "core": "A lithe, almost living robot rides the sky on a giant surfboard, carving invisible energy waves like a pro surfer: it banks, kicks off the board, catches it again and pulls tricks in the middle of a battle, and somewhere inside it has a will of its own.",
+      "variants": [
+        "Ancient sky-surfing robot found with a mysterious girl and ridden by a surf-obsessed teenager",
+        "Mass-produced military surfing robots riding the same waves in formation",
+        "Successor surfing robot flown by the next generation"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eureka_Seven",
+        "https://ja.wikipedia.org/wiki/%E4%BA%A4%E9%9F%BF%E8%A9%A9%E7%AF%87%E3%82%A8%E3%82%A6%E3%83%AC%E3%82%AB%E3%82%BB%E3%83%96%E3%83%B3",
+        "note: one body: the coral-and-white surfer; nod used: the giant board and wave trails; only one anchor work exists for this family"
+      ]
+    },
+    "U27": {
+      "base": "robot",
+      "presentation": "A tall, slender knightly robot many times a person's height in navy and silver with a smooth face mask, a flowing silver crest and a long double-bladed lance, frozen mid-stride; a round cut-in shows two pilots side by side in one cockpit, each gripping a control handle, a big sync gauge glowing between them.",
+      "notOnPage": [
+        "a red-and-white robot with two horns and a forked lance (one show's exact machine)",
+        "pilots kneeling, lying down or straddling the controls",
+        "romance or intimacy between the pilots"
+      ],
+      "look": "Design recipe: tall navy-and-silver knight robot, smooth face mask, flowing crest, long double-bladed lance; cut-in of two pilots side by side with a sync gauge between them.",
+      "core": "A tall, graceful robot with a long lance that comes alive only when its two pilots, seated side by side in one cockpit, link up and agree; in sync it is unstoppable, out of sync it freezes on the battlefield.",
+      "variants": [
+        "Slender lance robot flown by a mismatched pair of young pilots with their adult instructor on the radio",
+        "Combining robot whose pilots pair up differently every fight",
+        "Training partner robot that will not start until its pair stop bickering"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Darling_in_the_Franxx",
+        "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%AD%E3%82%B9",
+        "https://en.wikipedia.org/wiki/Aquarion_Evol",
+        "note: one body: the navy-and-silver lance robot; nods used: the lance and the two-seat sync; seating is side by side to keep it non-suggestive"
+      ]
+    },
+    "U28": {
+      "base": "robot",
+      "presentation": "A lanky, hunched giant many times a person's height with bone-white and teal armour over a body that looks alive, long arms reaching nearly to its knees, a narrow head with one forward horn and a jaw guard, and a thick black power cable trailing from its back across the street to a giant socket.",
+      "notOnPage": [
+        "a purple-and-green horned giant (one show's exact machine)",
+        "a red four-eyed giant (one show's exact machine)",
+        "bleeding, exposed flesh or body horror"
+      ],
+      "look": "Design recipe: lanky hunched bone-and-teal giant, long arms, one forward horn and a jaw guard, thick black power cable from its back to a street socket.",
+      "core": "A lanky, hunched, horned giant that is half machine and half something alive, plugged into the city's grid by a thick power cable from its back, fighting on a few minutes of battery once the cable is cut, and liable to go berserk and fight on its own.",
+      "variants": [
+        "Hunched horned giant that runs on a power cable and has five minutes of battery once it is cut",
+        "Living giant grown rather than built, that bonds with its pilot like an animal",
+        "Unmanned copy run by a dummy program that goes berserk at the worst moment"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Evangelion_(mecha)",
+        "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B2%E3%83%AA%E3%82%AA%E3%83%B3_(%E6%9E%B6%E7%A9%BA%E3%81%AE%E5%85%B5%E5%99%A8)",
+        "https://allthetropes.org/wiki/Organic_Technology",
+        "https://en.wikipedia.org/wiki/Brain_Powerd",
+        "note: one body: the bone-and-teal cable giant; nods used: the horn and the power cable; no purple and green"
+      ]
+    },
+    "U29": {
+      "base": "robot",
+      "presentation": "Three egg-shaped alien war pods, each many times a person's height, in sand and rust colours, running in a flock on long backward-jointed bird legs, two cannon barrels jutting forward from the top of each egg and a single glowing red eye on each front.",
+      "notOnPage": [
+        "a pale blue egg pod with a red eye and twin cannons (one show's exact battle pod)",
+        "real birds or feathers",
+        "more than three pods"
+      ],
+      "look": "Design recipe: three sand-and-rust egg pods running on long bird legs, twin cannons on top, one red eye each.",
+      "core": "The alien army's cheapest infantry weapon: a one-pilot egg-shaped pod on two long, backward-bending bird legs, with twin cannons jutting from its body and a single red eye, mass-produced by the million and fielded in stampeding flocks.",
+      "variants": [
+        "Giant alien warriors' standard pod, launched in flocks from their motherships",
+        "Officer's version with arms and extra guns bolted on",
+        "Decades-later production version still in service with a fresh coat of paint"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%83%87%E3%82%A3%E8%BB%8D%E3%81%AE%E5%85%B5%E5%99%A8",
+        "https://en.wikipedia.org/wiki/The_Super_Dimension_Fortress_Macross",
+        "note: one body: the sand-and-rust pod; nods used: the egg body on bird legs with twin cannons; the pod's original colour is described from general knowledge, not from a source"
+      ]
+    },
+    "U30": {
+      "base": "robot",
+      "presentation": "A lean, angular humanoid space frame many times a person's height in matte grey with orange hull stencils and a faded old model number, a thruster pack bigger than its torso flaring blue, a blank sensor head, and a long spear with a pale glowing tip held ready, drifting in open space with tiny puffs from its attitude jets.",
+      "notOnPage": [
+        "one show's exact obsolete space frame with its exact model number",
+        "a V-shaped head crest with twin eyes",
+        "alien gore"
+      ],
+      "look": "Design recipe: lean matte-grey space frame with orange stencils and an old model number, oversized blue-flaring thruster pack, blank sensor head, long pale-tipped spear.",
+      "core": "A lean humanoid space frame built for real orbital physics, more spacecraft than robot: a huge thruster pack, a long beam cannon and a spear with a rare tip that is the only thing able to kill the alien it hunts, and the best one in the fleet is an obsolete old model nobody else wanted.",
+      "variants": [
+        "Obsolete old-model frame handed to a simulator-trained outsider who turns out to be the fleet's best pilot",
+        "Squad of identical space frames flying a tight wedge to spear one colossal alien",
+        "Academy training frame flown by cadets with more grit than experience"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knights_of_Sidonia",
+        "https://en.wikipedia.org/wiki/Gunbuster",
+        "note: one body: the grey spear frame; nods used: the oversized thruster pack and the spear; the Garde's exact look is not described in the sources, so the recipe stays general"
+      ]
     }
   }
 }

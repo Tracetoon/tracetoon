@@ -121,7 +121,7 @@ genres`
 
 Packages still being benchmarked:
 
-- `anime-scifi` (Anime sci-fi): anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime; a generated cast from 100 archetypes; styles `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern`.
+- `anime-scifi` (Anime sci-fi): anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime; a generated cast from 130 archetypes; styles `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern`.
 
 Classic one-file genres awaiting conversion:
 
