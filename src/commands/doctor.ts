@@ -10,7 +10,6 @@ import {
   ADAPTERS,
   INTEGRATIONS,
   PLANNED,
-  allSkillDirs,
 } from '../integrations/registry.ts';
 import { gh, git, run } from '../util/exec.ts';
 import { TOOL_VERSION, BUILD_INFO, FROM_SOURCE } from '../version.ts';
@@ -18,6 +17,7 @@ import { loadConfig, userConfigPath } from '../config.ts';
 import { hostAgent } from '../util/host.ts';
 import { userCommand } from '../util/userCommand.ts';
 import { readLocal } from '../util/localJson.ts';
+import { skillInstalls } from '../contribution/skillInstalls.ts';
 import { readState } from '../update/state.ts';
 import { compareVersions } from '../update/version.ts';
 import { emit, type OutOpts } from './output.ts';
@@ -157,37 +157,7 @@ export function describeRuntime(
   return bunVersion ? `bun ${bunVersion}` : `node ${process.version}`;
 }
 
-/** Where the installer puts the skill for each agent. */
-export function skillInstalls(
-  home = homedir(),
-  env: NodeJS.ProcessEnv = process.env,
-): {
-  agent: string;
-  dir: string;
-  version: string | null;
-  buildId: string | null;
-  matchesRuntime: boolean;
-}[] {
-  const places = allSkillDirs(home, env).map((p) => ({ agent: p.label, dir: p.dir }));
-  return places
-    .filter((p) => existsSync(join(p.dir, 'SKILL.md')))
-    .map((p) => {
-      let version: string | null = null;
-      try {
-        version = readFileSync(join(p.dir, 'VERSION'), 'utf8').trim() || null;
-      } catch {
-        /* older installs have no VERSION file */
-      }
-      const buildId =
-        readLocal<{ buildId: string }>(join(p.dir, 'build.json'))?.buildId ?? null;
-      return {
-        ...p,
-        version,
-        buildId,
-        matchesRuntime: buildId === BUILD_INFO.buildId && version === TOOL_VERSION,
-      };
-    });
-}
+export { skillInstalls };
 
 export interface DoctorCheck {
   /** Stable id agents can branch on. */
