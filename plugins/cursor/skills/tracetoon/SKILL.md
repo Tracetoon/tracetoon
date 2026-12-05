@@ -97,6 +97,9 @@ not switch to another run.
    in [references/full-path.md](references/full-path.md) once, before
    drafting. `ambiguous` sessions are left out (`--include <refs>` only if the
    user says one belongs). No sessions matched: say so and describe the diff.
+   A release PR (a version bump; prepare's `next` suggests it): prepare again
+   with `--kind release` so it is described from the PRs it ships
+   ([references/release.md](references/release.md)).
    With a `brief`, take 2b unless the user's own message asks for the quickest PR
    ([references/quick-path.md](references/quick-path.md)) or the most thorough
    one ([references/full-path.md](references/full-path.md)).
