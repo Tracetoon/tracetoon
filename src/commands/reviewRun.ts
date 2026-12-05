@@ -906,7 +906,7 @@ async function reviewRunAll(cwd: string, opts: ReviewRunOptions): Promise<void> 
     ? `${rerun} (reruns only the failed pass(es): ${failed.map((f) => f.label).join(', ')})`
     : opts.recheck
       ? `tracetoon finish --run ${run.id} (it says when to publish)`
-      : recheckNext(run, plan, merged?.items.length ?? 0);
+      : recheckNext(run, plan, merged?.items ?? []);
   const error = failed.length
     ? `${failed.length} of ${todo.length} reviewer pass(es) failed (${failed.map((f) => `${f.label}: ${f.error}`).join('; ')}). Rerun: ${rerun}`
     : undefined;
