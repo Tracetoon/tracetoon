@@ -20,6 +20,7 @@ import { hostAgent } from '../util/host.ts';
 import { userCommand } from '../util/userCommand.ts';
 import { readLocal } from '../util/localJson.ts';
 import { skillInstalls } from '../contribution/skillInstalls.ts';
+import { skillDir } from '../contribution/skillSettings.ts';
 import { readState } from '../update/state.ts';
 import { compareVersions } from '../update/version.ts';
 import { emit, type OutOpts } from './output.ts';
@@ -227,7 +228,16 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
   const agents = ADAPTERS.map((a) => {
     const home = a.home();
     const sessions = home ? a.count() : undefined;
-    return { id: a.id, label: a.label, supported: true, found: !!home, sessions };
+    // count() reads an unreadable store as empty; say so instead of "0 sessions".
+    const unreadable = home ? a.problem?.() : undefined;
+    return {
+      id: a.id,
+      label: a.label,
+      supported: true,
+      found: !!home,
+      sessions,
+      ...(unreadable ? { unreadable } : {}),
+    };
   });
   const planned = PLANNED.map((p) => ({
     id: p.id,
@@ -269,6 +279,10 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
     ghAttach: atLeast(ghV, '2.99.0'),
     repo: top.ok ? top.stdout.trim() : null,
     agents: [...agents, ...planned],
+    skillFiles: (() => {
+      const dir = skillDir();
+      return !!dir && existsSync(join(dir, 'SKILL.md'));
+    })(),
     installs,
     plugins: INTEGRATIONS.filter((i) => i.plugin?.(homedir(), process.env)).map(
       (i) => i.label,
@@ -306,6 +320,9 @@ export function doctorReport(cwd: string, opts: { probe?: boolean } = {}) {
 }
 
 type Found = {
+  agents: { label: string; unreadable?: string }[];
+  /** A skill folder (SKILL.md, references) matches this runtime. */
+  skillFiles: boolean;
   git: string | null;
   gh: string | null;
   ghAuthenticated: boolean;
@@ -323,8 +340,8 @@ type Found = {
   genreRotation?: { backlog: string[]; unknown: string[] };
 };
 
-/** The pass/fail list agents read from `doctor --json`, built from what doctor found. */
-function doctorChecks(
+/** The pass/fail list agents read from `doctor --json`, built from what doctor found. Exported for tests. */
+export function doctorChecks(
   report: Found,
   installs: ReturnType<typeof skillInstalls>,
   hookRuntimes: { agent: string; matchesRuntime: boolean }[],
@@ -404,6 +421,28 @@ function doctorChecks(
         ? { fix: 'tracetoon update', humanRequired: true }
         : {}),
   });
+  if (!report.skillFiles)
+    add({
+      id: 'skill-files',
+      ok: false,
+      severity: 'warn',
+      message:
+        'No Tracetoon skill folder matches this runtime, so reviewer instructions and SKILL.md settings are missing',
+      fix: 'tracetoon setup',
+    });
+  const unreadable = report.agents.filter((a) => a.unreadable);
+  if (unreadable.length)
+    add({
+      id: 'agent-logs',
+      ok: false,
+      severity: 'warn',
+      message: `could not read the session logs of ${unreadable
+        .map((a) => `${a.label} (${a.unreadable})`)
+        .join(', ')}; their sessions are left out`,
+      fix: unreadable
+        .map((a) => `close and reopen ${a.label}, or check the file's permissions`)
+        .join('; '),
+    });
   const missing = report.prHook.filter((h) => !h.installed || h.problem);
   add({
     id: 'pr-hook',
@@ -540,6 +579,12 @@ export function doctor(
           ),
         ...report.prHook.filter((h) => h.problem).map((h) => `${h.label} PR hook: ${h.problem}`),
         report.evidenceGraph.ok ? '' : `evidence graph unavailable: ${report.evidenceGraph.reason}`,
+        report.skillFiles
+          ? ''
+          : 'no Tracetoon skill folder matches this runtime (run tracetoon setup)',
+        ...report.agents.flatMap((a) =>
+          'unreadable' in a && a.unreadable ? [`${a.label} logs: ${a.unreadable}`] : [],
+        ),
       ].filter(Boolean);
       return [
         `${report.tool} on ${runtime}; tracetoon here: ${report.switch.enabled ? 'on' : 'off'} (${report.switch.why})`,
@@ -573,7 +618,11 @@ export function doctor(
       ...report.agents.map(
         (a) =>
           `  ${a.label.padEnd(14)} ${a.found ? 'logs found' : 'no logs'}${
-            'sessions' in a && a.sessions !== undefined ? ` (${a.sessions} sessions)` : ''
+            'unreadable' in a && a.unreadable
+              ? ` (unreadable: ${a.unreadable})`
+              : 'sessions' in a && a.sessions !== undefined
+                ? ` (${a.sessions} sessions)`
+                : ''
           }${a.supported ? '' : ' (support coming soon)'}`,
       ),
     ];

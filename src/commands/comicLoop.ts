@@ -37,6 +37,7 @@ import {
   type LoopState,
   type Next,
 } from '../comic/judging.ts';
+import { liftCheckAnswer, parseComicAnswer } from '../comic/answerJson.ts';
 import { isMisreadReview, MISREAD_PROMPT, MISREAD_SCHEMA } from '../comic/misread.ts';
 import { writeRenditions } from '../comic/renditions.ts';
 import { artFingerprint } from '../comic/composition.ts';
@@ -398,10 +399,12 @@ export function comicLoopImportCmd(run: Run, opts: ImportOpts): void {
   if (!existsSync(file)) throw new UserError(`No judge answer at ${file}.`);
   let v: any;
   try {
-    v = JSON.parse(readFileSync(file, 'utf8'));
-  } catch {
-    throw new UserError(`${file} is not valid JSON.`);
+    // Tolerant of the brace-short, nested check answer real judges send (see answerJson.ts).
+    v = parseComicAnswer(readFileSync(file, 'utf8'));
+  } catch (e) {
+    throw new UserError(`${file} is not valid JSON (${(e as Error).message}).`);
   }
+  if (stage === 'check') v = liftCheckAnswer(v);
   const problems =
     stage === 'misread'
       ? isMisreadReview(v)

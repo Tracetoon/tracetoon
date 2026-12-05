@@ -131,6 +131,24 @@ describe('tracetoon comic run', () => {
     });
   }
 
+  test('a checker reply nested in gates and one brace short still selects a candidate', () => {
+    approveCodex();
+    env.TRACETOON_REVIEW_RUNNER = 'claude';
+    env.FAKE_COMIC_CHECK = 'nested-gates';
+    const { repo, runDir } = prepared();
+    const r = cli(repo.root, '--json', 'comic', 'run');
+    expect({ code: r.code, state: r.json?.state, reason: r.json?.reason ?? r.json?.error ?? r.stderr }).toMatchObject({
+      code: 0,
+      state: 'drawn',
+    });
+    expect(r.json.selected).toBe('c1');
+    expect(r.json.unresolved).toEqual([]);
+    const loop = JSON.parse(readFileSync(join(runDir, 'comic-loop.json'), 'utf8'));
+    expect(loop.provenance['check:c1']).toBeDefined();
+    // The checker's first reply was used: no correction was needed.
+    expect(calls().some((c) => c.prompt.startsWith('Your reply was not valid JSON'))).toBe(false);
+  });
+
   test('image setup pending: records the skip and prints a COMIC SETUP line, asking no one', () => {
     env.TRACETOON_REVIEW_RUNNER = 'claude';
     const { repo, runDir } = prepared();

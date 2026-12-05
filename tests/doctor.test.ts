@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import {
   DRIFT_MIN_TOOL_CALLS,
   describeRuntime,
+  doctorChecks,
   readerLostEvidence,
   skillInstalls,
 } from '../src/commands/doctor.ts';
@@ -69,5 +70,62 @@ describe('reader evidence check', () => {
     // Unknown tool names never enter this decision: only the evidence does, so
     // new tools cannot make the check go off the way a name list would.
     expect(at(1000, 2, 2)).toBe(false);
+  });
+});
+
+describe('doctor checks', () => {
+  const found = (over: Partial<Parameters<typeof doctorChecks>[0]> = {}) =>
+    doctorChecks(
+      {
+        agents: [{ label: 'Claude Code' }],
+        skillFiles: true,
+        git: '2.50.0',
+        gh: '2.99.0',
+        ghAuthenticated: true,
+        repo: '/r',
+        push: { canPush: true },
+        prHook: [],
+        plugins: [],
+        update: { available: false, latest: null },
+        evidenceGraph: { ok: true },
+        ...over,
+      },
+      [],
+      [],
+    );
+  const check = (checks: ReturnType<typeof doctorChecks>, id: string) =>
+    checks.find((c) => c.id === id);
+
+  test('a session store that cannot be read is a warning, not "0 sessions"', () => {
+    expect(check(found(), 'agent-logs')).toBeUndefined();
+    const c = check(
+      found({
+        agents: [
+          { label: 'Claude Code' },
+          {
+            label: 'Goose',
+            unreadable: 'sessions.db could not be read: file is not a database',
+          },
+        ],
+      }),
+      'agent-logs',
+    );
+    expect(c).toMatchObject({ ok: false, severity: 'warn' });
+    expect(c!.message).toContain(
+      'Goose (sessions.db could not be read: file is not a database)',
+    );
+    expect(c!.message).not.toContain('Claude Code');
+    expect(c!.fix).toBe("close and reopen Goose, or check the file's permissions");
+  });
+
+  test('no skill folder for this runtime is a warning', () => {
+    expect(check(found(), 'skill-files')).toBeUndefined();
+    expect(check(found({ skillFiles: false }), 'skill-files')).toMatchObject({
+      ok: false,
+      severity: 'warn',
+      message:
+        'No Tracetoon skill folder matches this runtime, so reviewer instructions and SKILL.md settings are missing',
+      fix: 'tracetoon setup',
+    });
   });
 });
