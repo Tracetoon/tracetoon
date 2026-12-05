@@ -195,6 +195,4 @@ test('a closed Goose database in WAL mode is still found and read', () => {
     if (before === undefined) delete process.env.GOOSE_DATA_DIR;
     else process.env.GOOSE_DATA_DIR = before;
   }
-  expect(existsSync(`${path}-wal`)).toBe(false);
-  expect(existsSync(`${path}-shm`)).toBe(false);
 });

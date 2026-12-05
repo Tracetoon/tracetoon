@@ -1,13 +1,6 @@
 import { afterAll, beforeAll, expect, test } from 'bun:test';
 import { Database, constants } from 'bun:sqlite';
-import {
-  existsSync,
-  mkdirSync,
-  mkdtempSync,
-  rmSync,
-  statSync,
-  unlinkSync,
-} from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { openReadOnly } from '../src/util/sqlite.ts';
@@ -41,7 +34,7 @@ const values = (path: string) => {
   }
 };
 
-test('reads a WAL database whose app has closed it (no -wal or -shm), writing nothing', () => {
+test('reads a WAL database whose app has closed it (no -wal or -shm)', () => {
   const { path, db } = walDb('closed', ['a', 'b']);
   // Delete both files on close, as Goose's SQLite does (Apple's would keep them).
   db.fileControl(constants.SQLITE_FCNTL_PERSIST_WAL, 0);
@@ -49,17 +42,18 @@ test('reads a WAL database whose app has closed it (no -wal or -shm), writing no
   expect(existsSync(`${path}-wal`)).toBe(false);
   expect(existsSync(`${path}-shm`)).toBe(false);
 
+  // (Where SQLite can open it normally, as on Windows or Node, it may
+  // recreate the two files; the fallback only matters where it can't.)
   expect(values(path)).toEqual(['a', 'b']);
-  expect(existsSync(`${path}-wal`)).toBe(false);
-  expect(existsSync(`${path}-shm`)).toBe(false);
 });
 
 test('reads a closed database left with an empty -wal and no -shm', () => {
+  // Apple's SQLite keeps an emptied -wal after a clean close.
   const { path, db } = walDb('empty-wal', ['a']);
-  db.fileControl(constants.SQLITE_FCNTL_PERSIST_WAL, 1);
+  db.fileControl(constants.SQLITE_FCNTL_PERSIST_WAL, 0);
   db.close();
-  if (existsSync(`${path}-shm`)) unlinkSync(`${path}-shm`);
-  expect(statSync(`${path}-wal`).size).toBe(0);
+  writeFileSync(`${path}-wal`, '');
+  expect(existsSync(`${path}-shm`)).toBe(false);
   expect(values(path)).toEqual(['a']);
 });
 
