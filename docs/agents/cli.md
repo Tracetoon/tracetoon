@@ -278,7 +278,7 @@ run the lean reviewers on the host's own agent (a toolless claude -p on Claude C
 
 ## `tracetoon review merge`
 
-merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md), capped at 12 lines
+merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md): every claim finding, then omissions up to 12 lines; omissions over that are listed under "Also reported"
 
 | Option | Description |
 | --- | --- |
@@ -382,6 +382,9 @@ check comic.json before any art is made
 | Option | Description |
 | --- | --- |
 | `--run <id>` | run id (default: latest) |
+| `--file <path>` | check this comic.json instead of a run's (no repository needed) |
+| `--context <path>` | with --file: a comic packet's context.json (recent comics, pins) |
+| `--evidence <paths...>` | with --file: the brief or diff, to warn about anchor terms the PR never uses |
 
 ## `tracetoon comic prompts`
 
