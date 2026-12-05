@@ -70,9 +70,10 @@ Shapes that work for developer comics (tools, not quotas):
 - **Callback**: panel 1 plants a want, a boast or an object in a character's
   own voice ("I charge by the swamp"); the last panel brings it back in a new
   light ("Round up to a swamp"). Benchmark judges pick this over a pun.
-- **Comeback**: one character boasts or complains; a second answers it, dry
-  and short, and the answer is the punchline ("Eat my dust" / "I had time to
-  sweep it").
+- **Comeback**: one character boasts or complains; a second answers it, short,
+  and the answer turns the situation: it reveals, reverses or tops the boast
+  ("Eat my dust" / "I had time to sweep it"). A flat refusal or a shrug
+  ("Request denied.") is not a comeback.
 
 "The bug is fixed" and "this explains the feature" are not jokes. Aim for a
 laugh, not a polite smile:
