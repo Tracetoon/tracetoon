@@ -33,6 +33,17 @@ describe('comic check --file', () => {
     expect(JSON.parse(bad.stdout).ok).toBe(false);
   });
 
+  test("--context applies the packet's genre offer, such as its assigned style", () => {
+    const dir = tempDir('tracetoon-check-file-');
+    writeFileSync(join(dir, 'comic.json'), JSON.stringify({ ...pageScript(), genre: 'kaiju' }));
+    const [offer] = genreOptions([], { pinned: 'kaiju' });
+    writeFileSync(join(dir, 'context.json'), JSON.stringify({ genreOptions: [{ ...offer, assignedStyle: 'noir' }] }));
+    const r = check(dir, '--file', 'comic.json', '--context', 'context.json');
+    expect(r.status).toBe(1);
+    const out = JSON.parse(r.stdout) as { problems: { where: string; problem: string }[] };
+    expect(out.problems.some((p) => p.where === 'style' && p.problem.includes('"noir"'))).toBe(true);
+  });
+
   test('--context and --evidence need --file', () => {
     const dir = tempDir('tracetoon-check-file-');
     writeFileSync(join(dir, 'context.json'), '{}');

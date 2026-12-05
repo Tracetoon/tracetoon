@@ -4,7 +4,7 @@
  * illustration. A comic can also use the agent's own words, and an explicit
  * user request always wins. Reusing a style is fine when it suits the joke.
  */
-import type { Palette, StyleFamily } from './types.ts';
+import type { Palette, PanelBackground, StyleFamily } from './types.ts';
 
 export interface Style {
   id: string;
@@ -19,6 +19,12 @@ export interface Style {
   moods: string[];
   /** Lettering direction for the image model. */
   lettering: string;
+  /**
+   * How this style draws a panel background the author asked for, when the
+   * shared wording doesn't suit it (a modern comic simplifies the set behind a
+   * close-up instead of blurring it like a camera).
+   */
+  backgrounds?: Partial<Record<PanelBackground, string>>;
 }
 
 export const STYLES: Style[] = [
@@ -204,11 +210,55 @@ export const STYLES: Style[] = [
     name: 'Space-opera comic',
     family: 'euro',
     prompt:
-      'inked European science-fiction comic, clean confident line, bold flat colors, sweeping starships and alien vistas, detailed control panels, cinematic wide shots',
+      'inked European science-fiction comic, clean confident line, bold flat colors, sweeping starships and alien vistas, grounded proportions, cinematic wide shots, quiet backgrounds behind dialogue',
     palettes: ['full-color', 'limited'],
     moods: ['sci-fi', 'space', 'epic', 'space-opera', 'mission-control'],
     lettering:
-      'clean uppercase comic lettering in white balloons, readouts on ship screens, bold sound effects',
+      'clean uppercase comic lettering in white balloons, words in the scene lettered large on hull markings, crates and door signs, bold sound effects',
+  },
+  // Space opera's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
+  // drawn comics in the look of the space-saga comics of each era (round 24's probes; the
+  // classic look follows a 1977 newsstand issue: yellowed newsprint, loose brush inks).
+  {
+    id: 'space-modern',
+    name: 'Modern space-saga comic',
+    family: 'american',
+    prompt:
+      'modern space-saga comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital comic coloring in flat base colors with hard-edged cel shadows on figures, soft gradients only in skies, haze and glows, glowing colored linework on energy beams, engines and screens, machinery and architecture in precise thinner, slightly desaturated linework behind the characters, rim light separating each figure from the background, one dominant mood color per scene, deep shadows and darker sets',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'epic', 'space-opera'],
+    lettering:
+      'all-caps comic lettering in white oval balloons with thin black borders, rectangular caption boxes, words in the scene lettered large on hull stencils, crates and door signs, bold sound effects',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+    },
+  },
+  {
+    id: 'space-classic',
+    name: 'Classic space-saga comic',
+    family: 'american',
+    prompt:
+      '1970s newsstand comic book page printed on yellowed newsprint, loose energetic brush-and-pen inks with heavy feathering, scratchy crosshatched shadows and big spotted blacks, theatrical action poses and emotive drawn faces with realistic anatomy, no caricature, flat four-color process coloring in muted teal, violet, mustard, rust and pink, slightly off-register, flat color fields behind the figures, visible halftone dots in light tints, no gradients, starships in bold inked line',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'retro', 'epic', 'space-opera'],
+    lettering:
+      'hand-lettered all-caps comic lettering with bold italic emphasis words, cream balloons with black borders, yellow-orange narration captions, words in the scene stenciled large on hulls, crates and blast doors, huge outlined multicolor sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed background in loose brush-and-pen ink and flat printed color',
+    },
+  },
+  {
+    id: 'space-anime',
+    name: 'Space anime',
+    family: 'manga',
+    prompt:
+      'full-color space anime in the 1980s and 1990s tradition, grounded proportions and expressive but never exaggerated faces, clean cel shading under deep space blues, cinematic framing, mechanical detail on ships kept quiet behind dialogue, restrained glow that never competes with the lettering',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'space', 'anime', 'space-opera'],
+    lettering:
+      'clean anime-style balloons, words in the scene lettered large on hull markings and hangar signs, hand-drawn sound effects in the art',
   },
   {
     id: 'fantasy-adventure',
@@ -220,6 +270,17 @@ export const STYLES: Style[] = [
     moods: ['quest', 'fantasy', 'dungeon', 'fantasy-quest', 'dungeon-crawl'],
     lettering:
       'classic comic lettering in balloons, parchment caption boxes, carved-rune signs in the scene',
+  },
+  {
+    id: 'anime-fantasy',
+    name: 'Fantasy anime',
+    family: 'manga',
+    prompt:
+      'full-color fantasy anime, clean cel shading, cinematic composition, expressive anime faces and comic reactions, restrained glow that never competes with the lettering',
+    palettes: ['full-color'],
+    moods: ['fantasy', 'isekai', 'quest', 'cozy', 'level up', 'anime-fantasy'],
+    lettering:
+      'clean anime-style balloons, glowing fantasy status windows as captions, hand-drawn sound effects in the art',
   },
   {
     id: 'pixel-16bit',
@@ -326,11 +387,16 @@ export function styleText(style: string): string {
   return styleById(style)?.prompt ?? style.trim();
 }
 
+/** A style's own wording for a panel background, when it has one. */
+export function styleBackground(style: string, background: PanelBackground): string | undefined {
+  return styleById(style)?.backgrounds?.[background];
+}
+
 /** Lettering direction for a style: the preset's, or a neutral default. */
 export function styleLettering(style: string): string {
   return (
     styleById(style)?.lettering ??
-    'hand-lettered comic text in speech balloons and caption boxes that suits the art, easy to read at phone size'
+    'hand-lettered comic text in speech balloons and caption boxes that suits the art, easy to read at pull-request width'
   );
 }
 

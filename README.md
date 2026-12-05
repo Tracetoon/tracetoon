@@ -25,11 +25,11 @@ write, and there's a comic on top.
 <!-- results:start -->
 <div align="center">
 
-| **79–38** | **60–21** | **−70% / −43%** |
-| :---: | :---: | :---: |
-| both judges preferred the evidence-graph PR on Codex | both judges preferred it on Claude Code | cost per PR on Codex / Claude Code |
+| **72–9** | **111–19** | **−50%** | **−28% / −73%** |
+| :---: | :---: | :---: | :---: |
+| both judges preferred the Tracetoon PR over Claude Code (Opus 5.5) writing alone | the same on Codex (Sol 6.1) | factual errors per PR on Opus 5.5 (0.16 vs 0.32) | cost per PR on Claude Code / Codex in a 500k-token session |
 
-<sub>prbench: 61 real PRs from 12 repositories, each written 3 times by each workflow, 2 AI judges per provider in both orders (732 judgments per provider), factual errors checked by two expert models. Compared with Tracetoon's earlier multi-agent workflow. See the <a href="https://tracetoon.ai/evidence-graph-61.html">full results</a>, methods and caveats.</sub>
+<sub>prbench: 61 real PRs from 12 repositories, each written 3 times by the agent alone and by the same agent in the same session with Tracetoon, 2 AI judges per provider in both orders; a pick counts only when both agree. Cost assumes a session carrying 500k tokens with subscription caching. See the <a href="https://tracetoon.ai/vs-native.html">full results</a>, methods and caveats, or <a href="https://tracetoon.ai/prbench.html#results">every report</a>.</sub>
 
 </div>
 <!-- results:end -->
@@ -173,6 +173,15 @@ them into a redacted evidence brief your agent writes from.
 - **Your words stay yours.** Text you write in the PR, or edit on GitHub later,
   is kept on the next update. Tracetoon only owns a marked region of the body.
 
+Against the same agent writing the PR on its own, in the same session, judges
+picked the Tracetoon PR **72–9** on Claude Code (Opus 5.5) and **111–19** on
+Codex (Sol 6.1), across 61 real PRs from 12 repositories. A pick only counts
+when two judges each read both orders and agree. Quality scores rose from 52.8
+to 68.3 on Opus and from 64.1 to 78.1 on Sol, and judge-flagged factual errors
+per PR halved on Opus (0.32 to 0.16; 0.18 to 0.15 on Sol). See the
+[full report](https://tracetoon.ai/vs-native.html), or
+[every report](https://tracetoon.ai/prbench.html#results) with a summary of each.
+
 Here is one real PR from the earlier 5-PR study, written three ways and scored
 0–100 by the same judges:
 
@@ -182,10 +191,10 @@ Here is one real PR from the earlier 5-PR study, written three ways and scored
 | Tracetoon, old workflow        |   65   |
 | **Tracetoon + evidence graph** | **80** |
 
-Across 61 real PRs from 12 repositories, judges preferred Tracetoon with the
-graph over its own no-graph workflow **79–38** on Codex and **60–21** on Claude
-Code. A pick only counts when two judges each read both orders and agree. On
-the 36 PRs the brief was never tuned on, the picks were 51–21 and 42–11.
+On the same 61 PRs, judges preferred Tracetoon with the graph over its own
+earlier no-graph workflow **79–38** on Codex and **60–21** on Claude Code. On
+the 36 PRs the brief was never tuned on, the picks were 51–21 and 42–11
+([evidence graph results](https://tracetoon.ai/evidence-graph-61.html)).
 
 ---
 
@@ -214,7 +223,7 @@ flowchart LR
 - **The why, not just the what.** Plans, decisions and the original request
   come along with the code. On 61 real PRs, Codex drafts with the graph conveyed
   82% of the expert fact sheet's claims, against 72% without it (on Claude Code
-  it was about even: 75% and 76%).
+  slightly fewer: 73% against 77%).
 - **Relevance, not recency.** The graph decides what the digest keeps when it
   has to trim, and names the files a cited test run didn't see.
 
@@ -291,6 +300,22 @@ model runs. Then:
 
 Averages per PR; the typical paired saving is 43% on Claude Code and 70% on
 Codex ([how cost is measured](https://tracetoon.ai/evidence-graph-61.html)).
+
+Against your agent writing the PR alone, the saving comes from the session it
+runs in. An agent that has been coding for a while re-reads its whole context
+on every request, and Tracetoon makes far fewer of those requests. In a session
+carrying 500k tokens, with subscription caching:
+
+| Setup (61 real PRs)           | Cost per PR |
+| ----------------------------- | ----------: |
+| Claude Code (Opus 5.5) alone  |       $1.29 |
+| **Claude Code + Tracetoon**   |   **$0.93** |
+| Codex (Sol 6.1) alone         |       $3.50 |
+| **Codex + Tracetoon**         |   **$0.93** |
+
+That is 28% less on Claude Code and 73% less on Codex. In a short session the
+saving shrinks, and with no prior context Tracetoon costs more
+([cost details](https://tracetoon.ai/vs-native.html#cost)).
 
 <details>
 <summary><b>Tuning the review plan</b></summary>
@@ -373,6 +398,11 @@ first approved route that can draw, in this order:
 | `openai`                     | `OPENAI_API_KEY` (model `gpt-image-2.5-flare`, change with `TRACETOON_OPENAI_MODEL`)                        | OpenAI, billed to your key                     |
 | `gemini`                     | `GEMINI_API_KEY` or `GOOGLE_API_KEY` (model `gemini-nano-banana-2.1`, change with `TRACETOON_GEMINI_MODEL`) | Google, billed to your key                     |
 
+The experimental `antigravity` route starts the Antigravity CLI headless (`agy -p`)
+in an empty temporary folder that holds only the reference images. It runs
+unattended there, away from your repository. The exact command line is in
+[`src/comic/providers.ts`](src/comic/providers.ts).
+
 A Codex set up for another model provider in `~/.codex/config.toml` (a LiteLLM
 proxy, say) has no image tool. After setting an API key, restart your agent so
 it sees the key: on Windows, `setx OPENAI_API_KEY "<key>"`; on macOS or Linux,
@@ -384,6 +414,15 @@ add `export OPENAI_API_KEY="<key>"` to your shell profile.
 > approve one: a repo's `.github/tracetoon.json` can't. To stop using a route,
 > remove it with `tracetoon config set imageConsent <list>`, or turn a CLI route
 > off with `TRACETOON_CODEX_BIN=none` or `TRACETOON_AGY_BIN=none`.
+
+Comics are for pull requests. A comic is drawn only for the PR being opened,
+from that PR's own evidence: `tracetoon comic art` and the other comic commands
+refuse a run missing its digest, diff or context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (GitHub's
+attachment upload, or, with `--hosting branch`, a commit to a branch of the
+repository). It isn't offered as a separate result, and the MCP server never
+draws one.
 
 ---
 
@@ -428,6 +467,30 @@ hook. Where each agent keeps its hook is listed in
 installing it with `TRACETOON_NO_HOOK=1`, or manage it with
 `tracetoon hook install` and `tracetoon hook uninstall`.
 
+### Reviewers and the comic author: a second copy of your agent
+
+On Claude Code and Codex, Tracetoon starts a second process of the agent you
+already use, so the reviewers and the comic author are independent of the agent
+that drafted the PR. `tracetoon review run` starts the reviewers and
+`tracetoon comic run` starts the comic author and judges. On Claude Code that is
+`claude -p` on your Claude account: reviewers get no tools, and the comic author
+and judges get read-only tools on files Tracetoon names. On Codex it is
+`codex exec`, read-only. The input is the review packet (draft description,
+evidence brief, selected diff), or for a comic the comic packet and the rendered
+comic. It goes to your agent's provider under the same terms as your session
+and can use tokens on your plan. Prefer your agent's own reviewer agents? Run
+`tracetoon prepare --reviewer-runner agent`. The full list of what is read,
+written and sent is in [PRIVACY.md](PRIVACY.md).
+
+### Permission prompts
+
+Your agent may ask before it runs `tracetoon review run`. Tracetoon does not add
+or change permission rules in any agent. If you want to stop the prompt,
+`tracetoon doctor --verbose` on Claude Code prints the rule to add to
+`permissions.allow` in your own settings; it is your decision, and Tracetoon
+never makes it for you. The PR hook is the only thing Tracetoon writes into an
+agent's configuration (see above).
+
 ### Turn it off at whichever level you need
 
 Any "off" wins, with one exception: your own `comic always` beats a repo's comic "off".
@@ -464,8 +527,11 @@ flowchart LR
 ```
 
 Your agent drives these steps from the skill; you normally never type them. Each
-run lives in `.git/tracetoon/runs/<id>/`, which git never tracks. The newest 20
-scratch runs are kept. Every command takes `--json`.
+run lives in `.git/tracetoon/runs/<id>/`, which git never tracks. In a linked
+worktree or a submodule, whose git dir lies outside the checkout, runs live in
+`.tracetoon/runs/<id>/` at the checkout's root instead, so an agent sandboxed to
+that checkout can still write its drafts; the folder ignores itself. The newest
+20 scratch runs are kept. Every command takes `--json`.
 
 <details>
 <summary><b>1. <code>tracetoon doctor</code>: can this machine make a PR?</b></summary>
@@ -701,8 +767,10 @@ Windows; override with `TRACETOON_CONFIG`). A repo can set shared defaults in
 | `comic`         | `allowed`     | `off`, `allowed` (follow the repo's rules) or `always`. Your `off`/`always` beats the repo's. `true`/`false` mean `allowed`/`off` |
 | `style`         | `auto`        | Pin one art style for every comic (an idea from `references/styles.md` or any description)                |
 | `genre`         | `auto`        | Pin one genre for every comic (an id from `references/genres.md` or a short phrase); `auto` rotates genres |
+| `comicCredit`   | `true`        | `false` leaves off the "made with Tracetoon" footer under each comic                                       |
+| `reviewLinks`   | `true`        | Link the Where to start line to the submitted code; set `false` to keep it plain                           |
 | `promptQuoting` | `paraphrase`  | `verbatim` quotes your prompts in the PR                                                                  |
-| `disclosure`    | `assisted-by` | Disclosure style (a repo's AI policy can ask for another)                                                 |
+| `disclosure`    | `assisted-by` | Disclosure line at the end of the PR, crediting Tracetoon; `none` leaves it off (a repo's AI policy can require one) |
 | `hosting`       | `auto`        | Where the comic goes: `branch`, `attach` or `auto`                                                        |
 | `budgetTokens`  | `12000`       | Digest size                                                                                               |
 | `imageConsent`  | `[]`          | Image routes you approved (set by `tracetoon images --approve`). _User only_                              |

@@ -9,9 +9,10 @@ of your own for a genre not listed), then find the joke inside that world.
 comics, unless the user asked for it (`"request"`) or the repo pins one
 (`config genre`).
 
-Draw genre **archetypes**, not a particular work: a grizzled starship captain
-in a generic uniform is fine; a specific show's captain, insignia or ship is
-not. Generalize to the class.
+**Parody the trope, not the property.** Evoke the familiar settings and
+character types of a genre's famous works (a cantina of odd aliens, an away
+team on a painted planet, a masked dark lord); never name the work or its
+characters, and never copy a specific character's design, insignia or ship.
 
 **Your own genres.** Users and repos add genres as genre files, and
 `genreOptions` offers them alongside the ones below (an option's `notes` is
@@ -19,7 +20,7 @@ extra direction from its author). A genre file is Markdown in
 `<config dir>/genres/` (beside Tracetoon's `config.json`) or the repo's
 `.github/tracetoon/genres/`; a repo genre replaces a user or built-in one with
 the same id. `tracetoon genre list` shows every genre and where it came from;
-`tracetoon genre check <file>` validates one:
+`tracetoon genre check <file-or-folder>` validates one:
 
 ```markdown
 ---
@@ -40,13 +41,61 @@ styles:
 Optional notes for the comic author.
 ```
 
-## `space-opera`: Space opera
+**A persona roster (optional).** A genre file can add a `cast:` list of up to
+48 personas, each written `role: name — details` with the role one of hero,
+mage, warrior, healer, scout, nemesis or side. The author never sees the whole
+roster: each comic's `genreOptions` entry carries a `castOffer` of five,
+picked by seed (usually three main-cast roles, a nemesis and a side character;
+about one comic in five gets side characters only). Cast from those five and
+list their ids in the script's `personas`; `comic check` rejects any other.
 
-- **Setting:** a starship bridge, docking bays, cargo holds and alien bazaars
-- **Archetypes:** grizzled starship captain; eager ensign; deadpan ship AI; alien trader
-- **Props that carry the PR's words:** bridge viewscreen; red-alert panel; cargo manifest; airlock warning sign; comms hail
-- **Joke hooks:** the ship AI takes an order literally; red alert over something tiny; the hull breach is one loose bolt
-- **Styles that suit it:** `space-opera`, `superhero`, `ligne-claire`
+**Genre memes (optional).** A `memes:` list of up to 400 famous scenes, lines
+and tropes veteran fans know, each `tier roles: meme — use` (tier 1 iconic to
+3 deep cut; roles comma-separated, or `any`). Write each as an allusion,
+never naming the work. Each comic's `genreOptions` entry carries a
+`memeOffer` of three, weighted toward the best known, matched to the cast and
+never one a recent comic used. Use one when it fits the joke and set the
+script's `meme` to its id.
+
+**Style mix (optional).** A `styleMix:` list of `style-id weight` items. The
+host then assigns each comic's style (`assignedStyle`) from those weights, and
+`comic check` holds the script to it.
+
+**Genre packages: a generated cast, settings and tropes.** A genre can also be
+a folder, `<id>/genre.md` (the manifest above) plus JSON data files that the
+shared genre engine reads. A package is data only: Markdown and JSON, never
+code, so anyone can write and share one safely. `tracetoon genre check
+<folder>` validates every file against the same rules as the built-in
+genres (which live as packages in Tracetoon's `genres/` folder):
+
+- `archetypes.json`: an archetype guide (archetypes with core, look, engine,
+  kit, variants, functions and source anchors; presets with pools and caps).
+  Each comic then gets a `generatedCast` (a lead, companions and contacts);
+  cast from it as the packet says.
+- `casting.json`: the cast rules (dependencies, caps, editorial notes, preset
+  weights, retired archetypes, how many appear on the page, cooldowns).
+- `settings.json`: settings, one assigned per comic (`assignedSetting`),
+  and `officeParody` words the check refuses.
+- `staples.json` and `memes.json`: genre staples and documented fan memes;
+  each comic gets a `tropeOffer` of three.
+- `presentation.json`: how non-human archetypes are drawn (base body, traits,
+  what the image must not add) and the species words that mislead an image
+  model.
+- `scenes.json` and `scene-premises.json`: scenes for the brainstorm
+  (`brainstorm: on`).
+
+Every rule is data: word lists instead of regular expressions (a `*` at a
+word's start or end stands for any letters, `#` for a number), and ids that
+must exist in the package. A manifest with `extends: <built-in id>` reuses
+that genre's data files with its own manifest and any files it adds.
+
+## `anime-fantasy`: Anime fantasy
+
+- **Setting:** an original sword-and-sorcery other world, drawn as fantasy and isekai anime
+- **Archetypes:** isekai protagonists, companions and world characters from the archetype guide
+- **Props that carry the PR's words:** floating status window; guild quest board; adventurer rank card; spell circle; tavern menu board
+- **Styles that suit it:** `anime-fantasy`
+- **Cast:** generated from an archetype guide of 106 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 
 ## `cyberpunk`: Cyberpunk
 
@@ -56,6 +105,22 @@ Optional notes for the comic author.
 - **Joke hooks:** the firewall is one sleepy guard; a heroic hack that is a typo fix; the implant needs a reboot
 - **Styles that suit it:** `noir`, `manga-ink`, `webtoon`
 
+## `dungeon-crawl`: Dungeon crawl
+
+- **Setting:** torchlit dungeon corridors, trapped rooms, a boss chamber
+- **Archetypes:** adventuring party; nervous cleric; mimic chest; bored dungeon boss
+- **Props that carry the PR's words:** trap warning carved in stone; loot chest label; character sheet; door riddle
+- **Joke hooks:** the trap is a missing semicolon; the loot is a green check; the boss is a flaky test
+- **Styles that suit it:** `pixel-16bit`, `fantasy-adventure`, `chibi-anime`
+
+## `everyday`: Everyday life
+
+- **Setting:** an office, a kitchen, a commute, a home desk
+- **Archetypes:** tired developer; chipper coworker; personified tool
+- **Props that carry the PR's words:** sticky note; mug; door sign; terminal screen; box stamp
+- **Joke hooks:** the tool behaves like a stubborn coworker; a huge hunt ends at one line
+- **Styles that suit it:** `webcomic`, `sunday-strip`, `yonkoma`
+
 ## `fantasy-quest`: Fantasy quest
 
 - **Setting:** a road through enchanted woods, a castle gate, a wizard tower
@@ -64,13 +129,13 @@ Optional notes for the comic author.
 - **Joke hooks:** the prophecy was a config flag; the spell works only when spelled exactly; the dragon hoards cache entries
 - **Styles that suit it:** `fantasy-adventure`, `euro-humor`, `shonen-action`
 
-## `dungeon-crawl`: Dungeon crawl
+## `haunted-house`: Haunted house
 
-- **Setting:** torchlit dungeon corridors, trapped rooms, a boss chamber
-- **Archetypes:** adventuring party; nervous cleric; mimic chest; bored dungeon boss
-- **Props that carry the PR's words:** trap warning carved in stone; loot chest label; character sheet; door riddle
-- **Joke hooks:** the trap is a missing semicolon; the loot is a green check; the boss is a flaky test
-- **Styles that suit it:** `pixel-16bit`, `fantasy-adventure`, `chibi-anime`
+- **Setting:** a creaky mansion, a candlelit hallway, an attic full of trunks
+- **Archetypes:** skeptical investigator; polite ghost; nervous intern with a flashlight; creepy butler
+- **Props that carry the PR's words:** Ouija board; portrait with moving eyes; warning scrawled on the wall; spirit-meter readout
+- **Joke hooks:** the haunting is a stale process; the ghost only wants its edit kept; a curse that is a timezone bug
+- **Styles that suit it:** `alt-comix`, `webtoon`, `saturday-cartoon`
 
 ## `heist`: Heist caper
 
@@ -88,13 +153,21 @@ Optional notes for the comic author.
 - **Joke hooks:** the monster is a tiny bug at close range; the army mobilizes for a log warning; the kaiju only wanted a docs fix
 - **Styles that suit it:** `superhero`, `manga-ink`, `saturday-cartoon`
 
-## `spy-thriller`: Spy thriller
+## `mecha`: Giant robot
 
-- **Setting:** a secret lair, a briefing room, a rooftop chase
-- **Archetypes:** suave secret agent; gadget quartermaster; monologuing villain; henchman
-- **Props that carry the PR's words:** dossier stamped TOP SECRET; gadget tag; self-destruct countdown; decoder screen
-- **Joke hooks:** the doomsday device has a flaky test; the gadget does exactly one thing; the villain explains the whole diff
-- **Styles that suit it:** `silver-age`, `ligne-claire`, `noir`
+- **Setting:** a mech hangar, a cockpit, a city-scale battlefield
+- **Archetypes:** hotshot pilot; tired hangar mechanic; commander on the radio; rival mech
+- **Props that carry the PR's words:** cockpit HUD; hangar status board; launch countdown; maintenance checklist
+- **Joke hooks:** the ultimate attack needs one flag; the mech will not launch until lint passes; pilot and mechanic argue over a bolt
+- **Styles that suit it:** `shonen-action`, `manga-ink`, `space-opera`
+
+## `mission-control`: Mission control
+
+- **Setting:** a launch control room, a rocket on the pad, a capsule in orbit
+- **Archetypes:** flight director; console operator; astronaut; nervous engineer
+- **Props that carry the PR's words:** mission big board; go/no-go checklist; launch countdown clock; telemetry screen
+- **Joke hooks:** a go/no-go poll where one console says no; abort over one red light; houston, we have a lint warning
+- **Styles that suit it:** `ligne-claire`, `silver-age`, `space-opera`
 
 ## `noir-detective`: Noir detective
 
@@ -104,21 +177,13 @@ Optional notes for the comic author.
 - **Joke hooks:** the culprit was the cache all along; the clue is one character; the witness only speaks in logs
 - **Styles that suit it:** `noir`, `manga-ink`, `alt-comix`
 
-## `superhero`: Superhero
+## `pirates`: High-seas pirates
 
-- **Setting:** city rooftops, a secret base, a villain lair
-- **Archetypes:** caped hero; sidekick; scenery-chewing villain; citizen in peril
-- **Props that carry the PR's words:** villain blueprint; base computer screen; newspaper front page; hero signal in the sky
-- **Joke hooks:** the superpower is reading the error message; a team-up between two tools; the villain is technical debt
-- **Styles that suit it:** `superhero`, `silver-age`, `webcomic`
-
-## `mecha`: Giant robot
-
-- **Setting:** a mech hangar, a cockpit, a city-scale battlefield
-- **Archetypes:** hotshot pilot; tired hangar mechanic; commander on the radio; rival mech
-- **Props that carry the PR's words:** cockpit HUD; hangar status board; launch countdown; maintenance checklist
-- **Joke hooks:** the ultimate attack needs one flag; the mech will not launch until lint passes; pilot and mechanic argue over a bolt
-- **Styles that suit it:** `shonen-action`, `manga-ink`, `space-opera`
+- **Setting:** a pirate ship deck, a treasure island, a port tavern
+- **Archetypes:** swaggering captain; superstitious first mate; parrot; navy officer
+- **Props that carry the PR's words:** treasure map; wanted poster; ship's log; message in a bottle
+- **Joke hooks:** the treasure is a merged PR; the map leads to the wrong branch; mutiny over a renamed file
+- **Styles that suit it:** `euro-humor`, `webcomic`, `silver-age`
 
 ## `post-apocalyptic`: Wasteland
 
@@ -128,22 +193,6 @@ Optional notes for the comic author.
 - **Joke hooks:** the last working build is guarded like water; a relic from the old world is a README; trading for one passing test
 - **Styles that suit it:** `alt-comix`, `superhero`, `noir`
 
-## `haunted-house`: Haunted house
-
-- **Setting:** a creaky mansion, a candlelit hallway, an attic full of trunks
-- **Archetypes:** skeptical investigator; polite ghost; nervous intern with a flashlight; creepy butler
-- **Props that carry the PR's words:** Ouija board; portrait with moving eyes; warning scrawled on the wall; spirit-meter readout
-- **Joke hooks:** the haunting is a stale process; the ghost only wants its edit kept; a curse that is a timezone bug
-- **Styles that suit it:** `alt-comix`, `webtoon`, `saturday-cartoon`
-
-## `pirates`: High-seas pirates
-
-- **Setting:** a pirate ship deck, a treasure island, a port tavern
-- **Archetypes:** swaggering captain; superstitious first mate; parrot; navy officer
-- **Props that carry the PR's words:** treasure map; wanted poster; ship's log; message in a bottle
-- **Joke hooks:** the treasure is a merged PR; the map leads to the wrong branch; mutiny over a renamed file
-- **Styles that suit it:** `euro-humor`, `webcomic`, `silver-age`
-
 ## `retro-rpg`: Retro video game
 
 - **Setting:** an 8/16-bit game world: overworld map, shop, boss arena
@@ -152,13 +201,29 @@ Optional notes for the comic author.
 - **Joke hooks:** grinding XP is rerunning tests; the NPC repeats one line forever; the boss has one weak point
 - **Styles that suit it:** `pixel-16bit`, `chibi-anime`, `webcomic`
 
-## `mission-control`: Mission control
+## `space-opera`: Space opera
 
-- **Setting:** a launch control room, a rocket on the pad, a capsule in orbit
-- **Archetypes:** flight director; console operator; astronaut; nervous engineer
-- **Props that carry the PR's words:** mission big board; go/no-go checklist; launch countdown clock; telemetry screen
-- **Joke hooks:** a go/no-go poll where one console says no; abort over one red light; houston, we have a lint warning
-- **Styles that suit it:** `ligne-claire`, `silver-age`, `space-opera`
+- **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
+- **Archetypes:** space-opera captains, crews, rivals and contacts from the archetype guide
+- **Props that carry the PR's words:** giant main viewscreen; huge stenciled hull lettering; big stenciled cargo crate label; airlock door warning sign; bounty poster pasted on a wall; giant hanging banner
+- **Styles that suit it:** `space-modern`, `space-classic`, `space-anime`
+- **Cast:** generated from an archetype guide of 105 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
+
+## `spy-thriller`: Spy thriller
+
+- **Setting:** a secret lair, a briefing room, a rooftop chase
+- **Archetypes:** suave secret agent; gadget quartermaster; monologuing villain; henchman
+- **Props that carry the PR's words:** dossier stamped TOP SECRET; gadget tag; self-destruct countdown; decoder screen
+- **Joke hooks:** the doomsday device has a flaky test; the gadget does exactly one thing; the villain explains the whole diff
+- **Styles that suit it:** `silver-age`, `ligne-claire`, `noir`
+
+## `superhero`: Superhero
+
+- **Setting:** city rooftops, a secret base, a villain lair
+- **Archetypes:** caped hero; sidekick; scenery-chewing villain; citizen in peril
+- **Props that carry the PR's words:** villain blueprint; base computer screen; newspaper front page; hero signal in the sky
+- **Joke hooks:** the superpower is reading the error message; a team-up between two tools; the villain is technical debt
+- **Styles that suit it:** `superhero`, `silver-age`, `webcomic`
 
 ## `time-travel`: Time travel
 
@@ -175,11 +240,3 @@ Optional notes for the comic author.
 - **Props that carry the PR's words:** wanted poster; saloon sign; telegraph message; sheriff badge
 - **Joke hooks:** a showdown with a flaky test at high noon; this town is not big enough for two configs; the outlaw is a hidden dependency
 - **Styles that suit it:** `euro-humor`, `silver-age`, `sunday-strip`
-
-## `everyday`: Everyday life
-
-- **Setting:** an office, a kitchen, a commute, a home desk
-- **Archetypes:** tired developer; chipper coworker; personified tool
-- **Props that carry the PR's words:** sticky note; mug; door sign; terminal screen; box stamp
-- **Joke hooks:** the tool behaves like a stubborn coworker; a huge hunt ends at one line
-- **Styles that suit it:** `webcomic`, `sunday-strip`, `yonkoma`

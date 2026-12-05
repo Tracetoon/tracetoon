@@ -1,0 +1,326 @@
+{
+  "overengineering": [
+    "overengineer",
+    "overkill",
+    "complex",
+    "elaborate",
+    "simple"
+  ],
+  "scope_creep": [
+    "scope",
+    "refactor",
+    "rewrite",
+    "small change",
+    "one more"
+  ],
+  "performance": [
+    "performance",
+    "speed",
+    "benchmark",
+    "throughput",
+    "fast"
+  ],
+  "latency": [
+    "latency",
+    "slow",
+    "wait",
+    "timeout",
+    "loading",
+    "delay"
+  ],
+  "dependencies": [
+    "dependency",
+    "dependencies",
+    "library",
+    "package",
+    "import",
+    "upstream"
+  ],
+  "compatibility": [
+    "compatib",
+    "legacy",
+    "breaking",
+    "version",
+    "integration"
+  ],
+  "testing": [
+    "test",
+    "qa",
+    "coverage",
+    "flaky",
+    "assert",
+    "fixture"
+  ],
+  "deployment": [
+    "deploy",
+    "release",
+    "production",
+    "shipping",
+    "launch",
+    "rollout"
+  ],
+  "rollback": [
+    "rollback",
+    "revert",
+    "retry",
+    "reset",
+    "undo",
+    "restore"
+  ],
+  "monitoring": [
+    "monitor",
+    "metric",
+    "dashboard",
+    "alert",
+    "observab",
+    "logging"
+  ],
+  "security": [
+    "security",
+    "vulnerab",
+    "attack",
+    "exploit",
+    "secret",
+    "firewall"
+  ],
+  "permissions": [
+    "permission",
+    "access",
+    "privilege",
+    "admin",
+    "auth",
+    "read only"
+  ],
+  "documentation": [
+    "document",
+    "readme",
+    "manual",
+    "comment",
+    "guide",
+    "undocumented"
+  ],
+  "onboarding": [
+    "onboard",
+    "new hire",
+    "newcomer",
+    "orientation",
+    "first day"
+  ],
+  "communication": [
+    "communicat",
+    "misunderstand",
+    "message",
+    "meeting",
+    "silence"
+  ],
+  "leadership": [
+    "leader",
+    "manager",
+    "boss",
+    "strategy",
+    "delegat",
+    "command"
+  ],
+  "budget": [
+    "budget",
+    "cost",
+    "bill",
+    "invoice",
+    "expense",
+    "money",
+    "cloud spend"
+  ],
+  "negotiation": [
+    "negotiat",
+    "bargain",
+    "price",
+    "deal",
+    "contract",
+    "vendor"
+  ],
+  "maintenance": [
+    "maintain",
+    "maintenance",
+    "repair",
+    "patch",
+    "cleanup",
+    "chore"
+  ],
+  "automation": [
+    "automat",
+    "script",
+    "bot",
+    "pipeline",
+    "cron",
+    "workflow"
+  ],
+  "data_quality": [
+    "data",
+    "invalid",
+    "corrupt",
+    "schema",
+    "duplicate",
+    "format"
+  ],
+  "resource_limits": [
+    "resource",
+    "resources",
+    "memory",
+    "capacity",
+    "limit",
+    "quota",
+    "exhaust",
+    "out of",
+    "allocation"
+  ],
+  "support": [
+    "support",
+    "help desk",
+    "customer",
+    "ticket",
+    "service"
+  ],
+  "incident_response": [
+    "incident",
+    "outage",
+    "on call",
+    "oncall",
+    "pager",
+    "hotfix",
+    "emergency"
+  ],
+  "hidden_complexity": [
+    "hidden",
+    "surprise",
+    "unexpected",
+    "actually",
+    "rabbit hole"
+  ],
+  "requirements": [
+    "requirement",
+    "spec",
+    "acceptance",
+    "request",
+    "stakeholder"
+  ],
+  "recognition": [
+    "credit",
+    "praise",
+    "recognition",
+    "reward",
+    "promotion",
+    "impostor"
+  ],
+  "incentives": [
+    "incentive",
+    "bonus",
+    "target",
+    "kpi",
+    "gamif",
+    "reward"
+  ],
+  "scheduling": [
+    "schedule",
+    "deadline",
+    "calendar",
+    "time zone",
+    "appointment"
+  ],
+  "priorities": [
+    "priorit",
+    "backlog",
+    "urgent",
+    "important",
+    "distraction",
+    "triage"
+  ],
+  "technical_debt": [
+    "debt",
+    "shortcut",
+    "temporary",
+    "workaround",
+    "later",
+    "todo"
+  ],
+  "ui_ux": [
+    "interface",
+    "ui",
+    "ux",
+    "button",
+    "menu",
+    "usability",
+    "dialog"
+  ],
+  "naming": [
+    "name",
+    "naming",
+    "label",
+    "title",
+    "variable",
+    "rename"
+  ],
+  "teamwork": [
+    "team",
+    "collaborat",
+    "pair",
+    "handoff",
+    "cooperat",
+    "partner"
+  ],
+  "competition": [
+    "compet",
+    "rival",
+    "contest",
+    "rank",
+    "winner",
+    "leaderboard"
+  ],
+  "change_management": [
+    "migration",
+    "upgrade",
+    "adoption",
+    "resist",
+    "change",
+    "tradition"
+  ],
+  "misdiagnosis": [
+    "diagnos",
+    "blame",
+    "root cause",
+    "symptom",
+    "wrong fix"
+  ],
+  "lock_in": [
+    "lock in",
+    "locked",
+    "unsubscribe",
+    "exit",
+    "cancel",
+    "irreversible"
+  ],
+  "learning": [
+    "learn",
+    "train",
+    "tutorial",
+    "lesson",
+    "mentor",
+    "student"
+  ],
+  "burnout": [
+    "burnout",
+    "overtime",
+    "tired",
+    "sleep",
+    "exhaust",
+    "vacation"
+  ],
+  "logistics": [
+    "transport",
+    "carry",
+    "route",
+    "shipment",
+    "supply",
+    "delivery",
+    "stairs"
+  ]
+}

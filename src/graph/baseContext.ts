@@ -27,7 +27,7 @@ const rankOf = (l: string) =>
       : 2;
 
 /** A line that defines a function or method. */
-const DEF =
+export const DEF =
   /^\s*(?:export\s+)?(?:default\s+)?(?:async\s+)?(?:function\b|def\s|fn\s|func\s|(?:pub(?:\(\w+\))?\s+)?fn\s|(?:public|private|protected|static|override|suspend)\s[\w<>\[\], ]*\(|(?:const|let|var)\s+\w+\s*=\s*(?:async\s*)?(?:\([^)]*\)|\w+)\s*=>|[A-Za-z_$][\w$]*\s*\([^)]*\)\s*(?::\s*[^={]+)?\{\s*$)/;
 
 /** (file, new start) → old start, from the patch's hunk headers. */
@@ -47,6 +47,24 @@ export function oldStarts(patch: string): Map<string, number> {
 }
 
 const indentOf = (l: string) => /^\s*/.exec(l)![0].replace(/\t/g, '    ').length;
+
+/**
+ * The line numbers (0-based) of the block a definition at `at` opens: every
+ * line after it up to where its indentation closes, at most `max` lines.
+ */
+export function blockBody(lines: string[], at: number, max = Infinity): number[] {
+  const indent = indentOf(lines[at]!);
+  const body: number[] = [];
+  for (let i = at + 1; i < lines.length && body.length < max; i++) {
+    const l = lines[i]!;
+    if (l.trim() && indentOf(l) <= indent && !/^\s*[)}\]]/.test(l)) break;
+    body.push(i);
+    // A closing brace at the definition's indent ends it; a `) {` closing a
+    // multi-line signature does not.
+    if (l.trim() && indentOf(l) <= indent && /^\s*[}\]]/.test(l)) break;
+  }
+  return body;
+}
 
 /**
  * The key lines of the function that encloses `oldStart` in `base`: from the
@@ -75,16 +93,7 @@ export function enclosingKeyLines(
         break;
       }
   if (at < 0) return [];
-  const indent = indentOf(base[at]!);
-  const body: { l: string; i: number }[] = [];
-  for (let i = at + 1; i < base.length && body.length < MAX_BODY; i++) {
-    const l = base[i]!;
-    if (l.trim() && indentOf(l) <= indent && !/^\s*[)}\]]/.test(l)) break;
-    body.push({ l, i });
-    // A closing brace at the definition's indent ends it; a `) {` closing a
-    // multi-line signature does not.
-    if (l.trim() && indentOf(l) <= indent && /^\s*[}\]]/.test(l)) break;
-  }
+  const body = blockBody(base, at, MAX_BODY).map((i) => ({ l: base[i]!, i }));
   // Lines of a multi-line signature (parameter defaults) are not the body.
   const opened = [{ l: base[at]!, i: at }, ...body].find(({ l }) => /[{:]\s*$/.test(l));
   const bodyStart = opened?.i ?? at;
@@ -119,7 +128,9 @@ export function enclosingKeyLines(
 
 /** Words too common in code to tell one condition from another. */
 const COMMON = new Set(
-  'const let var return if else true false null undefined new this await async function the and for not'.split(' '),
+  'const let var return if else true false null undefined new this await async function the and for not'.split(
+    ' ',
+  ),
 );
 /** Lowercased identifier pieces of a line (`apt-get` → apt, get). */
 export const tokensOf = (l: string): string[] =>

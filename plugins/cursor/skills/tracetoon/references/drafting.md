@@ -164,6 +164,9 @@ section-per-topic template down as "inventory-like".
   `file` …", the function and file the `entry` process row names (when it
   names only a file, or there is none, give a file from `changes.where` and
   no symbol), not the largest file or the file most commit sentences name.
+  At render time Tracetoon links each named function to its lines at the
+  submitted commit and each file to the PR's diff, so write plain backticked
+  names, never URLs. What it cannot link reliably stays plain text.
 - **Feedback wanted** (required): one line, "Feedback wanted: …?", one
   concrete question for reviewers about a decision or risk in this change
   (a trade-off, a default, a case the change handles one way). `render`

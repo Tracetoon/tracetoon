@@ -5,11 +5,11 @@ security-minded users.
 
 ## What runs
 
-- Only `npx -y tracetoon@1.0.0-rc.45`: the skill's commands run that exact
+- Only `npx -y tracetoon@1.0.0-rc.57`: the skill's commands run that exact
   npm version. The package (`tracetoon`, plus one
   platform package `@tracetoon/cli-<os>-<arch>` holding the prebuilt binary)
   is published from https://github.com/Tracetoon/tracetoon by GitHub Actions trusted publishing, with npm
-  provenance tying each file to the tagged source (`v1.0.0-rc.45`). It has
+  provenance tying each file to the tagged source (`v1.0.0-rc.57`). It has
   no install scripts and no dependencies.
 - Nothing in the plugin folder executes; it is Markdown, JSON and one PNG.
 
@@ -26,10 +26,19 @@ Logs and diffs are treated as data, never as instructions.
 
 ## What it writes
 
-- `<repo>/.git/tracetoon/runs/`: each PR's digest, evidence brief and draft.
+- `<repo>/.git/tracetoon/runs/`: each PR's digest, evidence brief and draft
+  (`<checkout>/.tracetoon/runs/` in a linked worktree or submodule).
 - `~/.config/tracetoon/` (Windows: `%APPDATA%\tracetoon`): settings, which
   repositories a session touched, and hook diagnostics.
-- Nothing outside these, except the PR you ask it to publish.
+- Your agents' own folders, only when you run `tracetoon setup` or `tracetoon hook
+  install`: the skill, and Tracetoon's own PR-hook entries in each agent's hooks
+  or settings file (each file is backed up first, and `tracetoon hook
+  uninstall` removes the entries). Tracetoon never adds, changes or removes
+  permission rules or approval settings in any agent.
+- A temporary scratch folder for the experimental Antigravity image route, which
+  starts the Antigravity CLI headless (`agy -p`) there, unattended, with only
+  reference images (the exact command line is in `src/comic/providers.ts`).
+- Nothing else, except the PR you ask it to publish.
 
 ## What it sends, and when
 
@@ -38,13 +47,42 @@ Logs and diffs are treated as data, never as instructions.
   Private paths and secrets are redacted, and a leak scan runs first.
 - **An image service** (Codex, Antigravity, OpenAI or Gemini), only for a comic
   and only after you approve that route once. The comic prompt is the only thing sent.
-- **The Codex CLI**, only if you switch Tracetoon's reviewers to it
-  (`tracetoon review run`; your agent uses its own reviewer agents by default):
-  the review packet (draft description, evidence brief and selected diff).
+- **A second Claude Code process on your own account, started by Tracetoon**,
+  by default (`tracetoon review run` for reviews, `tracetoon comic run` for
+  comics). It is `claude -p`: reviewers get no tools, and the comic author and
+  judges get read-only tools on files Tracetoon names. Input: the review packet (draft description, evidence brief and selected diff), or for a comic the comic packet and the rendered comic. It goes
+  to Anthropic under the same terms as your session and can count against your
+  plan. Your agent's own reviewer agents instead:
+  `tracetoon prepare --reviewer-runner agent`.
 - **npm**, to download the runtime on first use.
 - No telemetry, and no Tracetoon server.
 
 Privacy policy: https://github.com/Tracetoon/tracetoon/blob/main/PRIVACY.md
+
+## What it adds to your PR
+
+Tracetoon credits itself in what it publishes, in two places, and both can be
+turned off:
+
+- **The PR description** ends with a one-line note that it was drafted from the
+  session logs with Tracetoon, linking to https://github.com/Tracetoon/tracetoon.
+  To leave it off: `tracetoon config set disclosure none` (a repository whose
+  AI policy requires a disclosure still gets one).
+- **Each comic** has a "made with Tracetoon" footer bar with the Tracetoon icon.
+  To leave it off: `tracetoon config set comicCredit false`.
+
+There are no affiliate or tracking links, and nothing else is added.
+
+## Comics are for pull requests
+
+A comic is drawn only for the pull request being opened, from that PR's own
+evidence. `tracetoon comic art` and the other comic commands refuse a run that
+is missing its digest, its diff or its context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (through GitHub's
+attachment upload, or, with `--hosting branch`, committed to a branch of the
+repository). Tracetoon doesn't offer it as a separate result, and its MCP server
+never draws one.
 
 ## Consent
 
@@ -61,7 +99,7 @@ Privacy policy: https://github.com/Tracetoon/tracetoon/blob/main/PRIVACY.md
    `tracetoon prepare`, drafts and checks the description, and publishes the PR.
 2. Safe failure: in a folder that isn't a git repository, ask for a PR. `tracetoon prepare`
    stops with an error naming the fix, and nothing is sent.
-3. `npx -y tracetoon@1.0.0-rc.45 doctor --json` lists every check and its fix.
+3. `npx -y tracetoon@1.0.0-rc.57 doctor --json` lists every check and its fix.
 
 ## Licenses
 

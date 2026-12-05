@@ -80,6 +80,7 @@ import type { AiPolicy } from '../github/repoContext.ts';
 import { defaultBase, prTruth, resolveBase, type PrTruth } from '../git/pr.ts';
 import { findRun, readJson, readText, writeJson, type Run } from '../run.ts';
 import { repoWeb } from '../github/history.ts';
+import { linkReviewPointer } from '../github/reviewPointer.ts';
 import {
   prHead,
   repoArgs,
@@ -257,13 +258,13 @@ export function digestStale(
 export { prHead };
 function loadRun(cwd: string, runId?: string): { run: Run; truth: PrTruth } {
   const truth = prTruth(cwd, { noGh: true });
-  return { run: findRun(truth.gitDir, runId), truth };
+  return { run: findRun(truth.stateDir, runId), truth };
 }
 
 /** The comic as it appears in the body: image, then a collapsed transcript. */
 function comicBlock(script: ComicScript): string {
   const alt = script.altText.replace(/[\[\]\n]/g, ' ').trim();
-  return `<p align="center"><img src="${COMIC_SRC}" alt="${alt.replace(/"/g, "'")}" width="760"></p>
+  return `<p align="center"><img src="${COMIC_SRC}" alt="${alt.replace(/"/g, "'")}"></p>
 
 <details>
 <summary>Comic transcript</summary>
@@ -398,6 +399,20 @@ function briefCheckLines(b: BriefApplied): string {
   return out.join('\n');
 }
 
+/** The PR this run posted earlier, read back from GitHub; null when there is none or GitHub can't be reached. */
+function ownPostedPr(cwd: string, run: Run, base: string): Context['existingPr'] {
+  const posted = readLocal<{ url?: string }>(join(run.dir, 'published.json'));
+  if (!posted?.url) return null;
+  try {
+    const pr = prTruth(cwd, { base }).pr;
+    return pr && pr.url === posted.url
+      ? { number: pr.number, url: pr.url, title: pr.title, body: pr.body }
+      : null;
+  } catch {
+    return null;
+  }
+}
+
 export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   let { run, truth } = loadRun(cwd, opts.run);
   let digest = readJson<TraceDigest>(run, 'digest.json');
@@ -426,6 +441,11 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
     throw new UserError('This run has no context.json. Run `tracetoon context` first.');
   if (ctx.base && ctx.base !== truth.base)
     truth = prTruth(cwd, { base: ctx.base, noGh: true });
+  // A PR this run posted after `context` ran isn't in context.json, so the next
+  // publish would try to create it again and stop with PR_EXISTS. Read it back,
+  // so the render updates it. Only a PR this run itself posted (its recorded URL)
+  // is taken: any other PR on the branch stays a refusal.
+  if (!ctx.existingPr) ctx.existingPr = ownPostedPr(cwd, run, ctx.base ?? truth.base);
   // One target repo for this render; publish refuses to post anywhere else.
   const target: Target | undefined =
     ctx.target ?? (ctx.repo ? { repo: ctx.repo } : undefined);
@@ -494,7 +514,8 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   writeJson(run, 'title-checks.json', titleFindings);
 
   const script = readJson<ComicScript>(run, 'comic.json');
-  const comicMode = loadConfig(truth.toplevel).comic;
+  const config = loadConfig(truth.toplevel);
+  const comicMode = config.comic;
   const decision = comicDecision(comicMode, ctx.aiPolicy, comicSource(truth.toplevel));
   const mediaBanned = decision.state === 'policy';
   const comic = opts.noComic || !decision.include ? undefined : renderedComic(run);
@@ -509,12 +530,27 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
     route: () => nextStep(routeStatuses(truth.toplevel, false), comicMode),
   });
   // The description comes first; the comic is the closing beat, unless the
-  // writer placed it with the marker. A short disclosure goes last.
-  let content = defuseMentions(draft).replace(COMIC_MARKER, '');
+  // writer placed it with the marker. A short disclosure goes last. The
+  // "Where to start" line links to the verified target repository's submitted
+  // commit and the PR's diff (`reviewLinks`); what cannot be proved stays the
+  // writer's plain text.
+  const linkedDraft = config.reviewLinks
+    ? linkReviewPointer(draft, {
+        repo: targetRepo,
+        revision: captured.headSha,
+        root: truth.toplevel,
+        prNumber: ctx.existingPr?.number,
+        readBlob: (root, revision, path) => {
+          const blob = git(root, ['show', `${revision}:${path}`]);
+          return blob.ok ? blob.stdout : undefined;
+        },
+      })
+    : draft;
+  let content = defuseMentions(linkedDraft).replace(COMIC_MARKER, '');
   if (comic && script) {
     const block = comicBlock(script);
-    content = draft.includes(COMIC_MARKER)
-      ? defuseMentions(draft).replace(COMIC_MARKER, block)
+    content = linkedDraft.includes(COMIC_MARKER)
+      ? defuseMentions(linkedDraft).replace(COMIC_MARKER, block)
       : `${content.trim()}\n\n${block}`;
   }
   const disclosureMode =

@@ -17,6 +17,7 @@ import {
   PRIVACY_URL,
   stalePlugins,
 } from '../scripts/plugins.ts';
+import { listingDescription } from '../scripts/agent-surfaces.ts';
 import { PR_COMMAND_GLOBS } from '../src/hook/prCommands.ts';
 import { writesPr } from '../src/hook/prHook.ts';
 
@@ -80,10 +81,13 @@ describe('privacy and data handling', () => {
     expect(readme).toContain(PRIVACY_URL);
     expect(text(`${OUT}/${dir}/REVIEW.md`)).toContain(PRIVACY_URL);
   });
-  test.each(ALL)('%s README says when Codex reviews apply on its host', (dir) => {
+  test.each(ALL)('%s README says which second agent process runs reviews on its host', (dir) => {
     const readme = text(`${OUT}/${dir}/README.md`);
-    if (dir.startsWith('codex')) expect(readme).toMatch(/\(the default\s+on Codex\)/);
-    else expect(readme).toContain("only if you switch Tracetoon's reviewers to it");
+    if (dir.startsWith('claude'))
+      expect(readme).toContain('second Claude Code process on your own account');
+    else if (dir.startsWith('codex'))
+      expect(readme).toContain('second Codex process on your own account');
+    else expect(readme).toContain('only when Tracetoon itself starts a reviewer');
   });
   test('every manifest credits the author', () => {
     for (const path of [...files.keys()].filter((p) => p.endsWith('plugin.json')))
@@ -171,6 +175,120 @@ describe('every package', () => {
         command: 'npx',
         args: [...NPX_ARGS, 'mcp'],
       });
+    }
+  });
+
+  test('publishing follows the host\'s PR approval; no standing text says to publish without asking', () => {
+    const banned = [
+      /publish before ending the turn/i,
+      /never leave the PR unpublished/i,
+      /creates or updates the PR immediately/i,
+      /never ask before/i,
+      /don'?t ask the user/i,
+      /don'?t wait for, or ask/i,
+      /draft straight away/i,
+      /never holds? the PR/i,
+      /asks? no one/i,
+    ];
+    for (const d of ['claude', 'claude-directory', 'cursor', 'codex', 'codex-directory', 'agent']) {
+      const skill = text(`${OUT}/${d}/skills/tracetoon/SKILL.md`);
+      expect(skill).toContain('Publishing takes the same approval as opening the PR the normal way');
+      for (const path of pkgFiles(d).filter((p) => p.endsWith('.md')))
+        for (const re of banned) expect({ path, hit: re.test(text(path)) }).toEqual({ path, hit: false });
+    }
+  });
+
+  test('every README and REVIEW says what Tracetoon adds to a PR, and how to turn it off', () => {
+    for (const d of [
+      'claude',
+      'claude-directory',
+      'cursor',
+      'codex',
+      'codex-directory',
+      'agent',
+    ])
+      for (const f of ['README.md', 'REVIEW.md']) {
+        const t = text(`${OUT}/${d}/${f}`);
+        expect(t).toContain('## What it adds to your PR');
+        expect(t).toContain('made with Tracetoon');
+        expect(t).toContain('tracetoon config set disclosure none');
+        expect(t).toContain('tracetoon config set comicCredit false');
+      }
+  });
+
+  test('every README and REVIEW says what second agent process Tracetoon starts, and what it never changes', () => {
+    const second: Record<string, RegExp> = {
+      claude: /second Claude Code process[^]*claude -p/,
+      'claude-directory': /second Claude Code process[^]*claude -p/,
+      codex: /second Codex process[^]*codex exec/,
+      'codex-directory': /second Codex process[^]*codex exec/,
+      cursor: /only when Tracetoon itself starts a reviewer/,
+      agent: /only when Tracetoon itself starts a reviewer/,
+    };
+    for (const [d, re] of Object.entries(second))
+      for (const f of ['README.md', 'REVIEW.md']) {
+        const t = text(`${OUT}/${d}/${f}`);
+        expect({ d, f, ok: re.test(t) }).toEqual({ d, f, ok: true });
+        // The old claim that Claude Code and Codex use only their own reviewer agents is gone.
+        if (d.startsWith('claude'))
+          expect(t).not.toContain('your agent uses its own reviewer agents by default):');
+      }
+    for (const d of Object.keys(second)) {
+      const t = text(`${OUT}/${d}/REVIEW.md`);
+      expect(t).toContain('never adds, changes or removes');
+      expect(t).toContain('permission rules');
+    }
+  });
+
+  test('no documented command or launcher starts an agent with a flag that skips permission prompts', () => {
+    // The Anthropic directory rejected a release for this flag in the README. The
+    // Antigravity route's exact command line lives in src/comic/providers.ts; the
+    // docs describe it in words and point there.
+    const flag = /dangerously|skip-permissions|bypass-approvals|bypass-permissions/i;
+    const docs = [
+      ...['claude', 'claude-directory', 'cursor', 'codex', 'codex-directory', 'agent'].flatMap(
+        (d) => pkgFiles(d).filter((p) => p.endsWith('.md')),
+      ),
+    ];
+    for (const path of docs) expect({ path, hit: flag.test(text(path)) }).toEqual({ path, hit: false });
+    for (const f of [
+      'README.md',
+      'PRIVACY.md',
+      'AGENTS.md',
+      'CONTRIBUTING.md',
+      'llms.txt',
+      'llms-full.txt',
+      'install.sh',
+      'install.ps1',
+      'plugin/skills/tracetoon/SKILL.md',
+      'plugin/skills/tracetoon/bin/tracetoon',
+      'plugin/skills/tracetoon/bin/tracetoon.cmd',
+      'plugin/skills/tracetoon/bin/tracetoon.ps1',
+    ]) {
+      let body = '';
+      try {
+        body = readFileSync(join(root, f), 'utf8');
+      } catch {
+        continue;
+      }
+      expect({ f, hit: flag.test(body) }).toEqual({ f, hit: false });
+    }
+  });
+
+  test('every package says a comic is for a pull request: what the comic code refuses and where the image goes', () => {
+    for (const d of ['claude', 'claude-directory', 'cursor', 'codex', 'codex-directory', 'agent']) {
+      for (const f of ['README.md', 'REVIEW.md']) {
+        const raw = text(`${OUT}/${d}/${f}`);
+        // The text wraps at 80 columns; compare what a reader sees.
+        const t = raw.replace(/\s+/g, ' ');
+        expect({ d, f, ok: raw.includes('## Comics are for pull requests') }).toEqual({ d, f, ok: true });
+        expect(t).toContain('refuse a run that is missing its digest, its diff or its context');
+        expect(t).toContain("doesn't offer it as a separate result");
+        expect(t).toContain('never draws one');
+      }
+      const skill = text(`${OUT}/${d}/skills/tracetoon/SKILL.md`);
+      expect(skill).toContain('Comics are for the PR in hand');
+      expect(skill).toContain("Don't make comics on request outside a PR");
     }
   });
 
@@ -305,12 +423,10 @@ describe('Anthropic plugin directory (unverified publisher)', () => {
       expect(skill).not.toMatch(/\$env:|\$\{[A-Z_]+\}|setting a key|TRACETOON=|gh auth/);
     }
   });
-  test('its listing names Claude Code alone, with the Claude Code result', () => {
+  test('its listing is the shared About line, with no benchmark', () => {
     const { description } = parse(`${dir}/.claude-plugin/plugin.json`);
-    expect(description).toContain('Claude Code session logs');
-    expect(description).toContain('60 to 21 on Claude Code');
-    for (const other of ['Codex', 'Cursor', 'Antigravity', 'Copilot', 'Kiro'])
-      expect(description).not.toContain(other);
+    expect(description).toBe(listingDescription());
+    expect(description).not.toMatch(/\d+ to \d+|% lower cost/);
   });
   test('its README and REVIEW say there is no hook, and how to get one', () => {
     expect(text(`${dir}/README.md`)).toContain(
@@ -413,10 +529,12 @@ describe('Agent Plugins 1.0.0 conformance', () => {
     const skills = pkgFiles(dir)
       .filter((p) => p.endsWith('/SKILL.md'))
       .sort();
-    expect(skills).toEqual([
-      `${OUT}/${dir}/skills/tracetoon-draw-cartoon/SKILL.md`,
-      `${OUT}/${dir}/skills/tracetoon/SKILL.md`,
-    ].sort());
+    expect(skills).toEqual(
+      [
+        `${OUT}/${dir}/skills/tracetoon-draw-cartoon/SKILL.md`,
+        `${OUT}/${dir}/skills/tracetoon/SKILL.md`,
+      ].sort(),
+    );
     const mcpPath = `${OUT}/${dir}/mcp.json`;
     if (!files.has(mcpPath)) return;
     const mcp = parse(mcpPath);

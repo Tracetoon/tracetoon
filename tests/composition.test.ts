@@ -28,6 +28,8 @@ import { makeRepo, tempDir } from './helpers.ts';
 setDefaultTimeout(90_000);
 const CLI = process.env.TRACETOON_TEST_CLI ?? resolve(import.meta.dir, '../src/cli.ts');
 const example = (id: string): ComicScript => anchoredStory(id);
+/** Whether any art was drawn in a run folder. */
+const r_existsArt = (run: string) => existsSync(join(run, 'art', 'page.png')) || existsSync(join(run, 'out', 'comic.png'));
 
 describe('story-led compositions', () => {
   test('a hidden art title is absent everywhere readers see lettering, while metadata stays named', () => {
@@ -52,7 +54,7 @@ describe('story-led compositions', () => {
     expect(prompt).toContain('Composition: vertical');
     expect(prompt).not.toContain('horizontal row');
     expect(prompt).not.toMatch(/bold brush-script headline|Headline, lettered/);
-    expect(prompt).toContain('human characters are welcome');
+    expect(prompt).toContain('original fictional characters only');
     expect(artPrompt(s.panels[0]!, 0, s)).not.toContain('Square image');
     expect(frameAspect(s, 0)).toBe('16:9');
   });
@@ -179,7 +181,11 @@ describe('story-led compositions', () => {
   test('repeat checks are semantic, advisory and respect style pins and unknown history', () => {
     const s = example('diagonal');
     // Same story shape and cast, different genre: advisory warnings only.
-    const recent = Array.from({ length: 3 }, () => ({ ...comicSummary(s), genre: 'pirates' }));
+    const recent = Array.from({ length: 3 }, () => ({
+      ...comicSummary(s),
+      genre: 'pirates',
+      castNames: ['someone else'],
+    }));
     const findings = checkScript(s, { recentComics: recent });
     expect(findings.filter((p) => p.severity === 'warning').map((p) => p.where)).toEqual([
       'composition',
@@ -205,6 +211,17 @@ describe('story-led compositions', () => {
     expect(
       checkScript(s, { recentComics: [{ style: 'some old custom style' }] }),
     ).toEqual([]);
+    // A name an earlier comic used is advisory, whatever its case.
+    const named = comicSummary(s).castNames!;
+    expect(named.length).toBeGreaterThan(0);
+    expect(named.every((n) => n === n.toLowerCase())).toBe(true);
+    const reused = checkScript(s, {
+      recentComics: [{ genre: 'pirates', castNames: [named[0]!] }],
+    });
+    expect(reused.filter((p) => p.where === 'characters').map((p) => p.problem)).toEqual([
+      expect.stringContaining(`"${named[0]}" already appeared`),
+    ]);
+    expect(errors(reused)).toEqual([]);
     const noCast = example('single');
     expect(comicSummary(noCast).castKinds).toEqual([]);
     expect(comicSummary(pageScript()).castKinds).toBeUndefined();
@@ -243,6 +260,7 @@ describe('creative history', () => {
             panelCount: 2,
             titleTreatment: 'none',
             castKinds: ['creature'],
+            castNames: ['Captain Vex', 'pip'],
             styleFamily: 'ink',
             genre: 'Space-Opera',
             secret: 'must not escape',
@@ -262,6 +280,7 @@ describe('creative history', () => {
         panelCount: 2,
         titleTreatment: 'none',
         castKinds: ['creature'],
+        castNames: ['captain vex', 'pip'],
         genre: 'space-opera',
       },
       { style: 'noir' },
@@ -347,12 +366,12 @@ describe('genre first, rotated', () => {
     expect(comicSummary(s).genre).toBe('kaiju');
     expect(pagePrompt(s)).toContain('Genre: Kaiju attack');
     expect(artPrompt(s.panels[0]!, 0, s)).toContain('Genre: Kaiju attack');
-    expect(pagePrompt(s)).toContain('genre archetypes are fine');
+    expect(pagePrompt(s)).toContain('genre parody of familiar character types and settings is welcome');
     expect(pagePrompt(withGenre())).not.toContain('Genre:');
     // A user request decides the cast: the genre line no longer forbids named characters.
     const asked = { ...s, request: 'the crew of a famous starship' };
     expect(pagePrompt(asked)).toContain('Genre: Kaiju attack');
-    expect(pagePrompt(asked)).not.toContain("not any specific work's characters");
+    expect(pagePrompt(asked)).not.toContain("never any specific work's characters");
   });
 
   test('options rotate: unused first, per-branch order, everyday last, pins win', () => {
@@ -372,9 +391,65 @@ describe('genre first, rotated', () => {
 });
 
 describe('composition CLI and cache', () => {
-  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+  test('a comic needs a pull request behind it: no evidence, or a story about something else, is refused', () => {
     const repo = makeRepo();
     repo.commit('feature.ts', 'export const ready = true;', 'feat: ready');
+    const scratch = tempDir();
+    const env = {
+      ...process.env,
+      TRACETOON_CONFIG: join(scratch, 'config.json'),
+      CLAUDE_CONFIG_DIR: scratch,
+      CODEX_HOME: scratch,
+      GEMINI_HOME: scratch,
+      ANTIGRAVITY_HOME: scratch,
+      TRACETOON_GH_SCRIPT: resolve(import.meta.dir, 'fake-gh.ts'),
+      TRACETOON_CODEX_BIN: resolve(import.meta.dir, 'fake-codex.ts'),
+      FAKE_CODEX_LOG: join(scratch, 'codex.jsonl'),
+    };
+    writeFileSync(env.TRACETOON_CONFIG, JSON.stringify({ imageConsent: ['codex'] }));
+    const cli = (...args: string[]) => {
+      const r = spawnSync(process.execPath, [CLI, '--json', ...args], {
+        cwd: repo.root,
+        env,
+        encoding: 'utf8',
+      });
+      let json: any;
+      try {
+        json = JSON.parse(r.stdout);
+      } catch {
+        json = undefined;
+      }
+      return { code: r.status, json };
+    };
+    // A bare run: no digest, no diff, no context. Any script is refused.
+    const bare = cli('task', 'begin');
+    expect(bare.code).toBe(0);
+    writeFileSync(join(bare.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    for (const verb of ['art', 'prompts', 'render', 'reroll']) {
+      const r = cli('comic', verb, '--run', bare.json.run);
+      expect({ verb, code: r.code, errorCode: r.json?.errorCode }).toEqual({
+        verb,
+        code: 1,
+        errorCode: 'NO_PR_EVIDENCE',
+      });
+    }
+    expect(r_existsArt(bare.json.runDir)).toBe(false);
+    // A real run, but the story's terms never appear in the change: `comic art` won't draw it.
+    const d = cli('digest', '--offline');
+    expect(cli('context', '--offline').code).toBe(0);
+    writeFileSync(join(d.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    const about = cli('comic', 'art', '--provider', 'codex');
+    expect(about.code).toBe(1);
+    expect(about.json.errorCode).toBe('COMIC_NOT_ABOUT_THIS_PR');
+    expect(about.json.error).toContain('anchor terms');
+    expect(r_existsArt(d.json.runDir)).toBe(false);
+  });
+
+  test('changed composition regenerates art and refuses stale output; format rerolls need matching beats', () => {
+    const repo = makeRepo();
+    // A comic is drawn only for a change it is about: the change uses the story's anchor term.
+    const term = example('comparison').anchor!.terms[0]!;
+    repo.commit('feature.ts', `export const ready = true; // ${term}`, 'feat: ready');
     const scratch = tempDir();
     const env = {
       ...process.env,

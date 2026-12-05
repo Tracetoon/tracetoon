@@ -5,6 +5,7 @@ import {
   mkdtempSync,
   readdirSync,
   readFileSync,
+  rmSync,
   writeFileSync,
 } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -15,9 +16,11 @@ import {
   comicLoopImportCmd,
   loadLoop,
   noteRender,
+  restoreCandidate,
 } from '../src/commands/comicLoop.ts';
 import { BLIND_DIMENSIONS, GATES } from '../src/comic/judging.ts';
 import { svgToPng } from '../src/comic/raster.ts';
+import { artFingerprint } from '../src/comic/composition.ts';
 import type { ComicScript } from '../src/comic/types.ts';
 
 const script = {
@@ -40,6 +43,13 @@ async function runDir(color = '#f00') {
 }
 const quiet = { json: true } as const;
 
+/** The misread review comes first: answer it clear so the cold read follows. */
+async function clearMisread(run: Awaited<ReturnType<typeof runDir>>, id = 'c1') {
+  await comicLoopCmd(run, quiet);
+  writeFileSync(join(run.dir, 'judge', `misread-${id}`, 'result.json'), JSON.stringify({ state: 'clear', items: [] }));
+  comicLoopImportCmd(run, { task: `misread:${id}`, agentId: `m-${id}`, ...quiet });
+}
+
 describe('comic loop', () => {
   test('archives each distinct render once, before it can be replaced', async () => {
     const run = await runDir();
@@ -60,18 +70,21 @@ describe('comic loop', () => {
   test('the cold-read packet holds only the image, never the script or PR', async () => {
     const run = await runDir();
     archiveCandidate(run, script, true);
+    await clearMisread(run);
     await comicLoopCmd(run, quiet);
     const dir = join(run.dir, 'judge', 'observe-c1');
     const text = readFileSync(join(dir, 'instructions.md'), 'utf8');
     expect(text).not.toContain('SECRET PUNCHLINE');
     expect(text).not.toContain('secret change');
     expect(text).not.toContain('PR body');
-    expect(existsSync(join(dir, 'A-360.png'))).toBe(true);
+    expect(existsSync(join(dir, 'A-1000.png'))).toBe(true);
+    expect(existsSync(join(dir, 'A-360.png'))).toBe(false);
   });
 
   test('imports answers, counts every judge call and needs a real agent id', async () => {
     const run = await runDir();
     archiveCandidate(run, script, true);
+    await clearMisread(run);
     await comicLoopCmd(run, quiet);
     const result = join(run.dir, 'judge', 'observe-c1', 'result.json');
     writeFileSync(result, JSON.stringify({ panels: [] }));
@@ -81,7 +94,7 @@ describe('comic loop', () => {
     expect(() =>
       comicLoopImportCmd(run, { task: 'observe:c1', agentId: 'a1', ...quiet }),
     ).toThrow(/needs fixing/);
-    expect(loadLoop(run)!.used.judgeCalls).toBe(1);
+    expect(loadLoop(run)!.used.judgeCalls).toBe(2);
     writeFileSync(
       result,
       JSON.stringify({
@@ -102,24 +115,8 @@ describe('comic loop', () => {
     );
     comicLoopImportCmd(run, { task: 'observe:c1', agentId: 'a2', ...quiet });
     await comicLoopCmd(run, quiet);
-    // The phone reader gets only the 360px rendition: no larger image, no intended text.
-    const phoneDir = join(run.dir, 'judge', 'phone-c1');
-    expect(readdirSync(phoneDir).sort()).toEqual(['A-360.png', 'instructions.md']);
-    expect(readFileSync(join(phoneDir, 'instructions.md'), 'utf8')).not.toContain(
-      'SECRET PUNCHLINE',
-    );
-    writeFileSync(
-      join(phoneDir, 'result.json'),
-      JSON.stringify({
-        items: [
-          { panel: null, words: 'T', legible: 'yes' },
-          { panel: 1, words: 'SECRET PUNCHLINE', legible: 'yes' },
-        ],
-        unreadable: [],
-      }),
-    );
-    comicLoopImportCmd(run, { task: 'phone:c1', agentId: 'a2b', ...quiet });
-    await comicLoopCmd(run, quiet);
+    // No phone-width reader: after the cold read comes the fact check.
+    expect(existsSync(join(run.dir, 'judge', 'phone-c1'))).toBe(false);
     const check = readFileSync(
       join(run.dir, 'judge', 'check-c1', 'instructions.md'),
       'utf8',
@@ -145,6 +142,52 @@ describe('comic loop', () => {
     noteRender(run);
     noteRender(run);
     expect(loadLoop(run)!.used.renders).toBe(2);
+  });
+});
+
+describe('restoring a candidate', () => {
+  const second = { ...script, title: 'Other' } as unknown as ComicScript;
+  /** Draw a candidate: an image, art and manifests that carry its script's fingerprint. */
+  async function draw(run: Awaited<ReturnType<typeof runDir>>, s: ComicScript, color: string) {
+    writeFileSync(
+      join(run.dir, 'out', 'comic.png'),
+      await svgToPng(
+        `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30"><rect width="40" height="30" fill="${color}"/></svg>`,
+      ),
+    );
+    mkdirSync(join(run.dir, 'art'), { recursive: true });
+    writeFileSync(join(run.dir, 'art', 'page.png'), `page-${color}`);
+    const manifest = JSON.stringify({ lettering: 'model', fingerprint: artFingerprint(s, 'model') });
+    writeFileSync(join(run.dir, 'out', 'manifest.json'), manifest);
+    writeFileSync(join(run.dir, 'art', 'manifest.json'), manifest);
+    writeFileSync(join(run.dir, 'comic.json'), JSON.stringify(s));
+    return archiveCandidate(run, s, true)!;
+  }
+
+  test('an earlier candidate that wins brings its own manifests and art back', async () => {
+    const run = await runDir();
+    const c1 = await draw(run, script, '#f00');
+    const c2 = await draw(run, second, '#00f');
+    expect([c1, c2]).toEqual(['c1', 'c2']);
+    // The later candidate is on disk; the judges keep the first.
+    restoreCandidate(run, 'c1');
+    const fp = artFingerprint(script, 'model');
+    for (const f of ['out/manifest.json', 'art/manifest.json'])
+      expect(JSON.parse(readFileSync(join(run.dir, f), 'utf8')).fingerprint).toBe(fp);
+    expect(readFileSync(join(run.dir, 'art', 'page.png'), 'utf8')).toBe('page-#f00');
+    expect(JSON.parse(readFileSync(join(run.dir, 'comic.json'), 'utf8')).title).toBe('T');
+  });
+
+  test('a candidate archived without manifests gets its fingerprint recomputed', async () => {
+    const run = await runDir();
+    await draw(run, script, '#f00');
+    await draw(run, second, '#00f');
+    for (const f of ['out-manifest.json', 'art-manifest.json'])
+      rmSync(join(run.dir, 'candidates', 'c1', f), { force: true });
+    restoreCandidate(run, 'c1');
+    const fp = artFingerprint(script, 'model');
+    for (const f of ['out/manifest.json', 'art/manifest.json'])
+      expect(JSON.parse(readFileSync(join(run.dir, f), 'utf8')).fingerprint).toBe(fp);
   });
 });
 

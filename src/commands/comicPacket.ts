@@ -5,8 +5,9 @@
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { loadConfig } from '../config.ts';
-import { genreCatalog } from '../comic/genreFile.ts';
+import { genreCatalog } from '../comic/genre/load.ts';
 import { genreOptions, type GenreOption } from '../comic/genres.ts';
+import type { Cooldown } from '../comic/genre/types.ts';
 import { comicPacketFiles, PACKET_FILES } from '../comic/packet.ts';
 import type { ComicSummary } from '../comic/types.ts';
 import { skillDir } from '../contribution/skillSettings.ts';
@@ -34,6 +35,10 @@ interface RunContext {
     genreOptions?: GenreOption[];
     recentComics?: ComicSummary[];
     recentStyles?: string[];
+    /** Each generated-cast genre's rotation state (digest). */
+    cooldowns?: Record<string, Cooldown>;
+    /** One rotation state for every genre, from an older Tracetoon's digest. */
+    cooldown?: Cooldown;
   };
 }
 
@@ -44,7 +49,7 @@ export interface PacketOpts extends OutOpts {
 
 export function comicPacketCmd(cwd: string, opts: PacketOpts): void {
   const repo = repository(cwd);
-  const run: Run = findRun(repo.gitDir, opts.run);
+  const run: Run = findRun(repo.stateDir, opts.run);
   assertRunOwner(run, repo.root, repo.branch);
   const description = readText(run, 'final-body.md') ?? readText(run, 'body.md');
   if (!description?.trim())
@@ -61,13 +66,36 @@ export function comicPacketCmd(cwd: string, opts: PacketOpts): void {
   const pinnedGenre = config.genre && config.genre !== 'auto' ? config.genre.trim() : undefined;
   const catalog = genreCatalog(repo.root);
   const asked = opts.genre?.trim();
-  const genres = asked
-    ? genreOptions([], { pinned: asked, catalog })
+  // What rotates per genre: the recent comics (presets, settings, layouts) and digest's cooldowns.
+  const recentComics = ctx?.comic?.recentComics ?? [];
+  const rotation = {
+    recentMemes: recentComics.flatMap((c) => (c.meme ? [c.meme] : [])),
+    recentLeads: recentComics.flatMap((c) => (c.lead ? [c.lead] : [])),
+    history: recentComics,
+    ...(ctx?.comic?.cooldowns ? { cooldowns: ctx.comic.cooldowns } : {}),
+    ...(ctx?.comic?.cooldown ? { cooldown: ctx.comic.cooldown } : {}),
+  };
+  const offered = asked
+    ? genreOptions([], {
+        pinned: asked,
+        catalog,
+        seed: `${repo.root} ${repo.branch} ${run.id}`,
+        ...rotation,
+      })
     : (ctx?.comic?.genreOptions ??
       genreOptions(
-        (ctx?.comic?.recentComics ?? []).flatMap((c) => (c.genre ? [c.genre] : [])),
-        { seed: `${repo.root} ${repo.branch}`, pinned: pinnedGenre, catalog },
+        recentComics.flatMap((c) => (c.genre ? [c.genre] : [])),
+        {
+          seed: `${repo.root} ${repo.branch}`,
+          pinned: pinnedGenre,
+          catalog,
+          ...rotation,
+        },
       ));
+  // Once `tracetoon comic gags` picked a gag, the comic is written from it, in its genre only.
+  const picked = offered.find((g) => g.pick);
+  const genres = picked ? [picked] : offered;
+  const brainstorm = !picked && genres.some((g) => g.pitches?.length);
   const skillFiles = comicSkillFiles();
   if (!skillFiles.length)
     throw new UserError(
@@ -84,14 +112,16 @@ export function comicPacketCmd(cwd: string, opts: PacketOpts): void {
     ...(pinnedGenre ? { pinnedGenre } : {}),
     skillFiles,
     ...(existsSync(patch) ? { patchPath: patch } : {}),
-    out: { comic: join(run.dir, 'comic.json'), design: join(run.dir, 'comic-design.json') },
+    out: { comic: join(run.dir, 'comic.json'), design: join(run.dir, 'comic-design.json'), gags: join(run.dir, 'comic-gags.json') },
     checkCommand: `tracetoon comic check --run ${run.id}`,
+    gagsCheckCommand: `tracetoon comic gags --run ${run.id} --check`,
+    ...(picked ? { pinnedGenre: picked.id } : {}),
   });
   const dir = join(run.dir, 'comic-packet');
   mkdirSync(dir, { recursive: true });
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dir, name), text);
   const packet = join(dir, PACKET_FILES.instructions);
-  const spawn = `Start ONE fresh subagent (not a fork; no PR or drafting context) whose whole instruction is ${packet}. When it reports that comic.json passes the check, run: tracetoon comic art --run ${run.id}`;
+  const spawn = `Start ONE fresh subagent (not a fork; no PR or drafting context) whose whole instruction is ${packet}. When it reports that comic.json passes the check, run: tracetoon comic art --run ${run.id}${brainstorm ? `. If it reports a gags file instead, run: tracetoon comic gags --run ${run.id}` : ''}`;
   emit(
     opts,
     {

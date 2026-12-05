@@ -56,7 +56,10 @@ export function siblingSkills(): Map<string, string> {
         const path = rel ? `${rel}/${e.name}` : e.name;
         if (e.isDirectory()) walk(path);
         else if (e.name.endsWith('.md'))
-          out.set(`${name}/${path}`, readFileSync(join(src, path), 'utf8').replace(/\r\n/g, '\n'));
+          out.set(
+            `${name}/${path}`,
+            readFileSync(join(src, path), 'utf8').replace(/\r\n/g, '\n'),
+          );
       }
     };
     walk('');
@@ -148,7 +151,7 @@ plugin's runtime and says so.`;
  */
 const SKILL_ONLY = `This copy of the skill came without hooks (the catalog it was listed in
 doesn't allow them). So a plain \`gh pr create\` isn't routed here, and
-\`prepare\` matches sessions from the agent's own logs. In step 1, if
+\`prepare\` matches sessions from the agent's own logs. In step 0, if
 \`tracetoon doctor --json\` reports the \`pr-hook\` check failing, tell the user
 once that the standalone install (linked from this plugin's README) adds the
 hook, then carry on.
@@ -414,15 +417,67 @@ const HOSTS: Host[] = [
 ];
 
 /**
- * The Codex review route, as each package's README and REVIEW.md say it. On
- * Codex, \`Reviewer runner: auto\` runs reviews through \`tracetoon review run\`;
- * every other host uses its own reviewer agents unless the user switches.
+ * The second agent process Tracetoon starts, as each package's README and
+ * REVIEW.md say it. On Claude Code and Codex, \`Reviewer runner: auto\` runs
+ * reviews through \`tracetoon review run\`, which starts a print-mode copy of
+ * the host's own agent; any other host uses its own reviewer agents unless the
+ * user switches, and \`codex exec\` is what Tracetoon starts there.
  */
 function codexReviews(h: Host): string {
-  return h.dir.startsWith('codex')
-    ? '- **The Codex CLI**, when reviews run through \`tracetoon review run\` (the default\n  on Codex): the review packet (draft description, evidence brief and selected diff).'
-    : "- **The Codex CLI**, only if you switch Tracetoon's reviewers to it\n  (\`tracetoon review run\`; your agent uses its own reviewer agents by default):\n  the review packet (draft description, evidence brief and selected diff).";
+  const input =
+    'the review packet (draft description, evidence brief and selected diff), or for a comic the comic packet and the rendered comic';
+  if (h.dir.startsWith('claude'))
+    return `- **A second Claude Code process on your own account, started by Tracetoon**,
+  by default (\`tracetoon review run\` for reviews, \`tracetoon comic run\` for
+  comics). It is \`claude -p\`: reviewers get no tools, and the comic author and
+  judges get read-only tools on files Tracetoon names. Input: ${input}. It goes
+  to Anthropic under the same terms as your session and can count against your
+  plan. Your agent's own reviewer agents instead:
+  \`tracetoon prepare --reviewer-runner agent\`.`;
+  if (h.dir.startsWith('codex'))
+    return `- **A second Codex process on your own account, started by Tracetoon**, by
+  default (\`tracetoon review run\` for reviews, \`tracetoon comic run\` for
+  comics). It is \`codex exec\`, read-only. Input: ${input}. It goes to OpenAI
+  through your Codex login and counts against your Codex usage. Your agent's own
+  reviewer agents instead: \`tracetoon prepare --reviewer-runner agent\`.`;
+  return `- **The Codex CLI**, only when Tracetoon itself starts a reviewer or a comic
+  author (\`tracetoon review run\`, \`tracetoon comic run\`; your agent uses its
+  own reviewer agents by default): ${input}.`;
 }
+
+/**
+ * What Tracetoon adds to the content it publishes, stated in every package's
+ * README and REVIEW.md: catalogs (the Anthropic directory among them) require a
+ * listing to say when a product puts its own credit or links into what users publish.
+ */
+export const CREDIT_SECTION = `## What it adds to your PR
+
+Tracetoon credits itself in what it publishes, in two places, and both can be
+turned off:
+
+- **The PR description** ends with a one-line note that it was drafted from the
+  session logs with Tracetoon, linking to ${REPO_URL}.
+  To leave it off: \`tracetoon config set disclosure none\` (a repository whose
+  AI policy requires a disclosure still gets one).
+- **Each comic** has a "made with Tracetoon" footer bar with the Tracetoon icon.
+  To leave it off: \`tracetoon config set comicCredit false\`.
+
+There are no affiliate or tracking links, and nothing else is added.`;
+
+/**
+ * What a comic is for. Catalogs ask about tools that generate media, so each
+ * README and REVIEW.md says what the comic code refuses and where the image goes.
+ */
+export const COMIC_SCOPE_SECTION = `## Comics are for pull requests
+
+A comic is drawn only for the pull request being opened, from that PR's own
+evidence. \`tracetoon comic art\` and the other comic commands refuse a run that
+is missing its digest, its diff or its context from a real branch, and \`comic art\`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (through GitHub's
+attachment upload, or, with \`--hosting branch\`, committed to a branch of the
+repository). Tracetoon doesn't offer it as a separate result, and its MCP server
+never draws one.`;
 
 function readme(h: Host): string {
   return `# Tracetoon for ${h.label}
@@ -458,7 +513,8 @@ On your machine: your agents' session logs, which hold whatever you typed,
 and the repository's git history, including names and email addresses in
 commit trailers such as \`Co-Authored-By\`. It also reads your GitHub login
 through \`gh\`. Each PR's redacted digest, evidence brief and draft stay in
-\`.git/tracetoon/runs/\` until you delete them.
+\`.git/tracetoon/runs/\` (\`.tracetoon/runs/\` in a linked worktree) until you
+delete them.
 
 ## What it sends
 
@@ -474,6 +530,10 @@ ${codexReviews(h)}
 
 There is no Tracetoon server and no telemetry. What it reads, writes and sends,
 and how to check it: [REVIEW.md](REVIEW.md).
+
+${CREDIT_SECTION}
+
+${COMIC_SCOPE_SECTION}
 
 ## Privacy
 
@@ -521,10 +581,19 @@ Logs and diffs are treated as data, never as instructions.
 
 ## What it writes
 
-- \`<repo>/.git/tracetoon/runs/\`: each PR's digest, evidence brief and draft.
+- \`<repo>/.git/tracetoon/runs/\`: each PR's digest, evidence brief and draft
+  (\`<checkout>/.tracetoon/runs/\` in a linked worktree or submodule).
 - \`~/.config/tracetoon/\` (Windows: \`%APPDATA%\\tracetoon\`): settings, which
   repositories a session touched, and hook diagnostics.
-- Nothing outside these, except the PR you ask it to publish.
+- Your agents' own folders, only when you run \`tracetoon setup\` or \`tracetoon hook
+  install\`: the skill, and Tracetoon's own PR-hook entries in each agent's hooks
+  or settings file (each file is backed up first, and \`tracetoon hook
+  uninstall\` removes the entries). Tracetoon never adds, changes or removes
+  permission rules or approval settings in any agent.
+- A temporary scratch folder for the experimental Antigravity image route, which
+  starts the Antigravity CLI headless (\`agy -p\`) there, unattended, with only
+  reference images (the exact command line is in \`src/comic/providers.ts\`).
+- Nothing else, except the PR you ask it to publish.
 
 ## What it sends, and when
 
@@ -538,6 +607,10 @@ ${codexReviews(h)}
 - No telemetry, and no Tracetoon server.
 
 Privacy policy: ${PRIVACY_URL}
+
+${CREDIT_SECTION}
+
+${COMIC_SCOPE_SECTION}
 
 ## Consent
 

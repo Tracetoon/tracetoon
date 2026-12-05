@@ -141,11 +141,34 @@ function bubble(
         ? `<circle cx="${tipX}" cy="${by + 22}" r="12" fill="#FFF" stroke="${INK}" stroke-width="4"/><circle cx="${tipX + (tailTo - bx) * 0.2}" cy="${by + 50}" r="7" fill="#FFF" stroke="${INK}" stroke-width="4"/>`
         : `<path d="M${bx - 26},${by - 4} L${tipX},${tipY} L${bx + 26},${by - 4}" fill="#FFF" stroke="${INK}" stroke-width="4" stroke-linejoin="round"/><path d="M${bx - 22},${by - 6} L${bx + 22},${by - 6}" stroke="#FFF" stroke-width="8"/>`;
   }
-  const rx = kind === 'thought' ? box.h / 2 : 28;
+  const balloon = kind === 'thought' ? 'thought' : (d.balloon ?? 'speech');
+  const rx = balloon === 'thought' ? box.h / 2 : 28;
   const dash =
-    kind === 'thought' ? ' stroke-dasharray="2 10" stroke-linecap="round"' : '';
-  const shape = `<rect x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="${rx}" fill="#FFF" stroke="${INK}" stroke-width="${kind === 'thought' ? 6 : 4}"${dash}/>`;
+    balloon === 'thought'
+      ? ' stroke-dasharray="2 10" stroke-linecap="round"'
+      : balloon === 'whisper'
+        ? ' stroke-dasharray="14 10"'
+        : '';
+  const shape =
+    balloon === 'shout' || balloon === 'burst' || balloon === 'radio'
+      ? `<polygon points="${spikes(box, balloon === 'burst' ? 26 : balloon === 'radio' ? 10 : 18, balloon === 'radio' ? 28 : 18)}" fill="#FFF" stroke="${INK}" stroke-width="4" stroke-linejoin="${balloon === 'radio' ? 'miter' : 'round'}"/>`
+      : `<rect x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="${rx}" fill="#FFF" stroke="${INK}" stroke-width="${balloon === 'thought' ? 6 : 4}"${dash}/>`;
   return kind === 'thought' ? `${shape}${tail}${text}` : `${tail}${shape}${text}`;
+}
+
+/** A spiky outline around a box: shout, burst and radio balloons. */
+function spikes(box: Box, depth: number, count: number): string {
+  const cx = box.x + box.w / 2;
+  const cy = box.y + box.h / 2;
+  const rx = box.w / 2 + depth * 0.6;
+  const ry = box.h / 2 + depth * 0.6;
+  const pts: string[] = [];
+  for (let i = 0; i < count * 2; i++) {
+    const a = (Math.PI * i) / count;
+    const out = i % 2 === 0 ? 1 : 0;
+    pts.push(`${(cx + Math.cos(a) * (rx + out * depth)).toFixed(1)},${(cy + Math.sin(a) * (ry + out * depth)).toFixed(1)}`);
+  }
+  return pts.join(' ');
 }
 
 function sfx(
@@ -158,9 +181,10 @@ function sfx(
 ): string {
   const x = width * (i % 2 ? 0.65 : 0.35),
     y = height * 0.45;
+  const base = d.size === 'small' ? 60 : d.size === 'huge' ? 124 : 84;
   const size = fit
-    ? Math.min(84, height * 0.4, (width * 0.6) / Math.max(d.text.length * 0.65, 1))
-    : 84;
+    ? Math.min(base, height * 0.4, (width * 0.6) / Math.max(d.text.length * 0.65, 1))
+    : base;
   return `<text x="${x}" y="${y}" text-anchor="middle" font-family="${FONT}" font-weight="700" font-size="${size}" fill="${color}" stroke="#FFFFFF" stroke-width="10" paint-order="stroke" transform="rotate(-9 ${x} ${y})">${esc(d.text)}</text>`;
 }
 
@@ -271,12 +295,22 @@ function lookOf(script: ComicScript): { caption: string; sfx: string; paper: str
   return { caption: '#FFF3B0', sfx: accent, paper: '#FFFDF7' };
 }
 
-/** The footer bar: "made with Tracetoon", drawn by Tracetoon, never by the model. */
+/**
+ * The footer bar: "made with Tracetoon", drawn by Tracetoon, never by the model.
+ * The `comicCredit` setting (`tracetoon config set comicCredit false`) leaves it off.
+ */
 /** The Tracetoon icon for the dark footer bar, with ids that can't clash with the page's. */
 const FOOTER_ICON = prefixIds(iconSvg('dark'), 'tt-footer-');
 const FOOTER_ICON_SIZE = 38;
 
-function footerBar(y: number, width: number): string {
+/** Options for a composed page: `credit: false` leaves off the footer bar. */
+export interface PageOptions {
+  credit?: boolean;
+}
+const footerHeight = (o: PageOptions) => (o.credit === false ? 0 : FOOTER_BAR);
+
+function footerBar(y: number, width: number, o: PageOptions = {}): string {
+  if (o.credit === false) return '';
   const ty = y + FOOTER_BAR / 2 + 9;
   const ix = width - 22 - FOOTER_ICON_SIZE;
   return `<rect x="0" y="${y}" width="${width}" height="${FOOTER_BAR}" fill="#111114"/>
@@ -307,23 +341,25 @@ export function imageSize(data: Uint8Array): { w: number; h: number } | undefine
  * A page the image model drew whole (lettering included), with Tracetoon's
  * footer bar added underneath.
  */
-export function pageWithFooter(img: PanelImage, aspect = 4 / 3): string {
+export function pageWithFooter(
+  img: PanelImage,
+  aspect = 4 / 3,
+  opts: PageOptions = {},
+): string {
   const size = imageSize(img.data);
   const ratio = size ? size.w / size.h : aspect;
   const h = Math.round(PAGE_W / ratio);
-  const total = h + FOOTER_BAR;
+  const total = h + footerHeight(opts);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${PAGE_W}" height="${total}" viewBox="0 0 ${PAGE_W} ${total}">
 <rect width="${PAGE_W}" height="${total}" fill="#111114"/>
 <image href="${dataUri(img)}" width="${PAGE_W}" height="${h}" preserveAspectRatio="xMidYMid slice"/>
-${footerBar(h, PAGE_W)}
+${footerBar(h, PAGE_W, opts)}
 </svg>`;
 }
 
 /**
  * Columns for a page of n square panels (legacy scripts without a
- * composition). At most two: three across left bubble text about 4 px tall
- * on a 360 px phone. Pages that must read on a phone get a composition
- * (phoneLayout), whose designed bubbles stay about 12 px.
+ * composition). At most two, so overlay bubbles stay large at PR width.
  */
 function columns(n: number): number {
   return n === 1 ? 1 : 2;
@@ -337,8 +373,9 @@ export function composePage(
   script: ComicScript,
   images: PanelImage[],
   layout?: Layout,
+  opts: PageOptions = {},
 ): string {
-  if (script.composition) return composeDesignedPage(script, images, layout);
+  if (script.composition) return composeDesignedPage(script, images, layout, opts);
   const n = script.panels.length;
   const cols = columns(n);
   const rows = Math.ceil(n / cols);
@@ -346,7 +383,7 @@ export function composePage(
   const k = cell / SRC;
   const look = lookOf(script);
   const bodyH = TITLE_H + MARGIN + rows * cell + (rows - 1) * GUTTER + MARGIN;
-  const height = bodyH + FOOTER_BAR;
+  const height = bodyH + footerHeight(opts);
   const cells = script.panels
     .map((panel, i) => {
       const row = Math.floor(i / cols);
@@ -364,7 +401,7 @@ ${n > 1 ? `<circle cx="30" cy="${cell - 30}" r="18" fill="${INK}"/><text x="30" 
 </g>`;
     })
     .join('\n');
-  const footer = footerBar(bodyH, PAGE_W);
+  const footer = footerBar(bodyH, PAGE_W, opts);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${PAGE_W}" height="${height}" viewBox="0 0 ${PAGE_W} ${height}">
 <rect width="${PAGE_W}" height="${height}" fill="${look.paper}"/>
 <text x="${PAGE_W / 2}" y="72" text-anchor="middle" font-family="${FONT}" font-weight="700" font-size="52" fill="${INK}">${esc(script.headline || script.title)}</text>
@@ -378,8 +415,10 @@ function composeDesignedPage(
   script: ComicScript,
   images: PanelImage[],
   layout?: Layout,
+  opts: PageOptions = {},
 ): string {
   const composition = resolveComposition(script)!;
+  const fb = footerHeight(opts);
   const h = Math.round(PAGE_W / aspectRatio(pageAspect(script)));
   const look = lookOf(script);
   const cells = composition.frames
@@ -446,7 +485,7 @@ ${frame.border === 'none' ? '' : `${shape} fill="none" stroke="${INK}" stroke-wi
       )
       .join('');
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${PAGE_W}" height="${h + FOOTER_BAR}" viewBox="0 0 ${PAGE_W} ${h + FOOTER_BAR}">
-<rect width="${PAGE_W}" height="${h + FOOTER_BAR}" fill="${look.paper}"/>
-${cells}${heading}${footerBar(h, PAGE_W)}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${PAGE_W}" height="${h + fb}" viewBox="0 0 ${PAGE_W} ${h + fb}">
+<rect width="${PAGE_W}" height="${h + fb}" fill="${look.paper}"/>
+${cells}${heading}${footerBar(h, PAGE_W, opts)}</svg>`;
 }

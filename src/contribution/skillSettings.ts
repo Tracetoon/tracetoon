@@ -1,14 +1,16 @@
 /**
  * The variant lines at the end of the skill's Workflow section
  * (`Brief layout:`, `Reviewer model:`, `Reviewer effort:`, `Review passes:`,
- * `Review lenses:`, `Reviewer runner:`, `Review recheck:`, `Graph search:`), read from the SKILL.md that ships next to this runtime.
+ * `Review lenses:`, `Reviewer runner:`, `Review recheck:`, `Graph search:`, `Drafter model:`, `Drafter effort:`), read from the SKILL.md that ships next to this runtime.
  *
  * `prepare` uses them as defaults when the agent passes no matching flag, so a
  * configured reviewer plan holds even when the agent forgets to pass it on.
  */
 import { existsSync, readFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { assetsDir } from '../util/assets.ts';
+import { skillInstalls } from './skillInstalls.ts';
 
 export interface SkillSettings {
   layout?: string;
@@ -19,6 +21,8 @@ export interface SkillSettings {
   reviewerRunner?: string;
   reviewRecheck?: string;
   graphSearch?: string;
+  drafterModel?: string;
+  drafterEffort?: string;
 }
 
 const LINES: Record<string, keyof SkillSettings> = {
@@ -30,6 +34,8 @@ const LINES: Record<string, keyof SkillSettings> = {
   'Reviewer runner': 'reviewerRunner',
   'Review recheck': 'reviewRecheck',
   'Graph search': 'graphSearch',
+  'Drafter model': 'drafterModel',
+  'Drafter effort': 'drafterEffort',
 };
 
 /** Parse the variant lines out of SKILL.md text. */
@@ -44,15 +50,23 @@ export function parseSkillSettings(text: string): SkillSettings {
 }
 
 /**
- * The skill folder next to this runtime (SKILL.md, references/, assets/).
+ * The skill folder of this runtime (SKILL.md, references/, assets/).
  * `TRACETOON_SKILL_DIR` names it when the runtime doesn't sit inside the skill:
  * the npm wrapper sets it to the skill it ships, so `npx tracetoon setup` works.
+ * Otherwise it is the folder around the runtime's assets when that holds the
+ * skill. The installer's home holds only `bin/` and `assets/`; a runtime run
+ * from there uses an agent's installed copy of the same version and build.
  */
-export function skillDir(): string | undefined {
-  const named = process.env.TRACETOON_SKILL_DIR;
+export function skillDir(
+  home = homedir(),
+  env: NodeJS.ProcessEnv = process.env,
+): string | undefined {
+  const named = env.TRACETOON_SKILL_DIR;
   if (named && existsSync(join(named, 'SKILL.md'))) return named;
   const assets = assetsDir();
-  return assets ? dirname(assets) : undefined;
+  const beside = assets ? dirname(assets) : undefined;
+  if (beside && existsSync(join(beside, 'SKILL.md'))) return beside;
+  return skillInstalls(home, env).find((i) => i.matchesRuntime)?.dir ?? beside;
 }
 
 /** The SKILL.md next to this runtime; `TRACETOON_SKILL_MD` overrides (tests). */

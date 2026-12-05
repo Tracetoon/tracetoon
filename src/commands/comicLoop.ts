@@ -14,6 +14,7 @@ import {
   existsSync,
   mkdirSync,
   readFileSync,
+  rmSync,
   writeFileSync,
 } from 'node:fs';
 import { join } from 'node:path';
@@ -31,17 +32,14 @@ import {
   observerPrompt,
   PAIR_SCHEMA,
   pairProblems,
-  PHONE_SCHEMA,
-  phoneGate,
-  phonePrompt,
-  phoneProblems,
   type Candidate,
   type IssueTarget,
   type LoopState,
   type Next,
 } from '../comic/judging.ts';
+import { isMisreadReview, MISREAD_PROMPT, MISREAD_SCHEMA } from '../comic/misread.ts';
 import { writeRenditions } from '../comic/renditions.ts';
-import { phoneLayout } from '../comic/composition.ts';
+import { artFingerprint } from '../comic/composition.ts';
 import { checkScript, pageText } from '../comic/script.ts';
 import type { ComicScript } from '../comic/types.ts';
 import { readJson, readText, writeJson, type Run } from '../run.ts';
@@ -49,7 +47,19 @@ import { emit, UserError, type OutOpts } from './output.ts';
 
 const STATE = 'comic-loop.json';
 type Pending = { target: IssueTarget; kind: Candidate['kind'] };
-type State = LoopState & { pendingRevision?: Pending; agents?: Record<string, string> };
+/** How a judge was started, when Tracetoon started it (`tracetoon comic run`), like a review pass's provenance. */
+export interface JudgeProvenance {
+  source: 'tracetoon-run';
+  runner: 'claude-print' | 'codex-exec';
+  sessionId: string;
+  /** The model the judge's session ran on, as its process reports it; null when unverified. */
+  verifiedModel: string | null;
+}
+type State = LoopState & {
+  pendingRevision?: Pending;
+  agents?: Record<string, string>;
+  provenance?: Record<string, JudgeProvenance>;
+};
 
 export function loadLoop(run: Run): State | undefined {
   return readJson<State>(run, STATE);
@@ -106,6 +116,11 @@ export function archiveCandidate(
   writeFileSync(join(dir, 'comic.json'), JSON.stringify(script, null, 2) + '\n');
   const page = pageFile(join(run.dir, 'art'));
   if (page) copyFileSync(page, join(dir, `page${page.slice(page.lastIndexOf('.'))}`));
+  // The render and art manifests carry the fingerprint finish checks the script
+  // against, so they belong to the candidate too.
+  for (const [inRun, inCandidate] of MANIFESTS)
+    if (existsSync(join(run.dir, inRun)))
+      copyFileSync(join(run.dir, inRun), join(dir, inCandidate));
   if (!s.used.renders) s.used.renders = 1; // art drawn before the loop started counting
   const pending = s.pendingRevision;
   const parent = repairBase(s);
@@ -127,7 +142,6 @@ export function archiveCandidate(
     required: pageText(script),
     contractOk,
     ...(frozen ? { frozen } : {}),
-    reflow: phoneLayout(script)?.composition?.family ?? null,
   });
   delete s.pendingRevision;
   saveLoop(run, s);
@@ -169,22 +183,13 @@ ${JSON.stringify(schema)}
 }
 
 async function packetFor(run: Run, s: State, n: Next) {
-  if (n.action === 'phone') {
-    const task = `phone:${n.candidate}`;
+  if (n.action === 'misread') {
+    const task = `misread:${n.candidate}`;
     const dir = packetDir(run, task);
-    // Only the phone rendition: no larger image, no intended text.
-    const tmp = join(dir, 'source');
-    mkdirSync(tmp, { recursive: true });
-    copyFileSync(imageOf(run, n.candidate), join(tmp, 'A.png'));
-    await writeRenditions(join(tmp, 'A.png'), dir, 'A');
-    const { rmSync } = await import('node:fs');
-    rmSync(tmp, { recursive: true, force: true });
-    rmSync(join(dir, 'A-760.png'), { force: true });
+    // A fresh reviewer that sees only the finished image.
+    copyFileSync(imageOf(run, n.candidate), join(dir, 'A.png'));
     const result = join(dir, 'result.json');
-    writeFileSync(
-      join(dir, 'instructions.md'),
-      instructions(phonePrompt(), PHONE_SCHEMA, result, [join(dir, 'A-360.png')]),
-    );
+    writeFileSync(join(dir, 'instructions.md'), instructions(MISREAD_PROMPT, MISREAD_SCHEMA, result, [join(dir, 'A.png')]));
     return { task, packet: join(dir, 'instructions.md'), result, blind: true };
   }
   if (n.action === 'observe') {
@@ -241,13 +246,48 @@ async function packetFor(run: Run, s: State, n: Next) {
   return undefined;
 }
 
-function restore(run: Run, id: string) {
+/** [where it lives in the run, its name inside a candidate's folder]. */
+const MANIFESTS: [string, string][] = [
+  ['out/manifest.json', 'out-manifest.json'],
+  ['art/manifest.json', 'art-manifest.json'],
+];
+
+/**
+ * Put a candidate back as the comic: its image, script, page art and the
+ * manifests that say which script that art was drawn for. Restoring only the
+ * image and script left the later candidate's fingerprint behind, and finish
+ * then called the comic stale. A candidate archived before manifests were kept
+ * gets its fingerprint recomputed from the script it is restored with.
+ */
+export function restoreCandidate(run: Run, id: string) {
   const dir = join(run.dir, 'candidates', id);
   mkdirSync(join(run.dir, 'out'), { recursive: true });
   copyFileSync(join(dir, 'comic.png'), join(run.dir, 'out', 'comic.png'));
   if (existsSync(join(dir, 'comic.svg')))
     copyFileSync(join(dir, 'comic.svg'), join(run.dir, 'out', 'comic.svg'));
   copyFileSync(join(dir, 'comic.json'), join(run.dir, 'comic.json'));
+  const script = JSON.parse(readFileSync(join(dir, 'comic.json'), 'utf8')) as ComicScript;
+  const page = pageFile(dir);
+  if (page) {
+    mkdirSync(join(run.dir, 'art'), { recursive: true });
+    for (const e of ['png', 'jpg', 'jpeg', 'webp'])
+      rmSync(join(run.dir, 'art', `page.${e}`), { force: true });
+    copyFileSync(page, join(run.dir, 'art', `page${page.slice(page.lastIndexOf('.'))}`));
+  }
+  for (const [inRun, inCandidate] of MANIFESTS) {
+    const target = join(run.dir, inRun);
+    if (existsSync(join(dir, inCandidate))) {
+      mkdirSync(join(run.dir, inRun.split('/')[0]!), { recursive: true });
+      copyFileSync(join(dir, inCandidate), target);
+    } else if (existsSync(target)) {
+      const m = JSON.parse(readFileSync(target, 'utf8')) as {
+        fingerprint?: string;
+        lettering?: 'model' | 'overlay';
+      };
+      m.fingerprint = artFingerprint(script, m.lettering ?? 'model');
+      writeFileSync(target, JSON.stringify(m, null, 2) + '\n', 'utf8');
+    }
+  }
 }
 
 const REVISE_HOW: Record<IssueTarget, string> = {
@@ -255,7 +295,7 @@ const REVISE_HOW: Record<IssueTarget, string> = {
     'fix the words in comic.json if they are wrong, then `tracetoon comic art --repair "<instruction>"` (edits the current page), or `--lettering overlay` if model lettering keeps failing',
   art: '`tracetoon comic art --repair "<instruction>"` (edits the current page)',
   composition:
-    '`tracetoon comic art --reflow` (same script, a layout whose panels are wide enough on a phone); for balloon order, reorder the dialogue within the panel in comic.json, then `tracetoon comic art --force`. Keep every word, character and the joke',
+    'change the layout or balloon order in comic.json (keep every word, character and the joke), then `tracetoon comic art --force`',
   script:
     'rewrite the dialogue or beats in comic.json (keep the PR facts), then `tracetoon comic art --force`',
   premise:
@@ -270,7 +310,12 @@ export interface LoopOpts extends OutOpts {
   run?: string;
   /** Experimental: also rewrite a flat joke or weak script automatically. */
   creative?: boolean;
+  /** Independent drafts to draw and compare before repairs (default 2; 1 turns it off). */
+  drafts?: number;
 }
+
+/** Drafts the CLI asks for when a loop starts and the user gave none (round 20 research). */
+export const DEFAULT_DRAFTS = 2;
 
 /** `tracetoon comic loop`: the next step, with its packet when a judge is needed. */
 export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
@@ -278,9 +323,18 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
   if (!s?.candidates.length)
     throw new UserError('No rendered comic to judge: run tracetoon comic render first.');
   if (opts.creative) s.creative = true;
+  if (opts.drafts !== undefined) s.drafts = opts.drafts;
+  else if (s.drafts === undefined) s.drafts = DEFAULT_DRAFTS;
   const n = nextStep(s);
   let extra: Record<string, unknown> = {};
-  if (n.action === 'revise') {
+  if (n.action === 'draft') {
+    s.pendingRevision = { target: 'premise', kind: 'draft' };
+    const packet = join(run.dir, 'comic-packet', 'instructions.md');
+    extra = {
+      packet,
+      how: `${n.instruction} Its whole instruction is ${packet}. When it reports that comic.json passes the check, run tracetoon comic art --force, then tracetoon comic render, then tracetoon comic loop.`,
+    };
+  } else if (n.action === 'revise') {
     s.pendingRevision = {
       target: n.target,
       kind: CONCRETE_TARGETS.includes(n.target) ? 'concrete' : 'creative',
@@ -290,7 +344,7 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
       then: 'tracetoon comic render, then tracetoon comic loop',
     };
   } else if (n.action === 'stop') {
-    if (n.selected) restore(run, n.selected);
+    if (n.selected) restoreCandidate(run, n.selected);
     extra = {
       restored: n.selected ? join(run.dir, 'out', 'comic.png') : null,
       note: !n.selected
@@ -349,13 +403,15 @@ export function comicLoopImportCmd(run: Run, opts: ImportOpts): void {
     throw new UserError(`${file} is not valid JSON.`);
   }
   const problems =
-    stage === 'observe'
+    stage === 'misread'
+      ? isMisreadReview(v)
+        ? []
+        : ['expected {"state": "clear" | "concern", "items": [{panel, what, couldReadAs, fix}]}']
+      : stage === 'observe'
       ? observationProblems(v)
-      : stage === 'phone'
-        ? phoneProblems(v)
-        : stage === 'check'
-          ? checkProblems(v)
-          : pairProblems(v);
+      : stage === 'check'
+        ? checkProblems(v)
+        : pairProblems(v);
   // The call was spent whether or not its answer is usable.
   s.used.judgeCalls++;
   (s.agents ??= {})[opts.task] = opts.agentId;
@@ -365,11 +421,11 @@ export function comicLoopImportCmd(run: Run, opts: ImportOpts): void {
       `The judge answer needs fixing:\n${problems.map((p) => `  - ${p}`).join('\n')}`,
     );
   }
-  if (stage === 'observe' || stage === 'phone' || stage === 'check') {
+  if (stage === 'observe' || stage === 'check' || stage === 'misread') {
     const c = s.candidates.find((x) => x.id === a);
     if (!c) throw new UserError(`Unknown candidate ${a}.`);
     if (stage === 'observe') c.observation = v;
-    else if (stage === 'phone') c.phone = v;
+    else if (stage === 'misread') c.misread = v;
     else c.check = v;
   } else if (stage === 'compare') {
     let cmp = s.comparisons.find((x) => x.a === a && x.b === b);
@@ -383,6 +439,17 @@ export function comicLoopImportCmd(run: Run, opts: ImportOpts): void {
     { imported: opts.task, used: s.used },
     () => `Imported ${opts.task}. Next: tracetoon comic loop --run ${run.id}`,
   );
+}
+
+/**
+ * Record how an imported judge was started (`tracetoon comic run`): its real
+ * session id is already its agent id; this adds the runner and the verified model.
+ */
+export function recordJudgeProvenance(run: Run, task: string, p: JudgeProvenance): void {
+  const s = loadLoop(run);
+  if (!s || s.agents?.[task] !== p.sessionId) return;
+  (s.provenance ??= {})[task] = p;
+  saveLoop(run, s);
 }
 
 /** Whether the script passes the active contract (no checkScript errors). */

@@ -1,4 +1,4 @@
-import { loadGenreCatalog } from '../comic/genreFile.ts';
+import { loadGenreCatalog } from '../comic/genre/load.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { graphEngineAvailable } from '../graph/engine.ts';
 import { homedir } from 'node:os';
@@ -10,12 +10,14 @@ import {
   ADAPTERS,
   INTEGRATIONS,
   PLANNED,
-  allSkillDirs,
 } from '../integrations/registry.ts';
 import { gh, git, run } from '../util/exec.ts';
 import { TOOL_VERSION, BUILD_INFO, FROM_SOURCE } from '../version.ts';
 import { loadConfig, userConfigPath } from '../config.ts';
+import { hostAgent } from '../util/host.ts';
+import { userCommand } from '../util/userCommand.ts';
 import { readLocal } from '../util/localJson.ts';
+import { skillInstalls } from '../contribution/skillInstalls.ts';
 import { readState } from '../update/state.ts';
 import { compareVersions } from '../update/version.ts';
 import { emit, type OutOpts } from './output.ts';
@@ -155,37 +157,7 @@ export function describeRuntime(
   return bunVersion ? `bun ${bunVersion}` : `node ${process.version}`;
 }
 
-/** Where the installer puts the skill for each agent. */
-export function skillInstalls(
-  home = homedir(),
-  env: NodeJS.ProcessEnv = process.env,
-): {
-  agent: string;
-  dir: string;
-  version: string | null;
-  buildId: string | null;
-  matchesRuntime: boolean;
-}[] {
-  const places = allSkillDirs(home, env).map((p) => ({ agent: p.label, dir: p.dir }));
-  return places
-    .filter((p) => existsSync(join(p.dir, 'SKILL.md')))
-    .map((p) => {
-      let version: string | null = null;
-      try {
-        version = readFileSync(join(p.dir, 'VERSION'), 'utf8').trim() || null;
-      } catch {
-        /* older installs have no VERSION file */
-      }
-      const buildId =
-        readLocal<{ buildId: string }>(join(p.dir, 'build.json'))?.buildId ?? null;
-      return {
-        ...p,
-        version,
-        buildId,
-        matchesRuntime: buildId === BUILD_INFO.buildId && version === TOOL_VERSION,
-      };
-    });
-}
+export { skillInstalls };
 
 export interface DoctorCheck {
   /** Stable id agents can branch on. */
@@ -437,6 +409,18 @@ function doctorChecks(
       fix: 'tracetoon update',
       humanRequired: true,
     });
+  // Claude Code asks before a command it doesn't know; the user can allow this one.
+  // Information only: Tracetoon never writes permission rules, and says so.
+  if (hostAgent() === 'claude')
+    add({
+      id: 'review-permission',
+      ok: true,
+      severity: 'info',
+      message:
+        "Claude Code may ask you before `tracetoon review run` starts the reviewers. Tracetoon doesn't add or change permission rules in Claude Code's settings, and nothing here has been changed.",
+      fix: `Only if you want to stop being asked, and only you can decide that: add "Bash(${userCommand().run} review run:*)" to permissions.allow in your Claude Code settings (.claude/settings.local.json covers just this repository). Match the command to how your agent runs Tracetoon. Tracetoon does not edit that file for you, and neither should your agent.`,
+      humanRequired: true,
+    });
   add({
     id: 'update',
     ok: !report.update.available,
@@ -629,6 +613,9 @@ export function doctor(
       );
     if (!ghV) lines.push('Install the GitHub CLI (gh) to create or update PRs.');
     else if (!ghAuth) lines.push('Run `gh auth login` to let Tracetoon post PRs.');
+    // For you, not for your agent to act on: Tracetoon never writes permission rules.
+    const permission = full.checks.find((c) => c.id === 'review-permission');
+    if (permission) lines.push(`note for you: ${permission.message}`, `  ${permission.fix}`);
     return lines.join('\n');
   });
   const unknown = report.unknownRecordTypes ?? {};

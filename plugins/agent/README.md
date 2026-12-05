@@ -1,6 +1,6 @@
 # Tracetoon for GitHub Copilot CLI and Kiro
 
-Creates your PR with a description written from your GitHub Copilot CLI or Kiro session logs, and an optional one-off comic. Every claim is checked against what your agent actually did before the PR is posted. On 61 real pull requests from 12 repositories, AI judges who agreed on a winner preferred the descriptions from Tracetoon's evidence graph to its earlier multi-agent workflow 79 to 38 on Codex and 60 to 21 on Claude Code, at 70% and 43% lower cost per PR.
+PRs with receipts. And comics. Tracetoon turns the session logs of Claude Code, Codex, Copilot, Cursor and 11 more coding agents into a pull request where every claim is checked against what actually ran, with a comic on top.
 
 ## Why use it
 
@@ -22,7 +22,7 @@ Kiro: Powers → Add power from GitHub → Tracetoon/tracetoon, folder plugins/a
 
 ## What it needs
 
-- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.45`.
+- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.57`.
   The first run downloads it from npm; later runs use npm's cache. Without
   Node.js, install the standalone runtime instead: https://github.com/Tracetoon/tracetoon/blob/main/docs/agents/install.md
 - `git`, and the GitHub CLI (`gh`) signed in, to publish the PR.
@@ -32,8 +32,8 @@ Kiro: Powers → Add power from GitHub → Tracetoon/tracetoon, folder plugins/a
 
 - **Skill:** `skills/tracetoon`. Your agent follows it whenever it opens a PR, or when you ask it to describe one.
 - **Hooks:** Copilot CLI: before a shell command it asks the runtime whether the command creates a PR; at session start it records the session. Kiro runs the skill and MCP server only.
-- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.45, its source at
-  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.45, published from GitHub Actions with npm provenance.
+- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.57, its source at
+  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.57, published from GitHub Actions with npm provenance.
 
 ## What it reads
 
@@ -41,7 +41,8 @@ On your machine: your agents' session logs, which hold whatever you typed,
 and the repository's git history, including names and email addresses in
 commit trailers such as `Co-Authored-By`. It also reads your GitHub login
 through `gh`. Each PR's redacted digest, evidence brief and draft stay in
-`.git/tracetoon/runs/` until you delete them.
+`.git/tracetoon/runs/` (`.tracetoon/runs/` in a linked worktree) until you
+delete them.
 
 ## What it sends
 
@@ -53,12 +54,37 @@ Session logs are read and processed on your machine. Data leaves it only for:
 - **An image service** (Codex, Antigravity, OpenAI or Gemini), only for a comic
   and only after you approve that route once: the comic prompt, written from the
   PR summary.
-- **The Codex CLI**, only if you switch Tracetoon's reviewers to it
-  (`tracetoon review run`; your agent uses its own reviewer agents by default):
-  the review packet (draft description, evidence brief and selected diff).
+- **The Codex CLI**, only when Tracetoon itself starts a reviewer or a comic
+  author (`tracetoon review run`, `tracetoon comic run`; your agent uses its
+  own reviewer agents by default): the review packet (draft description, evidence brief and selected diff), or for a comic the comic packet and the rendered comic.
 
 There is no Tracetoon server and no telemetry. What it reads, writes and sends,
 and how to check it: [REVIEW.md](REVIEW.md).
+
+## What it adds to your PR
+
+Tracetoon credits itself in what it publishes, in two places, and both can be
+turned off:
+
+- **The PR description** ends with a one-line note that it was drafted from the
+  session logs with Tracetoon, linking to https://github.com/Tracetoon/tracetoon.
+  To leave it off: `tracetoon config set disclosure none` (a repository whose
+  AI policy requires a disclosure still gets one).
+- **Each comic** has a "made with Tracetoon" footer bar with the Tracetoon icon.
+  To leave it off: `tracetoon config set comicCredit false`.
+
+There are no affiliate or tracking links, and nothing else is added.
+
+## Comics are for pull requests
+
+A comic is drawn only for the pull request being opened, from that PR's own
+evidence. `tracetoon comic art` and the other comic commands refuse a run that
+is missing its digest, its diff or its context from a real branch, and `comic art`
+refuses a script whose anchor terms the change never uses. The image stays in the
+PR's run folder and is attached to the PR when it is published (through GitHub's
+attachment upload, or, with `--hosting branch`, committed to a branch of the
+repository). Tracetoon doesn't offer it as a separate result, and its MCP server
+never draws one.
 
 ## Privacy
 
@@ -66,7 +92,7 @@ Privacy policy: https://github.com/Tracetoon/tracetoon/blob/main/PRIVACY.md
 
 ## Results
 
-On 61 real pull requests from 12 repositories, AI judges who agreed on a winner preferred the descriptions from Tracetoon's evidence graph to its earlier multi-agent workflow 79 to 38 on Codex and 60 to 21 on Claude Code, at 70% and 43% lower cost per PR. (https://tracetoon.ai/evidence-graph-61.html)
+On 61 real pull requests from 12 repositories, AI judges who agreed on a winner preferred Tracetoon's PR descriptions to the same agent writing the PR alone 72 to 9 on Claude Code (Opus 5.5) and 111 to 19 on Codex (Sol 6.1), with half the factual errors on Opus, at 28% and 73% lower cost per PR in a long session. (https://tracetoon.ai/vs-native.html)
 
 ## Support
 

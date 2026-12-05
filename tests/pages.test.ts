@@ -48,7 +48,7 @@ describe('page scripts', () => {
   test('panel count, headline and word limits', () => {
     const many = pageScript({
       format: 'custom',
-      panels: Array.from({ length: 7 }, () => pageScript().panels[0]!),
+      panels: Array.from({ length: 10 }, () => pageScript().panels[0]!),
     });
     expect(errors(checkScript(many)).map((p) => p.where)).toContain('panels');
     const loud = pageScript({ headline: 'one two three four five six seven' });
@@ -58,13 +58,35 @@ describe('page scripts', () => {
       speaker: 'caption',
       text: 'words that go on and on and on and on and on and on and on still',
     }));
-    wordy.panels.push(structuredClone(wordy.panels[0]!));
+    for (let i = 0; i < 3; i++) wordy.panels.push(structuredClone(wordy.panels[0]!));
     expect(
-      errors(checkScript(wordy)).some((p) => p.problem.includes('reads on a phone')),
+      errors(checkScript(wordy)).some((p) => p.problem.includes('quick to read')),
     ).toBe(true);
     expect(
       errors(checkScript(pageScript({ format: 'custom', layout: '' })))[0]!.where,
     ).toBe('layout');
+  });
+
+  test("a style may word a panel background its own way; others keep the shared line", () => {
+    const soft = (style: string) => {
+      const s = pageScript({ style });
+      s.panels[0]!.background = 'soft';
+      return pagePrompt(s);
+    };
+    expect(soft('anime-fantasy')).toContain('Soft, out-of-focus background behind the characters.');
+    const probe: (typeof STYLES)[number] = {
+      ...styleById('ligne-claire')!,
+      id: 'test-own-backgrounds',
+      backgrounds: { soft: 'Simplified background behind the characters, kept sharp' },
+    };
+    STYLES.push(probe);
+    try {
+      const own = soft(probe.id);
+      expect(own).toContain('Simplified background behind the characters, kept sharp.');
+      expect(own).not.toContain('out-of-focus');
+    } finally {
+      STYLES.splice(STYLES.indexOf(probe), 1);
+    }
   });
 
   test('any art style: a preset by id, or free text; reuse is fine', () => {
@@ -93,7 +115,7 @@ describe('page scripts', () => {
     expect(prompt).toContain('Dev: a tired developer in a hoodie, round glasses');
     expect(prompt).not.toMatch(/\bKit\b|fox|character reference/);
     expect(artPrompt(s.panels[1]!, 1, s)).toContain(
-      'Link: a cheerful glowing blue hyperlink with tiny arms, on the right',
+      'Link: a cheerful glowing blue hyperlink with tiny arms (right',
     );
     expect(transcript(s)).toContain('**Dev:** Where is this file?');
   });
@@ -142,7 +164,7 @@ describe('comic look and user requests', () => {
 
   test('an explicit user request is sent and lifts the archetypes-only rule', () => {
     const plain = pagePrompt(pageScript());
-    expect(plain).toContain('genre archetypes are fine');
+    expect(plain).toContain('genre parody of familiar character types and settings is welcome');
     expect(plain).toContain('never reproduce a specific existing film, TV, cartoon or game character');
     const asked = pageScript({ request: 'stormtroopers arguing about tabs' });
     expect(errors(checkScript(asked))).toEqual([]);

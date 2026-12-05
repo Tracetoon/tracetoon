@@ -3,7 +3,7 @@
  * `tracetoon commands` describes it, and scripts/agent-surfaces.ts documents it.
  */
 import { homedir } from 'node:os';
-import { Command, type Option } from 'commander';
+import { Command, InvalidArgumentError, type Option } from 'commander';
 import {
   loadConfig,
   setUserConfig,
@@ -19,7 +19,9 @@ import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
 import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
+import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
+import { comicRunCmd } from './commands/comicRun.ts';
 import {
   contextCmd,
   digestCmd,
@@ -112,7 +114,7 @@ export function buildProgram(cwd: string = process.cwd()): {
       ['render', 'publish', 'art', 'reroll', 'prompts'].includes(action.name())
     ) {
       const repo = repository(cwd);
-      assertRunOwner(findRun(repo.gitDir, action.opts().run), repo.root, repo.branch);
+      assertRunOwner(findRun(repo.stateDir, action.opts().run), repo.root, repo.branch);
     }
     state.timedAction = {
       name: action.name(),
@@ -340,6 +342,14 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--review-recheck <mode>',
       'review plan (SKILL "Review recheck:"): once (each reviewer confirms the correction round), contested (only reviewers whose findings were rejected) or none; publish never requires a recheck',
     )
+    .option(
+      '--drafter-effort <level>',
+      'delegated drafting (SKILL "Drafter effort:"): the drafter agent\'s effort (low, medium, high, xhigh, max) or default',
+    )
+    .option(
+      '--drafter-model <name>',
+      'delegated drafting (SKILL "Drafter model:"): a fresh drafter agent on this model drafts from drafter-packet.md while this agent only coordinates; standard = Claude Code sonnet, Codex gpt-6.1-terra; inherit = the session\'s model; main (default) = draft yourself',
+    )
     .action((o) => {
       prepareCmd(cwd, { ...g(), ...o });
     });
@@ -433,7 +443,7 @@ export function buildProgram(cwd: string = process.cwd()): {
   review
     .command('run')
     .description(
-      "run the lean reviewer as a codex exec session pinned to the review plan's reviewer model, verify the model from its rollout, and import its findings",
+      "run the lean reviewers on the host's own agent (a toolless claude -p on Claude Code, codex exec on Codex; the review packet is their only input), pinned to the review plan's reviewer model, verify the model each ran on, and import its findings",
     )
     .option('--run <id>', 'run id (default: latest)')
     .option(
@@ -529,16 +539,20 @@ export function buildProgram(cwd: string = process.cwd()): {
 
   const genre = program
     .command('genre')
-    .description('comic genres: the built-in ones plus your own genre files');
+    .description(
+      'comic genres: the built-in ones plus your own genre files and packages',
+    );
   genre
     .command('list')
     .description(
-      'list the genres a comic can use here (built-in, user and repo genre files) and any genre file that was skipped',
+      'list the genres a comic can use here (built-in, user and repo genres) and any genre file or package that was skipped',
     )
     .action(() => genreListCmd(cwd, g()));
   genre
-    .command('check <file>')
-    .description('check a genre file before adding it (exit 1 when it has errors)')
+    .command('check <path>')
+    .description(
+      'check a genre file or package folder before adding it (exit 1 when it has errors)',
+    )
     .action((file: string) => genreCheckCmd(cwd, file, g()));
 
   const comic = program.command('comic').description("make this PR's comic");
@@ -563,6 +577,35 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option('--run <id>', 'run id (default: latest)')
     .option('--genre <id>', 'offer only this genre (an id or a short phrase)')
     .action((o) => comicPacketCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('gags')
+    .description(
+      "a brainstorming genre's select step: check the brainstormed gags, write a fresh judge's packet, then pick the best gag",
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option('--check', 'only check comic-gags.json')
+    .option('--file <path>', 'with --check: a gags file outside any run')
+    .option('--context <path>', "with --file: the packet's context.json")
+    .option(
+      '--evidence <paths...>',
+      "with --file: the PR's description, brief or diff, to check the anchor's words",
+    )
+    .action((o) => comicGagsCmd(cwd, { ...g(), ...o }));
+  comic
+    .command('run')
+    .description(
+      'the whole comic in one blocking command: a fresh comic author (claude -p under Claude Code, codex exec elsewhere), art, render and the full quality loop with fresh judges Tracetoon starts and verifies; or comic skip with why (prints a COMIC SETUP line when the image route needs the user)',
+    )
+    .option('--run <id>', 'run id (default: latest)')
+    .option(
+      '--model <name>',
+      "the author's and judges' model (default: the host's default model, as the subagent flow's 'same model class')",
+    )
+    .option(
+      '--creative',
+      'experimental: the loop may also rewrite a flat joke or weak script',
+    )
+    .action(async (o) => comicRunCmd(cwd, { ...g(), ...o }));
   comic
     .command('check')
     .description('check comic.json before any art is made')
@@ -600,10 +643,6 @@ export function buildProgram(cwd: string = process.cwd()): {
       '--repair <instruction>',
       'edit the current page with this one change instead of redrawing it (from comic loop)',
     )
-    .option(
-      '--reflow',
-      'same script, a layout whose panels are wide enough to read on a phone; then redraw',
-    )
     .action((o) => comicArtCmd(cwd, { ...g(), ...o }));
   comic
     .command('reroll')
@@ -635,6 +674,16 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option(
       '--creative',
       'experimental: also rewrite a flat joke or weak script automatically (off by default)',
+    )
+    .option(
+      '--drafts <n>',
+      'independent drafts by fresh authors to compare before repairs (default 2; 1 turns it off)',
+      (v: string) => {
+        const n = Number(v);
+        if (!Number.isInteger(n) || n < 1 || n > 3)
+          throw new InvalidArgumentError('--drafts must be 1, 2 or 3');
+        return n;
+      },
     )
     .action((o) => comicLoopRunCmd(cwd, { ...g(), ...o }));
   comic
@@ -740,6 +789,11 @@ export function buildProgram(cwd: string = process.cwd()): {
       !(UPDATE_CHANNELS as readonly string[]).includes(value)
     )
       throw new UserError(`updateChannel is ${UPDATE_CHANNELS.join(' or ')}.`);
+    if (
+      (key === 'comicCredit' || key === 'reviewLinks') &&
+      !['true', 'false'].includes(value)
+    )
+      throw new UserError(`${key} is true or false.`);
     const c = setUserConfig(
       key as keyof Config,
       key === 'comic'
@@ -810,7 +864,10 @@ export const EFFECTS: Record<string, { effects: string[]; when?: string }> = {
   },
   'comic art': { effects: ['sends-data', 'may-cost'] },
   images: { effects: ['sends-data', 'may-cost'], when: 'with --approve or --test' },
-  'review run': { effects: ['sends-data', 'may-cost'] },
+  'review run': {
+    effects: ['may-cost'],
+    when: "starts reviewers on the host's own agent (claude -p on Claude Code, codex exec on Codex); the review packet is the only input",
+  },
   update: { effects: ['installs'] },
   setup: { effects: ['installs'] },
   'hook install': { effects: ['installs'] },
