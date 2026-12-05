@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path';
 import { composePage, pageWithFooter, wrap } from '../src/comic/compose.ts';
 import { svgToPng } from '../src/comic/raster.ts';
 import { decodeMeta, encodeMeta } from '../src/github/body.ts';
+import { diffAnchor } from '../src/github/reviewPointer.ts';
 import { KEEP_RUNS, newRun } from '../src/run.ts';
 import { git } from '../src/util/exec.ts';
 import { ClaudeLog, makeRepo, tempDir } from './helpers.ts';
@@ -599,6 +600,84 @@ describe('comic end to end', () => {
     expect(cli(repo.root, 'config', 'set', 'reviewLinks', 'false').code).toBe(0);
     expect(cli(repo.root, 'render').code).toBe(0);
     expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(pointer);
+  });
+
+  test('the Where to start links render generates pass the leak scan and publish', () => {
+    const { repo, runDir } = prepared();
+    expect(cli(repo.root, 'config', 'set', 'comic', 'off').code).toBe(0);
+    const ctxPath = join(runDir, 'context.json');
+    const ctx = JSON.parse(readFileSync(ctxPath, 'utf8'));
+    writeFileSync(ctxPath, JSON.stringify({ ...ctx, target: { repo: 'acme/demo' } }));
+    writeFileSync(
+      join(runDir, 'body.md'),
+      '## Summary\nAdds a greeting helper.\n\nWhere to start: `greet` in `src/greet.ts`.\n',
+    );
+    const head = git(repo.root, ['rev-parse', 'HEAD']).stdout.trim();
+    const r = cli(repo.root, 'render');
+    expect(r.code).toBe(0);
+    expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(
+      `(https://github.com/acme/demo/blob/${head}/src/greet.ts#L1-L3)`,
+    );
+    expect(r.json.findings).toEqual([]);
+    expect(r.json.findingAt).toBeUndefined();
+    expect(r.json.leakNotice).toBeUndefined();
+    const pub = cli(repo.root, 'publish', '--push');
+    expect(pub.code).toBe(0);
+    expect(ghCalls().find((c) => c.args[1] === 'create')!.body).toContain(
+      `/blob/${head}/src/greet.ts#L1-L3`,
+    );
+  });
+
+  test('on an existing PR the generated diff link passes the leak scan', () => {
+    const { repo, runDir } = prepared();
+    expect(cli(repo.root, 'config', 'set', 'comic', 'off').code).toBe(0);
+    const ctxPath = join(runDir, 'context.json');
+    const ctx = JSON.parse(readFileSync(ctxPath, 'utf8'));
+    writeFileSync(
+      ctxPath,
+      JSON.stringify({
+        ...ctx,
+        target: { repo: 'acme/demo' },
+        existingPr: {
+          number: 7,
+          url: 'https://github.com/acme/demo/pull/7',
+          title: 'Greet',
+          body: '',
+        },
+      }),
+    );
+    writeFileSync(
+      join(runDir, 'body.md'),
+      '## Summary\nAdds a greeting helper.\n\nWhere to start: `greet` in `src/greet.ts`.\n',
+    );
+    const r = cli(repo.root, 'render');
+    expect(r.code).toBe(0);
+    expect(readFileSync(join(runDir, 'final-body.md'), 'utf8')).toContain(
+      `(https://github.com/acme/demo/pull/7/files#${diffAnchor('src/greet.ts')})`,
+    );
+    expect(r.json.findings).toEqual([]);
+    expect(r.json.leakNotice).toBeUndefined();
+  });
+
+  test('a diff link the writer typed is still scanned', () => {
+    const { repo, runDir } = prepared();
+    expect(cli(repo.root, 'config', 'set', 'comic', 'off').code).toBe(0);
+    const ctxPath = join(runDir, 'context.json');
+    const ctx = JSON.parse(readFileSync(ctxPath, 'utf8'));
+    writeFileSync(ctxPath, JSON.stringify({ ...ctx, target: { repo: 'acme/demo' } }));
+    // Not the SHA-256 of any path in the repository.
+    const typed =
+      'https://github.com/acme/demo/pull/1/files#diff-9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08';
+    writeFileSync(
+      join(runDir, 'body.md'),
+      `## Summary\nAdds a greeting helper.\n\nWhere to start: \`greet\` in \`src/greet.ts\`.\n\nSee ${typed}.\n`,
+    );
+    const r = cli(repo.root, 'render');
+    expect(r.code).toBe(0);
+    expect(r.json.findings.length).toBeGreaterThan(0);
+    const body = readFileSync(join(runDir, 'final-body.md'), 'utf8').split('\n');
+    const typedAt = body.findIndex((l) => l.includes(typed)) + 1;
+    expect(r.json.findingAt).toEqual([`final-body.md:${typedAt}`]);
   });
 
   test('an expected comic with a ready route must be drawn or skipped with a reason', () => {

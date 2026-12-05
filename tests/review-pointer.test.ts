@@ -3,8 +3,10 @@ import {
   declarationRange,
   diffAnchor,
   linkReviewPointer,
+  linkReviewPointerWithLinks,
   type ReadBlob,
 } from '../src/github/reviewPointer.ts';
+import { scanPrText } from '../src/commands/publish.ts';
 
 const SHA = 'e4be467e691a8c4894a98c03e6234e2ea666e6f0';
 const BLOB = `https://github.com/Tracetoon/tracetoon/blob/${SHA}`;
@@ -214,5 +216,66 @@ describe('Where to start source links', () => {
 
   test('leaves a simple PR with no pointer unchanged', () => {
     expect(link('Fix the README typo.')).toBe('Fix the README typo.');
+  });
+
+  test('reports exactly the links it inserted, which then pass the leak scan', () => {
+    const opts = { repo: 'Tracetoon/tracetoon', revision: SHA, root: '/repo', readBlob };
+    const body =
+      'Where to start: `comicArtCmd` and `missingFn` in `src/commands/comic.ts`, then `nowhere.ts`.';
+    const withPr = linkReviewPointerWithLinks(body, { ...opts, prNumber: 261 });
+    expect(withPr.body).toBe(link(body, { prNumber: 261 }));
+    const diffUrl = `${PULL}#${diffAnchor('src/commands/comic.ts')}`;
+    expect(withPr.links).toEqual([
+      {
+        kind: 'blob',
+        url: `${BLOB}/src/commands/comic.ts#L1-L3`,
+        repo: 'Tracetoon/tracetoon',
+        revision: SHA,
+        path: 'src/commands/comic.ts',
+        lines: { start: 1, end: 3 },
+      },
+      {
+        kind: 'diff',
+        url: diffUrl,
+        repo: 'Tracetoon/tracetoon',
+        prNumber: 261,
+        path: 'src/commands/comic.ts',
+      },
+    ]);
+    for (const l of withPr.links) expect(withPr.body).toContain(`](${l.url})`);
+    // Without them the permalink's commit id and the anchor read as tokens.
+    expect(scanPrText(withPr.body).length).toBeGreaterThan(0);
+    expect(scanPrText(withPr.body, { generated: withPr.links })).toEqual([]);
+
+    const noPr = linkReviewPointerWithLinks(body, opts);
+    expect(noPr.links.map((l) => l.url)).toEqual([
+      `${BLOB}/src/commands/comic.ts#L1-L3`,
+      `${BLOB}/src/commands/comic.ts`,
+    ]);
+    expect(scanPrText(noPr.body, { generated: noPr.links })).toEqual([]);
+  });
+
+  test('reports nothing for links already in the body or names left as plain text', () => {
+    const opts = { repo: 'Tracetoon/tracetoon', revision: SHA, root: '/repo', readBlob };
+    const once = link('Where to start: `renderCmd` in `src/commands/publish.ts`.');
+    const again = linkReviewPointerWithLinks(once, opts);
+    expect(again.body).toBe(once);
+    expect(again.links).toEqual([]);
+    // Already linked, so still scanned: the writer's (or an earlier render's) URLs.
+    expect(scanPrText(again.body, { generated: again.links }).length).toBeGreaterThan(0);
+    for (const body of [
+      'Where to start: `missing` in `src/nope.ts`.',
+      'Fix the README typo.',
+    ])
+      expect(linkReviewPointerWithLinks(body, opts).links).toEqual([]);
+    expect(
+      linkReviewPointerWithLinks(
+        'Where to start: `renderCmd` in `src/commands/publish.ts`.',
+        {
+          ...opts,
+          revision: 'HEAD',
+        },
+      ).links,
+    ).toEqual([]);
   });
 });
