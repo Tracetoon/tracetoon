@@ -94,9 +94,13 @@ function openWith(open: (name: string) => ReadOnlyDb, path: string): ReadOnlyDb 
 /** The database opened read-only, or undefined when this runtime has no SQLite. */
 export function openReadOnly(path: string): ReadOnlyDb | undefined {
   if ((globalThis as { Bun?: unknown }).Bun) {
-    const { Database } = load(['bun', 'sqlite'].join(':')) as any;
+    const { Database, constants } = load(['bun', 'sqlite'].join(':')) as any;
     return openWith((name) => {
-      const db = new Database(name, { readonly: true });
+      // Bun's bundled SQLite (Linux, Windows) reads a `file:` name as a plain
+      // path unless asked for URIs; macOS's system SQLite takes them either way.
+      const db = name.startsWith('file:')
+        ? new Database(name, constants.SQLITE_OPEN_READONLY | constants.SQLITE_OPEN_URI)
+        : new Database(name, { readonly: true });
       return {
         all: (sql, ...params) => db.query(sql).all(...params),
         close: () => db.close(),
