@@ -1473,8 +1473,13 @@ export const BARE_PROMPT =
   /^\s*(?:please\s+)?(?:(?:ok(?:ay)?|yes|yep|great|good|sounds good|perfect|thanks)[,.!]?\s*)?(?:please\s+)?(?:continue|go ahead|go on|proceed|keep going|carry on|do it|go for it|implement it|ship it|(?:now\s+)?(?:implement|execute|carry out|proceed with|go ahead with|start on|follow|apply) (?:the|this|that|your) plan)\b[^\n]{0,40}$/i;
 
 /**
- * One request is the goal: the user request linked to the most change units
- * (the opening request on a tie). A bare "continue" or "implement the plan"
+ * One request is the goal: a request whose own turn produced this PR's edits
+ * or commits (`productive`), then the one linked to the most change units by
+ * surviving edits, then by its turn editing their files, then by being typed
+ * before their commit (the opening request on a tie). A request typed before
+ * the commit is linked to every unit, and a turn that only touched a file
+ * didn't ask for its final lines: counting those alike made "also update my
+ * tracetoon" the goal of #267, and the writer then credited it with a change. A bare "continue" or "implement the plan"
  * goal shows what it continues instead: the plan it carries out, else the
  * request that started the work, else the last substantive request before it.
  * That row's own text is then replaced by a pointer, so the brief says it once.
@@ -1483,19 +1488,28 @@ export function markGoal(
   requests: Record<string, unknown>[],
   background: Record<string, unknown>[],
   changeRows: Record<string, unknown>[],
+  productive?: Set<string>,
 ): void {
   const asks = requests.filter((r) => /^(?:goal|user request)/.test(String(r.kind)));
   if (!asks.length) return;
-  const units = (ref: string) =>
+  // A link's strength: 0 its edits survive (a bare ref), 1 its turn edited
+  // the files, 2 anything weaker (typed before the commit).
+  const strength = (x: string) =>
+    !x.includes(' ') ? 0 : /its turn edited/.test(x) ? 1 : 2;
+  const units = (ref: string, level: number) =>
     changeRows.filter((c) =>
       (Array.isArray(c.requests) ? c.requests : []).some(
-        (x) => String(x).split(' ')[0] === ref,
+        (x) => String(x).split(' ')[0] === ref && strength(String(x)) === level,
       ),
     ).length;
   const current = asks.find((r) => String(r.kind).startsWith('goal'));
+  const made = (r: Record<string, unknown>) => Number(!!productive?.has(String(r.ref)));
   const best = [...asks].sort(
     (a, b) =>
-      units(String(b.ref)) - units(String(a.ref)) ||
+      made(b) - made(a) ||
+      units(String(b.ref), 0) - units(String(a.ref), 0) ||
+      units(String(b.ref), 1) - units(String(a.ref), 1) ||
+      units(String(b.ref), 2) - units(String(a.ref), 2) ||
       Number(b === current) - Number(a === current),
   )[0]!;
   for (const r of asks)
@@ -2481,7 +2495,12 @@ export function briefParts(
     turns,
     new Set(requests.map((r) => String(r.ref))),
   );
-  markGoal(requests, background, changeRows as Record<string, unknown>[]);
+  markGoal(
+    requests,
+    background,
+    changeRows as Record<string, unknown>[],
+    turns.productive,
+  );
   const process = processRows(
     g,
     turns,

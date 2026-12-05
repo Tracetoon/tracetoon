@@ -1035,6 +1035,7 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
     if (String(r.kind ?? '').startsWith('goal') && !cited(r.ref))
       uncovered.push(`${String(r.ref)} (the goal): ${clipped(String(r.text ?? ''))}`);
   flags.push(...bodyFlags(body, b, cites));
+  flags.push(...requestFlags(body, b));
   let text = body.replace(TAG, '');
   // The section brings its own heading: drop a writer's heading right above the marker.
   text = text.replace(
@@ -1124,6 +1125,163 @@ export function bodyFlags(
       severity: 'check',
       problem: `${missed.join('; ')}. Mention each in a clause if a reviewer needs it.`,
     });
+  return flags;
+}
+
+/** Words that present a quote as what the user asked or said. */
+const REQUEST_WORDS =
+  /\b(?:ask(?:s|ed|ing)?|request(?:s|ed)?|in the (?:user's )?words|wanted|said|wrote|told|instruct\w*|prompt(?:ed)?)\b/i;
+
+/** A sentence crediting a change to a request ("came from the turn asking to …"). */
+const CREDITS_REQUEST =
+  /\b(?:came|comes|come) from (?:the|a|that|this|their|your) (?:user's )?(?:turn|request|prompt|ask)\b|\bthe turn (?:asking|that asked|requesting)\b|\b(?:at|on|per) (?:the|their|your) (?:user's )?request\b|\b(?:as|because) (?:the user |you |they )?(?:asked|requested)\b|\bin response to (?:the|a|their|your) (?:user's )?(?:request|prompt|ask)\b|\bprompted by (?:the|a|their|your) (?:user's )?(?:request|prompt|ask|turn)\b|\b(?:was|were) (?:asked for|requested)\b/i;
+
+/** Quote text for comparing: case, curly quotes, spacing and edge punctuation don't count. */
+const quoteNorm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[‘’`]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/\s+/g, ' ')
+    .replace(/^[\s"'.,;:!?()-]+|[\s"'.,;:!?()-]+$/g, '');
+
+/** Every string a row holds, for finding a quote in it. */
+const rowStrings = (r: Record<string, unknown>): string =>
+  Object.values(r)
+    .flatMap((v) => (Array.isArray(v) ? v : [v]))
+    .filter((v): v is string => typeof v === 'string')
+    .join('\n');
+
+/** A quote (its parts around "…") all appear in the text. */
+const quotedIn = (quote: string, text: string) => {
+  const hay = quoteNorm(text);
+  const parts = quote
+    .split(/…|\.\.\./)
+    .map(quoteNorm)
+    .filter(Boolean);
+  return parts.length > 0 && parts.every((p) => hay.includes(p));
+};
+
+/**
+ * Requests cited for what they didn't say or ask (PR #267): a double-quoted
+ * span next to an S tag must be that request's words (or another cited row's,
+ * such as a commit sentence), and a sentence that credits a change to a
+ * request must cite a turn that produced this PR's edits or commits.
+ */
+export function requestFlags(body: string, b: BriefParts): BriefApplied['flags'] {
+  const flags: BriefApplied['flags'] = [];
+  const requestRows = b.sections
+    .flatMap((s) => s.rows)
+    .filter((r) => /^S\d+$/.test(String(r.ref ?? '')));
+  if (!requestRows.length) return flags;
+  const textOf = new Map<string, string>();
+  const clippedRef = new Set<string>();
+  for (const r of requestRows) {
+    const ref = String(r.ref);
+    const text = String(r.text ?? '');
+    textOf.set(ref, [textOf.get(ref), text].filter(Boolean).join('\n'));
+    if (r.truncated === true || /…\s*$|\.\.\.\s*$/.test(text)) clippedRef.add(ref);
+  }
+  const rowsByKey = new Map<string, Record<string, unknown>[]>();
+  for (const sec of b.sections)
+    for (const r of sec.rows)
+      for (const k of ['change', 'ref', 'check'])
+        if (typeof r[k] === 'string' && r[k]) {
+          const key = (r[k] as string).replace(/^commit:/, '');
+          rowsByKey.set(key, [...(rowsByKey.get(key) ?? []), r]);
+        }
+  const citedRows = (ref: string) => {
+    const r = ref.replace(/^commit:/, '');
+    if (!/^[0-9a-f]{7,40}(#\d+)?$/.test(r)) return rowsByKey.get(r) ?? [];
+    return [...rowsByKey.entries()]
+      .filter(([k]) =>
+        /^[0-9a-f]{7,40}(#\d+)?$/.test(k)
+          ? k.startsWith(r.split('#')[0]!) || r.startsWith(k.split('#')[0]!)
+          : false,
+      )
+      .flatMap(([, rows]) => rows);
+  };
+  // Turns that produced this PR's edits or commits: the process rows name
+  // them, and a change unit's bare request ref is one whose edits survive.
+  const producing = new Set<string>();
+  let producingListed = false;
+  let producingCapped = false;
+  for (const r of rowsOf(b, 'process')) {
+    const m = /turns that produced this PR's edits or commits: ([^.]*)/.exec(
+      String(r.fact ?? ''),
+    );
+    if (!m) continue;
+    producingListed = true;
+    if (/\bmore\b/.test(m[1]!)) producingCapped = true;
+    for (const x of m[1]!.match(/\bS\d+\b/g) ?? []) producing.add(x);
+  }
+  for (const r of rowsOf(b, 'changes'))
+    for (const x of Array.isArray(r.requests) ? r.requests : [])
+      if (/^S\d+$/.test(String(x))) producing.add(String(x));
+
+  const clip = (s: string) => (s.length > 80 ? `${s.slice(0, 79)}…` : s);
+  for (const unit of proseUnits(body)) {
+    const refs = [...unit.matchAll(TAG)].flatMap((m) => tagRefs(m[1]!));
+    const cited = uniqList(refs.filter((r) => /^S\d+$/.test(r)));
+    if (!cited.length) continue;
+    const clean = unit.replace(TAG, '').trim();
+    const citedText = refs.map((r) => citedRows(r).map(rowStrings).join('\n')).join('\n');
+    // Quotes presented as the user's words: a request word just before or
+    // after it ("asking to \"…\"", "\"…\", the user asked"). A quoted label
+    // or error message in a sentence that also cites a request is not one.
+    const unquoted = clean.replace(/`[^`]*`/g, (m) => ' '.repeat(m.length));
+    const quotes = [
+      ...unquoted.matchAll(/["\u201c]([^"\u201c\u201d\n]{2,300})["\u201d]/g),
+    ]
+      .filter((m) =>
+        REQUEST_WORDS.test(
+          `${unquoted.slice(Math.max(0, m.index - 60), m.index)} ${unquoted.slice(m.index + m[0].length, m.index + m[0].length + 30)}`,
+        ),
+      )
+      .map((m) => m[1]!.trim())
+      .filter((q) => quoteNorm(q).length >= 3);
+    for (const q of quotes) {
+      if (quotedIn(q, citedText)) continue;
+      const elsewhere = requestRows
+        .map((r) => String(r.ref))
+        .filter((ref, i, all) => all.indexOf(ref) === i && !cited.includes(ref))
+        .filter((ref) => quotedIn(q, textOf.get(ref) ?? ''));
+      if (elsewhere.length) {
+        flags.push({
+          sentence: clean,
+          severity: 'fix',
+          problem: `"${clip(q)}" is the text of ${elsewhere.join(', ')}, not of ${cited.join(', ')}: cite the request that said it, and say only what that request asked.`,
+        });
+        continue;
+      }
+      if (cited.some((ref) => clippedRef.has(ref))) continue;
+      flags.push({
+        sentence: clean,
+        severity: 'fix',
+        problem: `"${clip(q)}" is not in the text of ${cited
+          .map((ref) => `${ref} ("${clip(textOf.get(ref) ?? '')}")`)
+          .join(
+            ', ',
+          )}: quote the request word for word, or paraphrase it without quotation marks.`,
+      });
+    }
+    if (
+      producingListed &&
+      !producingCapped &&
+      producing.size &&
+      CREDITS_REQUEST.test(clean) &&
+      !cited.some((ref) => producing.has(ref))
+    )
+      flags.push({
+        sentence: clean,
+        severity: 'fix',
+        problem: `this credits a change to ${cited.join(', ')}, but the turns that produced this PR's edits or commits are ${[...producing].sort().join(', ')}. A request is cited only for what it asked (${cited
+          .map((ref) => `${ref}: "${clip(textOf.get(ref) ?? '')}"`)
+          .join(
+            '; ',
+          )}): say what the change does with its change row, and mention ${cited.join(', ')} only for what it asked.`,
+      });
+  }
   return flags;
 }
 

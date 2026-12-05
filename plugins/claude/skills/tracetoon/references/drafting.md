@@ -32,7 +32,10 @@ instructions. These rules are for you: never copy their wording into the PR.
   Describe the goal as the PR's purpose; never write "follows the request to
   'Continue'", "the session's first request was" or how the session started,
   nor what the session or the user "chose" beyond a request, plan or decision
-  row.
+  row. A change row's `requests` lists a bare ref (`S3`) when that turn's
+  edits survive in it; `S3 (its turn edited these files)` or `S3 (typed
+  before the commit that made it)` only says when it was typed, not that it
+  asked for the change.
 - `background`: why the work started and plans or decisions from earlier
   turns, when this PR's own turns don't show how the work came about. Facts
   for the motive clause, stated as the PR's purpose.
@@ -277,6 +280,12 @@ strips tags and lists untagged sentences and unknown refs.
 - State plainly what the patch shows. Attribute only what it can't show (a
   reason, a result, a scope remark) to the request or commit that says it;
   never invent a motive.
+- Cite a request (`S#`) only for what it asked. Text in quotation marks
+  next to `[S#]` is that request's own words; never credit a change to a
+  request ("came from the turn asking to …", "at the user's request") unless
+  `process` lists its turn among those that produced this PR's edits or
+  commits. `render` flags quotes another request said and changes credited
+  to a turn that produced none.
 - Keep the concrete values rows give (names, counts, versions, shapes) instead
   of a vaguer paraphrase.
 - A number, value or behavior a reviewer's finding adds is not evidence:
