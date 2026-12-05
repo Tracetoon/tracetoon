@@ -85,7 +85,10 @@ export interface ScanOpts extends OutOpts {
 }
 
 export function scanCmd(cwd: string, opts: ScanOpts): void {
-  const { truth, matches } = scan(cwd, { base: opts.base, noGh: opts.offline });
+  const { truth, matches, unreadable } = scan(cwd, {
+    base: opts.base,
+    noGh: opts.offline,
+  });
   const rows = matches.map((m) => ({
     session: m.session.sessionId,
     agent: m.session.agent,
@@ -97,9 +100,18 @@ export function scanCmd(cwd: string, opts: ScanOpts): void {
   }));
   emit(
     opts,
-    { head: truth.head, base: truth.base, commits: truth.commits.length, sessions: rows },
+    {
+      head: truth.head,
+      base: truth.base,
+      commits: truth.commits.length,
+      sessions: rows,
+      ...(unreadable.length ? { unreadable } : {}),
+    },
     () => {
-      const head = `${truth.head} -> ${truth.base}: ${truth.commits.length} commit(s), ${truth.files.length} file(s)`;
+      const head = [
+        `${truth.head} -> ${truth.base}: ${truth.commits.length} commit(s), ${truth.files.length} file(s)`,
+        ...unreadable,
+      ].join('\n');
       if (!rows.length) return `${head}\nNo agent sessions found for this repository.`;
       return [
         head,
@@ -158,7 +170,7 @@ export function digestCmd(
   shared?: ScanResult,
   display = true,
 ) {
-  const { truth, matches } =
+  const { truth, matches, unreadable } =
     shared ??
     scan(cwd, { base: opts.base ?? (opts.run ? storedBase(cwd, opts.run) : undefined), noGh: opts.offline });
   let layout;
@@ -200,6 +212,11 @@ export function digestCmd(
     budgetTokens: opts.budget ?? config.budgetTokens,
     enrich: graphEnricher(truth, graph, verification, search),
   });
+  // A store that couldn't be read hides sessions; tell the user and the drafter.
+  const scrub = makeScrubber([truth.toplevel]);
+  const unreadableNotes = unreadable.map((u) => scrub.text(u));
+  for (const note of unreadableNotes)
+    for (const d of [digest, full]) if (!d.notes.includes(note)) d.notes.push(note);
   try {
     recordTiming(run, 'digest-extraction', extractionMs);
     recordTiming(run, 'digest-projection', projectionMs);
@@ -315,7 +332,16 @@ export function digestCmd(
           .filter(Boolean)
           .join('\n'),
     );
-  return { truth, run, digest, full, captured, graph: graph.graph, brief };
+  return {
+    truth,
+    run,
+    digest,
+    full,
+    captured,
+    graph: graph.graph,
+    brief,
+    unreadable: unreadableNotes,
+  };
 }
 
 export function expandCmd(
@@ -616,6 +642,7 @@ export function prepareCmd(cwd: string, given: DigestOpts & PlanOptions) {
     throw new UserError((e as Error).message);
   }
   const prepared = digestCmd(cwd, opts, shared, false);
+  const { unreadable } = prepared;
   const context = contextCmd(cwd, { ...opts, run: prepared.run.id }, prepared, false);
   if (plan) saveReviewPlan(prepared.run, plan);
   else plan = loadReviewPlan(prepared.run);
@@ -723,10 +750,13 @@ export function prepareCmd(cwd: string, given: DigestOpts & PlanOptions) {
       contextPath: join(prepared.run.dir, 'context.json'),
       comic: context.context.comic.expectation,
       ...context.context.contribution,
+      // Also in digest.json's notes, for the drafter.
+      ...(unreadable.length ? { unreadable } : {}),
     },
     () =>
       [
         `Run ${prepared.run.id}: digest, context and role-packets.json prepared from one snapshot.`,
+        ...unreadable,
         next
           ? `Next: ${next}`
           : comicPart(prepared.run.id, context.context.comic.expectation)

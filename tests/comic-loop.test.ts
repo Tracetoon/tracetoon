@@ -137,6 +137,62 @@ describe('comic loop', () => {
     expect(s.used.judgeCalls).toBe(4);
   });
 
+  test('a check answer with prMeaning and issues nested in gates is lifted, then validated', async () => {
+    const run = await runDir();
+    archiveCandidate(run, script, true);
+    await clearMisread(run);
+    await comicLoopCmd(run, quiet);
+    writeFileSync(
+      join(run.dir, 'judge', 'observe-c1', 'result.json'),
+      JSON.stringify({
+        panels: ['a red square'],
+        text: [],
+        apparentChange: 'unclear',
+        mechanism: {
+          state: 'none-identifiable',
+          visibleSituation: 'red',
+          devices: [],
+          essentialClues: [],
+          interpretation: 'none',
+        },
+        scores: Object.fromEntries(
+          BLIND_DIMENSIONS.map((d) => [d, { state: 'assessed', score: 4, reason: 'r' }]),
+        ),
+      }),
+    );
+    comicLoopImportCmd(run, { task: 'observe:c1', agentId: 'a1', ...quiet });
+    await comicLoopCmd(run, quiet);
+    const result = join(run.dir, 'judge', 'check-c1', 'result.json');
+    const nested = (gate: string) =>
+      JSON.stringify({
+        gates: {
+          ...Object.fromEntries(GATES.map((g) => [g, { state: 'pass', reason: 'r' }])),
+          factualIntegrity: { state: gate, reason: 'r' },
+          prMeaning: { state: 'assessed', score: 4, reason: 'r' },
+          issues: [],
+        },
+      });
+    // Lifting never hides a bad gate: validation still names it.
+    writeFileSync(result, nested('maybe'));
+    expect(() => comicLoopImportCmd(run, { task: 'check:c1', agentId: 'a2', ...quiet })).toThrow(
+      /gates\.factualIntegrity\.state/,
+    );
+    // A failing gate imports as a failing gate (here also one brace short, as real checkers sent).
+    writeFileSync(result, nested('fail').slice(0, -1));
+    comicLoopImportCmd(run, { task: 'check:c1', agentId: 'a3', ...quiet });
+    let c = loadLoop(run)!.candidates.find((x) => x.id === 'c1')!;
+    expect(c.check!.gates.factualIntegrity.state).toBe('fail');
+    expect(Object.keys(c.check!.gates)).toEqual([...GATES]);
+    expect(c.check!.prMeaning).toMatchObject({ score: 4 });
+    expect(c.check!.issues).toEqual([]);
+    // A balanced nested answer that passes is lifted and kept.
+    writeFileSync(result, nested('pass'));
+    comicLoopImportCmd(run, { task: 'check:c1', agentId: 'a4', ...quiet });
+    c = loadLoop(run)!.candidates.find((x) => x.id === 'c1')!;
+    expect(c.check!.gates.factualIntegrity.state).toBe('pass');
+    expect(Object.keys(c.check!).sort()).toEqual(['gates', 'issues', 'prMeaning']);
+  });
+
   test('render counting starts the budget', async () => {
     const run = await runDir();
     noteRender(run);

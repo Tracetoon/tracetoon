@@ -25,7 +25,7 @@ import type {
   TraceSession,
 } from '../../trace/types.ts';
 import { sawToolCall, sawUnknownTool } from '../../trace/toolCalls.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 type CommandRecord = Extract<TraceRecord, { kind: 'command' }>;
@@ -193,17 +193,7 @@ const within = (dir: string, root: string) => {
 };
 
 function query<T>(db: string, sql: string, ...params: unknown[]): T[] {
-  try {
-    const handle = openReadOnly(db);
-    if (!handle) return [];
-    try {
-      return handle.all<T>(sql, ...params);
-    } finally {
-      handle.close();
-    }
-  } catch {
-    return [];
-  }
+  return withStore<T[]>(db, [], (handle) => handle.all<T>(sql, ...params));
 }
 
 export const crushAdapter: TraceAdapter = {
@@ -220,6 +210,7 @@ export const crushAdapter: TraceAdapter = {
         ),
       0,
     ),
+  problem: () => storeProblem(...projects().map((p) => p.db)),
   discover(q) {
     const out: SessionRef[] = [];
     for (const p of projects()) {

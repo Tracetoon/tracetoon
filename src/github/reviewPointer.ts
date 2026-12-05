@@ -44,6 +44,23 @@ const FENCE = /^\s{0,3}(`{3,}|~{3,})/;
 const TOKEN = /\[`([^`\n]+)`\]\([^)\s]*\)|\[[^\]\n]*\]\([^)\n]*\)|`([^`\n]+)`/g;
 const IDENT = /^[A-Za-z_$][\w$]*$/;
 
+/**
+ * A link this module put into the body, with the verified parts it was built
+ * from. The leak scan sets aside exactly these URLs (see `ownLinkUrl`): a
+ * permalink holds a commit id and a diff anchor holds a path hash, neither of
+ * them secret, but the opaque-token filter can't tell them from one.
+ */
+export type ReviewLink = ReviewLinkParts & { url: string };
+export type ReviewLinkParts =
+  | {
+      kind: 'blob';
+      repo: string;
+      revision: string;
+      path: string;
+      lines?: ReviewPointerRange;
+    }
+  | { kind: 'diff'; repo: string; prNumber: number; path: string };
+
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const looksLikePath = (t: string) =>
   !/\s/.test(t) && (t.includes('/') || /\.[A-Za-z0-9]+$/.test(t)) && SAFE_PATH.test(t);
@@ -52,6 +69,33 @@ const encodePath = (path: string) => path.split('/').map(encodeURIComponent).joi
 /** GitHub's anchor for a file in a PR's "Files changed" view. */
 export function diffAnchor(path: string): string {
   return `diff-${createHash('sha256').update(path).digest('hex')}`;
+}
+
+const blobUrl = (repo: string, revision: string, path: string) =>
+  `https://github.com/${repo}/blob/${revision}/${encodePath(path)}`;
+const lineFragment = (r: ReviewPointerRange) =>
+  r.start === r.end ? `L${r.start}` : `L${r.start}-L${r.end}`;
+const isLine = (n: unknown) => Number.isInteger(n) && (n as number) > 0;
+
+/**
+ * The URL a link entry stands for, rebuilt from its parts after checking each
+ * one again; undefined when any part is not what the linker could have made.
+ * The leak scan exempts a link only when this equals the URL it was handed, so
+ * a hand-typed lookalike, another repository or commit, or an anchor that is
+ * not the SHA-256 of the linked path is never set aside.
+ */
+export function ownLinkUrl(link: ReviewLinkParts): string | undefined {
+  if (!REPO_RE.test(link.repo) || !SAFE_PATH.test(link.path)) return undefined;
+  if (link.kind === 'diff') {
+    if (!isLine(link.prNumber)) return undefined;
+    return `https://github.com/${link.repo}/pull/${link.prNumber}/files#${diffAnchor(link.path)}`;
+  }
+  if (!SHA_RE.test(link.revision)) return undefined;
+  const base = blobUrl(link.repo, link.revision, link.path);
+  if (!link.lines) return base;
+  const { start, end } = link.lines;
+  if (!isLine(start) || !isLine(end) || end < start) return undefined;
+  return `${base}#${lineFragment(link.lines)}`;
 }
 
 /** Whether `line` declares `name` (never a call or a use of it). */
@@ -105,6 +149,7 @@ function linkLine(
   line: string,
   opts: ReviewPointerOptions,
   read: (p: string) => string | undefined,
+  record: (link: ReviewLinkParts) => string | undefined,
 ): string {
   const tokens: Token[] = [];
   for (const m of line.matchAll(TOKEN)) {
@@ -118,17 +163,16 @@ function linkLine(
     });
   }
   const isPath = tokens.map((t) => looksLikePath(t.text));
-  const blobUrl = (path: string) =>
-    `https://github.com/${opts.repo}/blob/${opts.revision}/${encodePath(path)}`;
+  const repo = opts.repo!;
   const replacements = new Map<Token, string>();
   tokens.forEach((t, i) => {
     if (t.linked) return;
     if (isPath[i]) {
       if (read(t.text) === undefined) return;
       const url = opts.prNumber
-        ? `https://github.com/${opts.repo}/pull/${opts.prNumber}/files#${diffAnchor(t.text)}`
-        : blobUrl(t.text);
-      replacements.set(t, `[\`${t.text}\`](${url})`);
+        ? record({ kind: 'diff', repo, prNumber: opts.prNumber, path: t.text })
+        : record({ kind: 'blob', repo, revision: opts.revision, path: t.text });
+      if (url) replacements.set(t, `[\`${t.text}\`](${url})`);
       return;
     }
     // A symbol belongs to the nearest file named after it on the line.
@@ -141,9 +185,14 @@ function linkLine(
     if (source === undefined) return;
     const range = declarationRange(source, name);
     if (!range) return;
-    const lines =
-      range.start === range.end ? `L${range.start}` : `L${range.start}-L${range.end}`;
-    replacements.set(t, `[\`${t.text}\`](${blobUrl(path)}#${lines})`);
+    const url = record({
+      kind: 'blob',
+      repo,
+      revision: opts.revision,
+      path,
+      lines: range,
+    });
+    if (url) replacements.set(t, `[\`${t.text}\`](${url})`);
   });
   let out = '';
   let from = 0;
@@ -162,7 +211,23 @@ function linkLine(
  * trustworthy, so a useful pointer can still be published as plain text.
  */
 export function linkReviewPointer(body: string, opts: ReviewPointerOptions): string {
-  if (!opts.repo || !REPO_RE.test(opts.repo) || !SHA_RE.test(opts.revision)) return body;
+  return linkReviewPointerWithLinks(body, opts).body;
+}
+
+/**
+ * `linkReviewPointer`, also reporting each link it inserted, built only from
+ * the verified repository, the submitted commit, a path readable at that
+ * commit and the declaration's line numbers. Links already in the body and
+ * names left as plain text are not reported.
+ */
+export function linkReviewPointerWithLinks(
+  body: string,
+  opts: ReviewPointerOptions,
+): { body: string; links: ReviewLink[] } {
+  const links: ReviewLink[] = [];
+  const unchanged = { body, links };
+  if (!opts.repo || !REPO_RE.test(opts.repo) || !SHA_RE.test(opts.revision))
+    return unchanged;
   if (
     opts.prNumber !== undefined &&
     !(Number.isInteger(opts.prNumber) && opts.prNumber > 0)
@@ -184,8 +249,13 @@ export function linkReviewPointer(body: string, opts: ReviewPointerOptions): str
       continue;
     }
     if (fence || !POINTER_LINE.test(lines[i]!)) continue;
-    lines[i] = linkLine(lines[i]!, opts, read);
-    return lines.join('\n');
+    const record = (link: ReviewLinkParts) => {
+      const url = ownLinkUrl(link);
+      if (url) links.push({ ...link, url });
+      return url;
+    };
+    lines[i] = linkLine(lines[i]!, opts, read, record);
+    return { body: lines.join('\n'), links };
   }
-  return body;
+  return unchanged;
 }

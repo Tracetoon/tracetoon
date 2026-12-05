@@ -121,7 +121,7 @@ const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');
 
 /** The reviewer reference text from the skill folder next to this runtime. */
 function referenceText(lens?: ReviewLens): string {
-  const dir = process.env.TRACETOON_SKILL_DIR || skillDir();
+  const dir = skillDir();
   const name = lens ? `reviewer-lens-${lens}.md` : 'reviewer-lean.md';
   const path = dir ? join(dir, 'references', name) : undefined;
   if (!path || !existsSync(path))

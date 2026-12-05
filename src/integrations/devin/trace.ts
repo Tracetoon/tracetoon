@@ -23,7 +23,7 @@ import type {
   TraceSession,
 } from '../../trace/types.ts';
 import { sawToolCall, sawUnknownTool } from '../../trace/toolCalls.ts';
-import { openReadOnly } from '../../util/sqlite.ts';
+import { openReadOnly, storeProblem, withStore } from '../../util/sqlite.ts';
 
 type Obj = Record<string, any>;
 type CommandRecord = Extract<TraceRecord, { kind: 'command' }>;
@@ -149,39 +149,18 @@ export const devinAdapter: TraceAdapter = {
   id: 'devin',
   label: 'Devin',
   home: () => (existsSync(dbPath()) ? devinDataDir() : undefined),
-  count() {
-    if (!existsSync(dbPath())) return 0;
-    try {
-      const db = openReadOnly(dbPath());
-      if (!db) return 0;
-      try {
-        return Number(
-          db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0,
-        );
-      } finally {
-        db.close();
-      }
-    } catch {
-      return 0;
-    }
-  },
+  count: () =>
+    withStore(dbPath(), 0, (db) =>
+      Number(db.all<{ n: number }>('select count(*) as n from sessions')[0]?.n ?? 0),
+    ),
+  problem: () => storeProblem(dbPath()),
   discover(query) {
-    if (!existsSync(dbPath())) return [];
-    let rows: Row[] = [];
-    try {
-      const db = openReadOnly(dbPath());
-      if (!db) return [];
-      try {
-        rows = db.all<Row>(
-          'select id, working_directory, last_activity_at from sessions where last_activity_at >= ?',
-          Math.floor(query.sinceMs / 1000),
-        );
-      } finally {
-        db.close();
-      }
-    } catch {
-      return [];
-    }
+    const rows = withStore<Row[]>(dbPath(), [], (db) =>
+      db.all<Row>(
+        'select id, working_directory, last_activity_at from sessions where last_activity_at >= ?',
+        Math.floor(query.sinceMs / 1000),
+      ),
+    );
     return rows
       .filter(
         (r) => query.all || query.roots.some((root) => within(r.working_directory, root)),
