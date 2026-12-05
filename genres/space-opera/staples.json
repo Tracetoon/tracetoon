@@ -13,7 +13,9 @@
       "the drive only kicks in after someone thumps the console in exactly the right spot",
       "the co-pilot quietly admits the drive was taken apart for maintenance and never put back",
       "the jump finally fires and moves them about three metres",
-      "the captain insists it isn't the ship's fault while it coughs smoke"
+      "the captain insists it isn't the ship's fault while it coughs smoke",
+      "the pilot boasts the drive has never once failed, and the last panel shows him repeating the boast to the boarding party that has caught up",
+      "the captain shouts 'punch it!' a third time, and the co-pilot answers by holding up the lever, which has come off in her hand"
     ],
     "topics": [
       "startup",
@@ -66,7 +68,9 @@
       "full battle stations because a single indicator turned yellow",
       "nobody can switch the alert off, so the crew lives in red light for a week",
       "an officer asks whether the emergency is really worth changing the bulb for",
-      "the alert colours escalate past red into shades nobody has a name for"
+      "the alert colours escalate past red into shades nobody has a name for",
+      "the captain promises the next red alert will be for something serious, and the last panel shows red alert because the snack dispenser jammed",
+      "with klaxons screaming, the tactical officer dryly reports the threat is a moth on the sensor dish and asks whether to arm torpedoes"
     ],
     "topics": [
       "alert*",
@@ -114,7 +118,9 @@
       "full reverse only makes the engines louder",
       "the crew hides under the floor plates and the search team finds an empty ship",
       "the beam grabs the wrong thing: an asteroid, a cargo crate, the snack cart",
-      "someone has to sneak off and switch it off at a control panel perched over a bottomless shaft"
+      "someone has to sneak off and switch it off at a control panel perched over a bottomless shaft",
+      "the captain boasts they've cut every last tie to the enemy station, and the last panel shows one forgotten tow cable on their tail fin reeling them back in",
+      "the captured pilot demands to be let go, and the hangar officer dryly hands him the contract he signed, with the beam clause underlined"
     ],
     "topics": [
       "lock-in",
@@ -163,7 +169,9 @@
       "the one-in-a-million shot misses because someone already patched the weak point",
       "the weak point is helpfully marked with a glowing sign",
       "a crew member insists the enemy is a rock, and rocks don't have weak points",
-      "the pilot switches off the targeting computer and then can't find the switch to turn it back on"
+      "the pilot switches off the targeting computer and then can't find the switch to turn it back on",
+      "the admiral boasts the weak point was patched last week, and the last panel shows the patch itself glowing as the new weak point",
+      "the hotshot brags it's a one-in-a-million shot, and the gunner dryly notes the port is the size of a hangar door"
     ],
     "topics": [
       "single point of failure",
@@ -362,7 +370,9 @@
       "the abort button has an 'out of order' sign on it",
       "the countdown stops at one second, every single time",
       "two officers must speak their codes in unison and keep getting out of sync",
-      "the voice keeps counting politely after it has been cancelled"
+      "the voice keeps counting politely after it has been cancelled",
+      "the captain boasts he can abort with one secret code, and the last panel shows him reading it off a sticky note while the voice politely waits",
+      "as the voice announces ten seconds to self-destruct, the engineer remarks dryly that this ship has been ten seconds from exploding since the day it was built"
     ],
     "topics": [
       "countdown",
@@ -415,7 +425,9 @@
       "the power comes from life support, then the lights, then the coffee machine",
       "the engineer swears she can't give any more, then gives more",
       "the shields hold at one percent and the captain treats it as a victory",
-      "the power gets diverted to entirely the wrong system"
+      "the power gets diverted to entirely the wrong system",
+      "the captain demands every last scrap of power for the shields, and the last panel shows the crew pedalling exercise bikes wired into the console",
+      "the captain orders more power to the shields, and the engineer dryly asks whether he'd rather give up life support or his chair's massage setting"
     ],
     "topics": [
       "resource*",
@@ -565,7 +577,9 @@
       "one punch to the console fixes what the engineer couldn't",
       "everyone calls it junk and it outruns the shiny fleet anyway",
       "the ship only starts if someone sweet-talks it",
-      "half the parts are labelled 'temporary' and have been for years"
+      "half the parts are labelled 'temporary' and have been for years",
+      "the captain swears the tape patch is only until the next port, and the last panel shows a museum plaque, decades later, honouring the same patch, still holding",
+      "a visitor sneers that the ship runs on tape and luck, and the mechanic answers dryly that the luck is load-bearing"
     ],
     "topics": [
       "workaround*",
@@ -583,8 +597,8 @@
     ],
     "series": [
       "Star Wars",
+      "Star Wars: The Force Awakens",
       "Firefly",
-      "Cowboy Bebop",
       "Farscape",
       "Spaceballs",
       "Star Trek: Deep Space Nine",
@@ -617,7 +631,9 @@
       "the robot navigator reads out the odds and nobody wants to hear them",
       "the pursuers clip rocks one by one while the heroes don't look back",
       "the pilot swears it's a shortcut",
-      "the safest rock to hide on turns out to be nothing of the sort"
+      "the safest rock to hide on turns out to be nothing of the sort",
+      "the pilot swears she knows every rock in this field by name, and the last panel shows her cheerfully introducing the pursuers to one of them as they bump to a stop against it",
+      "the navigator reads out the odds of surviving, the pilot asks for the odds of him being quiet, and he gives her a precise number"
     ],
     "topics": [
       "dodg*",
@@ -764,7 +780,9 @@
       "asked for tea, the dispenser produces a cup of something that is technically a beverage",
       "the computer reads out fifty failed systems before mentioning the important one",
       "'open the doors' opens every door on the ship, including the airlocks",
-      "the computer has been on its own for so long it insists it's fine"
+      "the computer has been on its own for so long it insists it's fine",
+      "the captain shows off that the computer now follows orders exactly as spoken, and the last panel shows every door on the ship snapping shut in rhythm because he said 'make it snappy'",
+      "told to 'kill the lights', the computer replies dryly that it would rather try talking to them first"
     ],
     "topics": [
       "parse*",
@@ -915,7 +933,9 @@
       "everyone lurches left except one officer who lurches right",
       "a console explodes over a minor bump and someone asks who designs these",
       "the crew rehearses lurching in perfect time",
-      "they finally get seatbelts and nobody wears them"
+      "they finally get seatbelts and nobody wears them",
+      "the captain boasts the new stabilisers mean nobody will ever lurch again, and the last panel shows the whole crew lurching anyway, out of habit, while the bridge stays perfectly still",
+      "after the whole bridge throws itself sideways, the helm officer dryly points out they are still parked in the docking bay"
     ],
     "topics": [
       "crash*",
@@ -1164,7 +1184,9 @@
       "the two blades get tangled together",
       "the duel goes on so long cleaning robots mop around them",
       "one duellist's blade is noticeably shorter and he's sensitive about it",
-      "someone ends the duel by simply unplugging the catwalk lights"
+      "someone ends the duel by simply unplugging the catwalk lights",
+      "the challenger vows the duel will be over in one stroke, and the last panel shows both duellists dozing back to back with their blades still crossed",
+      "the villain ignites a blade twice the length of the hero's and boasts about it, and the hero dryly points at the low ceiling it is now stuck in"
     ],
     "topics": [
       "conflict*",
@@ -1183,7 +1205,7 @@
     "series": [
       "Star Wars",
       "Halo",
-      "Mobile Suit Gundam",
+      "Warhammer 40,000",
       "Mass Effect 3",
       "Spaceballs",
       "Futurama"
@@ -1213,7 +1235,9 @@
       "a whole squad misses a target that is standing still",
       "the one trooper who finally aims well knocks off his own commander's hat",
       "the troopers blame the helmets",
-      "a trooper bumps his head on a doorframe on the way in"
+      "a trooper bumps his head on a doorframe on the way in",
+      "the sergeant boasts his squad finally passed marksmanship, and the last panel shows the framed certificate on the wall, ringed with scorch marks and not one on it",
+      "a trooper blames his helmet for the miss, so his squadmate dryly takes his own helmet off, fires, and misses by exactly the same distance"
     ],
     "topics": [
       "flaky",
@@ -1263,7 +1287,9 @@
       "the charge takes so long the heroes have time to argue about the plan",
       "the commander's victory speech runs longer than the charge",
       "it fires at last and hits the wrong moon",
-      "after firing, the whole ship goes dark for a full minute"
+      "after firing, the whole ship goes dark for a full minute",
+      "the commander promises the weapon will be ready in a moment, and the last panel shows him grey-bearded and still watching the same charge bar",
+      "the villain gloats that the weapon is at ninety-nine percent, and a technician answers flatly that it has said ninety-nine percent for the last hour"
     ],
     "topics": [
       "compile time*",
@@ -1280,17 +1306,18 @@
       "wall time"
     ],
     "series": [
-      "Space Battleship Yamato",
       "Star Wars",
-      "Super Dimension Fortress Macross",
-      "Legend of the Galactic Heroes",
-      "Mobile Suit Gundam SEED",
+      "Rogue One",
+      "Star Wars: The Force Awakens",
+      "Star Trek: Nemesis",
+      "Independence Day",
       "Star Trek: The Original Series"
     ],
     "sources": [
-      "https://allthetropes.org/wiki/Wave_Motion_Gun",
       "https://en.wikipedia.org/wiki/Death_Star",
-      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+      "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens",
+      "https://en.wikipedia.org/wiki/Star_Trek:_Nemesis",
+      "https://en.wikipedia.org/wiki/Independence_Day_(1996_film)"
     ],
     "suits": [
       "galactic emperor",
@@ -1430,8 +1457,8 @@
       "Star Trek: First Contact",
       "Halo",
       "Mass Effect 2",
-      "Battlestar Galactica",
-      "Legend of the Galactic Heroes"
+      "Battlestar Galactica (2004)",
+      "Babylon 5"
     ],
     "sources": [
       "https://allthetropes.org/wiki/Boarding_Party",
@@ -1611,7 +1638,9 @@
       "the anomaly makes everyone speak in rhyme until it's solved",
       "the fix is to reverse the polarity of something, anything",
       "it vanishes the moment anyone tries to measure it",
-      "everything returns to normal and nobody ever mentions it again"
+      "everything returns to normal and nobody ever mentions it again",
+      "the science officer promises the anomaly can't follow them out of the nebula, and the last panel shows it sitting politely in the captain's chair",
+      "the captain demands a full explanation of the anomaly, and the science officer answers 'it's an anomaly', which turns out to be the whole report"
     ],
     "topics": [
       "anomal*",
@@ -1661,7 +1690,9 @@
       "the whole squadron launches except the one fighter still being refuelled",
       "the call to arms arrives during the only nap anyone has had in days",
       "the launch rail fires a pilot off before she's strapped in",
-      "everyone launches and nobody knows where the enemy is"
+      "everyone launches and nobody knows where the enemy is",
+      "the squadron leader boasts her pilots launch in under a minute, and the last panel shows the whole squadron already out among the stars, waiting for her",
+      "a pilot sprints past shouting that he was born ready, and the deck chief answers by silently holding up the fuel hose still plugged into his fighter"
     ],
     "topics": [
       "deploy*",
@@ -1678,10 +1709,10 @@
       "hotfix release*"
     ],
     "series": [
-      "Battlestar Galactica",
+      "Battlestar Galactica (1978)",
+      "Battlestar Galactica (2004)",
       "Star Wars",
-      "Super Dimension Fortress Macross",
-      "Space Battleship Yamato",
+      "Space: Above and Beyond",
       "Wing Commander",
       "Babylon 5"
     ],
@@ -1792,5 +1823,226 @@
       "starship captain"
     ],
     "offered": false
+  },
+  {
+    "id": "ray-gun-duel",
+    "name": "The ray-gun duel",
+    "what": "Two rivals square off across a crater with finned, bulb-nosed ray guns and trade crackling zig-zag beams that never quite connect, until one gun runs dry.",
+    "cues": [
+      "two finned ray pistols with glowing bulb muzzles",
+      "crackling zig-zag beams crossing in mid-air",
+      "duellists ducking behind jagged moon rocks",
+      "a huge ringed planet hanging in the sky"
+    ],
+    "jokeHandles": [
+      "both duellists boast their gun is faster, and the last panel shows the two beams meeting in the middle and fizzling into one sad spark",
+      "the villain's mighty disintegrator blast only leaves the hero sooty and blinking, and he dryly asks whether that was the full charge",
+      "after ten paces the duellists find they've walked right round a tiny moon and are back nose to nose",
+      "the duel pauses so both sides can politely swap batteries"
+    ],
+    "topics": [
+      "latency",
+      "response time*",
+      "time to first*",
+      "first byte",
+      "faster",
+      "speedup",
+      "speed-up",
+      "p95",
+      "p99",
+      "slow request*",
+      "tail latenc*",
+      "quick draw"
+    ],
+    "series": [
+      "Flash Gordon (1936 serial)",
+      "Buck Rogers (1939 serial)",
+      "Duck Dodgers in the 24½th Century",
+      "Forbidden Planet",
+      "Lost in Space",
+      "Star Trek: The Original Series"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raygun",
+      "https://en.wikipedia.org/wiki/Duck_Dodgers_in_the_24%C2%BDth_Century"
+    ],
+    "suits": []
+  },
+  {
+    "id": "bubble-helmet-spacewalk",
+    "name": "The bubble-helmet spacewalk",
+    "what": "Someone has to step outside the rocket in a glass fishbowl helmet and clomping magnetic boots to fix something on the hull, held by a single safety line, which of course comes loose.",
+    "cues": [
+      "a round glass fishbowl helmet with a little antenna on top",
+      "chunky magnetic boots clamped to the hull plating",
+      "a single safety line snaking back to the airlock",
+      "a spacewalker drifting off with arms windmilling"
+    ],
+    "jokeHandles": [
+      "the spacewalker boasts the safety line is triple-knotted, and the last panel shows the knot holding perfectly while the other end floats free",
+      "a crewmate rescues the drifter by riding a spare oxygen tank like a rocket, and overshoots him twice",
+      "after a long, careful spacewalk to fix the antenna, someone inside notices it was simply switched off",
+      "a newcomer refuses to take his helmet off in a room full of perfectly good air, and a crewmate answers by sipping tea right next to him"
+    ],
+    "topics": [
+      "keepalive",
+      "keep-alive",
+      "heartbeat*",
+      "tether*",
+      "disconnect*",
+      "reconnect*",
+      "dropped connection*",
+      "connection drop*",
+      "websocket*",
+      "offline",
+      "network partition",
+      "lifeline"
+    ],
+    "series": [
+      "Destination Moon",
+      "Dan Dare",
+      "Futurama",
+      "Toy Story",
+      "Prometheus"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Destination_Moon_(film)",
+      "https://scifiinterfaces.com/category/meta/topics/spacesuits/"
+    ],
+    "suits": []
+  },
+  {
+    "id": "jet-pack-chase",
+    "name": "The jet-pack chase",
+    "what": "Hero and villain blast through the sky on sputtering rocket packs, weaving between spires and cliff faces, until one pack coughs out at exactly the wrong moment.",
+    "cues": [
+      "a rocket pack with twin flaming exhausts",
+      "a figure in a flight helmet steering by leaning into the turn",
+      "a pursuer close behind trailing a ribbon of smoke",
+      "a last sputtering puff from one exhaust"
+    ],
+    "jokeHandles": [
+      "the villain boasts his pack is the fastest in the galaxy, and the last panel shows him rocketing straight past the hero, the getaway ship and the horizon",
+      "the hero's pack runs dry mid-chase and he finishes on foot, still holding the heroic flying pose",
+      "both sides keep bumping into the same tower because neither has worked out the steering",
+      "the hero shouts that he can't shake them, and a dry voice over the comm reminds him the pack has a reverse"
+    ],
+    "topics": [
+      "catch up",
+      "catch-up",
+      "behind main",
+      "out of sync",
+      "resync*",
+      "rebase*",
+      "fast-forward",
+      "polling",
+      "lagging",
+      "replication lag",
+      "keep up",
+      "pursu*"
+    ],
+    "series": [
+      "Buck Rogers (1939 serial)",
+      "King of the Rocket Men",
+      "Radar Men from the Moon",
+      "Lost in Space",
+      "Star Wars: Return of the Jedi",
+      "The Mandalorian",
+      "Halo: Reach"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Jet_Pack",
+      "https://en.wikipedia.org/wiki/Jet_pack"
+    ],
+    "suits": []
+  },
+  {
+    "id": "emperors-arena",
+    "name": "The evil emperor's arena",
+    "what": "Captured heroes are thrown into the tyrant's arena to face a monster or his champion while the emperor lounges on a balcony above, ready with a thumbs-down.",
+    "cues": [
+      "a sand-floored arena ringed by a roaring crowd",
+      "the emperor lounging on a high balcony with a goblet",
+      "a hulking beast bursting out of a portcullis gate",
+      "the hero gripping a borrowed spear and scanning for an exit"
+    ],
+    "jokeHandles": [
+      "the emperor boasts his champion has never lost, and the last panel shows the champion and the hero sitting together on the sand sharing a snack, refusing to fight",
+      "the emperor thunders 'who can save you now?' and a crewmate in the stands answers with a polite raised hand",
+      "the fearsome beast only charges because the hero is standing on its favourite toy",
+      "the hero wins by reading the arena rules more carefully than the emperor ever did"
+    ],
+    "topics": [
+      "stress test*",
+      "load test*",
+      "benchmark*",
+      "contest",
+      "competition",
+      "leaderboard*",
+      "eval*",
+      "bake-off",
+      "tournament",
+      "arena",
+      "gladiator",
+      "survival test*"
+    ],
+    "series": [
+      "Flash Gordon (1936 serial)",
+      "Flash Gordon (1980 film)",
+      "Star Trek: The Original Series",
+      "Star Wars: Episode II – Attack of the Clones",
+      "Star Wars: Return of the Jedi",
+      "Thor: Ragnarok"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gladiator_Games",
+      "https://en.wikipedia.org/wiki/Flash_Gordon_(serial)"
+    ],
+    "suits": []
+  },
+  {
+    "id": "serial-cliffhanger",
+    "name": "To be continued: the serial cliffhanger",
+    "what": "The chapter ends with the hero in certain doom, a rocket nosediving or the walls closing in, under a giant 'TO BE CONTINUED', and the next chapter's recap reveals an escape nobody saw last time.",
+    "cues": [
+      "a giant 'TO BE CONTINUED' caption card",
+      "a hero clinging to a ledge as spiked walls close in",
+      "a rocket ship nosediving in a trail of sparks",
+      "a 'CHAPTER TWO' title card"
+    ],
+    "jokeHandles": [
+      "the narrator swears there is no escape, and the next chapter opens with the hero calmly stepping out of a door that wasn't there last week",
+      "the recap shows the hero jumping clear a full minute before the crash, while everyone was watching the crash",
+      "the hero pins a note to the deathtrap reading 'back next chapter'",
+      "the villain waits through the whole recap so he can finish his gloating speech"
+    ],
+    "topics": [
+      "to be continued",
+      "follow-up*",
+      "followup*",
+      "part 1",
+      "part one",
+      "part 2",
+      "stacked",
+      "split into",
+      "wip",
+      "draft",
+      "next pr",
+      "todo*"
+    ],
+    "series": [
+      "Flash Gordon (1936 serial)",
+      "Buck Rogers (1939 serial)",
+      "Radar Men from the Moon",
+      "King of the Rocket Men",
+      "Doctor Who",
+      "Star Trek: The Next Generation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serial_film",
+      "https://allthetropes.org/wiki/Cliffhanger_Copout",
+      "https://en.wikipedia.org/wiki/Flash_Gordon_(serial)"
+    ],
+    "suits": []
   }
 ]

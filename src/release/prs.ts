@@ -9,7 +9,7 @@
  * comments and images removed, mentions defused) and never read as
  * instructions.
  */
-import { gh } from '../util/exec.ts';
+import { gh, git } from '../util/exec.ts';
 import { defuseMentions, humanPart, regionContent } from '../github/body.ts';
 import { repoArgs } from '../github/target.ts';
 import { firstParentCommits, type RangeCommit, type ReleaseRange } from './boundary.ts';
@@ -30,6 +30,8 @@ export interface ReleasedPr {
   source: 'gh' | 'git';
   /** A later commit in the release reverts this PR's commit. */
   reverted?: true;
+  /** Where most of its changed lines are (`src/comic`, `docs`), for grouping without labels. */
+  area?: string;
 }
 
 export interface ReleasePrs {
@@ -206,5 +208,37 @@ export function releasedPrs(
   );
   for (const p of prs)
     if ([...reverted].some((r) => p.commit.startsWith(r) || r.startsWith(p.commit))) p.reverted = true;
+  for (const p of prs) {
+    const area = prArea(cwd, p.commit);
+    if (area) p.area = area;
+  }
   return { prs, direct, warnings };
+}
+
+/** Generated, vendored and lock files say nothing about what a PR is about; tests follow their code. */
+const NOT_AREA =
+  /^(?:plugins|dist|build|vendor|node_modules|tests?|__tests__|spec)\/|(?:^|\/)(?:llms[^/]*\.txt|[^/]*\.lock|package-lock\.json|bun\.lockb?|[^/]*\.generated\.[^/]+)$|^docs\/agents\//;
+
+/** A path's area: two levels under src/, lib/, packages/ or apps/, else its top folder. */
+export function areaOf(path: string): string | undefined {
+  if (NOT_AREA.test(path)) return undefined;
+  const parts = path.split('/');
+  if (parts.length < 2) return undefined;
+  if (/^(?:src|lib|packages|apps)$/.test(parts[0]!) && parts.length > 2) return `${parts[0]}/${parts[1]}`;
+  return parts[0];
+}
+
+/** The area with the most changed lines in the commit that brought a PR in (local git only). */
+function prArea(cwd: string, sha: string): string | undefined {
+  const r = git(cwd, ['diff', '--numstat', '--no-renames', `${sha}^1`, sha]);
+  if (!r.ok) return undefined;
+  const weight = new Map<string, number>();
+  for (const line of r.stdout.split(/\r?\n/)) {
+    const [add, del, path] = line.split('\t');
+    const area = path ? areaOf(path) : undefined;
+    if (!area) continue;
+    const n = (Number(add) || 0) + (Number(del) || 0) || 1;
+    weight.set(area, (weight.get(area) ?? 0) + n);
+  }
+  return [...weight].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0]?.[0];
 }

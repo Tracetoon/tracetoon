@@ -500,48 +500,43 @@
       "look": "Design recipe: an ordinary ginger tabby cat with a blue collar and a round tag, usually curled in the captain's chair, its ears flattening a full panel before any danger arrives.",
       "core": "The ship's cat who senses danger first, survives every disaster, and may be smarter than anyone aboard.",
       "variants": [
-        "Genetically enhanced ship's cat with an unexpected talent for hacking",
+        "Fussy ship's cat adopted by the most logical crewmate, who writes it terrible poetry",
         "Ginger ship's cat who survives everything",
         "Telepathic ship's cat in a tiny space helmet who runs station security"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters",
-        "https://cowboybebop.fandom.com/wiki/Ein",
         "https://en.wikipedia.org/wiki/Alien_(film)",
         "https://memory-alpha.fandom.com/wiki/Spot",
+        "https://en.wikipedia.org/wiki/Data_(Star_Trek)",
         "https://en.wikipedia.org/wiki/Cosmo_the_Spacedog",
-        "note: v2 decides one body for every variant: the ginger cat (two of four anchors); the dog anchors' talents became personalities",
-        "note: v2 decides one body for every variant: the ginger cat (two of four anchors); the dog anchors' talents became personalities"
+        "note: v2 decides one body for every variant: the ginger cat (two of three anchors); the dog anchor's talent became a personality",
+        "note: western-only pass removed the corgi 'data dog' anchor and its hacking variant; the replacement variant nods to the android's poem-writing cat"
       ]
     },
     "P29": {
       "base": "humanoid alien",
-      "presentation": "A sleek, dangerous humanoid with deep blue skin, bold darker blue stripe markings from the cheekbones down to the jaw, a long white braid, and a cybernetic left forearm of dull steel. Dark fitted armour.",
+      "presentation": "A sleek, dangerous humanoid with deep blue skin, a close-cropped crest of copper-red hair, and a cybernetic left forearm of dull steel. Dark fitted armour with one heavy shoulder plate, and a full-face armoured helmet carried under the right arm.",
       "notOnPage": [
         "cat ears, a cat face or whiskers",
         "fur or a tail",
         "a revealing outfit",
         "a bald blue head with a metal plate over one side of the skull and black leathers (one character's exact design)",
-        "a collar with a bell"
+        "blue-grey clan armour with a T-shaped visor helmet and a jetpack (one character's exact design)"
       ],
-      "look": "Design recipe: sleek and dangerous, with deep blue skin, bold darker stripes from cheekbone to jaw, a long white braid and a dull steel cybernetic forearm. Dark fitted armour and one weapon always visible.",
+      "look": "Design recipe: sleek and dangerous, with deep blue skin, a close-cropped copper-red crest, a dull steel cybernetic forearm, dark fitted armour with one heavy shoulder plate, an armoured helmet tucked under one arm, and one weapon always visible.",
       "variants": [
         "Estranged cyborg sister who wants to beat her sibling at everything",
         "Ex-enemy officer stranded with the escapees who teaches them to fight",
-        "Loud, ravenous ex-envoy with superhuman strength who chased the ship and stayed"
+        "Exiled warrior-noble who signs on only to win back the blade the lead now carries"
       ],
       "confidence": "medium",
       "sources": [
         "https://en.wikipedia.org/wiki/Nebula_(Marvel_Cinematic_Universe)",
         "https://marvelcinematicuniverse.fandom.com/wiki/Nebula",
         "https://en.wikipedia.org/wiki/List_of_Farscape_characters",
-        "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
-        "https://outlawstar.fandom.com/wiki/Aisha_Clan-Clan",
-        "https://outlawstar.fandom.com/wiki/Ctarl-Ctarl",
-        "note: the Aisha Clan-Clan appearance section lists dark skin, a white braid, a headband, a belled collar and a cheek marking, but no cat ears or tail; her feline side is a moon-triggered beast form, so the recipe's cat ears were dropped",
-        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines the anchors' tells (blue skin and a cybernetic arm, a white braid and a cheek marking) in one body",
-        "note: v2 moves this archetype from the human base to the humanoid-alien base and combines the anchors' tells (blue skin and a cybernetic arm, a white braid and a cheek marking) in one body"
+        "https://en.wikipedia.org/wiki/Bo-Katan_Kryze",
+        "note: western-only pass removed the anime anchor, so the white braid and cheek stripes it contributed are gone; the body now combines the cyborg anchor's blue skin and steel arm with the Mandalorian anchor's red hair and helmet carried under the arm"
       ]
     },
     "P32": {
@@ -583,7 +578,7 @@
       "look": "Design recipe: a large four-armed creature built into a control nest, with a wide crest-shaped head, a broad face with large dark eyes, mottled teal-and-sand hide, and glowing threads linking it to the ship's walls. Every arm busy at once.",
       "variants": [
         "Many-armed navigator bonded to a living ship",
-        "Nest-bound navigator who also cooks for the crew, four pans at once",
+        "Nest-bound navigator who murmurs the ship's status like poetry and is always right",
         "Nest-bound navigator who folds space in a trance"
       ],
       "confidence": "high",
@@ -591,12 +586,11 @@
         "https://farscape.fandom.com/wiki/Pilot_(species)",
         "https://farscape.fandom.com/wiki/Pilot_(Moya)",
         "https://en.wikipedia.org/wiki/List_of_Farscape_characters",
-        "https://outlawstar.fandom.com/wiki/Melfina",
-        "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
         "https://en.wikipedia.org/wiki/Spacing_Guild",
         "https://dune.fandom.com/wiki/Guild_Navigator",
+        "https://en.battlestarwiki.org/wiki/Hybrid",
         "note: v2 decides one body for every variant: the nest-bound creature; the human-looking pod navigator was dropped",
-        "note: v2 decides one body for every variant: the nest-bound creature; the human-looking pod navigator was dropped"
+        "note: western-only pass removed the anime navigator-chef anchor and her cooking variant; the new tank-bound ship-mind anchor gives the murmured-status variant, drawn on the same nest-bound body"
       ]
     },
     "P39": {
@@ -748,16 +742,16 @@
       "variants": [
         "Lilac-skinned strategist who names the rebels' next move from a carving of their home world",
         "Cold governor of the planet-killer station who holds the enforcer's leash",
-        "Proud enemy supreme commander who later fights beside the hero ship he respects"
+        "Lilac-skinned enemy general who quotes the hero's own classic poets back at them mid-battle"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Grand_Admiral_Thrawn",
         "https://starwars.fandom.com/wiki/Chiss",
         "https://en.wikipedia.org/wiki/Grand_Moff_Tarkin",
-        "https://yamato.fandom.com/wiki/Abelt_Desler",
-        "note: v2 moves this archetype from the human base to the humanoid-alien base: two of three anchors have coloured skin; the lilac colour and eye markings are an original composite, and the human option was dropped",
-        "note: v2 moves this archetype from the human base to the humanoid-alien base: two of three anchors have coloured skin; the lilac colour and eye markings are an original composite, and the human option was dropped"
+        "https://en.wikipedia.org/wiki/Star_Trek_VI:_The_Undiscovered_Country",
+        "note: v2 moves this archetype from the human base to the humanoid-alien base; the lilac colour and eye markings are an original composite, and the human option was dropped",
+        "note: western-only pass replaced the anime supreme-commander anchor with a Shakespeare-quoting alien general, so two of three anchors are still non-human; the 'fights beside the hero ship' variant became the poet-quoting general"
       ]
     },
     "N04": {
@@ -1230,6 +1224,686 @@
         "https://futurama.fandom.com/wiki/Lord_Nibbler",
         "note: v2 decides one body for every variant: the fluffballs; the tentacled cat and the caped critter became personalities",
         "note: v2 decides one body for every variant: the fluffballs; the tentacled cat and the caped critter became personalities"
+      ]
+    },
+    "M29": {
+      "base": "human",
+      "presentation": "A human adult patrol pilot with a strong jaw and neatly parted brown hair, standing parade-ground straight. A pressed, high-collared slate-blue uniform with broad white shoulder flashes and a wide white belt. Under one arm he holds a large clear round goldfish-bowl space helmet, plainly glass and as wide as his shoulders; a finned ray pistol with ring-shaped cooling fins sits in a hip holster.",
+      "notOnPage": [
+        "a modern opaque visor helmet or full powered armour",
+        "a skin-tight costume or a cape",
+        "a sneer, a smirk, or a drawn gun pointed at a fleeing enemy",
+        "a light-green military uniform beside a rotund orderly sidekick (one comic hero's exact costume and pairing)"
+      ],
+      "look": "Design recipe: upright, square-jawed patrol pilot with neatly parted hair, a pressed high-collared slate-blue uniform with broad white shoulder flashes, a clear goldfish-bowl space helmet tucked under one arm and a finned ray pistol holstered on the hip. Setting: a launch pad with a winged, fin-tailed rocket ship.",
+      "core": "A square-jawed patrol pilot of the rocket-ship age keeps the space lanes safe with an ace pilot's hands and an unbreakable word of honour, and refuses to win any fight unfairly.",
+      "variants": [
+        "Lantern-jawed patrol colonel who returns the villain's dropped ray gun mid-duel",
+        "Earnest academy cadet who recites the patrol's code of honour to pirates",
+        "Crisp silver-haired commodore who still salutes every enemy flagship before engaging"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dan_Dare",
+        "https://en.wikipedia.org/wiki/Space_Patrol_(1950_TV_series)",
+        "https://en.wikipedia.org/wiki/Tom_Corbett,_Space_Cadet",
+        "note: decides one body for every variant: the slate-blue uniform, finned pistol and goldfish-bowl helmet carried under the arm so the face stays readable; slate blue avoids the anchor hero's green"
+      ]
+    },
+    "M30": {
+      "base": "human",
+      "presentation": "A wiry older human woman with a shock of wild white hair and huge round brass goggles pushed up into it. A long, flapping rust-brown coat with bulging pockets bristling with tools, coiled wires and a spare antenna. In one hand she waves a crackling homemade gadget as long as her forearm, brass and copper, with a small spinning dish on top and sparks at the tip.",
+      "notOnPage": [
+        "a very long striped knitted scarf with a floppy hat (one time traveller's exact look)",
+        "a bow tie with a tweed jacket, or a question-mark umbrella (other incarnations' exact looks)",
+        "a blue police box (one ship's exact design)",
+        "a gun, a ray pistol or any weapon in her hands",
+        "a sleek, factory-built starship"
+      ],
+      "look": "Design recipe: wiry older inventor with wild white hair, big round brass goggles pushed up, a long flapping rust-brown coat stuffed with tools and wires, and a crackling forearm-long brass gadget with a spinning dish. Behind her: a hand-riveted ship built from a boiler and a garden shed, with fins.",
+      "core": "A brilliant, eccentric inventor who built a starship in a shed wanders the galaxy with bewildered companions, walks into every crisis without authority, and takes charge because nobody else has a plan.",
+      "variants": [
+        "Wild-haired professor who built a rocket in the back garden and talked two strangers into the test flight",
+        "Ancient wanderer whose battered cabinet of a ship is far bigger inside than out",
+        "Absent-minded engineer who offers sweets to warlords and lectures robots on manners"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Who",
+        "https://en.wikipedia.org/wiki/The_Doctor_(Doctor_Who)",
+        "https://en.wikipedia.org/wiki/Hans_Zarkov",
+        "note: decides one body for every variant: an older woman inventor with wild white hair, brass goggles, the rust-brown coat and the dish gadget; the ship is a homemade shed-and-boiler build so it can't read as one series' police box"
+      ]
+    },
+    "M31": {
+      "base": "human",
+      "presentation": "A sturdy middle-aged human woman with dark hair pinned up and a steady, slightly tired smile, in a quilted, padded expedition jumpsuit of faded orange with silver piping and big padded knees. A towering expedition backpack rises above her head with a folding survey dish, a rolled tent and a big water flask strapped to it. She carries a large clipboard with a chore chart.",
+      "notOnPage": [
+        "a skin-tight silver catsuit",
+        "matching silver spacesuits on the whole family beside a flying-saucer-shaped lander (one series' exact look)",
+        "a rifle aimed at a creature",
+        "an apron, a rolling pin or other housewife gag props"
+      ],
+      "look": "Design recipe: sturdy middle-aged parent with pinned-up hair, a padded faded-orange expedition jumpsuit with silver piping, a towering backpack with a folding survey dish and rolled tent, and a big clipboard chore chart. Setting: a camp ringed by a glowing perimeter fence on a jungle world.",
+      "core": "A scientist parent commands a colonist family's expedition to a far world and runs every alien emergency like the household: a calm voice, a chore rota, and nobody leaves the table until it's sorted.",
+      "variants": [
+        "Calm biochemist mother who grows a vegetable garden inside the energy-fence perimeter",
+        "Astrophysicist father who commands the colony ship and still checks that everyone brushed their teeth",
+        "Aerospace-engineer mother who rewires the crashed lander between family meetings"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lost_in_Space",
+        "https://en.wikipedia.org/wiki/Space_Family_Robinson",
+        "https://en.wikipedia.org/wiki/Lost_in_Space_(2018_TV_series)",
+        "note: decides one body for every variant: the scientist mother in the padded orange jumpsuit with the towering backpack and clipboard; orange replaces the anchor family's silver suits"
+      ]
+    },
+    "M32": {
+      "base": "robot",
+      "presentation": "A towering robot a head taller than any human: a barrel chest of battered gunmetal plating, broad flared shoulders, thick stumpy legs and big two-fingered pincer claws on jointed arms. Its head is a clear glass dome full of small spinning lights, and a wide chest grille glows when it speaks. No face, no skin, no hair.",
+      "notOnPage": [
+        "a human face, eyes or mouth",
+        "glowing red eyes or a menacing stance",
+        "a black ribbed body with ring-shaped ears and stacked-sphere legs (one film robot's exact design)",
+        "bellows-tube arms, a glass bubble head and tank treads together (one TV robot's exact design)",
+        "guns or blades built into the arms"
+      ],
+      "look": "Design recipe: a towering gunmetal robot with a barrel chest, flared shoulders, stumpy legs and big pincer claws; a clear glass dome head full of spinning lights and a chest grille that glows when it speaks. Arms raised and flailing as it sounds the alarm.",
+      "core": "A huge, immensely strong robot guards its crew, announces every danger at full volume, and is forbidden by its deepest programming from ever harming anyone.",
+      "variants": [
+        "Stately guardian robot that brews any substance from a sample and refuses every order to fight",
+        "Boxy survey robot that flails its arms and bellows warnings at its young charge",
+        "Dented old guardian unit that plays guitar for the family at night and computes the odds of every plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Robby_the_Robot",
+        "https://en.wikipedia.org/wiki/Robot_(Lost_in_Space)",
+        "note: decides one body for every variant: gunmetal barrel body, flared shoulders, stumpy legs, pincer claws and the glass dome; it mixes both anchors' recognisers without either robot's exact silhouette"
+      ]
+    },
+    "M33": {
+      "base": "human",
+      "presentation": "A human adult adventurer with an outdoorsy tan and close-cropped dark hair, in a practical rust-orange flight suit. A large finned twin-jet rocket pack on his back and a chest harness carrying a big round countdown dial, the size of a dinner plate, over his heart. He holds a long alien ray rifle.",
+      "notOnPage": [
+        "a red-and-white costume with a finned helmet (one comic hero's exact costume)",
+        "a bare-chested sword-and-loincloth warrior (one pulp hero's exact look)",
+        "a see-through ghost body, or half the body missing",
+        "a superhero cape or chest emblem"
+      ],
+      "look": "Design recipe: tanned, close-cropped adventurer in a rust-orange flight suit with a large finned twin-jet rocket pack, a dinner-plate countdown dial on a chest harness, a long alien ray rifle.",
+      "core": "An ordinary professional from Earth is the greatest hero of a distant world, but only until the teleport beam that carries him there fades and drags him home mid-adventure.",
+      "variants": [
+        "Earth archaeologist who breaks alien sieges by reading their ancient ruins before the beam fades",
+        "Ex-soldier who wakes on a dying red planet as its greatest swordsman and keeps waking up back home",
+        "Surveyor who plans every alien rescue around the beam timetable and still runs out of time mid-sentence"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adam_Strange",
+        "https://www.cosmicteams.com/profiles/adamstrange.htm",
+        "https://en.wikipedia.org/wiki/John_Carter_of_Mars",
+        "note: decides one body for every variant: the rust-orange flight suit, finned rocket pack and big chest dial; the shimmer is kept faint because a strong glow may be drawn as a ghost, so the dial carries the timer joke"
+      ]
+    },
+    "M34": {
+      "base": "humanoid alien",
+      "presentation": "A compact upright humanoid alien who stands chest-high to the humans, covered in short dense sandy-grey fur with a cream muzzle and chest. Two tall upright ears as long as his forearms, a twitching nose, big hands, big boots and a short tufted tail. A battered brown flight jacket with a high captain's collar and a bandolier of glowing power cells. He carries a huge cannon over one shoulder, nearly as long as he is tall.",
+      "notOnPage": [
+        "green fur with a ship captain's uniform (two comic rabbit-like heroes' exact colouring)",
+        "a raccoon face mask and ringed tail (one comic hero's exact design)",
+        "an animal on all fours, or a plush-toy cartoon face",
+        "buck teeth, a carrot or a cartoon mascot grin",
+        "a fully human face with animal ears added"
+      ],
+      "look": "Design recipe: compact furry humanoid alien, chest-high to the humans, with sandy-grey fur, a cream muzzle, tall upright ears as long as his forearms and a short tufted tail; battered brown flight jacket with a high captain's collar, a bandolier of power cells, and a huge cannon over one shoulder nearly as long as he is tall.",
+      "core": "A cocky, fast-talking furry alien captains a scrappy frigate, outflies and outguns far bigger enemies, and believes there is no problem a heavier cannon can't solve.",
+      "variants": [
+        "Stiff-backed frigate captain who leads a scrappy crew against an empire of bullying invaders",
+        "Wisecracking long-eared spacer who defends a farm world with flying kicks and twin blasters",
+        "Grizzled gunsmith captain who rebuilds the galley cooker into a cannon"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bucky_O%27Hare",
+        "https://www.starwars.com/news/who-is-jaxxon",
+        "https://en.wikipedia.org/wiki/Rocket_Raccoon",
+        "note: decides one body for every variant: sandy-grey fur, forearm-long upright ears, chest height and the shoulder cannon; sandy grey avoids two anchors' green fur, and the realistic face keeps him a person rather than a mascot"
+      ]
+    },
+    "M35": {
+      "base": "human",
+      "presentation": "A lean human man with intense eyes and untidy dark curls, in a faded grey escaped-convict jumpsuit with a big black stencilled prisoner number across the chest and back, under a long, battered brown coat with the sleeves pushed up. Over one shoulder he carries a pole with a rolled, hand-painted cloth banner; his other fist is raised mid-speech.",
+      "notOnPage": [
+        "a black studded leather tunic with a bracelet communicator (one rebel crew's exact costume)",
+        "a clean officer's uniform with medals",
+        "the flag or symbol of any real country or political movement",
+        "a prison collar, chains or shackles"
+      ],
+      "look": "Design recipe: lean, curly-haired idealist in a faded grey convict jumpsuit with a big stencilled number, a long battered brown coat with pushed-up sleeves, a rolled hand-painted banner on a pole over one shoulder and a fist raised mid-speech, often standing on a cargo crate.",
+      "core": "A framed dissident rallies a crew of convicts, thieves and mercenaries against a galactic tyranny, and has to win every argument with his own crew before he gets to fight the enemy.",
+      "variants": [
+        "Framed dissident who steals an alien warship and leads a crew of escaped convicts against the regime",
+        "Earnest farmer who recruits a band of mercenaries to defend his home world, paying only in food and shelter",
+        "Silver-tongued ex-politician who signs up smugglers and thieves for a revolution they keep trying to quit"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blake%27s_7",
+        "https://en.wikipedia.org/wiki/Roj_Blake",
+        "https://en.wikipedia.org/wiki/Battle_Beyond_the_Stars",
+        "note: decides one body for every variant: the escaped convict with the stencilled jumpsuit, long coat and banner pole; the farmer and politician become personalities"
+      ]
+    },
+    "M36": {
+      "base": "human",
+      "presentation": "A wiry, slightly hunched human man with a worried, mobile face and quick hands, peering round a doorframe. A padded, quilted mustard jerkin over a striped shirt, soft-soled boots, a safecracker's stethoscope around his neck, and a huge iron ring of keys and lockpicks as big as a dinner plate hanging from his belt.",
+      "notOnPage": [
+        "a cartoon burglar's eye-mask, striped jersey and swag bag (a stock cartoon costume)",
+        "a black ninja-style stealth suit",
+        "a sinister sneer or a raised weapon",
+        "a top hat, a cape or any other stage-villain costume"
+      ],
+      "look": "Design recipe: wiry, hunched thief with a worried face, a quilted mustard jerkin over a striped shirt, a safecracker's stethoscope around the neck and a dinner-plate iron ring of keys and lockpicks on the belt, half-hidden behind a doorframe.",
+      "core": "The galaxy's finest lock-breaker can crack any vault, cell and security grid, and would much rather stay with the ship while braver people go through the doors he opens.",
+      "variants": [
+        "Scruffy petty thief who bought a low aptitude rating so nobody would ever give him responsibility",
+        "Melodramatic stowaway doctor that schemes to abandon the crew and keeps saving them by accident",
+        "Nervous young burglar who can crack any security grid but cannot open a jar under pressure"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vila_Restal",
+        "https://en.wikipedia.org/wiki/Dr._Zachary_Smith",
+        "note: decides one body for every variant: the hunched thief with the giant key ring and stethoscope; the stowaway doctor becomes a personality"
+      ]
+    },
+    "M37": {
+      "base": "human",
+      "presentation": "A tall, composed older human woman with silver hair in a severe bun and an unreadable face. An ankle-length navy-blue naval greatcoat with a double row of big brass buttons and gold cuff rings, a peaked white admiral's cap tucked under one arm, and a long thin pointer stick in her gloved hand. She stands with her back to the main viewscreen, facing her officers.",
+      "notOnPage": [
+        "blue skin, glowing red eyes and a white uniform together (one alien grand admiral's exact design)",
+        "lavender-dyed hair with a draped floor-length gown (one vice admiral's exact look)",
+        "teacups, saucers or sugar cubes laid out as a battle map",
+        "a holographic battle display or a wrist screen",
+        "a sneer or a raised fist"
+      ],
+      "look": "Design recipe: tall older admiral with silver hair in a severe bun, an ankle-length navy greatcoat with a double row of big brass buttons, a peaked white cap under one arm and a long pointer stick, standing calmly with her back to the battle while her officers panic. Role prop: a big paper battle chart whose arrows point the wrong way.",
+      "core": "A veteran fleet commander wins battles with manoeuvres so unorthodox that her own crew thinks she has lost her mind, and never explains the plan until it has already worked.",
+      "variants": [
+        "Silver-haired vice admiral whose 'cowardly' evacuation plan was the only one that could work",
+        "Grizzled cruiser captain famous for an impossible slingshot manoeuvre around a moon",
+        "Newly promoted commodore whose superiors keep reprimanding the tactics that keep winning"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi",
+        "https://en.wikipedia.org/wiki/Amilyn_Holdo",
+        "https://en.wikipedia.org/wiki/Jacob_Keyes",
+        "https://en.wikipedia.org/wiki/Thrawn_(novel)",
+        "note: decides one body for every variant: a human older woman in the brass-buttoned greatcoat with cap and pointer; human, not alien, so she never reads as the icy enemy grand admiral"
+      ]
+    },
+    "M38": {
+      "base": "human",
+      "presentation": "An athletic human woman in a fighter's stance with a high, tight ponytail, in a sleeveless dark armoured vest, fingerless gloves, cargo trousers and scuffed boots. A long collapsible shock-lance rests across both shoulders like a yoke, crackling blue at both tips; a chain of bright orange restraint cuffs hangs from her belt, and a big folded paper warrant sticks out of the vest.",
+      "notOnPage": [
+        "a fully enclosed helmet or heavy plate armour",
+        "a long duster, a toothpick and a big revolver",
+        "a skin-tight catsuit",
+        "a huge cat companion at her side (one comic hunter's exact look)",
+        "a glowing wrist screen showing the warrant"
+      ],
+      "look": "Design recipe: athletic warrant agent with a high ponytail, sleeveless dark armoured vest, fingerless gloves and cargo trousers; a long shock-lance across both shoulders crackling at the tips, a chain of bright orange restraint cuffs on the belt, and a big folded paper warrant in the vest.",
+      "core": "A licensed bounty hunter who serves warrants for a neutral guild always brings her target in, and keeps discovering that the target is someone she will end up flying with.",
+      "variants": [
+        "Neutral guild agent whose first warrant of the season names her partner's brother",
+        "Freelance hunter who keeps adopting the people he's paid to bring in",
+        "Mismatched pair of bounty hunters who end up founding a team with the bounty they were chasing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Killjoys_(TV_series)",
+        "https://en.wikipedia.org/wiki/List_of_Killjoys_episodes",
+        "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+        "https://en.wikipedia.org/wiki/Saga_(comics)",
+        "note: decides one body for every variant: unhelmeted, unarmoured except the vest, with the shock-lance yoke, cuffs and paper warrant, so she never reads as the helmeted creed hunter or the retired duster-coated drifter"
+      ]
+    },
+    "M39": {
+      "base": "human",
+      "presentation": "A young human man with a growing-out buzz cut, strong shoulders and a lost, polite expression, in a padded grey stasis-pod jumpsuit with a big stencilled black number across the chest. His body sits in a ready fighting crouch; in one fist he clutches an oversized crumpled wanted poster showing his own face.",
+      "notOnPage": [
+        "a hooded robe with a masked helmet (one game's dark lord's exact look)",
+        "bandages around the head or visible injuries",
+        "a sinister grin or glowing eyes",
+        "a prison uniform with chains"
+      ],
+      "look": "Design recipe: young sleeper with a growing-out buzz cut and a lost, polite face, a padded grey stasis jumpsuit with a big stencilled number, a ready fighting crouch, and an oversized crumpled wanted poster of his own face in one fist. Setting: a dock wall plastered with the same poster.",
+      "core": "A stranger wakes from a stasis pod with no memory, decides to be a decent person, and keeps discovering that the galaxy remembers him as one of its most feared criminals.",
+      "variants": [
+        "Sleeper who wakes on a stolen gunship with five other strangers and a hold full of weapons",
+        "Amnesiac soldier who learns he was the warlord the whole war was fought against",
+        "Construction worker who learns from a recording of his own voice that he was a secret agent"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dark_Matter_(2015_TV_series)",
+        "https://en.wikipedia.org/wiki/Revan",
+        "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
+        "note: decides one body for every variant: the sleeper in the numbered stasis jumpsuit holding his own wanted poster; the poster is the main recogniser and a natural surface for lettering"
+      ]
+    },
+    "M40": {
+      "base": "robot",
+      "presentation": "A tall, lanky humanoid droid built from mismatched machine parts: a heavy yellow loader arm on the left, a slender white arm on the right, long grey racing legs and a dented blue chest plate with a hand-painted slogan, all joined with visible welds. A round sensor head with one big glowing amber lens. She holds a hand-built megaphone up to the lens.",
+      "notOnPage": [
+        "human skin, hair or a human face",
+        "a box-shaped trash-compactor robot with binocular eyes on treads (one animated robot's exact design)",
+        "glowing red eyes or a menacing stance",
+        "chains or shackles",
+        "the flag or symbol of any real political movement"
+      ],
+      "look": "Design recipe: tall, lanky patchwork droid with a yellow loader arm, a slender white arm, grey racing legs and a dented blue chest plate with a hand-painted slogan, visible welds, one big amber lens, and a hand-built megaphone held up to it. Freed machines crowd the background.",
+      "core": "A scrap-built droid navigator campaigns for machine freedom in every port, and every machine she liberates joins her crew with opinions of its own.",
+      "variants": [
+        "Scrap-assembled navigator droid who starts a revolt in the mines while her crew is trying to sneak out",
+        "Small dented cleaning robot who accidentally frees a whole ward of faulty robots and gains an army",
+        "Converted service droid who has already freed the ship's coffee machine, which now refuses to work weekends"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.starwars.com/databank/l3-37",
+        "https://en.wikipedia.org/wiki/Solo:_A_Star_Wars_Story",
+        "https://en.wikipedia.org/wiki/WALL-E",
+        "note: decides one body for every variant: the tall patchwork droid with three mismatched colours, one amber lens and the megaphone; the colour-blocked limbs are the silhouette tell"
+      ]
+    },
+    "M41": {
+      "base": "human",
+      "presentation": "A regal older human woman with silver hair swept into an elaborate twist and heavy gold statement earrings, in a sweeping floor-length draped wrap of deep emerald silk with a long trailing end thrown over one shoulder. She holds a large crystal goblet in one hand and stands perfectly upright with a gracious, knowing smile.",
+      "notOnPage": [
+        "a white senatorial gown with short cropped auburn hair (one senator's exact look)",
+        "a crown, a tiara or a throne",
+        "a weapon in her hand",
+        "written swear words in speech balloons (angry symbols only)"
+      ],
+      "look": "Design recipe: regal older stateswoman with a silver twist of hair, heavy gold earrings, a sweeping floor-length emerald drape with a trailing end over one shoulder, and a crystal glass from the state banquet in one hand. Setting: tall windows over a capital city of spires.",
+      "core": "A senior senator runs a secret war from behind a gala smile: gracious and grandmotherly in public, profane and ruthless the moment the door closes.",
+      "variants": [
+        "Undersecretary who swears like a dockworker at admirals and dotes on her grandchildren",
+        "Polished senator who hosts galas as cover while secretly funding the rebellion",
+        "Ancient chairwoman who naps through every debate and wins every vote"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chrisjen_Avasarala",
+        "https://www.inverse.com/article/30550-avasarala-fbombs-swearing-the-expanse-season-2-finale",
+        "https://en.wikipedia.org/wiki/Mon_Mothma",
+        "note: decides one body for every variant: the older stateswoman in the emerald drape with the reception glass; the profanity is drawn only as comic-strip symbols"
+      ]
+    },
+    "M42": {
+      "base": "human",
+      "presentation": "An eager young human woman with a sunburnt face, dark hair tied back under a battered field cap and big magnifier goggles pushed up on the cap. A dusty khaki canvas field jacket with many pockets, a brush in the top pocket, and an enormous backpack bristling with scroll tubes, rolled paper rubbings and a folding spade. She holds a glowing carved alien relic, bigger than her head, up in both hands.",
+      "notOnPage": [
+        "a brown fedora, leather jacket and bullwhip together (one film adventurer's exact look)",
+        "blue skin with scalloped tentacle-crests on the head (one alien scholar's exact look)",
+        "a tank top with twin thigh-holstered pistols (one game adventurer's exact look)",
+        "glowing eyes or possession by the relic",
+        "a holographic display of the inscription"
+      ],
+      "look": "Design recipe: eager, sunburnt young scholar in a battered field cap with magnifier goggles, a dusty khaki field jacket with a brush in the pocket, an enormous backpack of scroll tubes and rubbings, and a glowing carved relic bigger than her head held up in both hands. Setting: a ruin wall covered in alien glyphs that has just started to glow.",
+      "core": "A brilliant scholar of vanished alien civilisations reads every ancient warning fluently, explains exactly why the relic must not be touched, and then grabs it anyway.",
+      "variants": [
+        "Rogue archaeologist who sells what she digs up and switches employers whenever the price is right",
+        "Earnest linguist who opens an ancient gate by reading its symbols and keeps wandering off to read more walls",
+        "Century-old alien scholar, thought young by her people, who knows more about the vanished precursors than anyone alive"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Aphra",
+        "https://en.wikipedia.org/wiki/Daniel_Jackson_(Stargate)",
+        "https://en.wikipedia.org/wiki/Liara_T%27Soni",
+        "note: decides one body for every variant: a human young woman with the field cap, goggles, scroll-tube backpack and held relic; the alien scholar becomes a personality so the body stays one design"
+      ]
+    },
+    "P46": {
+      "base": "robot",
+      "presentation": "A knee-high robot dog: a rounded, barrel-shaped cream-and-copper body on hidden wheels, a long snout with a short blaster barrel set in its tip, two big rotating dish-shaped ears, and a springy coiled-metal tail. A strip of lights along its back blinks while it calculates.",
+      "notOnPage": [
+        "fur, a real dog's face or a tongue",
+        "standing upright, or human hands",
+        "a grey box body with a side readout screen and a whip-antenna tail (one robot dog's exact design)",
+        "a furry costume with an animal visible inside",
+        "a snarling attack-dog pose or bared metal teeth"
+      ],
+      "look": "Design recipe: a knee-high robot dog with a rounded cream-and-copper barrel body on hidden wheels, a long snout tipped with a short blaster barrel, two big rotating dish ears and a springy coiled tail. It stops dead at every step and doorsill.",
+      "core": "A dog-shaped robot companion with a computer for a brain, who knows the answer to everything, tracks any scent across a planet, and is utterly defeated by a flight of stairs.",
+      "variants": [
+        "Pedantic robot hound who knows everything and corrects its owner's grammar mid-chase",
+        "Robot puppy built to comfort a grieving child, now the best tracker on the ship",
+        "Battered old robot dog who sniffs out hidden doors and refuses to admit it is lost"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/K9_(Doctor_Who)",
+        "https://en.battlestarwiki.org/wiki/Muffit_II",
+        "note: decides one body that mixes the anchors' tells (rotating ears, coil tail, snout blaster) on a rounded barrel body, avoiding the boxy robot dog's exact shape"
+      ]
+    },
+    "P47": {
+      "base": "human",
+      "presentation": "A lean, very still human woman with grey-streaked dark hair slicked back into a tight low knot, in a long black high-collared coat over sleek dark armour plates and black gloves, a long-barrelled sniper rifle slung across her back, and a small potted plant cradled in the crook of one arm.",
+      "notOnPage": [
+        "a revealing or skin-tight outfit",
+        "green skin with cheek markings and dark hair fading to red (one character's exact design)",
+        "blood, bodies or a kill tally",
+        "a sinister villain's smirk"
+      ],
+      "look": "Design recipe: lean and very still, grey-streaked hair slicked into a low knot, a long black high-collared coat over sleek dark armour, black gloves, a long sniper rifle across the back, and a small potted plant in the crook of one arm.",
+      "core": "The deadliest person in the galaxy, retired and on the run, who joins the crew for a hot meal and a place to hide, and keeps finding that peace and quiet require the old skills.",
+      "variants": [
+        "Weary grey-streaked killer with a price on her head who signs on for a meal and a place to hide",
+        "Coolly smiling mercenary pulled back from certain death who becomes the boss's right hand",
+        "Warlord's adopted daughter, raised as his weapon, who wants a different life with a found family"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Battle_Beyond_the_Stars",
+        "https://en.wikipedia.org/wiki/Fennec_Shand",
+        "https://en.wikipedia.org/wiki/Gamora_(Marvel_Cinematic_Universe)",
+        "note: decides one body: the grey-streaked human in a black coat with the rifle and the potted plant; the coloured-skin alien option was dropped so the design never matches the adopted-assassin anchor"
+      ]
+    },
+    "P48": {
+      "base": "humanoid alien",
+      "presentation": "A big, barrel-chested humanoid with an ordinary weathered face and a full dark beard, and a huge pair of storm-grey feathered wings rising from the shoulder blades, folded so the tips stand above the head and the long feathers trail to the calves; spread, they are wider than a doorway. Bronze-and-leather harness armour cut to free the wings, and a heavy spear.",
+      "notOnPage": [
+        "a bird's head, beak, talons or feathers on the face",
+        "wings growing from the arms instead of the back",
+        "small decorative wings, a halo or a white angel robe",
+        "a bare chest with only straps, or a loincloth",
+        "a feathered headdress or 'tribal' face paint"
+      ],
+      "look": "Design recipe: barrel-chested and bearded, with huge storm-grey feathered wings folded high over the shoulders, bronze-and-leather harness armour cut to free them, and a heavy spear. Indoors: one wingtip always knocking something off a console.",
+      "core": "A winged warrior from a sky-city people who joins the fight with a war cry and a roar of laughter, rules the air in any battle, and cannot get through a standard hatch without knocking something over.",
+      "variants": [
+        "Bellowing bearded sky-king who leads his whole winged host into the hero's battle",
+        "Stoic scout, the last of his winged people, who searches the stars for anyone else with wings",
+        "Gentle exile who forgot how to fly until the crew needed him to"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flash_Gordon_(film)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers",
+        "https://en.wikipedia.org/wiki/Barbarella_(film)",
+        "note: decides one body: a human-faced, bearded humanoid with large storm-grey wings on the back; the anchors' wings are inferred from the 'Hawkmen', 'bird people' and 'winged angel' descriptions",
+        "note: avoids the flagged species words for bird-people in page text; the wings carry the read"
+      ]
+    },
+    "P49": {
+      "base": "human",
+      "presentation": "A stout, rumpled human adult with a round, friendly face and short brushed hair, in a pale-blue uniform one size too tight with the collar undone, a huge overstuffed brown canvas satchel slung across the body with a thermos, a rolled map and a clipboard poking out of the top, and a covered tray balanced on one hand.",
+      "notOnPage": [
+        "a butler's tailcoat or servant's livery",
+        "a short-skirted or fitted minidress uniform",
+        "a towering blonde basket-weave hairdo with a red minidress (one character's exact design)",
+        "a towering upswept fan of hair with a long brocade coat (one character's exact design)",
+        "a weapon in hand"
+      ],
+      "look": "Design recipe: stout and rumpled, a pale-blue uniform one size too tight with the collar undone, a huge overstuffed canvas satchel across the body with a thermos, a rolled map and a clipboard sticking out, and a covered tray balanced on one hand even while running.",
+      "core": "The commander's personal aide who keeps the boss fed, briefed and on schedule, frets about lunch in the middle of an invasion, and follows into every danger with exactly the right thing in the satchel.",
+      "variants": [
+        "Stout, food-loving orderly who complains all the way into danger and never once leaves his officer's side",
+        "Stout yeoman who gets reports signed mid-red-alert and hands over the coffee in the same motion",
+        "Nervous stout attaché to a flamboyant ambassador who turns out to be the conscience of the whole embassy"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dan_Dare",
+        "https://en.wikipedia.org/wiki/Janice_Rand",
+        "https://en.wikipedia.org/wiki/Vir_Cotto",
+        "note: decides one body: the stout, rumpled aide with the satchel; the satchel and tray are the silhouette tells, and the yeoman's and attaché's famous hairstyles stay off the page"
+      ]
+    },
+    "P50": {
+      "base": "human",
+      "presentation": "A wiry, restless human adult in paint-splashed work overalls, hair tucked under a paint-spattered bandana, round goggles pushed up on the forehead, a bandolier of squat round charges across the chest with each charge hand-painted a different bright colour, and a spray-paint can held up in one hand.",
+      "notOnPage": [
+        "painted clan armour with a T-shaped visor helmet and a rounded bird emblem (one character's exact design)",
+        "anyone caught in a blast",
+        "a real-world gang tag or a real faction's emblem in the art",
+        "lit fuses near anyone's face"
+      ],
+      "look": "Design recipe: wiry and restless, paint-splashed overalls, a paint-spattered bandana, round goggles on the forehead, a bandolier of round charges each painted a different bright colour, and a spray-paint can raised in one hand.",
+      "core": "The crew's explosives and weapons maker, an artist first, who builds showy, beautiful, devastatingly effective gear and won't let anyone light a fuse until the colours are right.",
+      "variants": [
+        "Young rebel artist who paints over the enemy's propaganda posters and wires the charges behind them",
+        "Cool weapons designer in paint-splashed overalls who keeps handing the crew showy but brutally effective new guns",
+        "Cheerful veteran sapper who sketches every bridge before he drops it"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sabine_Wren",
+        "https://en.wikipedia.org/wiki/Dayna_Mellanby",
+        "note: decides one body: paint-splashed overalls and bandana with the painted charges; the painted-armour option stays in words only so the design never becomes the Mandalorian artist's armour"
+      ]
+    },
+    "P51": {
+      "base": "human",
+      "presentation": "An upright, squared-away human adult pilot in a slate-blue flight suit zipped right up to the collar, gloves tucked into the belt, carrying a white flight helmet by its strap with one broad red leader's stripe across the crown. Neat regulation hair, a firm jaw, and a clipboard of squadron rosters tucked under one arm.",
+      "notOnPage": [
+        "a flight suit unzipped to the waist, a tank top or a cigar (that is the hotshot ace)",
+        "an orange flight suit with a white helmet and chest-box (one franchise's exact pilot design)",
+        "medals and a dress uniform"
+      ],
+      "look": "Design recipe: upright and squared-away, a slate-blue flight suit zipped to the collar, a white helmet carried by the strap with a broad red leader's stripe, gloves in the belt, regulation-neat hair, and a roster clipboard covered in demerits for one pilot.",
+      "core": "The disciplined strike leader who runs the squadron by the regulations, writes up the hotshot's every stunt, and then breaks every rule in the book to fly in after them.",
+      "variants": [
+        "Square-jawed strike captain, the commander's son, forever covering for his gambling best friend",
+        "Cool, aloof colonel who outranks the new hotshot and warms up exactly one notch per mission",
+        "Principled air-group commander who argues with the admiral on the pilots' behalf and refuses an order he finds wrong"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.battlestarwiki.org/wiki/Apollo_(TOS)",
+        "https://en.wikipedia.org/wiki/Wilma_Deering",
+        "https://en.wikipedia.org/wiki/Lee_Adama",
+        "note: decides one body: the zipped-up pilot with the striped helmet; the zipped collar is the visible opposite of the hotshot ace's unzipped flight suit"
+      ]
+    },
+    "P52": {
+      "base": "human",
+      "presentation": "A lean, scarred human adult with heavy shoulder-length dreadlocks tied back, in layered armour scraps, patched hides and cord-lashed fabric in dust and rust colours, a heavy home-built energy pistol strapped low on the thigh, a long fighting staff across the back, and the hilts of several knives showing at belt and boots.",
+      "notOnPage": [
+        "a loincloth, fur bikini or other 'savage' caricature",
+        "bones, skulls or trophies as decoration",
+        "tribal face paint or facial tattoos",
+        "snarling, crouching or animal-like body language",
+        "a revealing outfit"
+      ],
+      "look": "Design recipe: lean and scarred, heavy dreadlocks tied back, layered armour scraps and patched hides lashed with cord, a heavy home-built energy pistol on the thigh, a long staff across the back, and more knives than anyone has counted. Always sits with her back to the wall.",
+      "core": "A fighter who survived alone for years on a hostile world, the last of a lost people, and now flies with the crew, still sleeping with a weapon and eating as if someone might steal the plate.",
+      "variants": [
+        "Towering dreadlocked ex-soldier hunted for sport for years who turned the hunt on his hunters",
+        "Wiry dreadlocked scavenger who rigged a crashed starship into a booby-trapped home and lends it to the stranded crew",
+        "Silent dreadlocked survivor who joined the crew 'on a trial basis' and is still on trial three years later"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ronon_Dex",
+        "https://en.wikipedia.org/wiki/Star_Trek_Beyond",
+        "note: decides one body: the dreadlocked survivor in scavenged layers with staff and pistol; the alien scavenger anchor's face markings stay off the page as a skin-detail tell"
+      ]
+    },
+    "P53": {
+      "base": "human",
+      "presentation": "A lean, alert human adult with dark hair scraped into a tight bun, in a long charcoal hooded field coat over plain dark work clothes, a comm headset hanging around the neck, and a battered steel dispatch case handcuffed to the left wrist by a short chain.",
+      "notOnPage": [
+        "a skin-tight catsuit",
+        "a trench coat and fedora spy cliché",
+        "a visible rebel, imperial or corporate emblem",
+        "a weapon pointed at a crewmate"
+      ],
+      "look": "Design recipe: lean and alert, dark hair in a tight bun, a long charcoal hooded field coat over plain dark work clothes, a comm headset around the neck, and a battered steel dispatch case chained to the wrist.",
+      "core": "The crew's link to a hidden leadership, who hands out missions strictly on need-to-know, guards the patron's identity at any cost, and keeps every member of the cell in the dark, sometimes including herself.",
+      "variants": [
+        "Severe young cell leader who briefs a heist team without ever naming who sent her",
+        "Polished second-in-command placed aboard by a shadowy patron, sending a coded report after every mission",
+        "Quiet back-room comms operator who runs the cell's messages and will cut loose anyone who threatens the boss"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andor_(TV_series)",
+        "https://en.wikipedia.org/wiki/Miranda_Lawson",
+        "note: decides one body: the hooded field coat and wrist-chained dispatch case; the polished pale-uniform and shopkeeper options became personalities"
+      ]
+    },
+    "N33": {
+      "base": "human",
+      "presentation": "A tall, thin, rigid human adult in a floor-length ceremonial robe of gleaming gold cloth with black panels, its stiff collar rising behind the head in two pointed wings. A smooth, featureless silver half-mask covers the upper face; below it, a thin, fixed smile. A tall staff of office topped with a black sunburst in one hand and a long scroll of decrees unrolling to the floor in the other.",
+      "notOnPage": [
+        "East Asian-coded 'oriental court' styling: mandarin robes, a long drooping moustache, slanted-eye make-up",
+        "a skull face or monstrous features",
+        "a military uniform with medals (that is the grand admiral)",
+        "a full-face gold metal mask (one character's exact design)"
+      ],
+      "look": "Design recipe: tall, thin and rigid in a gold-and-black floor-length robe with a stiff winged collar, a smooth silver half-mask over the upper face, a thin fixed smile, a tall staff topped with a black sunburst and a scroll of decrees unrolling to the floor.",
+      "core": "The tyrant's right hand, the palace chamberlain, who bows to the throne, sneers at everyone else, and runs the court's cruelties with the fussy precision of a wedding planner.",
+      "variants": [
+        "Silver-masked chief of the secret police who brainwashes captives and simpers at the emperor",
+        "Silver-masked palace general who runs the war room with cold efficiency and no sense of humour",
+        "Silver-masked henchman of a spoiled conqueror-princess who suggests every plan and takes the blame for every failure"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flash_Gordon_(film)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers",
+        "note: decides one body: the masked courtier in the winged-collar robe; the crested-headdress option was dropped",
+        "note: the anchors come from pulp revivals of a strip whose tyrant has documented 'Yellow Peril' styling; the court is kept free of those cues, as in the emperor's entry"
+      ]
+    },
+    "N34": {
+      "base": "human",
+      "presentation": "A tall, poised human woman with silver hair swept up into a sharp high crest, in a sweeping floor-length deep-crimson gown-uniform with squared gold shoulders, a stiff high collar of gold jewels that fans out behind her head, a short black cape trailing from the shoulders, and long black gloves. She holds a goblet tilted in one hand.",
+      "notOnPage": [
+        "a plunging neckline, a slit skirt or a lingerie-like costume",
+        "fetish or dominatrix styling",
+        "a fairy-tale queen's crown and sceptre",
+        "a sheer or see-through gown",
+        "a white gown with close-cropped dark hair (one character's exact design)"
+      ],
+      "look": "Design recipe: tall and poised, silver hair in a sharp high crest, a floor-length deep-crimson gown-uniform with squared gold shoulders, a stiff gold jewelled fan collar framing the head, a short black cape, long black gloves, and a goblet raised to her own victory.",
+      "core": "The galaxy's most elegant villain, a conqueror-princess and supreme commander who schemes against the heroes in immaculate couture, loses fleets, titles and thrones, and always returns with a new rank and not a hair out of place.",
+      "variants": [
+        "Icy supreme commander in crimson who stages a coup, is deposed, and returns under a new title as if nothing happened",
+        "Spoiled conqueror in a jewelled fan collar who keeps trying to recruit the hero as her champion and never takes no for an answer",
+        "Languid ruler in crimson who orders a planet seized between sips of wine and is offended at being interrupted"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Servalan",
+        "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+        "note: decides one body: the crimson gown-uniform with the gold fan collar, deliberately not the white-gown-and-cropped-hair look of the coup-plotting anchor; the fan collar gives the silhouette, and the princess's crown and the empress's couch became personalities"
+      ]
+    },
+    "N35": {
+      "base": "human",
+      "presentation": "A tall, gaunt older human man with a neat silver beard and swept-back silver hair, in a floor-length high-collared robe of charcoal grey with a pale lining, standing very straight with his hands clasped behind his back. Behind him rises an enormous alien machine of humming glass columns lit from within.",
+      "notOnPage": [
+        "a cackling mad-scientist pose or wild eyes",
+        "the monster itself on the page (at most huge footprints or a vast shadow outside)",
+        "a lab coat and bubbling test tubes",
+        "anyone hurt or menaced"
+      ],
+      "look": "Design recipe: tall and gaunt, neat silver beard and swept-back silver hair, a floor-length high-collared charcoal robe with a pale lining, hands clasped behind his back, and an enormous alien machine of glowing glass columns rising behind him.",
+      "core": "A brilliant scientist who has lived alone for years on a forbidden world, welcomes the crew with exquisite hospitality and urgent advice to leave, and is hiding exactly why.",
+      "variants": [
+        "Courtly bearded philosopher on a forbidden planet who mastered a vanished race's science and won't share it",
+        "Silver-bearded scientist alone aboard a derelict research ship at the edge of a black hole, eager to show off his plan",
+        "Silver-bearded castaway who swears his frozen world is perfect for settlers and fudged the readings to get rescued"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forbidden_Planet",
+        "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)",
+        "https://en.wikipedia.org/wiki/Interstellar_(film)",
+        "note: decides one body: the silver-bearded recluse in the high-collared robe; the scientist-captain and castaway options became personalities"
+      ]
+    },
+    "N36": {
+      "base": "human",
+      "presentation": "A big, battered human veteran with a grizzled shaved head and old scars across the scalp, in a heavy, frayed olive greatcoat over patched grey armour plates, his left leg in a bulky mechanical brace from hip to boot, leaning on a heavy steel cane. Behind him, a cave wall papered with maps and wanted posters.",
+      "notOnPage": [
+        "a full mechanised body with a breathing mask on a chest hose and armoured legs together (one character's exact design)",
+        "wounds, blood or gore",
+        "the brace or cane drawn as the joke",
+        "a skull-faced respirator"
+      ],
+      "look": "Design recipe: big and battered, grizzled shaved head, a frayed olive greatcoat over patched armour, one leg in a bulky mechanical brace, a heavy steel cane, a cave wall of pinned maps behind him, and a stack of hoods ready for visitors.",
+      "core": "The hard-line leader of an extremist rebel faction, more battle-scarred and more suspicious than the empire he fights, who will help the heroes only after hooding, searching and interrogating them first.",
+      "variants": [
+        "Battle-scarred warlord who trusts no one and has outlasted everyone who tried to recruit him",
+        "Ex-convict revolutionary who leads a prison riot, then runs for planetary president, still distrusting anyone in uniform",
+        "Grizzled firebrand who left the mainstream rebellion because it wasn't angry enough"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Saw_Gerrera",
+        "https://en.wikipedia.org/wiki/Tom_Zarek",
+        "note: decides one body: the greatcoat, leg brace and cane; the breathing-mask option was dropped so the design never matches the Jedha warlord's full look"
+      ]
+    },
+    "N37": {
+      "base": "humanoid alien",
+      "presentation": "A small, frail humanoid with spindly limbs and a hugely swollen, smooth, chalk-lavender domed head three times normal size, seated in a white disc-shaped chair that hovers at chest height, with two big glowing buttons on its armrests. A plain high-collared grey robe.",
+      "notOnPage": [
+        "an exposed brain, bulging veins or other gore on the head",
+        "a skull face or a glass dome helmet",
+        "a green-skinned big-headed tyrant in a hovering saucer (one character's exact design)",
+        "tentacles or a monstrous body",
+        "the frail body drawn as the joke"
+      ],
+      "look": "Design recipe: small and frail with spindly limbs and a hugely swollen, smooth chalk-lavender domed head, seated in a white disc chair hovering at chest height, two big glowing buttons on the armrests, and a plain high-collared grey robe. Behind him: the latest superweapon, unveiled with a flourish.",
+      "core": "A being who traded a body for a colossal intellect, who floats everywhere on a levitating chair, builds a new superweapon every week, and is outwitted again and again by plain human stubbornness.",
+      "variants": [
+        "Big-headed tyrant who floats ahead of his armies and unveils a new superweapon every story",
+        "Council of silent, big-headed telepaths in hovering chairs who trap visitors in perfect illusions and are baffled when someone simply gets angry",
+        "Exiled big-headed genius who swears revenge on the one pilot who keeps unplugging his schemes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Mekon",
+        "https://en.wikipedia.org/wiki/The_Cage_(Star_Trek:_The_Original_Series)",
+        "note: decides one body: lavender domed head on a frail body in a white hover chair; green skin was dropped so the design never matches the comic tyrant"
+      ]
+    },
+    "N38": {
+      "base": "human",
+      "presentation": "A weathered human adult lawman in a long dusty tan duster coat over dented grey armour plates, a wide-brimmed hat, and a big six-pointed silver star pinned high on the coat, large enough to read across a room. A long-barrelled blaster pistol hangs low on the hip and a pump shotgun rests over one shoulder.",
+      "notOnPage": [
+        "dented green clan armour with a T-shaped visor helmet (one character's exact design)",
+        "spirit-animal imagery, a feathered headdress or war paint",
+        "a cartoon cowboy parody with a horse",
+        "anyone shot, wounded or dead"
+      ],
+      "look": "Design recipe: weathered, a long dusty tan duster over dented grey armour plates, a wide-brimmed hat, a big six-pointed silver star pinned high on the coat, a long-barrelled blaster low on the hip, a shotgun over the shoulder, and a big station clock behind him.",
+      "core": "The only honest lawman on a lawless mining rock, who stands alone against the company's hired guns while the townsfolk stay indoors, and still files every incident report.",
+      "variants": [
+        "Federal marshal in a dusty duster on a corporate mining moon who finds out why the miners keep cracking up",
+        "Easygoing duster-coated town lawman in salvaged armour who protects his settlement from raiders",
+        "Desert-planet marshal who prefers to talk first, with a hot-headed deputy who prefers not to"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Outland_(film)",
+        "https://en.wikipedia.org/wiki/Cobb_Vanth",
+        "https://en.wikipedia.org/wiki/BraveStarr",
+        "note: decides one body: the duster, armour plates and oversized star; the pressure suit and salvaged clan armour became options in words only"
       ]
     }
   }

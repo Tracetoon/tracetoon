@@ -165,3 +165,24 @@ describe('prepare --kind release', () => {
     expect(existsSync(join(out.runDir, 'release-evidence.json'))).toBe(false);
   });
 });
+
+describe('release review packet', () => {
+  test("every reviewer, lens or not, sees the released PRs it checks claims against", async () => {
+    const { leanPacket } = await import('../src/commands/review.ts');
+    const brief = releaseSections(evidence(PRS)) as any;
+    for (const lens of [undefined, 'd'] as const) {
+      const text = leanPacket({
+        runId: 'r1',
+        title: 'Release 1.1.0',
+        body: 'A new flag lets a release start after any tag (#13).',
+        patch: '',
+        fingerprint: 'abc',
+        brief,
+        ...(lens ? { lens } : {}),
+      }).text;
+      expect(text).toContain('release RV1: 3 pull requests');
+      expect(text).toContain('- RP13 [RG1]: "Add a --since flag" | summary: "Lets a release start after any tag."');
+      expect(text).toContain('- RG2 Fixes: RP12');
+    }
+  });
+});
