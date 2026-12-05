@@ -333,6 +333,19 @@ list the pull requests merged since the previous release tag (or --since), group
 | `--to <ref>` | end at this commit (default HEAD) |
 | `--offline` | use commit subjects only; no GitHub calls |
 
+## `tracetoon release notes`
+
+release notes from the pull requests a release ships: github (a release body), changelog (an entry) or reason (one paragraph, e.g. release-promotion.json's decision.reason)
+
+| Option | Description |
+| --- | --- |
+| `--run <id>` | a release run's PRs (prepare --kind release) instead of the range now |
+| `--format <format>` | github (default), changelog or reason |
+| `--release-version <version>` | the version for the changelog heading (default Unreleased) |
+| `--since <ref>` | start after this tag or commit instead of the newest version tag |
+| `--to <ref>` | end at this commit (default HEAD) |
+| `--offline` | use commit subjects only; no GitHub calls |
+
 ## `tracetoon genre`
 
 comic genres: the built-in ones plus your own genre files and packages

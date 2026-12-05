@@ -10,6 +10,7 @@
  *
  * The checks are advisory; the text is deterministic.
  */
+import { CONTRIBUTORS_MARKER, contributors, contributorsLine } from '../release/evidence.ts';
 import type { Section } from './queries.ts';
 import { existingSymbols, housekeepingOverclaim } from './doNotSay.ts';
 import { wordsOf } from './codeEvidence.ts';
@@ -1076,6 +1077,16 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
     new RegExp(String.raw`^#{1,6}[^\n]*\n(\s*\n)*(?=${VALIDATION_MARKER})`, 'm'),
     '',
   );
+  // Contributors come from the released PRs' authors, written here, never by the drafter.
+  if (text.includes(CONTRIBUTORS_MARKER)) {
+    const names = contributors(
+      rowsOf(b, 'releasedPrs').map((r) => ({
+        author: typeof r.author === 'string' ? r.author : null,
+        ...(r.flags && String(r.flags).includes('reverted') ? { reverted: true as const } : {}),
+      })),
+    );
+    text = text.replace(CONTRIBUTORS_MARKER, contributorsLine(names));
+  }
   const validation = text.includes(VALIDATION_MARKER);
   if (validation) {
     const section = validationSection(b);

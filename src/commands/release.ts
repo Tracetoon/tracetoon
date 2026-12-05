@@ -7,6 +7,9 @@ import { resolveTarget } from '../github/target.ts';
 import { NoReleaseBoundary, releaseRange, type ReleaseRange } from '../release/boundary.ts';
 import { groupPrs, type ReleaseGroup } from '../release/groups.ts';
 import { releasedPrs, type ReleasePrs } from '../release/prs.ts';
+import { NOTES_FORMATS, releaseNotes, type NotesFormat } from '../release/notes.ts';
+import { runRelease } from '../release/evidence.ts';
+import { findRun } from '../run.ts';
 import { repository } from '../workflow/state.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
 
@@ -69,4 +72,32 @@ export function releasePrsCmd(cwd: string, opts: ReleasePrsOpts): void {
     for (const w of l.warnings) lines.push('', w);
     return lines.join('\n');
   });
+}
+
+export interface ReleaseNotesOpts extends ReleasePrsOpts {
+  run?: string;
+  format?: string;
+  releaseVersion?: string;
+}
+
+/** `tracetoon release notes`: notes from a release run's PRs (`--run`) or from the range now. */
+export function releaseNotesCmd(cwd: string, opts: ReleaseNotesOpts): void {
+  const format = (opts.format ?? 'github') as NotesFormat;
+  if (!NOTES_FORMATS.includes(format))
+    throw new UserError(`Unknown --format "${opts.format}": use ${NOTES_FORMATS.join(', ')}.`, 2);
+  let input: { since: string; prs: ReleaseListing['prs']; groups: ReleaseGroup[] };
+  if (opts.run) {
+    const repo = repository(cwd);
+    const ev = runRelease(findRun(repo.stateDir, opts.run));
+    if (!ev)
+      throw new UserError(
+        `Run ${opts.run} is not a release run; prepare it with --kind release, or leave out --run.`,
+      );
+    input = { since: ev.range.since, prs: ev.prs, groups: ev.groups };
+  } else {
+    const l = releaseListing(cwd, opts);
+    input = { since: l.range.since, prs: l.prs, groups: l.groups };
+  }
+  const notes = releaseNotes({ ...input, ...(opts.releaseVersion ? { version: opts.releaseVersion } : {}) }, format);
+  emit(opts, { format, since: input.since, notes }, () => notes);
 }

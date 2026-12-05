@@ -19,7 +19,7 @@ import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
 import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
-import { releasePrsCmd } from './commands/release.ts';
+import { releaseNotesCmd, releasePrsCmd } from './commands/release.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -555,6 +555,18 @@ export function buildProgram(cwd: string = process.cwd()): {
     .option('--to <ref>', 'end at this commit (default HEAD)')
     .option('--offline', 'use commit subjects only; no GitHub calls')
     .action((o) => releasePrsCmd(cwd, { ...g(), ...o }));
+  release
+    .command('notes')
+    .description(
+      "release notes from the pull requests a release ships: github (a release body), changelog (an entry) or reason (one paragraph, e.g. release-promotion.json's decision.reason)",
+    )
+    .option('--run <id>', "a release run's PRs (prepare --kind release) instead of the range now")
+    .option('--format <format>', 'github (default), changelog or reason')
+    .option('--release-version <version>', 'the version for the changelog heading (default Unreleased)')
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releaseNotesCmd(cwd, { ...g(), ...o }));
 
   const genre = program
     .command('genre')

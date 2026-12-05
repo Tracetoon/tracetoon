@@ -91,7 +91,7 @@ export function releaseSections(ev: ReleaseEvidence): ReleaseSection[] {
     },
     {
       title: 'releasedPrs',
-      columns: ['ref', 'title', 'author', 'group', 'labels', 'size', 'summary'],
+      columns: ['ref', 'title', 'author', 'group', 'labels', 'size', 'flags', 'summary'],
       rows: ev.prs.map((p) => ({
         ref: prRef(p.number),
         title: p.title,
@@ -102,6 +102,7 @@ export function releaseSections(ev: ReleaseEvidence): ReleaseSection[] {
           p.additions !== undefined || p.deletions !== undefined
             ? `+${p.additions ?? 0}/-${p.deletions ?? 0}`
             : null,
+        flags: p.reverted ? 'reverted later in this release' : null,
         summary: notable(p) && p.summary ? p.summary : null,
       })),
     },
@@ -136,4 +137,25 @@ export function releaseDoNotSay(): Record<string, unknown>[] {
       cites: ['RV1'],
     },
   ];
+}
+
+/** Where render writes the release's contributors (the drafter never writes names). */
+export const CONTRIBUTORS_MARKER = '<!-- tracetoon:contributors -->';
+
+/** Bots and apps are not contributors to thank. */
+const BOT = /\[bot\]$|^app\/|-bot$|^dependabot|^renovate/i;
+
+/** The released PRs' authors, in the order they first appear, without bots. */
+export function contributors(prs: { author?: string | null; reverted?: true }[]): string[] {
+  const out: string[] = [];
+  for (const p of prs)
+    if (p.author && !p.reverted && !BOT.test(p.author) && !out.includes(p.author)) out.push(p.author);
+  return out;
+}
+
+/** The contributors line: GitHub handles as profile links, without @, so nobody is pinged. */
+export function contributorsLine(names: string[]): string {
+  return names.length
+    ? `**Contributors:** ${names.map((n) => `[${n}](https://github.com/${encodeURIComponent(n)})`).join(', ')}`
+    : '';
 }
