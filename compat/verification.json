@@ -18,8 +18,8 @@
       "detectedAt": "2026-12-04T21:03:11.699Z"
     },
     "cursor-cli": {
-      "upstreamVersion": "2026.12.02-8b70b6c",
-      "detectedAt": "2026-12-03T07:54:13.823Z"
+      "upstreamVersion": "2026.12.04-3564be9",
+      "detectedAt": "2026-12-05T08:02:37.009Z"
     },
     "zed-claude": {
       "upstreamVersion": "0.115.0",
@@ -1313,6 +1313,25 @@
       "verifiedAt": "2026-12-03T07:49:15.932Z",
       "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47060960688",
       "tracetoonRevision": "077890d1d7e21063cfcd417245054279064d3479"
+    },
+    {
+      "target": "cursor-cli",
+      "integration": "cursor",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2026.12.04-3564be9",
+      "status": "passed",
+      "evidence": "free-plan",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-05T08:02:19.720Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47496953408",
+      "tracetoonRevision": "7fcb0a9082d3f4bb2627be8ac802e79f4b217d73"
     },
     {
       "target": "opencode-cli",
