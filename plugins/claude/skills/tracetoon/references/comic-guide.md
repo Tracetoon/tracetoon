@@ -67,13 +67,6 @@ Shapes that work for developer comics (tools, not quotas):
   real software thing.
 - **Genre ritual as dev ritual**: the go/no-go poll, the heist briefing or the
   quest reward played straight for a CI run, a review or a green check.
-- **Callback**: panel 1 plants a want, a boast or an object in a character's
-  own voice ("I charge by the swamp"); the last panel brings it back in a new
-  light ("Round up to a swamp"). Benchmark judges pick this over a pun.
-- **Comeback**: one character boasts or complains; a second answers it, short,
-  and the answer turns the situation: it reveals, reverses or tops the boast
-  ("Eat my dust" / "I had time to sweep it"). A flat refusal or a shrug
-  ("Request denied.") is not a comeback.
 
 "The bug is fixed" and "this explains the feature" are not jokes. Aim for a
 laugh, not a polite smile:
@@ -85,9 +78,6 @@ laugh, not a polite smile:
   make the second one escalate.
 - **Surprise in the last panel.** The punchline should turn the situation, not
   restate it. Never end on a caption that explains the joke or the lesson.
-- **Don't end on a pun.** Wordplay on the PR's terms reads as strained next to
-  a callback or a comeback; if the last line only works as a pun, find the
-  want or boast it should pay off.
 - **Exaggerate.** Push reactions, stakes and absurdity further than feels
   safe; a mild version reads as an illustrated explanation.
 
