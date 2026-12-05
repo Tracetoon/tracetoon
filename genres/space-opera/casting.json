@@ -93,8 +93,7 @@
   ],
   "style_by_era": {
     "modern": "space-modern",
-    "classic": "space-classic",
-    "anime": "space-anime"
+    "classic": "space-classic"
   },
   "meme_offer": "weighted"
 }
