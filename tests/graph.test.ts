@@ -87,7 +87,7 @@ function setup() {
     }
     return { code: r.status, json, stdout: r.stdout, stderr: r.stderr };
   };
-  return { claudeHome, cli };
+  return { claudeHome, cli, env };
 }
 
 const GREET =
@@ -105,7 +105,7 @@ const MANUAL = 'export const handWrittenLimit = 42; // tuned by hand after revie
  * A hand-written file arrives only in the commit.
  */
 function scenario() {
-  const { claudeHome, cli } = setup();
+  const { claudeHome, cli, env } = setup();
   const repo = makeRepo();
   const log = new ClaudeLog(repo.root)
     .prompt('Add a greet helper that says hello by name')
@@ -126,7 +126,7 @@ function scenario() {
   writeFileSync(join(repo.root, 'src/manual.ts'), MANUAL);
   git(repo.root, ['add', '.']);
   git(repo.root, ['commit', '-q', '-m', 'feat: greet and farewell helpers']);
-  return { repo, cli };
+  return { repo, cli, env };
 }
 
 describe('evidence graph', () => {
@@ -1326,18 +1326,24 @@ describe('evidence graph', () => {
   });
 
   test('a missing engine leaves the digest intact and says so', () => {
-    const { repo, cli } = scenario();
-    const env = {
-      ...process.env,
-      TRACETOON_RELATE_WASM: join(tempDir(), 'missing.wasm'),
-    };
+    const { repo, cli, env } = scenario();
+    // The scenario's isolated agent homes, not process.env: with the developer's
+    // own Codex, Gemini and other session stores in reach, digest scanned all of
+    // them and outlasted the test's time limit on a machine with many sessions.
     const r = spawnSync(
       PROGRAM[0]!,
       [...PROGRAM.slice(1), '--json', 'digest', '--offline'],
       {
         cwd: repo.root,
-        env: { ...env, CLAUDE_CONFIG_DIR: tempDir() },
+        env: {
+          ...env,
+          TRACETOON_RELATE_WASM: join(tempDir(), 'missing.wasm'),
+          CLAUDE_CONFIG_DIR: tempDir(),
+        },
         encoding: 'utf8',
+        windowsHide: true,
+        timeout: SPAWN_LIMIT_MS,
+        killSignal: 'SIGKILL',
       },
     );
     expect(r.status).toBe(0);
