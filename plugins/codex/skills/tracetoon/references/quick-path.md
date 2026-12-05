@@ -58,8 +58,10 @@ check → review → final render → publish. Write the description yourself, i
    reviewer brief lists.
 8. **Apply and final render.** Check each note against the patch before
    applying it, and skip a note the patch doesn't support. For a scope
-   finding, qualify the sentence rather than list every case; add each
-   MISSING item as one clause. Then `tracetoon render --reviewed --json --run <id>`
+   finding, qualify the sentence rather than list every case; add a
+   MISSING item as one clause only when a reviewer needs it (behavior,
+   contract, removed option, security, data or risk), and skip one that asks
+   for internal mechanics or test names. Then `tracetoon render --reviewed --json --run <id>`
    until it reports nothing left to fix.
 9. Draw the comic when prepare's `comic.expected` is true ([full-path.md](full-path.md)
    step 5, without a separate reviewer), or record why not with `tracetoon comic skip

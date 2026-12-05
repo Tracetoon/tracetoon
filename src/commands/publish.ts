@@ -4,6 +4,7 @@
  * something changed since or the leak scan found something. The only edits
  * after rendering fill in where the comic image is hosted.
  */
+import { runRelease } from '../release/evidence.ts';
 import { toolchainMismatch } from '../graph/toolchain.ts';
 import { digestCmd } from './digest.ts';
 import {
@@ -472,7 +473,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   // A check that passed on the submitted content retires "no pass after the last commit".
   const freshPass = passOnSubmittedContent(run, truth.toplevel);
   const parts = storedGraph
-    ? graphBriefParts(storedGraph, runLayout(run), freshPass)
+    ? graphBriefParts(storedGraph, runLayout(run), freshPass, runRelease(run))
     : undefined;
   // A fresh check that failed: a pinned toolchain other than the one here may be why.
   if (
@@ -735,7 +736,7 @@ export function renderCmd(cwd: string, opts: RenderOpts): Approval {
   const outline = evidenceNotes(
     readJson<TraceDigest>(run, 'digest-full.json') ?? digest,
     storedGraph
-      ? graphBrief(storedGraph, { layout: runLayout(run), freshPass })
+      ? graphBrief(storedGraph, { layout: runLayout(run), freshPass, release: runRelease(run) })
       : undefined,
   );
   writeFileSync(join(run.dir, 'evidence-notes.md'), outline, 'utf8');

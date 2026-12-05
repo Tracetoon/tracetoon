@@ -1,6 +1,8 @@
 ---
 id: haunted-house
 name: Haunted house
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a creaky mansion, a candlelit hallway, an attic full of trunks
 archetypes:
   - skeptical investigator

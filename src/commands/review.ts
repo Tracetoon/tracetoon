@@ -7,6 +7,7 @@
  * which symbol owns each hunk, and the diff (whole when small; otherwise the
  * hunks the body cites, every branching hunk and the test assertion lines).
  */
+import { runRelease } from '../release/evidence.ts';
 import { createHash } from 'node:crypto';
 import { git } from '../util/exec.ts';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -98,6 +99,28 @@ export interface PacketInput {
   lens?: ReviewLens;
 }
 
+/**
+ * Which omissions a reviewer raises. A PR description tells a human reviewer
+ * what changed, why, its consequences and where to start; the diff already
+ * shows the mechanics. Omission findings asking for internal helpers, test
+ * case names or every edge case made each review round lengthen the body
+ * into a diff recap and forced another render and review round.
+ */
+export const OMISSION_SCOPE =
+  'Not an omission: internal mechanics (helpers, parameters, data structures, de-duplication, call chains), individual test names, cases or assertions, or detail the diff shows and a reviewer needs no warning about. Each omission is one a short clause can fix.';
+
+/**
+ * Omissions are advisory; claim findings (contradicted, overstated,
+ * unsupported) must be fixed or rejected. Skipping an omission is not a
+ * rejection, so it needs no recheck.
+ */
+export const OMISSION_RULE =
+  'omissions are advisory: add one short clause only for one a reviewer of this PR needs (a user-visible behavior, an API, CLI or output contract, a removed option, a security or data effect, a migration or risk) and skip the rest; skipping one is not a rejection';
+
+/** A merged list with findings but no claim finding: nothing must change in the body. */
+export const onlyOmissions = (items: readonly { kind: string }[]) =>
+  items.length > 0 && items.every((i) => i.kind === 'omission');
+
 /** What each lens checks, printed at the top of its packet. */
 export const LENS_CHECKLISTS: Record<
   ReviewLens,
@@ -128,17 +151,18 @@ export const LENS_CHECKLISTS: Record<
       '- Open limits and uncertainties the body leaves out, or turns into certainty.',
       '- Failure-then-pass history in process rows (what broke, what fixed it) the body skips.',
       '- Paths no test or receipt covers, described as verified.',
+      `- ${OMISSION_SCOPE}`,
     ],
   },
   d: {
     title: 'Lens D: completeness',
     check: [
-      '- Every change unit (CH#) and every commit-message sentence: a body sentence says specifically what it does (the function or command and its new behavior), not just that the area changed.',
-      '- Tests: each added or changed test file is named with what its new tests assert (from `tests` rows and test hunks).',
-      '- Docs, guides, SKILL/README and prompt files the diff changes: each gets a clause saying what changed in it.',
-      '- Old → new values (`was:` rows: models, limits, windows, names, defaults): stated with both values.',
-      '- The reason the code itself gives (code comments in added lines, commit messages): said, attributed.',
-      '- A secondary user-visible change (preview page, output format, CLI flag) the body skips.',
+      '- A change a reviewer needs to know about that no body sentence covers: a user-visible behavior, an API, CLI, config or output-format change (a new or removed flag, JSON key, default), a removed option or override, a security or data effect, a migration or risk.',
+      '- Old → new values (`was:` rows: models, limits, windows, names, defaults) a user or caller sees: stated with both values.',
+      '- Docs, guides, SKILL/README and prompt files whose instructions change: one clause on what they now tell the reader.',
+      '- The reason the code itself gives (code comments in added lines, commit messages) when the body never says why: said, attributed.',
+      '- Tests: only when the body never says what the new tests cover; one clause on the behavior they pin, never test names, cases or assertions.',
+      `- ${OMISSION_SCOPE}`,
     ],
   },
 };
@@ -471,7 +495,7 @@ function storedBrief(
   graph: EvidenceGraph | undefined,
 ): { sections: Section[]; hunkLinks: Record<string, string[]> } | undefined {
   return graph
-    ? graphBriefParts(graph, runLayout(run), passOnSubmittedContent(run))
+    ? graphBriefParts(graph, runLayout(run), passOnSubmittedContent(run), runRelease(run))
     : undefined;
 }
 
@@ -904,11 +928,13 @@ export function writeMergedList(run: Run): MergedList & { path: string; text: st
 export function recheckNext(
   run: Run,
   plan: ReviewPlan | undefined,
-  findings: number,
+  findings: readonly { kind: string }[],
 ): string {
   const render = `tracetoon finish --run ${run.id}`;
-  if (!findings) return `${render} (it says when to publish)`;
-  return `apply ${MERGED_FILE} in ONE edit pass of body.md (check each finding against the lines it cites; fix or reject every flagged claim), ${render}, then ${recheckStep(run.id, plan)}`;
+  if (!findings.length) return `${render} (it says when to publish)`;
+  if (onlyOmissions(findings))
+    return `${MERGED_FILE} lists only omissions, and ${OMISSION_RULE}. If you add any, do it in ONE edit pass of body.md, then ${render}, then ${recheckStep(run.id, plan)}; otherwise ${render} (it says when to publish)`;
+  return `apply ${MERGED_FILE} in ONE edit pass of body.md (check each finding against the lines it cites; fix or reject every flagged claim; ${OMISSION_RULE}), ${render}, then ${recheckStep(run.id, plan)}`;
 }
 
 export function reviewMergeCmd(cwd: string, opts: OutOpts & { run?: string }): void {
@@ -923,7 +949,7 @@ export function reviewMergeCmd(cwd: string, opts: OutOpts & { run?: string }): v
     plan,
     loadPasses(run).map(({ raw: _raw, ...p }) => p),
   );
-  const next = recheckNext(run, plan, merged.items.length);
+  const next = recheckNext(run, plan, merged.items);
   emit(opts, { ...merged, planMissing: missing, next }, () =>
     [
       merged.text.trimEnd(),

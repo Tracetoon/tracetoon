@@ -1,6 +1,8 @@
 ---
 id: kaiju
 name: Kaiju attack
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a city skyline under attack, a command bunker, a news van
 archetypes:
   - towering kaiju

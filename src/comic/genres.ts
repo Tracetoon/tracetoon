@@ -2,8 +2,10 @@
  * Comic genres: the world a comic is set in, chosen before the joke. Each is a
  * genre many works share, so it can be drawn as a class (a starship captain,
  * a wizard, a hard-boiled detective) without copying any one work. The PR's
- * real moment is then told inside it. Genres rotate: the least recently used
- * are offered first, so a repo's comics don't all land in the same office.
+ * real moment is then told inside it. Genres take turns: each comic is
+ * assigned the genre the repo used longest ago, so every finished genre comes
+ * round equally often. Built-in genres still awaiting conversion to a full
+ * package (status backlog) never come round, but a repo can pin one.
  *
  * Genres are data: built-in ones are the packages in genres/ at the repository
  * root, and users and repos add their own the same way (genre/load.ts). The
@@ -21,35 +23,52 @@ import type { ComicSummary } from './types.ts';
 export { MAX_GENRE_CHARS };
 export type { Genre, GenreOption };
 
-export const EVERYDAY = 'everyday';
-
 export const GENRES: Genre[] = BUILT_IN_GENRES;
 
-export const genreById = (id: string | undefined, catalog: Genre[] = GENRES) =>
-  id ? catalog.find((g) => g.id === id.trim().toLowerCase()) : undefined;
+/** A genre by id, or by an id it replaced (manifest `replaces`). */
+export const genreById = (id: string | undefined, catalog: Genre[] = GENRES) => {
+  const key = id?.trim().toLowerCase();
+  return key ? (catalog.find((g) => g.id === key) ?? catalog.find((g) => g.replaces?.includes(key))) : undefined;
+};
 
-/** A genre's identity for repeat checks: its id, or the custom phrase lowercased. */
-export const genreKey = (g: string) => (genreById(g)?.id ?? g.trim().toLowerCase());
+/** A genre's identity for history and checks: its id, or the custom phrase lowercased. */
+export const genreKey = (g: string, catalog: Genre[] = GENRES) => (genreById(g, catalog)?.id ?? g.trim().toLowerCase());
+
+/** Whether a genre takes turns in the rotation: everything but a built-in awaiting conversion. */
+export const inRotation = (g: Genre) => g.status !== 'backlog';
 
 /**
- * Genres to offer, least recently used first. Never-used genres come first in
- * an order shuffled by `seed` (the branch and repo), so different PRs get
- * different suggestions even offline. `everyday` goes last among the unused.
- * Used genres follow, oldest use first.
+ * The genres that take turns here: every genre in rotation, or only the ids
+ * `allowed` lists (config `genres`; listing a backlog genre opts into it).
+ * A list that names no genre here falls back to the full rotation.
+ */
+export function rotationGenres(catalog: Genre[] = GENRES, allowed: string[] = []): Genre[] {
+  const listed = allowed.length ? catalog.filter((g) => allowed.some((a) => genreKey(a, catalog) === g.id)) : [];
+  if (listed.length) return listed;
+  const turns = catalog.filter(inRotation);
+  return turns.length ? turns : catalog;
+}
+
+/**
+ * The rotation, next genre first: genres the repo never used come first, in
+ * an order shuffled by `seed` (the branch and repo) so offline PRs spread
+ * evenly; then the rest, the one used longest ago first. Assigning the first
+ * each time is a strict round-robin, and a newly added genre goes next.
+ * `used` holds the genres of the repo's comics, newest first.
  */
 export function freshGenres(
-  recent: string[] = [],
+  used: string[] = [],
   seed = '',
   catalog: Genre[] = GENRES,
+  allowed: string[] = [],
 ): Genre[] {
-  const used = recent.map(genreKey);
+  const keys = used.map((g) => genreKey(g, catalog));
   const rank = (g: Genre) =>
     createHash('sha256').update(`${seed}\0${g.id}`).digest().readUInt32BE(0);
-  const unused = catalog.filter((g) => !used.includes(g.id)).sort((a, b) =>
-    a.id === EVERYDAY ? 1 : b.id === EVERYDAY ? -1 : rank(a) - rank(b),
-  );
-  const usedOldestFirst = catalog.filter((g) => used.includes(g.id)).sort(
-    (a, b) => used.indexOf(b.id) - used.indexOf(a.id),
+  const turns = rotationGenres(catalog, allowed);
+  const unused = turns.filter((g) => !keys.includes(g.id)).sort((a, b) => rank(a) - rank(b));
+  const usedOldestFirst = turns.filter((g) => keys.includes(g.id)).sort(
+    (a, b) => keys.indexOf(b.id) - keys.indexOf(a.id),
   );
   return [...unused, ...usedOldestFirst];
 }
@@ -108,8 +127,11 @@ const RECENT_PRESETS = 5;
 export interface GenreOptionsOpts {
   seed?: string;
   pinned?: string;
-  count?: number;
   catalog?: Genre[];
+  /** Config `genres`: the ids that take turns here (default: every genre in rotation). */
+  allowed?: string[];
+  /** The genre this PR's comic already has: a refreshed PR keeps it while it still takes turns. */
+  keep?: string;
   /** Plain genres: memes of recent comics. */
   recentMemes?: string[];
   /** Plain genres: lead personas of recent comics. */
@@ -145,13 +167,20 @@ function optionFor(g: Genre, opts: GenreOptionsOpts): GenreOption {
 }
 
 /**
- * What the agent is offered in context.json: the top few fresh genres with
- * their material, or only the repo's pinned genre.
+ * This comic's genre, with its material, as context.json's one-entry
+ * `genreOptions`: the repo's pinned genre, else the PR's existing genre on a
+ * refresh, else the next genre in the rotation. `recent` holds the genres of
+ * the repo's comics, newest first; `history`, when given, is used instead.
  */
 export function genreOptions(recent: string[], opts: GenreOptionsOpts = {}): GenreOption[] {
+  const catalog = opts.catalog ?? GENRES;
   if (opts.pinned) {
-    const g = genreById(opts.pinned, opts.catalog);
+    const g = genreById(opts.pinned, catalog);
     return [g ? optionFor(g, opts) : { id: opts.pinned, name: opts.pinned, setting: '', archetypes: [], props: [], jokeHooks: [] }];
   }
-  return freshGenres(recent, opts.seed, opts.catalog).slice(0, opts.count ?? 3).map((g) => optionFor(g, opts));
+  const used = opts.history ? opts.history.flatMap((c) => (c.genre ? [c.genre] : [])) : recent;
+  const order = freshGenres(used, opts.seed, catalog, opts.allowed);
+  const keep = opts.keep ? genreKey(opts.keep, catalog) : undefined;
+  const pick = order.find((g) => g.id === keep) ?? order[0];
+  return pick ? [optionFor(pick, opts)] : [];
 }

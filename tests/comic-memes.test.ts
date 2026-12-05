@@ -19,7 +19,9 @@ describe('genre meme pools', () => {
   test('anime-fantasy: casts from the isekai guide; its scenes come at the packet step, not a generic meme pool', () => {
     const anime = genreById('anime-fantasy')!;
     expect(!!anime.package?.archetypes).toBe(true);
-    for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
+    for (const key of ['cast', 'diverseCast', 'leads', 'memes'] as const) expect(anime[key]).toBeUndefined();
+    // Its one house style is assigned to every comic.
+    expect(anime.styleMix).toEqual({ 'anime-fantasy': 1 });
     expect(genreOptions([], { pinned: 'anime-fantasy', seed: 's' })[0]!.memeOffer).toBeUndefined();
   });
 

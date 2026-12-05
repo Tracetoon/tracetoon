@@ -1,25 +1,34 @@
 /** Writes the skill's genres.md from src/comic/genres.ts (run: bun scripts/gen-genres.ts). */
 import { writeFileSync } from 'node:fs';
-import { GENRES } from '../src/comic/genres.ts';
+import { GENRES, inRotation } from '../src/comic/genres.ts';
+import type { Genre } from '../src/comic/genre/types.ts';
+
+const READY = GENRES.filter(inRotation);
+const BACKLOG = GENRES.filter((g) => !inRotation(g));
 
 const md = `# Comic genres
 
-Pick the genre **first**, before the joke. \`tracetoon prepare\` offers three
-in \`context.comic.genreOptions\`: the ones this repo used least recently,
-shuffled per branch. Choose the one where this PR's real moment maps most
-naturally onto the genre's stakes, set \`"genre"\` to its id (or a short phrase
-of your own for a genre not listed), then find the joke inside that world.
-\`tracetoon comic check\` refuses a genre used by either of the repo's last two
-comics, unless the user asked for it (\`"request"\`) or the repo pins one
-(\`config genre\`).
+The genre comes **first**, before the joke. Genres take turns: \`tracetoon
+prepare\` assigns each comic the genre this repo used longest ago (a new
+genre goes next), and \`context.comic.genreOptions\` holds it. A refreshed PR
+keeps its comic's genre. Map this PR's real moment onto that genre's stakes,
+set \`"genre"\` to its id, then find the joke inside that world. \`tracetoon
+comic check\` refuses any other genre, unless the user asked for one
+(\`"request"\`) or the repo pins one (\`config genre\`). A repo or user can
+narrow the turns to some genres with \`config genres\` (comma-separated ids).
+
+Only finished genre packages take turns: the ${READY.length} below. The
+${BACKLOG.length} classic one-file genres listed at the end await conversion
+and are used only when pinned or listed in \`config genres\`.
 
 **Parody the trope, not the property.** Evoke the familiar settings and
 character types of a genre's famous works (a cantina of odd aliens, an away
 team on a painted planet, a masked dark lord); never name the work or its
 characters, and never copy a specific character's design, insignia or ship.
 
-**Your own genres.** Users and repos add genres as genre files, and
-\`genreOptions\` offers them alongside the ones below (an option's \`notes\` is
+**Your own genres.** Users and repos add genres as genre files, and they
+take turns alongside the ones below (\`status: backlog\` keeps one out of the
+turns) (an option's \`notes\` is
 extra direction from its author). A genre file is Markdown in
 \`<config dir>/genres/\` (beside Tracetoon's \`config.json\`) or the repo's
 \`.github/tracetoon/genres/\`; a repo genre replaces a user or built-in one with
@@ -93,15 +102,23 @@ word's start or end stands for any letters, \`#\` for a number), and ids that
 must exist in the package. A manifest with \`extends: <built-in id>\` reuses
 that genre's data files with its own manifest and any files it adds.
 
-${GENRES.map(
-  (g) => `## \`${g.id}\`: ${g.name}
+${READY.map(
+  (g: Genre) => `## \`${g.id}\`: ${g.name}
 
 - **Setting:** ${g.setting}
 - **Archetypes:** ${g.archetypes.join('; ')}
 - **Props that carry the PR's words:** ${g.props.join('; ')}
 ${g.jokeHooks.length ? `- **Joke hooks:** ${g.jokeHooks.join('; ')}\n` : ''}- **Styles that suit it:** ${g.styles.map((s) => `\`${s}\``).join(', ')}
-${g.package?.archetypes ? `- **Cast:** generated from an archetype guide of ${g.package.archetypes.archetypes.length} archetypes in ${Object.keys(g.package.archetypes.presets).length} presets; each comic gets a \`generatedCast\`${g.package.settings ? `, one of ${g.package.settings.settings.length} settings in \`assignedSetting\`` : ''}${g.package.staples || g.package.memes ? ' and a \`tropeOffer\`' : ''}.\n` : ''}${g.cast?.length ? `- **Cast:** a roster of ${g.cast.length} personas; each comic is offered five in \`castOffer\`. Cast from those.\n` : ''}${g.memes?.length ? `- **Memes:** ${g.memes.length} famous scenes and lines; each comic is offered three in \`memeOffer\`.\n` : ''}${g.styleMix ? `- **Style mix:** ${Object.entries(g.styleMix).map(([k, v]) => `\`${k}\` ${v}`).join(', ')}; each comic's style is assigned in \`assignedStyle\`.\n` : ''}`,
-).join('\n')}`;
+${g.package?.archetypes ? `- **Cast:** generated from an archetype guide of ${g.package.archetypes.archetypes.length} archetypes in ${Object.keys(g.package.archetypes.presets).length} presets; each comic gets a \`generatedCast\`${g.package.settings ? `, one of ${g.package.settings.settings.length} settings in \`assignedSetting\`` : ''}${g.package.staples || g.package.memes ? ' and a \`tropeOffer\`' : ''}.\n` : ''}${g.cast?.length ? `- **Cast:** a roster of ${g.cast.length} personas; each comic is offered five in \`castOffer\`. Cast from those.\n` : ''}${g.memes?.length ? `- **Memes:** ${g.memes.length} famous scenes and lines; each comic is offered three in \`memeOffer\`.\n` : ''}${g.package?.casting?.style_by_era && !g.styleMix ? `- **Style:** assigned by the lead's era (${Object.entries(g.package.casting.style_by_era).map(([era, st]) => `${era} \`${st}\``).join(', ')}) in \`assignedStyle\`.\n` : ''}${g.styleMix ? `- **Style mix:** ${Object.entries(g.styleMix).map(([k, v]) => `\`${k}\` ${v}`).join(', ')}; each comic's style is assigned in \`assignedStyle\`.\n` : ''}`,
+).join('\n')}
+## Classic genres awaiting conversion
+
+Used only when a repo pins one (\`config genre\`) or lists it in \`config
+genres\`; each will be rebuilt as a full package
+([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
+
+${BACKLOG.map((g) => `- \`${g.id}\` (${g.name}): ${g.setting}; styles ${g.styles.map((s) => `\`${s}\``).join(', ')}.`).join('\n')}
+`;
 export const GENRES_MD = md;
 if (import.meta.main)
   writeFileSync(

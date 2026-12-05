@@ -5,6 +5,7 @@
 import { homedir } from 'node:os';
 import { Command, InvalidArgumentError, type Option } from 'commander';
 import {
+  genreList,
   loadConfig,
   setUserConfig,
   COMIC_MODES,
@@ -18,7 +19,9 @@ import {
 import { doctor } from './commands/doctor.ts';
 import { guidanceCheckCmd } from './commands/guidance.ts';
 import { imagesCmd } from './commands/images.ts';
-import { genreCheckCmd, genreListCmd } from './commands/genre.ts';
+import { genreCheckCmd, genreListCmd, repoRoot, unknownGenres } from './commands/genre.ts';
+import { genreCatalog } from './comic/genre/load.ts';
+import { releaseNotesCmd, releasePrsCmd } from './commands/release.ts';
 import { comicGagsCmd } from './commands/comicGags.ts';
 import { comicPacketCmd } from './commands/comicPacket.ts';
 import { comicRunCmd } from './commands/comicRun.ts';
@@ -315,6 +318,11 @@ export function buildProgram(cwd: string = process.cwd()): {
       'evidence brief layout for this run: toon (default), neighborhood or neighborhood-wide; later commands use it',
     )
     .option(
+      '--kind <kind>',
+      'pr (default) or release: a release PR is described from the pull requests it ships since the previous release (tracetoon release prs), not from the session; refreshes keep it',
+    )
+    .option('--since <ref>', 'with --kind release: start after this tag or commit instead of the newest version tag')
+    .option(
       '--graph-search <mode>',
       'search links in the evidence graph (SKILL "Graph search:"): fulltext (default; bm25 is an alias) or none; refreshes of the run keep it',
     )
@@ -479,7 +487,7 @@ export function buildProgram(cwd: string = process.cwd()): {
   review
     .command('merge')
     .description(
-      'merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md), capped at 12 lines',
+      'merge the findings of every imported reviewer pass into one deduplicated, ordered list (review-findings-merged.md): every claim finding, then omissions up to 12 lines; omissions over that are listed under "Also reported"',
     )
     .option('--run <id>', 'run id (default: latest)')
     .action((o) => reviewMergeCmd(cwd, { ...g(), ...o }));
@@ -536,6 +544,31 @@ export function buildProgram(cwd: string = process.cwd()): {
       'check everything and print what publishing would do (gh calls, target, title), without pushing or posting',
     )
     .action((o) => publishCmd(cwd, { ...g(), ...o, noReview: o.review === false }));
+
+  const release = program
+    .command('release')
+    .description("a release's pull requests: what it carries since the previous release");
+  release
+    .command('prs')
+    .description(
+      'list the pull requests merged since the previous release tag (or --since), grouped like release notes',
+    )
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releasePrsCmd(cwd, { ...g(), ...o }));
+  release
+    .command('notes')
+    .description(
+      "release notes from the pull requests a release ships: github (a release body), changelog (an entry) or reason (one paragraph, e.g. release-promotion.json's decision.reason)",
+    )
+    .option('--run <id>', "a release run's PRs (prepare --kind release) instead of the range now")
+    .option('--format <format>', 'github (default), changelog or reason')
+    .option('--release-version <version>', 'the version for the changelog heading (default Unreleased)')
+    .option('--since <ref>', 'start after this tag or commit instead of the newest version tag')
+    .option('--to <ref>', 'end at this commit (default HEAD)')
+    .option('--offline', 'use commit subjects only; no GitHub calls')
+    .action((o) => releaseNotesCmd(cwd, { ...g(), ...o }));
 
   const genre = program
     .command('genre')
@@ -794,6 +827,14 @@ export function buildProgram(cwd: string = process.cwd()): {
       !['true', 'false'].includes(value)
     )
       throw new UserError(`${key} is true or false.`);
+    if (key === 'genres') {
+      const catalog = genreCatalog(repoRoot(process.cwd()));
+      const unknown = unknownGenres(genreList(value), catalog);
+      if (unknown.length)
+        throw new UserError(
+          `genres lists ${unknown.map((u) => `"${u}"`).join(', ')}, not a genre here; use ids from tracetoon genre list (comma-separated), or auto.`,
+        );
+    }
     const c = setUserConfig(
       key as keyof Config,
       key === 'comic'

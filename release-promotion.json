@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.58",
-  "buildId": "dfa13d981d1973c24ea131f691e8ed56482c5ef01648a944e0db16ec4d7012c7",
+  "version": "1.0.0-rc.59",
+  "buildId": "6946523ee305ddf52c9b0a95368c5bf4e6616e6e464545723702793fba036cf5",
   "artifact": {
-    "runId": 47465563767,
-    "id": 15909666408,
-    "name": "tracetoon-candidate-89bf3a9a9a6e901222af286dbed364c5721105bb-attempt-1",
-    "digest": "sha256:39d3cb7eebbcce4eaeb69f639e07fe0a84e541c69eea43a71d68f83eab713701"
+    "runId": 47495558730,
+    "id": 15922064223,
+    "name": "tracetoon-candidate-18ad03554506143b379d366a85bb7937b09103a9-attempt-1",
+    "digest": "sha256:bf1dc34da51478df5da85941773b6e5583b5e8515d1817cccb170bb6a84b1c91"
   },
   "expected": {
-    "manifestSha256": "fca3e06ec56488cefe04e91f895fabe61c60314d8a60578151575de7aa037110",
-    "checksumsSha256": "b4416467ea1b92af28d786551fc464c5f7ae0195c343ed51f0ccc2a87c68eae6",
-    "windowsSha256": "895893746d45b6e431d077e791dc1c47f359e97b8d7028a8e12dd197d0c39904",
-    "bundleSha256": "fd9218b395185df212fd9154121b3c95101fcd0035f288ef83820d0615a2c5a4"
+    "manifestSha256": "25b4f49b3fe6ba4c4d1897ac8d95c0d15b79350bd0a4fb50ecd4f9e4f236a2c6",
+    "checksumsSha256": "b038a805ddbc810bc63a211e51fae2bae5b4b49400316e431e2f8acc1ce08118",
+    "windowsSha256": "735663aaf7cc42880d89e604e65b8496c4e2e948329e34e57301fc0f01ca1ec9",
+    "bundleSha256": "9b68b48cf0881dcf42b8bb03d9dd16febc8cbe1136ec3039ea49989082beda4a"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-05T02:22:14.000Z",
-    "reason": "The user asked to release the fix that lets a runtime installed by the installer or tracetoon update find its skill through an agent's installed copy of the same version and build, so comics, the reviewer references and the skill's default settings work again (#260). Main also carries #261, #262 and #264. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-05T08:00:00.000Z",
+    "reason": "The user asked to cut rc.59 as the first release prepared with tracetoon prepare --kind release. The release carries 16 pull requests merged since v1.0.0-rc.58: ci: retry bun install and pin the macOS image (#272); ci: inline the bun install retry so pull requests from older branches still run (#279); Read SQLite session stores after their app has closed them (#265); Exempt Tracetoon's own Where to start links from the leak scan (#267); Accept the comic checker's nested, brace-short JSON reply (#268); Say when an agent's session store can't be read, and stop leaving files in it (#269); Check a comic.json outside a run with comic check --file (#199); Record upstream verification results (#230); Move a clean Showtail checkout to the new pin when build-dependencies.json changes (#273); Never drop a reviewer finding over the merged-list cap (#275); Let the brief check accept a commit message's claims when attributed (#276); Keep review omissions to what a reviewer needs; treat omission-only findings as advisory (#274); Add tracetoon release prs: the pull requests a release carries (#278); Check that a cited request is quoted and credited for what it asked (#277); Describe a release PR from the pull requests it ships: prepare --kind release (#280); Release notes and contributors from the PRs a release ships (#281). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {

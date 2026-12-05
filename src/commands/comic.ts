@@ -5,6 +5,7 @@
  * there is no comic. Each comic stands alone: its characters and style are
  * its own.
  */
+import { RELEASE_FILE } from '../release/evidence.ts';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, resolve } from 'node:path';
@@ -23,7 +24,7 @@ import {
 } from '../comic/compose.ts';
 import { FORMATS, formatById } from '../comic/formats.ts';
 import { freshStyles, styleById } from '../comic/styles.ts';
-import { genreById, type Genre, type GenreOption } from '../comic/genres.ts';
+import { genreById, genreKey, type Genre, type GenreOption } from '../comic/genres.ts';
 import { genreCatalog } from '../comic/genre/load.ts';
 import {
   artPrompt,
@@ -97,15 +98,18 @@ interface Loaded {
   genres: Genre[];
 }
 
+/** What a comic must be about: the digest, the diff and, in a release run, the PRs it ships. */
+const EVIDENCE_FILES = ['digest.json', 'changes.patch', RELEASE_FILE];
+
 /** What the script check needs beyond the script: pinned style, recent styles. */
 function checkOptsFor(run: Run, root: string): CheckOpts {
   const config = loadConfig(root);
   const ctx = readJson<{
     comic?: { recentStyles?: string[]; recentComics?: ComicSummary[]; genreOptions?: GenreOption[] };
   }>(run, 'context.json');
-  const evidence = ['digest.json', 'changes.patch']
-    .map((f) => readText(run, f))
-    .filter((t): t is string => !!t);
+  const evidence = EVIDENCE_FILES.map((f) => readText(run, f)).filter(
+    (t): t is string => !!t,
+  );
   return {
     pinnedStyle: config.style && config.style !== 'auto' ? config.style : undefined,
     pinnedGenre: config.genre && config.genre !== 'auto' ? config.genre : undefined,
@@ -146,8 +150,7 @@ function requirePrEvidence(run: Run): void {
 
 /** The digest and diff the comic must be about. */
 function evidenceOf(run: Run): string {
-  return ['digest.json', 'changes.patch']
-    .map((f) => readText(run, f))
+  return EVIDENCE_FILES.map((f) => readText(run, f))
     .filter((t): t is string => !!t)
     .join('\n');
 }
@@ -830,6 +833,12 @@ export async function comicRerollCmd(cwd: string, opts: RerollOpts): Promise<voi
   if (check.pinnedStyle && opts.style && opts.style !== check.pinnedStyle)
     throw new UserError(
       `This repo pins the style "${check.pinnedStyle}" (config style).`,
+    );
+  // A genre that assigns its style (an era's look, or one house style) has nothing to reroll to.
+  const assigned = check.genreOptions?.find((g) => genreKey(g.id, genres) === genreKey(script.genre ?? '', genres))?.assignedStyle;
+  if (assigned && !check.pinnedStyle && (!opts.style || opts.style.trim() !== assigned))
+    throw new UserError(
+      `This comic's genre assigns the style "${assigned}"; there is nothing to reroll to. Redraw it with tracetoon comic draw instead.`,
     );
   let style = opts.style?.trim();
   if (!style) {

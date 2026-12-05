@@ -21,7 +21,8 @@ symbol's callers). Do not read other run files, the brief query, or guides.
    - conditions and defaults the body drops or states wrongly;
    - a file or function named for a behavior vs the hunk's owning symbol;
    - "new"/"added" for a symbol missing from `new:` (newSymbols);
-   - a fact only a commit message states (commitMessages) written as fact;
+   - a fact only a commit message states (commitMessages) written as fact
+     (attributed to the commit message, it is the author's account: fine);
    - "the user asked for…" vs the verbatim requests (background rows are
      context, not this PR's request);
    - test claims vs the assertion lines actually shown;
@@ -31,7 +32,12 @@ symbol's callers). Do not read other run files, the brief query, or guides.
 3. **Dropped uncertainties.** Each open limit and process fact such as "no
    passing run recorded after the last commit": if the body omits it, kind
    `omission`; if it says the opposite ("tests pass"), a claim `overstated`. Also omitted
-   branch-hunk behavior. A check-recognition limit says what Tracetoon
+   branch-hunk behavior a reviewer needs (a user-visible behavior, an API,
+   CLI or output contract, a removed option, a security or data effect, a
+   risk). Not an omission: internal mechanics (helpers, parameters, data
+   structures, call chains), individual test names, cases or assertions, or
+   detail the diff shows and a reviewer needs no warning about; each
+   omission must be fixable with one short clause. A check-recognition limit says what Tracetoon
    recognized in the logs, not what ran: flag a body that widens one ("no
    tests were run", "untested", "not tested", a check kind the limit doesn't
    name) as `overstated`, and never ask the drafter to widen one. An

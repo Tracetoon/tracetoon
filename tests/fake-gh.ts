@@ -51,6 +51,18 @@ if (a === 'pr' && b === 'view') {
   }
   process.exit(1); // no existing PR for discovery
 }
+// Merged PRs for `tracetoon release prs` (FAKE_GH_MERGED_PRS, a JSON list).
+if (a === 'pr' && b === 'list' && args.includes('merged') && process.env.FAKE_GH_MERGED_PRS) {
+  process.stdout.write(process.env.FAKE_GH_MERGED_PRS);
+  process.exit(0);
+}
+// `api repos/<o>/<r>/commits/<sha>/pulls`: FAKE_GH_COMMIT_PULLS maps a sha to REST rows.
+if (a === 'api' && /^repos\/[^/]+\/[^/]+\/commits\/[0-9a-f]+\/pulls$/.test(b ?? '')) {
+  const sha = b!.split('/')[4]!;
+  const map = JSON.parse(process.env.FAKE_GH_COMMIT_PULLS ?? '{}') as Record<string, unknown>;
+  process.stdout.write(JSON.stringify(map[sha] ?? []));
+  process.exit(0);
+}
 if (a === 'pr' && b === 'list') {
   const state = process.env.FAKE_GH_STATE;
   process.stdout.write(

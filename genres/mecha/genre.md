@@ -1,6 +1,8 @@
 ---
 id: mecha
 name: Giant robot
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a mech hangar, a cockpit, a city-scale battlefield
 archetypes:
   - hotshot pilot

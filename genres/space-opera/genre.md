@@ -1,6 +1,8 @@
 ---
 id: space-opera
 name: Space opera
+# Ready: a full package that takes turns in the genre rotation.
+status: ready
 setting: a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
 audience: a long-time space opera fan
 # Space opera casts from its archetype guide; brainstorming needs scenes this package doesn't ship yet.

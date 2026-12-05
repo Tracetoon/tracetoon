@@ -18,7 +18,9 @@ const offers = Array.from({ length: 2000 }, (_, i) => castOffer(roster, `repo he
 describe('anime fantasy genre', () => {
   test('casts from the isekai guide (no roster), a colour anime style, and names no source series', () => {
     expect(!!anime.package?.archetypes).toBe(true);
-    for (const key of ['cast', 'diverseCast', 'leads', 'memes', 'styleMix'] as const) expect(anime[key]).toBeUndefined();
+    for (const key of ['cast', 'diverseCast', 'leads', 'memes'] as const) expect(anime[key]).toBeUndefined();
+    // Its one house style is assigned to every comic.
+    expect(anime.styleMix).toEqual({ 'anime-fantasy': 1 });
     // The synthetic roster the offer tests below use covers every role.
     expect(roster.length).toBeGreaterThanOrEqual(36);
     for (const role of [...MAIN_ROLES, 'nemesis', 'side'] as const)

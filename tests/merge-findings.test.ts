@@ -74,7 +74,7 @@ describe('merged findings', () => {
     expect(md).toContain('2 duplicate(s) merged');
   });
 
-  test('caps the list and says how many were dropped; skips fixed claims', () => {
+  test('never caps claim findings; skips fixed claims', () => {
     const findings = Array.from({ length: 15 }, (_, i) =>
       claim(`distinct sentence number ${i} about thing${i}`, 'unsupported', `diff:${i}`),
     );
@@ -82,11 +82,61 @@ describe('merged findings', () => {
       isFixed: (f) => f.quote!.includes('number 0 '),
     });
     expect(list.fixed).toBe(1);
-    expect(list.items).toHaveLength(12);
-    expect(list.dropped).toBe(2);
+    expect(list.items).toHaveLength(14);
+    expect(list.items.every((m) => m.kind === 'claim')).toBe(true);
+    expect(list.deferred).toHaveLength(0);
+    expect(list.dropped).toBe(0);
     const md = mergedMarkdown('r1', list);
-    expect(md).toContain('2 more dropped over the cap of 12');
+    expect(md).toContain('14 finding(s) (14 claims) from 1 pass(es)');
     expect(md).toContain('1 already fixed');
+    expect(md).not.toContain('Also reported');
+  });
+
+  test('claims beyond the cap stay; omissions over it are listed and counted, not lost', () => {
+    const claims = Array.from({ length: 13 }, (_, i) =>
+      claim(`claim sentence number ${i} about thing${i}`, 'overstated', `diff:${i}`),
+    );
+    const omissions: LeanFinding[] = Array.from({ length: 4 }, (_, i) => ({
+      kind: 'omission',
+      verdict: 'missing',
+      evidence: `CH${i}`,
+      fix: `Mention change ${i}.`,
+    }));
+    // Omissions first in the input: order, not input position, decides.
+    const list = mergeFindings([{ label: 'general', findings: [...omissions, ...claims] }]);
+    expect(list.items).toHaveLength(13);
+    expect(list.items.every((m) => m.kind === 'claim')).toBe(true);
+    expect(list.deferred.map((m) => m.evidence[0])).toEqual(['CH0', 'CH1', 'CH2', 'CH3']);
+    expect(list.dropped).toBe(4);
+    const md = mergedMarkdown('r1', list);
+    expect(md).toContain(
+      '13 finding(s) (13 claims) from 1 pass(es) (general); 4 more over the cap of 12 (4 omissions), listed under "Also reported".',
+    );
+    const [main, also] = md.split('## Also reported (not required this pass)');
+    expect(main).toContain('13. overstated');
+    expect(also).toContain('14. missing (omission) — CH0 — fix: Mention change 0. — [general]');
+    expect(also).toContain('17. missing (omission) — CH3');
+  });
+
+  test('omissions fill the cap after the claims; the rest go under Also reported', () => {
+    const claims = Array.from({ length: 5 }, (_, i) =>
+      claim(`claim sentence number ${i} about thing${i}`, 'unsupported', `diff:${i}`),
+    );
+    const omissions: LeanFinding[] = Array.from({ length: 13 }, (_, i) => ({
+      kind: 'omission',
+      verdict: 'missing',
+      evidence: `CH${i}`,
+      fix: `Mention change ${i}.`,
+    }));
+    const list = mergeFindings([{ label: 'lens d', findings: [...claims, ...omissions] }]);
+    expect(list.items).toHaveLength(12);
+    expect(list.items.filter((m) => m.kind === 'claim')).toHaveLength(5);
+    expect(list.deferred).toHaveLength(6);
+    expect(list.total).toBe(list.items.length + list.deferred.length);
+    const md = mergedMarkdown('r1', list);
+    expect(md).toContain('12 finding(s) (5 claims, 7 omissions)');
+    expect(md).toContain('6 more over the cap of 12 (6 omissions), listed under "Also reported"');
+    for (let i = 0; i < 13; i++) expect(md).toContain(`CH${i} — fix: Mention change ${i}.`);
   });
 });
 
@@ -103,6 +153,29 @@ describe('an omission only a commit message backs', () => {
       'suggestion, not a fact',
     );
     expect(mergedLine({ ...base, evidence: ['diff:12'] }, 0)).not.toContain('suggestion');
+  });
+  test('the reviewer guides limit omissions to what a reviewer needs, one short clause each', () => {
+    const { readFileSync } = require('node:fs');
+    const { resolve } = require('node:path');
+    const read = (f: string) =>
+      readFileSync(
+        resolve(import.meta.dir, '../plugin/skills/tracetoon/references', f),
+        'utf8',
+      ).replace(/\s+/g, ' ');
+    for (const f of ['reviewer-lean.md', 'reviewer-lens-c.md', 'reviewer-lens-d.md']) {
+      const g = read(f);
+      expect(g).toMatch(/Not an omission:?(\*\*)? internal mechanics/);
+      expect(g).toContain('individual test names, cases or assertions');
+      expect(g).toMatch(/one short clause/);
+    }
+    const d = read('reviewer-lens-d.md');
+    expect(d).toContain('removed option or override');
+    expect(d).toContain('It is not an inventory of the diff');
+    // Lens d used to ask for every test file with what its tests assert.
+    expect(d).not.toContain('named without what its new tests assert');
+    expect(read('reviewer-brief.md')).toContain(
+      'for test case names, or for internal mechanics',
+    );
   });
   test('the reviewer guides require an added diff line for an added fact', () => {
     const { readFileSync } = require('node:fs');

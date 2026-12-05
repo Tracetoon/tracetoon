@@ -221,6 +221,32 @@ describe('review import agent id', () => {
 });
 
 describe('finish and publish rebind', () => {
+  test('a merged list of only omissions is advisory: finish says publish, no forced edit pass', () => {
+    const { repo, run } = preparedRun('once');
+    const patch = readFileSync(join(run.dir, 'changes.patch'), 'utf8').split('\n');
+    const ifLine = patch.findIndex((l) => l.includes('if (!name)')) + 1;
+    writeLocal(join(run.dir, 'review-findings.json'), {
+      v: 1,
+      reviewer: { agentId: null },
+      findings: [
+        {
+          kind: 'omission',
+          quote: 'greet checks name with !name',
+          verdict: 'missing',
+          evidence: `diff:${ifLine}`,
+          fix: 'Name the !name check in greet.',
+        },
+      ],
+    });
+    ok(repo.root, 'finish', '--run', run.id);
+    ok(repo.root, 'review', 'import', '--run', run.id, '--agent-id', 'a7c3e19f2b', '--reviewer-model', 'sonnet');
+    const again = ok(repo.root, 'finish', '--run', run.id);
+    expect(again.merged).toBe(1);
+    expect(again.next).toBe(`tracetoon publish --run ${run.id}`);
+    const text = cli(repo.root, ['finish', '--run', run.id], false);
+    expect(text.stdout).toContain('Only omissions: omissions are advisory');
+    expect(text.stdout).toContain('skipping one is not a rejection');
+  });
   test('finish walks render → packet → merged list → bind; publish needs no manual rebind', () => {
     const { repo, run } = preparedRun('none');
     // Before any review: finish renders and writes the packet.

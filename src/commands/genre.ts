@@ -8,12 +8,23 @@ import {
   userGenresDir,
   type GenreFileProblem,
 } from '../comic/genre/load.ts';
+import { loadConfig } from '../config.ts';
+import { genreById, inRotation, rotationGenres } from '../comic/genres.ts';
+import type { Genre } from '../comic/genre/types.ts';
 import { git } from '../util/exec.ts';
 import { emit, UserError, type OutOpts } from './output.ts';
 
-function repoRoot(cwd: string): string | undefined {
+export function repoRoot(cwd: string): string | undefined {
   const top = git(cwd, ['rev-parse', '--show-toplevel']);
   return top.ok ? top.stdout.trim() : undefined;
+}
+
+/** A genre's standing: `ready` takes turns, `backlog` awaits conversion (pinnable), `custom` is a user's or repo's own. */
+export const genreStatus = (g: Genre): 'ready' | 'backlog' | 'custom' => g.status ?? (inRotation(g) && g.source && g.source !== 'built-in' ? 'custom' : 'ready');
+
+/** Ids in a config `genres` list that name no genre here. */
+export function unknownGenres(ids: string[], catalog: Genre[]): string[] {
+  return ids.filter((id) => !genreById(id, catalog));
 }
 
 const problemLine = (p: GenreFileProblem) =>
@@ -23,6 +34,9 @@ const problemLine = (p: GenreFileProblem) =>
 export function genreListCmd(cwd: string, opts: OutOpts): void {
   const root = repoRoot(cwd);
   const { genres, files } = loadGenreCatalog(root);
+  const config = loadConfig(root);
+  const turns = new Set(rotationGenres(genres, config.genres).map((g) => g.id));
+  const pinned = config.genre && config.genre !== 'auto' ? genreById(config.genre, genres)?.id ?? config.genre : undefined;
   const invalid = files.filter((f) => !f.genre);
   const folders = {
     user: userGenresDir(),
@@ -35,16 +49,22 @@ export function genreListCmd(cwd: string, opts: OutOpts): void {
         id: g.id,
         name: g.name,
         source: g.source ?? 'built-in',
+        status: genreStatus(g),
+        rotation: pinned ? g.id === pinned : turns.has(g.id),
         ...(g.path ? { path: g.path } : {}),
       })),
+      ...(pinned ? { pinned } : {}),
       invalid: invalid.map((f) => ({ path: f.path, source: f.source, problems: f.problems })),
       folders,
     },
     () =>
       [
+        pinned
+          ? `Every comic here uses the pinned genre "${pinned}" (config genre).`
+          : `Comics take turns through the genres marked *${config.genres.length ? ' (config genres)' : ''}; backlog genres await conversion and are used only when pinned.`,
         ...genres.map(
           (g) =>
-            `${g.id.padEnd(20)} ${g.name}${g.source && g.source !== 'built-in' ? `  (${g.source}: ${g.path})` : ''}`,
+            `${(pinned ? g.id === pinned : turns.has(g.id)) ? '*' : ' '} ${g.id.padEnd(20)} ${genreStatus(g).padEnd(8)} ${g.name}${g.source && g.source !== 'built-in' ? `  (${g.source}: ${g.path})` : ''}`,
         ),
         ...invalid.flatMap((f) => [
           `Skipped ${f.path}:`,

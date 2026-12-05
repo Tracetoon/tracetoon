@@ -107,9 +107,10 @@ describe('genre files', () => {
 
   test('a user genre is offered, accepted by the script check and sent to the image model', () => {
     const catalog = [...GENRES, parseGenreFile(PIRATES).genre!];
+    // A user's genre takes turns with the ready ones: never used here, it goes next.
     const offered = genreOptions(
       GENRES.map((g) => g.id),
-      { catalog, count: 1 },
+      { catalog },
     );
     expect(offered[0]).toMatchObject({ id: 'build-pirates', notes: 'Keep the sea shanties short.' });
     expect(genreOptions([], { pinned: 'build-pirates', catalog })[0]!.setting).toContain('galleon');
