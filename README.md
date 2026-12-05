@@ -768,6 +768,7 @@ Windows; override with `TRACETOON_CONFIG`). A repo can set shared defaults in
 | `style`         | `auto`        | Pin one art style for every comic (an idea from `references/styles.md` or any description)                |
 | `genre`         | `auto`        | Pin one genre for every comic (an id from `references/genres.md` or a short phrase); `auto` rotates genres |
 | `comicCredit`   | `true`        | `false` leaves off the "made with Tracetoon" footer under each comic                                       |
+| `reviewLinks`   | `true`        | Link the Where to start line to the submitted code; set `false` to keep it plain                           |
 | `promptQuoting` | `paraphrase`  | `verbatim` quotes your prompts in the PR                                                                  |
 | `disclosure`    | `assisted-by` | Disclosure line at the end of the PR, crediting Tracetoon; `none` leaves it off (a repo's AI policy can require one) |
 | `hosting`       | `auto`        | Where the comic goes: `branch`, `attach` or `auto`                                                        |
