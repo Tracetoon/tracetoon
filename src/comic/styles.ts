@@ -224,14 +224,15 @@ export const STYLES: Style[] = [
     name: 'Modern space-saga comic',
     family: 'american',
     prompt:
-      'modern space-saga comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital comic coloring in flat base colors with hard-edged cel shadows on figures, soft gradients only in skies, haze and glows, glowing colored linework on energy beams, engines and screens, machinery and architecture in precise thinner, slightly desaturated linework behind the characters, rim light separating each figure from the background, one dominant mood color per scene, deep shadows and darker sets',
+      'modern space-saga comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital comic coloring in flat base colors with hard-edged cel shadows on figures, soft gradients only in skies, haze and glows, glowing colored linework on energy beams, engines and screens, machinery and architecture in precise thinner, slightly desaturated linework behind the characters, rim light separating each figure from the background, one dominant mood color per scene, deep shadows and darker sets with figures and faces lit brighter so they read at a glance, action beats inked with the same energy as the line work: bold ruled speed lines, impact bursts with flying debris and figures leaning hard into the motion',
     palettes: ['full-color'],
     moods: ['sci-fi', 'space', 'epic', 'space-opera'],
     lettering:
-      'all-caps comic lettering in white oval balloons with thin black borders, rectangular caption boxes, words in the scene lettered large on hull stencils, crates and door signs, bold sound effects',
+      'all-caps comic lettering in white oval balloons with thin black borders, jagged burst balloons for shouts, rectangular caption boxes, words in the scene lettered large on hull stencils, crates and door signs, huge outlined sound effects bursting over the art',
     backgrounds: {
       soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
       detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean in the scene\'s mood color, the figures kept sharp',
     },
   },
   {

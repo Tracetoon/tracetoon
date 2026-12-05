@@ -1,6 +1,8 @@
 ---
 id: heist
 name: Heist caper
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a vault, a casino back office, a getaway van
 archetypes:
   - cool mastermind

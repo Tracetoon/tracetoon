@@ -309,22 +309,21 @@ describe('genre first, rotated', () => {
     expect(errors(checkScript(pageScript())).some((p) => p.where === 'genre')).toBe(false);
   });
 
-  test('repeating either of the last two genres blocks; a request or a pin does not', () => {
+  test('the assigned genre is required; a request or a pin decides instead', () => {
     const s = withGenre('Space-Opera');
-    expect(errors(checkScript(s, { recentComics: recent('space-opera') }))[0]!.where).toBe(
-      'genre',
+    // Just the genre, without the offer's cast, setting and layout, so only the genre rule is tested.
+    const offer = (id: string) => [{ id, name: id, setting: '', archetypes: [], props: [], jokeHooks: [] }];
+    expect(errors(checkScript(s, { genreOptions: offer('space-opera') }))).toEqual([]);
+    expect(errors(checkScript(s, { genreOptions: offer('anime-fantasy') }))[0]!.problem).toContain(
+      'genres take turns',
     );
-    expect(errors(checkScript(s, { recentComics: recent('heist', 'space-opera') }))).not.toEqual(
-      [],
-    );
+    // A genre that was never offered can't slip past the offer's cast and style checks.
+    expect(errors(checkScript(withGenre('pirates'), { genreOptions: offer('anime-fantasy') }))[0]!.where).toBe('genre');
     expect(
-      errors(checkScript(s, { recentComics: recent('heist', 'kaiju', 'space-opera') })),
+      errors(checkScript({ ...s, request: 'a space opera please' }, { genreOptions: offer('anime-fantasy') })),
     ).toEqual([]);
     expect(
-      errors(checkScript({ ...s, request: 'a space opera please' }, { recentComics: recent('space-opera') })),
-    ).toEqual([]);
-    expect(
-      errors(checkScript(s, { recentComics: recent('space-opera'), pinnedGenre: 'space-opera' })),
+      errors(checkScript(s, { genreOptions: offer('anime-fantasy'), pinnedGenre: 'space-opera' })),
     ).toEqual([]);
     expect(errors(checkScript(s, { pinnedGenre: 'heist' }))[0]!.problem).toContain(
       'pins the genre',
@@ -334,13 +333,8 @@ describe('genre first, rotated', () => {
     expect(long.length).toBeGreaterThan(40);
     expect(errors(checkScript(withGenre(long), { pinnedGenre: long }))).toEqual([]);
     expect(errors(checkScript(withGenre(long))).map((p) => p.where)).toContain('genre');
-  });
-
-  test('everyday is allowed but warned when it keeps coming back', () => {
-    const s = withGenre('everyday');
-    const found = checkScript(s, { recentComics: recent('heist', 'kaiju', 'everyday', 'everyday') });
-    expect(errors(found)).toEqual([]);
-    expect(found.some((p) => p.where === 'genre' && p.severity === 'warning')).toBe(true);
+    // Recent comics no longer block a genre: the rotation decides.
+    expect(errors(checkScript(s, { recentComics: recent('space-opera', 'space-opera') }))).toEqual([]);
   });
 
   test('archetypes pass; a specific franchise character only warns, unless requested', () => {
@@ -374,15 +368,13 @@ describe('genre first, rotated', () => {
     expect(pagePrompt(asked)).not.toContain("never any specific work's characters");
   });
 
-  test('options rotate: unused first, per-branch order, everyday last, pins win', () => {
+  test('genres take turns: only ready genres, never-used first per branch, pins win', () => {
     const ids = (r: string[], seed = 'a') => freshGenres(r, seed).map((g) => g.id);
     expect(ids([])).toEqual(ids([]));
-    expect(ids([], 'a')).not.toEqual(ids([], 'b'));
-    expect(ids([]).at(-1)).toBe('everyday');
-    const used = ids(['heist', 'kaiju']);
-    expect(used.slice(-2)).toEqual(['kaiju', 'heist']);
-    expect(genreOptions(['heist'], { seed: 'x' }).map((g) => g.id)).not.toContain('heist');
-    expect(genreOptions([], { seed: 'x' })).toHaveLength(3);
+    expect(new Set(ids([]))).toEqual(new Set(GENRES.filter((g) => g.status === 'ready').map((g) => g.id)));
+    expect(ids(['space-opera'])).toEqual(['anime-fantasy', 'space-opera']);
+    expect(ids(['anime-fantasy', 'space-opera'])).toEqual(['space-opera', 'anime-fantasy']);
+    expect(genreOptions(['space-opera'], { seed: 'x' }).map((g) => g.id)).toEqual(['anime-fantasy']);
     expect(genreOptions([], { pinned: 'noir-detective' })[0]!.name).toBe('Noir detective');
     expect(genreOptions([], { pinned: 'cozy bakery' })[0]!.id).toBe('cozy bakery');
     for (const g of GENRES)
@@ -437,7 +429,8 @@ describe('composition CLI and cache', () => {
     // A real run, but the story's terms never appear in the change: `comic art` won't draw it.
     const d = cli('digest', '--offline');
     expect(cli('context', '--offline').code).toBe(0);
-    writeFileSync(join(d.json.runDir, 'comic.json'), JSON.stringify(example('comparison')));
+    // The example stories are set in a classic genre the user asked for, not the rotation's.
+    writeFileSync(join(d.json.runDir, 'comic.json'), JSON.stringify({ ...example('comparison'), request: 'an everyday office comic' }));
     const about = cli('comic', 'art', '--provider', 'codex');
     expect(about.code).toBe(1);
     expect(about.json.errorCode).toBe('COMIC_NOT_ABOUT_THIS_PR');
@@ -474,7 +467,8 @@ describe('composition CLI and cache', () => {
     const d = cli('digest', '--offline');
     expect(cli('context', '--offline').code).toBe(0);
     const run = d.json.runDir;
-    const s = example('comparison');
+    // The example stories are set in a classic genre the user asked for, not the rotation's.
+    const s = { ...example('comparison'), request: 'an everyday office comic' };
     writeFileSync(join(run, 'comic.json'), JSON.stringify(s));
     writeFileSync(join(run, 'body.md'), 'Makes saving clearer.');
     expect(cli('comic', 'art', '--provider', 'codex').code).toBe(0);

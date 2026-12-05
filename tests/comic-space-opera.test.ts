@@ -137,7 +137,7 @@ describe('space opera v2: art, casts and offers that round 22 asked for', () => 
 
   test("the lead's era picks that era's comic style, and every era a lead can have has one", () => {
     for (const o of options) expect(o.assignedStyle).toBe(eraStyle[SO.archetypes[o.generatedCast!.lead.archetype]!.era!]);
-    expect(new Set(options.map((o) => o.assignedStyle))).toEqual(new Set(['space-modern', 'space-classic', 'space-anime']));
+    expect(new Set(options.map((o) => o.assignedStyle))).toEqual(new Set(['space-modern', 'space-classic']));
     for (const style of Object.values(eraStyle)) expect(styleById(style)).toBeDefined();
   });
 
@@ -149,10 +149,8 @@ describe('space opera v2: art, casts and offers that round 22 asked for', () => 
       const prompt = pagePrompt(s);
       expect([style, prompt.includes('It must look like a drawn comic')]).toEqual([style, true]);
       expect([style, promptLint(prompt)]).toEqual([style, []]);
-      if (style !== 'space-anime') {
-        expect([style, notComic.exec(styleById(style)!.prompt)?.[0]]).toEqual([style, undefined]);
-        expect([style, prompt.includes('out-of-focus')]).toEqual([style, false]);
-      }
+      expect([style, notComic.exec(styleById(style)!.prompt)?.[0]]).toEqual([style, undefined]);
+      expect([style, prompt.includes('out-of-focus')]).toEqual([style, false]);
     }
     expect(pagePrompt({ ...pageScript({ style: 'space-modern' }), panels: pageScript().panels.map((p) => ({ ...p, background: 'soft' as const })) })).toContain('kept sharp, no blur');
   });
@@ -184,6 +182,21 @@ describe('space opera v2: art, casts and offers that round 22 asked for', () => 
     const tooSmall = /\b(fine|faint\w*|delicate|subtle\w*|port|pooling|palm-sized companion|seams circle)\b/i;
     for (const [id, p] of Object.entries(pkg.presentation!.archetypes)) expect([id, tooSmall.exec(p.presentation)?.[0]]).toEqual([id, undefined]);
     expect(pkg.presentation!.archetypes.P04!.presentation).not.toContain('ridge');
+  });
+
+  test('space opera is western: no anime anchors, no anime era, and a refilled lead pool', () => {
+    const anime = /bebop|outlaw star|yamato|star blazers|macross|robotech|galactic heroes|gundam|harlock|emeraldas|space adventure cobra|galaxy express|trigun|space dandy|nadesico|evangelion|gurren|planetes|crest of the stars|dirty pair/i;
+    for (const a of guide.archetypes) for (const anchor of a.anchors ?? []) expect([a.id, anime.exec(anchor.series)?.[0]]).toEqual([a.id, undefined]);
+    for (const m of pkg.memes!) expect([m.id, anime.exec(m.series ?? '')?.[0]]).toEqual([m.id, undefined]);
+    for (const st of pkg.staples ?? []) for (const series of st.series ?? []) expect([st.id, anime.exec(series)?.[0]]).toEqual([st.id, undefined]);
+    expect(Object.keys(eraStyle).sort()).toEqual(['classic', 'modern']);
+    expect(GENRE.styles).not.toContain('space-anime');
+    const leads = guide.archetypes.filter((a) => a.category === 'main');
+    // Removing the anime leads must not shrink the pool: it was 28 leads, 3 of them classic.
+    expect(leads.length).toBeGreaterThanOrEqual(28);
+    expect(leads.filter((a) => a.era === 'classic').length).toBeGreaterThanOrEqual(8);
+    for (const a of leads) expect([a.id, !!eraStyle[a.era ?? '']]).toEqual([a.id, true]);
+    for (const id of ['M29', 'M33', 'M37', 'M38', 'M42']) expect([id, !!pkg.presentation!.archetypes[id]]).toEqual([id, true]);
   });
 
   test("one big screen may carry a change shown on a screen; consoles, wrist screens and holograms never do", () => {

@@ -55,17 +55,51 @@ export function groupOf(pr: ReleasedPr): GroupId {
 }
 
 export interface ReleaseGroup {
-  id: GroupId;
+  /** A kind (`features`, `fixes`, …) or `area:<path>` for PRs grouped by where they change code. */
+  id: GroupId | `area:${string}`;
   title: string;
   prs: number[];
 }
 
-/** Non-empty groups, in reading order, each PR in exactly one. */
+/** An area needs this many PRs to be a group; fewer stay under "Other changes". */
+const MIN_AREA = 2;
+
+/**
+ * Non-empty groups, in reading order, each PR in exactly one. PRs no label or
+ * title prefix places are grouped by area (where most of their lines
+ * changed) when an area has at least MIN_AREA of them: a repo without labels
+ * still gets groups that say something.
+ */
 export function groupPrs(prs: ReleasedPr[]): ReleaseGroup[] {
   const by = new Map<GroupId, number[]>();
   for (const pr of prs) {
     const g = groupOf(pr);
     by.set(g, [...(by.get(g) ?? []), pr.number]);
   }
-  return ORDER.filter((g) => by.has(g)).map((g) => ({ id: g, title: GROUP_TITLES[g], prs: by.get(g)! }));
+  const areas = new Map<string, number[]>();
+  for (const n of by.get('other') ?? []) {
+    const area = prs.find((p) => p.number === n)?.area;
+    if (area) areas.set(area, [...(areas.get(area) ?? []), n]);
+  }
+  const areaGroups = [...areas]
+    .filter(([, ns]) => ns.length >= MIN_AREA)
+    .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  const placed = new Set(areaGroups.flatMap(([, ns]) => ns));
+  const rest = (by.get('other') ?? []).filter((n) => !placed.has(n));
+  if (rest.length) by.set('other', rest);
+  else by.delete('other');
+  const kinds = ORDER.filter((g) => g !== 'other' && by.has(g)).map((g) => ({
+    id: g,
+    title: GROUP_TITLES[g],
+    prs: by.get(g)!,
+  }));
+  return [
+    ...kinds,
+    ...areaGroups.map(([area, ns]) => ({
+      id: `area:${area}` as const,
+      title: `Changes in ${area}`,
+      prs: ns,
+    })),
+    ...(by.has('other') ? [{ id: 'other' as const, title: GROUP_TITLES.other, prs: by.get('other')! }] : []),
+  ];
 }

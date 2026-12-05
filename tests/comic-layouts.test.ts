@@ -37,11 +37,15 @@ describe('the tiled grid follows comic layout conventions', () => {
               const layout = gridLayout(sig, motions, seed, top);
               expect(layout.panels).toHaveLength(Number(n));
               expect([sig, seed, top, tilingProblems(layout.panels, top)]).toEqual([sig, seed, top, []]);
-              // Tier (horizontal) gutters never slant: every panel's top and bottom edges are level.
-              for (const p of layout.panels) {
+              // Tier (horizontal) gutters stay level, except one slanted beside a full-width action panel.
+              const tilted = new Set(layout.slants.filter((g) => g.axis === 'horizontal').flatMap((g) => [...g.before, ...g.after]));
+              for (const [i, p] of layout.panels.entries()) {
+                if (tilted.has(i)) continue;
                 expect(Math.abs(p.polygon[0]![1] - p.polygon[1]![1])).toBeLessThan(1e-6);
                 expect(Math.abs(p.polygon[2]![1] - p.polygon[3]![1])).toBeLessThan(1e-6);
               }
+              // Every page with an action beat gets its angle (round 24: level action pages lost on medium).
+              if (Number(n) > 1 && motions.some((m) => m && m.kind !== 'still')) expect([sig, layout.slants.length > 0]).toEqual([sig, true]);
               // One slant per page; a second only for a second impact beat.
               const impacts = motions.filter((m) => m?.kind === 'impact').length;
               expect(layout.slants.length).toBeLessThanOrEqual(impacts >= 2 ? 2 : 1);
@@ -68,6 +72,29 @@ describe('the tiled grid follows comic layout conventions', () => {
     const impact = gridLayout('rows:2-2', [{ kind: 'move' }, undefined, undefined, { kind: 'impact', direction: 'right' }], 's');
     expect(impact.slants).toHaveLength(1);
     expect(impact.slants[0]!.after).toContain(3); // the impact outranks the earlier move
+  });
+
+  test('a full-width action panel gets a slanted tier gutter beside it, said so in the prompt', () => {
+    const wide = gridLayout('rows:1-2', [{ kind: 'impact', direction: 'right' }, undefined, undefined], 's');
+    expect(wide.slants).toEqual([{ before: [0], after: [1, 2], lean: 'right', axis: 'horizontal' }]);
+    const page = pageScript() as ComicScript;
+    const script = { ...page, panels: [{ ...page.panels[0]!, motion: { kind: 'impact', direction: 'right' } }, page.panels[1]!, page.panels[0]!], composition: { family: 'grid', signature: 'rows:1-2', title: { mode: 'none' } } } as ComicScript;
+    const prompt = compositionPrompt(script);
+    expect(prompt).toContain('the gutter between panel 1 and panels 2 and 3 runs at a slant, rising toward the right, for the impact');
+    expect(prompt).not.toContain('The rows themselves stay level');
+    expect(promptLint(pagePrompt(script))).toEqual([]);
+  });
+
+  test('a moving panel with level borders is never told to slant', () => {
+    const page = pageScript() as ComicScript;
+    const four = [0, 1, 0, 1].map((i) => page.panels[i]!);
+    four[0] = { ...four[0]!, motion: { kind: 'move', direction: 'left' } };
+    four[3] = { ...four[3]!, motion: { kind: 'impact', direction: 'right' } };
+    const script = { ...page, panels: four, composition: { family: 'grid', signature: 'rows:2-2', title: { mode: 'none' } } } as ComicScript;
+    const prompt = pagePrompt(script);
+    const first = prompt.slice(prompt.indexOf('Panel 1:'), prompt.indexOf('Panel 2:'));
+    expect(first).toContain("the speed lines and the figure's lean both point toward the left; the panel's borders stay level");
+    expect(first).not.toContain("the panel's slant");
   });
 
   test('a grid composition resolves and checks the signature against the panels', () => {

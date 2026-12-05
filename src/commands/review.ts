@@ -228,6 +228,27 @@ function briefLines(
   const rows = (t: string) =>
     only && !only.includes(t) ? [] : (brief.find((s) => s.title === t)?.rows ?? []);
   const out: string[] = [];
+  // A release PR's content is the PRs it ships: every lens checks claims against them.
+  const section = (t: string) => brief.find((x) => x.title === t)?.rows ?? [];
+  const release = section('release');
+  if (release.length) {
+    for (const r of release)
+      out.push(
+        `release ${show(r.ref)}: ${show(r.prs)} pull requests, ${oneLine(r.range, 200)} (${oneLine(r.note, 300)})`,
+      );
+    out.push(
+      'releasedPrs (what this release ships; [RP<n>] renders as (#n); a claim about a PR must match its title or summary):',
+    );
+    for (const r of section('releasedPrs'))
+      out.push(
+        `- ${show(r.ref)} [${show(r.group)}]: "${oneLine(r.title, 200)}"${r.flags ? ` (${show(r.flags)})` : ''}${r.summary ? ` | summary: "${oneLine(r.summary, 300)}"` : ''}`,
+      );
+    const groups = section('releaseGroups');
+    if (groups.length) {
+      out.push('releaseGroups (citing a group covers its PRs):');
+      for (const r of groups) out.push(`- ${show(r.ref)} ${show(r.title)}: ${oneLine(r.prs, 600)}`);
+    }
+  }
   const changes = rows('changes');
   if (changes.length) {
     out.push('changes (where = file (owning symbols); new = symbols not in the base):');
@@ -398,7 +419,7 @@ export function leanPacket(input: PacketInput): Packet {
     `# Lean review packet: run ${input.runId}${lens ? ` (${lens.title})` : ''}`,
     '',
     `review-input fingerprint: ${input.fingerprint}`,
-    'Cite: body:N (body line), diff:N (changes.patch line, left of each diff line), brief refs (CH#, commit:<sha>#n, L#, T#, S#, P#, D#, PR#), or path:line.',
+    'Cite: body:N (body line), diff:N (changes.patch line, left of each diff line), brief refs (CH#, commit:<sha>#n, L#, T#, S#, P#, D#, PR#; in a release PR RV1, RP<n>, RG<n>), or path:line.',
     '',
     ...(lens
       ? [

@@ -1,6 +1,8 @@
 ---
 id: mission-control
 name: Mission control
+# Backlog: a classic one-file genre awaiting conversion to a full package (docs/genres/backlog.md); used only when pinned.
+status: backlog
 setting: a launch control room, a rocket on the pad, a capsule in orbit
 archetypes:
   - flight director

@@ -32,6 +32,7 @@ import {
 } from './styles.ts';
 import {
   compositionPrompt,
+  slantedPanels,
   frameAspect,
   pageAspect,
   resolveComposition,
@@ -109,12 +110,18 @@ const DIRECTION_WORDS: Record<string, string> = {
   toward: 'toward the reader',
   away: 'away from the reader, into the distance',
 };
-/** A panel's motion as drawing directions: the slant, speed lines and figure all go one way. */
-function motionLine(m: ComicScript['panels'][number]['motion']): string {
+/**
+ * A panel's motion as drawing directions: the slant, speed lines and figure all
+ * go one way. A panel with level borders (`slanted` false) is never told to
+ * slant: round 24 found 13 of 40 pages asking for a slant the layout denied.
+ */
+function motionLine(m: ComicScript['panels'][number]['motion'], slanted?: boolean): string {
   if (!m || m.kind === 'still') return m?.kind === 'still' ? 'A calm, steady beat: level framing, no speed lines.' : '';
   const way = m.direction ? DIRECTION_WORDS[m.direction] : undefined;
   if (m.kind === 'move')
-    return `Motion${way ? ` ${way}` : ''}: the panel's slant, the speed lines and the figure's lean all point ${way ?? 'the way the figure moves'}.`;
+    return slanted === false
+      ? `Motion${way ? ` ${way}` : ''}: the speed lines and the figure's lean both point ${way ?? 'the way the figure moves'}; the panel's borders stay level.`
+      : `Motion${way ? ` ${way}` : ''}: the panel's slant, the speed lines and the figure's lean all point ${way ?? 'the way the figure moves'}.`;
   return `Impact${way ? ` ${way}` : ''}: an impact burst at the point of contact, debris and speed lines radiating out to the panel's edges.`;
 }
 
@@ -329,6 +336,7 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
   const cast = [...(script.characters ?? [])]
     .sort((a, b) => Number(b.name === leadName) - Number(a.name === leadName))
     .map((c) => `${c.name}${c.name === leadName ? ' (main character, in most panels)' : ''}: ${describe(c, engine)}`);
+  const slanted = slantedPanels(script);
   const panels = script.panels.map((p, i) => {
     const people = p.characters.map(
       (pc) =>
@@ -341,7 +349,7 @@ export function pagePrompt(script: ComicScript, catalog: Genre[] = GENRES): stri
       people.length ? `Characters: ${people.join('; ')}.` : '',
       p.camera ? `${CAMERA_LOOK[p.camera] ?? `${p.camera} shot`}.` : '',
       p.effects?.length ? `Draw: ${p.effects.map((e) => EFFECT_LOOK[e]).join('; ')}.` : '',
-      motionLine(p.motion),
+      motionLine(p.motion, slanted ? slanted.has(i) : undefined),
       p.artPrompt ? `${p.artPrompt}.` : '',
       text.length ? `Text: ${text.join('; ')}.` : 'No text in this panel.',
     ]

@@ -38,6 +38,8 @@ export interface Config {
   style: string;
   /** Pin one comic genre for every comic (a genre id or any phrase), or `auto` to rotate. */
   genre: string;
+  /** The genres that take turns (ids); empty or `auto` rotates every finished genre. */
+  genres: string[];
   /** Draw the "made with Tracetoon" footer bar under each comic. `false` leaves it off. */
   comicCredit: boolean;
   /** Link the "Where to start" line to the submitted code. `false` keeps it plain. */
@@ -65,6 +67,7 @@ export const DEFAULTS: Config = {
   comic: 'allowed',
   style: 'auto',
   genre: 'auto',
+  genres: [],
   comicCredit: true,
   reviewLinks: true,
   autoUpdate: 'notify',
@@ -95,6 +98,16 @@ function readJson(p: string): Partial<Config> {
   } catch {
     return {};
   }
+}
+
+/** A genres list as written by hand or by `config set`: an array or a comma list; `auto` means none. */
+export function genreList(v: unknown): string[] {
+  const items = Array.isArray(v) ? v : typeof v === 'string' ? v.split(',') : [];
+  return [
+    ...new Set(
+      items.flatMap((x) => (typeof x === 'string' && x.trim() && x.trim().toLowerCase() !== 'auto' ? [x.trim().toLowerCase()] : [])),
+    ),
+  ];
 }
 
 function oneOf<T extends string>(allowed: readonly T[], v: unknown, fallback: T): T {
@@ -144,6 +157,8 @@ export function loadConfig(root?: string): Config {
     reviewLinks: ![user.reviewLinks, repo.reviewLinks].some(
       (v) => (v as unknown) === false || (v as unknown) === 'false',
     ),
+    // The repo's list wins over the user's, as a pinned genre does.
+    genres: genreList(repo.genres ?? user.genres),
     imageConsent: user.imageConsent ?? DEFAULTS.imageConsent,
     autoUpdate: oneOf(AUTO_UPDATES, user.autoUpdate, DEFAULTS.autoUpdate),
     updateChannel: oneOf(UPDATE_CHANNELS, user.updateChannel, DEFAULTS.updateChannel),

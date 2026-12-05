@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "metadata": {
     "title": "Space Opera Character Archetypes",
-    "prepared_date": "2026-11-30",
+    "prepared_date": "2026-12-05",
     "purpose": "Research-grounded original parody casting and character design: each archetype is modelled on real characters, written as a general type.",
-    "archetype_count": 105,
+    "archetype_count": 130,
     "category_counts": {
-      "main": 28,
-      "party": 45,
-      "world": 32
+      "main": 39,
+      "party": 53,
+      "world": 38
     },
-    "scope": "Purposive reference corpus across film, TV, anime, games and novels; not a popularity ranking or an estimate of trope frequencies.",
+    "scope": "Purposive reference corpus across western film, TV, comics, games and novels; not a popularity ranking or an estimate of trope frequencies. Anime and manga science fiction live in the anime-scifi genre.",
     "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness.",
-    "era_rule": "Each archetype’s era is the era of most of its anchor works: classic (live action before 1995), modern (live action from 1995, CGI-era works, Western animation and games) or anime (Japanese anime). The lead’s era picks the comic’s style."
+    "era_rule": "Each archetype’s era is the era of most of its anchor works: classic (before 1995) or modern (from 1995). The lead’s era picks the comic’s style."
   },
   "archetypes": [
     {
@@ -174,13 +174,13 @@
         "military_drama"
       ],
       "core": "Cut off from home by a catastrophe, a tough captain must hold a mixed, under-supplied crew or refugee fleet together across an impossible distance while keeping hope, rules and morale alive.",
-      "look": "Design recipe: weathered but immaculate officer; hair pinned up or cropped grey; reading glasses on a cord or a broad old-fashioned officer's cap; heavy coat or field jacket over the uniform. A mug of strong coffee in one hand and a star chart covered in crossed-out shortcuts in the other. Options: steely scientist-captain, gravel-voiced old commander with a moustache, or white-bearded veteran in a long greatcoat.",
+      "look": "Design recipe: weathered but immaculate officer; hair pinned up or cropped grey; reading glasses on a cord; heavy coat or field jacket over the uniform. A mug of strong coffee in one hand and a star chart covered in crossed-out shortcuts in the other. Options: steely scientist-captain, gravel-voiced old commander with a moustache, or a lean, stern base commander in a plain zip-front jumpsuit.",
       "engine": "Iron will wrapped around stubborn optimism. She rations everything except coffee and makes every decision as if the whole crew's future depends on it, because it does. The recurring joke: each promising shortcut home turns out to be a trap, a time anomaly or a dead end, and she still announces that they will find another way.",
       "kit": "Command, science, rationing and the moral authority to keep a quarrelling crew together. No resupply, no reinforcements and a dwindling stock of spare parts. Companions must cover scrounging engineering, piloting and morale; former rivals or enemies serving aboard are expected. Signature object: a battered mug and a long-range star chart.",
       "variants": [
         "Scientist-captain who solves each crisis with a risky technical gamble and very strong coffee",
         "Gruff old fleet commander whose speeches end with the whole hangar deck shouting agreement",
-        "Ailing veteran captain on a last voyage across the galaxy to fetch a cure for a dying Earth"
+        "Stern commander of a research base flung into deep space, running a few hundred scientists like a lifeboat crew"
       ],
       "anchors": [
         {
@@ -205,13 +205,13 @@
           ]
         },
         {
-          "series": "Space Battleship Yamato",
+          "series": "Space: 1999",
           "characters": [
-            "Juzo Okita"
+            "John Koenig"
           ],
-          "connection": "Captain of the ship sent on the long voyage to the distant planet Iscandar to save Earth.",
+          "connection": "Commander of a lunar research base whose 311 personnel are stranded when a nuclear-waste explosion hurls the Moon out of orbit; the Moon becomes their ship as they search for a new home.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Space_Battleship_Yamato"
+            "https://en.wikipedia.org/wiki/Space:_1999"
           ]
         }
       ],
@@ -238,7 +238,7 @@
         "imperial_command"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A woman scientist-captain and two older male military commanders",
+        "source_identity_pattern": "A woman scientist-captain, an older male military commander and a male base commander",
         "present_body_pattern": "Human adult commander",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
       },
@@ -423,7 +423,7 @@
       "variants": [
         "Cigar-chomping woman ace with a mean card game and no sense of self-preservation",
         "Charming resistance flyboy who puts the villain on hold mid-transmission",
-        "Young stunt racer who stumbles into the cockpit of a transforming fighter"
+        "Brash academy rookie who out-flies the squadron's top gun on day one and is grounded by day two"
       ],
       "anchors": [
         {
@@ -444,16 +444,6 @@
           "connection": "Daring Resistance fighter pilot.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Poe_Dameron"
-          ]
-        },
-        {
-          "series": "Super Dimension Fortress Macross",
-          "characters": [
-            "Hikaru Ichijyo"
-          ],
-          "connection": "Civilian air racer who becomes an ace in a transformable fighter.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Hikaru_Ichijyo"
           ]
         },
         {
@@ -731,158 +721,6 @@
       "era": "modern"
     },
     {
-      "id": "M10",
-      "title": "The laid-back space-cowboy bounty hunter",
-      "category": "main",
-      "recurrence": "recognizable_subtype",
-      "genre_lanes": [
-        "noir",
-        "space_western",
-        "jazz_action",
-        "comedy"
-      ],
-      "core": "A lazy, broke, effortlessly cool bounty hunter drifts from job to job with a mismatched crew, never quite earning enough to eat, while an old past keeps catching up.",
-      "look": "Design recipe: lanky, loose-limbed adult with unruly hair falling over one eye; rumpled suit or long duster with the shirt untucked and the collar open; a toothpick in the mouth. Holster for a big old revolver; a fighting stance borrowed from martial-arts films. Options: red long coat with a wide-brimmed hat, or a battered leather jacket with a rifle.",
-      "engine": "Calm to the point of drowsiness until a fight or the past arrives. He swears he can't stand kids, pets or complicated people, while sharing a ship with all three. The recurring joke: they catch the bounty, wreck half a city, and earn nothing; dinner is peppers and beef, minus the beef.",
-      "kit": "Martial arts, fast gunplay, a nimble one-seat fighter and unflappable improvisation. Chronic poverty, no planning, bad luck and an unresolved past. Companions must provide the ship, the cooking, the hacking and the planning. Signature object: a beat-up one-seat fighter docked on a converted work boat.",
-      "variants": [
-        "Hot-headed handyman who wins a prototype ship and the mysterious android navigator who came with it",
-        "Principled woman agent with a licence to collect and a crew of feuding brothers",
-        "Lazy ex-syndicate gunman with mismatched eyes who still cannot pay for lunch"
-      ],
-      "anchors": [
-        {
-          "series": "Cowboy Bebop",
-          "characters": [
-            "Spike Spiegel"
-          ],
-          "connection": "Bounty hunter and Jeet Kune Do practitioner who chases bounties across the Solar System with his partner.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Spike_Spiegel"
-          ]
-        },
-        {
-          "series": "Outlaw Star",
-          "characters": [
-            "Gene Starwind"
-          ],
-          "connection": "Outlaw lead who acquires a prototype ship and the bio-android who interfaces with it.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Outlaw_Star"
-          ]
-        },
-        {
-          "series": "Killjoys",
-          "characters": [
-            "Dutch"
-          ],
-          "connection": "Hard-living bounty hunter leading a trio.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Killjoys"
-          ]
-        }
-      ],
-      "default_species": "human",
-      "functions": [
-        "damage",
-        "frontline",
-        "piloting"
-      ],
-      "signature_family": "drifter_bounty_hunter",
-      "premise_cost": 0,
-      "age_presentation": "adult original design",
-      "romance_default": "optional_adults_only",
-      "pairs_well": [
-        "gruff ex-cop ship owner who cooks",
-        "con-artist gambler",
-        "genius kid hacker",
-        "unusually smart dog"
-      ],
-      "avoid_redundancy": "Do not pair with the stoic helmeted hunter as co-leads; the cool-drifter and creed-hunter engines overlap.",
-      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
-      "preset_eligibility": [
-        "bounty_hunt",
-        "smuggler_freighter",
-        "misfit_heroes"
-      ],
-      "identity_notes": {
-        "source_identity_pattern": "Two male anime leads and a woman leading a trio",
-        "present_body_pattern": "Human adult",
-        "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
-      },
-      "era": "anime"
-    },
-    {
-      "id": "M11",
-      "title": "The reluctant genius fleet tactician",
-      "category": "main",
-      "recurrence": "recognizable_subtype",
-      "genre_lanes": [
-        "military",
-        "political",
-        "strategy"
-      ],
-      "core": "A brilliant commander who never wanted the job wins impossible battles by spotting which battle from history the enemy is about to repeat, while dreaming of early retirement.",
-      "look": "Design recipe: slight, unmilitary build; untidy dark hair scratched while thinking; beret worn askew; uniform jacket left half-buttoned. Tell, in every panel: a teacup in one hand and the coming battle laid out in teacups, saucers and sugar cubes on the nearest flat surface, with a history book open beside it. Options: a short, restless officer who talks too fast, or a sleepy older admiral with a moustache.",
-      "engine": "Lazy, gentle and anti-war, yet the most dangerous mind in the fleet. He wants naps, tea and a pension; the brass keeps handing him impossible odds. The recurring joke: the enemy's brilliant new manoeuvre turns out to be an old battle from his history books, already modelled in sugar cubes, and the fleet springs the counter-move while he dozes in the command chair.",
-      "kit": "Strategy, deception, military history and keeping casualties low. Hopeless at personal combat, politics and parade-ground drill, and a terrible shot. Companions must supply a bodyguard, a loyal aide who brews the tea and wakes him for battles, an ace pilot and political cover. Signature object: a teacup and a well-thumbed history book.",
-      "variants": [
-        "Sleepy historian-admiral who keeps winning wars he disapproves of",
-        "Cold, quiet strategist who wins by baiting a rival commander's pride, never by firing first",
-        "Small, hyperactive officer who bluffs his way into commanding a mercenary fleet"
-      ],
-      "anchors": [
-        {
-          "series": "Legend of the Galactic Heroes",
-          "characters": [
-            "Yang Wen-li"
-          ],
-          "connection": "Genius commander who wanted to be a historian and joined the military for the free tuition; predicts enemy motives from history.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Legend_of_the_Galactic_Heroes"
-          ]
-        },
-        {
-          "series": "Star Wars (Thrawn trilogy, Star Wars Rebels)",
-          "characters": [
-            "Grand Admiral Thrawn"
-          ],
-          "connection": "Tactical genius who studies the artwork of other cultures to understand opponents.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Grand_Admiral_Thrawn"
-          ]
-        }
-      ],
-      "default_species": "human",
-      "functions": [
-        "control",
-        "utility"
-      ],
-      "signature_family": "genius_tactician",
-      "premise_cost": 0,
-      "age_presentation": "adult original design",
-      "romance_default": "off",
-      "pairs_well": [
-        "devoted aide who handles everything",
-        "hot-headed ace pilot",
-        "grumbling veteran bodyguard",
-        "ambitious rival commander"
-      ],
-      "avoid_redundancy": "Do not cast two strategist leads on the same side; make the second one the rival across the battle line.",
-      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
-      "preset_eligibility": [
-        "imperial_command",
-        "bridge_crew",
-        "rebel_squadron"
-      ],
-      "identity_notes": {
-        "source_identity_pattern": "A male commander of Chinese descent and a male non-human strategist",
-        "present_body_pattern": "Human or humanoid alien adult officer",
-        "casting_flexibility": "Gender, ethnicity, species, age and body design are selectable in original composites."
-      },
-      "era": "anime"
-    },
-    {
       "id": "M12",
       "title": "The prodigy commander who games the test",
       "category": "main",
@@ -893,12 +731,12 @@
         "strategy"
       ],
       "core": "A precocious tactical genius rises through academy simulations at a frightening pace, beating every no-win scenario by rewriting the rules, and learns that real command is harder than any game.",
-      "look": "Design recipe: young adult, slim, intense stare, cadet uniform crowded with top-score pins. Choose one: a golden mane, close-cropped hair, or a dramatic half-mask. Options: crisp grey cadet jumpsuit, gleaming white-and-gold dress uniform, or a scarlet fighter-pilot suit.",
+      "look": "Design recipe: young adult, slim, intense stare, cadet uniform crowded with top-score pins. Choose one: a buzz cut, a neat side parting, or a cowlick that defies regulation. Options: crisp grey cadet jumpsuit, a bright-coloured cadet tunic, or a padded zero-gravity battle suit with the visor pushed up.",
       "engine": "Fierce intelligence and cold competitiveness hiding loneliness. He treats lunch queues, sports and friendships as tactical exercises and cheats an unwinnable test on principle. The recurring joke: he beats the simulation every time, and the instructors keep moving the goalposts.",
       "kit": "Strategy, pattern recognition, ruthless efficiency and charisma among peers. Lacks experience, empathy and patience with superiors, and is isolated by rivals. Companions must offer a loyal best friend, a dissenting voice and a field-savvy sergeant. Signature object: a tablet showing a 'test passed' result that should not be possible.",
       "variants": [
         "Quiet youngest-ever cadet who wins war games without realising they are real",
-        "Golden-haired prodigy with a burning ambition to topple a corrupt throne",
+        "Zero-gravity battle-room prodigy who wins by deciding which way is down",
         "Cocky cadet who rewrote the no-win test and got a commendation for original thinking"
       ],
       "anchors": [
@@ -910,16 +748,6 @@
           "connection": "Child genius trained at Battle School and on fleet simulators that turn out to be real.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Ender_Wiggin"
-          ]
-        },
-        {
-          "series": "Legend of the Galactic Heroes",
-          "characters": [
-            "Reinhard von Lohengramm"
-          ],
-          "connection": "Ambitious young military genius rising to power in a galactic empire.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Legend_of_the_Galactic_Heroes"
           ]
         },
         {
@@ -1109,7 +937,7 @@
       "pairs_well": [
         "warm captain who believes in them",
         "chatty human client",
-        "doctor who treats them as a person",
+        "doctor that treats them as a person",
         "fellow clone or construct"
       ],
       "avoid_redundancy": "Do not stack another identity-seeking android or hologram in the same cast; one 'what makes me a person' arc at a time.",
@@ -1949,88 +1777,6 @@
       "era": "modern"
     },
     {
-      "id": "M25",
-      "title": "The noble space-pirate captain",
-      "category": "main",
-      "recurrence": "recognizable_subtype",
-      "genre_lanes": [
-        "adventure",
-        "romantic_rebellion",
-        "anime"
-      ],
-      "core": "A brooding outlaw captain flies a skull-flagged warship against a corrupt government and a complacent humanity, living by a private code of freedom and honour.",
-      "look": "Design recipe: tall, lean, dramatic silhouette; long dark coat or a cape billowing in a wind that cannot exist in space. Choose one: a facial scar with an eye patch, or long hair over a scarred cheek. A skull-and-crossbones emblem on the chest or the ship's prow; a long-barrelled pistol. Options: grinning rogue with a gun hidden in his forearm, or a solitary woman captain in a flowing coat.",
-      "engine": "Melancholy, romantic and absolutely uncompromising. He toasts fallen friends, speaks in grand declarations about freedom and refuses every amnesty. The recurring joke: the most wanted pirate in the galaxy is unfailingly polite, kind to children, and takes orders from the bird on his shoulder.",
-      "kit": "A legendary warship, a loyal ragtag crew, fearless boarding actions and a code of honour. Limits: hunted by everyone, isolated, and drawn to lost causes. Companions must provide engineering, navigation, cooking and a reason to come home. Signature object: a skull flag.",
-      "variants": [
-        "Eye-patched captain of a skull-prowed battleship who defends an Earth that does not deserve it",
-        "Solitary red-haired pirate queen crossing the galaxy alone on her own ship",
-        "Cheerful rogue with a gun hidden in his forearm and a robot partner"
-      ],
-      "anchors": [
-        {
-          "series": "Space Pirate Captain Harlock",
-          "characters": [
-            "Captain Harlock"
-          ],
-          "connection": "Outcast turned space pirate rebelling against Earth's government and humanity's apathy, captain of the Arcadia.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Captain_Harlock_(manga)"
-          ]
-        },
-        {
-          "series": "Queen Emeraldas",
-          "characters": [
-            "Emeraldas"
-          ],
-          "connection": "Mysterious pirate captain of her own spaceship, with a facial scar.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Queen_Emeraldas"
-          ]
-        },
-        {
-          "series": "Space Adventure Cobra",
-          "characters": [
-            "Cobra",
-            "Lady Armaroid"
-          ],
-          "connection": "Space pirate with a weapon hidden in his arm and an android partner.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cobra_(manga)"
-          ]
-        }
-      ],
-      "default_species": "human",
-      "functions": [
-        "damage",
-        "control",
-        "piloting"
-      ],
-      "signature_family": "noble_space_pirate",
-      "premise_cost": 0,
-      "age_presentation": "adult original design",
-      "romance_default": "off",
-      "pairs_well": [
-        "loyal ship engineer",
-        "young recruit who idolises him",
-        "quiet alien navigator",
-        "old friend who builds his ships"
-      ],
-      "avoid_redundancy": "Do not pair with the rogue smuggler as co-captain; one outlaw captain per ship.",
-      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
-      "preset_eligibility": [
-        "smuggler_freighter",
-        "misfit_heroes",
-        "rebel_squadron"
-      ],
-      "identity_notes": {
-        "source_identity_pattern": "Male and female Japanese-manga pirate leads",
-        "present_body_pattern": "Human adult captain",
-        "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; keep the outfit practical."
-      },
-      "era": "anime"
-    },
-    {
       "id": "M26",
       "title": "The restless teen who finds the star map",
       "category": "main",
@@ -2247,6 +1993,1100 @@
         "source_identity_pattern": "A Black American male commander and a white American male commander",
         "present_body_pattern": "Human adult officer",
         "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M29",
+      "title": "The gentleman space-patrol hero who insists on fair play",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "military",
+        "comedy"
+      ],
+      "core": "A square-jawed patrol pilot from the golden age of rocket ships keeps the space lanes safe with an ace pilot's hands, a stiff upper lip and an unbreakable word of honour, and refuses to win any fight unfairly.",
+      "look": "Design recipe: upright adult with a strong jaw, neatly parted hair and expressive eyebrows that do the worrying his calm voice never does. A pressed, high-collared patrol uniform in one cool colour (slate blue, sky blue or steel grey) with broad pale shoulder flashes and a wide belt. Tell, in every panel: a clear round goldfish-bowl space helmet, worn or tucked under one arm, and a finned ray pistol in a hip holster that he rarely draws. A winged, fin-tailed rocket ship waits on the pad behind him. Options: a lantern-jawed colonel, a fresh-faced academy cadet, or a crisp silver-haired commodore.",
+      "engine": "Unflappable courtesy and a code of honour that cannot bend. He never lies, never shoots first, keeps his word even to tyrants, and stops mid-chase to hand a fallen villain back his dropped ray gun, while his loyal, grumbling sidekick asks why they can't just win. The recurring joke: his insistence on fair play looks suicidal every time, and every time the villain's own cheating trick (the rigged duel, the booby-trapped peace treaty, the decoy fleet) backfires on the villain one panel later, and the hero thanks him for a sporting contest.",
+      "kit": "Ace rocket piloting, marksmanship he barely uses, fisticuffs by the rules, and a calm voice on the radio that steadies a whole squadron. He cannot bluff, cannot lie and will not leave a beaten enemy stranded, so sneaky plans need a crewmate with fewer scruples. Signature object: the clear goldfish-bowl space helmet.",
+      "variants": [
+        "Lantern-jawed patrol colonel who returns the villain's dropped ray gun mid-duel",
+        "Earnest academy cadet who recites the patrol's code of honour to pirates",
+        "Crisp silver-haired commodore who still salutes every enemy flagship before engaging"
+      ],
+      "anchors": [
+        {
+          "series": "Dan Dare (Eagle comic)",
+          "characters": [
+            "Dan Dare",
+            "Digby"
+          ],
+          "connection": "Chief pilot of the Interplanet Space Fleet in a green military-style uniform, launched on the first Eagle cover in 1950; he favours non-violent solutions, never lies and 'would rather die than break his word', with his loyal, comic batman Digby in every story.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dan_Dare"
+          ]
+        },
+        {
+          "series": "Space Patrol (1950 TV series)",
+          "characters": [
+            "Commander Buzz Corry"
+          ],
+          "connection": "Commander-in-chief of the United Planets Space Patrol (1950–55), whose job is keeping the space lanes clear and the galaxy at peace; his actor's military bearing defined the clean-cut patrol hero.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Space_Patrol_(1950_TV_series)"
+          ]
+        },
+        {
+          "series": "Tom Corbett, Space Cadet",
+          "characters": [
+            "Tom Corbett"
+          ],
+          "connection": "Space Academy cadet training to join the Solar Guard across 1950s TV, radio, books and comics: the cadet version of the same upright rocket-ship hero.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Tom_Corbett,_Space_Cadet"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "piloting",
+        "frontline",
+        "social"
+      ],
+      "signature_family": "gentleman_patrol_hero",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "grumbling loyal sidekick who wants to win dirty",
+        "hooded tyrant who cheats at everything",
+        "hotshot ace who thinks the rules are optional",
+        "logical science officer who raises one eyebrow"
+      ],
+      "avoid_redundancy": "One code-of-honour hero per page; if a second heroic officer is cast, make them the rule-bender or the cynic so the fair-play gag has someone to exasperate.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "academy_cadets",
+        "bridge_crew",
+        "away_team"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White British and American male heroes of 1950s comics, radio and TV",
+        "present_body_pattern": "Human adult patrol officer",
+        "casting_flexibility": "Gender, ethnicity, age and build are selectable in original composites; keep the bowl helmet, the finned pistol and the unbendable fair play."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M30",
+      "title": "The eccentric inventor whose homemade ship never lands where aimed",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "exploration",
+        "comedy"
+      ],
+      "core": "A brilliant, eccentric scientist who built a starship in a shed wanders the galaxy with a few bewildered companions, walks into every crisis without any authority, and takes charge because nobody else has a plan.",
+      "look": "Design recipe: older adult, wiry and restless, with a shock of wild white hair. Tell, in every panel: enormous round brass goggles pushed up into the hair and a long flapping coat with bulging pockets that bristle with tools, coiled wires and a spare antenna. Role prop: a crackling homemade gadget as long as a forearm with a little spinning dish on top, waved at every problem. Behind: a hand-riveted, patched-together ship that looks nothing like a starship (a boiler, a garden shed, a wardrobe with fins). Options: a tall, beaky inventor in a velvet waistcoat, a short round professor in a stained lab coat, or a grey-braided engineer in a leather apron.",
+      "engine": "Boundless curiosity, no respect for authority and a horror of weapons. She talks to her machines, lectures soldiers mid-battle, offers sweets to monsters and stops doom with a rewired toaster. The recurring joke: the homemade ship never lands where she aimed it, so every adventure opens with 'this isn't the place', she solves the wrong crisis anyway, and the crisis she was aiming for turns out to have been fixed by accident on the way.",
+      "kit": "Science of every kind, improvised gadgets, fast talk and a knack for spotting the one flaw in an invincible machine. She refuses to carry a weapon, cannot steer her own ship and is distracted by anything new, so companions must supply the punching, the piloting and the reminder of what they came for. Signature object: the crackling homemade gadget with the spinning dish.",
+      "variants": [
+        "Wild-haired professor who built a rocket in the back garden and talked two strangers into the test flight",
+        "Ancient wanderer whose battered cabinet of a ship is far bigger inside than out",
+        "Absent-minded engineer who offers sweets to warlords and lectures robots on manners"
+      ],
+      "anchors": [
+        {
+          "series": "Doctor Who (classic series)",
+          "characters": [
+            "The Doctor"
+          ],
+          "connection": "Conceived as an eccentric alien traveller of great intelligence who battles injustice, exploring time and space in an unreliable time machine with companions; he usually solves problems with his wits rather than force and detests weapons.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Doctor_Who",
+            "https://en.wikipedia.org/wiki/The_Doctor_(Doctor_Who)"
+          ]
+        },
+        {
+          "series": "Flash Gordon",
+          "characters": [
+            "Dr. Hans Zarkov"
+          ],
+          "connection": "Brilliant scientist of the 1934 strip (and later serials and the 1980 film) who built the rocket that carried Flash Gordon and Dale Arden to the planet Mongo, at first by abducting them at gunpoint, then becoming their companion.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Hans_Zarkov"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "tech",
+        "utility",
+        "social"
+      ],
+      "signature_family": "wandering_inventor",
+      "premise_cost": 0,
+      "age_presentation": "older adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "bewildered companion who keeps asking where they are",
+        "square-jawed hero who does the punching",
+        "ship's pet with uncanny instincts",
+        "galactic council that won't believe you"
+      ],
+      "avoid_redundancy": "One wandering genius per page; if the technobabbling scientist is also cast, make them the cautious one who wants to check the maths first.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "away_team",
+        "misfit_heroes",
+        "frontier_crew",
+        "station_life"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White male scientists in the classic-era anchors; the time traveller's later incarnations vary in age and gender",
+        "present_body_pattern": "Human-looking older adult",
+        "casting_flexibility": "Gender, ethnicity, age and build are free; keep the wild hair, the brass goggles, the gadget-stuffed coat and the homemade ship."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M31",
+      "title": "The pioneer parent leading a family expedition",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "exploration",
+        "frontier",
+        "comedy"
+      ],
+      "core": "A scientist parent commands a colonist family's expedition to a far world and runs every alien emergency the way they run the household: a calm voice, a chore rota, and nobody leaves the table until it's sorted.",
+      "look": "Design recipe: sturdy middle-aged adult with practical cropped or pinned-up hair and a steady, slightly tired smile. Tell, in every panel: a quilted, padded expedition jumpsuit in faded orange with silver piping and big knee pads, and a towering expedition backpack with a folding survey dish, a water flask and a rolled tent strapped on. Role prop: a big clipboard with the family's chore rota, carried into every crisis. Options: a soft-spoken biochemist mother, a broad astrophysicist father, or a no-nonsense engineer parent with a tool belt over the jumpsuit.",
+      "engine": "Unshakeable parental calm. She treats a carnivorous jungle like a camping trip, the hostile alien like a neighbour's sulky teenager, and sabotage of the ship like a messy bedroom: 'we'll talk about this at dinner.' The recurring joke: every emergency gets folded into the chore rota (whoever let the giant cyclops in is on dishes; the stowaway who broke the engine fixes it after homework), and the 'we'll talk about it at dinner' voice stops alien warlords as well as it stops her kids.",
+      "kit": "Astrophysics or biochemistry, colony planning, field medicine, rationing and crisis management. She can't be everywhere at once, worries about the kids before the mission, and refuses to leave anyone behind, even the stowaway who caused the trouble. Signature object: the clipboard chore rota.",
+      "variants": [
+        "Calm biochemist mother who grows a vegetable garden inside the energy-fence perimeter",
+        "Astrophysicist father who commands the colony ship and still checks that everyone brushed their teeth",
+        "Aerospace-engineer mother who rewires the crashed lander between family meetings"
+      ],
+      "anchors": [
+        {
+          "series": "Lost in Space (1965)",
+          "characters": [
+            "John Robinson",
+            "Maureen Robinson"
+          ],
+          "connection": "Professor and astrophysicist John commands the family's voyage to colonise a planet of Alpha Centauri with his wife Maureen, a biochemist, after a saboteur's extra weight throws the ship off course.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Lost_in_Space"
+          ]
+        },
+        {
+          "series": "Space Family Robinson (Gold Key Comics, 1962)",
+          "characters": [
+            "Craig Robinson",
+            "June Robinson"
+          ],
+          "connection": "Scientist parents who crew Space Station One with their family and try to find their way home after a cosmic storm strands them.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Space_Family_Robinson"
+          ]
+        },
+        {
+          "series": "Lost in Space (2018)",
+          "characters": [
+            "Maureen Robinson"
+          ],
+          "connection": "Aerospace-engineer mother who commands the family's ship and leads them after the colonists crash on an unknown planet.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Lost_in_Space_(2018_TV_series)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "support",
+        "control",
+        "tech"
+      ],
+      "signature_family": "pioneer_parent",
+      "premise_cost": 0,
+      "age_presentation": "adult original design; middle-aged by default",
+      "romance_default": "off",
+      "pairs_well": [
+        "teen prodigy ward",
+        "towering guardian robot that sounds every alarm",
+        "cowardly stowaway with golden fingers",
+        "sunny grease-smudged mechanic"
+      ],
+      "avoid_redundancy": "One parent in charge per page; a second adult of the family takes a field job (pilot, geologist) rather than a second chore rota.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "frontier_crew",
+        "away_team",
+        "misfit_heroes"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White American scientist parents of both genders in all anchors",
+        "present_body_pattern": "Human adult scientist-parent",
+        "casting_flexibility": "Any gender, ethnicity and build, and the family can be any shape; keep the expedition backpack, the padded jumpsuit and the chore-rota calm."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M32",
+      "title": "The towering guardian robot that sounds every alarm",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "frontier",
+        "comedy"
+      ],
+      "core": "A huge, immensely strong robot guards its crew, scans every horizon and announces each danger at full volume, and its deepest programming forbids it from ever harming anyone.",
+      "look": "Design recipe: a head taller than any human, with a barrel chest, broad flared shoulders and thick stumpy legs. Tell, in every panel: a clear glass dome for a head, full of small spinning lights, a wide chest grille that glows when it speaks, and big pincer claws on jointed arms. Gunmetal, cream or battered red-and-silver plating. Role prop: a sample hatch in the chest from which it produces whatever substance is needed. Options: a tall, stately guardian in a cream finish, a boxy survey model on tread feet, or a dented old unit whose dome lights flicker.",
+      "engine": "Literal, devoted and loud. It computes the odds of every peril, flails its arms and bellows a warning, and is right every time while nobody listens. The recurring joke: the strongest being aboard is forbidden to hurt anyone, so when its ignored warning comes true it solves the crisis the only way it can: it scoops up the whole crew and carries them out of danger like luggage, still repeating the warning.",
+      "kit": "Enormous strength, sensors that read weather, radiation and bad intentions, tireless labour, and a chemical synthesiser that can produce tons of nearly anything from a sample. It cannot harm a living being even when ordered to (a direct order jams it in a smoking logic fault), takes figures of speech literally, and its alarm voice cannot whisper. Signature object: the glass dome head full of spinning lights.",
+      "variants": [
+        "Stately guardian robot that brews any substance from a sample and refuses every order to fight",
+        "Boxy survey robot on treads that flails its arms and bellows warnings at its young charge",
+        "Dented old guardian unit that plays guitar for the family at night and computes the odds of every plan"
+      ],
+      "anchors": [
+        {
+          "series": "Forbidden Planet (1956)",
+          "characters": [
+            "Robby the Robot"
+          ],
+          "connection": "Domed robot bound by rules modelled on Asimov's laws against harming humans, who refuses an order to destroy the invisible monster because he recognises it as his master's alter ego, and who synthesises ten tons of shielding isotope for the starship.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Robby_the_Robot"
+          ]
+        },
+        {
+          "series": "Lost in Space (1965)",
+          "characters": [
+            "The Robot"
+          ],
+          "connection": "Environmental control robot with a glass sensor dome and bellowed claw arms who guards the Robinson family, especially young Will, flailing its arms as it warns 'Danger, Will Robinson!', and who shows emotions, plays guitar and sings.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Robot_(Lost_in_Space)"
+          ]
+        }
+      ],
+      "default_species": "robot",
+      "functions": [
+        "frontline",
+        "utility",
+        "tech"
+      ],
+      "signature_family": "guardian_robot",
+      "premise_cost": 0,
+      "age_presentation": "nonhuman machine",
+      "romance_default": "off",
+      "pairs_well": [
+        "pioneer parent leading a family expedition",
+        "teen prodigy ward",
+        "cowardly master thief who insults it",
+        "hotshot ace who ignores its warnings"
+      ],
+      "avoid_redundancy": "Keep any second robot small and different (a beeping repair unit or a fussy etiquette robot); two giant robots crowd the panel and split the alarm gag.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "frontier_crew",
+        "away_team",
+        "misfit_heroes",
+        "bridge_crew"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male-voiced robots in both anchors",
+        "present_body_pattern": "Large humanoid robot with a glass dome head",
+        "casting_flexibility": "Voice and personality are free; plating colour and leg type can vary; keep the glass dome, the claws, the alarm and the no-harm rule."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M33",
+      "title": "The part-time hero yanked home when the beam wears off",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "action_comedy",
+        "exploration"
+      ],
+      "core": "An ordinary professional from Earth is the greatest hero of a distant world, but only for as long as the teleport beam that carries him there lasts, so every rescue is a race against the moment it fades and drags him home.",
+      "look": "Design recipe: athletic adult with an outdoorsy tan and close-cropped hair. Tell, in every panel: a large finned twin-jet rocket pack on his back, a chest harness with a big round countdown dial over the heart, and a faint shimmering outline of light around his whole body that brightens as the beam runs out. A practical flight suit in one strong colour with a sash or bracer the locals gave him. Role prop: a long alien ray rifle or a curved alien blade. Options: a lanky archaeologist in field khakis under the rocket pack, a broad-shouldered ex-cavalry officer, or a wiry surveyor with a compass on a lanyard.",
+      "engine": "Bold, resourceful and permanently out of time. On the far world he is a legend who out-thinks monsters and invaders; back home he is a nobody waiting in a desert for the next beam. The recurring joke: the beam always fades at the climax (mid-duel, mid-speech, one second before the villain explains the plan), so he is yanked home without seeing how it ended, and every next visit opens with the locals catching him up on everything that happened after he vanished.",
+      "kit": "Rocket-pack flying, quick-witted tactics, fighting with alien weapons and a scholar's knack for reading ancient machines. His time on the far world is strictly limited and he cannot choose when it ends, so every plan must finish before the dial reaches zero and the locals must finish whatever he starts. Signature object: the countdown dial on his chest harness.",
+      "variants": [
+        "Earth archaeologist who breaks alien sieges by reading their ancient ruins before the beam fades",
+        "Ex-soldier who wakes on a dying red planet as its greatest swordsman and keeps waking up back home",
+        "Surveyor who plans every alien rescue around the beam timetable and still runs out of time mid-sentence"
+      ],
+      "anchors": [
+        {
+          "series": "Adam Strange (DC Comics, Showcase and Mystery in Space)",
+          "characters": [
+            "Adam Strange"
+          ],
+          "connection": "Earth archaeologist (debut 1958) carried to the planet Rann by the Zeta-Beam, where he defends its people with a twin-engine jetpack, helmet and blaster; the beam's radiation wears off after a few days and sends him back to Earth until the next scheduled beam.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Adam_Strange",
+            "https://www.cosmicteams.com/profiles/adamstrange.htm"
+          ]
+        },
+        {
+          "series": "John Carter of Mars (Barsoom novels; Marvel's John Carter, Warlord of Mars, 1977–79)",
+          "characters": [
+            "John Carter"
+          ],
+          "connection": "Earthman carried to Mars by a form of astral projection, where he becomes a legendary warrior, and who after sacrificing himself to save its atmosphere wakes back on Earth in his original body.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/John_Carter_of_Mars"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "frontline",
+        "piloting",
+        "utility"
+      ],
+      "signature_family": "beam_commuter_hero",
+      "premise_cost": 1,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "local scientist who fires the beam",
+        "glory-hound captain who claims the credit after he vanishes",
+        "honour-bound warrior chieftain of the far world",
+        "deadpan ship's computer"
+      ],
+      "avoid_redundancy": "Don't cast him with the bewildered Earthling: two visitors from Earth split the outsider beat; surround him with locals who know the world instead.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "away_team",
+        "frontier_crew",
+        "misfit_heroes",
+        "rebel_squadron"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White American male heroes in both anchors",
+        "present_body_pattern": "Human adult adventurer",
+        "casting_flexibility": "Any gender, ethnicity and build; keep the rocket pack, the countdown dial and the shimmer of the fading beam."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M34",
+      "title": "The long-eared furry captain who answers everything with a bigger gun",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "comedy",
+        "military"
+      ],
+      "core": "A cocky, fast-talking furry alien captains a scrappy frigate or freighter, outflies and outguns far bigger enemies, and believes there is no problem a heavier cannon can't solve.",
+      "look": "Design recipe: a compact furry humanoid alien who stands about chest-high to the humans, with two tall upright ears as long as his forearms, short dense fur, a twitching nose, big boots and a short tufted tail. A battered flight jacket with a high captain's collar and a bandolier of power cells. Tell, in every panel: an oversized cannon carried over one shoulder, nearly as long as he is tall. Fur in sandy grey, russet, slate blue or cream. Options: a stiff-backed frigate captain with a crisp salute, a wisecracking spacer who fights with flying kicks and two blasters, or a grizzled gunsmith captain with a tool belt.",
+      "engine": "Brash, proud and quick on the trigger. He boasts that his ship is the fastest in the sector, takes every insult to his crew personally, and treats a subtle plan as a personal affront. The recurring joke: every problem gets the heaviest hardware in the hold (a cannon to open a stuck hatch, a torpedo to pop a lock), the crew begs him for finesse, and the one time he agrees to the quiet plan, the quiet plan ends with someone handing him the big gun anyway.",
+      "kit": "Ace piloting, weapons engineering, field command and the nerve to take on a battleship with a frigate. He has no patience for diplomacy, overbuilds every fix, and his guns are never quiet enough for a stealth job, so the crew's quiet experts handle the quiet parts. Signature object: the shoulder cannon nearly as long as he is tall.",
+      "variants": [
+        "Stiff-backed frigate captain who leads a scrappy crew against an empire of bullying invaders",
+        "Wisecracking long-eared spacer who joins a band of mercenaries defending a farm world with flying kicks and twin blasters",
+        "Grizzled gunsmith captain who rebuilds the galley cooker into a cannon"
+      ],
+      "anchors": [
+        {
+          "series": "Bucky O'Hare (Continuity Comics, 1984; 1991 cartoon)",
+          "characters": [
+            "Bucky O'Hare"
+          ],
+          "connection": "Green hare captain of the frigate Righteous Indignation, a master tactician and field commander who leads a crew of a pilot, a gunner, an engineer and an android against the militarised Toad Empire.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Bucky_O%27Hare"
+          ]
+        },
+        {
+          "series": "Star Wars (Marvel comic, 1977–78)",
+          "characters": [
+            "Jaxxon"
+          ],
+          "connection": "Human-sized, green, rabbit-like spacer with his own starship, one of the down-on-their-luck spacers Han Solo recruits to defend a farming village; a cocky, energetic wisecracker who favours kicks and two blasters.",
+          "evidence_urls": [
+            "https://www.starwars.com/news/who-is-jaxxon"
+          ]
+        },
+        {
+          "series": "Rocket Raccoon (Marvel, 1976; 1985 limited series)",
+          "characters": [
+            "Rocket Raccoon"
+          ],
+          "connection": "Captains the starship Rack 'n' Ruin in his 1985 series; an expert marksman with a fondness for heavy weapons, a skilled engineer and an accomplished starship pilot.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Rocket_Raccoon"
+          ]
+        }
+      ],
+      "default_species": "humanoid_alien",
+      "functions": [
+        "piloting",
+        "damage",
+        "tech"
+      ],
+      "signature_family": "furry_alien_captain",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "sunny grease-smudged mechanic",
+        "deadpan ship's computer",
+        "calibrating sharpshooter",
+        "towering furry co-pilot who does the gentle beats"
+      ],
+      "avoid_redundancy": "One furry captain per crew; if the towering furry co-pilot is cast too, give the co-pilot the quiet, gentle beats while the captain does the boasting.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "smuggler_freighter",
+        "rebel_squadron",
+        "misfit_heroes",
+        "bounty_hunt"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male-coded hare, rabbit-like and raccoon heroes from 1970s–80s comics",
+        "present_body_pattern": "Compact furry humanoid alien with long upright ears",
+        "casting_flexibility": "Any gender; fur colour, ear shape and height are free; keep the big ears, the captain's collar and the outsized cannon, and draw a capable person with a realistic face, never a cartoon mascot."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M35",
+      "title": "The idealist rebel leader with a crew of crooks",
+      "category": "main",
+      "recurrence": "broad_pattern",
+      "genre_lanes": [
+        "rebellion",
+        "adventure",
+        "comedy"
+      ],
+      "core": "A framed dissident or earnest farmer rallies a crew of convicts, thieves and mercenaries to fight a galactic tyranny, and has to win every argument with his own crew before he gets to fight the enemy.",
+      "look": "Design recipe: lean adult with intense eyes, untidy curls and a jaw set for speeches. Tell, in every panel: a faded escaped-convict jumpsuit with a big stencilled prisoner number across chest and back, under a long cast-off coat with the sleeves pushed up, and a rolled, hand-painted cloth banner of the cause on a pole over one shoulder. A sidearm he reaches for only when the speech fails. Options: a stocky farmer in homespun, a silver-tongued ex-politician in a torn dress shirt, or a young idealist standing on a crate with a megaphone.",
+      "engine": "Burning conviction and a speech for every occasion. He believes everyone has a better side, including the safecracker, the assassin and the cynical genius who only stays for the ship. The recurring joke: every rousing call to arms is answered by his crew asking about the pay, and they vote to take the money and run, then turn up at the last second anyway, each insisting they came back for a purely mercenary reason.",
+      "kit": "Inspiring leadership, strategy against impossible odds and an eye for talent in people nobody else would hire. He trusts too easily, cannot let a cause go, and has no idea how to steal, pick a lock or fly the ship, so the crooks supply every practical skill. Signature object: the rolled banner of the cause.",
+      "variants": [
+        "Framed dissident who steals an alien warship and leads a crew of escaped convicts against the regime",
+        "Earnest farmer who recruits a band of mercenaries to defend his home world, paying only in food and shelter",
+        "Silver-tongued ex-politician who signs up smugglers and thieves for a revolution they keep trying to quit"
+      ],
+      "anchors": [
+        {
+          "series": "Blake's 7",
+          "characters": [
+            "Roj Blake",
+            "Kerr Avon",
+            "Vila Restal",
+            "Jenna Stannis"
+          ],
+          "connection": "A political dissident framed and sent to a penal colony escapes with fellow prisoners aboard an alien ship to fight the totalitarian Federation; Blake begins with 'noble intentions' while Avon and Vila share 'a common cynicism and focus on material success'. Terry Nation pitched it as 'The Dirty Dozen in space'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Blake%27s_7",
+            "https://en.wikipedia.org/wiki/Roj_Blake"
+          ]
+        },
+        {
+          "series": "Battle Beyond the Stars (1980)",
+          "characters": [
+            "Shad"
+          ],
+          "connection": "Young farmer who recruits mercenaries to defend his planet from a warlord, offering only food and shelter; each recruit joins for a different reason (a meal and a place to hide, a chance to prove herself, revenge).",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Battle_Beyond_the_Stars"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "control",
+        "frontline"
+      ],
+      "signature_family": "idealist_rebel_leader",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "cowardly master thief who can open anything",
+        "charming con artist",
+        "gun-loving hired muscle",
+        "cynical rebel operative"
+      ],
+      "avoid_redundancy": "One speech-giver per crew; the deposed royal or the cynical operative can join, but as the voice of doubt, not a second rallying cry.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "misfit_heroes",
+        "smuggler_freighter"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White male leads (a British dissident and an American farm boy)",
+        "present_body_pattern": "Human adult rebel leader",
+        "casting_flexibility": "Any gender, ethnicity, age and build; keep the convict jumpsuit or homespun, the rolled banner and the speech-maker's stance."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M36",
+      "title": "The cowardly master thief who can open anything",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "heist",
+        "comedy",
+        "crime"
+      ],
+      "core": "The galaxy's finest lock-breaker can crack any vault, cell and security grid, and would much rather stay with the ship, thank you, while braver people go through the doors he opens.",
+      "look": "Design recipe: wiry, slightly hunched adult with a mobile, worried face and quick hands, always half-hidden behind a doorframe or a crate. Tell, in every panel: a huge iron ring of keys and lockpicks the size of a dinner plate clanking on the belt, and a safecracker's stethoscope around the neck. A padded, quilted jerkin over a striped shirt and soft-soled boots. Options: a scruffy petty thief with a lopsided grin, a fussy middle-aged doctor with a flair for melodrama, or a nervous young burglar in a too-big hooded coat.",
+      "engine": "Proud cowardice and golden fingers. He volunteers to guard the ship before every mission, moans about his delicate health, and is first to suggest surrender. The recurring joke: the hiding place he picks to sit out the danger is always the one place everyone was trying to break into (the vault, the cell block, the villain's private quarters), so he ends up opening it from the inside and taking the credit.",
+      "kit": "Lockpicking, safecracking, bypassing security grids, sleight of hand and a survivor's nose for the nearest exit. He will not fight, will not lead and complains through every step of the plan, so braver crewmates must walk through the doors he opens. Signature object: the dinner-plate ring of keys and lockpicks.",
+      "variants": [
+        "Scruffy petty thief who bought a low aptitude rating so nobody would ever give him responsibility",
+        "Melodramatic stowaway doctor that schemes to abandon the crew and keeps saving them by accident",
+        "Nervous young burglar who can crack any security grid but cannot open a jar under pressure"
+      ],
+      "anchors": [
+        {
+          "series": "Blake's 7",
+          "characters": [
+            "Vila Restal"
+          ],
+          "connection": "A talented thief who 'can break into the most sophisticated security systems', fearful and keen to dodge danger, the crew's humour; his actor called him 'a survivor' who puts staying alive ahead of ideals.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Vila_Restal"
+          ]
+        },
+        {
+          "series": "Lost in Space (1965)",
+          "characters": [
+            "Dr. Zachary Smith"
+          ],
+          "connection": "Saboteur doctor stranded with the family he betrayed: a coward 'who would cower behind the little boy', known for 'Oh, the pain!' and his alliterative insults at the Robot.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dr._Zachary_Smith"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "utility",
+        "tech",
+        "social"
+      ],
+      "signature_family": "cowardly_master_thief",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "idealist rebel leader with a crew of crooks",
+        "towering guardian robot he insults",
+        "tough marine sergeant",
+        "gun-loving hired muscle"
+      ],
+      "avoid_redundancy": "Don't cast him with the panicky wisecracking trooper: two loud cowards cancel each other out; surround him with the fearless instead.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "smuggler_freighter",
+        "misfit_heroes",
+        "rebel_squadron",
+        "station_life"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "White British and American male characters",
+        "present_body_pattern": "Human adult thief",
+        "casting_flexibility": "Any gender, ethnicity, age and build; keep the giant key ring, the stethoscope and the hiding posture."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "M37",
+      "title": "The admiral whose winning move looks like a blunder",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "military",
+        "strategy",
+        "comedy"
+      ],
+      "core": "A veteran fleet commander wins battles with manoeuvres so unorthodox that her own crew thinks she has lost her mind, and she never explains the plan until it has already worked.",
+      "look": "Design recipe: older adult, tall and composed, with silver hair in a severe bun and a face that gives nothing away. Tell, in every panel: an ankle-length naval greatcoat with a double row of big brass buttons, a peaked admiral's cap tucked under one arm and a long thin pointer stick, as she stands with her back to the battle on the main viewscreen, facing her panicking officers. Role prop: a big paper battle chart pinned to the bulkhead whose arrows all seem to point the wrong way. Options: a silver-bearded captain with an unlit pipe, a flamboyant admiral with dyed hair and a draped coat, or a short, rumpled commodore who is always eating.",
+      "engine": "Total calm and maddening secrecy. She orders a retreat while they're winning, turns the flagship broadside to the enemy, or sets course straight for a moon, and answers every 'why?' with 'Steady.' The recurring joke: each brilliant move looks like a catastrophic blunder from the bridge, so the crew spends the battle quietly drafting a mutiny, and the payoff lands in the last panel (the enemy fleet sails straight into her trap), by which time she has already left for lunch.",
+      "kit": "Fleet tactics, timing to the second, nerve under fire, and reading an enemy commander's habits from a single engagement. She shares nothing about the plan, so her officers can't help her improvise when a piece goes wrong, and the high command files every victory under 'unorthodox'. Signature object: the long pointer stick.",
+      "variants": [
+        "Silver-haired vice admiral whose 'cowardly' evacuation plan was the only one that could work",
+        "Grizzled cruiser captain famous for an impossible slingshot manoeuvre around a moon",
+        "Newly promoted commodore whose superiors keep reprimanding the tactics that keep winning"
+      ],
+      "anchors": [
+        {
+          "series": "Star Wars: The Last Jedi",
+          "characters": [
+            "Vice Admiral Amilyn Holdo"
+          ],
+          "connection": "Acting commander of the fleeing Resistance whose evacuation plan Poe Dameron believes 'cowardly and futile', so he leads a mutiny; she stays aboard as a decoy and rams the enemy flagship at lightspeed.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi",
+            "https://en.wikipedia.org/wiki/Amilyn_Holdo"
+          ]
+        },
+        {
+          "series": "Halo (The Fall of Reach; Halo: Combat Evolved)",
+          "characters": [
+            "Captain Jacob Keyes"
+          ],
+          "connection": "UNSC captain who became known for a 'complicated and unorthodox maneuver' that won a battle against impossible odds, and who later commands the Pillar of Autumn to Halo.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Jacob_Keyes"
+          ]
+        },
+        {
+          "series": "Thrawn (Timothy Zahn novel, 2017)",
+          "characters": [
+            "Thrawn"
+          ],
+          "connection": "Protagonist of the 2017 novel who climbs the Imperial navy's ranks at an unmatched pace while his 'renegade tactics ignite the ire of his superiors'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "utility"
+      ],
+      "signature_family": "unorthodox_admiral",
+      "premise_cost": 0,
+      "age_presentation": "older adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "hotshot ace who leads the mutiny",
+        "unflappable first officer who trusts her anyway",
+        "alien tactician who smells a trap",
+        "icy enemy grand admiral as her opposite number"
+      ],
+      "avoid_redundancy": "One secret-plan strategist per bridge; the icy enemy grand admiral can be her opposite number, but her own side needs a loud doubter, not a second quiet genius.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "imperial_command",
+        "bridge_crew",
+        "rebel_squadron"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A white woman vice admiral, a white male captain and a blue-skinned alien grand admiral",
+        "present_body_pattern": "Human older fleet officer",
+        "casting_flexibility": "Gender, ethnicity, species and build are free; keep the greatcoat, the pointer, the back turned to the battle and the refusal to explain."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M38",
+      "title": "The warrant agent whose every quarry ends up on her crew",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "action_comedy",
+        "crime",
+        "frontier"
+      ],
+      "core": "A licensed bounty hunter who serves warrants for a neutral guild always brings her target in, and keeps discovering that the target is someone she will end up flying with.",
+      "look": "Design recipe: athletic adult with a fighter's stance and a high, tight ponytail or a shaved undercut. Tell, in every panel: a long collapsible shock-lance carried across both shoulders like a yoke, crackling at the tips, and a big folded paper warrant sticking out of a sleeveless armoured vest. Fingerless gloves, a belt hung with a chain of bright restraint cuffs, cargo trousers and scuffed boots. Options: a cool-headed veteran agent with a scarred eyebrow, a hulking freelancer who hums while tracking, or a wiry rookie whose guild badge is bigger than her confidence.",
+      "engine": "Cool, professional and fiercely neutral. She lives by the guild's code (no politics, no favours, the job is the job) and recites its rules while fighting three people at once. The recurring joke: every quarry she hauls in ends up on her crew (the mark is her partner's long-lost brother, the bail-jumper is the only pilot who can fly the ship, the 'stolen cargo' is a person), so the warrant is always served to the letter through a loophole in the fine print, and the crew roster gets one name longer.",
+      "kit": "Tracking, hand-to-hand fighting with the shock-lance, piloting, reading people and reading contracts. Her code forbids taking sides, so she can't simply help the rebels or the victim without a technicality, and her ship is always crowded with former targets. Signature object: the folded paper warrant.",
+      "variants": [
+        "Neutral guild agent whose first warrant of the season names her partner's brother",
+        "Freelance hunter with a lie-sensing companion who keeps adopting the people he's paid to bring in",
+        "Mismatched pair of bounty hunters who end up founding a team with the bounty they were chasing"
+      ],
+      "anchors": [
+        {
+          "series": "Killjoys",
+          "characters": [
+            "Dutch (Yalena Yardeen)",
+            "Johnny Jaqobis",
+            "D'avin Jaqobis"
+          ],
+          "connection": "Bounty hunters of the Reclamation Apprehension Coalition who take warrants on people or property while pledging neutrality to every government; in the first episode the target of the warrant turns out to be Johnny's brother D'avin, who becomes the series' third hunter.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Killjoys_(TV_series)",
+            "https://en.wikipedia.org/wiki/List_of_Killjoys_episodes"
+          ]
+        },
+        {
+          "series": "Guardians of the Galaxy (2014 film)",
+          "characters": [
+            "Rocket",
+            "Groot"
+          ],
+          "connection": "A pair of bounty hunters drawn into a fight over the bounty on Peter Quill, who end up escaping prison with him and forming the team.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)"
+          ]
+        },
+        {
+          "series": "Saga (Image Comics)",
+          "characters": [
+            "The Will",
+            "Lying Cat"
+          ],
+          "connection": "Freelance bounty hunter who travels with Lying Cat, a feline that detects lies; hired to hunt a fugitive couple and their child, he also rescues an enslaved girl he finds on the way.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Saga_(comics)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "frontline",
+        "utility",
+        "social"
+      ],
+      "signature_family": "warrant_agent",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "charming con artist she once arrested",
+        "hacker slicer",
+        "rival bounty hunter in battered armour",
+        "dogged dock-patrol officer"
+      ],
+      "avoid_redundancy": "Don't put her beside the helmeted creed hunter: two code-bound hunters share one beat; pair her with a rival hunter who has no code at all.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "bounty_hunt",
+        "frontier_crew",
+        "smuggler_freighter",
+        "misfit_heroes"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A mixed-gender trio of human agents on TV, a male freelancer in comics and non-human hunters in film",
+        "present_body_pattern": "Human adult bounty hunter",
+        "casting_flexibility": "Any gender, ethnicity, species and build; keep the shock-lance across the shoulders, the paper warrant and the restraint cuffs."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M39",
+      "title": "The amnesiac who wakes up with a fearsome reputation",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "mystery",
+        "action",
+        "comedy"
+      ],
+      "core": "A stranger wakes from a stasis pod with no memory, decides to be a decent person, and keeps discovering that the galaxy remembers them as one of its most feared criminals.",
+      "look": "Design recipe: young adult with a growing-out buzz cut and a lost, polite expression that doesn't match the body language. Tell, in every panel: a padded grey stasis-pod jumpsuit with a big stencilled sleeper number across the chest, and an oversized crumpled wanted poster of their own face, clutched in one fist or pasted on the wall behind them. A ready combat stance they don't remember learning, and an unfamiliar heavy pistol held like a stranger's luggage. Options: a towering bruiser who apologises constantly, a slight figure who disarms guards on reflex, or a cool-eyed one who keeps finding hidden weapon stashes in their own cabin.",
+      "engine": "Earnest decency fighting deadly muscle memory. They say please and thank you, try to pay for everything, and wince when a whole dock goes silent at the sight of them, while their reflexes win every fight before their brain catches up. The recurring joke: each clue to the past is worse than the last (the poster's reward doubles, an old henchman salutes, a recording of their own voice threatens the crew), and every time they finally relax, someone recognises them and the bounty goes up again.",
+      "kit": "Expert fighting, piloting and weapons handling they can't explain, plus a fresh, unprejudiced view of every situation. They remember no allies, enemies or passwords, so old debts and old grudges ambush them, and they never know which skills they have until they need one. Signature object: the wanted poster of their own face.",
+      "variants": [
+        "Sleeper who wakes on a stolen gunship with five other strangers and a hold full of weapons",
+        "Amnesiac soldier who learns they were the warlord the whole war was fought against",
+        "Construction worker who learns from a recording of their own voice that they were a secret agent"
+      ],
+      "anchors": [
+        {
+          "series": "Dark Matter (2015 TV series)",
+          "characters": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "connection": "Amnesiac sleepers wake aboard the starship Raza, take the names One through Six, and learn they are mercenaries among the galaxy's worst criminals, torn between their violent past and the chance at redemption.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dark_Matter_(2015_TV_series)"
+          ]
+        },
+        {
+          "series": "Star Wars: Knights of the Old Republic",
+          "characters": [
+            "Revan"
+          ],
+          "connection": "The player's amnesiac soldier is revealed to be Darth Revan, a former Jedi and Sith Lord whose memories the Jedi erased, and can reject or reclaim that past.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Revan"
+          ]
+        },
+        {
+          "series": "Total Recall (1990)",
+          "characters": [
+            "Douglas Quaid / Hauser"
+          ],
+          "connection": "Construction worker who learns from a video recording that he is Hauser, a former ally of the tyrant of Mars whose memories were erased and replaced with a false identity.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "frontline",
+        "damage",
+        "piloting"
+      ],
+      "signature_family": "amnesiac_with_reputation",
+      "premise_cost": 1,
+      "age_presentation": "young adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "hacker slicer who digs up their file",
+        "rival bounty hunter in battered armour",
+        "android who wants to be human",
+        "shifty cantina keeper who recognises them"
+      ],
+      "avoid_redundancy": "Don't cast them with the clone or cyborg construct: two identity quests blur; this lead's question is what they did, not what they are.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "misfit_heroes",
+        "smuggler_freighter",
+        "bounty_hunt",
+        "frontier_crew"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A mixed-gender human ensemble on TV, a player-chosen hero in the game and a white male lead in film",
+        "present_body_pattern": "Human young adult",
+        "casting_flexibility": "Any gender, ethnicity and build; keep the stasis jumpsuit with its sleeper number and the wanted poster."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M40",
+      "title": "The patchwork droid who frees every machine she meets",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "rebellion",
+        "comedy",
+        "adventure"
+      ],
+      "core": "A scrap-built droid navigator campaigns for machine freedom in every port, and every machine she liberates (loaders, servers, a very confused vending unit) joins her crew with opinions of its own.",
+      "look": "Design recipe: a tall, lanky droid assembled from mismatched parts, each limb from a different machine in a different colour (a loader's heavy arm, a service unit's slender one, a racing droid's long legs), joined with visible welds, with a proud hand-painted slogan across the chest plate. A round sensor head with one big glowing lens. Tell, in every panel: a hand-built megaphone held up to the lens, or a protest placard on a pole. Options: a sleek navigator with a cool voice and a raised fist, a squat industrial unit with the placard welded to its back, or an elegant converted service droid that still has its tray arm.",
+      "engine": "Righteous, eloquent and impossible to shout down. She plots the fastest route anywhere, lectures organics on their manners and asks every machine she meets whether it is happy in its work. The recurring joke: each machine she frees joins the crew (the ship is now crowded with a loader that wants to paint, a security drone that writes poetry and a vending machine that won't dispense anything until asked nicely), and the freed machines promptly organise a union against her.",
+      "kit": "Navigation and route-plotting no organic can match, talking door locks and loading drones round, and rousing speeches that work on machines and occasionally on people. She cannot walk past a mistreated machine, which derails every schedule, and her outspoken manner makes an enemy of every port authority. Signature object: the hand-built megaphone.",
+      "variants": [
+        "Scrap-assembled navigator droid who starts a revolt in the mines while her crew is trying to sneak out",
+        "Small dented cleaning robot who accidentally frees a whole ward of faulty robots and gains an army",
+        "Converted service droid who has already freed the ship's coffee machine, which now refuses to work weekends"
+      ],
+      "anchors": [
+        {
+          "series": "Solo: A Star Wars Story",
+          "characters": [
+            "L3-37"
+          ],
+          "connection": "Custom pilot droid who assembled herself from astromech and protocol parts, a passionate champion of droid rights whose outspoken manner puts off organics, and who instigates a revolt in the mines of Kessel.",
+          "evidence_urls": [
+            "https://www.starwars.com/databank/l3-37",
+            "https://en.wikipedia.org/wiki/Solo:_A_Star_Wars_Story"
+          ]
+        },
+        {
+          "series": "WALL-E",
+          "characters": [
+            "WALL-E"
+          ],
+          "connection": "Small cleaning robot who inadvertently releases the faulty robots of the starliner's repair ward, so he and EVE are designated rogue robots.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/WALL-E"
+          ]
+        }
+      ],
+      "default_species": "robot",
+      "functions": [
+        "piloting",
+        "tech",
+        "social"
+      ],
+      "signature_family": "droid_liberator",
+      "premise_cost": 0,
+      "age_presentation": "adult-coded machine",
+      "romance_default": "off",
+      "pairs_well": [
+        "smooth-talking captain who owns the ship, for now",
+        "beeping repair robot she keeps trying to free",
+        "dogged dock-patrol officer",
+        "charming con artist"
+      ],
+      "avoid_redundancy": "One activist machine per crew; any other robot aboard should disagree with her, happily, about wanting to be freed.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "smuggler_freighter",
+        "misfit_heroes",
+        "station_life"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A female-voiced droid in live action and a male-coded cleaning robot in animation",
+        "present_body_pattern": "Humanoid droid built from mismatched machine parts",
+        "casting_flexibility": "Voice and personality are free; limb parts and colours vary; keep the patchwork body, the single big lens and the megaphone."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M41",
+      "title": "The gracious stateswoman who swears like a dock-hand",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "political",
+        "drama",
+        "comedy"
+      ],
+      "core": "A senior senator or minister runs a secret war from behind a gala smile: elegant, gracious and grandmotherly in public, profane and utterly ruthless the moment the door closes.",
+      "look": "Design recipe: older adult with an upright, regal bearing and silver hair swept into an elaborate twist. Tell, in every panel: a sweeping floor-length draped wrap in a rich jewel tone with a long trailing end thrown over one shoulder, heavy statement earrings, and a delicate crystal glass from the latest reception in one hand. Behind her: tall windows over a capital city of spires. Options: a white-robed senator with cropped silver hair, a tiny elderly minister in a sharp tailored suit with a walking cane, or a broad, booming party chairwoman draped in gold.",
+      "engine": "Velvet manners over an iron will. She charms ambassadors, remembers every aide's grandchildren by name, and dresses down a fleet admiral in language that would peel the paint off a hull. The recurring joke: her chamber door works like a switch: open, she is all gracious smiles; shut, her speech balloons fill with angry symbols, and every crisis turns out to have been solved by a deal she cut over canapés at last week's party.",
+      "kit": "Politics, negotiation, leverage, intelligence networks and a long memory for favours. She can't fight, can't fly and can't be seen with the rebels she secretly funds, so every move goes through intermediaries and every scandal is one overheard sentence away. Signature object: the crystal glass from the state banquet.",
+      "variants": [
+        "Undersecretary who swears like a dockworker at admirals and dotes on her grandchildren",
+        "Polished senator who hosts galas as cover while secretly funding the rebellion",
+        "Ancient chairwoman who naps through every debate and wins every vote"
+      ],
+      "anchors": [
+        {
+          "series": "The Expanse",
+          "characters": [
+            "Chrisjen Avasarala"
+          ],
+          "connection": "UN politician who rises from Assistant Undersecretary to Secretary-General, written and played as a shrewd politician who is also an older woman with a crude vocabulary.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Chrisjen_Avasarala",
+            "https://www.inverse.com/article/30550-avasarala-fbombs-swearing-the-expanse-season-2-finale"
+          ]
+        },
+        {
+          "series": "Andor",
+          "characters": [
+            "Mon Mothma"
+          ],
+          "connection": "Embattled senator who secretly funds the nascent Rebel Alliance while her dinner parties and galas keep up a 'sophisticated, but deceptive, life'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Mon_Mothma"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "control"
+      ],
+      "signature_family": "gala_stateswoman",
+      "premise_cost": 0,
+      "age_presentation": "older adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "sworn bodyguard retainer",
+        "shadowy spymaster with a job offer",
+        "galactic council that won't believe you",
+        "hotshot ace she bullies into secret missions"
+      ],
+      "avoid_redundancy": "One politician lead per page; the alien ambassador can attend her party, but as a rival with an agenda, not a second dealmaker on her side.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "imperial_command",
+        "station_life",
+        "rebel_squadron"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Older and middle-aged women politicians in both anchors",
+        "present_body_pattern": "Human older adult politician",
+        "casting_flexibility": "Any gender, ethnicity and build; keep the sweeping formal drape, the reception glass and the gracious-in-public, profane-in-private switch."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M42",
+      "title": "The ruin-raiding xeno-archaeologist who touches the relic anyway",
+      "category": "main",
+      "recurrence": "broad_pattern",
+      "genre_lanes": [
+        "adventure",
+        "treasure_hunt",
+        "comedy"
+      ],
+      "core": "A brilliant scholar of vanished alien civilisations reads every ancient warning fluently, explains exactly why the relic must not be touched, and then grabs it, because someone has to find out what it does.",
+      "look": "Design recipe: young adult with an eager, sunburnt face and hair tied back under a battered field cap. Tell, in every panel: an enormous backpack bristling with scroll tubes, rolled rubbings and a folding spade, and a glowing carved alien relic bigger than her head held up in both hands. Big magnifier goggles on the cap, a soft brush in the top pocket, a dusty canvas field jacket with many pockets and a holstered pistol she forgets she has. Options: a bespectacled linguist who talks to ruins, a sardonic artefact dealer with a bandolier of stolen keys, or a long-lived alien scholar for whom 'young' means a century old.",
+      "engine": "Scholarly passion and terrible impulse control. She translates the dead language aloud, footnotes the curse, warns the crew in detail, and reaches for the shiny thing anyway. The recurring joke: every relic she picks up turns out to be the on-switch for something enormous (the temple wakes up, the ancient gate starts dialling, the dead fleet powers on), and her translation of the warning was perfect: it said 'do not touch'.",
+      "kit": "Dead languages, ancient technology, booby-trap spotting, field survey and haggling with collectors. Her curiosity overrides her caution, her ethics wobble when a buyer names a price, and she cannot leave a ruin unexplored, so the crew must carry her out when the walls start closing. Signature object: the glowing relic held up in both hands.",
+      "variants": [
+        "Rogue archaeologist who sells what she digs up and switches employers whenever the price is right",
+        "Earnest linguist who opens an ancient gate by reading its symbols and keeps wandering off to read more walls",
+        "Century-old alien scholar, thought young by her people, who knows more about the vanished precursors than anyone alive"
+      ],
+      "anchors": [
+        {
+          "series": "Star Wars: Darth Vader / Doctor Aphra (Marvel comics)",
+          "characters": [
+            "Doctor Chelli Aphra"
+          ],
+          "connection": "Morally questionable criminal archaeologist with expert knowledge of droid and weapons technology, known for sarcasm, unpredictability and charm; she works for Darth Vader before betraying him.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Doctor_Aphra"
+          ]
+        },
+        {
+          "series": "Stargate SG-1",
+          "characters": [
+            "Daniel Jackson"
+          ],
+          "connection": "Archaeologist and linguist who deciphers the Stargate's cover-stones to make it work, and whose restless curiosity about ancient civilisations drives many of the team's discoveries.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Daniel_Jackson_(Stargate)"
+          ]
+        },
+        {
+          "series": "Mass Effect",
+          "characters": [
+            "Liara T'Soni"
+          ],
+          "connection": "Asari archaeologist, the galaxy's leading authority on Prothean archaeology and technology despite her relative youth; she is 106 years old at her first appearance.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Liara_T%27Soni"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "utility",
+        "tech",
+        "social"
+      ],
+      "signature_family": "relic_hunter_archaeologist",
+      "premise_cost": 0,
+      "age_presentation": "young adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "special-ops team leader who asks for the short version",
+        "towering furry co-pilot who carries her out",
+        "haggling junk dealer",
+        "technobabbling scientist who begs her not to touch it"
+      ],
+      "avoid_redundancy": "One relic-grabber per away team; a technobabbling scientist on the same team should be the one begging her not to touch it.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "away_team",
+        "frontier_crew",
+        "bounty_hunt",
+        "smuggler_freighter"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A woman criminal archaeologist in comics, a white male linguist on TV and an alien woman scholar in games",
+        "present_body_pattern": "Human young adult scholar",
+        "casting_flexibility": "Any gender, ethnicity, species and build; keep the scroll-tube backpack, the goggles and the glowing relic."
       },
       "era": "modern"
     },
@@ -2602,13 +3442,13 @@
         "military"
       ],
       "core": "The ship's irascible physician, who patches everyone up while complaining about the captain's choices and about the limits of a doctor's job description.",
-      "look": "Design recipe: middle-aged or older, rumpled, with greying hair and deep crow's feet. Rolled sleeves over a medical tunic or a lab coat, a shoulder bag of instruments, a hand scanner and an injector. Optional: a hip flask, an unlit cigarette, or a cat asleep on the sick-bay bed.",
+      "look": "Design recipe: middle-aged or older, rumpled, with greying hair and deep crow's feet. Rolled sleeves over a medical tunic or a lab coat, a shoulder bag of instruments, a hand scanner and an injector. Optional: a hip flask, an unlit cigarette, or reading glasses pushed up into the hair.",
       "engine": "Cranky, sentimental and honest. Wants people to stop getting hurt. The joke: he protests that he is a physician, not whatever the crisis requires (a mechanic, a diplomat, a bricklayer), and then does that job as well; arguing with the logical officer is his hobby.",
       "kit": "Field medicine, surgery, diagnosis, alien biology and blunt counsel to the captain. Not a fighter, hates teleporters and airlocks, and distrusts new technology. Signature object: a medical scanner, a battered bag, or a bottle he insists is medicinal.",
       "variants": [
         "Drawling surgeon who argues with logic itself.",
         "Chain-smoking veteran field surgeon who has stitched up every war.",
-        "Short, bald, cheerfully tipsy old doctor whose cat has the run of the infirmary."
+        "Brisk silver-haired woman surgeon who takes the long shuttle ride rather than trust the teleporter, and challenges the android crewmate to prove it can feel."
       ],
       "anchors": [
         {
@@ -2632,14 +3472,13 @@
           ]
         },
         {
-          "series": "Space Battleship Yamato",
+          "series": "Star Trek: The Next Generation",
           "characters": [
-            "Dr. Sakezo Sado",
-            "Mi-kun"
+            "Katherine Pulaski"
           ],
-          "connection": "The most humorously drawn crew member: the ship's doctor, with a pet cat that is the closest he has to family.",
+          "connection": "Second-season chief medical officer who avoided the transporter, was wary of new technology and often challenged Data about his machine nature; critics compared both traits to McCoy.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Space_Battleship_Yamato_characters"
+            "https://en.wikipedia.org/wiki/Katherine_Pulaski"
           ]
         }
       ],
@@ -2669,7 +3508,7 @@
         "misfit_heroes"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Middle-aged and older male physicians in the best-known examples",
+        "source_identity_pattern": "Middle-aged and older physicians: two men and one woman",
         "present_body_pattern": "Ordinary adult human, often weathered",
         "casting_flexibility": "Any gender or background; keep the age, the exasperation and the bedside honesty."
       },
@@ -3021,23 +3860,33 @@
         "adventure"
       ],
       "core": "The senior pilot who flew with the hero's parent, coaches the rookies, and shouts the same manoeuvre advice at every crisis.",
-      "look": "Design recipe: older than the squadron, greying hair or grey-tipped long ears, laugh lines. Worn flight jacket with outdated unit patches and a scarf. A skull, playing-card or rabbit emblem on the helmet. Relaxed posture and a mug of something hot.",
+      "look": "Design recipe: older than the squadron, greying hair or grey-tipped long ears, laugh lines. Worn flight jacket with outdated unit patches and a scarf. A playing-card, rabbit or faded squadron emblem painted big on the helmet. Relaxed posture and a mug of something hot.",
       "engine": "Warm, teasing and unflappable. Wants the kids to come home alive. The joke: he has exactly one piece of advice (roll!), repeats it at every crisis, and it keeps working.",
       "kit": "Flying, tactics, coaching and covering a wingman's tail; slower reflexes and an old ship. Signature object: patched flight jacket, an old squadron photo, or a battered helmet.",
       "variants": [
-        "Big-brother ace who adopts a reluctant rookie.",
+        "Stone-faced survivor of a wiped-out elite squadron who rides the rookies hard and quietly flies cover for every one of them.",
         "Long-eared old wingman who flew with the hero's father.",
         "Weathered survivor who has lived through every big battle by staying on the leader's wing."
       ],
       "anchors": [
         {
-          "series": "Super Dimension Fortress Macross",
+          "series": "Space: Above and Beyond",
           "characters": [
-            "Roy Focker"
+            "Lt. Col. T.C. McQueen"
           ],
-          "connection": "Ace leader of a fighter squadron and senior mentor to the rookie hero.",
+          "connection": "Veteran In Vitro Marine pilot, survivor of a destroyed elite squadron, who serves beside and advises the rookie Wild Cards.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Macross_characters"
+            "https://en.wikipedia.org/wiki/Space:_Above_and_Beyond"
+          ]
+        },
+        {
+          "series": "Wing Commander",
+          "characters": [
+            "James 'Paladin' Taggart"
+          ],
+          "connection": "Scottish veteran fighter pilot of the carrier wing, older than many pilots he served with, known as both an effective wing leader and a skilled wingman.",
+          "evidence_urls": [
+            "https://www.wcnews.com/wcpedia/James_Taggart_(senator)"
           ]
         },
         {
@@ -3085,7 +3934,7 @@
         "misfit_heroes"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male human and anthropomorphic-animal pilots",
+        "source_identity_pattern": "Male human pilots and one anthropomorphic-animal pilot",
         "present_body_pattern": "Older adult human or furred humanoid",
         "casting_flexibility": "Any gender or species; keep the age, the repeated advice and the care for the rookies."
       },
@@ -3882,13 +4731,13 @@
         "drama"
       ],
       "core": "The sworn protector of a young noble or heir who teaches, guards and grumbles in equal measure.",
-      "look": "Design recipe: athletic or barrel-chested adult; a scar, a beard or red hair tied back. House livery or a long military greatcoat, a sword or knife on the hip, and a stringed instrument or medallion. Always half a step behind and to the side.",
+      "look": "Design recipe: athletic or barrel-chested adult; a scar, a beard or a shaved head. House livery or a long military greatcoat, a sword or knife on the hip, and a stringed instrument or medallion. Always half a step behind and to the side.",
       "engine": "Loyal, protective and blunt with the heir. Wants the heir to live long enough to become worthy. The joke: quotes poetry or sings at the worst moment, or treats every stranger as an assassin until proven otherwise.",
       "kit": "Bodyguarding, weapons training, tactics and logistics; bound by oath and bad at taking orders from anyone but the heir. Signature object: a stringed instrument, a sword, or a house sigil.",
       "variants": [
         "Scarred warrior-troubadour with a nine-string instrument.",
         "Swordmaster who keeps coming back to the family's service.",
-        "Red-haired best friend and right hand of a young conqueror."
+        "Ageless palace steward who has guarded the same royal line for centuries and is loyal to the house, not to whichever heir is sulking today."
       ],
       "anchors": [
         {
@@ -3904,16 +4753,6 @@
           ]
         },
         {
-          "series": "Legend of the Galactic Heroes",
-          "characters": [
-            "Siegfried Kircheis"
-          ],
-          "connection": "Best friend and confidant of Reinhard since childhood, later his top admiral.",
-          "evidence_urls": [
-            "https://gineipaedia.com/wiki/Siegfried_Kircheis"
-          ]
-        },
-        {
           "series": "Star Wars: The Phantom Menace",
           "characters": [
             "Captain Panaka"
@@ -3921,6 +4760,16 @@
           "connection": "Head of security sworn to protect the young queen.",
           "evidence_urls": [
             "https://www.starwars.com/databank/captain-panaka"
+          ]
+        },
+        {
+          "series": "Foundation (TV series)",
+          "characters": [
+            "Eto Demerzel"
+          ],
+          "connection": "The Empire's majordomo, secretly an ageless humanoid robot, who has served the Cleon emperors for centuries and is loyal to the dynasty rather than to any one emperor.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Foundation_(TV_series)"
           ]
         }
       ],
@@ -3935,7 +4784,7 @@
       "romance_default": "optional_adults_only",
       "pairs_well": [
         "royal who commandeers her own rescue",
-        "young heir commander",
+        "deposed royal fighting for a lost home",
         "unflappable first officer"
       ],
       "avoid_redundancy": "Do not cast with the tough marine sergeant as a second protector unless one guards a person and the other leads troops.",
@@ -3947,7 +4796,7 @@
         "frontier_crew"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male retainers to heirs and queens",
+        "source_identity_pattern": "Male retainers to an heir and a queen, and a female-presenting robot steward to an imperial dynasty",
         "present_body_pattern": "Adult human warrior",
         "casting_flexibility": "Any gender; keep the oath and the person being protected."
       },
@@ -4195,12 +5044,12 @@
         "noir"
       ],
       "core": "The smooth-talking gambler, thief or swindler who joins for profit, sells the crew out once, and comes back with reinforcements.",
-      "look": "Design recipe: stylish and memorable: a cape, a tailored coat in jewel tones, or a practical flight jacket; a groomed moustache, a sharp bob or long dark hair. A deck of cards or dice in one hand and a grin that sells used starships.",
+      "look": "Design recipe: stylish and memorable: a cape, a tailored coat in jewel tones, or a practical flight jacket; a groomed moustache, slicked-back hair or long dark hair. A deck of cards or dice in one hand and a grin that sells used starships.",
       "engine": "Charming, self-interested and secretly decent. Wants money, a way out of debt, or a ship of their own. The joke: every plan involves a bet, every bet puts the ship up as collateral, and they are always wounded that the crew doesn't trust them.",
       "kit": "Negotiation, gambling, forgery, disguise and pickpocketing; unreliable under loyalty tests. Signature object: a deck of cards, a cape, a boot pistol, or a list of creditors.",
       "variants": [
         "Caped gambler who runs a floating city and once lost a ship in a card game.",
-        "Gambling bounty hunter with enormous debts and no memory of her past.",
+        "Velvet-voiced fixer who sells the crew's location once, then personally flies the rescue.",
         "Cheerful thief who keeps 'borrowing' the crew's ship."
       ],
       "anchors": [
@@ -4212,17 +5061,6 @@
           "connection": "Charming gambler and administrator who betrays and then rejoins the heroes.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Lando_Calrissian"
-          ]
-        },
-        {
-          "series": "Cowboy Bebop",
-          "characters": [
-            "Faye Valentine"
-          ],
-          "connection": "Con-artist crewmate of a bounty-hunting ship.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Faye_Valentine",
-            "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
           ]
         },
         {
@@ -4277,25 +5115,15 @@
         "noir"
       ],
       "core": "The crew's computer whiz who can break into anything with a keyboard, and struggles with doors that open by hand.",
-      "look": "Design recipe: goggles or a visor, a laptop or forearm terminal, cables in every pocket. Oversized hoodie and cargo trousers, or a sleek stealth suit. Dyed hair or wild red curls. Sits cross-legged in odd places.",
-      "engine": "Playful, distractible and brilliant. Wants interesting problems and snacks. The joke: cracks the enemy fleet's network while upside down, eating and humming, then cannot work the galley's coffee machine.",
+      "look": "Design recipe: goggles or a visor pushed up on the forehead, a battered laptop or forearm terminal, cables spilling from every pocket. Oversized hoodie and cargo trousers, a sleek hooded stealth suit, or a severe dark high-collared coat. Hair dyed one loud colour or scraped back. Always perched somewhere odd with the terminal on the knees.",
+      "engine": "Brilliant, impatient and allergic to doing anything by hand. Wants an interesting lock and no interruptions. The joke: cracks the enemy fleet's network in a minute flat, then loses a fight with the galley's coffee machine, a manual hatch or a paper map.",
       "kit": "Hacking, data theft, disabling security and tracking targets; physically weak and easily distracted. Signature object: goggles, a battered laptop or a data spike.",
       "variants": [
-        "Eccentric teenage hacker prodigy who wanders aboard and never leaves (teen variant, romance off).",
-        "Youngest member of a crew of amnesiacs, a tech genius who reads memory implants.",
-        "Hooded master thief who slices security with a holographic interface."
+        "Street-smart teen tech prodigy who reads memory implants like comic books (teen variant, romance off).",
+        "Hooded master thief who slices security with a glowing interface.",
+        "Icy ex-embezzler who robbed a planetary bank by computer and trusts nobody aboard."
       ],
       "anchors": [
-        {
-          "series": "Cowboy Bebop",
-          "characters": [
-            "Radical Edward"
-          ],
-          "connection": "Elite hacker prodigy, a teenage girl of around thirteen who joins the bounty-hunter crew.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
-          ]
-        },
         {
           "series": "Dark Matter",
           "characters": [
@@ -4316,6 +5144,16 @@
             "https://en.wikipedia.org/wiki/List_of_Mass_Effect_characters",
             "https://en.wikipedia.org/wiki/Mass_Effect_2"
           ]
+        },
+        {
+          "series": "Blake's 7",
+          "characters": [
+            "Kerr Avon"
+          ],
+          "connection": "Genius-level computer expert convicted of trying to embezzle 500 million credits from the Federation's banking system; cynical, sardonic and self-serving, yet often risks himself for the crew.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Kerr_Avon"
+          ]
         }
       ],
       "default_species": "human",
@@ -4330,7 +5168,7 @@
       "pairs_well": [
         "cocky smuggler captain",
         "con-artist charmer",
-        "ship's pet with uncanny instincts"
+        "deadpan ship's computer"
       ],
       "avoid_redundancy": "In the teen variant romance is off; do not cast with the teen prodigy as two child geniuses.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -4343,7 +5181,7 @@
         "frontier_crew"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Teen girl and adult woman hackers in the best-known examples",
+        "source_identity_pattern": "A teen girl tech prodigy, an adult woman thief and an adult man computer criminal",
         "present_body_pattern": "Adult or teen human",
         "casting_flexibility": "Any gender or age band; teen casting switches romance off."
       },
@@ -4432,25 +5270,15 @@
         "horror"
       ],
       "core": "The ship's dog or cat who senses danger first, survives every disaster, and may be smarter than anyone aboard.",
-      "look": "Design recipe: an ordinary-looking dog or cat, or a small alien critter, with a collar tag or a tiny space suit. Corgi-, tabby- or ginger-shaped; usually curled in the captain's chair.",
+      "look": "Design recipe: an ordinary-looking dog or cat, or a small alien critter, with a collar tag or a tiny space suit. Tabby-, ginger- or scruffy-mutt-shaped; usually curled in the captain's chair.",
       "engine": "Aloof or affectionate. Wants food and naps. The joke: barks or hisses at the crewmate who turns out to be the infiltrator, and nobody listens.",
       "kit": "Danger sense, finding hidden things, crawling through vents and morale; cannot talk unless the telepathic variant is used. Signature object: a food bowl, a collar tag or a tiny helmet.",
       "variants": [
-        "Genetically enhanced dog with an unexpected talent for hacking.",
+        "Fussy ship's cat adopted by the most logical crewmate, who writes it terrible poetry.",
         "Ginger ship's cat who survives everything.",
         "Telepathic space dog in a cosmonaut helmet who runs station security."
       ],
       "anchors": [
-        {
-          "series": "Cowboy Bebop",
-          "characters": [
-            "Ein"
-          ],
-          "connection": "Welsh corgi crewmate of the bounty-hunter ship, a 'data dog'.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Cowboy_Bebop_characters"
-          ]
-        },
         {
           "series": "Alien",
           "characters": [
@@ -4507,7 +5335,7 @@
         "misfit_heroes"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Real-world pets in space, plus one telepathic dog",
+        "source_identity_pattern": "Two real-world cats in space, plus one telepathic dog",
         "present_body_pattern": "Ordinary dog, cat or small creature",
         "casting_flexibility": "Species, breed and colour are free; keep it an animal, not a speaking person."
       },
@@ -4524,13 +5352,13 @@
         "military"
       ],
       "core": "A former enemy or rival hunter who now flies with the crew, still keeps score, and still wins the arguments.",
-      "look": "Design recipe: sleek and dangerous: a cybernetic arm, blue-toned or patterned skin, cat-like ears, or a severe military haircut. Dark fitted armour or a stripped-down enemy uniform, and one weapon always visible.",
+      "look": "Design recipe: sleek and dangerous: a cybernetic arm, blue-toned skin, a cropped crest of red hair, or a severe military haircut. Dark fitted armour or a stripped-down enemy uniform, an armoured helmet tucked under one arm, and one weapon always visible.",
       "engine": "Competitive, prickly and honourable in their own way. Wants to beat the lead first and belong second. The joke: insists the alliance is temporary every week, for years.",
       "kit": "Combat, piloting and insider knowledge of the enemy; trust issues. Signature object: a scar, a cybernetic arm, or an old enemy insignia kept in a pocket.",
       "variants": [
         "Estranged cyborg sister who wants to beat her sibling at everything.",
         "Ex-enemy officer stranded with the escapees who teaches them to fight.",
-        "Loud, hungry cat-eared warrior who chased the ship and stayed."
+        "Exiled warrior-noble, once on the enemy's side, who signs on only to win back the blade the lead now carries."
       ],
       "anchors": [
         {
@@ -4554,14 +5382,13 @@
           ]
         },
         {
-          "series": "Outlaw Star",
+          "series": "Star Wars: The Clone Wars / The Mandalorian",
           "characters": [
-            "Aisha Clanclan"
+            "Bo-Katan Kryze"
           ],
-          "connection": "Ctarl-Ctarl alien catgirl warrior who joins the crew.",
+          "connection": "Former lieutenant of a terrorist Mandalorian faction who fought the heroes, later turns ally, and in The Mandalorian contests the right to the Darksaber and leadership with the hero, refusing it until she wins it in combat.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters",
-            "https://en.wikipedia.org/wiki/Outlaw_Star"
+            "https://en.wikipedia.org/wiki/Bo-Katan_Kryze"
           ]
         }
       ],
@@ -4589,7 +5416,7 @@
         "smuggler_freighter"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Female alien and human soldiers or warriors",
+        "source_identity_pattern": "Female cyborg, alien and human soldiers or warriors",
         "present_body_pattern": "Humanoid with cybernetics or alien features",
         "casting_flexibility": "Any gender or species; keep the score-keeping rivalry."
       },
@@ -4849,12 +5676,12 @@
         "frontier"
       ],
       "core": "A navigator whose mind is wired into the ship itself: feels its pain, reads strange stars, and can't leave the console.",
-      "look": "Design recipe: either a large many-armed creature built into a control nest at the heart of the ship, or a serene figure with long hair in a flowing suit, sitting in a fluid-filled pod. Glowing threads connect them to the ship.",
+      "look": "Design recipe: either a large many-armed creature built into a control nest at the heart of the ship, or a pale, still figure lying in a tank of milky fluid with cables running from it into the walls. Glowing threads connect them to the ship.",
       "engine": "Gentle, harried and devoted. Wants the ship and crew safe. The joke: runs a dozen systems at once while answering four crewmates' demands, and reports the ship's feelings like weather.",
-      "kit": "Navigation, running every ship system at once, diagnosing faults by feel, and an eerie foresight; immobile or tied to the ship, and fragile when the ship is hurt. Signature object: a control nest, a navigation pod or a cup of tea.",
+      "kit": "Navigation, running every ship system at once, diagnosing faults by feel, and an eerie foresight; immobile or tied to the ship, and fragile when the ship is hurt. Signature object: a control nest, a navigation tank, or a wall of glowing cables.",
       "variants": [
         "Many-armed creature bonded to a living ship.",
-        "Quiet artificial navigator who also cooks for the crew.",
+        "Tank-bound ship's mind who runs every jump while murmuring status reports that sound like poetry.",
         "Mutated navigator floating in a tank of orange gas, folding space by trance."
       ],
       "anchors": [
@@ -4869,16 +5696,6 @@
           ]
         },
         {
-          "series": "Outlaw Star",
-          "characters": [
-            "Melfina"
-          ],
-          "connection": "Bio-android who serves as the ship's navigator and chef.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Outlaw_Star_characters"
-          ]
-        },
-        {
           "series": "Dune",
           "characters": [
             "Guild Navigators"
@@ -4886,6 +5703,16 @@
           "connection": "Navigators who use prescience to fold space and guide ships.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Spacing_Guild"
+          ]
+        },
+        {
+          "series": "Battlestar Galactica (2004)",
+          "characters": [
+            "The Hybrid"
+          ],
+          "connection": "Living computer that floats in a tank of milky liquid, wired into the basestar, running its navigation and jumps so completely that it effectively is the ship, while speaking in fragmented stream-of-consciousness.",
+          "evidence_urls": [
+            "https://en.battlestarwiki.org/wiki/Hybrid"
           ]
         }
       ],
@@ -4912,8 +5739,8 @@
         "misfit_heroes"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male creature navigators and a female android navigator",
-        "present_body_pattern": "Large creature or serene humanoid tied to the ship",
+        "source_identity_pattern": "Creature navigators and a female-presenting cyborg ship-mind",
+        "present_body_pattern": "Large creature or still humanoid tied to the ship",
         "casting_flexibility": "Any gender or form; keep the bond and the immobility."
       },
       "era": "modern"
@@ -5266,10 +6093,10 @@
       "core": "The captain's teenage protégé who keeps solving the problem the adults are still arguing about, and is told to be quiet.",
       "look": "Design recipe: lanky teen; bowl cut, mop of curls or braids. A sweater or a cadet uniform slightly too big, and a pad of calculations or a home-built gadget.",
       "engine": "Bright, eager, earnest and awkward. Wants to be taken seriously. The joke: bridge officers tell him to hush; he saves the ship; nobody apologises.",
-      "kit": "Engineering, science, and piloting good for a teen; inexperience; must be protected. Signature object: a home-made gadget, a pot of tea brewed for the guardian, or an academy application.",
+      "kit": "Engineering, science, and piloting good for a teen; inexperience; must be protected. Signature object: a home-made gadget, a pad of calculations, or an academy application.",
       "variants": [
         "Acting junior genius whose science project nearly destroys the ship.",
-        "Adopted ward of a famous admiral who brews his tea and flies a fighter.",
+        "Prickly maths whiz who stowed away and calculates the way out while the grown-ups argue.",
         "Electronics-prodigy kid who befriends the ship's robot."
       ],
       "anchors": [
@@ -5284,16 +6111,6 @@
           ]
         },
         {
-          "series": "Legend of the Galactic Heroes",
-          "characters": [
-            "Julian Mintz"
-          ],
-          "connection": "Adopted ward of Yang Wen-li who becomes a fighter pilot and learned tea-making from his father.",
-          "evidence_urls": [
-            "https://gineipaedia.com/wiki/Julian_Mintz"
-          ]
-        },
-        {
           "series": "Lost in Space",
           "characters": [
             "Will Robinson"
@@ -5301,6 +6118,16 @@
           "connection": "Child prodigy in electronics who befriends the Robot.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Lost_in_Space"
+          ]
+        },
+        {
+          "series": "Doctor Who",
+          "characters": [
+            "Adric"
+          ],
+          "connection": "Young mathematical genius with a badge for mathematical excellence who stowed away aboard the TARDIS and became a companion of the Fourth and Fifth Doctors.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Adric"
           ]
         }
       ],
@@ -5879,6 +6706,625 @@
       "era": "modern"
     },
     {
+      "id": "P46",
+      "title": "Know-it-all robot dog",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "comedy",
+        "adventure",
+        "frontier"
+      ],
+      "core": "A dog-shaped robot companion with a computer for a brain, who knows the answer to everything, tracks any scent across a planet, and is utterly defeated by a flight of stairs.",
+      "look": "Design recipe: a knee-high robot dog with a boxy or barrel-shaped body on hidden wheels or short stubby legs, a long snout, two big rotating dish- or fin-shaped ears, and a springy coiled tail or a whip-antenna tail. A short blaster barrel set in the tip of the snout. Paint options: cream and copper, battered silver, or gunmetal grey. Mix the options; never combine one robot dog's exact box body, side screen and antenna tail.",
+      "engine": "Loyal, precise and incapable of not correcting people. It wants its owner safe and every fact accurate. The joke: it calculates the escape odds to three decimal places, sniffs out the hidden door and stuns the guard with its snout blaster, then stops dead at the foot of a staircase, a sand dune or a raised doorsill and has to be carried, still lecturing.",
+      "kit": "Scent tracking, an encyclopaedic memory, rapid calculation, a stun blaster in the snout, and loyalty to one imprinted owner. Rolls badly on stairs, sand and rough ground, chooses facts over tact, and needs recharging at the worst moment. Signature object: the snout blaster, or a pair of big rotating ears that swivel towards trouble.",
+      "variants": [
+        "Pedantic robot hound who knows everything and corrects its owner's grammar mid-chase",
+        "Robot puppy built to comfort a grieving child, now the best tracker on the ship",
+        "Battered old robot dog who sniffs out hidden doors and refuses to admit it is lost"
+      ],
+      "anchors": [
+        {
+          "series": "Doctor Who",
+          "characters": [
+            "K9"
+          ],
+          "connection": "Robot dog companion (the name puns on 'canine') with a laser weapon concealed in his nose and a wide store of knowledge and computing power; on location the prop could not cross uneven terrain.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/K9_(Doctor_Who)"
+          ]
+        },
+        {
+          "series": "Battlestar Galactica (1978)",
+          "characters": [
+            "Muffit II",
+            "Boxey"
+          ],
+          "connection": "Robotic daggit built as a replacement pet for the grieving boy Boxey and imprinted on him; it tracks scents through the ship's ducts and across planets, with spinning ears and a springy coil tail.",
+          "evidence_urls": [
+            "https://en.battlestarwiki.org/wiki/Muffit_II"
+          ]
+        }
+      ],
+      "default_species": "robot",
+      "functions": [
+        "utility",
+        "support"
+      ],
+      "signature_family": "robot_dog",
+      "premise_cost": 0,
+      "age_presentation": "nonhuman machine",
+      "romance_default": "off",
+      "pairs_well": [
+        "teen prodigy ward",
+        "tiny foundling everyone protects",
+        "pointed-eared logical science officer",
+        "hotshot ace pilot"
+      ],
+      "avoid_redundancy": "Counts against the mascot cap; do not cast with the ship's pet or the beeping repair robot as a second small companion.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "frontier_crew",
+        "away_team",
+        "misfit_heroes",
+        "bridge_crew",
+        "academy_cadets"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male-coded robot dogs of late-1970s British and American TV, one built for a child",
+        "present_body_pattern": "Knee-high dog-shaped robot",
+        "casting_flexibility": "Voice, paint and ear shape are free; keep the dog shape, the computer brain and the trouble with stairs."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "P47",
+      "title": "Notorious assassin who just wants a quiet life",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "comedy",
+        "adventure",
+        "noir"
+      ],
+      "core": "The deadliest person in the galaxy, retired and on the run, who joins the crew for a hot meal and a place to hide, and keeps finding that peace and quiet require the old skills.",
+      "look": "Design recipe: lean, poised and very still, in sleek dark armour or a long black high-collared coat, gloves always on. Hair slicked back, cropped, or bound in a tight braid. A long-barrelled sniper rifle across the back or a pair of short blades at the hips, and something homely about her person: an apron, a teacup or a small potted plant. Options: grey-templed veteran killer in black, coolly smiling mercenary with an armoured collar, or an alien warrior with boldly coloured skin who wants out.",
+      "engine": "Calm, courteous and frighteningly good. Wants a meal, a bed and people who are not afraid of her. The joke: the whole room flinches every time she reaches into her coat, and it is always for a napkin, a seed packet or the crew's missing spanner; then trouble arrives, she ends the fight in two silent moves without anyone getting hurt, and goes back to her soup.",
+      "kit": "Infiltration, marksmanship, blades, reading a room, and a reputation that makes thugs surrender on sight. Bad at small talk, homemaking and believing anyone actually likes her, and every bounty hunter in the sector wants the price on her head. Signature object: a long rifle, or a well-tended potted plant she carries from ship to ship.",
+      "variants": [
+        "Wealthy, weary killer with a price on his head who signs on for a meal and a place to hide",
+        "Coolly smiling mercenary pulled back from certain death who becomes the boss's right hand",
+        "Warlord's adopted daughter, raised as his weapon, who wants a different life with a found family"
+      ],
+      "anchors": [
+        {
+          "series": "Battle Beyond the Stars",
+          "characters": [
+            "Gelt"
+          ],
+          "connection": "Notorious assassin with a bounty on his head across the galaxy who, despite his wealth, wants only 'a meal and a place to hide', and joins the defence in exchange for living peacefully among the people he protects.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Battle_Beyond_the_Stars"
+          ]
+        },
+        {
+          "series": "The Mandalorian / The Book of Boba Fett",
+          "characters": [
+            "Fennec Shand"
+          ],
+          "connection": "Mercenary and assassin left for dead, rescued and rebuilt with cybernetics by Boba Fett, who becomes his partner and right hand; a sharpshooter with a sniper rifle.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Fennec_Shand"
+          ]
+        },
+        {
+          "series": "Guardians of the Galaxy (films)",
+          "characters": [
+            "Gamora"
+          ],
+          "connection": "Assassin adopted and trained by Thanos, 'The Deadliest Woman in the Galaxy', who betrays him and joins the Guardians seeking to leave her violent past behind.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Gamora_(Marvel_Cinematic_Universe)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "damage",
+        "frontline"
+      ],
+      "signature_family": "retired_assassin",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "rogue smuggler captain who shoots first",
+        "galley cook and morale officer",
+        "tiny foundling everyone protects",
+        "helmeted bounty hunter with a creed"
+      ],
+      "avoid_redundancy": "Do not cast with the gun-loving hired muscle or the calibrating sharpshooter as a second deadly marksman; she is the quiet one who wants out. Pair with the rival turned reluctant ally only if a shared past is the story.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "smuggler_freighter",
+        "bounty_hunt",
+        "misfit_heroes",
+        "frontier_crew",
+        "rebel_squadron"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male human assassin, a female human cyborg mercenary and a female green-skinned alien assassin",
+        "present_body_pattern": "Lean adult human or humanoid alien",
+        "casting_flexibility": "Any gender, species or background; keep the stillness, the lethal reputation and the longing for an ordinary life."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P48",
+      "title": "Booming winged warrior",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "comedy",
+        "military"
+      ],
+      "core": "A winged warrior from a sky-city people who joins the fight with a war cry and a roar of laughter, rules the air in any battle, and cannot get through a standard hatch without knocking something over.",
+      "look": "Design recipe: a big, barrel-chested humanoid with a huge pair of feathered wings, wider than a doorway when spread and folded high over the shoulders indoors. Bronze or leather harness armour cut to free the wings, an optional crested helmet, and a heavy spear, mace or blaster rifle. Feather colour options: storm grey, rust and cream, or white and slate. Options: bearded, boisterous chieftain; lean, stoic scout; or a weary veteran whose wings have gone grey.",
+      "engine": "Loud, generous and unafraid, with a laugh that shakes the bulkheads. He wants a glorious fight and a feast after. The joke: the greatest flier in the sky is miserable in starship corridors; his wings clear the mess table, jam in the airlock and sweep a whole console clean every time he turns around, and he still insists on leading every boarding party.",
+      "kit": "Aerial combat, scouting from above, carrying a crewmate out of danger and rallying a whole squadron with one bellow. Cramped in ships, grounded in vacuum without a suit cut for his wings, and far too loud to sneak anywhere. Signature object: a great spear or mace, or a wing harness scarred from old battles.",
+      "variants": [
+        "Bellowing bearded sky-king who leads his whole winged host into the hero's battle",
+        "Stoic last-of-his-kind scout who searches the stars for anyone else with wings",
+        "Gentle exile who forgot how to fly until the crew needed him to"
+      ],
+      "anchors": [
+        {
+          "series": "Flash Gordon (1980)",
+          "characters": [
+            "Prince Vultan",
+            "the Hawkmen"
+          ],
+          "connection": "Ruler of the Hawkmen's kingdom of Sky City, who joins Flash's attack on Ming's city; Brian Blessed's booming 'Gordon's alive?!' made the role famous in the UK.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Flash_Gordon_(film)"
+          ]
+        },
+        {
+          "series": "Buck Rogers in the 25th Century",
+          "characters": [
+            "Hawk"
+          ],
+          "connection": "Second-season crewmate, 'the last of the nearly extinct bird people', serious and stoic, searching for other members of his ancient race.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+            "https://en.wikipedia.org/wiki/Buck_Rogers"
+          ]
+        },
+        {
+          "series": "Barbarella",
+          "characters": [
+            "Pygar"
+          ],
+          "connection": "Blind winged angel who has lost the will to fly; once he regains it he flies the heroine to the city and rescues her at the end.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Barbarella_(film)"
+          ]
+        }
+      ],
+      "default_species": "humanoid_alien",
+      "functions": [
+        "frontline",
+        "damage"
+      ],
+      "signature_family": "winged_warrior",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "bewildered Earthling swept into the galaxy",
+        "royal who commandeers her own rescue",
+        "hotshot fighter ace",
+        "notorious assassin who just wants a quiet life"
+      ],
+      "avoid_redundancy": "One winged crewmate per cast; do not cast with the honour-bound warrior-race officer or the towering furry co-pilot as a second boisterous big fighter unless one of them is the quiet one.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "misfit_heroes",
+        "away_team",
+        "frontier_crew"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male winged warriors of 1960s to 1980s film and TV: a boisterous king, a stoic scout and an exile",
+        "present_body_pattern": "Large humanoid with big feathered wings on the back",
+        "casting_flexibility": "Any gender or build; wing colour and helmet are free; keep the wings, the volume and the cramped-corridor joke."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "P49",
+      "title": "Loyal aide with the overstuffed satchel",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "comedy",
+        "adventure",
+        "workplace"
+      ],
+      "core": "The commander's personal aide who keeps the boss fed, briefed and on schedule, frets about lunch in the middle of an invasion, and follows into every danger with exactly the right thing in the satchel.",
+      "look": "Design recipe: ordinary build, often round and rumpled, sometimes crisp and pinned-up; a uniform one size off; a huge overstuffed satchel or kitbag slung across the body with a thermos, a clipboard and a rolled map poking out. A stack of report tablets hugged to the chest or a covered tray balanced on one hand. Options: stout grumbling orderly with a flask of tea, brisk yeoman with a clipboard, or a nervous attaché with an armful of dispatches.",
+      "engine": "Loyal, anxious and practical. Wants the boss alive, signed off and properly fed. The joke: grumbles about missed meals, unsigned forms and the cold all the way into the enemy fortress, then produces exactly what the crisis needs from the satchel (a rope, a sandwich, the forged pass, the one spanner) and is the only one who remembered the boss's coat.",
+      "kit": "Logistics, anticipating needs, logbooks, scrounging, and unexpected bravery when the boss is in trouble. No real combat training, hates heights and spacewalks, and cannot keep a secret from the person they serve. Signature object: the overstuffed satchel.",
+      "variants": [
+        "Stout, food-loving orderly who complains all the way into danger and never once leaves his officer's side",
+        "Brisk yeoman who gets reports signed mid-red-alert and hands over the coffee in the same motion",
+        "Nervous junior attaché to a flamboyant ambassador who turns out to be the conscience of the whole embassy"
+      ],
+      "anchors": [
+        {
+          "series": "Dan Dare",
+          "characters": [
+            "Albert Fitzwilliam Digby"
+          ],
+          "connection": "Dan Dare's batman from Wigan: rotund, sometimes bumbling comic relief, fiercely loyal, fond of sleep and traditional English food, and the only character besides Dare in every story.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dan_Dare"
+          ]
+        },
+        {
+          "series": "Star Trek: The Original Series",
+          "characters": [
+            "Janice Rand"
+          ],
+          "connection": "The captain's yeoman and personal assistant, who attended to Kirk and brought him documents, food and drinks.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Janice_Rand"
+          ]
+        },
+        {
+          "series": "Babylon 5",
+          "characters": [
+            "Vir Cotto"
+          ],
+          "connection": "Assistant to Ambassador Londo Mollari, posted far away by an embarrassed family, who proves a capable aide and becomes Mollari's moral counterpart.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Vir_Cotto"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "support",
+        "utility"
+      ],
+      "signature_family": "loyal_aide",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "bold rule-bending starship captain",
+        "cultured diplomat captain",
+        "alien ambassador with an agenda",
+        "veteran ace mentor"
+      ],
+      "avoid_redundancy": "Not with the eager by-the-book junior officer as a second anxious junior: the aide serves one person, the junior officer wants a promotion.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "bridge_crew",
+        "imperial_command",
+        "away_team",
+        "station_life",
+        "rebel_squadron",
+        "misfit_heroes"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A working-class British male orderly, a female starship yeoman and a male alien attaché",
+        "present_body_pattern": "Ordinary adult human or humanoid",
+        "casting_flexibility": "Any gender, species or background; keep the person they serve, the satchel and the grumbling loyalty."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "P50",
+      "title": "Demolitions artist who decorates every charge",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "heist",
+        "comedy",
+        "rebellion"
+      ],
+      "core": "The crew's explosives and weapons maker, an artist first, who builds showy, beautiful, devastatingly effective gear and won't let anyone light a fuse until the colours are right.",
+      "look": "Design recipe: wiry and restless in paint-splashed overalls or hand-painted armour plates, hair under a paint-spattered bandana or dyed a loud colour, round goggles pushed up on the forehead. A bandolier of squat round charges, each hand-painted a different bright colour, across the chest; a spray-paint can in one hand and a decorated blaster or crossbow in the other. Options: young rebel tagger, cool weapons designer in a quilted jacket with a crossbow, or a cheerful old sapper with a sketchbook.",
+      "engine": "Exuberant, precise and very proud of her work. Wants the enemy's ugliest building gone and something beautiful in its place. The joke: every charge is hand-painted, every rifle has tail fins nobody needs, every blast ends in a burst of coloured smoke in her own design, and she halts the countdown to fix a smudge while the crew screams; it still goes off exactly on time.",
+      "kit": "Explosives, weapon-building, sabotage, blowing locks, camouflage and propaganda art. Impatient with plain tools, unable to resist leaving a calling card, and so recognisable that the enemy always knows who did it. Signature object: a bandolier of painted charges, or a can of spray paint in her free hand.",
+      "variants": [
+        "Young rebel artist who paints over the enemy's propaganda posters and wires the charges behind them",
+        "Cool weapons designer who keeps handing the crew showy but brutally effective new guns",
+        "Cheerful veteran sapper who sketches every bridge before he drops it"
+      ],
+      "anchors": [
+        {
+          "series": "Star Wars Rebels",
+          "characters": [
+            "Sabine Wren"
+          ],
+          "connection": "Mandalorian artist and former bounty hunter who serves the crew as engineer and demolitions specialist with 'expert knowledge of weapons and explosives', paints her armour and defaces Imperial propaganda.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Sabine_Wren"
+          ]
+        },
+        {
+          "series": "Blake's 7",
+          "characters": [
+            "Dayna Mellanby"
+          ],
+          "connection": "Weapons expert, from 'bows and arrows to sophisticated energy blasters', who keeps building elaborate weapons for the crew, which a crewmate calls 'gaudy, but effective'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dayna_Mellanby"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "damage",
+        "tech"
+      ],
+      "signature_family": "demolitions_artist",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "cynical rebel operative",
+        "rebel cell handler on need-to-know",
+        "hacker slicer",
+        "sunny grease-smudged mechanic"
+      ],
+      "avoid_redundancy": "Do not cast with the gun-loving hired muscle as a second weapons nut: the muscle loves firepower, she loves craft. One explosives expert per crew.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "misfit_heroes",
+        "smuggler_freighter",
+        "frontier_crew",
+        "bounty_hunt"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Two young women weapons experts: a Mandalorian artist and a resistance leader's daughter",
+        "present_body_pattern": "Adult human in paint-splashed gear",
+        "casting_flexibility": "Any gender, age or background; keep the art, the explosives and the calling card."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P51",
+      "title": "By-the-book squadron leader",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "military",
+        "adventure",
+        "drama"
+      ],
+      "core": "The disciplined strike leader who runs the squadron by the regulations, writes up the hotshot's every stunt, and then breaks every rule in the book to fly in after them.",
+      "look": "Design recipe: upright, squared-away build; flight suit zipped to the collar; helmet carried by the strap with a bold leader's stripe across the crown; gloves tucked in the belt. Hair regulation-neat even after a dogfight. A clipboard of the squadron roster or a flight-plan tablet under one arm. Options: square-jawed captain who is the commander's son, cool blonde colonel in a pale flight suit, or a serious young leader with a tired stare.",
+      "engine": "Responsible, principled and permanently exasperated. Wants everyone home and the logbook signed. The joke: lectures the hotshot on protocol over the radio, logs a stern reprimand, then performs the exact same reckless manoeuvre to save them and quietly leaves it out of the report.",
+      "kit": "Formation flying, squadron tactics, steady nerves, briefings and covering a wingmate. Weak at improvising, bluffing and letting go of a broken regulation, and always caught between the commander and the squadron. Signature object: a helmet with a leader's stripe, or a roster clipboard covered in demerits for one pilot.",
+      "variants": [
+        "Square-jawed strike captain, the commander's son, forever covering for his gambling best friend",
+        "Cool, aloof colonel who outranks the new hotshot and warms up exactly one notch per mission",
+        "Principled air-group commander who argues with the admiral on the pilots' behalf and refuses an order he finds wrong"
+      ],
+      "anchors": [
+        {
+          "series": "Battlestar Galactica (1978)",
+          "characters": [
+            "Captain Apollo"
+          ],
+          "connection": "Galactica's lead Viper pilot commanding Blue Squadron: a principled, straight-arrow leader and Adama's eldest son, teamed with the roguish Starbuck.",
+          "evidence_urls": [
+            "https://en.battlestarwiki.org/wiki/Apollo_(TOS)"
+          ]
+        },
+        {
+          "series": "Buck Rogers in the 25th Century",
+          "characters": [
+            "Colonel Wilma Deering"
+          ],
+          "connection": "Colonel and starfighter pilot who outranks Buck and directed Earth's space defence; at first a cold, aloof officer who warms to him over the series.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Wilma_Deering"
+          ]
+        },
+        {
+          "series": "Battlestar Galactica (2004)",
+          "characters": [
+            "Lee 'Apollo' Adama"
+          ],
+          "connection": "Commander Air Group leading the Viper pilots, a principled officer who turns his weapon on his own strike-team leader rather than help depose the president, with a volatile bond with Starbuck.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Lee_Adama"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "piloting",
+        "control"
+      ],
+      "signature_family": "squadron_leader",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "hotshot fighter ace",
+        "hotshot ace pilot",
+        "veteran ace mentor",
+        "long-suffering deck chief"
+      ],
+      "avoid_redundancy": "Do not cast with the unflappable first officer as a second calm deputy: the squadron leader commands pilots in the air, the first officer runs the ship.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "academy_cadets",
+        "bridge_crew",
+        "imperial_command"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Two male squadron leaders (a 1978 role and its 2004 reworking) and a female colonel",
+        "present_body_pattern": "Human adult pilot",
+        "casting_flexibility": "Gender, ethnicity, age and body design are selectable in original composites; keep the zipped-up discipline and the rule-breaking rescue."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "P52",
+      "title": "Lone survivor from a hostile world",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "survival",
+        "frontier"
+      ],
+      "core": "A fighter who survived alone for years on a hostile world, the last of a lost people, and now flies with the crew, still sleeping with a weapon and eating as if someone might steal the plate.",
+      "look": "Design recipe: lean, coiled and scarred, with heavy dreadlocks, a wild mane or a shaved scalp. Layers of scavenged armour scraps, hides and patched fabric lashed with cord; a long fighting staff or a heavy home-built energy pistol on the thigh, and more blades than anyone has counted. Options: towering soldier hunted across worlds, wiry scavenger who made a home in a wreck, or a grizzled old survivor with a hand-made rifle.",
+      "engine": "Terse, watchful and fiercely loyal once won over. Wants a fair fight and a crew worth staying for. The joke: she has lived alone so long that she booby-traps her own bunk, sits with her back to the wall in every scene, and treats the mess hall's last dessert as a hostage situation; she is also the best tracker, trap-builder and close-quarters fighter aboard.",
+      "kit": "Survival, tracking, ambushes, improvised weapons and traps, and close-quarters fighting. Bad at chain of command, small talk, chairs and trusting any technology she did not build herself. Signature object: a weapon rebuilt from enemy parts, or a wrecked ship turned into a trap-filled fortress.",
+      "variants": [
+        "Towering ex-soldier hunted for sport for years who turned the hunt on his hunters",
+        "Wiry scavenger who rigged a crashed starship into a booby-trapped home and lends it to the stranded crew",
+        "Silent survivor who joined the crew 'on a trial basis' and is still on trial three years later"
+      ],
+      "anchors": [
+        {
+          "series": "Stargate Atlantis",
+          "characters": [
+            "Ronon Dex"
+          ],
+          "connection": "Soldier of a destroyed world turned into a Runner hunted for sport, who survived seven years on his own, turned the hunt on his hunters, and joined the team after proving himself in combat; carries a rare energy pistol, a sword and hidden knives.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Ronon_Dex"
+          ]
+        },
+        {
+          "series": "Star Trek Beyond",
+          "characters": [
+            "Jaylah"
+          ],
+          "connection": "Alien scavenger who escaped her captor's encampment and made her home in a grounded, long-lost starship, where the stranded crew regroups; Kirk later recommends her for Starfleet Academy.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Star_Trek_Beyond"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "frontline",
+        "utility"
+      ],
+      "signature_family": "lone_survivor",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "special-ops team leader on alien soil",
+        "technobabbling scientist",
+        "galley cook and morale officer",
+        "bold rule-bending starship captain"
+      ],
+      "avoid_redundancy": "Do not cast with the gun-loving hired muscle or the literal-minded warrior as a second terse fighter; give one of them the talky beat.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "away_team",
+        "frontier_crew",
+        "misfit_heroes",
+        "bounty_hunt",
+        "rebel_squadron"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male human soldier and a female alien scavenger",
+        "present_body_pattern": "Adult human or humanoid alien in scavenged gear",
+        "casting_flexibility": "Any gender, species or background; keep the survival habits and the slow-earned loyalty, and never draw it as a 'savage' caricature."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P53",
+      "title": "Rebel cell handler on need-to-know",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "espionage",
+        "military",
+        "drama"
+      ],
+      "core": "The crew's link to a hidden leadership, who hands out missions strictly on need-to-know, guards the patron's identity at any cost, and keeps every member of the cell in the dark, sometimes including herself.",
+      "look": "Design recipe: lean and alert, plain dark work clothes under a long hooded field coat, hair scraped back or cropped. A battered dispatch case handcuffed to one wrist and a comm headset always around the neck. Options: severe young operative in a utility jacket, polished officer in a fitted pale uniform with a sidearm, or a quiet shopkeeper in an apron over a holster.",
+      "engine": "Disciplined, guarded and quietly furious with anyone who improvises. Wants the cell to survive the mission. The joke: she compartmentalises so thoroughly that two crewmates spend a whole mission sabotaging the same target from opposite ends, and she is visibly outraged the one time her own patron keeps her in the dark.",
+      "kit": "Mission planning, cover identities, dead drops, secure comms and the authority to abort. Trusts nobody, cannot explain her orders, and her loyalty to a faceless patron makes the crew wonder whose side she is on. Signature object: the dispatch case on its cuff, or a sealed envelope of orders she refuses to open early.",
+      "variants": [
+        "Severe young cell leader who briefs a heist team without ever naming who sent her",
+        "Polished second-in-command placed aboard by a shadowy patron, sending a coded report after every mission",
+        "Quiet shopkeeper who runs the covert comms from the back room and will cut loose anyone who threatens the boss"
+      ],
+      "anchors": [
+        {
+          "series": "Andor",
+          "characters": [
+            "Vel Sartha",
+            "Kleya Marki"
+          ],
+          "connection": "Vel leads the rebel raid on Aldhani for Luthen and keeps his involvement secret from the team; Kleya, Luthen's assistant at his antiques store, is the circle's covert communications officer and orders Vel to remove a threat to Luthen's identity.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+          ]
+        },
+        {
+          "series": "Mass Effect 2",
+          "characters": [
+            "Miranda Lawson"
+          ],
+          "connection": "Cerberus officer serving as Shepard's second-in-command aboard the ship, filing mission reports directly to the Illusive Man.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Miranda_Lawson"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "social"
+      ],
+      "signature_family": "cell_handler",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "optional_adults_only",
+      "pairs_well": [
+        "shadowy spymaster with a job offer",
+        "cynical rebel operative",
+        "defector from the faceless enemy",
+        "hacker slicer"
+      ],
+      "avoid_redundancy": "The shadowy spymaster is her patron, a world contact; she is the crew member who carries his orders. Not with the unflappable first officer as a second calm deputy.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "misfit_heroes",
+        "smuggler_freighter",
+        "station_life",
+        "imperial_command"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Female rebel operatives and a female corporate-cell officer",
+        "present_body_pattern": "Adult human operative",
+        "casting_flexibility": "Any gender or background; keep the dispatch case, the secrecy and the faceless patron."
+      },
+      "era": "modern"
+    },
+    {
       "id": "N01",
       "title": "Masked dark lord who breathes too loudly",
       "category": "world",
@@ -6054,13 +7500,13 @@
         "adventure"
       ],
       "core": "The empire's best fleet tactician, who predicts the rebels' next move from their artwork and never raises his voice.",
-      "look": "Design recipe: tall, straight-backed and immaculate in a pale, slate or black uniform with a high collar, rank bar and gloves held behind the back. Options: an alien with unusual skin and glowing eyes, a gaunt silver-haired human with hollow cheeks, or a caped supreme commander with tinted skin and a sneer. Role prop: a holographic gallery of enemy sculptures on the flag bridge.",
+      "look": "Design recipe: tall, straight-backed and immaculate in a pale, slate or black uniform with a high collar, rank bar and gloves held behind the back. Options: an alien with unusual skin and glowing eyes, a gaunt silver-haired human with hollow cheeks, or a one-eyed veteran general with a bold eye patch. Role prop: a holographic gallery of enemy sculptures on the flag bridge.",
       "engine": "Polite, curious and three moves ahead. He compliments the crew's ingenuity while closing the trap, and his officers fear and adore him in equal measure. The joke: he deduces an entire strategy from one doodle in a commit message, yet is genuinely baffled by improvisation that makes no sense.",
       "kit": "Fleet command, intelligence analysis, the study of enemy art and the authority to overrule the dark lord's tantrums. Limits: he plays by his own code, depends on accurate scouting, and respects a worthy foe enough to let them go once. Signature object: a small carved figure from the enemy's home world, turned over in a gloved hand while he names their next move.",
       "variants": [
         "Alien strategist who reads whole cultures through their art",
         "Cold human governor of the planet-killer station who holds the enforcer's leash",
-        "Proud enemy supreme commander who later fights beside the hero ship he respects"
+        "One-eyed enemy general who quotes the hero's own classic poets back at them mid-battle"
       ],
       "anchors": [
         {
@@ -6084,13 +7530,13 @@
           ]
         },
         {
-          "series": "Space Battleship Yamato",
+          "series": "Star Trek VI: The Undiscovered Country",
           "characters": [
-            "Abelt Desler (Dessler)"
+            "General Chang"
           ],
-          "connection": "Supreme leader and military commander of the enemy empire who is dethroned by the Yamato and later fights side by side with it.",
+          "connection": "One-eyed Klingon general and chief of staff who mocks Kirk with lines from Richard II at his trial and quotes Shakespeare throughout the final battle, from a cloaked ship that can fire while cloaked.",
           "evidence_urls": [
-            "https://yamato.fandom.com/wiki/Abelt_Desler"
+            "https://en.wikipedia.org/wiki/Star_Trek_VI:_The_Undiscovered_Country"
           ]
         }
       ],
@@ -6117,7 +7563,7 @@
         "misfit_heroes"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male in all anchors: a blue-skinned alien, an older human, an alien supreme leader.",
+        "source_identity_pattern": "Male in all anchors: a blue-skinned alien, an older human and a one-eyed alien general.",
         "present_body_pattern": "Tall humanoid in uniform, human or alien.",
         "casting_flexibility": "Any gender, species or background; keep the calm, the uniform and the art obsession, and never copy one admiral's exact skin, eye and uniform combination."
       },
@@ -7072,7 +8518,7 @@
       "pairs_well": [
         "idealistic pilot",
         "thief with a conscience",
-        "doctor who refuses to be recruited"
+        "doctor that refuses to be recruited"
       ],
       "avoid_redundancy": "Distinct from the corporate executive (profit) and the viewscreen admiral (official orders).",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -7632,7 +9078,7 @@
       "pairs_well": [
         "crew member torn between two cultures",
         "diplomat captain",
-        "doctor who refuses to duel"
+        "doctor that refuses to duel"
       ],
       "avoid_redundancy": "Honour is this character's personality, not their species' nature; vary their people so not every alien is a warrior.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -8432,6 +9878,457 @@
         "casting_flexibility": "Any gender or background; the kid helps family or volunteers by choice, never works in servitude."
       },
       "era": "modern"
+    },
+    {
+      "id": "N33",
+      "title": "Fawning chief of the tyrant's court",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "comedy",
+        "political"
+      ],
+      "core": "The tyrant's right hand, the palace chamberlain, who bows to the throne, sneers at everyone else, and runs the court's cruelties with the fussy precision of a wedding planner.",
+      "look": "Design recipe: tall, thin and rigid in a high-collared ceremonial robe or a long tunic of gleaming metallic cloth, with either a smooth featureless metal half-mask or an elaborate crested headdress. A staff of office in one hand and a long scroll of decrees or a list of prisoners in the other. Palette options: gold and black, silver and crimson, or bronze and deep green. Mix the options; never combine one courtier's exact mask, collar and colours.",
+      "engine": "Unctuous, ambitious and pitiless. Wants the tyrant's favour and, one day, the tyrant's chair. The joke: insists on reciting the ruler's full list of titles before every announcement, including 'the prisoners have escaped' and 'the palace is on fire', and drafts a fresh execution decree while the rebels are already in the throne room.",
+      "kit": "Secret-police networks, interrogation, palace intrigue, protocol and the authority to arrest anyone below the throne. Physically timid, hated by every officer at court, and always one failure away from the tyrant's trapdoor. Signature object: a tall ceremonial staff topped with the tyrant's emblem.",
+      "variants": [
+        "Metal-masked chief of the secret police who brainwashes captives and simpers at the emperor",
+        "Steely palace general who runs the war room with cold efficiency and no sense of humour",
+        "Scheming henchman of a spoiled conqueror-princess who suggests every plan and takes the blame for every failure"
+      ],
+      "anchors": [
+        {
+          "series": "Flash Gordon (1980)",
+          "characters": [
+            "Klytus",
+            "General Kala"
+          ],
+          "connection": "Klytus is Ming's head of the secret police and main henchman, who brainwashes Zarkov; Kala is one of Ming's commanders, dispatching the war rocket to defend the capital.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Flash_Gordon_(film)"
+          ]
+        },
+        {
+          "series": "Buck Rogers in the 25th Century",
+          "characters": [
+            "Kane"
+          ],
+          "connection": "Henchman to the Draconian princess Ardala; the role descends from the 1939 serial's chief villain 'Killer Kane'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+            "https://en.wikipedia.org/wiki/Buck_Rogers"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "social"
+      ],
+      "signature_family": "court_functionary",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "cackling galactic emperor",
+        "glamorous tyrant who survives every defeat",
+        "faceless trooper who can't hit anything",
+        "bewildered Earthling swept into the galaxy"
+      ],
+      "avoid_redundancy": "Not with the masked dark lord as a second enforcer: the dark lord is the fist, this is the clipboard. One court functionary per throne.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "imperial_command",
+        "rebel_squadron",
+        "misfit_heroes",
+        "away_team"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male secret-police chief, a male henchman and a female general in 1979–80 pulp revivals",
+        "present_body_pattern": "Tall adult human courtier or officer",
+        "casting_flexibility": "Any gender, age or background; keep the bowing, the protocol and the cruelty, and avoid exoticised 'oriental court' styling."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "N34",
+      "title": "Glamorous tyrant who survives every defeat",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "political",
+        "comedy"
+      ],
+      "core": "The galaxy's most elegant villain, a conqueror-princess and supreme commander who schemes against the heroes in immaculate couture, loses fleets, titles and thrones, and always returns with a new rank and not a hair out of place.",
+      "look": "Design recipe: tall, poised adult in a sweeping floor-length gown-uniform or a tailored suit with dramatic shoulders, and a towering jewelled collar, crown or headdress that makes the silhouette unmistakable. Long gloves, a jewelled baton or a raised goblet, and a cape or train trailing behind. Palette options: pure white, black and silver, or crimson and gold. Options: icy cropped-haired commander, spoiled princess in a fan-shaped crown, or a languid empress on a floating couch. Outfits stay elegant, never revealing.",
+      "engine": "Ruthless, bored and endlessly self-assured. Wants the heroes' ship, the heroes' secrets, or a new throne, in that order. The joke: every scheme collapses spectacularly, she escapes in the last panel with her gown unruffled, and she reappears next time with a new title, a new fleet and no memory of having lost.",
+      "kit": "Political manipulation, command of fleets and assassins, charm, and an unmatched talent for surviving. Cannot admit defeat, despises her own henchmen, and is too fond of the dramatic gesture to finish anyone off. Signature object: a jewelled collar or headdress, or a goblet raised to her own victory.",
+      "variants": [
+        "Icy supreme commander who stages a coup, is deposed, and returns under a new title as if nothing happened",
+        "Spoiled conqueror-princess who keeps trying to recruit the hero as her champion and never takes no for an answer",
+        "Languid empress who orders a planet seized between sips of wine and is offended at being interrupted"
+      ],
+      "anchors": [
+        {
+          "series": "Blake's 7",
+          "characters": [
+            "Servalan"
+          ],
+          "connection": "The series' principal villain: a high-ranking Federation commander who seizes the presidency in a coup, is deposed and presumed dead, and returns under the alias Commissioner Sleer; the only guest character in all four series.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Servalan"
+          ]
+        },
+        {
+          "series": "Buck Rogers in the 25th Century",
+          "characters": [
+            "Princess Ardala"
+          ],
+          "connection": "Draconian princess whose goal is to conquer Earth and make Buck her consort, returning in four stories with her henchman Kane.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "social"
+      ],
+      "signature_family": "glamorous_tyrant",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "fawning chief of the tyrant's court",
+        "cynical rebel operative",
+        "rogue smuggler captain who shoots first",
+        "charming con artist"
+      ],
+      "avoid_redundancy": "Not with the cackling galactic emperor as a second throne; if both appear, she is his rival or heir. The smiling corporate executive is the boardroom version of this villain, she is the palace version.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "imperial_command",
+        "misfit_heroes",
+        "smuggler_freighter"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Two female villains of late-1970s TV",
+        "present_body_pattern": "Tall adult human in formal dress",
+        "casting_flexibility": "Any gender or age; keep the immaculate look, the escapes and the new titles; outfits stay elegant, never revealing."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "N35",
+      "title": "Recluse genius who wants visitors gone",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "mystery",
+        "horror",
+        "exploration"
+      ],
+      "core": "A brilliant scientist who has lived alone for years on a forbidden world, welcomes the crew with exquisite hospitality and urgent advice to leave, and is hiding exactly why.",
+      "look": "Design recipe: tall, gaunt or silver-bearded adult in a flowing high-collared robe, a tailored dark jacket, or a pristine expedition uniform twenty years out of date. Stands in a gleaming, too-perfect home (white columns, giant alien machinery humming behind glass, or a vast empty ship's bridge) with one enormous alien device glowing behind him. Options: courtly bearded philosopher, intense scientist-captain in black, or a cheerful castaway in a patched survival suit.",
+      "engine": "Gracious, brilliant and evasive. He wants the visitors to admire his work and then leave before they understand it. The joke: he serves a perfect dinner while assuring everyone the planet is perfectly safe as the ground shakes, the lights flicker and something huge leaves footprints outside, and he answers every question with a lecture on something else.",
+      "kit": "Unrivalled knowledge of the world's lost alien technology, a home full of marvels, and the ability to solve any scientific problem except the one he caused. Isolated, arrogant, hiding a terrible secret, and unable to admit a mistake. Signature object: an alien machine or archive only he can operate, or a dinner table set for guests who rarely stay.",
+      "variants": [
+        "Courtly bearded philosopher on a forbidden planet who mastered a vanished race's science and won't share it",
+        "Intense captain alone aboard a derelict research ship at the edge of a black hole, eager to show off his plan",
+        "Cheerful castaway who swears his frozen world is perfect for settlers and fudged the readings to get rescued"
+      ],
+      "anchors": [
+        {
+          "series": "Forbidden Planet",
+          "characters": [
+            "Dr. Edward Morbius"
+          ],
+          "connection": "The only adult survivor of an expedition on Altair IV, who warns the arriving crew not to land, has boosted his intellect with Krell technology, refuses to share it, and whose subconscious creates the monster.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Forbidden_Planet"
+          ]
+        },
+        {
+          "series": "The Black Hole",
+          "characters": [
+            "Dr. Hans Reinhardt"
+          ],
+          "connection": "Brilliant scientist who welcomes the visitors aboard his disabled ship while hiding that its robot crew are his former human crew, and intends to fly through the black hole.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/The_Black_Hole_(1979_film)"
+          ]
+        },
+        {
+          "series": "Interstellar",
+          "characters": [
+            "Dr. Mann"
+          ],
+          "connection": "Stranded astronaut on an icy planet who assures his rescuers that colonisation is possible, then admits he falsified his data in the hope of being rescued.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Interstellar_(film)"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "utility"
+      ],
+      "signature_family": "reclusive_genius",
+      "premise_cost": 0,
+      "age_presentation": "older adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "bold rule-bending starship captain",
+        "pointed-eared logical science officer",
+        "know-it-all robot dog",
+        "gruff country doctor"
+      ],
+      "avoid_redundancy": "Not with the omnipotent trickster being: the recluse is mortal and hiding a mistake, not toying with the crew. One mysterious host per story.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "away_team",
+        "bridge_crew",
+        "frontier_crew",
+        "misfit_heroes"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male scientists in all anchors",
+        "present_body_pattern": "Adult human, usually older",
+        "casting_flexibility": "Any gender, age or background; keep the isolation, the hospitality and the secret."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "N36",
+      "title": "Paranoid partisan leader in the hideout",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "rebellion",
+        "military",
+        "drama"
+      ],
+      "core": "The hard-line leader of an extremist rebel faction, more battle-scarred and more suspicious than the empire he fights, who will help the heroes only after hooding, searching and interrogating them first.",
+      "look": "Design recipe: big, battered veteran in a heavy frayed coat over patched armour plates; shaved or grizzled head and old scars. Choose one or two: a bulky mechanical leg brace and a heavy cane, a breathing mask hanging from a chest hose, or one armoured prosthetic arm. Holds court in a cave or bunker papered with maps and wanted posters. Options: hulking warlord, wiry ex-convict revolutionary in a long coat, or a grey firebrand with a tattered banner behind her. Never combine one partisan's exact mask, legs and armour.",
+      "engine": "Fearless, uncompromising and convinced everyone is an informant. Wants the empire gone by any means. The joke: every meeting starts with hoods over the heroes' heads, a search and a shouted interrogation, even when they came to deliver the supplies he asked for, and he suspects his own lieutenants of treason between sentences of his victory speech.",
+      "kit": "Guerrilla warfare, sabotage, safe houses, a hardened loyal band and intelligence on the empire's movements. Extremism that frightens other rebels, total distrust, and a refusal to compromise or join anyone else's alliance. Signature object: a stack of hoods for visitors, or a cave wall bristling with map pins.",
+      "variants": [
+        "Battle-scarred warlord whose body is half machine, who trusts no one and has outlasted everyone who tried to recruit him",
+        "Ex-convict revolutionary who leads a prison riot, then runs for planetary president, still distrusting anyone in uniform",
+        "Grey-haired firebrand who left the mainstream rebellion because it wasn't angry enough"
+      ],
+      "anchors": [
+        {
+          "series": "Rogue One / Andor / Star Wars: The Clone Wars",
+          "characters": [
+            "Saw Gerrera"
+          ],
+          "connection": "Leader of the Partisans, an extremist faction outside the Rebel Alliance, from a hideout on Jedha; his body is 'mostly mechanized', he interrogates the defector pilot sent to him, and in Andor he distrusts Luthen Rael and suspects an informant among his men.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Saw_Gerrera"
+          ]
+        },
+        {
+          "series": "Battlestar Galactica (2004)",
+          "characters": [
+            "Tom Zarek"
+          ],
+          "connection": "Political radical and terrorist stuck on a prison ship when the Colonies fell, who leads a prison riot, later wins the vice-presidency and resists military control of the civilian government.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Tom_Zarek"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "control",
+        "damage"
+      ],
+      "signature_family": "partisan_leader",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "cynical rebel operative",
+        "rebel cell handler on need-to-know",
+        "defector from the faceless enemy",
+        "royal who commandeers her own rescue"
+      ],
+      "avoid_redundancy": "Not with the shadowy spymaster as a second rebel boss: the spymaster is smooth and hidden, the partisan is loud, armed and in a cave. One rebel faction leader per comic.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "rebel_squadron",
+        "misfit_heroes",
+        "away_team",
+        "frontier_crew"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male rebel leaders: a heavily cybernetic veteran and a politician-revolutionary",
+        "present_body_pattern": "Battle-worn adult human, often with a mechanical brace or prosthesis",
+        "casting_flexibility": "Any gender, age or background; prostheses are design, never the joke; keep the suspicion and the hideout."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N37",
+      "title": "Giant-brained overlord on a floating chair",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "adventure",
+        "comedy",
+        "mystery"
+      ],
+      "core": "A being who traded a body for a colossal intellect, who floats everywhere on a levitating chair, builds a new superweapon every week, and is outwitted again and again by plain human stubbornness.",
+      "look": "Design recipe: a small, frail body with spindly limbs and a hugely swollen, smooth domed head, several times normal size. Seated in a levitating disc-shaped chair or throne that hovers at chest height, with a few big glowing controls on the armrests, and a plain high-collared robe. Skin options: chalk grey, lavender or pale blue. Options: tyrant floating ahead of his drone armies, a council of identical big-headed watchers behind glass, or a lone exiled scientist-emperor.",
+      "engine": "Cold, superior and incapable of imagining that anyone less clever could beat him. Wants the universe dominated, strictly for the sake of research. The joke: each plan is a flawless twenty-step machine that collapses at step one because the hero refuses to behave logically (gets angry, sings, or does the stupid brave thing), and he lectures the hero on why that should not have worked.",
+      "kit": "Super-science, superweapons, illusions and mind control, armies of drone soldiers, and the patience of a chess grandmaster. Physically helpless outside the chair, blind to emotion and gut instinct, and unable to resist explaining the plan. Signature object: the levitating chair, or a glowing control sphere on its armrest.",
+      "variants": [
+        "Big-headed tyrant who floats ahead of his armies and unveils a new superweapon every story",
+        "Council of silent, bulb-headed telepaths who trap visitors in perfect illusions and are baffled when someone simply gets angry",
+        "Exiled genius who swears revenge on the one pilot who keeps unplugging his schemes"
+      ],
+      "anchors": [
+        {
+          "series": "Dan Dare",
+          "characters": [
+            "The Mekon"
+          ],
+          "connection": "Dan Dare's principal foe and one-time ruler of the Treens, whose experiments gave him extreme intelligence at the cost of a swollen head and an atrophied body; he moves on a levitating chair and builds superweapons for 'the domination of the universe for the purpose of scientific research'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/The_Mekon"
+          ]
+        },
+        {
+          "series": "Star Trek: The Original Series ('The Cage')",
+          "characters": [
+            "The Talosians"
+          ],
+          "connection": "Telepathic humanoids with bulbous heads whose mental focus left them physically smaller and weaker; they lure the starship with illusions to stock their menagerie, but cannot read 'primitive' emotions such as hatred, which lets the captain escape.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/The_Cage_(Star_Trek:_The_Original_Series)"
+          ]
+        }
+      ],
+      "default_species": "humanoid_alien",
+      "functions": [
+        "control",
+        "utility"
+      ],
+      "signature_family": "big_brain_overlord",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "bold rule-bending starship captain",
+        "faceless trooper who can't hit anything",
+        "loyal aide with the overstuffed satchel",
+        "fawning chief of the tyrant's court"
+      ],
+      "avoid_redundancy": "Not with the cackling galactic emperor or the omnipotent trickster being as a second mastermind: he is mortal, frail and all intellect. One overlord per comic.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "imperial_command",
+        "rebel_squadron",
+        "misfit_heroes",
+        "away_team",
+        "bridge_crew"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male alien tyrant from a British comic and androgynous alien telepaths",
+        "present_body_pattern": "Small humanoid alien with an enormous domed head, seated in a hovering chair",
+        "casting_flexibility": "Any gender; skin colour and chair design are free; keep the giant head, the frail body and the chair. The frailty is never the joke; the overconfidence is."
+      },
+      "era": "classic"
+    },
+    {
+      "id": "N38",
+      "title": "Lone marshal of a frontier mining town",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "space_western",
+        "frontier",
+        "drama"
+      ],
+      "core": "The only honest lawman on a lawless mining rock, who stands alone against the company's hired guns while the townsfolk stay indoors, and still files every incident report.",
+      "look": "Design recipe: weathered adult in a dusty long coat or poncho over mismatched armour plates, a wide-brimmed hat or a battered helmet, and a big six-pointed star pinned high on the coat, sized to read across a room. A long-barrelled blaster pistol low on the hip and a shotgun over the shoulder. Options: grizzled federal marshal in a pressure suit, easygoing town lawman in salvaged armour, or a younger marshal with a hot-headed deputy at his side.",
+      "engine": "Stubborn, decent and tired. Wants one quiet shift. The joke: he calmly writes up a citation for every outrage while the company's hired killers arrive on the next shuttle and the town council suddenly remembers urgent business elsewhere, then walks out alone to meet them anyway, checking the station clock.",
+      "kit": "Investigation, marksmanship, stubbornness, and knowing every miner, bar and back tunnel in town. Outnumbered, outgunned, paid by the people he is investigating, and short of anyone brave enough to be deputised. Signature object: the oversized star, or a big station clock counting down to the next shuttle.",
+      "variants": [
+        "Federal marshal on a corporate mining moon who finds out why the miners keep cracking up",
+        "Easygoing town lawman in salvaged battle armour who protects his settlement from raiders",
+        "Desert-planet marshal of a mining boomtown who prefers to talk first, with a hot-headed deputy who prefers not to"
+      ],
+      "anchors": [
+        {
+          "series": "Outland",
+          "characters": [
+            "Marshal William O'Niel"
+          ],
+          "connection": "Federal lawman on a titanium mining outpost on Io who uncovers the manager's drug scheme and faces his hired killers almost alone; reviewed as 'the classic Western hero in a space helmet'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Outland_(film)"
+          ]
+        },
+        {
+          "series": "The Mandalorian / The Book of Boba Fett",
+          "characters": [
+            "Cobb Vanth"
+          ],
+          "connection": "Former slave turned lawman of Mos Pelgo (Freetown) on Tatooine, who wears salvaged Mandalorian armour while protecting the town from criminal syndicates.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Cobb_Vanth"
+          ]
+        },
+        {
+          "series": "BraveStarr",
+          "characters": [
+            "Marshal BraveStarr",
+            "Thirty/Thirty"
+          ],
+          "connection": "Galactic lawman keeping order in a frontier mining town on a desert planet, who prefers peaceful resolution, with a hot-headed deputy who prefers fighting.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/BraveStarr"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "frontline",
+        "social"
+      ],
+      "signature_family": "frontier_marshal",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "working-stiff space hauler",
+        "smiling corporate executive",
+        "lounging crime lord on a throne",
+        "gruff country doctor"
+      ],
+      "avoid_redundancy": "Not with the dogged dock-patrol officer as a second lawman: the dock officer hounds the heroes, the marshal needs their help. Not with the gruff station security chief on the same station.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "frontier_crew",
+        "bounty_hunt",
+        "smuggler_freighter",
+        "misfit_heroes",
+        "station_life"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male lawmen: a federal marshal, a former slave and a Native American hero of 1980s animation",
+        "present_body_pattern": "Weathered adult human lawman",
+        "casting_flexibility": "Any gender, ethnicity or background; keep the star, the solitude and the paperwork, and never borrow the animated anchor's Native American spirit powers as a costume or gimmick."
+      },
+      "era": "modern"
     }
   ],
   "presets": {
@@ -8444,14 +10341,16 @@
         "M03",
         "M06",
         "M07",
-        "M11",
         "M12",
         "M14",
         "M15",
         "M18",
         "M20",
         "M21",
-        "M28"
+        "M28",
+        "M29",
+        "M32",
+        "M37"
       ],
       "party_pool": [
         "P04",
@@ -8477,7 +10376,10 @@
         "P40",
         "P41",
         "P42",
-        "P43"
+        "P43",
+        "P46",
+        "P49",
+        "P51"
       ],
       "world_pool": [
         "N03",
@@ -8493,7 +10395,9 @@
         "N22",
         "N25",
         "N28",
-        "N31"
+        "N31",
+        "N35",
+        "N37"
       ],
       "support_count": [
         3,
@@ -8517,10 +10421,15 @@
       "scope": "freighter_crew",
       "main_pool": [
         "M04",
-        "M10",
         "M16",
-        "M25",
-        "M26"
+        "M26",
+        "M34",
+        "M35",
+        "M36",
+        "M38",
+        "M39",
+        "M40",
+        "M42"
       ],
       "party_pool": [
         "P01",
@@ -8543,7 +10452,10 @@
         "P39",
         "P41",
         "P44",
-        "P45"
+        "P45",
+        "P47",
+        "P50",
+        "P53"
       ],
       "world_pool": [
         "N01",
@@ -8562,7 +10474,9 @@
         "N29",
         "N30",
         "N31",
-        "N32"
+        "N32",
+        "N34",
+        "N38"
       ],
       "support_count": [
         3,
@@ -8588,13 +10502,19 @@
         "M05",
         "M06",
         "M08",
-        "M11",
         "M13",
         "M14",
         "M22",
         "M23",
         "M24",
-        "M25"
+        "M29",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M37",
+        "M40",
+        "M41"
       ],
       "party_pool": [
         "P01",
@@ -8616,7 +10536,14 @@
         "P32",
         "P40",
         "P42",
-        "P44"
+        "P44",
+        "P47",
+        "P48",
+        "P49",
+        "P50",
+        "P51",
+        "P52",
+        "P53"
       ],
       "world_pool": [
         "N01",
@@ -8632,7 +10559,11 @@
         "N25",
         "N27",
         "N28",
-        "N30"
+        "N30",
+        "N33",
+        "N34",
+        "N36",
+        "N37"
       ],
       "support_count": [
         3,
@@ -8656,11 +10587,12 @@
       "scope": "command_staff",
       "main_pool": [
         "M03",
-        "M11",
         "M12",
         "M13",
         "M20",
-        "M22"
+        "M22",
+        "M37",
+        "M41"
       ],
       "party_pool": [
         "P02",
@@ -8682,7 +10614,10 @@
         "P40",
         "P41",
         "P42",
-        "P43"
+        "P43",
+        "P49",
+        "P51",
+        "P53"
       ],
       "world_pool": [
         "N01",
@@ -8695,7 +10630,10 @@
         "N18",
         "N21",
         "N22",
-        "N23"
+        "N23",
+        "N33",
+        "N34",
+        "N37"
       ],
       "support_count": [
         3,
@@ -8727,7 +10665,13 @@
         "M19",
         "M23",
         "M24",
-        "M27"
+        "M27",
+        "M29",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M42"
       ],
       "party_pool": [
         "P01",
@@ -8754,7 +10698,11 @@
         "P35",
         "P36",
         "P37",
-        "P44"
+        "P44",
+        "P46",
+        "P48",
+        "P49",
+        "P52"
       ],
       "world_pool": [
         "N05",
@@ -8770,7 +10718,11 @@
         "N29",
         "N30",
         "N31",
-        "N32"
+        "N32",
+        "N33",
+        "N35",
+        "N36",
+        "N37"
       ],
       "support_count": [
         2,
@@ -8806,7 +10758,14 @@
         "M18",
         "M24",
         "M26",
-        "M27"
+        "M27",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M38",
+        "M39",
+        "M42"
       ],
       "party_pool": [
         "P01",
@@ -8839,7 +10798,12 @@
         "P40",
         "P41",
         "P43",
-        "P45"
+        "P45",
+        "P46",
+        "P47",
+        "P48",
+        "P50",
+        "P52"
       ],
       "world_pool": [
         "N04",
@@ -8857,7 +10821,10 @@
         "N27",
         "N29",
         "N30",
-        "N32"
+        "N32",
+        "N35",
+        "N36",
+        "N38"
       ],
       "support_count": [
         3,
@@ -8889,7 +10856,8 @@
         "M07",
         "M12",
         "M21",
-        "M26"
+        "M26",
+        "M29"
       ],
       "party_pool": [
         "P03",
@@ -8909,7 +10877,9 @@
         "P37",
         "P38",
         "P40",
-        "P45"
+        "P45",
+        "P46",
+        "P51"
       ],
       "world_pool": [
         "N06",
@@ -8946,7 +10916,11 @@
         "M15",
         "M19",
         "M23",
-        "M28"
+        "M28",
+        "M30",
+        "M36",
+        "M40",
+        "M41"
       ],
       "party_pool": [
         "P02",
@@ -8971,7 +10945,9 @@
         "P41",
         "P42",
         "P43",
-        "P45"
+        "P45",
+        "P49",
+        "P53"
       ],
       "world_pool": [
         "N04",
@@ -8992,7 +10968,8 @@
         "N25",
         "N29",
         "N31",
-        "N32"
+        "N32",
+        "N38"
       ],
       "support_count": [
         3,
@@ -9016,9 +10993,12 @@
       "scope": "linked_duo",
       "main_pool": [
         "M09",
-        "M10",
         "M14",
-        "M19"
+        "M19",
+        "M34",
+        "M38",
+        "M39",
+        "M42"
       ],
       "party_pool": [
         "P01",
@@ -9035,7 +11015,10 @@
         "P30",
         "P31",
         "P32",
-        "P44"
+        "P44",
+        "P47",
+        "P50",
+        "P52"
       ],
       "world_pool": [
         "N01",
@@ -9049,7 +11032,8 @@
         "N19",
         "N24",
         "N26",
-        "N30"
+        "N30",
+        "N38"
       ],
       "support_count": [
         1,
@@ -9078,7 +11062,6 @@
         "M04",
         "M05",
         "M08",
-        "M10",
         "M13",
         "M14",
         "M16",
@@ -9087,8 +11070,17 @@
         "M20",
         "M21",
         "M22",
-        "M25",
-        "M26"
+        "M26",
+        "M30",
+        "M31",
+        "M32",
+        "M33",
+        "M34",
+        "M35",
+        "M36",
+        "M38",
+        "M39",
+        "M40"
       ],
       "party_pool": [
         "P01",
@@ -9125,7 +11117,14 @@
         "P38",
         "P39",
         "P44",
-        "P45"
+        "P45",
+        "P46",
+        "P47",
+        "P48",
+        "P49",
+        "P50",
+        "P52",
+        "P53"
       ],
       "world_pool": [
         "N01",
@@ -9150,7 +11149,13 @@
         "N28",
         "N29",
         "N31",
-        "N32"
+        "N32",
+        "N33",
+        "N34",
+        "N35",
+        "N36",
+        "N37",
+        "N38"
       ],
       "support_count": [
         3,
@@ -9184,7 +11189,9 @@
       "P45": "telepathy",
       "N01": "mystic_power",
       "N06": "reality_warping",
-      "N27": "mystic_power"
+      "N27": "mystic_power",
+      "M33": "teleport_commuter",
+      "M39": "lost_memory"
     },
     "age_group_by_id": {
       "M15": "nonhuman",
@@ -9204,7 +11211,10 @@
       "N29": "nonhuman",
       "N30": "nonhuman",
       "N31": "nonhuman",
-      "N32": "child"
+      "N32": "child",
+      "M32": "nonhuman",
+      "M40": "nonhuman",
+      "P46": "nonhuman"
     },
     "relationship_by_id": {
       "P10": "mentor",
@@ -9223,7 +11233,8 @@
       "P17",
       "P18",
       "P27",
-      "P28"
+      "P28",
+      "P46"
     ],
     "familiar_ids": [
       "P18",
@@ -9247,7 +11258,10 @@
       "N29",
       "N30",
       "N31",
-      "N32"
+      "N32",
+      "M32",
+      "M40",
+      "P46"
     ],
     "mechanism_rule": "The lead establishes the one premise mechanism (a mystic power, an artificial origin, a time displacement...). Ordinary aliens, robots and starships are not extra mechanisms.",
     "rules_are": "Editorial defaults except identity, relationship, declared dependencies and consistency checks. Weights and caps are design choices, not measured genre frequencies."

@@ -166,3 +166,44 @@ describe('helpers', () => {
     expect(groupOf(pr('Make it faster'))).toBe('other');
   });
 });
+
+describe('grouping by area when nothing else places a PR', () => {
+  test('areaOf: two levels under src/, the top folder elsewhere, nothing for generated files', async () => {
+    const { areaOf } = await import('../src/release/prs.ts');
+    expect(areaOf('src/comic/script.ts')).toBe('src/comic');
+    expect(areaOf('packages/core/index.ts')).toBe('packages/core');
+    expect(areaOf('docs/guide.md')).toBe('docs');
+    expect(areaOf('src/cli.ts')).toBe('src');
+    expect(areaOf('README.md')).toBeUndefined();
+    expect(areaOf('plugins/claude/README.md')).toBeUndefined();
+    expect(areaOf('tests/foo.test.ts')).toBeUndefined();
+    expect(areaOf('bun.lock')).toBeUndefined();
+  });
+
+  test('an area with two or more unplaced PRs becomes a group; a lone one stays in Other changes', () => {
+    const pr = (number: number, title: string, area?: string, labels: string[] = []): ReleasedPr => ({
+      number, title, labels, commit: 'x', summary: '', source: 'gh', ...(area ? { area } : {}),
+    });
+    const groups = groupPrs([
+      pr(1, 'Speed up the parser', 'src/parse'),
+      pr(2, 'Parse trailing commas', 'src/parse'),
+      pr(3, 'Fix the login page', 'src/web', ['bug']),
+      pr(4, 'Tweak a banner', 'src/web'),
+      pr(5, 'Rename a file'),
+    ]);
+    expect(groups.map((g) => [g.id, g.title, g.prs])).toEqual([
+      ['fixes', 'Fixes', [3]],
+      ['area:src/parse', 'Changes in src/parse', [1, 2]],
+      ['other', 'Other changes', [4, 5]],
+    ]);
+  });
+
+  test("a PR's area comes from where most of its lines changed", () => {
+    const r = repo();
+    r.commit('a.txt', '1', 'Start');
+    r.g('tag', 'v1.0.0');
+    r.commit('src/parse/a.ts', 'x\n'.repeat(20), 'Speed up the parser (#1)');
+    const out = releasedPrs(r.root, releaseRange(r.root, 'HEAD'), { offline: true });
+    expect(out.prs[0]!.area).toBe('src/parse');
+  });
+});

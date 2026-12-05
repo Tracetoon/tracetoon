@@ -24,7 +24,7 @@ import {
 } from '../comic/compose.ts';
 import { FORMATS, formatById } from '../comic/formats.ts';
 import { freshStyles, styleById } from '../comic/styles.ts';
-import { genreById, type Genre, type GenreOption } from '../comic/genres.ts';
+import { genreById, genreKey, type Genre, type GenreOption } from '../comic/genres.ts';
 import { genreCatalog } from '../comic/genre/load.ts';
 import {
   artPrompt,
@@ -833,6 +833,12 @@ export async function comicRerollCmd(cwd: string, opts: RerollOpts): Promise<voi
   if (check.pinnedStyle && opts.style && opts.style !== check.pinnedStyle)
     throw new UserError(
       `This repo pins the style "${check.pinnedStyle}" (config style).`,
+    );
+  // A genre that assigns its style (an era's look, or one house style) has nothing to reroll to.
+  const assigned = check.genreOptions?.find((g) => genreKey(g.id, genres) === genreKey(script.genre ?? '', genres))?.assignedStyle;
+  if (assigned && !check.pinnedStyle && (!opts.style || opts.style.trim() !== assigned))
+    throw new UserError(
+      `This comic's genre assigns the style "${assigned}"; there is nothing to reroll to. Redraw it with tracetoon comic draw instead.`,
     );
   let style = opts.style?.trim();
   if (!style) {
