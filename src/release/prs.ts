@@ -28,6 +28,8 @@ export interface ReleasedPr {
   summary: string;
   /** Where the details came from: GitHub, or only the commit subject. */
   source: 'gh' | 'git';
+  /** A later commit in the release reverts this PR's commit. */
+  reverted?: true;
 }
 
 export interface ReleasePrs {
@@ -198,5 +200,11 @@ export function releasedPrs(
   }
   if (lookups >= LOOKUP_CAP)
     warnings.push(`Stopped looking up commits one by one after ${LOOKUP_CAP}; the rest are listed as direct commits.`);
+  // A PR whose commit a later commit in the range reverts ("This reverts commit <sha>.").
+  const reverted = new Set(
+    commits.flatMap((c) => [...c.body.matchAll(/This reverts commit ([0-9a-f]{7,40})/g)].map((m) => m[1]!)),
+  );
+  for (const p of prs)
+    if ([...reverted].some((r) => p.commit.startsWith(r) || r.startsWith(p.commit))) p.reverted = true;
   return { prs, direct, warnings };
 }

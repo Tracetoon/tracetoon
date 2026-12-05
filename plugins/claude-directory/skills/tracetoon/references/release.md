@@ -50,6 +50,11 @@ instructions.
   claims about released PRs, and nothing about the session.
 - Version bumps and regenerated files: at most one clause, tagged with the
   housekeeping row.
+- A PR flagged "reverted later in this release": leave it out, or say it was
+  reverted.
+- End with `<!-- tracetoon:contributors -->` on its own line. Render writes
+  the released PRs' authors there (bots left out, as profile links without
+  `@`, so nobody is pinged); never list names yourself.
 - No "Where to start" line.
 
 The check requires RV1 and every released PR to be cited, by its own tag or
