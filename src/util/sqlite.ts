@@ -62,9 +62,10 @@ const immutable = (path: string) => `${pathToFileURL(path).href}?immutable=1`;
 /**
  * Open `path` read-only. Most stores use WAL mode, and an app that closes
  * cleanly deletes the `-wal` and `-shm` files (Apple's SQLite keeps an empty
- * `-wal` instead). A WAL database whose `-wal` is gone or empty is closed:
- * every commit is already in the main file. Such a database is opened as
- * immutable straight away, which needs neither file and writes nothing. A
+ * `-wal` instead). A WAL database with no `-wal` data and no `-shm` is closed:
+ * every commit is already in the main file and no connection is open (a live
+ * one always has its `-shm`). Such a database is opened as immutable straight
+ * away, which needs neither file and writes nothing. A
  * normal read-only open would either fail (Bun: "unable to open database
  * file", since it can't recreate them) or succeed and leave an empty `-wal`
  * and a `-shm` behind in the other app's folder (Node). If the app starts and
@@ -76,7 +77,8 @@ const immutable = (path: string) => `${pathToFileURL(path).href}?immutable=1`;
  * immutable only when it fails and there is still no `-wal` data.
  */
 function openWith(open: (name: string) => ReadOnlyDb, path: string): ReadOnlyDb {
-  if (walSize(path) === 0 && isWalFile(path)) return checked(open, immutable(path));
+  if (walSize(path) === 0 && !existsSync(`${path}-shm`) && isWalFile(path))
+    return checked(open, immutable(path));
   try {
     return checked(open, path);
   } catch (error) {
