@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.57",
-  "buildId": "cdb77a65d78c6c9295c119ea9ee7705dcce79837e62114eb35f665ecc61b3201",
+  "version": "1.0.0-rc.58",
+  "buildId": "dfa13d981d1973c24ea131f691e8ed56482c5ef01648a944e0db16ec4d7012c7",
   "artifact": {
-    "runId": 47265698887,
-    "id": 15809158972,
-    "name": "tracetoon-candidate-b01144873af029816e505e766a966e55acb0d020-attempt-1",
-    "digest": "sha256:1c12a54ab2ad8c4637771585f8f2b0cdd6e84bceb74998f325a92b227dda2a6a"
+    "runId": 47465563767,
+    "id": 15909666408,
+    "name": "tracetoon-candidate-89bf3a9a9a6e901222af286dbed364c5721105bb-attempt-1",
+    "digest": "sha256:39d3cb7eebbcce4eaeb69f639e07fe0a84e541c69eea43a71d68f83eab713701"
   },
   "expected": {
-    "manifestSha256": "5bc8230a665ea2f15cea1297322a737c5f2c9477c3c1d8e05b044b8add39b04a",
-    "checksumsSha256": "7c2c31f7749143cb3e7c09a4ede76413da14f4860e984029c12c843aed3606e1",
-    "windowsSha256": "6e8073af85b5d1d3b6706135ce681971103b3885c4bff3e3de9452e2a5831117",
-    "bundleSha256": "c6b37627409abb8ed07fa14e90134c67b53779aeda3db77a9d3e801577a4c573"
+    "manifestSha256": "fca3e06ec56488cefe04e91f895fabe61c60314d8a60578151575de7aa037110",
+    "checksumsSha256": "b4416467ea1b92af28d786551fc464c5f7ae0195c343ed51f0ccc2a87c68eae6",
+    "windowsSha256": "895893746d45b6e431d077e791dc1c47f359e97b8d7028a8e12dd197d0c39904",
+    "bundleSha256": "fd9218b395185df212fd9154121b3c95101fcd0035f288ef83820d0615a2c5a4"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-04T04:34:50.000Z",
-    "reason": "The user asked to release the change that makes comics only for a pull request (#258): comic commands refuse a run missing its digest, diff or context, comic art refuses a comic whose anchor terms appear nowhere in the PR's evidence, and the packages say so. Main also carries the genre-package changes #248, #249 and #250. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-05T02:22:14.000Z",
+    "reason": "The user asked to release the fix that lets a runtime installed by the installer or tracetoon update find its skill through an agent's installed copy of the same version and build, so comics, the reviewer references and the skill's default settings work again (#260). Main also carries #261, #262 and #264. The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
