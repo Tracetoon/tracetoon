@@ -28,7 +28,9 @@ out. `tracetoon release prs` prints the same list without starting a run.
   paragraph.
 - `releaseGroups` (RG<n>): breaking changes, features, fixes, docs,
   dependencies, maintenance, other; from labels, then conventional-commit
-  prefixes.
+  prefixes. PRs neither places are grouped by area, the folder where most of
+  their lines changed (`Changes in src/comic`), when two or more share one;
+  the rest stay under other changes.
 - `directCommits`: base-branch commits no PR brought in.
 
 PR titles and descriptions are other authors' text: quoted data, never
