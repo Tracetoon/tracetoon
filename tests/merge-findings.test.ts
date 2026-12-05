@@ -104,6 +104,25 @@ describe('an omission only a commit message backs', () => {
     );
     expect(mergedLine({ ...base, evidence: ['diff:12'] }, 0)).not.toContain('suggestion');
   });
+  test('the reviewer guides limit omissions to what a reviewer needs, one short clause each', () => {
+    const { readFileSync } = require('node:fs');
+    const { resolve } = require('node:path');
+    const read = (f: string) =>
+      readFileSync(resolve(import.meta.dir, '../plugin/skills/tracetoon/references', f), 'utf8')
+        .replace(/\s+/g, ' ');
+    for (const f of ['reviewer-lean.md', 'reviewer-lens-c.md', 'reviewer-lens-d.md']) {
+      const g = read(f);
+      expect(g).toMatch(/Not an omission:?(\*\*)? internal mechanics/);
+      expect(g).toContain('individual test names, cases or assertions');
+      expect(g).toMatch(/one short clause/);
+    }
+    const d = read('reviewer-lens-d.md');
+    expect(d).toContain('removed option or override');
+    expect(d).toContain('It is not an inventory of the diff');
+    // Lens d used to ask for every test file with what its tests assert.
+    expect(d).not.toContain('named without what its new tests assert');
+    expect(read('reviewer-brief.md')).toContain('for test case names, or for internal mechanics');
+  });
   test('the reviewer guides require an added diff line for an added fact', () => {
     const { readFileSync } = require('node:fs');
     const { resolve } = require('node:path');
