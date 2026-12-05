@@ -53,7 +53,11 @@ Only what a reviewer would act on:
   `grep` the test files for it (this counts toward your 3 greps); cite the
   search.
 
-Don't ask for lists of symbols, syntax forms, test helpers or test counts.
+Don't ask for lists of symbols, syntax forms, test helpers or test counts,
+for test case names, or for internal mechanics (helpers, parameters, data
+structures, call chains) the diff already shows. Each MISSING item is one
+short clause a reviewer needs: a user-visible behavior, an API, CLI or output
+contract, a removed option, a security or data effect, a migration or risk.
 
 ## Write `reviewer-notes.md` in the run folder
 
