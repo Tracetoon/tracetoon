@@ -187,13 +187,15 @@ describe('controller', () => {
     });
   });
 
-  test('by default a flat joke or premise issue stops instead of being rewritten', () => {
+  test('by default a flat joke is not rewritten: a fresh author writes a different concept once', () => {
     const s = loop(
       cand('c1', { observation: obs(2), check: check(true, [issue('premise')]) }),
     );
     const n = nextStep(s);
-    expect(n).toMatchObject({ action: 'stop', selected: 'c1', creativeGoalMet: false });
-    expect((n as any).unresolved.join(' ')).toMatch(/flat/);
+    expect(n).toMatchObject({ action: 'draft', retry: { of: 'c1' } });
+    const reasons = (n as any).retry.reasons.join(' ');
+    expect(reasons).toMatch(/flat/);
+    expect(reasons).toContain('premise: o');
   });
 
   test('creative mode (experimental) asks for a premise rewrite', () => {
@@ -387,5 +389,119 @@ describe('independent drafts (round 20 research)', () => {
     spent.drafts = 2;
     spent.used.renders = spent.budget.renders;
     expect(nextStep(spent).action).toBe('stop');
+  });
+});
+
+describe('concept retry', () => {
+  const flat = (id: string, kind: Candidate['kind'] = 'initial') =>
+    cand(id, { kind, observation: obs(2), check: check(true) });
+  const funny = (id: string) =>
+    cand(id, { kind: 'retry', observation: obs(4), check: check(true) });
+  /** c1 judged, accepted and flat; the render and judge budgets already spent. */
+  const spent = () => {
+    const s = loop(flat('c1'));
+    s.used.renders = s.budget.renders;
+    s.used.judgeCalls = 12;
+    return s;
+  };
+
+  test('a flat incumbent gets one concept retry, with its own budget, even when the budget is spent', () => {
+    const s = spent();
+    const n = nextStep(s);
+    expect(n).toMatchObject({ action: 'draft', retry: { of: 'c1' } });
+    expect(s.conceptRetry?.of).toBe('c1');
+    expect(s.budget.renders).toBe(s.used.renders + 1);
+    expect(s.budget.judgeCalls - s.used.judgeCalls).toBeGreaterThanOrEqual(5);
+    expect(s.log.at(-1)).toMatchObject({ candidate: 'c1', decision: 'concept-retry' });
+  });
+
+  test('a major script issue also asks for a retry; a minor one does not', () => {
+    const major = loop(cand('c1', { observation: obs(4), check: check(true, [issue('script')]) }));
+    expect(nextStep(major)).toMatchObject({ action: 'draft', retry: { of: 'c1' } });
+    const minor = loop(cand('c1', { observation: obs(4), check: check(true, [issue('script', 'minor')]) }));
+    expect(nextStep(minor).action).toBe('stop');
+  });
+
+  test('the retry is judged, compared blind, and the winner is selected; then the loop stops', () => {
+    const s = spent();
+    nextStep(s);
+    s.candidates.push(funny('c2'));
+    s.used.renders++;
+    expect(nextStep(s)).toEqual({ action: 'compare', a: 'c1', b: 'c2', order: 1 });
+    s.comparisons[0]!.first = j('B');
+    expect(nextStep(s)).toEqual({ action: 'compare', a: 'c1', b: 'c2', order: 2 });
+    s.comparisons[0]!.second = j('A');
+    const n = nextStep(s);
+    expect(n).toMatchObject({ action: 'stop', selected: 'c2', unresolved: [] });
+    expect(s.incumbent).toBe('c2');
+  });
+
+  test('a retry that ties or loses keeps the incumbent, and nothing about the flat joke is reported', () => {
+    for (const prefs of [['tie', 'tie'], ['A', 'B']] as const) {
+      const s = spent();
+      nextStep(s);
+      s.candidates.push(flat('c2', 'retry'));
+      s.used.renders++;
+      s.comparisons.push({ a: 'c1', b: 'c2', first: j(prefs[0]), second: j(prefs[1]) });
+      s.used.judgeCalls += 2;
+      const n = nextStep(s);
+      expect(n).toMatchObject({ action: 'stop', selected: 'c1', creativeGoalMet: false, unresolved: [] });
+      // The shortfall stays in the log for diagnostics.
+      expect(s.log.some((l) => l.decision === 'shortfall' && l.candidate === 'c1')).toBe(true);
+    }
+  });
+
+  test('a factual error left on the selected comic is still reported', () => {
+    const s = spent();
+    nextStep(s);
+    const loser = flat('c2', 'retry');
+    s.candidates.push(loser);
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('tie'), second: j('tie') });
+    s.used.judgeCalls += 2;
+    const c1 = s.candidates.find((c) => c.id === 'c1')!;
+    c1.check!.issues.push({ severity: 'major', target: 'facts', observed: 'the sign names the wrong command', instruction: 'fix the sign', preserve: '' } as any);
+    const n = nextStep(s) as { unresolved?: string[] };
+    expect(n.unresolved).toEqual(['facts: the sign names the wrong command']);
+  });
+
+  test('only one retry a run: a flat winner, or a retry that added no image, stops', () => {
+    const s = spent();
+    nextStep(s);
+    s.candidates.push(flat('c2', 'retry'));
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('B'), second: j('A') });
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: 'c2', unresolved: [] });
+    expect(nextStep(s).action).toBe('stop');
+    // The retry's author failed or drew the same image: no new candidate, so stop.
+    const none = spent();
+    nextStep(none);
+    expect(nextStep(none)).toMatchObject({ action: 'stop', selected: 'c1' });
+  });
+
+  test('a retry the misread review flags is not used and asks for no redraw', () => {
+    const s = spent();
+    nextStep(s);
+    s.candidates.push(
+      cand('c2', {
+        kind: 'retry',
+        misread: { state: 'concern', items: [{ panel: 1, what: 'x', couldReadAs: 'y', likelihood: 'likely', fix: 'z' }] } as any,
+      }),
+    );
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: 'c1' });
+  });
+
+  test('no retry without an eligible incumbent: that stays a reported failure', () => {
+    const s = loop(cand('c1', { observation: obs(2), check: check(false) }));
+    s.used.renders = s.budget.renders;
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: null, unresolved: ['no image passed every gate'] });
+    expect(s.conceptRetry).toBeUndefined();
+  });
+
+  test('with drafts 2, the independent draft comes before the retry', () => {
+    const s = loop(flat('c1'));
+    s.drafts = 2;
+    expect(nextStep(s)).toMatchObject({ action: 'draft' });
+    expect(s.conceptRetry).toBeUndefined();
   });
 });
