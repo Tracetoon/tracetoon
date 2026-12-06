@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "call-to-adventure",
+    "name": "The call to adventure",
+    "what": "A wizard knocks on a comfortable homebody's round door with a quest nobody asked for; the homebody refuses, and the quest turns up on the doorstep anyway.",
+    "cues": [
+      "a wizard in a pointed hat rapping on a round door with his staff",
+      "a homebody in slippers peeking out with a teacup",
+      "a long contract scroll unrolling across the doormat",
+      "a rune scratched on the door that means 'burglar wanted'"
+    ],
+    "jokeHandles": [
+      "the wizard scratches a little rune on the door in panel 1; in the last panel a whole crowd of dwarves turns up because the rune was the ticket's 'help wanted' label, and the homebody is now the assignee",
+      "the homebody says he's far too busy for adventures, and the wizard notes, dry, that his calendar says 'second breakfast' all week",
+      "the quest scroll is so long it unrolls out of the door, down the lane and into the next village, exactly like the feature request",
+      "the homebody refuses the call, closes the door, and the call slides back in under it as a reminder notification"
+    ],
+    "topics": [
+      "new feature",
+      "feature request",
+      "kickoff",
+      "first issue",
+      "assign*",
+      "ticket*",
+      "epic",
+      "roadmap",
+      "proposal",
+      "rfc",
+      "spike",
+      "good first issue"
+    ],
+    "series": [
+      "The Hobbit (1937 novel)",
+      "The Hobbit: An Unexpected Journey (2012 film)",
+      "The Lord of the Rings",
+      "Willow (1988)",
+      "The NeverEnding Story (1984)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Refusal_of_the_Call",
+      "https://allthetropes.org/wiki/The_Call_Knows_Where_You_Live",
+      "https://en.wikiquote.org/wiki/The_Hobbit"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M02",
+      "M16",
+      "M30",
+      "N18"
+    ]
+  },
+  {
+    "id": "meet-in-tavern",
+    "name": "Meeting in a tavern",
+    "what": "A group of strangers with nothing in common happen to be drinking in the same tavern when a hooded figure walks in with a job, and they become a party on the spot.",
+    "cues": [
+      "mismatched adventurers at separate tables: a knight, a rogue, a wizard, a dwarf",
+      "a hooded stranger in the doorway holding up a scroll",
+      "an innkeeper polishing the same mug, having seen this a hundred times",
+      "a notice board crowded with pinned job posters"
+    ],
+    "jokeHandles": [
+      "the innkeeper pins one tiny notice to a crowded board in panel 1; in the last panel the whole tavern has formed a party around it, because it was the one issue labelled 'good first issue'",
+      "the hooded stranger announces a great quest, and the innkeeper asks, dry, which of them is settling the tab first",
+      "every adventurer insists they work alone, and they all sit down at the same table anyway, like the new hires at standup",
+      "the party's introductions take so long that the quest-giver falls asleep holding the scroll"
+    ],
+    "topics": [
+      "onboard*",
+      "new contributor*",
+      "first-time contributor*",
+      "welcome",
+      "introduc*",
+      "team",
+      "kickoff meeting",
+      "pair*",
+      "collaborat*",
+      "co-author*",
+      "codeowners",
+      "new hire*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "The Lord of the Rings (The Prancing Pony)",
+      "The Order of the Stick",
+      "Critical Role",
+      "The Witcher 3: Wild Hunt"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/You_All_Meet_in_An_Inn",
+      "https://allthetropes.org/wiki/Inn_Security"
+    ],
+    "suits": [
+      "N07",
+      "M16",
+      "M30",
+      "N18",
+      "P22",
+      "M05",
+      "P32"
+    ]
+  },
+  {
+    "id": "cryptic-prophecy",
+    "name": "The cryptic prophecy",
+    "what": "An ancient prophecy foretells exactly how the quest will end, in riddling verse that means something completely different from what everyone assumed, and only makes sense once it has already come true.",
+    "cues": [
+      "a hooded seer reading from a crumbling scroll by candlelight",
+      "a stone tablet carved with rhyming verse and cracks",
+      "heroes squinting at the words, each pointing at a different line",
+      "a glowing mark appearing on the most unlikely person in the room"
+    ],
+    "jokeHandles": [
+      "the seer reads a line about 'no man shall pass' in panel 1; in the last panel the gate is held by a halfling and a goat, because the spec never said anything about them",
+      "the hero asks what the prophecy actually means, and the seer says, dry, that it's in the documentation",
+      "the prophecy is so vague it fits three completely different requirements, and the party builds all three",
+      "the chosen one turns out to be the intern who touched the legacy module once"
+    ],
+    "topics": [
+      "spec*",
+      "requirement*",
+      "ambigu*",
+      "unclear",
+      "documentation",
+      "docs",
+      "readme",
+      "comment*",
+      "todo",
+      "fixme",
+      "estimate*",
+      "acceptance criteria"
+    ],
+    "series": [
+      "The Lord of the Rings",
+      "Willow (1988)",
+      "The Wheel of Time",
+      "Harry Potter",
+      "The Belgariad"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Prophecy_Twist",
+      "https://allthetropes.org/wiki/The_Chosen_One",
+      "https://allthetropes.org/wiki/Farm_Boy"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M16",
+      "M30",
+      "N18",
+      "M12"
+    ]
+  },
+  {
+    "id": "party-splits-up",
+    "name": "The party splits up",
+    "what": "Against all advice the adventurers decide to split up to cover more ground, and each little group walks straight into a different disaster.",
+    "cues": [
+      "a dungeon fork with three identical tunnels",
+      "party members waving cheerfully as they head down different paths",
+      "a game master rubbing his hands together behind a screen",
+      "a chalk arrow on the wall reading 'meet back here'"
+    ],
+    "jokeHandles": [
+      "the dwarf chalks 'meet back here' on the wall in panel 1; in the last panel all three groups arrive back at the arrow from three different directions, each chased by a monster, like three branches merging at once",
+      "the ranger says they'll cover more ground if they split up, and the game master says, dry, 'please, go on'",
+      "each group finds half of the same treasure map, and nobody brought the other half",
+      "the party splits into so many groups that one adventurer is now a team of one, still holding a stand-up"
+    ],
+    "topics": [
+      "split*",
+      "fork*",
+      "branch*",
+      "parallel*",
+      "diverg*",
+      "worktree*",
+      "shard*",
+      "partition*",
+      "decoupl*",
+      "microservice*",
+      "monorepo",
+      "multi-repo"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "Critical Role",
+      "The Order of the Stick"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Never_Split_the_Party",
+      "https://allthetropes.org/wiki/Let%27s_Split_Up,_Gang!",
+      "https://allthetropes.org/wiki/Breaking_the_Fellowship"
+    ],
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "P01",
+      "N10",
+      "P31",
+      "M11"
+    ]
+  },
+  {
+    "id": "trap-corridor",
+    "name": "The trap corridor",
+    "what": "The party edges down a dungeon corridor where every flagstone, torch bracket and suspicious skull might be a trap: dart walls, swinging blades, a pit, and the inevitable rolling boulder.",
+    "cues": [
+      "a long stone corridor with dart holes in both walls",
+      "one flagstone slightly raised with a faint click",
+      "a giant boulder rumbling around the corner behind them",
+      "a rogue on tiptoe holding a ten-foot pole"
+    ],
+    "jokeHandles": [
+      "the rogue prods one loose flagstone in panel 1 and declares the corridor safe; in the last panel the boulder arrives from the one tile nobody tested, the edge case nobody wrote a test for",
+      "the wizard triggers every trap in the corridor in one step, and the rogue notes, dry, that at least they're all documented now",
+      "the party crosses the whole corridor perfectly and the trap is the door handle at the end",
+      "every trap has a little label next to it, written by the previous adventurer who wrote no other docs"
+    ],
+    "topics": [
+      "edge case*",
+      "pitfall*",
+      "gotcha*",
+      "footgun*",
+      "guard clause*",
+      "validat*",
+      "sanitiz*",
+      "boundary",
+      "off-by-one",
+      "null check*",
+      "input check*",
+      "corner case*"
+    ],
+    "series": [
+      "Dungeons & Dragons (Tomb of Horrors)",
+      "Baldur's Gate",
+      "The Hobbit",
+      "Labyrinth (1986)",
+      "The Elder Scrolls V: Skyrim"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Death_Trap",
+      "https://allthetropes.org/wiki/Indy_Escape",
+      "https://dmdavid.com/tag/a-history-of-traps-in-dungeons-dragons/",
+      "https://en.wikipedia.org/wiki/Tomb_of_Horrors"
+    ],
+    "suits": [
+      "P22",
+      "M02",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M25",
+      "P09"
+    ]
+  },
+  {
+    "id": "riddle-at-the-door",
+    "name": "The riddle at the door",
+    "what": "A sphinx, a talking door or a creature in the dark will only let the heroes past if they answer its riddle, and the clever answer is never the one anybody planned for.",
+    "cues": [
+      "a stone sphinx with folded wings blocking a doorway",
+      "a riddle carved above the arch in old letters",
+      "a hero scratching his head with a sword hilt",
+      "a pile of wrong answers scrawled on the floor"
+    ],
+    "jokeHandles": [
+      "the sphinx asks 'what has keys but opens no locks?' in panel 1; in the last panel the halfling simply points at the keyboard, and the sphinx grumbles that it's technically correct",
+      "the hero answers the riddle perfectly, and the sphinx says, dry, that he still needs a second approver",
+      "the riddle turns out to be a one-line regex and nobody in the party can read it",
+      "the creature asks 'what does this function do?' and nobody, including its author, knows"
+    ],
+    "topics": [
+      "question*",
+      "clarif*",
+      "confus*",
+      "cryptic",
+      "obfuscat*",
+      "minif*",
+      "unreadable",
+      "readab*",
+      "naming",
+      "magic number*",
+      "one-liner*",
+      "regex*"
+    ],
+    "series": [
+      "The Hobbit (1937 novel)",
+      "The NeverEnding Story (1984)",
+      "Labyrinth (1986)",
+      "Monty Python and the Holy Grail (1975)",
+      "Dungeons & Dragons"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Riddle_Me_This",
+      "https://allthetropes.org/wiki/Riddling_Sphinx",
+      "https://en.wikiquote.org/wiki/The_Hobbit"
+    ],
+    "suits": [
+      "M02",
+      "M16",
+      "M30",
+      "N18",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ]
+  },
+  {
+    "id": "mimic-chest",
+    "name": "The mimic chest",
+    "what": "At the end of the dungeon sits a treasure chest that is not a treasure chest: when the greedy hand reaches for the lid, the lid grins, sprouts teeth and a long sticky tongue.",
+    "cues": [
+      "a treasure chest with a jagged-toothed grin and a long tongue",
+      "a rogue's hand frozen just above the lid",
+      "gold coins spilling out as bait",
+      "a second, perfectly ordinary chest nobody trusts any more"
+    ],
+    "jokeHandles": [
+      "the rogue taps the first chest with his dagger in panel 1 and declares it real; in the last panel that chest grins and the test double turns out to be the real dependency all along",
+      "the chest bites the rogue's sleeve and the wizard notes, dry, that the mock is very thorough",
+      "the party is now so paranoid they interrogate every chest, the door, and the dungeon master's dice",
+      "the mimic passes code review because it looks exactly like every other chest in the repo"
+    ],
+    "topics": [
+      "mock*",
+      "stub*",
+      "fake*",
+      "test double*",
+      "spy",
+      "spies",
+      "fixture*",
+      "impersonat*",
+      "proxy",
+      "shim*",
+      "wrapper*",
+      "polyfill*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "Discworld (the Luggage)",
+      "Dark Souls (2011)",
+      "Baldur's Gate 3 (2023)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mimic_(Dungeons_%26_Dragons)",
+      "https://allthetropes.org/wiki/Chest_Monster",
+      "https://allthetropes.org/wiki/Mimic"
+    ],
+    "suits": [
+      "P12",
+      "P22",
+      "M25",
+      "M10",
+      "P09",
+      "M02"
+    ]
+  },
+  {
+    "id": "dragon-hoard",
+    "name": "The dragon's hoard",
+    "what": "A vast dragon sleeps curled on a mountain of gold, goblets and crowns that it has hoarded for centuries, and it knows exactly how many coins are in the pile.",
+    "cues": [
+      "a huge dragon asleep on a mountain of gold coins",
+      "goblets, crowns and jewelled swords half-buried in the pile",
+      "one wisp of smoke rising from a nostril",
+      "a tiny burglar tiptoeing across the coins"
+    ],
+    "jokeHandles": [
+      "the burglar pockets one small cup from the edge of the pile in panel 1; in the last panel the dragon wakes and counts the hoard down to the missing cup, like a disk usage alert",
+      "the dragon has hoarded every build artifact since the dawn of time and the burglar asks, dry, whether any of it has ever been used",
+      "the hoard is so big the dragon needs a second lair just for the logs",
+      "the party finally clears the hoard, and the dragon immediately starts a new one from cached images"
+    ],
+    "topics": [
+      "cache*",
+      "storage",
+      "disk usage",
+      "disk space",
+      "memory leak*",
+      "hoard*",
+      "bloat*",
+      "retention",
+      "artifact*",
+      "large file*",
+      "lfs",
+      "garbage collect*"
+    ],
+    "series": [
+      "The Hobbit (1937 novel)",
+      "The Hobbit: The Desolation of Smaug (2013 film)",
+      "Dungeons & Dragons",
+      "The Elder Scrolls V: Skyrim",
+      "Shrek (2001)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Dragon_Hoard",
+      "https://en.wikipedia.org/wiki/Smaug",
+      "https://allthetropes.org/wiki/Our_Dragons_Are_Different"
+    ],
+    "suits": [
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "M02",
+      "P22"
+    ]
+  },
+  {
+    "id": "loot-split",
+    "name": "The loot split argument",
+    "what": "The dragon is beaten and the hoard is won, and the party immediately falls into a bitter argument about who gets the magic sword, who gets the gold, and who called dibs first.",
+    "cues": [
+      "four adventurers tugging at the same glowing sword",
+      "a pile of coins being counted into uneven stacks",
+      "a dwarf holding a ledger and a quill",
+      "a cleric trying to mediate with both arms raised"
+    ],
+    "jokeHandles": [
+      "the dwarf writes 'shares: equal' at the top of the ledger in panel 1; in the last panel the shares are equal down to the coin, and everyone is still furious about who gets credit in the release notes",
+      "the barbarian claims the magic staff, and the wizard points out, dry, that he can't read",
+      "the rogue has already split the loot, and somehow got the biggest share in every split",
+      "the party argues so long about the gold that the dragon gets up and leaves with it"
+    ],
+    "topics": [
+      "allocat*",
+      "budget*",
+      "resource*",
+      "share*",
+      "distribut*",
+      "fair*",
+      "load balanc*",
+      "credit*",
+      "attribution",
+      "ownership",
+      "license*",
+      "quota*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "The Hobbit (1937 novel)",
+      "Knights of the Dinner Table",
+      "The Order of the Stick",
+      "Dungeons & Dragons: Honor Among Thieves (2023)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/If_You_Die,_I_Call_Your_Stuff",
+      "https://allthetropes.org/wiki/Monty_Haul",
+      "https://allthetropes.org/wiki/Memetic_Mutation/Tabletop_Games"
+    ],
+    "suits": [
+      "P01",
+      "N10",
+      "P31",
+      "P22",
+      "M03",
+      "P21",
+      "P29"
+    ]
+  },
+  {
+    "id": "campfire-watch",
+    "name": "The campfire night watch",
+    "what": "The party camps in the wilds, someone draws the night watch by the fire, and the watch is so relaxed, or so loud, that whatever lives in the woods walks right up to the camp.",
+    "cues": [
+      "a small campfire under a starry sky",
+      "a sentry nodding off against a tree with a spear",
+      "glowing eyes in the dark beyond the firelight",
+      "bedrolls in a ring and a pot of stew over the coals"
+    ],
+    "jokeHandles": [
+      "the halflings light a cheerful fire to fry bacon in panel 1; in the last panel the smoke has drawn every shadow in the woods straight to the camp, like a debug log left on in production",
+      "the sentry insists he didn't fall asleep on watch, and the ranger asks, dry, then who drew the moustache on his face",
+      "the wizard keeps three trolls arguing about the cooking until the sun comes up and the problem fixes itself",
+      "the watch rota is so complicated that two people are on watch and nobody is asleep, like an on-call schedule with no gaps and no sleep"
+    ],
+    "topics": [
+      "on-call",
+      "watch*",
+      "monitor*",
+      "overnight",
+      "nightly",
+      "night*",
+      "cron*",
+      "scheduled job*",
+      "heartbeat*",
+      "keepalive",
+      "uptime",
+      "pager rota*"
+    ],
+    "series": [
+      "The Hobbit (1937 novel)",
+      "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+      "Dungeons & Dragons",
+      "The Witcher 3: Wild Hunt",
+      "Critical Role"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/The_Hobbit",
+      "https://en.wikipedia.org/wiki/The_Hobbit",
+      "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    ],
+    "suits": [
+      "M11",
+      "M02",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ]
+  },
+  {
+    "id": "spellbook-typo",
+    "name": "The wizard's spellbook typo",
+    "what": "A wizard reads a spell with one word wrong, a smudged rune, a mumbled syllable, a page out of order, and summons the wrong thing entirely: frogs, a dancing broom, or a graveyard full of grumpy skeletons.",
+    "cues": [
+      "a wizard reading aloud from a huge open spellbook",
+      "a smudged rune circled in red on the page",
+      "a puff of smoke revealing a very surprised frog",
+      "an apprentice holding the book upside down"
+    ],
+    "jokeHandles": [
+      "the apprentice spills ink on one rune in panel 1; in the last panel the summoning circle produces a perfectly obedient sheep instead of a dragon, because the config key was misspelled",
+      "the wizard insists he said the words exactly, and the familiar says, dry, that he said 'necktie'",
+      "the spell works perfectly, on the wrong target, because the variable name was one letter off",
+      "the wizard fixes the typo, and the frog files a bug report"
+    ],
+    "topics": [
+      "typo*",
+      "spelling",
+      "misspell*",
+      "renam*",
+      "string*",
+      "i18n",
+      "lint*",
+      "syntax",
+      "parse error*",
+      "escap*",
+      "config key*",
+      "variable name*"
+    ],
+    "series": [
+      "Army of Darkness (1992)",
+      "Discworld (Rincewind)",
+      "Harry Potter",
+      "The Sword in the Stone (1963)",
+      "Dungeons & Dragons"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Magic_Misfire",
+      "https://en.wikiquote.org/wiki/Army_of_Darkness",
+      "https://en.wikipedia.org/wiki/Klaatu_barada_nikto"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P15",
+      "P29"
+    ]
+  },
+  {
+    "id": "cursed-item",
+    "name": "The cursed item",
+    "what": "The hero puts on a shiny ring, helmet or sword from the dungeon and discovers it is cursed: it will not come off, whispers bad advice and slowly takes over.",
+    "cues": [
+      "a hero tugging at a glowing ring that won't come off",
+      "a whispering helmet with a faint purple glow",
+      "a 'do not touch' sign lying face-down on the floor",
+      "a cleric flipping through a thick book of uncurse rituals"
+    ],
+    "jokeHandles": [
+      "the hero tries on a dusty gauntlet 'just to see' in panel 1; in the last panel the gauntlet is still on, now running every deploy in the kingdom, like the global singleton nobody can remove",
+      "the hero asks the cleric to lift the curse, and the cleric says, dry, that it's load-bearing now",
+      "the cursed sword keeps giving advice in code review and the advice is always 'just add another flag'",
+      "the party finally gets the ring off and the dwarf immediately puts it on to see what the fuss was about"
+    ],
+    "topics": [
+      "legacy",
+      "vendor lock*",
+      "lock-in",
+      "uninstall*",
+      "remov*",
+      "global state",
+      "singleton*",
+      "hard to remove",
+      "monkey patch*",
+      "lockfile",
+      "pinned",
+      "can t remove"
+    ],
+    "series": [
+      "The Lord of the Rings",
+      "Dungeons & Dragons",
+      "The Elder Scrolls V: Skyrim",
+      "Diablo",
+      "The Hobbit"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Stuck_Items",
+      "https://allthetropes.org/wiki/Clingy_MacGuffin"
+    ],
+    "suits": [
+      "P29",
+      "M05",
+      "P32",
+      "P22",
+      "M27",
+      "N01",
+      "M13",
+      "M18"
+    ]
+  },
+  {
+    "id": "healing-potion-budget",
+    "name": "The healing potion budget",
+    "what": "The party has exactly three healing potions for the whole dungeon and argues over every sip, saving them for 'the real emergency' until the boss fight is over and the potions are still full.",
+    "cues": [
+      "three little red potion bottles on a belt",
+      "a cleric counting them with a stern finger",
+      "an adventurer gulping one with a 'glug glug' sound effect",
+      "a merchant's price tag reading 50 gold each"
+    ],
+    "jokeHandles": [
+      "the cleric labels the last red potion 'emergency only' in panel 1; in the last panel the dungeon is cleared and the party discovers the potion was the one fix they never tried",
+      "the barbarian drinks a healing potion for a paper cut, and the cleric says, dry, that's this quarter's budget",
+      "the party hoards potions so carefully that they end the campaign with forty unopened bottles",
+      "the potion heals everything instantly, which means nobody ever finds the real cause of the wound"
+    ],
+    "topics": [
+      "hotfix*",
+      "patch*",
+      "recover*",
+      "restor*",
+      "heal*",
+      "self-heal*",
+      "health check*",
+      "liveness",
+      "readiness",
+      "restart*",
+      "graceful",
+      "fallback*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "Diablo",
+      "The Elder Scrolls V: Skyrim",
+      "Baldur's Gate",
+      "Gauntlet (1985)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Healing_Potion",
+      "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)"
+    ],
+    "suits": [
+      "P29",
+      "M03",
+      "P21",
+      "P22"
+    ]
+  },
+  {
+    "id": "dark-lord-monologue",
+    "name": "The dark lord's monologue",
+    "what": "Having finally captured the heroes, the dark lord explains his entire plan, in detail, with props, giving them all the time they need to escape.",
+    "cues": [
+      "a dark lord in spiked armour gesturing at a map of his conquest",
+      "heroes chained to a wall exchanging glances",
+      "a hourglass running out on a side table",
+      "a henchman quietly checking his pocket watch"
+    ],
+    "jokeHandles": [
+      "the dark lord unrolls a scroll titled 'My Plan, Part 1 of 12' in panel 1; in the last panel he reaches part 12 and the heroes are long gone, leaving only a thank-you note for the thorough design doc",
+      "the dark lord asks if there are any questions, and the rogue says, dry, only how they unlock these chains",
+      "the monologue is so long his own henchmen leave a review comment asking for a summary",
+      "the dark lord explains the plan and the hero finds three bugs in it"
+    ],
+    "topics": [
+      "verbose",
+      "logging",
+      "log level*",
+      "debug output",
+      "stack trace*",
+      "explain*",
+      "description",
+      "changelog",
+      "release note*",
+      "wall of text",
+      "design doc*",
+      "write-up"
+    ],
+    "series": [
+      "The Lord of the Rings",
+      "Labyrinth (1986)",
+      "The Evil Overlord List",
+      "Shrek (2001)",
+      "He-Man and the Masters of the Universe"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Evil_Gloating",
+      "https://allthetropes.org/wiki/Just_Between_You_and_Me",
+      "https://allthetropes.org/wiki/Talking_Is_a_Free_Action",
+      "https://allthetropes.org/wiki/Evil_Overlord_List"
+    ],
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M05",
+      "P32",
+      "P22"
+    ]
+  },
+  {
+    "id": "critical-failure",
+    "name": "The critical failure",
+    "what": "At the most important moment, the heroic leap, the decisive spell, the speech to the king, the dice come up 1, and everything goes wrong in the most spectacular way the game master can describe.",
+    "cues": [
+      "a twenty-sided die showing a lonely 1",
+      "a fighter tangled in his own cloak mid-leap",
+      "a fireball spell fizzling into a puff of smoke",
+      "the whole table groaning with heads in hands"
+    ],
+    "jokeHandles": [
+      "the paladin polishes his lucky die all of panel 1; in the last panel it rolls a 1 on the release-day swing, and the sword cartwheels into the moat",
+      "the wizard rolls a 1 on the simplest spell in the book, and the game master narrates, dry, that the candle is now very slightly warmer",
+      "the bard rolls a 1 on his speech to the king and accidentally declares war on the build server",
+      "the barbarian rolls a 1 three times in a row and the party starts a separate incident channel for him"
+    ],
+    "topics": [
+      "crash*",
+      "panic*",
+      "fatal",
+      "segfault*",
+      "outage*",
+      "incident*",
+      "sev1",
+      "p0",
+      "broke*",
+      "breaking",
+      "rollback*",
+      "postmortem*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "Critical Role",
+      "The Order of the Stick",
+      "Baldur's Gate 3",
+      "Dungeons & Dragons: Honor Among Thieves (2023)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Critical_Failure",
+      "https://allthetropes.org/wiki/Memetic_Mutation/Tabletop_Games"
+    ],
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M05",
+      "P32",
+      "M01",
+      "M09"
+    ]
+  },
+  {
+    "id": "dm-twist",
+    "name": "The dungeon master's twist",
+    "what": "Just as the players think they understand the quest, the game master smiles and reveals the twist: the quest-giver is the villain, the dragon is the princess, the map is upside down.",
+    "cues": [
+      "a game master peeking over a screen with a slow grin",
+      "players frozen mid-celebration around the table",
+      "a miniature of the friendly quest-giver suddenly painted black",
+      "a rulebook flipped open to a page labelled 'surprise'"
+    ],
+    "jokeHandles": [
+      "the friendly innkeeper hands the party a free map in panel 1; in the last panel the game master flips the map over and the whole dungeon was the other way round, like a requirement that changed mid-sprint",
+      "the game master reveals the king was the villain all along, and the rogue says, dry, that he did warn them about trusting a stakeholder",
+      "the twist is so clever that the game master has to explain it twice, then draw a diagram",
+      "every twist is undone by the next twist until the quest is back where it started"
+    ],
+    "topics": [
+      "breaking change*",
+      "surprise*",
+      "unexpected",
+      "requirement change*",
+      "scope change*",
+      "late change*",
+      "pivot*",
+      "behavior change*",
+      "api change*",
+      "migration*",
+      "deprecation",
+      "plot twist"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "Critical Role",
+      "Tucker's Kobolds (Dragon magazine)",
+      "Knights of the Dinner Table",
+      "Dungeons & Dragons (1983 animated series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Game_Master",
+      "https://allthetropes.org/wiki/Rocks_Fall,_Everyone_Dies",
+      "https://allthetropes.org/wiki/Tucker%27s_kobolds"
+    ],
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M16",
+      "M30",
+      "N18",
+      "N07"
+    ]
+  },
+  {
+    "id": "side-quest",
+    "name": "The side quest that eats the main quest",
+    "what": "The world is ending, but there's a farmer whose chickens are missing, and a cave nobody has explored, and a card game in the tavern, and the main quest waits for weeks.",
+    "cues": [
+      "a quest log scroll with one main quest and forty side quests",
+      "a hero chasing chickens around a farmyard",
+      "a dark lord tapping his foot on a distant tower",
+      "a 'main quest' marker gathering cobwebs on the map"
+    ],
+    "jokeHandles": [
+      "the hero promises he'll just help with one lost chicken in panel 1; in the last panel he owns the farm, runs the card league and the dark lord has filed a ticket asking about his timeline",
+      "the quest-giver asks how the urgent quest is going, and the hero says, dry, that he's been refactoring the village",
+      "every side quest reveals another side quest, like a yak that needs shaving before the next yak",
+      "the side quest accidentally completes the main quest and nobody notices for a week"
+    ],
+    "topics": [
+      "refactor*",
+      "yak shav*",
+      "rabbit hole*",
+      "scope creep",
+      "drive-by",
+      "unrelated",
+      "while i was here",
+      "cleanup",
+      "tangent*",
+      "chore*",
+      "bikeshed*",
+      "nice-to-have"
+    ],
+    "series": [
+      "The Elder Scrolls V: Skyrim",
+      "The Witcher 3: Wild Hunt",
+      "Baldur's Gate",
+      "Dungeons & Dragons",
+      "World of Warcraft"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Sidequest",
+      "https://allthetropes.org/wiki/Fetch_Quest"
+    ],
+    "suits": [
+      "M11",
+      "M16",
+      "M30",
+      "N18",
+      "M27",
+      "N01",
+      "M13",
+      "M18"
+    ]
+  },
+  {
+    "id": "rest-at-inn",
+    "name": "The rest at the inn",
+    "what": "Battered and out of spells, the party checks into a cosy inn for one night's rest, wakes up fully healed, and something has always happened in the night.",
+    "cues": [
+      "a cosy inn room with straw beds and a crackling hearth",
+      "adventurers snoring with armour piled on a chair",
+      "a sign over the bar reading 'rooms: 5 silver'",
+      "a shadowy figure creeping past the window"
+    ],
+    "jokeHandles": [
+      "the party hangs a 'do not disturb' sign on the door in panel 1; in the last panel they wake up refreshed to find the sign was the only thing guarding the deploy all night",
+      "the innkeeper asks how they slept, and the wizard says, dry, fully restored, minus one horse and the treasure",
+      "one night's sleep fixes every wound, every curse and every flaky test, and nobody asks how",
+      "the party rests so many times at the inn that it becomes their code freeze"
+    ],
+    "topics": [
+      "cooldown*",
+      "sleep*",
+      "pause*",
+      "idle",
+      "timeout*",
+      "throttl*",
+      "maintenance window",
+      "downtime",
+      "freeze",
+      "code freeze",
+      "holiday*",
+      "weekend"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "The Lord of the Rings (The Prancing Pony)",
+      "Baldur's Gate",
+      "The Elder Scrolls V: Skyrim",
+      "The Witcher 3: Wild Hunt"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Inn_Security",
+      "https://allthetropes.org/wiki/You_All_Meet_in_An_Inn"
+    ],
+    "suits": [
+      "N07",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P22"
+    ]
+  },
+  {
+    "id": "rescue-rescues-itself",
+    "name": "The rescue that rescues itself",
+    "what": "The heroes storm the tower to rescue the captive princess and find she has already escaped, flattened the guards and is waiting at the gate, wondering what took them so long.",
+    "cues": [
+      "a princess in a gown sitting on a pile of dazed guards",
+      "heroes bursting through the door with swords raised",
+      "a tower window with a knotted bedsheet rope",
+      "a dragon sheepishly hiding behind a pillar"
+    ],
+    "jokeHandles": [
+      "the knight polishes his armour and memorises a rescue speech in panel 1; in the last panel the princess has already escaped, fixed the gate and merged her own fix, and the speech goes unused",
+      "the heroes announce they've come to save her, and the princess says, dry, that she closed that ticket an hour ago",
+      "the rescue plan is so elaborate that the captive finishes reading it, then leaves by the stairs",
+      "the problem fixes itself before anyone can reproduce it, and the whole party argues about whether it's really fixed"
+    ],
+    "topics": [
+      "auto-recover*",
+      "fixed itself",
+      "flaky",
+      "intermittent",
+      "race condition*",
+      "transient",
+      "eventually consistent",
+      "works now",
+      "cannot reproduce",
+      "can t reproduce",
+      "heisenbug*",
+      "self-resolv*"
+    ],
+    "series": [
+      "Shrek (2001)",
+      "The Princess Bride (1987)",
+      "Labyrinth (1986)",
+      "Xena: Warrior Princess",
+      "The Paper Bag Princess (1980 picture book)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Badass_Damsel",
+      "https://en.wikipedia.org/wiki/Princess_Fiona",
+      "https://allthetropes.org/wiki/Damsel_in_Distress"
+    ],
+    "suits": [
+      "M12",
+      "M17",
+      "M05",
+      "P32",
+      "M23",
+      "M32",
+      "N06",
+      "P19"
+    ]
+  },
+  {
+    "id": "here-be-dragons",
+    "name": "The map with 'here be dragons'",
+    "what": "The party's map is lovingly drawn in the middle and blank at the edges, where the cartographer wrote 'here be dragons', drew a sea serpent, and gave up.",
+    "cues": [
+      "an old parchment map with a compass rose and mountains",
+      "a curly sea serpent drawn in the blank margin",
+      "the words 'here be dragons' in elegant script at the edge",
+      "a hero tracing a route that runs straight off the map"
+    ],
+    "jokeHandles": [
+      "the cartographer doodles a little dragon in the empty corner in panel 1; in the last panel the party reaches the corner and the dragon is there, with the same smug doodle face, like the undocumented module nobody mapped",
+      "the hero asks what's beyond the edge of the map, and the cartographer says, dry, 'nobody has written tests for it'",
+      "every map in the kingdom marks a different spot as the edge of the known world",
+      "the party finally charts the blank space and finds another cartographer's 'here be dragons' note from ten years ago"
+    ],
+    "topics": [
+      "undocumented",
+      "unknown*",
+      "unexplored",
+      "uncharted",
+      "dead code",
+      "untested",
+      "coverage",
+      "map*",
+      "architecture diagram*",
+      "legacy code",
+      "dark corner*",
+      "unmaintained"
+    ],
+    "series": [
+      "The Lord of the Rings (Tolkien's maps)",
+      "A Song of Ice and Fire / Game of Thrones",
+      "Dungeons & Dragons (Forgotten Realms)",
+      "The Elder Scrolls V: Skyrim",
+      "The Tough Guide to Fantasyland (1996)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Here_There_Be_Dragons",
+      "https://allthetropes.org/wiki/Fantasy_World_Map"
+    ],
+    "suits": [
+      "M11",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M16",
+      "M30",
+      "N18"
+    ]
+  },
+  {
+    "id": "none-shall-pass",
+    "name": "None shall pass",
+    "what": "A lone guardian plants himself on a narrow bridge or in a doorway and declares that none shall pass, and means it, whatever comes, however outmatched he is.",
+    "cues": [
+      "a lone guardian standing on a narrow stone bridge",
+      "a staff or sword planted firmly on the stones",
+      "a huge, impatient crowd backed up on the far side",
+      "a deep chasm under the bridge"
+    ],
+    "jokeHandles": [
+      "the guardian plants his staff on the bridge in panel 1 and declares none shall pass; in the last panel the whole army is still queued behind him waiting for one required check to go green",
+      "the knight insists none shall pass, and the traveller notes, dry, that there's a ford ten yards downstream",
+      "the guardian blocks everyone, including the people bringing him lunch",
+      "the guardian finally steps aside and everyone is too nervous to cross"
+    ],
+    "topics": [
+      "gate*",
+      "gatekeep*",
+      "block*",
+      "required check*",
+      "branch protection",
+      "approval*",
+      "merge block*",
+      "status check*",
+      "ci gate",
+      "veto",
+      "on hold",
+      "do not merge"
+    ],
+    "series": [
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "Monty Python and the Holy Grail (1975)",
+      "Dungeons & Dragons"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
+      "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M05",
+      "P32",
+      "M27",
+      "N01"
+    ]
+  },
+  {
+    "id": "tavern-brawl",
+    "name": "The tavern brawl",
+    "what": "One bump of an elbow, one spilled tankard, and the whole tavern explodes into a chair-swinging brawl that nobody can remember starting, while the bard keeps playing.",
+    "cues": [
+      "a chair flying across a crowded tavern",
+      "a dwarf standing on a table swinging a tankard",
+      "an innkeeper ducking behind the bar with a broom",
+      "a bard still strumming calmly in the corner"
+    ],
+    "jokeHandles": [
+      "a rogue jostles one tankard in panel 1; in the last panel the whole tavern is brawling and the rogue is quietly merging his branch while everyone fights about tabs versus spaces",
+      "the innkeeper surveys the wreckage and says, dry, that this is why they have a conflict-resolution policy",
+      "the brawl stops for one second when the bard misses a note, then everyone resumes",
+      "two adventurers fight over one chair for the whole brawl while every other chair breaks"
+    ],
+    "topics": [
+      "conflict*",
+      "merge conflict*",
+      "argument*",
+      "debate*",
+      "flame war*",
+      "dispute*",
+      "disagree*",
+      "review war*",
+      "competing",
+      "contention",
+      "lock contention",
+      "heated"
+    ],
+    "series": [
+      "The Witcher 3: Wild Hunt",
+      "Dungeons & Dragons",
+      "The Elder Scrolls V: Skyrim",
+      "Shrek (2001)",
+      "The Lord of the Rings"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bar_Brawl",
+      "https://allthetropes.org/wiki/Inn_Security"
+    ],
+    "suits": [
+      "N07",
+      "P01",
+      "N10",
+      "P31",
+      "M19",
+      "M03",
+      "P21"
+    ]
+  },
+  {
+    "id": "fetch-quest",
+    "name": "The fetch quest",
+    "what": "A villager asks the mighty hero to fetch ten wolf pelts, a lost ring from the well, and some herbs from the next valley, and the reward is a sandwich.",
+    "cues": [
+      "a villager with a scroll of chores and an exclamation mark over his head",
+      "a hero carrying a basket of herbs and a pile of pelts",
+      "a well with a bucket and a glint at the bottom",
+      "a reward on a plate: one sandwich"
+    ],
+    "jokeHandles": [
+      "the farmer asks for 'just one thing' from the cellar in panel 1; in the last panel the hero has fetched it, plus everything it imported, plus everything those imported, in a towering cart",
+      "the hero returns with ten pelts and the villager says, dry, that the requirements changed to eleven",
+      "every fetch quest sends the hero to another villager with another fetch quest",
+      "the hero brings back the herb and the villager has already downloaded a newer one"
+    ],
+    "topics": [
+      "fetch*",
+      "download*",
+      "retriev*",
+      "pull request*",
+      "api call*",
+      "dependenc*",
+      "vendor*",
+      "import*",
+      "sync*",
+      "mirror*",
+      "upstream",
+      "get request*"
+    ],
+    "series": [
+      "World of Warcraft",
+      "The Elder Scrolls V: Skyrim",
+      "Dungeons & Dragons",
+      "Baldur's Gate",
+      "The Witcher 3: Wild Hunt"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fetch_Quest",
+      "https://allthetropes.org/wiki/Sidequest"
+    ],
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M11",
+      "M05",
+      "P32"
+    ]
+  },
+  {
+    "id": "mentor-returns",
+    "name": "The mentor returns, upgraded",
+    "what": "The wise old mentor falls in battle, everyone mourns, and he strides back over the hill in shining white robes, more powerful than ever and slightly vague about where he's been.",
+    "cues": [
+      "a wizard in brilliant white robes on a hilltop at dawn",
+      "the party shielding their eyes from the glow",
+      "his old grey hat lying abandoned on a rock",
+      "a white horse galloping up behind him"
+    ],
+    "jokeHandles": [
+      "the party leaves the mentor's battered grey hat on a rock in panel 1; in the last panel he returns in white, v2.0, and says the old hat is deprecated",
+      "the mentor returns more powerful than ever, and the rogue asks, dry, whether the old bugs came back too",
+      "the mentor can't remember half of what he knew before, which is how every rewrite starts",
+      "the mentor returns upgraded and immediately asks everyone to update their bookmarks"
+    ],
+    "topics": [
+      "upgrade*",
+      "major version",
+      "v2",
+      "rewrite*",
+      "rebrand*",
+      "new version",
+      "version bump*",
+      "re-release",
+      "reboot",
+      "redesign*",
+      "comeback",
+      "revamp*"
+    ],
+    "series": [
+      "The Lord of the Rings: The Two Towers (2002 film)",
+      "The Lord of the Rings (novel)",
+      "The Lion, the Witch and the Wardrobe",
+      "Harry Potter and the Deathly Hallows"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gandalf",
+      "https://allthetropes.org/wiki/Back_from_the_Dead",
+      "https://allthetropes.org/wiki/Mentor_Occupational_Hazard"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M16",
+      "M30",
+      "N18",
+      "M05"
+    ]
+  },
+  {
+    "id": "sword-in-the-stone",
+    "name": "The sword in the stone",
+    "what": "A legendary sword is stuck fast in a stone and only the true heir can pull it out; mighty knights strain and fail, and a scrawny nobody slides it out without noticing.",
+    "cues": [
+      "a sword plunged into a mossy stone on a hill",
+      "a burly knight straining with both feet braced on the rock",
+      "a queue of failed would-be kings",
+      "a scrawny boy holding the sword up, baffled"
+    ],
+    "jokeHandles": [
+      "a sign beside the stone in panel 1 reads 'owners only'; in the last panel the scrawny squire pulls the sword out easily because he was the only one in CODEOWNERS",
+      "the champion strains at the sword all day, and the squire mentions, dry, that it's a permissions issue",
+      "every knight in the land tries the sword and one of them just files a ticket for admin access",
+      "the boy pulls the sword out, and puts it back to check it was really him"
+    ],
+    "topics": [
+      "permission*",
+      "admin",
+      "owner*",
+      "root",
+      "sudo",
+      "privilege*",
+      "role*",
+      "rbac",
+      "maintainer access",
+      "access request*",
+      "write access",
+      "authoriz*"
+    ],
+    "series": [
+      "The Sword in the Stone (1963 film)",
+      "Arthurian legend (Excalibur)",
+      "Monty Python and the Holy Grail (1975)",
+      "Merlin (BBC series)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(1963_film)",
+      "https://en.wikipedia.org/wiki/Excalibur"
+    ],
+    "suits": [
+      "M05",
+      "P32",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "cup-wakes-dragon",
+    "name": "The one cup that wakes the dragon",
+    "what": "The burglar sneaks through the sleeping dragon's hoard and takes just one small cup, and the dragon wakes, notices the gap at once and goes on a rampage.",
+    "cues": [
+      "a tiny burglar tiptoeing away with one gold cup",
+      "a dragon's huge eye snapping open",
+      "a coin sliding down the pile with a 'clink'",
+      "smoke curling up from flaring nostrils"
+    ],
+    "jokeHandles": [
+      "the burglar slips one tiny cup into his pocket in panel 1 and whispers 'nobody will notice'; in the last panel every alarm in the mountain is ringing, because that cup was the one config value the whole system depended on",
+      "the dragon roars that something is missing, and the burglar says, dry, that it's only a minor version",
+      "the burglar returns the cup and the dragon now pages everyone about the cup being back",
+      "one cup moves and the whole hoard avalanches, like one changed line cascading through the tests"
+    ],
+    "topics": [
+      "side effect*",
+      "trigger*",
+      "alarm*",
+      "alert*",
+      "page*",
+      "pager*",
+      "notif*",
+      "watchdog*",
+      "cascad*",
+      "ripple",
+      "tiny change",
+      "one-line change"
+    ],
+    "series": [
+      "The Hobbit (1937 novel)",
+      "The Hobbit: The Desolation of Smaug (2013 film)",
+      "Dungeons & Dragons",
+      "The Elder Scrolls V: Skyrim"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smaug",
+      "https://allthetropes.org/wiki/The_Dragon_Hoard",
+      "https://allthetropes.org/wiki/Disaster_Dominoes"
+    ],
+    "suits": [
+      "M02",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "P22"
+    ]
+  },
+  {
+    "id": "overloaded-pack",
+    "name": "The overloaded pack",
+    "what": "An adventurer insists on carrying every potion, torch, rope, frying pan and spare boot 'just in case', and staggers through the dungeon at a snail's pace under a towering backpack.",
+    "cues": [
+      "a halfling bent double under a towering backpack",
+      "pans, ropes, a ladder and a birdcage dangling from it",
+      "the rest of the party far ahead, waving him on",
+      "a magic bag lying unused on the floor"
+    ],
+    "jokeHandles": [
+      "the halfling packs a frying pan 'just in case' in panel 1; in the last panel the frying pan is the one item that blocks the troll's club, but the pack is still too heavy to ship",
+      "the wizard asks why he's carrying a whole ladder, and the halfling says, dry, that it's a transitive dependency",
+      "the pack is so heavy the party has to hire a mule, and then a second mule for the mule's snacks",
+      "the halfling finally empties the pack and finds three more halflings' worth of rope"
+    ],
+    "topics": [
+      "bundle size",
+      "payload",
+      "too large",
+      "file size",
+      "bloat",
+      "node modules",
+      "package size",
+      "artifact size",
+      "heavy",
+      "memory usage",
+      "oom",
+      "slim*"
+    ],
+    "series": [
+      "Dungeons & Dragons",
+      "The Elder Scrolls V: Skyrim",
+      "Diablo",
+      "Baldur's Gate",
+      "The Lord of the Rings (Sam's pans)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Inventory_Management_Puzzle",
+      "https://allthetropes.org/wiki/Hammerspace",
+      "https://en.wikipedia.org/wiki/Magic_item_(Dungeons_%26_Dragons)"
+    ],
+    "suits": [
+      "M02",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P01",
+      "N10",
+      "P31"
+    ]
+  },
+  {
+    "id": "boss-second-form",
+    "name": "The boss's second form",
+    "what": "The heroes finally defeat the dark sorcerer, cheer, and watch in horror as he rises again as a giant dragon, a bigger dark lord, or a final form nobody budgeted for.",
+    "cues": [
+      "a defeated sorcerer's robe collapsing on the floor",
+      "a giant dragon unfurling out of the smoke",
+      "heroes mid-high-five, freezing",
+      "a health bar refilling to full"
+    ],
+    "jokeHandles": [
+      "the party crosses off 'defeat the sorcerer' on a checklist in panel 1; in the last panel the sorcerer is now a dragon and the checklist has grown a new line: 'fix the follow-up errors'",
+      "the sorcerer turns into a dragon, and the cleric says, dry, that this is clearly a separate PR",
+      "every time a form falls, a slightly smaller, slightly more annoying form appears, like whack-a-mole test failures",
+      "the boss's final form turns out to be the same as the first one, with a new name"
+    ],
+    "topics": [
+      "follow-up*",
+      "phase 2",
+      "second pass",
+      "part 2",
+      "new error*",
+      "next error",
+      "another error",
+      "whack-a-mole",
+      "round two",
+      "re-open*",
+      "reopen*",
+      "more failures"
+    ],
+    "series": [
+      "Sleeping Beauty (1959)",
+      "Dungeons & Dragons",
+      "Diablo",
+      "World of Warcraft",
+      "The Sword in the Stone (1963)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/One-Winged_Angel",
+      "https://allthetropes.org/wiki/Sequential_Boss"
+    ],
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M23",
+      "M32",
+      "N06",
+      "P19"
+    ]
+  },
+  {
+    "id": "wizard-duel",
+    "name": "The wizards' duel",
+    "what": "Two wizards face off across a courtyard, hurling spells, shape-shifting and trying to top each other with ever more ridiculous magic, until one finds a tiny clever trick.",
+    "cues": [
+      "two wizards in billowing robes facing each other",
+      "crackling bolts colliding in mid-air",
+      "one wizard mid-transformation into a dragon",
+      "a crowd of apprentices taking bets behind a wall"
+    ],
+    "jokeHandles": [
+      "the old wizard pockets one tiny vial in panel 1; in the last panel his rival has become an enormous dragon and the vial turns out to be a cold that fells it, the small patch that beats the big rewrite",
+      "the rival wizard summons a storm, and the old wizard asks, dry, whether he benchmarked it",
+      "each wizard answers the other's spell with a bigger spell until the castle is on fire and nobody remembers the question",
+      "both wizards turn out to have cast the exact same spell from two different spellbooks"
+    ],
+    "topics": [
+      "a b test*",
+      "benchmark*",
+      "versus",
+      "alternative*",
+      "competing pr*",
+      "duplicate pr*",
+      "prototype*",
+      "proof of concept",
+      "experiment*",
+      "bake-off",
+      "comparison",
+      "showdown"
+    ],
+    "series": [
+      "The Sword in the Stone (1963)",
+      "The Lord of the Rings",
+      "Harry Potter",
+      "Discworld",
+      "Dungeons & Dragons"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wizard_Duel",
+      "https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(1963_film)"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P15",
+      "M27",
+      "N01",
+      "M13"
+    ]
+  },
+  {
+    "id": "enchanted-forest-loop",
+    "name": "Lost in the enchanted forest",
+    "what": "The party leaves the path in the enchanted forest and walks for hours, passing the same twisted tree, the same mossy stone and the same smug owl again and again.",
+    "cues": [
+      "a twisted tree with a face-like knot",
+      "a hand-carved signpost pointing every direction at once",
+      "the same mossy stone with the same chalk mark",
+      "an owl watching smugly from a branch"
+    ],
+    "jokeHandles": [
+      "the ranger chalks an X on a mossy stone in panel 1; in the last panel the party passes the stone for the fifth time, now with five Xs, because the loop never had an exit condition",
+      "the ranger insists he knows exactly where they are, and the owl says, dry, 'you were here yesterday'",
+      "the path keeps redirecting to the path, until someone reads the signpost",
+      "the party finally escapes the forest and finds a second forest behind it"
+    ],
+    "topics": [
+      "infinite loop*",
+      "loop*",
+      "circular",
+      "recursion",
+      "recursive",
+      "cycle*",
+      "redirect*",
+      "deadlock*",
+      "stuck",
+      "hang*",
+      "retry loop*",
+      "spin*"
+    ],
+    "series": [
+      "The Hobbit (Mirkwood)",
+      "The Lord of the Rings (the Old Forest)",
+      "Labyrinth (1986)",
+      "The Witcher 3: Wild Hunt",
+      "Willow (1988)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Lost_Woods",
+      "https://en.wikipedia.org/wiki/Mirkwood"
+    ],
+    "suits": [
+      "M11",
+      "P23",
+      "M02"
+    ]
+  },
+  {
+    "id": "speak-friend-and-enter",
+    "name": "Speak, friend, and enter",
+    "what": "A great door in the mountain bears a password inscription that the whole party stares at for hours, trying every word they know, until someone realises the answer was written right there.",
+    "cues": [
+      "a huge stone door in a cliff face with glowing runes",
+      "a wizard sitting on a rock, head in hands",
+      "the party trying password after password",
+      "a pebble skipping across a dark lake nearby"
+    ],
+    "jokeHandles": [
+      "the halfling reads the inscription out loud in panel 1 and asks what the word for 'friend' is; in the last panel he's right, the password was printed on the door the whole time, like the API key in the README",
+      "the wizard tries every spell he knows on the door, and the halfling says, dry, 'did you try the default password?'",
+      "the door requires two-factor authentication: a password and a dwarf",
+      "the door opens, and immediately asks them to set a new password"
+    ],
+    "topics": [
+      "auth*",
+      "login",
+      "password*",
+      "credential*",
+      "secret*",
+      "api key*",
+      "token*",
+      "2fa",
+      "mfa",
+      "sign-in",
+      "passphrase",
+      "env var*"
+    ],
+    "series": [
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "One Thousand and One Nights ('open sesame')",
+      "Dungeons & Dragons",
+      "Zork"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Speak_Friend_and_Enter",
+      "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M02",
+      "P01",
+      "N10",
+      "P31"
+    ]
+  },
+  {
+    "id": "mentors-odd-gift",
+    "name": "The mentor's odd little gift",
+    "what": "Before the quest, a wise elder hands each hero a strange little gift, a phial of light, a rope, a box of earth, with no explanation; each one turns out to be exactly what saves them later.",
+    "cues": [
+      "an elf queen handing out gifts from a silver tray",
+      "a hero holding up a small glowing phial, puzzled",
+      "a coil of grey rope and a little wooden box",
+      "a dark tunnel ahead, waiting"
+    ],
+    "jokeHandles": [
+      "the elder hands the hero a coil of plain rope in panel 1 and he grumbles that he wanted a sword; in the last panel the rope is the only thing that gets them down the cliff, the boring utility function that saves the release",
+      "the hero asks what the glowing phial is for, and the elder says, dry, 'read the docs'",
+      "everyone gets a magnificent gift except the dwarf, who gets three hairs, and refuses to say they're the best gift of all",
+      "the hero forgets the gift for the whole quest and remembers it in the very last panel"
+    ],
+    "topics": [
+      "helper*",
+      "util*",
+      "utility",
+      "unused",
+      "dormant",
+      "foreshadow*",
+      "prepar*",
+      "contingenc*",
+      "backup*",
+      "spare",
+      "just in case",
+      "safety net"
+    ],
+    "series": [
+      "The Lord of the Rings: The Fellowship of the Ring",
+      "The Lion, the Witch and the Wardrobe",
+      "Harry Potter",
+      "Labyrinth (1986)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Chekhov%27s_Gift",
+      "https://allthetropes.org/wiki/Chekhov%27s_Gun"
+    ],
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "P23",
+      "M02"
+    ]
+  },
+  {
+    "id": "siege-of-the-keep",
+    "name": "The siege of the keep",
+    "what": "An endless army surrounds the mountain fortress at night, ladders slam against the walls, and the defenders hold on until dawn, when the reinforcements crest the hill.",
+    "cues": [
+      "a stone fortress wall lit by torches in the rain",
+      "siege ladders slamming against the battlements",
+      "defenders pushing ladders back with long forks",
+      "a line of riders on a hill at sunrise"
+    ],
+    "jokeHandles": [
+      "the old guard says 'we only need to hold until dawn' in panel 1; in the last panel the sun rises behind the cavalry, and the autoscaler finally spins up",
+      "an endless army surges at the walls, and the king says, dry, that this is a perfectly normal Monday for the login page",
+      "the defenders count how many attackers they push off the wall, and the scoreboard becomes the dashboard",
+      "the wall holds everything except one drain hole nobody load-tested"
+    ],
+    "topics": [
+      "ddos",
+      "traffic spike*",
+      "load test*",
+      "scal*",
+      "rate limit*",
+      "flood*",
+      "surge",
+      "peak",
+      "concurrent users",
+      "stress test*",
+      "capacity",
+      "autoscal*"
+    ],
+    "series": [
+      "The Lord of the Rings: The Two Towers",
+      "Game of Thrones",
+      "Dungeons & Dragons",
+      "The Hobbit: The Battle of the Five Armies"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Battle_of_Helm%27s_Deep",
+      "https://allthetropes.org/wiki/Last_Stand"
+    ],
+    "suits": [
+      "M05",
+      "P32",
+      "P23",
+      "P01",
+      "N10",
+      "P31",
+      "M27",
+      "N01"
+    ]
+  },
+  {
+    "id": "stranger-in-the-corner",
+    "name": "The stranger in the corner",
+    "what": "In a dim corner of the inn sits a scruffy, hooded stranger smoking a pipe; everyone avoids him, and he turns out to be the rightful king, the best ranger alive and the only one who knows the way.",
+    "cues": [
+      "a hooded stranger in a dark corner with a pipe",
+      "muddy boots propped up on a stool",
+      "a broken sword lying across the table",
+      "nervous travellers glancing over their shoulders"
+    ],
+    "jokeHandles": [
+      "the party ignores the muddy stranger's warning in panel 1; in the last panel he leads them through the marshes and turns out to be the old shell script that has quietly run the whole kingdom for twenty years",
+      "the stranger reveals he is the rightful king, and the innkeeper says, dry, that he still owes for the ale",
+      "the stranger's broken sword is the critical dependency nobody has updated in three ages",
+      "every adventurer wants to hire the stranger, and nobody can find his documentation"
+    ],
+    "topics": [
+      "legacy script*",
+      "shell script*",
+      "bash script*",
+      "cron job*",
+      "critical path",
+      "hidden dependenc*",
+      "load-bearing",
+      "single point of failure",
+      "bus factor",
+      "old code",
+      "unsung",
+      "glue code"
+    ],
+    "series": [
+      "The Lord of the Rings (Strider at the inn)",
+      "The Witcher",
+      "Dungeons & Dragons",
+      "Willow (1988)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aragorn",
+      "https://allthetropes.org/wiki/Rightful_King_Returns",
+      "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    ],
+    "suits": [
+      "M11",
+      "N07",
+      "M02"
+    ]
+  },
+  {
+    "id": "harmless-monster",
+    "name": "The harmless-looking monster",
+    "what": "The mightiest heroes in the land laugh at a tiny threat, a white bunny, a warren of little lizard-folk, a single goblin with a plan, and are promptly sent running for their lives.",
+    "cues": [
+      "a tiny fluffy white rabbit sitting innocently on a rock",
+      "armoured knights laughing and pointing",
+      "the same knights fleeing, helmets flying",
+      "little lizard-folk peeking from murder-holes in a tunnel"
+    ],
+    "jokeHandles": [
+      "the knight laughs at the tiny bunny and says 'it's just a one-line change' in panel 1; in the last panel the whole army is fleeing it, and the one-line change has taken down production",
+      "the barbarian scoffs at the little lizard-folk, and the dwarf says, dry, that so did the last three parties",
+      "the party prepares for a dragon and is defeated by a door that sticks",
+      "the smallest change in the diff gets the most review comments"
+    ],
+    "topics": [
+      "small change",
+      "one-liner",
+      "one line",
+      "tiny",
+      "trivial",
+      "minor",
+      "quick fix",
+      "simple fix",
+      "low risk",
+      "harmless",
+      "just a",
+      "nit*"
+    ],
+    "series": [
+      "Monty Python and the Holy Grail (1975)",
+      "Tucker's Kobolds (Dragon magazine 1987)",
+      "Dungeons & Dragons",
+      "The Hobbit"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Killer_Rabbit",
+      "https://allthetropes.org/wiki/Tucker%27s_kobolds"
+    ],
+    "suits": [
+      "M05",
+      "P32",
+      "M03",
+      "P21",
+      "M25",
+      "M10",
+      "P09",
+      "M02"
+    ]
+  }
+]
