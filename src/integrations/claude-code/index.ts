@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  adviseClaudeStyle,
   applyClaudeStyle,
   denyClaudeStyle,
   installedClaudeStyle,
@@ -28,6 +29,7 @@ export const integration: Integration = {
     installedCommand: installedClaudeStyle,
     parse: parseClaudeStyle,
     deny: denyClaudeStyle,
+    advise: adviseClaudeStyle,
   },
   skill: (h, env) => ({
     present: existsSync(home(h, env)) || !!onPath('claude', env),

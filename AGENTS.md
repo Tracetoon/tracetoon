@@ -10,7 +10,12 @@ plus a `tracetoon` CLI.
 - **When:** any time a PR is about to be opened: the user asks for one, you
   decide to submit the work for review, the repository's workflow requires
   changes to land through a PR, or a hook redirects `gh pr create` to the
-  skill. Also when the user asks Tracetoon to describe or update a PR. Not for
+  skill. Also when the user asks Tracetoon to describe or update a PR, and when
+  preparing or cutting a release: open the release PR with
+  `tracetoon prepare --kind release` and write the GitHub release's notes with
+  `tracetoon release notes --format github` (on Claude Code and Codex the hook
+  reminds you when it sees a version tag pushed or `gh release create`, and
+  never blocks them). Not for
   ordinary coding, questions about Tracetoon, or PR edits the user didn't ask
   Tracetoon to make.
 - **How:** follow the skill, `plugin/skills/tracetoon/SKILL.md`. The core

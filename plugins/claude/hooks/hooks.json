@@ -51,6 +51,24 @@
             "if": "Bash(*createPullRequest*)",
             "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
             "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "Bash(*git *push*--tags*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "Bash(*git *push*--follow-tags*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "Bash(*git *push* *.*.*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
           }
         ]
       },
@@ -102,6 +120,24 @@
           {
             "type": "command",
             "if": "PowerShell(*createPullRequest*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "PowerShell(*git *push*--tags*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "PowerShell(*git *push*--follow-tags*)",
+            "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "if": "PowerShell(*git *push* *.*.*)",
             "command": "npx -y tracetoon@1.0.0-rc.60 hook plugin --agent claude --event PreToolUse",
             "timeout": 60
           }
