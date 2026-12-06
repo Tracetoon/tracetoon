@@ -1,0 +1,200 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} super-pet or robot sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    }
+  ],
+  "preset_weights": {
+    "hero_team_hq": 2,
+    "vigilante_night": 2,
+    "villain_lair": 2,
+    "rival_team_up": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Costumes are nods, not copies: each hero, villain or design shows one or two signature cues from its presentation (a cape and a chest-emblem shape, a mask shape, a utility belt, a hammer, a ring) in its own invented colours and emblem; never one character's complete costume, emblem, logo or colour scheme."
+    },
+    {
+      "note": "Comic combat is welcome and nobody gets hurt: punches land on robots, walls and props with big sound-effect words, rays miss or turn things into jelly, villains end up tied up, stuck in goo or caught in a net, and property gets dented, never people."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (a shield, a feint, a rescue, a big punch) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A kid or teen hero needs an adult on the page (a mentor, a parent, a teacher or the butler); romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P08",
+            "P09",
+            "P10",
+            "P11",
+            "P12",
+            "P15",
+            "P24",
+            "P29",
+            "P30",
+            "P31",
+            "P32",
+            "N05",
+            "N06"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast AI, robot, vehicle, pet or power artifact is a character with its own goal and signature move: draw it at its true scale with one or two family nods in invented colours, and give it one beat where its will matters (it refuses, it insists, it saves the day)."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M10",
+            "M11",
+            "M20",
+            "M21",
+            "M31",
+            "M32"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A villain lead's scheme is the plot and the hero is the obstacle: keep the villain competent, the doomsday device harmless on the page and the defeat funny, never cruel."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M08",
+            "M22"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "The labelled-gadget detective and the grim night detective are one lineage in two eras: never cast both in the same comic."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M01",
+            "M06",
+            "M26",
+            "P04",
+            "P06"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two powerhouses on one page: give one the strength beat and the other the brains or the heart beat, so they don't both punch the same robot."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "works_alone_needs_help",
+      "main": "M22",
+      "supporter": {
+        "functions_any": [
+          "support",
+          "tech"
+        ]
+      },
+      "message": "The grim detective's joke is that he insists he works alone while someone helps anyway: cast a companion with the support or tech function."
+    },
+    {
+      "rule": "loner_needs_teen",
+      "main": "M14",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P18",
+          "P20",
+          "P27"
+        ]
+      },
+      "message": "The clawed loner's joke is the teenager who tags along: cast P01, P18, P20 or P27 beside M14."
+    },
+    {
+      "rule": "too_nice_villain_needs_hero",
+      "main": "M31",
+      "supporter": {
+        "functions_any": [
+          "frontline"
+        ]
+      },
+      "message": "The too-nice villain needs the hero who keeps winning without trying: cast a companion with the frontline function."
+    },
+    {
+      "rule": "reporter_needs_story",
+      "main": "M09",
+      "supporter": {
+        "functions_any": [
+          "frontline",
+          "damage",
+          "control"
+        ]
+      },
+      "message": "The reporter needs someone making the news: cast a hero or villain (frontline, damage or control) for her to chase."
+    },
+    {
+      "rule": "celebrity_needs_audience",
+      "main": "M30",
+      "supporter": {
+        "ids_any": [
+          "N21",
+          "N23",
+          "N24",
+          "P15"
+        ]
+      },
+      "message": "The sponsor-approved hero performs for someone: cast the PR executive (N21), the clean-up foreman (N23), the jaded bystander (N24) or the floating robot camera-sidekick (P15)."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "silver": "superhero-silver",
+    "bronze": "superhero-bronze",
+    "modern": "superhero-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

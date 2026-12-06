@@ -1,0 +1,383 @@
+{
+  "settings": [
+    {
+      "id": "rooftops",
+      "label": "city rooftops at night",
+      "examples": [
+        "a gargoyle ledge high above a rain-slick avenue",
+        "water towers and a blinking billboard",
+        "a hero crouched beside a humming rooftop vent",
+        "searchlight beams sweeping the low clouds"
+      ],
+      "words": [
+        "rooftop*",
+        "roof",
+        "skyline",
+        "ledge",
+        "gargoyle*",
+        "water tower*",
+        "fire escape*",
+        "patrol*",
+        "penthouse",
+        "antenna*",
+        "chimney*",
+        "night sky"
+      ]
+    },
+    {
+      "id": "satellite",
+      "label": "a team headquarters satellite in orbit",
+      "examples": [
+        "a round table under a huge window onto the Earth",
+        "a teleporter pad glowing in the floor",
+        "a hall of trophies from past battles",
+        "a wall of monitors flashing alarms around the globe"
+      ],
+      "words": [
+        "satellite*",
+        "orbit*",
+        "space station",
+        "watchtower",
+        "teleport*",
+        "headquarters",
+        "hq",
+        "uplink",
+        "round table",
+        "trophy hall",
+        "zero gravity",
+        "low earth orbit"
+      ]
+    },
+    {
+      "id": "cave",
+      "label": "a secret cave base",
+      "examples": [
+        "a giant computer screen glowing in a dripping cavern",
+        "a sleek black car on a turntable",
+        "trophies of a giant coin and a mechanical dinosaur",
+        "bats circling between the stalactites"
+      ],
+      "words": [
+        "cave",
+        "cavern",
+        "secret base",
+        "hideout",
+        "underground",
+        "turntable",
+        "stalactite*",
+        "garage",
+        "workshop",
+        "bunker",
+        "basement",
+        "mainframe"
+      ]
+    },
+    {
+      "id": "lair",
+      "label": "a villain's lair with a deathtrap",
+      "examples": [
+        "a vat of bubbling green goo under a dangling hero",
+        "a throne overlooking a giant doomsday device",
+        "a henchman with his hand on a big lever",
+        "a laser beam slowly inching along a table"
+      ],
+      "words": [
+        "lair",
+        "villain*",
+        "doomsday",
+        "deathtrap*",
+        "death trap*",
+        "trap*",
+        "vat",
+        "lever*",
+        "evil plan",
+        "master plan",
+        "henchm*",
+        "self-destruct"
+      ]
+    },
+    {
+      "id": "newspaper",
+      "label": "outside a big-city newspaper building",
+      "examples": [
+        "a tall art-deco newspaper tower above a busy street",
+        "printing presses thundering out the morning edition",
+        "a newsstand stacked with fresh headlines",
+        "a delivery truck tossing bundles at dawn"
+      ],
+      "words": [
+        "newspaper*",
+        "headline*",
+        "front page",
+        "printing press*",
+        "presses",
+        "newsstand*",
+        "paperboy",
+        "edition",
+        "scoop",
+        "extra extra",
+        "tabloid",
+        "morning paper"
+      ]
+    },
+    {
+      "id": "vault",
+      "label": "a bank vault heist",
+      "examples": [
+        "a round steel vault door hanging open",
+        "masked crooks hauling sacks with dollar signs",
+        "laser tripwires criss-crossing the floor",
+        "a wall of safe-deposit boxes flung open"
+      ],
+      "words": [
+        "vault",
+        "bank",
+        "heist",
+        "robbery",
+        "robber*",
+        "safe",
+        "safe-deposit",
+        "loot",
+        "getaway",
+        "tripwire*",
+        "gold bar*",
+        "money"
+      ]
+    },
+    {
+      "id": "lab",
+      "label": "a laboratory accident in progress",
+      "examples": [
+        "a cracked containment tube spewing glowing gas",
+        "a particle accelerator crackling with lightning",
+        "shattered beakers around a smoking control panel",
+        "a scientist in goggles with hair standing on end"
+      ],
+      "words": [
+        "lab",
+        "labs",
+        "laboratory",
+        "experiment*",
+        "accelerator",
+        "reactor",
+        "radiation",
+        "gamma",
+        "chemical*",
+        "beaker*",
+        "containment",
+        "accident*"
+      ]
+    },
+    {
+      "id": "cosmic",
+      "label": "the cosmic void",
+      "examples": [
+        "a planet-sized figure looming over a tiny hero",
+        "stars warping around a glowing rift",
+        "a gleaming herald surfing past a nebula",
+        "a giant gloved hand reaching across a galaxy"
+      ],
+      "words": [
+        "cosmic",
+        "outer space",
+        "void",
+        "galaxy",
+        "galaxies",
+        "nebula*",
+        "universe",
+        "multiverse",
+        "dimension*",
+        "rift*",
+        "infinity",
+        "planet-eater"
+      ]
+    },
+    {
+      "id": "school",
+      "label": "a school for gifted kids",
+      "examples": [
+        "a stately mansion with a hidden hangar under the lawn",
+        "a classroom where a student floats above her chair",
+        "a steel training room glimpsed through a blast door",
+        "a basketball game played with powers"
+      ],
+      "words": [
+        "school",
+        "academy",
+        "student*",
+        "classroom*",
+        "campus",
+        "mansion",
+        "dorm*",
+        "lesson*",
+        "teacher*",
+        "class",
+        "gifted",
+        "graduat*"
+      ]
+    },
+    {
+      "id": "alley",
+      "label": "a dark alley",
+      "examples": [
+        "a fire escape zigzagging above overflowing trash cans",
+        "a single street lamp buzzing and flickering",
+        "steam rising from a manhole cover",
+        "a mugger cornered by a caped shadow"
+      ],
+      "words": [
+        "alley*",
+        "backstreet*",
+        "back street*",
+        "dumpster*",
+        "trash can*",
+        "manhole*",
+        "street lamp*",
+        "streetlight*",
+        "back door",
+        "shadows",
+        "side street*",
+        "mugger*"
+      ]
+    },
+    {
+      "id": "museum",
+      "label": "a museum gala",
+      "examples": [
+        "a black-tie crowd under a dinosaur skeleton",
+        "a priceless gem glinting in a glass case",
+        "a cat burglar dangling from a skylight",
+        "a champagne tower beside an ancient statue"
+      ],
+      "words": [
+        "museum",
+        "gala",
+        "exhibit*",
+        "gallery",
+        "jewel*",
+        "gem",
+        "gems",
+        "diamond*",
+        "display case*",
+        "fundraiser",
+        "black tie",
+        "auction*"
+      ]
+    },
+    {
+      "id": "bridge",
+      "label": "a collapsing suspension bridge",
+      "examples": [
+        "a snapped cable whipping through the air",
+        "a school bus teetering over the edge",
+        "a hero holding two halves of the roadway together",
+        "commuters running from a crumbling tower"
+      ],
+      "words": [
+        "bridge*",
+        "suspension",
+        "cable*",
+        "collaps*",
+        "river",
+        "span",
+        "girder*",
+        "commut*",
+        "traffic",
+        "bus",
+        "roadway",
+        "structural"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "personnel office",
+      "admin office",
+      "registry",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "briefing room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "newsroom",
+      "city desk",
+      "copy desk",
+      "editor's office",
+      "insurance office",
+      "claims office",
+      "permit office",
+      "city hall",
+      "control room",
+      "console*",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "corporate tower"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "damage claim*",
+      "insurance claim*",
+      "liability waiver*",
+      "property damage form*",
+      "incident report*",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "duty roster*",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "sign-off sheet*",
+      "copy editor*"
+    ]
+  }
+}
