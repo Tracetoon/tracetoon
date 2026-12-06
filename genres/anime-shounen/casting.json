@@ -1,0 +1,244 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} creature, spirit or summoned sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    }
+  ],
+  "preset_weights": {
+    "pirate_crew": 2,
+    "ninja_squad": 2,
+    "tournament_bracket": 2,
+    "hero_class": 2,
+    "demon_hunter_corps": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Sealed beasts, guardian spirits, summoned card monsters, battle tops, partner animals and talking swords are cast like characters: each nods to its design family with one or two signature cues from its presentation, in its own invented colours and markings; never one series' exact creature, card art, name or complete colour scheme. Their human partner still does most of the talking."
+    },
+    {
+      "note": "Comic combat lands without injury: opponents are blasted through walls, knocked dizzy or sent flying into the sky with a twinkle; no blood, no deaths, and every defeated rival can come back next week."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (a counter, a block, a feint, a finisher) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A teen or child lead needs an adult on the page or within reach of the story (a teacher, a coach, a captain or a mentor); romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "damage"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several big hitters: only one named finishing move lands on the page; the others set it up, block for it or shout its name."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M02",
+            "M04",
+            "M07",
+            "M19",
+            "P01",
+            "P24"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two hot-headed types: give one the shout and the other the plan, so the finishing move has a set-up and a payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P05",
+            "P11",
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17",
+            "P31",
+            "P32",
+            "N15",
+            "N20",
+            "N26",
+            "N27"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast spirit, summon, sealed beast or partner animal needs its partner on the page and is drawn at its own scale beside them: a sealed beast fills the background, a guardian spirit stands behind its user, a card monster towers over the duel table, a pocket mascot rides on a shoulder."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P05",
+            "P11",
+            "P12",
+            "P13",
+            "P14",
+            "P15",
+            "P16",
+            "P17",
+            "P31",
+            "P32",
+            "N15",
+            "N20",
+            "N26",
+            "N27"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two spirits or creatures from different lineages: give each its own signature move and one beat where they clash or combine; keep their silhouettes and colours clearly different."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "odd_jobs_staff",
+      "main": "M06",
+      "supporter": {
+        "ids_any": [
+          "P22",
+          "P41",
+          "P15"
+        ]
+      },
+      "message": "The odd-jobs boss needs staff who actually do the work: cast the straight man (P22), the feral partner (P41) or the giant partner dog (P15) beside M06."
+    },
+    {
+      "rule": "heart_of_the_deck",
+      "main": "M10",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P10",
+          "P11",
+          "P12"
+        ]
+      },
+      "message": "The game kid's payoff is the clutch draw against someone: cast the rich rival (P01), the ancient game spirit (P10), the ace monster (P11) or the battle top (P12) beside M10."
+    },
+    {
+      "rule": "beast_partner",
+      "main": "M15",
+      "supporter": {
+        "ids_any": [
+          "P13",
+          "P17"
+        ]
+      },
+      "message": "The exorcist kid's joke is the bickering partner: cast the grumpy sealed beast (P13) or the talking sword (P17) beside M15."
+    },
+    {
+      "rule": "monster_form_handler",
+      "main": "M20",
+      "supporter": {
+        "ids_any": [
+          "P22",
+          "P41",
+          "P32"
+        ]
+      },
+      "message": "Someone has to react to the monster-form nobody's mess: cast the exasperated straight man (P22), the chaotic partner (P41) or the demon tenant (P32) beside M20."
+    },
+    {
+      "rule": "family_cover",
+      "main": "M22",
+      "supporter": {
+        "ids_any": [
+          "P33",
+          "P34",
+          "P15"
+        ]
+      },
+      "message": "The retired legend's joke is the family cover: cast the little mind-reader (P33), the clerk-assassin spouse (P34) or the partner dog (P15) beside M22."
+    },
+    {
+      "rule": "battle_cry_partner",
+      "main": "M25",
+      "supporter": {
+        "ids_any": [
+          "P10",
+          "P11",
+          "P12",
+          "P24"
+        ]
+      },
+      "message": "The shouting newcomer needs a card, top or rival to shout at: cast the ghostly game spirit (P10), the ace monster (P11), the battle top (P12) or the explosive rival (P24) beside M25."
+    },
+    {
+      "rule": "gourmet_hunter_cook",
+      "main": "M30",
+      "supporter": {
+        "ids_any": [
+          "P39"
+        ]
+      },
+      "message": "The gourmet hunter can't cook: cast the nervous kind-hearted cook (P39) who turns his catch into the dish."
+    },
+    {
+      "rule": "jinx_needs_aim",
+      "main": "M32",
+      "supporter": {
+        "functions_any": [
+          "frontline",
+          "control"
+        ]
+      },
+      "message": "The walking jinx's joke is being aimed: cast a companion who points her at the problem (frontline or control)."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "classic": "shounen-classic",
+    "modern": "shounen-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

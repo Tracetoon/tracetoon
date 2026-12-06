@@ -1,0 +1,1760 @@
+[
+  {
+    "id": "training-arc",
+    "name": "The training arc",
+    "what": "The hero leaves for a mountain or a waterfall to train under an eccentric old master, carrying boulders and doing absurd chores, and returns visibly stronger for the big rematch.",
+    "cues": [
+      "the hero doing push-ups with a boulder on his back",
+      "a tiny old master perched on the boulder sipping tea",
+      "a waterfall pounding down on a meditating student",
+      "a tally of days scratched into a rock"
+    ],
+    "jokeHandles": [
+      "the master makes the hero sweep the same courtyard for a week; in the last panel the sweeping motion is exactly the move that wins the rematch, the way a boring cleanup refactor turns out to be the fix",
+      "the hero proudly reports he finished a thousand practice drills and the master says, dry, that the drill sheet was upside down",
+      "the training montage takes three panels; the bug it was meant to beat needed one config change",
+      "the hero returns transformed and the rival points out he's been benchmarking against last year's build"
+    ],
+    "topics": [
+      "perf*",
+      "performance",
+      "optimi*",
+      "speed up",
+      "faster",
+      "benchmark*",
+      "warm-up",
+      "warmup",
+      "practice",
+      "tuning",
+      "profil*",
+      "hot path"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Naruto",
+      "Hajime no Ippo",
+      "One-Punch Man",
+      "Demon Slayer: Kimetsu no Yaiba",
+      "Slam Dunk"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Training_from_Hell",
+      "https://allthetropes.org/wiki/Training_Montage",
+      "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "P20",
+      "P19",
+      "P28",
+      "P35"
+    ]
+  },
+  {
+    "id": "tournament-arc",
+    "name": "The tournament arc",
+    "what": "The plot pauses for a grand martial-arts tournament: a bracket board, a sunglasses-wearing announcer, a stone ring that is smashed every round and rivals waiting in the next slot.",
+    "cues": [
+      "a giant bracket board with names crossed out in red",
+      "an announcer in sunglasses gripping a microphone",
+      "a cracked stone fighting ring",
+      "a packed stadium waving banners"
+    ],
+    "jokeHandles": [
+      "the bracket board in panel 1 has one slot labelled 'TBD'; in the last panel the mystery finalist is revealed to be the linter, which has quietly beaten everyone",
+      "the announcer screams that this is the match of the century and the referee notes, dry, that it's the third one today",
+      "every round of the bracket is a different test suite, and the last one is just 'flaky'",
+      "the champion insists on a rematch for every flaky loss until the bracket has more retries than matches"
+    ],
+    "topics": [
+      "benchmark*",
+      "leaderboard",
+      "ranking",
+      "rank*",
+      "compar*",
+      "a b test*",
+      "bracket",
+      "eval*",
+      "compet*",
+      "matrix build*",
+      "test matrix",
+      "round-robin"
+    ],
+    "series": [
+      "Dragon Ball",
+      "Yu Yu Hakusho",
+      "Naruto",
+      "Hunter x Hunter",
+      "Bleach"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Tournament_Arc",
+      "https://allthetropes.org/wiki/Worthy_Opponent",
+      "https://en.wikipedia.org/wiki/List_of_YuYu_Hakusho_characters"
+    ],
+    "suits": [
+      "N05",
+      "N11",
+      "P25",
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "P09"
+    ]
+  },
+  {
+    "id": "attack-name-shout",
+    "name": "Shouting the attack name",
+    "what": "No technique works until its full, very long name has been shouted at the top of the fighter's lungs, often letter by letter and with a caption spelling it out.",
+    "cues": [
+      "a fighter mid-scream with the attack's name in huge burst lettering",
+      "a caption box spelling out the technique",
+      "energy gathering in cupped hands",
+      "the opponent waiting politely for the name to finish"
+    ],
+    "jokeHandles": [
+      "the hero spends panel 1 rehearsing an absurdly long attack name; in the last panel the rename lands and the attack finally fires, because the old name had a typo",
+      "the hero bellows his finishing move's name and the rival notes, dry, that he just announced it to the whole stadium",
+      "the attack only fires once the name matches the function signature exactly",
+      "two fighters shout attack names at each other until the name collision crashes the arena"
+    ],
+    "topics": [
+      "rename*",
+      "naming",
+      "naming convention*",
+      "alias*",
+      "label*",
+      "identifier*",
+      "verbose",
+      "log message*",
+      "commit message*",
+      "announce*",
+      "flag name*",
+      "command name*"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Naruto",
+      "Yu Yu Hakusho",
+      "Bleach",
+      "Fist of the North Star",
+      "My Hero Academia"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Calling_Your_Attacks",
+      "https://allthetropes.org/wiki/Battle_Cry",
+      "https://knowyourmeme.com/memes/kamehameha"
+    ],
+    "suits": [
+      "M31",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P23",
+      "N23",
+      "N24"
+    ]
+  },
+  {
+    "id": "power-up-transformation",
+    "name": "The power-up transformation",
+    "what": "Pushed to the limit, the hero screams, his hair flares up into a new colour, a towering aura erupts and rocks float into the air as he jumps to a whole new power level.",
+    "cues": [
+      "hair standing straight up in a flame-shaped aura",
+      "rocks and rubble floating upward",
+      "a crater forming under the hero's boots",
+      "onlookers shielding their eyes"
+    ],
+    "jokeHandles": [
+      "in panel 1 the hero's power gauge reads 'v1'; in the last panel he transforms with a huge flare and the gauge reads 'v2.0', and the villain's old exploit no longer works",
+      "the hero transforms in a blinding flash and his mentor observes, dry, that he only bumped a patch version",
+      "each new form is the same fighter with longer hair and one more digit in the version number",
+      "the transformation takes so long that the bug report is closed as stale before he finishes"
+    ],
+    "topics": [
+      "upgrade*",
+      "bump*",
+      "major version",
+      "version bump",
+      "scale up",
+      "scale-up",
+      "boost*",
+      "turbo",
+      "accelerat*",
+      "level up",
+      "promote*",
+      "breaking change*"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Dragon Ball Super",
+      "Bleach",
+      "Naruto",
+      "One Piece"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Super_Mode",
+      "https://allthetropes.org/wiki/Battle_Aura",
+      "https://allthetropes.org/wiki/Transformation_Is_a_Free_Action"
+    ],
+    "suits": [
+      "M31",
+      "M12",
+      "M17",
+      "M19",
+      "M04",
+      "M29",
+      "N21",
+      "M06"
+    ]
+  },
+  {
+    "id": "mid-fight-flashback",
+    "name": "The flashback in the middle of the fight",
+    "what": "Mid-swing, the fight freezes and the story cuts to a sepia flashback of the hero's childhood promise, the villain's sad past or a mentor's lesson, before resuming exactly where it stopped.",
+    "cues": [
+      "a frozen punch inches from the opponent's face",
+      "black panel gutters and a sepia-toned memory",
+      "a child version of the hero making a promise",
+      "the fight resuming with a 'NOW!'"
+    ],
+    "jokeHandles": [
+      "in panel 1 a dusty old commit message mentions a promise; the fight stops for a flashback to that commit, and in the last panel the fix is the line from that day",
+      "the fight pauses for a nine-page flashback and the opponent says, dry, that his arm has gone numb",
+      "the flashback is just the git log read aloud in sepia",
+      "the villain's tragic backstory turns out to be a merge nobody reviewed"
+    ],
+    "topics": [
+      "history",
+      "git log",
+      "blame",
+      "bisect*",
+      "backstory",
+      "legacy",
+      "commit history",
+      "revert*",
+      "archaeolog*",
+      "root cause",
+      "regression*",
+      "postmortem*"
+    ],
+    "series": [
+      "Naruto",
+      "One Piece",
+      "Demon Slayer: Kimetsu no Yaiba",
+      "Bleach",
+      "Dragon Ball Z"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Flashback_Effects",
+      "https://allthetropes.org/wiki/Talking_Is_a_Free_Action",
+      "https://allthetropes.org/wiki/Padding"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "N21",
+      "P20"
+    ]
+  },
+  {
+    "id": "rival-becomes-ally",
+    "name": "The rival who becomes an ally",
+    "what": "Last arc's sworn enemy loses, sulks, and turns up at the next battle on the hero's side, still insisting he's only there to be the one who beats the hero.",
+    "cues": [
+      "the old rival landing beside the hero with arms crossed",
+      "the hero grinning in surprise",
+      "the new villain doing a double-take",
+      "a torn cape fluttering"
+    ],
+    "jokeHandles": [
+      "in panel 1 the rival vows to never work with the hero's library; in the last panel the rival's code is the adapter that makes the integration work, and he insists it's a coincidence",
+      "the rival joins the fight and says, dry, that he's only doing it so nobody else gets to break the build",
+      "every former villain ends up in the team photo, forked from upstream and merged back",
+      "the rival's 'I'll defeat you myself' becomes an approving review with one grudging comment"
+    ],
+    "topics": [
+      "merged upstream",
+      "integrat*",
+      "adopt*",
+      "compatib*",
+      "interop*",
+      "adapter*",
+      "migrat*",
+      "vendor*",
+      "third-party",
+      "upstream",
+      "fork*",
+      "partnership"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Naruto",
+      "Yu Yu Hakusho",
+      "One Piece",
+      "Haikyu!!"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Defeat_Means_Friendship",
+      "https://allthetropes.org/wiki/Worthy_Opponent",
+      "https://allthetropes.org/wiki/Friendly_Rivalry"
+    ],
+    "suits": [
+      "P09",
+      "P23",
+      "N23",
+      "N24",
+      "M04",
+      "M29",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "friendship-speech",
+    "name": "The friendship speech",
+    "what": "Battered and outmatched, the hero stops fighting long enough to deliver a heartfelt speech about bonds and never giving up, and either the villain switches sides or the hero's friends' cheers power him back up.",
+    "cues": [
+      "the hero gripping the villain's collar mid-speech",
+      "a huge speech balloon filling the panel",
+      "friends' faces glowing in the background",
+      "the villain's eyes welling with tears"
+    ],
+    "jokeHandles": [
+      "in panel 1 the reviewer leaves a cold 'request changes'; the hero answers with a heartfelt speech in the comment thread, and in the last panel the reviewer, weeping, clicks approve",
+      "the hero gives a three-page speech about bonds and the villain points out, dry, that he could have just run the tests",
+      "the power of friendship turns out to be four teammates each fixing one failing test",
+      "the speech works so well that the villain opens a pull request to join the team"
+    ],
+    "topics": [
+      "code review*",
+      "review comment*",
+      "discussion*",
+      "consensus",
+      "persuad*",
+      "convinc*",
+      "negotiat*",
+      "approval*",
+      "rfc",
+      "proposal*",
+      "comment thread*",
+      "feedback"
+    ],
+    "series": [
+      "Naruto",
+      "One Piece",
+      "Dragon Ball Z",
+      "My Hero Academia"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Power_of_Friendship",
+      "https://allthetropes.org/wiki/Heroic_Second_Wind",
+      "https://en.wikiquote.org/wiki/Naruto"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "N21"
+    ]
+  },
+  {
+    "id": "impossible-dream",
+    "name": "The impossible dream declaration",
+    "what": "The scrappy hero announces to a room full of skeptics that he will become the greatest of them all, king, chief or number one, and everyone laughs, except the one veteran who doesn't.",
+    "cues": [
+      "the hero standing on a table pointing to the sky",
+      "a crowd of veterans spitting out their drinks",
+      "one old-timer quietly smiling",
+      "the hero's dream written on a huge banner"
+    ],
+    "jokeHandles": [
+      "in panel 1 the rookie scrawls 'I'LL SHIP 1.0' on the roadmap whiteboard while everyone laughs; in the last panel the release banner goes up with his name on it",
+      "the rookie declares he'll be the greatest maintainer ever and the veteran asks, dry, whether he's fixed the README typo yet",
+      "every dream on the roadmap is followed by a milestone named 'someday'",
+      "the hero's dream is announced so loudly it gets added to the changelog"
+    ],
+    "topics": [
+      "roadmap*",
+      "vision",
+      "milestone*",
+      "goal*",
+      "epic*",
+      "v1 0",
+      "1 0",
+      "north star",
+      "long-term",
+      "ambition",
+      "okr*",
+      "mission statement"
+    ],
+    "series": [
+      "One Piece",
+      "Naruto",
+      "My Hero Academia",
+      "Yakitate!! Japan"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/One_Piece",
+      "https://en.wikipedia.org/wiki/Naruto_Uzumaki",
+      "https://en.wikipedia.org/wiki/Yakitate!!_Japan"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "M01",
+      "N23",
+      "P08",
+      "P20"
+    ]
+  },
+  {
+    "id": "hand-sign-sequence",
+    "name": "The hand-sign sequence",
+    "what": "Before a technique can fire, the fighter flashes through a rapid sequence of finger signs, so fast the hands blur, and one wrong sign means the technique fizzles.",
+    "cues": [
+      "a blur of hands forming signs in front of the chest",
+      "a row of sign icons ticking past like a combo meter",
+      "a fizzled technique giving off one sad puff of smoke",
+      "a rival copying the sequence perfectly"
+    ],
+    "jokeHandles": [
+      "in panel 1 the ninja practices a twelve-sign sequence and skips the seventh; the technique fizzles twice, and in the last panel the fixed sequence fires because the steps are finally in the right order",
+      "the ninja flashes forty hand signs in a blur and the mentor says, dry, that there's a keyboard shortcut for that",
+      "the hand signs are just the CLI flags, in the one order the parser accepts",
+      "the rival steals the technique by copying the incantation from the shell history"
+    ],
+    "topics": [
+      "sequence*",
+      "order*",
+      "ordering",
+      "keyboard shortcut*",
+      "hotkey*",
+      "keybinding*",
+      "chord*",
+      "combo*",
+      "macro*",
+      "step*",
+      "cli flag*",
+      "incantation*"
+    ],
+    "series": [
+      "Naruto",
+      "Bleach",
+      "Jujutsu Kaisen",
+      "Chainsaw Man"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Hand_Seals",
+      "https://allthetropes.org/wiki/Doppelganger_Attack",
+      "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+    ],
+    "suits": [
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "P09",
+      "P23",
+      "N23",
+      "N24"
+    ]
+  },
+  {
+    "id": "weights-off",
+    "name": "The hidden power unsealed",
+    "what": "The fighter who has been losing casually removes his training weights or breaks a seal, and the dropped weights crater the floor as everyone realises he's been holding back all along.",
+    "cues": [
+      "heavy weights hitting the ground and cracking it",
+      "a huge 'THOOM' sound effect",
+      "onlookers' jaws dropping",
+      "the fighter stretching, suddenly a blur"
+    ],
+    "jokeHandles": [
+      "in panel 1 the hero mentions his 'heavy ankle bracelets' and everyone ignores it; in the last panel he takes them off and the slow job runs ten times faster, because debug mode was on the whole time",
+      "the hero drops his weights to reveal his true speed and the mentor notes, dry, that the rate limiter is still on",
+      "the seal on the forbidden power turns out to be a feature flag defaulted to false",
+      "every arc reveals one more set of weights hidden under the last"
+    ],
+    "topics": [
+      "feature flag*",
+      "unlock*",
+      "enable*",
+      "rate limit*",
+      "throttl*",
+      "limit*",
+      "capped",
+      "quota*",
+      "debug mode",
+      "release mode",
+      "optimization flag*",
+      "unsealed"
+    ],
+    "series": [
+      "Naruto",
+      "Dragon Ball Z",
+      "Bleach",
+      "Yu Yu Hakusho"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Power_Limiter",
+      "https://allthetropes.org/wiki/Sealed_Evil_in_a_Can",
+      "https://allthetropes.org/wiki/Super_Mode"
+    ],
+    "suits": [
+      "M31",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P23",
+      "N23",
+      "N24"
+    ]
+  },
+  {
+    "id": "mentor-hands-over",
+    "name": "The mentor's last lesson",
+    "what": "The mentor holds off the villain so the students can escape, hands over a treasured hat, headband or scroll with a last lesson, and retires from the fight (in this world, to a hammock with a fishing rod), leaving the student to carry on.",
+    "cues": [
+      "the mentor standing between the students and the villain",
+      "a treasured hat or headband being passed into small hands",
+      "students running ahead, looking back",
+      "the mentor later dozing happily in a hammock"
+    ],
+    "jokeHandles": [
+      "in panel 1 the mentor tapes a key to the inside of an old hat; he hands the hat over before retiring, and in the last panel the student finds the key: the deploy credentials and a note saying 'you own this now'",
+      "the mentor delivers a moving farewell speech and the student asks, dry, whether that's in the onboarding docs",
+      "the mentor's last lesson is a CODEOWNERS file with the student's name in it",
+      "the mentor retires to a hammock and is back by Thursday to review one pull request"
+    ],
+    "topics": [
+      "handover",
+      "handoff",
+      "ownership",
+      "maintainer*",
+      "deprecat*",
+      "sunset*",
+      "succession",
+      "onboarding",
+      "knowledge transfer",
+      "bus factor",
+      "codeowners",
+      "retire*"
+    ],
+    "series": [
+      "Naruto",
+      "One Piece",
+      "Demon Slayer: Kimetsu no Yaiba",
+      "Hunter x Hunter",
+      "My Hero Academia"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mentor_Occupational_Hazard",
+      "https://allthetropes.org/wiki/Badass_Teacher",
+      "https://en.wikipedia.org/wiki/Shanks_(One_Piece)"
+    ],
+    "suits": [
+      "P20",
+      "M06",
+      "P06",
+      "P19",
+      "P28",
+      "M04",
+      "M29",
+      "M12"
+    ]
+  },
+  {
+    "id": "beach-episode",
+    "name": "The beach episode",
+    "what": "Right before the darkest arc, the whole cast takes a day at the beach: watermelon splitting, sandcastles and a beach-volleyball match the rivals treat like a duel to the death.",
+    "cues": [
+      "a blindfolded fighter swinging a stick at a watermelon",
+      "an elaborate sandcastle fortress",
+      "a beach-volleyball net with sweating rivals",
+      "a red sunset over the waves"
+    ],
+    "jokeHandles": [
+      "in panel 1 everyone agrees no work at the beach; in the last panel the sandcastle has turned into a scale model of the new architecture, and the whole team is arguing about it",
+      "the hero announces a day of total relaxation and the rival says, dry, that he has brought his laptop to the beach",
+      "the watermelon-splitting game is decided by whoever deletes the most dead code",
+      "the beach episode is a cleanup PR: nothing changes, but everything is a bit tidier"
+    ],
+    "topics": [
+      "vacation",
+      "holiday",
+      "off-topic",
+      "chore*",
+      "housekeeping",
+      "cleanup",
+      "freeze",
+      "code freeze",
+      "downtime",
+      "break",
+      "cosmetic",
+      "whitespace"
+    ],
+    "series": [
+      "One Piece",
+      "Naruto",
+      "Bleach",
+      "The Prince of Tennis"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Beach_Episode",
+      "https://allthetropes.org/wiki/The_Prince_of_Tennis"
+    ],
+    "suits": [
+      "P09",
+      "P23",
+      "N23",
+      "N24"
+    ]
+  },
+  {
+    "id": "filler-arc",
+    "name": "The filler arc",
+    "what": "The real story pauses for weeks of side adventures that change nothing, a haunted inn, a cooking contest, a lost-pet hunt, while the main plot waits patiently off-screen.",
+    "cues": [
+      "heroes on a clearly pointless errand, like hunting a lost cat",
+      "a calendar flipping through weeks",
+      "a 'MAIN PLOT: COMING SOON' sign",
+      "a villain asleep in a chair waiting for his turn"
+    ],
+    "jokeHandles": [
+      "in panel 1 a stub function marked TODO waits on a shelf; the heroes spend three panels on side quests, and in the last panel the stub is still there, now with a cobweb and a sign reading 'NEXT ARC'",
+      "the heroes return from a five-episode detour and the villain asks, dry, whether they got the cat back",
+      "the filler arc is a pull request that only adds placeholders",
+      "fans count the boilerplate lines and compute the arc's filler percentage"
+    ],
+    "topics": [
+      "filler",
+      "placeholder*",
+      "stub*",
+      "boilerplate",
+      "padding",
+      "no-op",
+      "noop",
+      "chore",
+      "scaffold*",
+      "todo",
+      "dummy",
+      "lorem ipsum"
+    ],
+    "series": [
+      "Naruto",
+      "Bleach",
+      "Dragon Ball",
+      "One Piece"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Filler",
+      "https://knowyourmeme.com/memes/naruto-fillers",
+      "https://allthetropes.org/wiki/Padding"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "N21"
+    ]
+  },
+  {
+    "id": "last-second-buzzer",
+    "name": "The match decided in the last second",
+    "what": "The underdog team is down by one with the clock running out, and the final shot, spike or dive into the end zone leaves the player's hands just as the buzzer sounds.",
+    "cues": [
+      "a scoreboard showing a one-point gap and 0:01",
+      "a player in mid-air with the ball leaving his fingertips",
+      "the whole bench on its feet",
+      "the buzzer light flashing red"
+    ],
+    "jokeHandles": [
+      "in panel 1 the coach circles a tiny timeout setting on the clipboard; the team is losing as the clock runs down, and in the last panel the shot counts because the timeout was raised by one second",
+      "the team wins on a buzzer-beater and the coach says, dry, that they could have just started on time",
+      "the winning shot is a release tag pushed one second before the cutoff",
+      "the referee reviews the replay frame by frame like a race condition"
+    ],
+    "topics": [
+      "deadline*",
+      "timeout*",
+      "last minute",
+      "race condition*",
+      "countdown",
+      "ttl",
+      "expir*",
+      "timing",
+      "latency",
+      "cutoff",
+      "time limit",
+      "release window"
+    ],
+    "series": [
+      "Slam Dunk",
+      "Kuroko's Basketball",
+      "Haikyu!!",
+      "Eyeshield 21"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Down_to_the_Last_Play",
+      "https://en.wikipedia.org/wiki/Slam_Dunk_(manga)",
+      "https://en.wikipedia.org/wiki/Eyeshield_21"
+    ],
+    "suits": [
+      "M32",
+      "P23",
+      "M01",
+      "N23",
+      "M23",
+      "P09",
+      "P11",
+      "N12"
+    ]
+  },
+  {
+    "id": "card-turns-the-duel",
+    "name": "The card that turns the duel",
+    "what": "Down to their last life points, the duelist draws the top card of the deck, trusting it completely, and it's exactly the card needed to turn the whole duel around.",
+    "cues": [
+      "a hand hovering over the top card of a deck",
+      "a golden glow bursting from the drawn card",
+      "the rival's smug grin collapsing",
+      "life-point counters ticking down to almost nothing"
+    ],
+    "jokeHandles": [
+      "in panel 1 a test is marked 'flaky' and the deck is shuffled with a fixed seed; the duelist keeps losing, and in the last panel he draws the winning card every time, because the shuffle is finally deterministic",
+      "the duelist draws the perfect card and the rival asks, dry, whether he stacked the deck",
+      "the heart of the cards turns out to be a retry loop that runs until green",
+      "every duel is decided by a card nobody knew was in the deck: the undocumented fallback"
+    ],
+    "topics": [
+      "random*",
+      "seed*",
+      "shuffl*",
+      "flaky*",
+      "nondetermin*",
+      "luck",
+      "chance",
+      "rng",
+      "intermittent*",
+      "heisenbug*",
+      "retry until green",
+      "lottery"
+    ],
+    "series": [
+      "Yu-Gi-Oh!",
+      "Yu-Gi-Oh! 5D's",
+      "Beyblade"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yugi_Mutou",
+      "https://allthetropes.org/wiki/Instant_Win_Condition",
+      "https://allthetropes.org/wiki/Serious_Business"
+    ],
+    "suits": [
+      "N23",
+      "N24",
+      "P01",
+      "P24",
+      "M04",
+      "M29",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "cooking-judge-reaction",
+    "name": "The cooking judge's reaction",
+    "what": "The stern judge takes one bite of the hero's dish and is swept into an over-the-top vision, glowing light, floating fields, a roaring dragon, before delivering a verdict that brings the arena to its feet.",
+    "cues": [
+      "a judge frozen with a fork at his lips",
+      "a burst of light and swirling imagery behind him",
+      "the rival chef sweating at the next station",
+      "a crowd on its feet in the stands"
+    ],
+    "jokeHandles": [
+      "in panel 1 the rival's dish looks perfect but has one ingredient missing from the label; the judge's reaction to it is polite, and in the last panel the hero's plain-looking dish sends the judge into a cosmic vision, because it actually passes every taste test",
+      "the judge ascends to a glowing plane of flavor and the sous-chef notes, dry, that it's just salt",
+      "the reviewer's reaction to the hotfix is drawn as a dragon bursting out of the screen",
+      "the judge's verdict is a single 'LGTM' that takes three pages to deliver"
+    ],
+    "topics": [
+      "review score*",
+      "rating*",
+      "score*",
+      "feedback",
+      "evaluat*",
+      "approve*",
+      "lgtm",
+      "quality",
+      "taste",
+      "judge*",
+      "grade*",
+      "verdict"
+    ],
+    "series": [
+      "Food Wars!: Shokugeki no Soma",
+      "Yakitate!! Japan",
+      "Cooking Master Boy",
+      "Toriko"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cooking_Duel",
+      "https://allthetropes.org/wiki/Food_Porn",
+      "https://allthetropes.org/wiki/Yakitate!!_Japan",
+      "https://en.wikipedia.org/wiki/Food_Wars!:_Shokugeki_no_Soma"
+    ],
+    "suits": [
+      "M11",
+      "N08",
+      "N13",
+      "P39",
+      "N05"
+    ]
+  },
+  {
+    "id": "power-level-reading",
+    "name": "The power-level reading",
+    "what": "Someone clips on a one-eyed reading visor or checks a poster's bounty, and the number keeps climbing as the new arrival steps forward, until the device beeps frantically and bursts.",
+    "cues": [
+      "a one-eyed reading visor with numbers racing",
+      "the device sparking and popping",
+      "a fighter casually walking forward through the smoke",
+      "a henchman's horrified face"
+    ],
+    "jokeHandles": [
+      "in panel 1 the visor's display only has room for four digits; the newcomer's reading climbs, and in the last panel the display wraps around to zero and everyone relaxes, because the counter overflowed",
+      "the visor explodes from the reading and the villain says, dry, that he should have bought the model with logging",
+      "the power level on the dashboard only goes up because nobody ever resets the counter",
+      "the crew compares their power readings like code-coverage percentages"
+    ],
+    "topics": [
+      "metric*",
+      "measur*",
+      "monitor*",
+      "telemetry",
+      "gauge*",
+      "counter*",
+      "overflow*",
+      "integer overflow",
+      "threshold*",
+      "dashboard*",
+      "observability",
+      "readout"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "One Piece",
+      "Yu Yu Hakusho"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Power_Levels",
+      "https://knowyourmeme.com/memes/its-over-9000",
+      "https://allthetropes.org/wiki/Wanted_Poster"
+    ],
+    "suits": [
+      "P09",
+      "P23",
+      "N23",
+      "N24",
+      "N21"
+    ]
+  },
+  {
+    "id": "endless-charge",
+    "name": "The attack that takes an episode to charge",
+    "what": "The hero raises his arms and starts gathering energy for the ultimate attack, and it takes so long, with speeches, flashbacks and an exploding planet on a five-minute timer, that the episode ends before it fires.",
+    "cues": [
+      "a glowing sphere growing slowly overhead",
+      "a countdown that never seems to move",
+      "friends shouting 'HURRY!' from the ground",
+      "the villain sitting down to wait"
+    ],
+    "jokeHandles": [
+      "in panel 1 the progress bar for the ultimate attack reads 1%; it creeps along for three panels, and in the last panel it fires instantly after someone clears the cache",
+      "the hero charges the attack for an entire episode and the villain asks, dry, if he can grab lunch first",
+      "the charge-up is the CI queue, and everyone on the planet is waiting on it",
+      "the planet's five-minute countdown is the build's estimated time remaining"
+    ],
+    "topics": [
+      "build time*",
+      "compile time*",
+      "slow build*",
+      "long-running",
+      "progress bar*",
+      "loading",
+      "spin-up",
+      "provisioning",
+      "queue*",
+      "waiting",
+      "slow ci",
+      "cold cache"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Naruto",
+      "One Piece"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Combined_Energy_Attack",
+      "https://allthetropes.org/wiki/Magic_Countdown",
+      "https://allthetropes.org/wiki/Padding"
+    ],
+    "suits": [
+      "M04",
+      "M29",
+      "M12",
+      "M17",
+      "N21",
+      "M06",
+      "N03",
+      "N16"
+    ]
+  },
+  {
+    "id": "clone-army",
+    "name": "The clone army",
+    "what": "With a cross of the fingers the ninja makes a hundred solid copies of himself that swarm the enemy, train in parallel, or do his paperwork, until one gets hit and pops into smoke.",
+    "cues": [
+      "dozens of identical fighters bursting from smoke puffs",
+      "the original making a cross-fingered sign",
+      "two clones colliding mid-air",
+      "a clone popping into a cloud of smoke"
+    ],
+    "jokeHandles": [
+      "in panel 1 the ninja spawns a hundred clones but forgets to tell them which task is whose; every clone does the same job, and in the last panel he assigns them numbers and the work finally splits evenly",
+      "the ninja summons a hundred clones to finish faster and his teammate says, dry, that they're all waiting on the same lock",
+      "the clones each fork a copy of the repo and argue about whose branch is real",
+      "one clone pops and the whole army forgets what they were doing"
+    ],
+    "topics": [
+      "parallel*",
+      "concurren*",
+      "worker*",
+      "thread*",
+      "fork*",
+      "replica*",
+      "scale out",
+      "horizontal scal*",
+      "pool*",
+      "spawn*",
+      "sharding",
+      "fan-out"
+    ],
+    "series": [
+      "Naruto",
+      "Boruto: Naruto the Movie",
+      "Naruto Shippuden"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Doppelganger_Attack",
+      "https://en.wikipedia.org/wiki/Boruto:_Naruto_the_Movie"
+    ],
+    "suits": [
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "M29",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "substitution-log",
+    "name": "The substitution trick",
+    "what": "The villain lands the finishing blow, there's a puff of smoke, and he's left holding a log in a ninja's clothes while the real ninja watches from a tree branch.",
+    "cues": [
+      "a villain's fist buried in a wooden log",
+      "a puff of smoke where the ninja stood",
+      "the real ninja crouched on a branch, smirking",
+      "a log wearing a headband"
+    ],
+    "jokeHandles": [
+      "in panel 1 a log with a headband leans against a tree in the background; the villain lands the decisive strike, and in the last panel it was the log all along, a test double standing in for the real service",
+      "the villain triumphantly lands his attack and the ninja calls down, dry, that he's been punching a mock for ten minutes",
+      "the whole battle is fought between two logs while both ninjas eat lunch",
+      "the substitution works perfectly until someone checks the log's identity token"
+    ],
+    "topics": [
+      "mock*",
+      "stub*",
+      "test double*",
+      "fake*",
+      "spy",
+      "dummy",
+      "substitut*",
+      "swap*",
+      "dependency inject*",
+      "monkeypatch*",
+      "stand-in",
+      "decoy"
+    ],
+    "series": [
+      "Naruto",
+      "Bleach"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Ninja_Log",
+      "https://allthetropes.org/wiki/Ninja"
+    ],
+    "suits": [
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "N21",
+      "P09",
+      "P23",
+      "N23"
+    ]
+  },
+  {
+    "id": "power-time-limit",
+    "name": "The power with a time limit",
+    "what": "The hero's strongest form only lasts a few minutes or a few hours a day; once the timer runs out he deflates in a puff of steam back into a skinny, exhausted version of himself.",
+    "cues": [
+      "a giant muscular hero mid-fight with a timer over his head",
+      "a puff of steam and a suddenly skinny man",
+      "baggy clothes hanging off him",
+      "the villain grinning at the timer"
+    ],
+    "jokeHandles": [
+      "in panel 1 the hero glances at a tiny 'free tier: 3 hours' label on his belt; he fights at full power, and in the last panel he deflates mid-pose, because the quota reset is tomorrow",
+      "the hero transforms for the final blow and the doctor reminds him, dry, that he used up today's minutes on the warm-up",
+      "the super form is billed by the second, and the accountant faints",
+      "the timer is the session token, and it expires right before the save"
+    ],
+    "topics": [
+      "timeout*",
+      "quota*",
+      "rate limit*",
+      "budget*",
+      "expir*",
+      "ttl",
+      "session*",
+      "token expir*",
+      "cooldown",
+      "battery",
+      "free tier",
+      "credits"
+    ],
+    "series": [
+      "My Hero Academia",
+      "Naruto",
+      "One Piece",
+      "Dragon Ball Z"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+      "https://allthetropes.org/wiki/Super_Mode",
+      "https://allthetropes.org/wiki/Power_Limiter"
+    ],
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "M04",
+      "M29"
+    ]
+  },
+  {
+    "id": "sideline-explainer",
+    "name": "The sideline explainer",
+    "what": "Every move in the fight is narrated in detail by a friend, rival or announcer on the sidelines, who explains exactly what just happened and how terrifying it is.",
+    "cues": [
+      "a sidekick at the ring's edge pointing and shouting an explanation",
+      "a big explanatory speech balloon with an arrow",
+      "the fighters frozen mid-move",
+      "a stunned crowd nodding along"
+    ],
+    "jokeHandles": [
+      "in panel 1 a sidekick on the sideline is clutching a thick notebook; he narrates every move of the fight, and in the last panel the notebook turns out to be the missing documentation, finally written",
+      "the sideline explainer describes the technique in exhaustive detail and the fighter asks, dry, whether anyone actually read the README",
+      "every log line in the fight gets its own commentator",
+      "the explainer is so thorough that the villain learns the hero's whole plan"
+    ],
+    "topics": [
+      "docs",
+      "documentation",
+      "comment*",
+      "explain*",
+      "logging",
+      "verbose",
+      "trace*",
+      "readme",
+      "changelog",
+      "annotat*",
+      "narrat*",
+      "walkthrough"
+    ],
+    "series": [
+      "JoJo's Bizarre Adventure",
+      "Dragon Ball Z",
+      "Yu Yu Hakusho",
+      "Naruto"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mr._Exposition",
+      "https://knowyourmeme.com/memes/even-speedwagon-is-afraid",
+      "https://allthetropes.org/wiki/Tournament_Arc"
+    ],
+    "suits": [
+      "N05"
+    ]
+  },
+  {
+    "id": "fusion-dance",
+    "name": "The fusion dance",
+    "what": "Two fighters perform a goofy, perfectly mirrored dance that ends with their fingertips touching, and merge into one far stronger warrior, unless one of them gets a single step wrong.",
+    "cues": [
+      "two fighters mirroring a silly side-step pose",
+      "fingertips meeting in a burst of light",
+      "a single combined fighter emerging from the glow",
+      "a flabby, wheezing failed fusion"
+    ],
+    "jokeHandles": [
+      "in panel 1 one fighter's finger is visibly bent the wrong way in the rehearsal; the fusion produces a wheezing blob, and in the last panel they redo it with matching steps and merge cleanly, like a rebase after fixing the conflict",
+      "the two fighters fuse into a mighty warrior and the mentor notes, dry, that they've squashed forty commits into one",
+      "the fusion only lasts thirty minutes, the same as the merge window",
+      "the failed fusion is a merge conflict with legs"
+    ],
+    "topics": [
+      "merge conflict*",
+      "merge*",
+      "rebase*",
+      "squash*",
+      "combin*",
+      "join*",
+      "union",
+      "monorepo",
+      "consolidat*",
+      "dedup*",
+      "unify*",
+      "cherry-pick*"
+    ],
+    "series": [
+      "Dragon Ball Z",
+      "Dragon Ball Super",
+      "Dragon Ball GT"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fusion_Dance",
+      "https://en.wikipedia.org/wiki/Dragon_Ball_Z"
+    ],
+    "suits": [
+      "P09",
+      "P23",
+      "N23",
+      "N24",
+      "M04",
+      "M29",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "secret-test",
+    "name": "The test behind the test",
+    "what": "The mentor or proctor sets an impossible test, two bells for three students, a written exam with a terrifying last question, an expulsion threat, and the real test was something else entirely: teamwork, nerve or honesty.",
+    "cues": [
+      "a mentor holding up two little bells on strings",
+      "three students looking at each other",
+      "an exam hall full of sweating students",
+      "a proctor smiling knowingly"
+    ],
+    "jokeHandles": [
+      "in panel 1 the mentor dangles two bells for three students; they fight each other for the bells, and in the last panel the one who shares the bell passes, because the real test was the code review all along",
+      "the student aces the impossible exam and the proctor says, dry, that the exam was not the test",
+      "the hidden test case was 'did anyone ask a question'",
+      "the expulsion threat turns out to be a logical ruse to get the tests written"
+    ],
+    "topics": [
+      "test plan*",
+      "exam*",
+      "quiz*",
+      "assessment*",
+      "interview*",
+      "hidden test*",
+      "acceptance test*",
+      "criteria",
+      "grading",
+      "eval*",
+      "rubric",
+      "trick question*"
+    ],
+    "series": [
+      "Naruto",
+      "My Hero Academia",
+      "Hunter x Hunter"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Secret_Test_of_Character",
+      "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+      "https://en.wikipedia.org/wiki/Kakashi_Hatake"
+    ],
+    "suits": [
+      "P19",
+      "P28",
+      "P35",
+      "M06",
+      "P06",
+      "M04",
+      "M29",
+      "M12"
+    ]
+  },
+  {
+    "id": "wanted-poster-bounty",
+    "name": "The wanted poster bounty",
+    "what": "Every time the crew causes trouble their wanted posters go up with bigger bounties, and the crew compares the numbers like scores, while one member's poster shows the wrong face entirely.",
+    "cues": [
+      "a wall of wanted posters with huge numbers",
+      "crewmates comparing posters and bragging",
+      "one poster with a silly scribbled face",
+      "a marine officer pasting up a new one"
+    ],
+    "jokeHandles": [
+      "in panel 1 a crewmate's wanted poster has a blurry scribble for a face; the crew brags about bounties, and in the last panel the scribble gets the biggest number, because the bug bounty was paid to the anonymous reporter",
+      "the captain's bounty triples and the navigator asks, dry, whether any of it comes with money",
+      "the crew's posters are ranked like a priority queue",
+      "the bounty goes up every time someone opens a duplicate issue"
+    ],
+    "topics": [
+      "bounty",
+      "bug bounty",
+      "issue*",
+      "reward*",
+      "price*",
+      "cost*",
+      "billing",
+      "wanted",
+      "reputation",
+      "rank*",
+      "priority",
+      "p0"
+    ],
+    "series": [
+      "One Piece",
+      "Gintama"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wanted_Poster",
+      "https://en.wikipedia.org/wiki/Sanji_(One_Piece)"
+    ],
+    "suits": [
+      "M01",
+      "N23",
+      "P08",
+      "P03",
+      "P39"
+    ]
+  },
+  {
+    "id": "big-eater-feast",
+    "name": "The bottomless appetite",
+    "what": "The hero eats a mountain of food at superhuman speed, plates stacking to the ceiling and belly ballooning, while the restaurant owner watches the bill grow in horror.",
+    "cues": [
+      "a tower of empty plates taller than the table",
+      "a hero with a comically swollen belly",
+      "a chef sweating behind a long bill",
+      "a teammate guarding his own plate"
+    ],
+    "jokeHandles": [
+      "in panel 1 the hero orders 'just one more plate'; plates stack for three panels, and in the last panel the restaurant runs out of plates and crashes, because nobody freed the old ones",
+      "the hero clears the whole buffet and his friend says, dry, that the memory leak has nothing on him",
+      "the feast is a single process eating every byte of RAM",
+      "the hero's appetite is the garbage collector, in reverse"
+    ],
+    "topics": [
+      "memory",
+      "ram",
+      "cache*",
+      "consum*",
+      "allocat*",
+      "oom",
+      "out of memory",
+      "memory leak*",
+      "footprint",
+      "bloat*",
+      "heap",
+      "garbage collect*"
+    ],
+    "series": [
+      "One Piece",
+      "Dragon Ball Z",
+      "Toriko",
+      "Naruto"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Big_Eater",
+      "https://en.wikipedia.org/wiki/Monkey_D._Luffy",
+      "https://allthetropes.org/wiki/Food_Porn"
+    ],
+    "suits": [
+      "M01",
+      "N23",
+      "P08",
+      "P39"
+    ]
+  },
+  {
+    "id": "lost-swordsman",
+    "name": "The swordsman with no sense of direction",
+    "what": "The fearsome swordsman gets lost on a straight road, goes up when told down, and confidently leads everyone the wrong way while insisting that the town moved.",
+    "cues": [
+      "a swordsman marching confidently away from a signpost",
+      "signposts all pointing the other way",
+      "crewmates shouting from far behind",
+      "the swordsman popping up on a rooftop, baffled"
+    ],
+    "jokeHandles": [
+      "in panel 1 a signpost at a crossroads is visibly turned the wrong way; the swordsman marches off confidently, and in the last panel he arrives at the right place anyway, because the redirect was fixed",
+      "the swordsman insists he took the shortest path and the navigator says, dry, that he's back at the ship",
+      "every route the swordsman takes returns a 404",
+      "he follows the lookup table perfectly; the table is out of date"
+    ],
+    "topics": [
+      "routing",
+      "route*",
+      "router*",
+      "redirect*",
+      "path*",
+      "navigation",
+      "404",
+      "not found",
+      "dns",
+      "lookup",
+      "resolv*",
+      "wrong turn"
+    ],
+    "series": [
+      "One Piece",
+      "Ranma ½",
+      "Bleach"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/No_Sense_of_Direction",
+      "https://en.wikipedia.org/wiki/Roronoa_Zoro"
+    ],
+    "suits": [
+      "M05",
+      "M28",
+      "N18",
+      "P02",
+      "P03",
+      "M01",
+      "N23",
+      "P08"
+    ]
+  },
+  {
+    "id": "territory-technique",
+    "name": "The territory technique",
+    "what": "The strongest fighters can unfold their own pocket world around an opponent, a closed sphere where their rules apply and every attack is guaranteed to land, and the only counter is to unfold your own.",
+    "cues": [
+      "a dark sphere closing over a city street",
+      "a strange inner landscape inside the sphere",
+      "a fighter making a hand sign at its centre",
+      "the opponent realising the rules have changed"
+    ],
+    "jokeHandles": [
+      "in panel 1 the villain's sphere has a tiny gap in one wall; inside it, his rules beat the hero every time, and in the last panel the hero escapes through the gap, because the sandbox wasn't actually isolated",
+      "the villain unfolds his private world and the hero notes, dry, that it's just a virtualenv with mood lighting",
+      "two territory techniques clash and both collapse into a namespace conflict",
+      "inside the territory every test passes; outside, nothing does"
+    ],
+    "topics": [
+      "scope*",
+      "namespace*",
+      "sandbox*",
+      "container*",
+      "isolat*",
+      "boundary",
+      "closure*",
+      "context*",
+      "environment*",
+      "virtualenv*",
+      "jail",
+      "chroot"
+    ],
+    "series": [
+      "Jujutsu Kaisen",
+      "Bleach",
+      "Hunter x Hunter"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/domain-expansion",
+      "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_characters",
+      "https://allthetropes.org/wiki/Pocket_Dimension"
+    ],
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "P06",
+      "P19",
+      "P28"
+    ]
+  },
+  {
+    "id": "spirit-guardian",
+    "name": "The spirit guardian",
+    "what": "Each fighter has a powerful spirit figure that hovers behind them and fights on their behalf, and only other spirit users can see it, so to bystanders the fight looks like two people glaring.",
+    "cues": [
+      "a towering muscular spirit hovering behind its user",
+      "two spirits clashing in a blur of fists",
+      "bystanders seeing only two people glaring",
+      "the spirit mirroring its user's pose"
+    ],
+    "jokeHandles": [
+      "in panel 1 a faint spirit figure stands unnoticed behind the developer; the build keeps getting fixed by itself, and in the last panel the spirit is revealed as the background job that's been doing it all along",
+      "the hero's spirit guardian unleashes a hundred punches and the hero admits, dry, that he has no idea how it works",
+      "the spirit guardian is a sidecar process nobody else can see",
+      "two daemons fight over the same port, and only their users can tell"
+    ],
+    "topics": [
+      "daemon*",
+      "background job*",
+      "sidecar*",
+      "agent*",
+      "bot*",
+      "assistant",
+      "copilot",
+      "helper*",
+      "proxy",
+      "service worker*",
+      "watcher*",
+      "supervisor*"
+    ],
+    "series": [
+      "JoJo's Bizarre Adventure",
+      "Shaman King",
+      "Hunter x Hunter"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fighting_Spirit",
+      "https://knowyourmeme.com/memes/stand-cries-ora-ora-ora-muda-muda-muda"
+    ],
+    "suits": [
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "P09",
+      "P23",
+      "N23",
+      "N24"
+    ]
+  },
+  {
+    "id": "time-stop",
+    "name": "The time-stop power",
+    "what": "The villain stops time, the world freezes in inverted colours, he strolls around rearranging the scene, and when time starts again the hero finds a dozen knives (or a steamroller) already in the air.",
+    "cues": [
+      "the world frozen in inverted colours",
+      "raindrops hanging motionless",
+      "the villain strolling through the frozen scene",
+      "a clock with its hands stopped"
+    ],
+    "jokeHandles": [
+      "in panel 1 a wall clock reads 11:59; the villain freezes time to sneak in his change, and in the last panel the clock still reads 11:59 in the deploy log, because time-stopping broke every timestamp",
+      "the villain freezes time to win and the hero points out, dry, that he's just set a breakpoint",
+      "time stops, and everything that was mid-flight is now a hung request",
+      "the frozen world is the debugger, and the villain is stepping through line by line"
+    ],
+    "topics": [
+      "pause*",
+      "freeze*",
+      "breakpoint*",
+      "debugger",
+      "halt*",
+      "suspend*",
+      "sleep",
+      "clock*",
+      "timestamp*",
+      "time zone*",
+      "frozen",
+      "snapshot*"
+    ],
+    "series": [
+      "JoJo's Bizarre Adventure: Stardust Crusaders",
+      "JoJo's Bizarre Adventure"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Time_Stands_Still",
+      "https://knowyourmeme.com/memes/za-warudo-wryyyyy"
+    ],
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "M03",
+      "M05",
+      "M15",
+      "P09"
+    ]
+  },
+  {
+    "id": "menacing-standoff",
+    "name": "The menacing standoff",
+    "what": "Two rivals walk calmly toward each other, posing, while huge katakana sound effects float menacingly in the air and every bystander feels the pressure.",
+    "cues": [
+      "two fighters striding toward each other",
+      "giant floating 'ゴゴゴゴ' lettering",
+      "heavy cross-hatched shading on their faces",
+      "a bystander sweating behind a pillar"
+    ],
+    "jokeHandles": [
+      "in panel 1 a tiny yellow warning sign sits on the console; the rivals stride toward each other as the menace builds, and in the last panel the warning becomes a giant 'ゴゴゴゴ' alert filling the sky, because nobody fixed it",
+      "the two rivals reach each other in a cloud of menace and one says, dry, that he just came to ask about the pager rotation",
+      "the menace sound effects are the deprecation warnings, now floating in the air",
+      "neither rival will be the first to acknowledge the alert"
+    ],
+    "topics": [
+      "warning*",
+      "warn",
+      "alert*",
+      "severity",
+      "critical",
+      "danger*",
+      "pager*",
+      "on-call",
+      "incident*",
+      "error budget",
+      "escalat*",
+      "standoff"
+    ],
+    "series": [
+      "JoJo's Bizarre Adventure",
+      "JoJo's Bizarre Adventure: Stardust Crusaders"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/menacing",
+      "https://allthetropes.org/wiki/Menacing_Stroll",
+      "https://knowyourmeme.com/memes/oh-youre-approaching-me-jojo-approach"
+    ],
+    "suits": [
+      "P09",
+      "P23",
+      "N23",
+      "N24",
+      "N21",
+      "N05"
+    ]
+  },
+  {
+    "id": "last-second-entrance",
+    "name": "The hero arrives just in time",
+    "what": "Everything is lost, the villain raises a fist, and then a shout rings out, the dust parts, and the big hero lands in a crater with a grin: everything is fine now, because he's here.",
+    "cues": [
+      "a huge hero landing in a dusty crater",
+      "the villain's fist stopped mid-swing",
+      "rescued friends looking up in relief",
+      "a flying kick bursting through a wall"
+    ],
+    "jokeHandles": [
+      "in panel 1 a pager on the hero's belt is silent; disaster builds, and in the last panel it finally buzzes and he crashes in with the hotfix, grinning, because the alert was finally wired up",
+      "the hero bursts in to save the day and the friend says, dry, that the incident was resolved an hour ago",
+      "the dramatic entrance is the on-call engineer joining the call with his camera on",
+      "every rescue lands exactly one second before the timeout"
+    ],
+    "topics": [
+      "hotfix*",
+      "patch*",
+      "emergency",
+      "rescue*",
+      "recover*",
+      "incident*",
+      "on-call",
+      "pager*",
+      "urgent",
+      "fallback*",
+      "failover",
+      "last-minute fix"
+    ],
+    "series": [
+      "My Hero Academia",
+      "Naruto",
+      "One Piece",
+      "Dragon Ball Z"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Big_Damn_Heroes",
+      "https://knowyourmeme.com/memes/deku-playing-with-his-mother-watashi-wa-kita",
+      "https://allthetropes.org/wiki/Dynamic_Entry"
+    ],
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "P19",
+      "P28",
+      "P35",
+      "M04"
+    ]
+  },
+  {
+    "id": "to-be-continued",
+    "name": "The to-be-continued cliffhanger",
+    "what": "Right at the climax, the frame freezes, a wobbly arrow reading 'To Be Continued' slides in, and next week's preview promises something that never quite happens.",
+    "cues": [
+      "a frozen frame tinted sepia",
+      "a wobbly 'TO BE CONTINUED' arrow",
+      "a character frozen mid-scream",
+      "a next-episode title card"
+    ],
+    "jokeHandles": [
+      "in panel 1 a pull request is labelled 'Part 1 of 3'; the climax builds, and in the last panel the frame freezes and the arrow reads 'TO BE CONTINUED IN PART 2', because it's a stacked PR",
+      "the hero is about to reveal the fix and the narrator says, dry, that it'll be in next week's episode",
+      "the next-episode preview is the TODO list, read with great drama",
+      "the cliffhanger is a draft PR that has been 'to be continued' for six months"
+    ],
+    "topics": [
+      "wip",
+      "draft*",
+      "part 1",
+      "part one",
+      "follow-up*",
+      "todo",
+      "stacked pr*",
+      "continued",
+      "pagination",
+      "cursor*",
+      "next page",
+      "to be continued"
+    ],
+    "series": [
+      "JoJo's Bizarre Adventure",
+      "Dragon Ball Z",
+      "One Piece",
+      "Naruto"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/To_Be_Continued",
+      "https://knowyourmeme.com/memes/to-be-continued",
+      "https://allthetropes.org/wiki/Next_Episode_Preview"
+    ],
+    "suits": [
+      "N05",
+      "M04",
+      "M29",
+      "M12",
+      "M17"
+    ]
+  },
+  {
+    "id": "sports-special-move",
+    "name": "The named special shot",
+    "what": "Every sports star has a named signature shot, a vanishing serve, a figure-eight punch, a ball that curves around the keeper, unveiled with a shout and a burst of special-effect lines that bend the laws of physics.",
+    "cues": [
+      "a ball trailing fire and splitting into copies",
+      "a player striking a dramatic pose mid-swing",
+      "the opponent's eyes popping",
+      "the shot's name in huge lettering"
+    ],
+    "jokeHandles": [
+      "in panel 1 the ace scribbles a special shot's diagram on a whiteboard, with one arrow pointing backward; the shot misses twice, and in the last panel it lands, because the edge case is finally handled",
+      "the ace unveils his secret shot with a roar and the coach says, dry, that it's a normal pass with extra steps",
+      "every special move is a custom override that only works in one stadium",
+      "the special shot has a name longer than the match"
+    ],
+    "topics": [
+      "special case*",
+      "edge case*",
+      "custom*",
+      "override*",
+      "hack*",
+      "workaround*",
+      "one-off",
+      "special-case*",
+      "special handling",
+      "quirk*",
+      "corner case*",
+      "exception*"
+    ],
+    "series": [
+      "The Prince of Tennis",
+      "Captain Tsubasa",
+      "Hajime no Ippo",
+      "Kuroko's Basketball"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Signature_Move",
+      "https://allthetropes.org/wiki/The_Prince_of_Tennis",
+      "https://allthetropes.org/wiki/Hajime_no_Ippo"
+    ],
+    "suits": [
+      "M23",
+      "P09",
+      "P11",
+      "P23",
+      "N23",
+      "N24",
+      "N12"
+    ]
+  },
+  {
+    "id": "straight-man-retort",
+    "name": "The straight man's retort",
+    "what": "In the middle of the comic chaos, the one sane member of the group delivers a furious, perfectly timed correction at full volume, sometimes with a smack of a rolled-up magazine.",
+    "cues": [
+      "a bespectacled straight man mid-yell with a pointing finger",
+      "the goofball frozen mid-nonsense",
+      "a huge retort in jagged lettering",
+      "a rolled-up magazine in hand"
+    ],
+    "jokeHandles": [
+      "in panel 1 the goofball writes 'recieve' on a giant banner; the chaos escalates, and in the last panel the straight man storms in and fixes the typo with one furious red marker, like the linter he is",
+      "the goofball proposes rewriting everything in a new language and the straight man says, dry, that the bug is a missing semicolon",
+      "every one of the straight man's retorts is a review nit, shouted",
+      "the straight man becomes the team's formatter, and the chaos is finally indented"
+    ],
+    "topics": [
+      "lint*",
+      "linter",
+      "style",
+      "nit*",
+      "nitpick*",
+      "correction*",
+      "fix typo",
+      "typo*",
+      "grammar",
+      "format*",
+      "prettier",
+      "review nit*"
+    ],
+    "series": [
+      "Gintama",
+      "Bobobo-bo Bo-bobo",
+      "The Disastrous Life of Saiki K."
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Straight_Man",
+      "https://allthetropes.org/wiki/Boke_and_Tsukkomi_Routine",
+      "https://allthetropes.org/wiki/Gintama"
+    ],
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28"
+    ]
+  }
+]

@@ -1,0 +1,383 @@
+{
+  "settings": [
+    {
+      "id": "waterfall",
+      "label": "a mountain training ground under a waterfall",
+      "examples": [
+        "a student meditating cross-legged under a pounding waterfall",
+        "a tiny old master perched on a boulder sipping tea",
+        "logs and boulders strung up as training weights on a cliff ledge",
+        "a tally of training days scratched into a rock face"
+      ],
+      "words": [
+        "waterfall",
+        "training ground*",
+        "training camp",
+        "mountain",
+        "cliff*",
+        "boulder*",
+        "meditat*",
+        "dojo",
+        "secluded",
+        "hermit*",
+        "sparring",
+        "training montage"
+      ]
+    },
+    {
+      "id": "arena",
+      "label": "a martial-arts tournament arena",
+      "examples": [
+        "a cracked stone fighting ring under stadium lights",
+        "a giant bracket board with names crossed out in red",
+        "an announcer's booth with a microphone on a stand",
+        "packed stands waving banners and a referee at the ring's edge"
+      ],
+      "words": [
+        "tournament",
+        "arena",
+        "fighting ring",
+        "bracket*",
+        "stadium",
+        "coliseum",
+        "colosseum",
+        "championship",
+        "final round",
+        "semifinal*",
+        "quarterfinal*",
+        "fight card"
+      ]
+    },
+    {
+      "id": "shipdeck",
+      "label": "a pirate ship's deck on the open sea",
+      "examples": [
+        "a grinning figurehead at the prow cutting through the waves",
+        "a skull-and-crossbones flag snapping in the wind",
+        "a crow's nest high on the mast with a lookout",
+        "a galley hatch with smoke and the smell of cooking drifting up"
+      ],
+      "words": [
+        "ship",
+        "deck",
+        "pirate*",
+        "sail*",
+        "crew",
+        "mast",
+        "prow",
+        "figurehead",
+        "voyage",
+        "open sea",
+        "harbor",
+        "harbour"
+      ]
+    },
+    {
+      "id": "villagegate",
+      "label": "a hidden ninja village's great gate",
+      "examples": [
+        "two huge wooden gate doors with a red emblem painted on each",
+        "a pair of bored gate guards at a little check-in booth",
+        "a cliff of carved stone faces looming over the rooftops",
+        "a dirt road and tall trees leading out into the forest"
+      ],
+      "words": [
+        "village",
+        "gate",
+        "gates",
+        "ninja",
+        "shinobi",
+        "hidden village",
+        "checkpoint",
+        "guard post",
+        "watchtower",
+        "mission",
+        "ninja scroll*",
+        "forest"
+      ]
+    },
+    {
+      "id": "barracks",
+      "label": "a spirit-swordsmen's barracks",
+      "examples": [
+        "white-walled squad barracks with a big numbered banner over the door",
+        "rows of swordsmen in black robes training in a courtyard",
+        "a captain's long white coat hanging on a peg",
+        "a wooden practice yard with bamboo swords on a rack"
+      ],
+      "words": [
+        "barracks",
+        "squad*",
+        "squad barracks",
+        "captain*",
+        "lieutenant*",
+        "reaper*",
+        "swordsm*",
+        "black robe*",
+        "afterlife",
+        "courtyard",
+        "garrison",
+        "corps"
+      ]
+    },
+    {
+      "id": "academyyard",
+      "label": "a hero academy's training yard",
+      "examples": [
+        "a huge outdoor testing ground with a mock city block",
+        "students in matching training uniforms lined up for a test",
+        "a scoreboard tallying first-day test results",
+        "a giant robot target looming over the obstacle course"
+      ],
+      "words": [
+        "academy",
+        "hero school",
+        "hero academy",
+        "school yard",
+        "training yard",
+        "training field",
+        "entrance exam*",
+        "practical exam*",
+        "first-day test",
+        "obstacle course",
+        "mock city",
+        "students"
+      ]
+    },
+    {
+      "id": "nightstreet",
+      "label": "a demon hunter's night street",
+      "examples": [
+        "a lantern-lit old street under a full moon",
+        "wooden houses with shuttered windows and a lone noodle cart",
+        "rooftops where a hunter crouches with a sword drawn",
+        "drifting mist and a monstrous shadow at the end of the lane"
+      ],
+      "words": [
+        "night",
+        "street",
+        "alley*",
+        "lantern*",
+        "moonlight",
+        "full moon",
+        "demon*",
+        "curse*",
+        "hunt*",
+        "patrol*",
+        "midnight",
+        "monster*"
+      ]
+    },
+    {
+      "id": "gymcourt",
+      "label": "a high-school gym court",
+      "examples": [
+        "a polished basketball court with a buzzer clock over the hoop",
+        "a volleyball net with the bench on its feet behind it",
+        "a scoreboard showing a one-point gap",
+        "the coach on the bench with a clipboard and a whistle"
+      ],
+      "words": [
+        "gym",
+        "gymnasium",
+        "court",
+        "basketball",
+        "volleyball",
+        "volleyball net",
+        "hoop",
+        "scoreboard",
+        "buzzer",
+        "bench",
+        "buzzer-beater",
+        "nationals"
+      ]
+    },
+    {
+      "id": "duelstadium",
+      "label": "a card-duel stadium",
+      "examples": [
+        "two raised duel platforms facing each other across the arena",
+        "giant holographic monsters towering over the duelists",
+        "life-point counters on huge screens",
+        "a crowd cheering from tiered stands"
+      ],
+      "words": [
+        "duel*",
+        "card game*",
+        "card deck",
+        "trap card",
+        "card draw",
+        "life points",
+        "monster card*",
+        "stadium",
+        "duel disk*",
+        "trading card",
+        "tcg",
+        "booster pack*"
+      ]
+    },
+    {
+      "id": "kitchenarena",
+      "label": "a cooking-duel kitchen arena",
+      "examples": [
+        "two gleaming cooking stations facing each other on a stage",
+        "a panel of three judges at a long table",
+        "a giant scoreboard and a countdown clock",
+        "a roaring crowd in tiered stands around the kitchen"
+      ],
+      "words": [
+        "kitchen",
+        "cooking duel",
+        "cook-off",
+        "cookoff",
+        "chef*",
+        "judge*",
+        "recipe*",
+        "dish*",
+        "ingredient*",
+        "tasting",
+        "plating",
+        "culinary"
+      ]
+    },
+    {
+      "id": "ramenstand",
+      "label": "a little ramen stand",
+      "examples": [
+        "a cloth curtain over a tiny counter with four stools",
+        "steaming bowls of noodles stacked high in front of one hungry customer",
+        "a cheerful old cook behind the counter with a ladle",
+        "a paper lantern swinging outside at dusk"
+      ],
+      "words": [
+        "ramen",
+        "noodle*",
+        "noodle stand",
+        "food stall",
+        "food cart",
+        "ramen counter",
+        "stools",
+        "bowl*",
+        "diner",
+        "eatery",
+        "lunch",
+        "snack*"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "label": "a school rooftop",
+      "examples": [
+        "a chain-link fence around the edge of a school rooftop",
+        "a water tower and a door to the stairwell",
+        "a student lying back watching the clouds roll by",
+        "a city skyline at sunset behind two rivals facing off"
+      ],
+      "words": [
+        "rooftop",
+        "roof",
+        "school roof",
+        "fence",
+        "water tower",
+        "skyline",
+        "sunset",
+        "cloud-watching",
+        "lunch break",
+        "showdown",
+        "confrontation",
+        "high school"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "mission desk",
+      "mission office",
+      "registration desk",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "briefing room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "faculty room",
+      "teachers' room",
+      "principal's office",
+      "chief's office",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "hero agency",
+      "agency office",
+      "squad office",
+      "association office",
+      "headquarters",
+      "control room",
+      "console*",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "mission report*",
+      "mission rank*",
+      "hero license*",
+      "license renewal*",
+      "written exam*",
+      "exam paper*",
+      "ranking report*",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "duty roster*",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "sign-off sheet*"
+    ]
+  }
+}
