@@ -320,6 +320,37 @@ export const STYLES: Style[] = [
     lettering:
       'clean anime-style balloons, glowing fantasy status windows as captions, hand-drawn sound effects in the art',
   },
+  // Retro video game's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'retro-eightbit',
+    name: '8-bit game comic',
+    family: 'webcomic',
+    prompt:
+      '8-bit video game role-playing game drawn as a pixel-art comic page, chunky square pixels in a limited palette of about sixteen flat colors with no gradients, big-headed sprite characters with bold black pixel outlines and big readable eyes, tile-based grass, stone and water backgrounds in repeating pixel tiles, each panel framed like an old game screen with a thick border, simple blocky pixel effects for spells, hits and treasure sparkles, strong clear silhouettes',
+    palettes: ['limited', 'full-color'],
+    moods: ['quest', 'level up', 'boss fight', 'retro', 'retro-rpg'],
+    lettering:
+      'pixel-font dialogue in black text windows with a white border, menu boxes with a pointing arrow cursor, item names and damage numbers popping up in pixel digits, big blocky pixel sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat color field with a row of pixel tiles, kept sharp',
+      detailed: 'Detailed background in repeating pixel tiles that stays quieter than the sprites',
+    },
+  },
+  {
+    id: 'retro-sixteenbit',
+    name: '16-bit game comic',
+    family: 'webcomic',
+    prompt:
+      '16-bit video game role-playing game drawn as a pixel-art comic page, crisp detailed pixels in a rich palette with dithered shading, expressive sprite characters with larger proportions and clear faces, lush tile-based towns, forests and dungeons with layered backgrounds, bright pixel spell effects and glowing treasure, battle panels framed like a turn-based menu screen, clean panel borders',
+    palettes: ['full-color'],
+    moods: ['quest', 'level up', 'boss fight', 'epic', 'retro-rpg'],
+    lettering:
+      'pixel-font dialogue in blue gradient text windows with a silver border, menu boxes with a hand cursor, item names and damage numbers popping up in pixel digits, big pixel sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat color field with a few pixel tiles, kept sharp',
+      detailed: 'Detailed background in layered pixel tiles that stays quieter than the sprites',
+    },
+  },
   {
     id: 'pixel-16bit',
     name: 'Pixel comic',

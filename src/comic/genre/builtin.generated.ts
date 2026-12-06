@@ -26,6 +26,12 @@ import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m11 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
+import f11_0 from '../../../genres/retro-rpg/archetypes.json' with { type: 'json' };
+import f11_1 from '../../../genres/retro-rpg/casting.json' with { type: 'json' };
+import f11_2 from '../../../genres/retro-rpg/settings.json' with { type: 'json' };
+import f11_3 from '../../../genres/retro-rpg/staples.json' with { type: 'json' };
+import f11_4 from '../../../genres/retro-rpg/memes.json' with { type: 'json' };
+import f11_5 from '../../../genres/retro-rpg/presentation.json' with { type: 'json' };
 import m12 from '../../../genres/space-opera/genre.md' with { type: 'text' };
 import f12_0 from '../../../genres/space-opera/archetypes.json' with { type: 'json' };
 import f12_1 from '../../../genres/space-opera/casting.json' with { type: 'json' };
@@ -49,7 +55,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'noir-detective', manifest: m8, files: {  } },
   { dir: 'pirates', manifest: m9, files: {  } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
-  { dir: 'retro-rpg', manifest: m11, files: {  } },
+  { dir: 'retro-rpg', manifest: m11, files: { 'archetypes.json': f11_0, 'casting.json': f11_1, 'settings.json': f11_2, 'staples.json': f11_3, 'memes.json': f11_4, 'presentation.json': f11_5 } },
   { dir: 'space-opera', manifest: m12, files: { 'archetypes.json': f12_0, 'casting.json': f12_1, 'settings.json': f12_2, 'staples.json': f12_3, 'memes.json': f12_4, 'presentation.json': f12_5 } },
   { dir: 'superhero', manifest: m13, files: {  } },
   { dir: 'wild-west', manifest: m14, files: {  } },

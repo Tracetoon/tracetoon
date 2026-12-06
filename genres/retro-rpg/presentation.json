@@ -1,0 +1,2505 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "beastfolk": {
+      "bodyNote": "an upright two-armed, two-legged body whose described animal features (ears, a tail, a muzzle, fur, horse legs) are drawn bold and clearly visible at page size, nothing else added",
+      "flagSpeciesWords": false
+    },
+    "monster": {
+      "bodyNote": "a round-edged sprite-style monster exactly as described (a blob, a walking plant, a living object, a bony figure), comic rather than scary, never gory, with no human clothing unless described",
+      "flagSpeciesWords": false
+    },
+    "mascot": {
+      "bodyNote": "a small rounded mascot creature with a big head and simple shapes, exactly as described, with no realistic anatomy",
+      "flagSpeciesWords": false
+    },
+    "creature": {},
+    "machine": {
+      "bodyNote": "exactly the machine body described (a robot, a clockwork doll, a construct), with visible joints and plates, no skin and no face unless described",
+      "flagSpeciesWords": false
+    },
+    "vehicle": {
+      "bodyNote": "exactly the vehicle described (an airship, a sailing ship, a wagon), at true scale beside the people, with no face unless described",
+      "flagSpeciesWords": false
+    },
+    "spirit": {
+      "bodyNote": "a glowing summoned spirit exactly as described, semi-solid with a soft bright outline, at the scale described",
+      "flagSpeciesWords": false
+    },
+    "object": {
+      "bodyNote": "exactly the object described (a chest, a crystal, a sword), with no arms, no legs and no face unless described",
+      "flagSpeciesWords": false
+    },
+    "dual": {
+      "bodyNote": "in the form described, with only the traits described",
+      "flagSpeciesWords": true
+    }
+  },
+  "speciesWords": [
+    "lizard*",
+    "reptilian",
+    "saurian",
+    "dragonkin",
+    "dragonfolk",
+    "avian",
+    "birdman",
+    "fishman",
+    "amphibian",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "ratfolk",
+    "rat-folk",
+    "beastman",
+    "beastmen",
+    "beastfolk",
+    "kemonomimi",
+    "anthro",
+    "anthropomorphic",
+    "elf",
+    "elves",
+    "elven",
+    "half-elf",
+    "dwarf",
+    "dwarves",
+    "dwarven",
+    "goblin*",
+    "orc",
+    "orcs",
+    "imp",
+    "imps",
+    "demon*",
+    "slime*",
+    "golem*",
+    "android*",
+    "cyborg*",
+    "skeleton*",
+    "undead",
+    "centaur*",
+    "esper*"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "A young adult hero drawn as a game character with a big head and a sturdy little body: a mop of brown hair under a plain silver circlet, a short sky-blue tunic belted at the waist, a short orange travelling cape flapping behind, a round wooden shield with an iron rim on one arm and a straight sword held point-down in the other hand. Mouth closed, big expressive eyes, mid-nod.",
+      "notOnPage": [
+        "a green pointed cap, a green tunic and a crested blue shield together (one famous silent hero’s exact look)",
+        "spiky red hair with a katana and a red bandana together (one famous silent swordsman’s exact look)",
+        "a speech balloon of words coming from the hero",
+        "an open mouth mid-speech"
+      ],
+      "look": "Design recipe: big-headed young hero with a plain silver circlet, a sky-blue tunic, an orange cape, a round iron-rimmed shield and a straight sword held point-down, mouth closed, nodding. Beside him, a two-answer question box.",
+      "core": "The chosen hero of a small kingdom never says a word: a nod, a shrug and a raised sword carry every conversation, while kings, villagers and companions talk enough for three and assume the hero agreed.",
+      "variants": [
+        "Wordless knight of a small kingdom whose companions finish all the sentences",
+        "Quiet village kid sent off on a sixteenth birthday who nods yes to everything the king asks",
+        "Silent spiky-haired swordsman who says everything with facial expressions"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://allthetropes.org/wiki/Heroic_Mime",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+        "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+        "https://en.wikipedia.org/wiki/Silent_protagonist",
+        "https://en.wikipedia.org/wiki/Crono_(Chrono_Trigger)",
+        "note: v1 decides one body (circlet, sky-blue tunic, orange cape, round shield); the silence is shown by the closed mouth and the nod, and the famous green-capped and red-haired silent heroes are listed in notOnPage"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A small, slight caster drawn as a game character: a long loose plum robe with wide sleeves that hide the hands, and a tall pointed straw-coloured hat with a wide drooping brim. Under the brim the face is solid black shadow with two round glowing amber eyes and nothing else. A short wooden staff with a round knob on top.",
+      "notOnPage": [
+        "a blue robe with a yellow pointed hat and yellow eyes together (the original class sprite’s exact colours)",
+        "a blue coat, striped trousers and a patched pointed hat together (one shy little mage’s exact outfit)",
+        "a visible nose, mouth, hair or skin under the hat brim",
+        "a skull face, flames for a face, anything frightening",
+        "a long white wizard beard"
+      ],
+      "look": "Design recipe: small figure in a long plum robe with sleeves that hide the hands, a tall pointed straw-coloured hat with a drooping brim, a face of black shadow with two glowing amber eyes, a knobbed wooden staff.",
+      "core": "The party’s attack caster can rain fire, ice and lightning on any battlefield, yet hides a shy, polite personality under a hat so wide that nobody has ever seen more of the face than two glowing eyes.",
+      "variants": [
+        "Shy little caster who apologises to every monster before setting it on fire",
+        "Grumpy veteran caster who complains about the cost of every spell and casts it anyway",
+        "Apprentice whose eyes glow brighter the more nervous she gets, which is always"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Black_Mage_(Final_Fantasy)",
+        "https://en.wikipedia.org/wiki/Vivi_Ornitier",
+        "https://finalfantasy.fandom.com/wiki/Black_Mage_(job)",
+        "note: v1 decides one body (plum robe, straw-coloured hat, amber eyes) so the shadow-and-eyes nod reads while the class sprite’s blue-and-yellow scheme stays out"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A lean adult swashbuckler mage in a long crimson cloak over light chain armour, a wide-brimmed crimson cavalier hat with one huge cream feather sweeping back, a neat dark ponytail, a slim rapier at the hip and a leather spellbook clipped to the belt beside it, one hand lifted with a spark of magic.",
+      "notOnPage": [
+        "long white hair under a red feathered hat with a red cloak together (the original class sprite’s exact look)",
+        "a full suit of heavy plate armour",
+        "a pirate’s skull-and-crossbones hat",
+        "a wizard’s staff in place of the rapier"
+      ],
+      "look": "Design recipe: lean adult in a crimson cloak over chain mail, a crimson cavalier hat with a huge cream feather, a dark ponytail, a slim rapier and a spellbook at the belt.",
+      "core": "A dashing jack-of-all-trades in a plumed hat can cast healing spells, cast attack spells and swing a sword, but never the best version of any of them, and is fiercely proud of being second-best at everything.",
+      "variants": [
+        "Swashbuckling generalist who duels with a rapier and patches up allies between thrusts",
+        "Stat-obsessed tactician who has worked out the exact rules of every spell and corrects the wizards",
+        "Retired duellist who casts two small spells at once because one big one bores him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Red_Mage_(Final_Fantasy)",
+        "https://finalfantasy.fandom.com/wiki/Red_Mage",
+        "https://en.wikipedia.org/wiki/8-Bit_Theater",
+        "note: v1 decides one body (crimson cloak, cream feather, dark ponytail); the class sprite’s long white hair is left out"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A short teen knight drawn as a game character with a big head: oversized pale-green plate armour that hangs a little loose, and a round bulb-shaped helmet that rises to a curled point on top, its face opening showing big determined eyes. A sword nearly as long as the knight is dragged along the ground in both hands, and a dented wooden practice shield is slung on the back.",
+      "notOnPage": [
+        "one famous young knight’s exact armour colours with a bulb helmet",
+        "a vegetable costume, leaves sprouting from the helmet",
+        "a grown adult body",
+        "a closed visor hiding the eyes"
+      ],
+      "look": "Design recipe: short teen in loose pale-green plate, a round bulb-shaped helmet with a curled tip, big determined eyes, a too-long sword dragged on the ground, a dented practice shield on the back.",
+      "core": "A young knight-in-training in hand-me-down armour and a round helmet with a pointed tip can barely lift a sword and loses to slimes, yet everyone who has read the old legends knows that at the very top level this humble class becomes the strongest in the world.",
+      "variants": [
+        "Orphan apprentice knight who insists the humble class is secretly the best and is technically right",
+        "Tiny squire who trains every night with a sword taller than she is",
+        "Veteran of the bottom rank who reached the top level and now looks bored in every battle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Onion_Knight_(job)",
+        "https://en.wikipedia.org/wiki/Final_Fantasy_III",
+        "https://finalfantasy.fandom.com/wiki/Freelancer",
+        "note: v1 decides one body (pale-green loose plate, bulb helmet with a curled tip); the helmet is armour, never a vegetable costume"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "A broad, stocky adult warrior drawn as a game character: chunky steel plate painted forest green with huge round shoulder guards, a heavy broadsword resting on one shoulder and a kite shield on the other arm, a mop of wild brown hair and no helmet. Tucked under one arm, a tall polished helmet with a big white plume that he is not wearing yet.",
+      "notOnPage": [
+        "spiky red hair with red-and-blue plate together (the original class sprite)",
+        "a horned barbarian helmet",
+        "the plumed helmet worn on his head with a long cape (that is the promised future look)",
+        "a bare chest"
+      ],
+      "look": "Design recipe: stocky adult in forest-green plate with huge round shoulder guards, wild brown hair, a broadsword on one shoulder, a kite shield, a plumed helmet tucked under one arm.",
+      "core": "The party’s front-line warrior has the most hit points, the heaviest sword and an unshakeable belief that after one more trial he will be promoted into a taller, shinier knight with a cape and a plume, and he talks about it every single battle.",
+      "variants": [
+        "Broad-shouldered front-liner who keeps a drawing of his future knight armour folded in his boot",
+        "Freshly promoted knight two heads taller than last week who keeps bumping into doorframes",
+        "Grizzled warrior who turned down the promotion because she likes her old dented armour"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Warrior_(Final_Fantasy)",
+        "https://finalfantasy.fandom.com/wiki/Class_change",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+        "https://fireemblem.fandom.com/wiki/Promotion",
+        "https://fireemblem.fandom.com/wiki/Master_Seal",
+        "note: v1 decides the before look (bare head, plumed helmet carried, not worn) so the promotion stays a payoff"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A young teen trainer drawn as a game character: a sleeveless olive vest over a white T-shirt, knee-length shorts, chunky sneakers, an orange cap with a white front panel worn backwards, a small backpack, and a belt of six round capture balls (orange top half, white bottom half, a big button in the middle) at the hip. One arm is drawn back, throwing a capture ball.",
+      "notOnPage": [
+        "a red-and-white cap with a red vest and jeans together (one famous trainer’s exact look)",
+        "red-topped capture balls with a black band (one franchise’s exact ball)",
+        "a yellow electric mouse on the shoulder",
+        "a rival’s spiky brown hair and purple shirt"
+      ],
+      "look": "Design recipe: young teen in an olive vest, white T-shirt, shorts, sneakers and a backwards orange cap, a small backpack, a belt of orange-and-white capture balls, mid-throw.",
+      "core": "A young trainer leaves home on the first morning of the journey with one partner monster and a belt of capture balls, determined to befriend, collect and train every creature in the land and to beat the champion at the end of the road.",
+      "variants": [
+        "Cheerful rookie who sets off with one stubborn partner monster that will not ride in its ball",
+        "Methodical collector with a notebook entry for every creature who wants all of them",
+        "Kid from the next village who trains monsters to rescue a lost sibling"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9_Ball",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+        "https://en.wikipedia.org/wiki/Dragon_Warrior_Monsters",
+        "note: v1 decides one body (olive vest, backwards orange cap) and nods to the capture ball with a two-tone sphere and a button in original colours"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "A slim young adult prince drawn as a game character: a short teal tunic with light silver shoulder armour, a long crimson cape lined in gold, a narrow bronze circlet across the brow over short dark hair, and a slender silver sword raised high. Bold grid squares are drawn on the ground at his feet.",
+      "notOnPage": [
+        "blue hair with a gold tiara, a blue tunic and a red-lined cape together (one famous prince’s exact look)",
+        "a full crown and royal robes",
+        "a horse under him",
+        "heavy plate armour"
+      ],
+      "look": "Design recipe: slim young prince in a teal tunic with silver shoulder plates, a crimson cape, a bronze circlet over short dark hair, a slender sword raised, grid squares on the ground.",
+      "core": "A young prince with a circlet, a cape and a slender sword commands a whole army across a squared battle map one unit at a time, and must never fall himself, because the moment he does the whole campaign is lost.",
+      "variants": [
+        "Exiled prince who retakes his kingdom one battle map at a time",
+        "Farm-raised youth leading a liberation army who keeps talking enemy soldiers into joining",
+        "Swordsman leader of a ragtag force who speaks only through battle orders"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Marth",
+        "https://en.wikipedia.org/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light",
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Gaiden",
+        "https://en.wikipedia.org/wiki/Shining_Force:_The_Legacy_of_Great_Intention",
+        "note: v1 decides one body (teal tunic, crimson cape, bronze circlet, dark hair); the famous blue-haired prince is listed in notOnPage"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "An adult adventurer in a hooded travelling cloak of undyed wool over simple chain mail, with eight large coloured patches sewn across the cloak, one for each virtue. A big plain looped holy symbol in brass hangs on a chain across the chest. One hand holds a tall staff with a lantern hanging from the top; a thick clasped book is tucked under the other arm.",
+      "notOnPage": [
+        "a halo over the head",
+        "a red cross on a white tabard",
+        "a sword raised in triumph over a beaten foe",
+        "a crowd of townsfolk bowing"
+      ],
+      "look": "Design recipe: adult in a hooded undyed cloak with eight large coloured patches over chain mail, a big brass looped holy symbol on a chain, a lantern on a tall staff, a thick clasped book under one arm.",
+      "core": "A hero who wants to become a living example to the whole land is judged on eight virtues for everything they do, so every coin pocketed, every fib to a shopkeeper and every monster spared is quietly counted, and the hero cannot stop worrying about the score.",
+      "variants": [
+        "Wanderer who meditates at every shrine and returns the coins found in a dungeon chest",
+        "Hero-for-hire on the path to knighthood who must act honourably even toward the brigands",
+        "Do-gooder who counts every good deed on a long scroll and panics at a single fib"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ultima_IV:_Quest_of_the_Avatar",
+        "https://ultima.fandom.com/wiki/Avatar",
+        "https://ultima.fandom.com/wiki/Virtues",
+        "https://en.wikipedia.org/wiki/Quest_for_Glory_II:_Trial_by_Fire",
+        "https://questforglory.fandom.com/wiki/Hero",
+        "note: v1 decides one body (patched undyed cloak, brass looped symbol, lantern staff); the eight patches make the eight virtues readable at page size"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "An adult adventurer in a padded tunic over chain mail, a lantern hanging from the belt, a quill tucked behind one ear, and a long roll of squared graph paper unrolled across both arms, covered in big hand-drawn corridors, doors and arrows. Behind her, a stone corridor drawn in plain straight lines receding to a point, like an old first-person dungeon view.",
+      "notOnPage": [
+        "a modern tablet, a phone screen",
+        "a pirate treasure map with an X",
+        "a tiny unreadable scribble for a map (the drawn corridors are big and clear)",
+        "a wizard’s robe and pointed hat"
+      ],
+      "look": "Design recipe: adult in a padded tunic and mail, a lantern at the belt, a quill behind the ear, a long roll of graph paper with big drawn corridors held open, a straight-line stone corridor behind.",
+      "core": "The leader of a six-person party descending a ten-level maze sees the world one corridor at a time in flat first-person lines, and survives only because she maps every square, door and trap on a roll of graph paper nobody else may touch.",
+      "variants": [
+        "Veteran crawler who has mapped every floor under the castle and still carries a spare pencil",
+        "Young cartographer who chalks the map straight onto the dungeon floor",
+        "Grumpy party leader who trusts the graph paper more than the party"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wizardry:_Proving_Grounds_of_the_Mad_Overlord",
+        "https://en.wikipedia.org/wiki/Might_and_Magic_Book_One:_The_Secret_of_the_Inner_Sanctum",
+        "https://en.wikipedia.org/wiki/Etrian_Odyssey",
+        "note: v1 decides one body (padded tunic, lantern, quill, graph paper roll); the wire-line corridor behind her is the era nod"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A portly, cheerful adult merchant with a big curling moustache, a wrapped orange cloth cap, a teal tunic stretched over a round belly and baggy trousers, a short sword at the hip, and an enormous wooden-framed backpack stacked higher than his head with crates, clay pots, a rolled rug and a frying pan. A fat coin purse in one hand.",
+      "notOnPage": [
+        "one famous merchant’s exact green outfit, cap and backpack together",
+        "a top hat and suit (a modern banker look)",
+        "gold coins raining from the sky",
+        "a thin, wiry body"
+      ],
+      "look": "Design recipe: portly adult with a curling moustache, an orange wrapped cap, a teal tunic over a round belly, a towering backpack of crates and pots, a fat coin purse.",
+      "core": "A round, cheerful merchant with a big moustache sets out on the hero’s road not to slay the dark lord but to open the biggest shop in the land, and sizes up every dungeon as a supply route and every monster as a customer.",
+      "variants": [
+        "Apprentice weapon seller who leaves home to open his own shop and funds the whole journey",
+        "Merchant who founds a new town in the wilderness and keeps sending the party letters about it",
+        "Young shopkeeper who must repay a huge debt by the end of the week and sends adventurers to fetch her stock"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torneko",
+        "https://dragonquest.fandom.com/wiki/Torneko_Taloon",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+        "https://en.wikipedia.org/wiki/Recettear:_An_Item_Shop%27s_Tale",
+        "note: v1 decides one body (orange wrapped cap, teal tunic, towering backpack); the backpack is the nod and the colours are original"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A young adult swordsman with a shock of fiery red hair, soaked to the knees, in a sea-green sleeveless vest, light leather armour and a short cape plastered with green seaweed, holding a short sword and a small round shield, sand stuck to his boots and a broken ship’s plank under one arm.",
+      "notOnPage": [
+        "one famous adventurer’s exact silver breastplate and outfit",
+        "a pirate captain’s hat and eyepatch",
+        "a green pointed cap and green tunic",
+        "a dry, neat outfit (he has just washed ashore)"
+      ],
+      "look": "Design recipe: young swordsman with fiery red hair, soaked, a sea-green vest, leather armour, a seaweed-plastered cape, a short sword and round shield, a broken plank under one arm.",
+      "core": "A red-haired wandering swordsman sets sail for adventure and is shipwrecked at the start of every story, waking on a strange beach with nothing but a sword, and solves a whole island’s troubles before finding a boat out.",
+      "variants": [
+        "Wandering red-haired swordsman who keeps a travel journal of every island he has washed up on",
+        "Young hero swept overboard in a storm who wakes on an island that may be a dream",
+        "Castaway leader who organises the other survivors of the wreck into a working village"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://isu.fandom.com/wiki/Adol_Christin",
+        "https://en.wikipedia.org/wiki/Adol_Christin",
+        "https://en.wikipedia.org/wiki/Ys_VI:_The_Ark_of_Napishtim",
+        "https://en.wikipedia.org/wiki/Ys_VIII:_Lacrimosa_of_Dana",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening",
+        "note: v1 decides one body (red hair, sea-green vest, seaweed cape, plank); the red hair is the family nod and the outfit is original"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A small young teen with a round brown bob haircut, a long jumper with three wide horizontal bands of mustard yellow and teal, plain brown trousers and sturdy boots, holding out an open hand in a calm greeting. A big glowing red heart shape floats in the air just in front of the chest.",
+      "notOnPage": [
+        "a blue jumper with two magenta stripes (one famous kid’s exact look)",
+        "a knife, a stick held as a weapon",
+        "a defeated monster lying on the ground",
+        "piles of dust, crying monsters"
+      ],
+      "look": "Design recipe: small teen with a round brown bob, a long mustard-and-teal banded jumper, boots, an open hand held out, a big glowing red heart floating in front of the chest.",
+      "core": "A kid who tumbled into a land of monsters refuses to fight any of them: every battle becomes a conversation, a compliment, a joke and a mercy, until the monster that came to fight is laughing and waving goodbye.",
+      "variants": [
+        "Kid who fell into an underground monster kingdom and spares every monster on the way home",
+        "Student who recruits demons to the team by bargaining with them instead of fighting",
+        "Quiet kid who follows a rampaging hero around and collects the thanks of every creature the hero knocked flat"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Undertale",
+        "https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei",
+        "https://en.wikipedia.org/wiki/Moon:_Remix_RPG_Adventure",
+        "note: v1 decides one body (brown bob, mustard-and-teal banded jumper, floating heart); the famous blue-and-magenta jumper is left out"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "A lanky adult adventurer in a short tunic, a floppy mustard cap with one long feather, and a long brown coat whose pockets bulge impossibly: the end of a ladder, a fishing rod, a cooking pot and the head of a placid goat stick out. He holds up two unrelated items side by side, a pie and a coil of rope, about to combine them.",
+      "notOnPage": [
+        "a red feathered cap with a blue tunic together (one famous fairy-tale knight’s exact look)",
+        "a blond ponytail with a blue pirate coat together (one famous wannabe pirate’s exact look)",
+        "a rubber chicken with a pulley",
+        "a skeleton, a grave, any of his deaths"
+      ],
+      "look": "Design recipe: lanky adult in a floppy mustard cap with a long feather and a long brown coat with bulging pockets (a ladder, a fishing rod, a pot, a goat poking out), holding a pie and a rope side by side.",
+      "core": "A cheerful, slightly hapless adventurer solves every problem in the kingdom by picking up absolutely everything that is not nailed down, carrying a ladder, a pie and a live goat in his pockets, and combining them in ways nobody else would think of.",
+      "variants": [
+        "Young knight on a quest for three magic treasures who picks up every carrot in the kingdom on the way",
+        "Lowly ship janitor who saves the galaxy with a mop, a cartridge and a lot of luck",
+        "Would-be pirate who wins sword fights with insults and carries a whole shop in his coat"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/King%27s_Quest_I",
+        "https://en.wikipedia.org/wiki/Space_Quest_I",
+        "https://allthetropes.org/wiki/The_Many_Deaths_of_You",
+        "https://en.wikipedia.org/wiki/Guybrush_Threepwood",
+        "https://allthetropes.org/wiki/Hyperspace_Arsenal",
+        "note: v1 decides one body (mustard feathered cap, brown coat with impossible pockets); the three anchor heroes’ exact outfits and the famous chicken prop are listed in notOnPage"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A slight adult healer in a long white hooded robe with wide sleeves, the hood up, the hem and sleeve edges trimmed with a bold zigzag band of big crimson triangles, holding a slim white staff topped with a ring. A few strands of dark hair show under the hood, and a soft green healing sparkle rises from the staff.",
+      "notOnPage": [
+        "red hair under a white hood with red triangle trim (the original class sprite)",
+        "a nurse’s cap, a red cross symbol",
+        "a revealing robe",
+        "a halo, angel wings"
+      ],
+      "look": "Design recipe: slight adult in a long white hooded robe with a bold crimson triangle trim and wide sleeves, a slim white ring-topped staff, a green healing sparkle.",
+      "core": "The party’s healer in a white hooded robe keeps everyone standing through every battle, casts the revive spell before anyone else has noticed someone fell, and forgets, every single time, to heal herself.",
+      "variants": [
+        "Gentle hooded healer who scolds the party for every scratch",
+        "Archer-healer from the royal mage corps who prays when the spells run out",
+        "Teen twin healer who casts in perfect sync with her sibling"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/White_Mage_(Final_Fantasy)",
+        "https://finalfantasy.fandom.com/wiki/Rosa_Farrell",
+        "https://finalfantasy.fandom.com/wiki/Porom",
+        "note: v1 decides one body (white hooded robe, crimson triangle trim, dark hair); the trim is the nod and the class sprite’s red hair is left out"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A slim adult bard in a short embroidered plum doublet, a mustard cape thrown over one shoulder and a soft cap with a long green feather, cradling a small golden harp in one arm and strumming with the other hand. Big musical notes float up from the strings.",
+      "notOnPage": [
+        "a prince’s crown",
+        "an electric guitar, a microphone",
+        "a jester’s belled cap",
+        "a long white wizard beard"
+      ],
+      "look": "Design recipe: slim adult bard in a plum doublet, a mustard cape, a soft cap with a long green feather, a small golden harp, big musical notes rising.",
+      "core": "A travelling bard with a harp turns every battle into a performance, and the songs genuinely toughen armour, quicken blades and calm monsters, though the party would like, just once, a fight without accompaniment.",
+      "variants": [
+        "Lute-playing bard whose songs work like long-lasting spells on the whole party",
+        "Prince who prefers the harp to ruling and hides behind boulders in a fight",
+        "Wandering minstrel who knows a verse about every dungeon and sings it at the entrance"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Bard%27s_Tale_(1985_video_game)",
+        "https://finalfantasy.fandom.com/wiki/Bard_(Final_Fantasy_III)",
+        "https://finalfantasy.fandom.com/wiki/Edward_Chris_von_Muir",
+        "note: v1 decides one body (plum doublet, feathered cap, golden harp); the big notes make the songs readable at page size"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A lean young adult treasure hunter in a sleeveless sand-coloured vest over a loose white shirt, baggy brown trousers tucked into soft boots, a knotted green bandana tied across the forehead with long trailing tails, short spiky black hair, a short dagger and a coil of rope at the belt. One hand holds a stolen glittering jewel up high, with a grin.",
+      "notOnPage": [
+        "a blue bandana, a blue vest and grey hair together (one famous treasure hunter’s exact look)",
+        "a monkey-like tail",
+        "a burglar’s black eye mask and striped shirt",
+        "a pirate hat"
+      ],
+      "look": "Design recipe: lean young adult in a sand vest over a white shirt, a knotted green bandana with long tails, spiky black hair, a dagger and rope at the belt, a stolen jewel held high.",
+      "core": "A quick-fingered adventurer with a knotted bandana picks every lock, steals from every monster mid-battle and corrects anyone who calls him a thief: he is a treasure hunter, there is a difference, and he will explain it at length.",
+      "variants": [
+        "Bandana-wearing adventurer who robs only the empire and returns what he took from everyone else",
+        "Cocky young thief from a troupe of actors who kidnaps a princess who wanted to be kidnapped",
+        "Speedy burglar who acts first every turn and runs from every fight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Locke_Cole",
+        "https://en.wikipedia.org/wiki/Zidane_Tribal",
+        "https://en.wikipedia.org/wiki/Vivi_Ornitier",
+        "https://finalfantasy.fandom.com/wiki/Thief_(Final_Fantasy)",
+        "note: v1 decides one human body (green bandana, sand vest); the tailed thief variant stays a variant"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A huge, broad-shouldered adult martial artist with arms like tree trunks, a sleeveless rust-orange martial-arts top, a wide navy sash belt, loose trousers, wrapped forearms and shins, barefoot, with a shaved head and a thin moustache. Both fists are raised in a fighting stance.",
+      "notOnPage": [
+        "a long blond braid with a blue sleeveless top together (one famous monk-prince’s exact look)",
+        "a bare chest",
+        "a weapon in hand",
+        "the robes of a real religious order"
+      ],
+      "look": "Design recipe: huge adult martial artist in a sleeveless rust-orange top, a navy sash, wrapped forearms and shins, barefoot, shaved head and thin moustache, fists raised.",
+      "core": "A towering martial artist who traded a comfortable life for a mountain training ground punches, kicks and wrestles his way through every problem, including the ones that are clearly puzzles.",
+      "variants": [
+        "Runaway prince who gave up a throne for a mountain dojo and still lifts boulders for fun",
+        "Grandmaster of a monastery of fighting monks who counsels calm and then flattens the castle door",
+        "Wiry martial artist who fights barehanded because weapons slow her down"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Sabin_Rene_Figaro",
+        "https://en.wikipedia.org/wiki/Sabin_Rene_Figaro",
+        "https://finalfantasy.fandom.com/wiki/Yang_Fang_Leiden",
+        "https://finalfantasy.fandom.com/wiki/Monk_(job)",
+        "note: v1 decides one body (shaved head, rust-orange top, navy sash); the famous blond braid is left out"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A tall adult knight in sleek deep-violet plate armour with a dragon-scale texture and wing-shaped shoulder guards, a tall helmet with two long swept-back horns and a face guard, and a long lance with a yellow pennant held point-down. She crouches low, about to leap.",
+      "notOnPage": [
+        "dark-blue armour with a dragon-head helmet together (one famous dragoon’s exact look)",
+        "a red coat and wide hat over a rat-like face (one famous dragon knight’s exact look)",
+        "wings growing from the body",
+        "a dragon mount under her"
+      ],
+      "look": "Design recipe: tall adult in deep-violet dragon-scale plate with wing-shaped shoulder guards, a tall helmet with two swept-back horns, a long lance with a yellow pennant, crouched to leap.",
+      "core": "A spear-wielding knight in dragon-styled armour leaps so high in battle that she vanishes off the top of the page for a whole turn, then comes down with a devastating strike, usually just after the fight has ended.",
+      "variants": [
+        "Brooding childhood friend of the hero who keeps leaving the party and coming back with an apology",
+        "Long-coated knight from a rain-soaked kingdom who leaps higher than anyone alive",
+        "Last knight of a dragon-riding order who still jumps as if her wyvern were under her"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kain_Highwind",
+        "https://finalfantasy.fandom.com/wiki/Freya_Crescent",
+        "https://finalfantasy.fandom.com/wiki/Ricard_Highwind",
+        "https://finalfantasy.fandom.com/wiki/Dragoon_(job)",
+        "https://finalfantasy.fandom.com/wiki/Jump_(ability)",
+        "note: v1 decides one body (deep-violet plate, tall two-horned helmet); the horned helmet is the nod the brief asks for"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "A young teen summoner in a long hooded moss-green cape with a leaf pattern over a simple cream tunic, long dark hair tied with big wooden beads, and a short horn-shaped ornament on a headband at the forehead, holding up a glowing amber summoning stone in both hands. Behind her looms the huge shadowy silhouette of a horned beast.",
+      "notOnPage": [
+        "green hair with a green dress together (one famous summoner’s exact look)",
+        "a real horn growing from the forehead (it is an ornament on a headband)",
+        "a summoned beast drawn in one game’s exact design",
+        "a revealing outfit"
+      ],
+      "look": "Design recipe: young teen in a hooded moss-green leaf-pattern cape, a cream tunic, beaded dark hair, a horn ornament on a headband, a glowing amber stone held up, a giant beast silhouette behind.",
+      "core": "A small, young summoner who looks far too young for a battlefield calls down beasts of fire, ice and thunder bigger than the castle walls, and remembers to thank each one politely before it leaves.",
+      "variants": [
+        "Village summoner who grows up in the realm of the summoned beasts and returns far stronger",
+        "Tiny horned summoner who insists she is grown-up enough to run the whole party",
+        "Apprentice summoner with a pact with exactly one beast who calls it for everything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Rydia",
+        "https://finalfantasy.fandom.com/wiki/Eiko_Carol",
+        "https://finalfantasy.fandom.com/wiki/Summoner_(job)",
+        "https://finalfantasy.fandom.com/wiki/Summoned_monsters",
+        "note: v1 decides one body (moss-green cape, horn ornament on a headband, dark beaded hair); the summoned beast stays a shadow so no one game’s summon is copied"
+      ]
+    },
+    "M20": {
+      "base": "human",
+      "presentation": "A tall young adult paladin in gleaming white-and-silver plate armour with a long pale cape and a big round holy shield, short pale-gold hair and a calm, earnest face, a radiant sword held low. Beside him on a wooden stand stands a suit of jagged black spiked armour with a horned helmet, like an embarrassing old portrait.",
+      "notOnPage": [
+        "long silver hair with white plate and a winged crest together (one famous paladin’s exact look)",
+        "the black spiked armour worn on his body",
+        "a halo",
+        "glowing red eyes"
+      ],
+      "look": "Design recipe: tall young paladin in white-and-silver plate, a pale cape, a round holy shield, short pale-gold hair, a radiant sword held low; jagged black spiked armour on a stand beside him.",
+      "core": "A once-feared knight in black spiked armour has turned paladin in gleaming white plate and is now the gentlest, most apologetic hero in the kingdom, still wincing whenever anyone mentions what the old armour did.",
+      "variants": [
+        "Captain of the king’s air fleet who turns from his old orders and becomes a holy knight on a mountain top",
+        "Gentle paladin who still carries the cursed black blade wrapped in cloth on his back",
+        "Dark knight on the empire’s side who might one day come home"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cecil_Harvey",
+        "https://finalfantasy.fandom.com/wiki/Paladin_(job)",
+        "https://finalfantasy.fandom.com/wiki/Leon_(Final_Fantasy_II)",
+        "https://finalfantasy.fandom.com/wiki/Dark_Knight_(job)",
+        "note: v1 decides one body (white plate, short pale-gold hair) and shows the old dark armour on a stand, never worn"
+      ]
+    },
+    "M21": {
+      "base": "human",
+      "presentation": "A lean young adult swordsman with huge gravity-defying spiky ash-brown hair, a sleeveless charcoal top, one big steel pauldron on the left shoulder, baggy dark trousers and heavy boots, a long red scarf, and an enormous broadsword taller than himself. He is caught in a victory pose: the sword planted beside him, one fist raised.",
+      "notOnPage": [
+        "spiky blond hair with a single shoulder pauldron and a huge riveted broadsword together (one famous mercenary’s exact look)",
+        "glowing blue-green eyes",
+        "a sword drawn smaller than the man",
+        "a military uniform"
+      ],
+      "look": "Design recipe: lean young swordsman with huge spiky ash-brown hair, a sleeveless charcoal top, one steel pauldron, a red scarf, a broadsword taller than he is, in a victory pose.",
+      "core": "A spiky-haired mercenary swordsman carries a blade taller than he is, acts cool and distant in every conversation, and the instant any battle ends strikes a full heroic victory pose while the fanfare plays, no matter how small the win.",
+      "variants": [
+        "Brooding ex-soldier mercenary who insists he is only in it for the pay and poses after every fight",
+        "Wandering swordsman whose victory pose includes a sword twirl he has clearly practised in a mirror",
+        "Young swordswoman who carries a blade three times her weight and celebrates every win with a cartwheel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cloud_Strife",
+        "https://allthetropes.org/wiki/Victory_Pose",
+        "https://finalfantasy.fandom.com/wiki/Victory_Fanfare",
+        "note: v1 decides one body (ash-brown spikes, red scarf, oversized broadsword); the famous blond mercenary’s exact combination is listed in notOnPage"
+      ]
+    },
+    "M22": {
+      "base": "human",
+      "presentation": "A teen princess in a practical knee-length rose travelling dress over dark leggings, sturdy brown boots and fingerless gloves, a gold crown perched askew on top of a high ponytail, and a wooden crossbow slung across her back. She beams with delight over a bowl of stew.",
+      "notOnPage": [
+        "a white sleeveless jumpsuit with a crossbow and a high ponytail together (one famous princess’s exact look)",
+        "a ball gown",
+        "a revealing outfit",
+        "a captive princess in a tower"
+      ],
+      "look": "Design recipe: teen princess in a knee-length rose travelling dress, leggings, boots and fingerless gloves, a gold crown askew on a high ponytail, a crossbow on her back, beaming over a bowl of stew.",
+      "core": "A princess bored of palace life slips out of the castle, past the guards, and joins the party, fighting better than most of the knights sent to bring her home, while insisting that nobody recognises her.",
+      "variants": [
+        "Tomboy princess who escapes the castle to win a fighting tournament",
+        "Princess who sneaks off to the town fair under a made-up name and falls through a time portal",
+        "Pirate-raised captain who discovers her royal family halfway through the journey"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Alena_(Dragon_Quest_IV)",
+        "https://chrono.fandom.com/wiki/Marle",
+        "https://finalfantasy.fandom.com/wiki/Lenna_Charlotte_Tycoon",
+        "note: v1 decides one body (rose travelling dress, crown askew on a ponytail, crossbow on the back)"
+      ]
+    },
+    "M23": {
+      "base": "human",
+      "presentation": "A young teen in a green-and-white striped T-shirt, navy shorts, sneakers, a backwards mustard baseball cap and a small orange backpack, with a wooden baseball bat resting on one shoulder and a yo-yo hanging from the other hand.",
+      "notOnPage": [
+        "a red cap, a blue-and-yellow striped shirt and a purple backpack together (one famous kid’s exact look)",
+        "a real gun",
+        "an alien with a giant swirling face",
+        "a school uniform"
+      ],
+      "look": "Design recipe: young teen in a green-and-white striped T-shirt, shorts, sneakers, a backwards mustard cap, an orange backpack, a wooden bat on one shoulder, a yo-yo.",
+      "core": "An ordinary kid from a small suburban town with a baseball cap, a backpack and a trusty bat discovers psychic powers and sets out to save the world, phoning home between dungeons.",
+      "variants": [
+        "Small-town kid who phones his dad from every hotel to save his progress",
+        "Quiet village twin who finds his courage while his home changes too fast",
+        "Suburban kid whose house is haunted by a lamp that attacks him and who fights back with a bat and two psychic friends"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ness_(EarthBound)",
+        "https://en.wikipedia.org/wiki/EarthBound",
+        "https://en.wikipedia.org/wiki/EarthBound_Beginnings",
+        "https://en.wikipedia.org/wiki/Mother_3",
+        "note: v1 decides one body (green-striped shirt, mustard cap, orange backpack, bat); the famous kid’s exact colours are left out"
+      ]
+    },
+    "M24": {
+      "base": "human",
+      "presentation": "A young teen adept in a long flowing crimson scarf, a short sky-blue tunic over light leather armour, gauntlets and boots, with one hand stretched out while a huge glowing see-through hand of light pushes a heavy stone pillar across the ground.",
+      "notOnPage": [
+        "a yellow scarf, brown spiky hair and a green tunic together (one famous adept’s exact look)",
+        "a magic wand",
+        "lightning bolts fired at a person",
+        "a pillar drawn smaller than the hero"
+      ],
+      "look": "Design recipe: young teen with a long crimson scarf, a sky-blue tunic over leather armour, gauntlets, one hand out while a giant glowing see-through hand pushes a stone pillar.",
+      "core": "A young adept wields elemental powers that could shake mountains, summon storms and grow forests, and uses them almost entirely to push crates, freeze puddles and nudge pillars into place so the party can reach the next ledge.",
+      "variants": [
+        "Village kid with earth powers who turns puddles into ice pillars to cross a gap",
+        "Wandering swordsman whose dungeons hold hundreds of block puzzles and who carries a hookshot for all of them",
+        "Young adept who can read minds and uses the power mostly to learn where the key is"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Golden_Sun",
+        "https://en.wikipedia.org/wiki/Lufia_II:_Rise_of_the_Sinistrals",
+        "note: v1 decides one body (crimson scarf, sky-blue tunic) and one power picture: the giant glowing hand moving a pillar"
+      ]
+    },
+    "M25": {
+      "base": "dual",
+      "presentation": "In human form: a slim young adult with tousled teal hair, a long-tailed orange headband, a short sand-coloured tunic and a plain sword, a huge glowing dragon outline in the air behind him. In dragon form: a big round-snouted teal dragon with stubby wings and a friendly face, still wearing the same orange headband. Draw one form per panel.",
+      "notOnPage": [
+        "blue hair with a blue-and-white outfit and a headband together (one famous dragon hero’s exact look)",
+        "a scary, scaly horror dragon, blood",
+        "a half-transformed body, body horror",
+        "a glowing pink-haired magical form (one famous half-esper’s exact transformation)"
+      ],
+      "look": "Design recipe: slim young adult with tousled teal hair, an orange long-tailed headband, a sand tunic and a sword; his dragon form is a big round-snouted teal dragon with stubby wings wearing the same headband.",
+      "core": "The last of an ancient clan who can turn into dragons, a quiet young hero fights with an ordinary sword for most of the journey and, when cornered, erupts into a huge dragon, though he can never quite control which dragon he becomes.",
+      "variants": [
+        "Orphan of a dragon clan searching for his sister who becomes a tiny dragon when he means to become a huge one",
+        "Half-human heroine who flares into a glowing magical form when the party is in danger",
+        "Fishing-obsessed swordsman who would rather land a big fish than save the world"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Breath_of_Fire_(video_game)",
+        "https://en.wikipedia.org/wiki/Breath_of_Fire_II",
+        "https://en.wikipedia.org/wiki/Terra_Branford",
+        "https://finalfantasy.fandom.com/wiki/Terra_Branford",
+        "note: v1 decides the two forms and ties them together with the same headband so the transformation reads"
+      ]
+    },
+    "M26": {
+      "base": "human",
+      "presentation": "A young adult traveller in a long olive travelling cloak, a wide-brimmed hat, a satchel and a walking staff, drawn in crisp pixel-sprite style with soft glowing light and gentle depth around them, standing alone in a warm pool of light while three companions wait as pale grey silhouettes just outside it.",
+      "notOnPage": [
+        "one named traveller’s exact outfit from an eight-hero cast",
+        "the companions standing inside the pool of light",
+        "a modern backpacker look",
+        "eight heroes lined up in one panel"
+      ],
+      "look": "Design recipe: young adult traveller in a long olive cloak, a wide-brimmed hat, a satchel and a walking staff, alone in a warm pool of light, three companions as faint outlines just outside it.",
+      "core": "One of eight travellers whose paths cross on the same road, this hero walks in a full party of four on the world map, yet in every story scene stands completely alone, as if the other three had politely stepped out of the frame.",
+      "variants": [
+        "Wandering warrior hunting the knight who betrayed his kingdom, with three silent companions in tow",
+        "Hero of one chapter in a collection of separate stories from different eras",
+        "One of eight possible heroes who chooses where to go first and meets the others by chance"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Octopath_Traveler",
+        "https://en.wikipedia.org/wiki/Live_A_Live",
+        "https://en.wikipedia.org/wiki/Romancing_SaGa",
+        "note: v1 decides one body (olive cloak, wide-brimmed hat) and draws the joke into the picture: the companions wait just outside the light"
+      ]
+    },
+    "M27": {
+      "base": "human",
+      "presentation": "A tall, lean adult captain in a long charcoal coat with silver trim flaring open like wings, a high collar, long auburn hair tied back, gloves, and a big lucky coin flipping in the air above one thumb, standing at the spoked wooden wheel of an airship.",
+      "notOnPage": [
+        "a long black coat, silver hair and two facial scars together (one famous gambler’s exact look)",
+        "a pirate’s eyepatch and skull hat",
+        "a playing-card suit emblem on the chest",
+        "slot-machine reels on his body"
+      ],
+      "look": "Design recipe: tall adult captain in a long charcoal coat with silver trim flaring open, a high collar, long auburn hair tied back, gloves, a big coin flipping above one thumb, at an airship wheel.",
+      "core": "A flamboyant gambler captain runs a flying casino aboard the fastest airship in the sky and will bet anything (the ship, the course, his loyalty) on the toss of a coin, a bet he would honour if he lost, which he never has.",
+      "variants": [
+        "Gambler captain who runs a casino aboard his airship and joins the heroes over a coin toss",
+        "Pirate captain with a sea dragon who turns out to be a lost princess",
+        "Young sky pirate who raids only the empire’s armoured airships"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Setzer_Gabbiani",
+        "https://finalfantasy.fandom.com/wiki/Blackjack_(Final_Fantasy_VI)",
+        "https://finalfantasy.fandom.com/wiki/Faris_Scherwiz",
+        "https://en.wikipedia.org/wiki/Skies_of_Arcadia",
+        "note: v1 decides one body (charcoal coat, auburn hair, lucky coin); the famous gambler’s silver hair and scars are left out"
+      ]
+    },
+    "M28": {
+      "base": "human",
+      "presentation": "An adult mage in a long teal coat, a black domino mask over the eyes, a wide plumed burgundy hat and a short grey cape, holding a fat notebook stuffed with loose pages of big monster sketches. Big cartoon stars spin over the hat.",
+      "notOnPage": [
+        "a blue outfit with red highlights, a domino mask, a hat and a cape all together (the recurring job outfit’s exact look)",
+        "bruises, bandages, blood",
+        "a superhero mask with spandex",
+        "a frog held in the mouth"
+      ],
+      "look": "Design recipe: adult mage in a long teal coat, a black domino mask, a wide plumed burgundy hat, a short grey cape, a fat notebook of monster sketches, cartoon stars over the hat.",
+      "core": "A masked mage collects spells the hard way: by standing in front of monsters and letting them hit him with their strangest attacks, then using those very attacks on the next monster.",
+      "variants": [
+        "Elderly blue mage who learned his spells from monsters decades ago and hates being called old",
+        "Wandering gourmet who learns monster moves while trying to invite every monster to dinner",
+        "Masked mage in a blue coat who steps into every monster’s path on purpose"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Blue_Mage",
+        "https://finalfantasy.fandom.com/wiki/Strago_Magus",
+        "https://finalfantasy.fandom.com/wiki/Quina_Quen",
+        "note: v1 decides one body and keeps two family nods (the domino mask and the plumed hat) in original colours"
+      ]
+    },
+    "M29": {
+      "base": "human",
+      "presentation": "A young adult officer in a fitted white-and-navy uniform jacket with a high collar and gold shoulder flashes, navy trousers and boots, a plain sword strapped awkwardly over the uniform, and a chunky silver beam pistol in one hand whose short glowing beam looks like a blade of light. A village cloak hangs off one shoulder as a half-hearted disguise.",
+      "notOnPage": [
+        "one famous space navy’s exact insignia and coloured shirts",
+        "a space helmet",
+        "a spaceship parked in the village",
+        "beam fire aimed at a person"
+      ],
+      "look": "Design recipe: young adult officer in a white-and-navy high-collared uniform with gold shoulder flashes, a sword strapped over it, a silver beam pistol glowing like a short blade, a village cloak on one shoulder.",
+      "core": "A young officer from a starfaring federation lands on an undeveloped sword-and-sorcery planet, is hailed by the locals as the hero of legend because his standard-issue beam pistol looks like a sword of light, and must save their world without revealing any advanced technology.",
+      "variants": [
+        "Federation ensign transported by accident to a medieval planet and mistaken for the hero of legend",
+        "Starship officer pair who land on a world struck by a stone-turning plague and must keep their technology hidden",
+        "Off-world scout who disguises her landing craft as a giant egg in a hayfield"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Star_Ocean:_The_Second_Story",
+        "https://en.wikipedia.org/wiki/Star_Ocean_(video_game)",
+        "note: v1 decides one body (white-and-navy uniform, glowing beam pistol, village cloak)"
+      ]
+    },
+    "M30": {
+      "base": "human",
+      "presentation": "A young teen in a sleeveless sky-blue tunic, a long-tailed orange headband, brown shorts and short boots, holding up a long sword whose blade is pitted with orange rust and chipped along the edge, standing beside a mossy stone with a sword-shaped slot in it. A wooden shield is slung on the back.",
+      "notOnPage": [
+        "a green pointed cap and green tunic (one famous hero’s exact look)",
+        "a gleaming sword in a stone pedestal under a triangle crest",
+        "one famous sword kid’s exact headband and tunic colours",
+        "a sword pulled from an anvil with a crown"
+      ],
+      "look": "Design recipe: young teen in a sleeveless sky-blue tunic and a long-tailed orange headband, holding up a long rust-pitted chipped sword beside a mossy stone with a sword-shaped slot, a wooden shield on the back.",
+      "core": "A village kid trespassing by a waterfall pulls a rusty old sword out of a stone, which unleashes monsters all over the countryside, gets the kid banished from the village, and turns out to be the legendary blade once it has been reforged at eight temples.",
+      "variants": [
+        "Orphan raised by a village elder who pulls a rusty sword from a waterfall stone and is banished for it",
+        "Gladiator who escapes a dark lord’s arena carrying a rusty sword that is secretly the legendary blade",
+        "Young hero who must gather three pendants before the legendary sword will leave its pedestal"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_of_Mana",
+        "https://mana.fandom.com/wiki/Randi",
+        "https://mana.fandom.com/wiki/Mana_Sword",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+        "https://zelda.fandom.com/wiki/Master_Sword",
+        "note: v1 decides one body (sky-blue tunic, orange headband, rusty sword); the rust is the joke and must read at page size"
+      ]
+    },
+    "P01": {
+      "base": "monster",
+      "presentation": "A knee-high teardrop-shaped blob monster drawn as a game sprite: glossy pale lavender jelly with a darker violet outline and one bright white shine, a pointed curl twisting up from the top like a soft-serve tip, two big round black eyes with white shine dots and a wide open grin with a pink tongue and no teeth. A red bandana is knotted around its middle like a cape and flaps behind it as it bounces in mid-air.",
+      "notOnPage": [
+        "a bright blue droplet with a pointed tip, round eyes and an open grin, all in blue (one series’ exact mascot monster)",
+        "an orange blob with a bow on its curl (that series’ exact girl variant)",
+        "a giant blob wearing a gold crown (that series’ exact king blob)",
+        "a melting puddle, goo dripping off people, anything slimy and gross",
+        "the blob squashed, stretched in a fist, thrown"
+      ],
+      "look": "Design recipe: knee-high glossy pale-lavender teardrop blob with a curl on top, big round eyes, an open grin and a red bandana tied on like a cape, mid-bounce.",
+      "core": "A wobbling little blob monster, the weakest thing in the first field, loses its very first battle to the heroes, pops back into shape and asks to join the party, then insists on coming along to every dungeon to prove it can grow.",
+      "variants": [
+        "Lavender blob that lost its first battle and asked to come along to every dungeon after",
+        "Ambitious blob from the first field who plans to stack up with seven friends into one giant blob",
+        "Hero blob from a town full of blobs who stars in its own adventure against a gang of tailed bandits"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Slime_(Dragon_Quest)",
+        "https://dragonquest.fandom.com/wiki/Slime",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_V",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_Heroes:_Rocket_Slime",
+        "note: v1 decides one body (pale lavender teardrop with a curl, red bandana cape); the series’ blue colour, the orange girl variant and the crowned king blob are listed out"
+      ]
+    },
+    "P02": {
+      "base": "mascot",
+      "presentation": "A knee-high, round-bodied partner monster drawn as a game sprite: cream fur with a moss-green back, two tall leaf-shaped ears, a fluffy curled tail tipped with a bright green sprout, big shiny black eyes and a small smiling mouth. It sits on top of a capture ball (orange top half, white bottom half, a big round button in the middle) as if the ball were a stool, one paw raised, with a speech balloon holding only its own short two-syllable name.",
+      "notOnPage": [
+        "a yellow electric mouse with red cheek circles, black-tipped ears and a bolt-shaped tail (one franchise’s exact mascot)",
+        "a red-topped capture ball with a black band (that franchise’s exact ball)",
+        "a brown fox with a cream neck ruff (that franchise’s exact evolving fox)",
+        "the monster squeezed, thrown, shut in the ball against its will"
+      ],
+      "look": "Design recipe: knee-high round cream-and-moss-green monster with leaf ears and a sprout-tipped tail, sitting on an orange-and-white capture ball with a big button, saying only its name.",
+      "core": "A small partner monster that belongs in a two-tone capture ball refuses to stay inside it, rides on its trainer’s shoulder and says only its own name, in a hundred tones that the whole party somehow understands.",
+      "variants": [
+        "Shoulder-riding partner monster that refuses its capture ball and follows on foot",
+        "Stubborn starter monster that only starts listening after its trainer loses a battle beside it",
+        "Wild monster won over with a snack after a battle, who keeps one eye on the snack bag ever after"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pikachu",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red_and_Blue",
+        "https://en.wikipedia.org/wiki/Dragon_Warrior_Monsters",
+        "note: v1 decides one body (cream-and-moss leaf-eared monster) and nods to the capture ball with the genre’s orange-and-white sphere; the electric mouse and its ball are listed out"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "A lanky teen rival drawn as a game character: white-blond spiky hair swept up like flames, a smug half-smile, a maroon sleeveless vest over a black T-shirt, cargo shorts and high-top sneakers, and a belt of orange-and-white capture balls with one ball more than anyone else. One hand is in a pocket; the other holds up an open badge case full of shiny badges.",
+      "notOnPage": [
+        "spiky brown hair with a purple shirt and a pendant (one famous rival’s exact look)",
+        "long red hair with a black-and-red jacket (one famous runaway rival’s exact look)",
+        "a red-and-white cap",
+        "a lab coat"
+      ],
+      "look": "Design recipe: lanky teen with white-blond flame-swept spikes, a maroon vest, black T-shirt, cargo shorts and high-tops, a capture-ball belt, holding up an open badge case with a smug half-smile.",
+      "core": "The kid from next door who set out on the same morning with the same starter blessing is always one town ahead, one badge further and one monster stronger, and waits at every crossroads to say so before a battle.",
+      "variants": [
+        "Smug neighbour kid who set out the same morning and reaches every town first",
+        "Runaway who took a starter monster from the lab and battles to prove he is strong",
+        "Friendly rival who battles for fun and shares snacks after every loss"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_rivals",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+        "note: v1 decides one body (white-blond spikes, maroon vest, badge case); both famous rivals’ hair-and-jacket combinations are listed out"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A lanky adult jester drawn as a game character: a baggy plum-and-mustard harlequin suit of big diamond panels, a floppy three-pointed cap with a gold bell on each point, a ruffled white collar and curly-toed shoes, balancing on one foot with a wide grin while three bright juggling balls arc over its head and a squeaky mallet hangs at the belt.",
+      "notOnPage": [
+        "a bunny-ear headband with a leotard and tights (one series’ exact female performer sprite)",
+        "a white-greasepaint circus clown face with a red nose",
+        "scary clown makeup, sharp teeth",
+        "a revealing costume"
+      ],
+      "look": "Design recipe: lanky adult jester in a baggy plum-and-mustard diamond harlequin suit, a three-pointed belled cap, a ruffled collar and curly shoes, juggling three balls on one foot.",
+      "core": "The party clown spends every battle juggling, tripping over its own shoes and doodling on the map, and is the one calling in the guild hall that can become a great sage without the sacred book, just by surviving to level twenty.",
+      "variants": [
+        "Clown who ignores every command and is the only one who can turn sage without the sacred book",
+        "Party clown whose random gags now and then make a whole monster pack laugh and run",
+        "Former clown, now a white-robed sage, who still juggles the healing herbs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Goof-off",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+        "note: v1 decides one body (plum-and-mustard harlequin suit and belled cap); the bunny-costume sprite is listed out and the outfit stays a full clown suit"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "A broad-shouldered older knight drawn as a game character, mounted on a stocky chestnut warhorse: slate-grey full plate armour with bronze trim, a long crimson cape over the horse’s back, a lined face with a thick grey moustache and short grey hair, no helmet, and a long lance held straight up with a crimson pennant. The horse wears slate barding to match. Above his head a level-up box shows a row of +0.",
+      "notOnPage": [
+        "purple armour with a grey beard and a purple cape together (one famous veteran paladin’s exact look)",
+        "a red-haired young commander in blue armour (one famous young paladin’s exact look)",
+        "wounds, scars, a sling",
+        "a pair of cavaliers in red and green"
+      ],
+      "look": "Design recipe: older knight with a thick grey moustache in slate plate armour with bronze trim and a crimson cape, on a chestnut warhorse in slate barding, lance upright with a crimson pennant, a level-up box of +0 overhead.",
+      "core": "The old knight sworn to guard the young lord rides into the first battle with the best lance in the army and the best numbers on the field, wins the early fights nearly alone, and then watches the recruits he trained level up past him one by one.",
+      "variants": [
+        "Old knight guardian who carries the prologue and then barely grows",
+        "Calm young commander who starts as strong as a promoted knight and stays useful to the end",
+        "Hero’s father who is the strongest fighter in the first chapter and leaves the story far too soon"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Jagen",
+        "https://allthetropes.org/wiki/Crutch_Character",
+        "https://fireemblem.fandom.com/wiki/Template:Archetype",
+        "https://fireemblem.fandom.com/wiki/Seth",
+        "note: v1 decides one body (slate armour, crimson cape, chestnut horse); the famous veteran’s purple armour and grey beard are listed out"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A young adult rider drawn as a game character, astride a white winged horse in mid-air with its big feathered wings spread wide: short black hair under a gold winged headband, a coral-pink tunic under a pale steel breastplate with shoulder guards, tall brown boots, and a slim lance with a coral pennant tucked under one arm. She peers down past the horse’s hooves with a nervous look.",
+      "notOnPage": [
+        "long teal hair with a white-and-blue dress-tunic (one famous princess flyer’s exact look)",
+        "three riders in matching uniforms (one famous sister trio)",
+        "an arrow striking the horse, a wounded horse",
+        "a revealing outfit"
+      ],
+      "look": "Design recipe: young adult rider with short black hair and a gold winged headband, coral tunic, steel breastplate and tall boots, on a white winged horse mid-air, lance with a coral pennant, peering down nervously.",
+      "core": "A lance-carrying rider on a white winged horse crosses rivers, mountains and castle walls in one move, ferries stranded friends, scouts the whole map before breakfast and talks enemy fighters onto the hero’s side, but goes pale the moment anyone with a bow walks onto the field.",
+      "variants": [
+        "Island princess on a winged horse who talks enemy fighters onto the hero’s side",
+        "Eldest of three winged-horse sisters who call out a triangle strike from three sides",
+        "Rookie flyer whose horse picks every landing spot, never the rider"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Caeda",
+        "https://fireemblem.fandom.com/wiki/Triangle_Attack",
+        "https://fireemblem.fandom.com/wiki/Pegasus_Knight",
+        "note: v1 decides one body (black hair, coral tunic, gold winged headband); the famous princess flyer and the sister trio are listed out"
+      ]
+    },
+    "P07": {
+      "base": "monster",
+      "presentation": "A knee-high round monster drawn as a game sprite: a peach-coloured pear-shaped body, a huge happy mouth, two stubby legs, little arms, a white napkin tied under its chin and a big fork held up like a flag. In a thought cloud above it, the same grin and napkin appear on a winged green lizard, a squat grey rock creature and a pale jellyfish, the forms it has been this week.",
+      "notOnPage": [
+        "a pale big-tongued gourmand in a chef’s hat and overalls with a fork (one famous gourmand’s exact look)",
+        "chewing on a beaten monster, bones, gore",
+        "a scary maw full of fangs",
+        "a body caught mid-change, body horror"
+      ],
+      "look": "Design recipe: knee-high peach pear-shaped monster with a huge grin, stubby legs, a white napkin under its chin and a big fork; a thought cloud shows its other forms with the same grin and napkin.",
+      "core": "A friendly monster in the party never levels up the normal way: after each battle it gobbles the snack a beaten monster leaves behind when it poofs and turns into a new monster on the spot, sometimes a mighty winged lizard, sometimes a very confused jellyfish.",
+      "variants": [
+        "Party monster that turns into a new creature every time it eats the snack a beaten monster leaves behind",
+        "Round, fork-carrying gourmet who learns monster moves by tasting the monsters’ leftovers",
+        "Gourmet critter who becomes the boss’s own species after one lucky snack"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend",
+        "https://en.wikipedia.org/wiki/Final_Fantasy_Legend_II",
+        "https://finalfantasy.fandom.com/wiki/Quina_Quen",
+        "note: v1 decides one base body (peach critter with napkin and fork); the transformations are shown as a thought cloud so one panel never needs two bodies"
+      ]
+    },
+    "P08": {
+      "base": "mascot",
+      "presentation": "A knee-high talking cat drawn as a game sprite, sitting up on its haunches on top of a treasure chest: smoke-grey fur with four white socks and a fluffy white chest ruff, big amber eyes, tall pointed ears and a fluffy tail that curls into one big spiral behind it. A corked green glass bottle hangs on a red cord around its neck, and the cat scowls down at the cork with both front paws pressed against it.",
+      "notOnPage": [
+        "golden fur with brown-tipped ears and a five-curled tail (one famous cat companion’s exact look)",
+        "a small white cat with bat-like wings (one famous winged cat’s exact look)",
+        "a crowned cat riding a giant white plush toy with a megaphone (one famous fortune-teller’s exact look)",
+        "the cat carried by the scruff, squeezed, hurt"
+      ],
+      "look": "Design recipe: knee-high smoke-grey cat with white socks and ruff, amber eyes and a spiral tail, sitting on a chest and scowling at the cork of a green bottle hung on a red cord around its neck.",
+      "core": "A small talking cat with a spiral tail is the party’s guide, scout and cheerleader; it carries the one medicine that can save the day in a bottle around its neck, and it cannot open the bottle without thumbs.",
+      "variants": [
+        "Talking cat who carries the cure on its collar and needs someone with thumbs to open it",
+        "Small winged cat who sizes up every monster before the fight and insists it is really a dragon",
+        "Fortune-telling cat who rides into battle on a giant stuffed toy"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)",
+        "https://phantasystar.fandom.com/wiki/Myau",
+        "https://en.wikipedia.org/wiki/Lunar:_The_Silver_Star",
+        "https://finalfantasy.fandom.com/wiki/Cait_Sith_(Final_Fantasy_VII)",
+        "note: v1 decides one body (smoke-grey spiral-tailed cat with the bottle); title retargeted from an unattested cage-chewing gag to the attested no-thumbs cure bottle"
+      ]
+    },
+    "P09": {
+      "base": "vehicle",
+      "presentation": "A chunky two-masted wooden sailing ship drawn at true scale, anchored in shallow turquoise water a stone’s throw from a sandy beach: a honey-brown planked hull, square cream sails each with one broad coral stripe, a round-windowed stern cabin, a crow’s nest, a long bowsprit and a carved white gull figurehead. A rope ladder hangs over the side down to the beach, where the party stands looking inland.",
+      "notOnPage": [
+        "a black skull-and-crossbones flag",
+        "a face on the hull, eyes on the bow",
+        "a sinking ship, a wreck, sailors overboard",
+        "a ship sailing across grass, roads, sand"
+      ],
+      "look": "Design recipe: chunky two-masted honey-brown ship with cream coral-striped sails, a gull figurehead and a crow’s nest, anchored off a beach with a rope ladder down to the sand.",
+      "core": "The two-masted sailing ship the party won from a band of reformed pirates carries everyone across the ocean, past sea monsters and between port towns, and is useless the moment the coast ends: it parks at the shore and waits, sails flapping, while the party walks inland.",
+      "variants": [
+        "Pirate ship handed over by its captain after the party beats his crew and he swears to go straight",
+        "Sailing ship traded for a sack of rare spice that opens up the whole ocean",
+        "Little canoe that slips up the rivers the big ship cannot enter"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Bikke_(Final_Fantasy)",
+        "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+        "note: v1 decides one ship (honey-brown hull, cream sails with a coral stripe, gull figurehead) at true scale beside the party"
+      ]
+    },
+    "P10": {
+      "base": "human",
+      "presentation": "A slim adult ninja drawn as a game character, leaping in mid-air: a close-fitting charcoal hooded suit, a face wrap that shows only two sharp eyes, a long vermilion scarf streaming behind, two short blades crossed on the back and a pouch at the hip. One arm is flung out, sending a big ornate golden sword spinning end over end toward the enemy, with three throwing stars fanned in the other hand.",
+      "notOnPage": [
+        "short spiky grey hair with a grey cowl over the mouth, grey-blue armour and a cape together (one famous ninja prince’s exact look)",
+        "blood, wounds, a weapon striking a person",
+        "a skin-tight catsuit",
+        "a skull mask, anything frightening"
+      ],
+      "look": "Design recipe: slim ninja in a charcoal hooded suit and face wrap with a long vermilion scarf, short blades on the back, mid-leap, flinging an ornate golden sword with throwing stars in the other hand.",
+      "core": "The fastest fighter in the party carries two short blades and a pouch of throwing stars, and in a pinch throws whatever is in the bag: the spare sword, the magic scroll, and once, to everyone’s horror, the legendary blade the party spent three dungeons finding.",
+      "variants": [
+        "Late-unlocked ninja who throws scrolls, stars and spare swords for huge damage",
+        "Elite dungeon-maze ninja who fights barehanded until somebody hands over something to throw",
+        "Brash ninja prince who joins late in the story to settle a score with the general who took his castle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Ninja_(job)",
+        "https://finalfantasy.fandom.com/wiki/Throw_(ability)",
+        "https://en.wikipedia.org/wiki/Wizardry:_Proving_Grounds_of_the_Mad_Overlord",
+        "https://en.wikipedia.org/wiki/Final_Fantasy_IV",
+        "note: v1 decides one body (charcoal suit, vermilion scarf); the thrown golden sword carries the joke in one image"
+      ]
+    },
+    "P11": {
+      "base": "human",
+      "presentation": "A young adult priest drawn as a game character: a long burgundy coat belted over a white undershirt, a tall boxy cream mitre-hat with a gold front plate, a gold holy pendant, and a short staff topped with a big ring, raised over a knocked-out friend who lies flat with swirly eyes. Above the friend floats one big gold coin, caught mid-flip.",
+      "notOnPage": [
+        "a green-and-white mitre-hat with a green coat, an orange scarf and a long sword on the back together (one famous retainer priest’s exact look)",
+        "a hooded white robe with a bold trim pattern (the white mage’s look)",
+        "a coffin, a skeleton, death imagery",
+        "wounds, blood"
+      ],
+      "look": "Design recipe: young adult priest in a long burgundy coat and a tall boxy cream mitre-hat with a gold plate, raising a ring-topped staff over a knocked-out friend while a gold coin flips above.",
+      "core": "The party priest keeps everyone patched up with steady healing, and has exactly one spell for standing a knocked-out friend back up: it works half the time, so every revival is a coin toss the priest insists on calling faith.",
+      "variants": [
+        "Retainer priest who follows the runaway princess and casts his big spell at every boss regardless",
+        "Village cleric whose revival spell works exactly half the time",
+        "Temple priest who stands fallen heroes back up for a small donation and a short lecture"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Kiryl",
+        "https://dragonquest.fandom.com/wiki/Zing",
+        "https://dragonquest.fandom.com/wiki/Priest",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+        "note: v1 decides one body (burgundy coat, cream mitre-hat); the famous retainer priest’s green outfit and the white mage’s hood are listed out"
+      ]
+    },
+    "P12": {
+      "base": "human",
+      "presentation": "A stocky, muscle-bound adult drawn as a game character: a shaggy brown mane held back by a red headband, a big friendly grin, a sleeveless olive vest, a wide studded belt, fingerless gloves on huge fists, and a bulging travel pack strapped high on his back with a second, smaller pack hanging off it. He stands beside a dungeon wall with a big shoulder-shaped hole knocked through it.",
+      "notOnPage": [
+        "a blue-haired muscle-bound giant (one famous wall-crusher’s exact look)",
+        "a grey-bearded bard with a lute and a crossbow (one famous companion bard’s look)",
+        "bar brawls, blood, bruises",
+        "a shirtless bodybuilder pose"
+      ],
+      "look": "Design recipe: stocky muscle-bound adult with a shaggy brown mane, red headband and big grin, an olive vest, studded belt and fingerless gloves, two packs on his back, beside a wall with a shoulder-shaped hole.",
+      "core": "The hero’s oldest friend has turned up on every adventure since the very first: he breaks down walls, carries the luggage, knows the hero’s favourite meal, and is already waiting on the dock whenever a ship sails for a strange new harbour.",
+      "variants": [
+        "Muscle-bound best friend who breaks down every dungeon wall and has been on every voyage",
+        "Bard and bowyer who has followed the hero across every age of the realm, still singing the same old tune",
+        "Old friend from the home village who turns up at the final dungeon with supplies and a grin"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://isu.fandom.com/wiki/Dogi",
+        "https://ultima.fandom.com/wiki/Iolo",
+        "note: v1 decides one body (brown mane, red headband, two packs); the famous blue-haired wall-crusher is listed out"
+      ]
+    },
+    "P13": {
+      "base": "vehicle",
+      "presentation": "A gigantic gentle bird drawn at true scale as a game sprite, many times taller than a person, gliding low over a checkered overworld meadow: white plumage with teal wingtips, a long sweeping teal-and-white tail, a crown of three tall feathers on its head, calm dark eyes and a curved gold beak. The whole party sits in a row along its back, holding on to its neck feathers.",
+      "notOnPage": [
+        "a white furry winged dragon with big pointed ears (one famous flying mount’s exact look)",
+        "a flaming phoenix with fire trailing off the wings",
+        "a horse saddle with reins and a bit in the beak",
+        "the bird landing on a mountain peak, a rooftop, the sea"
+      ],
+      "look": "Design recipe: gigantic white bird with teal wingtips, a long teal-and-white tail and a three-feather crown, gliding over a meadow with the whole party in a row on its back.",
+      "core": "A gigantic sacred bird, hatched from an enormous egg the party spent half the journey waking, now carries everyone on its back across the whole world map, landing only on open grass and refusing to touch down anywhere it does not like the look of.",
+      "variants": [
+        "Sacred bird hatched from a giant egg who will only carry the pure of heart",
+        "Furry winged dragon who becomes the party’s ride and swoops over the world in big lazy circles",
+        "Gruff old roc who flies the party anywhere for the price of a whole roast"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Ramia",
+        "https://en.wikipedia.org/wiki/Secret_of_Mana",
+        "note: v1 decides one bird (white with teal wingtips and a three-feather crown) at true scale; the famous furry flying dragon is listed out"
+      ]
+    },
+    "P14": {
+      "base": "human",
+      "presentation": "A short, square knight drawn as a game character, completely hidden in thick gunmetal plate armour with big brass rivets and a bucket helm with a narrow visor slit, a tower shield as tall as he is planted on the planks of a wooden bridge and a long lance resting across its top. Deep footprints dent the planks behind him, and a big 0 pops up above the shield.",
+      "notOnPage": [
+        "a raised visor showing a face",
+        "a horned helmet with a black cape (the dark knight’s look)",
+        "spikes and skulls, an evil black-knight look",
+        "a horse under him"
+      ],
+      "look": "Design recipe: short square knight fully hidden in gunmetal plate with brass rivets and a bucket helm, a tower shield as tall as he is planted on a bridge, lance across the top, a big 0 above the shield.",
+      "core": "The army’s heaviest knight plants a tower shield in the middle of the bridge and nothing gets past, ever; the trouble is getting him to the bridge, because in full plate he moves two squares a turn and the battle is usually over before he arrives.",
+      "variants": [
+        "Armoured knight who holds the bridge alone and arrives late to every other battle",
+        "Stern bodyguard in plate sent to keep an eye on a hot-headed young lord for the lord’s father",
+        "Knight who finally earns a promotion, gains one square of movement and celebrates like he won the war"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Draug",
+        "https://fireemblem.fandom.com/wiki/Knight",
+        "https://fireemblem.fandom.com/wiki/Oswin",
+        "note: v1 decides one body (gunmetal plate, brass rivets, bucket helm); the face stays hidden so any build fits"
+      ]
+    },
+    "P15": {
+      "base": "human",
+      "presentation": "A lean, taciturn swordsman drawn as a game character: long white hair tied back in a tail, a charcoal long coat with a high collar, a dark scarf over the lower face, a curved single-edged blade held low at his side and a coin pouch on his belt. A small figure has walked right up to talk to him, his blade is dipping toward the ground, and a big “…” speech balloon hangs over his head.",
+      "notOnPage": [
+        "long black hair with a red outfit and twin swords (one famous mercenary swordsman’s exact look)",
+        "a grinning skull mask, anything frightening",
+        "blood, wounds",
+        "a samurai’s full armour"
+      ],
+      "look": "Design recipe: lean swordsman with long white hair tied back, a high-collared charcoal coat, a scarf over the lower face and a curved blade dipping low as a small figure talks to him, a “…” balloon overhead.",
+      "core": "The silent sword-for-hire guarding the enemy fort cuts through everyone the army sends at him, until the one person he will not raise his blade against walks up and talks to him, and he quietly crosses over to the hero’s side with his famous critical-strike blade still in hand.",
+      "variants": [
+        "Silent mercenary who lowers his blade the moment a princess walks up and asks him to join",
+        "Gambling swordsman who changes sides on a coin toss he quietly rigs",
+        "Enemy guard captain who joins when a childhood friend calls him by name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Navarre",
+        "https://fireemblem.fandom.com/wiki/Joshua",
+        "https://fireemblem.fandom.com/wiki/Template:Archetype",
+        "https://fireemblem.fandom.com/wiki/Archetype",
+        "note: v1 decides one body (white hair, charcoal coat); the famous red-garbed mercenary is listed out"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "Two young adult cavaliers drawn as game characters, riding side by side with lances raised: on the left, a straight-backed rider with short dark hair and a stern frown in cherry-red light armour and a cherry cape on a dappled grey horse; on the right, a lounging rider with a sandy ponytail and a lazy grin in mint-green light armour and a mint cape on a bay horse. Both breastplates are white steel with matching trim.",
+      "notOnPage": [
+        "a red-haired knight in red armour beside a green-haired knight in green armour (one famous pair’s exact look)",
+        "flirting, roses, hearts",
+        "wounded horses, blood",
+        "a third rider in matching colours"
+      ],
+      "look": "Design recipe: two cavaliers side by side, a stern dark-haired rider in cherry-red armour on a grey horse and a grinning sandy-ponytailed rider in mint-green armour on a bay horse, lances raised.",
+      "core": "Two mounted knights who trained in the same squad ride into every battle side by side, one in red and serious, one in green and easygoing, finishing each other’s charges and arguing about who landed the last hit.",
+      "variants": [
+        "Serious red cavalier and easygoing green cavalier who joined the army on the same day",
+        "Pair of young knights sent together to bring the lord’s long-lost granddaughter home",
+        "Rival cavalier pair from an enemy kingdom who mirror the heroes’ pair move for move"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Cain_(Shadow_Dragon)",
+        "https://fireemblem.fandom.com/wiki/Abel",
+        "https://fireemblem.fandom.com/wiki/Sain",
+        "https://fireemblem.fandom.com/wiki/Template:Archetype",
+        "https://fireemblem.fandom.com/wiki/Archetype",
+        "note: v1 decides one pair (cherry and mint, dark hair and sandy ponytail); hair colours deliberately do not match the armour, unlike the famous pair"
+      ]
+    },
+    "P17": {
+      "base": "monster",
+      "presentation": "A tall, lanky cartoon skeleton drawn as a game sprite: a big round white skull with a huge toothy grin and round eye sockets with bright pupils, a homemade battle outfit of a white chest plate with a gold trim, a long teal scarf flapping behind him, big orange gloves and big orange boots. He stands proudly beside a sign and a grid of glowing floor tiles, one gloved finger raised to explain the puzzle.",
+      "notOnPage": [
+        "a white chest plate with a red scarf, red gloves and red boots together (one famous skeleton guard’s exact look)",
+        "a short round skeleton in a hooded jacket and slippers (one famous lazy skeleton’s exact look)",
+        "a scary undead skeleton, a skull and crossbones",
+        "bones flying at people, injuries"
+      ],
+      "look": "Design recipe: tall lanky cartoon skeleton with a big grinning skull, a white chest plate with gold trim, a long teal scarf, orange gloves and boots, explaining a glowing tile puzzle beside a sign.",
+      "core": "A tall, gangly skeleton guard patrols the snowy woods with a head full of elaborate puzzles and a heart full of hope: he wants to catch a hero so he can join the royal guard and be popular, and he would much rather just be friends.",
+      "variants": [
+        "Skeleton guard who wants to join the royal guard and builds a puzzle for every bridge",
+        "Short, lazy skeleton who naps at his post and tells knock-knock jokes through a locked door",
+        "Skeleton cook who challenges every traveller to a pasta tasting before letting them pass"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://undertale.fandom.com/wiki/Papyrus",
+        "https://en.wikipedia.org/wiki/Undertale",
+        "https://undertale.fandom.com/wiki/Sans",
+        "note: v1 decides one body (teal scarf, orange gloves and boots); both famous skeleton brothers’ outfits are listed out"
+      ]
+    },
+    "P18": {
+      "base": "mascot",
+      "presentation": "A knee-high snowman imp drawn as a game sprite: a round white snowball body under a big round snowball head, a wide cheeky grin and big black eyes, a floppy two-pointed jester cap in mint green with a plum bobble on each tip, a mint frilled collar and stubby plum boots. Ice crystals swirl around it, and it holds out one mitten, palm up, waiting for payment.",
+      "notOnPage": [
+        "a white snowman imp in a blue two-pointed cap with a blue collar and blue boots together (one franchise’s exact mascot demon)",
+        "a plain winter snowman with a carrot nose, coal buttons and a top hat",
+        "a melting snowman, a snowman being hurt",
+        "scary demon horns, fangs"
+      ],
+      "look": "Design recipe: knee-high snowman imp with a wide grin, a mint two-pointed jester cap with plum bobbles, a mint frilled collar and plum boots, ice crystals swirling, one mitten held out for payment.",
+      "core": "A knee-high snowman imp with a cheeky grin and a two-pointed jester cap stops the party in the dungeon and, instead of fighting, haggles: hand over some coins, a potion and a compliment, and it will join the party and coat your enemies in ice with a giggle.",
+      "variants": [
+        "Snowman imp who joins after the hero haggles it down to a potion and a compliment",
+        "Snowman imp who dreams of ruling all the snowmen and is building a crown out of ice",
+        "Snowman imp mascot who pops up in every adventure with the same cheeky greeting"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://megamitensei.fandom.com/wiki/Jack_Frost",
+        "https://en.wikipedia.org/wiki/Shin_Megami_Tensei_(video_game)",
+        "https://en.wikipedia.org/wiki/Digital_Devil_Story:_Megami_Tensei",
+        "note: v1 decides one body (mint cap and collar, plum boots); the franchise mascot’s all-blue cap, collar and boots are listed out"
+      ]
+    },
+    "P19": {
+      "base": "vehicle",
+      "presentation": "A heavy chestnut draught horse with a cream mane and big feathered white hooves, drawn at true scale and harnessed to a covered wagon with a rounded white canvas top patched in two places and big red-spoked wheels. Three party members peek out of the canvas flaps (one waving, one asleep, one eating an apple) while the horse looks calmly ahead with half-closed eyes.",
+      "notOnPage": [
+        "a stagecoach with a driver in a top hat",
+        "the horse whipped, straining, hurt",
+        "a motorised cart",
+        "a horn, wings on the horse"
+      ],
+      "look": "Design recipe: chestnut draught horse with a cream mane and feathered hooves pulling a white-canvas covered wagon with red-spoked wheels, three party members peeking out of the flaps.",
+      "core": "A big, calm draught horse pulls the party’s covered wagon from town to town; the heroes who are not in the fighting line ride inside, napping, snacking and shouting advice, and swap out mid-battle whenever someone needs a rest.",
+      "variants": [
+        "Draught horse whose wagon holds every hero not in the front line, swapped in mid-battle",
+        "Wagon horse who waits at every dungeon door because the wagon will not fit inside",
+        "Family wagon horse in a story that spans a lifetime, whose wagon seats exactly four"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Wagon",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_IV",
+        "note: v1 decides one rig (chestnut horse, white canvas, red wheels) at true scale"
+      ]
+    },
+    "P20": {
+      "base": "vehicle",
+      "presentation": "A giant flightless riding bird drawn at true scale as a game sprite, a head taller than the young hero on its back: bright yellow plumage with a fluffy cream ruff around its long neck, a crown of three round cream feathers on its head, big amber eyes, a dusky-pink beak, stubby wings tucked back and huge three-toed legs mid-stride. It wears a teal saddle blanket and simple rope reins, and a long dust trail streams behind it past monsters left blinking in the grass.",
+      "notOnPage": [
+        "a yellow riding bird with a swept-back crest tuft and a pale orange beak (one series’ exact bird)",
+        "the bird flying on big feathered wings",
+        "a racing jockey’s silks and numbers",
+        "the bird whipped, spurred, hurt"
+      ],
+      "look": "Design recipe: giant yellow flightless bird with a cream neck ruff, a three-round-feather crown, amber eyes and a dusky-pink beak, mid-sprint with a hero on a teal saddle blanket, monsters left blinking in its dust.",
+      "core": "A giant flightless yellow bird, taller than the hero who rides it, carries one rider across the overworld at a full sprint, so fast that the monsters in the grass never get a turn, and bolts back to its forest the moment the rider climbs down.",
+      "variants": [
+        "Riding bird rented from a stable that sprints past every monster and bolts home when you dismount",
+        "Wild riding bird lured out of its forest with a bunch of greens",
+        "Racing bird whose rider bets the party’s whole purse on one lap"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chocobo",
+        "https://finalfantasy.fandom.com/wiki/Chocobo",
+        "note: v1 keeps the family nod (big yellow flightless riding bird) and invents the crest, ruff, beak and blanket; the series bird’s crest tuft and beak are listed out"
+      ]
+    },
+    "P21": {
+      "base": "mascot",
+      "presentation": "A knee-high round mascot creature drawn as a game sprite: soft pale grey fur, a big round head with small happy eyes and a round brown button nose, stubby arms and legs, small teal bat wings flapping on its back, and one thin antenna topped with a big fluffy gold pompom that glows. It hugs a big leather-bound save book with a quill tucked in the pages, and a satchel of letters hangs at its side.",
+      "notOnPage": [
+        "white fur with a red pompom, a red nose and purple bat wings together (one series’ exact mascot)",
+        "a koala face with big round ears",
+        "the mascot squeezed, its antenna pulled",
+        "a speech balloon with a famous series catchphrase"
+      ],
+      "look": "Design recipe: knee-high round pale-grey mascot with a brown button nose, teal bat wings and a glowing gold pompom antenna, hugging a big save book with a quill, a satchel of letters at its side.",
+      "core": "A round, soft-furred little creature with bat wings and a bobbing pompom antenna runs the save point, delivers the party’s letters and keeps a potion shop open in the cave, and ends every sentence with its own little squeak-word.",
+      "variants": [
+        "Pompom-antenna mascot who runs the save point and will not let you save before you read your mail",
+        "Bat-winged mascot who joins the fight with a dance that changes the battlefield",
+        "Mascot shopkeeper who sells potions from a cave and carries letters between towns"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moogle",
+        "https://finalfantasy.fandom.com/wiki/Mog_(Final_Fantasy_VI)",
+        "note: v1 decides one body (pale grey fur, gold pompom, teal wings); the series mascot’s white-red-purple scheme and its catchphrase are listed out"
+      ]
+    },
+    "P22": {
+      "base": "vehicle",
+      "presentation": "A big airship drawn at true scale as a game sprite, hovering above a little walled town: a teal wooden ship hull, a cream sail-cloth balloon patched in three places, four spinning brass propellers on outriggers, stubby wooden wings, an open deck with a spoked ship’s wheel, a rope ladder dangling to the ground and a puff of grey smoke coughing from one engine. A big wrench hangs from a hook beside the wheel.",
+      "notOnPage": [
+        "a sleek silver winged time machine with a glass canopy (one famous time machine’s exact look)",
+        "a modern jet, a zeppelin with a gondola",
+        "a crash in flames, people falling",
+        "a face on the hull"
+      ],
+      "look": "Design recipe: big airship with a teal wooden hull, a three-patch cream balloon, four brass propellers and stubby wings, hovering over a town with a rope ladder down and one engine coughing smoke.",
+      "core": "The party airship is the best thing they own: a flying home with bunks, a galley and an open deck above the clouds, which lands only on open grass, rattles on every turn and needs a new propeller, a balloon patch and an engine part at every port.",
+      "variants": [
+        "Patched airship that is the party’s home, ride and endless repair job",
+        "Time machine kept in a ruined dome that can fly once someone bolts wings onto it",
+        "Flying casino ship won from its owner on a coin toss"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Airship_(term)",
+        "https://finalfantasy.fandom.com/wiki/Cid",
+        "https://chrono.fandom.com/wiki/Epoch",
+        "note: v1 decides one airship (teal hull, patched cream balloon, brass propellers) at true scale; the famous winged time machine is listed out"
+      ]
+    },
+    "P23": {
+      "base": "spirit",
+      "presentation": "A fairy drawn as a head-sized glowing ball of mint-green light with two pairs of big see-through wings, trailing a long stream of gold sparkles beside the hero’s ear. A big speech balloon with a bold exclamation mark hovers next to it, and a bright ring of light it has thrown circles the boss’s weak spot.",
+      "notOnPage": [
+        "a pale blue-white orb with dragonfly wings (one famous fairy guide’s exact look)",
+        "a speck of light too small to read",
+        "a fairy in a revealing dress",
+        "a fairy shaken in a bottle"
+      ],
+      "look": "Design recipe: head-sized glowing mint-green orb with two pairs of big wings and gold sparkles beside the hero’s ear, a bold exclamation-mark balloon, a bright ring of light around the weak spot.",
+      "core": "A glowing fairy flits beside the hero through every dungeon, pointing out the obvious, the important and then the obvious again, and is right just often enough that nobody can tell it to be quiet.",
+      "variants": [
+        "Glowing fairy guide who circles every weak point and announces it at full volume",
+        "Fairy from a sacred tree who chooses the hero as host and tells them where to go next",
+        "Talking magic cap riding on the hero’s head who gives advice and shrinks them to mouse size"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Navi_(The_Legend_of_Zelda)",
+        "https://en.wikipedia.org/wiki/Trials_of_Mana",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap",
+        "https://zelda.fandom.com/wiki/Fairy",
+        "note: v1 decides one body (head-sized mint glow with gold sparkles); the famous blue-white fairy guide is listed out and the fairy is kept big enough to read"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A burly older engineer drawn as a game character: a big grey handlebar moustache, bushy eyebrows, a grey crew cut with brass goggles pushed up on the forehead, sleeves rolled over thick forearms, a leather work apron stuffed with tools, heavy boots, grease smudges on both cheeks and a huge steel wrench slung over one shoulder. A propeller hub sits at his feet with a fresh dent where the wrench just landed.",
+      "notOnPage": [
+        "a blond pilot with a cigarette and a long spear (one famous pilot’s exact look)",
+        "a cigarette, smoking",
+        "a lab coat",
+        "injuries from machinery"
+      ],
+      "look": "Design recipe: burly older engineer with a grey handlebar moustache, a grey crew cut, brass goggles on the forehead, a leather tool apron and a huge wrench over his shoulder, beside a freshly dented propeller hub.",
+      "core": "The best mechanic in the kingdom built the airship, owns the airship, flies the airship and yells at the airship, and turns up in every new story with a different backstory, the same moustache and the same wrench.",
+      "variants": [
+        "Gruff engineer who built the airship and appears in every new story with the same moustache",
+        "Retired knight who runs an airship taxi out of a hill town",
+        "Royal engineer who refuses to build war airships and hides his best design in a barn"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Cid",
+        "https://finalfantasy.fandom.com/wiki/Airship_(term)",
+        "note: v1 decides one body (grey handlebar moustache, brass goggles, huge wrench); the famous spear-carrying pilot is listed out"
+      ]
+    },
+    "P25": {
+      "base": "human",
+      "presentation": "A teen inventor drawn as a game character: big round glasses, a brown leather flight cap with brass goggles pushed up, a short mint-green bob, a teal utility vest bristling with screwdrivers and coiled wire over a cream shirt, chunky gloves, cargo shorts, boots, and a big backpack sprouting a copper coil and a small satellite dish. She holds up a sparking, smoking gadget with a proud grin.",
+      "notOnPage": [
+        "short purple hair under a helmet with an antenna, round glasses and an orange tunic together (one famous inventor’s exact look)",
+        "a blond boy in round glasses and a green school blazer (one famous boy scientist’s exact look)",
+        "explosions with injuries, burns",
+        "a lab coat with a mad-scientist grin"
+      ],
+      "look": "Design recipe: teen inventor with big round glasses, a leather flight cap with brass goggles, a mint bob, a teal tool vest and a gadget backpack with a coil and dish, holding up a sparking gadget.",
+      "core": "The party’s teen genius takes one look at a broken robot, a dead teleporter and a sack of junk and says: give me one night. By morning there is a working gadget, a scorched workbench and a long explanation nobody asked for.",
+      "variants": [
+        "Teen inventor who repairs a broken robot overnight and builds a teleporter for the town fair",
+        "Boarding-school genius who flies to the rescue in a parent’s saucer and turns broken junk into gadgets",
+        "Junkyard tinkerer who rebuilds the party’s airship from scrap"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Lucca",
+        "https://en.wikipedia.org/wiki/EarthBound",
+        "note: v1 decides one body (mint bob, leather flight cap, teal vest); the famous helmeted inventor and boy scientist are listed out"
+      ]
+    },
+    "P26": {
+      "base": "beastfolk",
+      "presentation": "An upright frog knight drawn as a game character, as tall as a short adult: a broad mossy-green frog head with big round golden eyes and a wide frog mouth, a pale yellow throat, a copper breastplate, a long crimson cape, brown gloves and boots, and a big broadsword raised in a gallant salute. His long pink tongue has just snatched a gold coin out of the air beside him.",
+      "notOnPage": [
+        "a sage-green cape over a gold breastplate with white britches and blue boots together (one famous frog knight’s exact look)",
+        "a realistic slimy frog covered in warts",
+        "a little gold crown (the fairy-tale frog prince)",
+        "a kiss, romance"
+      ],
+      "look": "Design recipe: upright frog knight as tall as a short adult, mossy-green head, golden eyes, copper breastplate, crimson cape and a broadsword in salute, tongue snatching a coin.",
+      "core": "A wandering knight was cursed into a frog years ago and never stopped training: he is still the finest swordsman in the party, still speaks in grand old courtly phrases, and still bristles every time a child tries to pat him on the head.",
+      "variants": [
+        "Knight cursed into a frog who is still the finest blade in the party",
+        "Party member turned into a frog by a spell mid-battle who keeps swinging with full spirit",
+        "Frog-cursed prince who wants the curse lifted and is quietly getting used to the pond"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Frog",
+        "https://finalfantasy.fandom.com/wiki/Toad_(status)",
+        "note: v1 decides one body (mossy frog, copper breastplate, crimson cape); the famous frog knight’s green cape, gold breastplate and blue boots are listed out"
+      ]
+    },
+    "P27": {
+      "base": "machine",
+      "presentation": "A chunky robot taller than an adult drawn as a game sprite: a round sea-green barrel body with rivets, stubby legs, long piston arms ending in big three-fingered hands, a dome head with two round glowing amber eyes, and bright orange patch plates bolted on where it was repaired, one painted with a white flower. It kneels to set a little bird back into its nest.",
+      "notOnPage": [
+        "a round bronze robot with a smoking chimney on its back (one famous rescued robot’s exact look)",
+        "a wooden doll in a blue hat and cape (one famous star-spirit doll’s exact look)",
+        "a killer robot with red eyes and claws",
+        "exposed wires and sparks from damage"
+      ],
+      "look": "Design recipe: chunky robot with a round sea-green riveted body, piston arms with three-fingered hands, a dome head with amber eyes and orange repair patches, one painted with a flower, kneeling gently.",
+      "core": "A big round-bodied robot found switched off in a ruined dome is patched up by the party and wakes with no memory of its old orders; it turns out to be the gentlest member of the party, polite to everyone, kind to animals and devastating in a fight.",
+      "variants": [
+        "Big round robot repaired from a ruined dome who apologises to every monster it beats",
+        "Android caretaker the party rescues from a fort, who heals them in thanks and keeps the planet running",
+        "Wooden doll inhabited by a star spirit who fights beside the hero to fix the sky"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Robo",
+        "https://phantasystar.fandom.com/wiki/Demi",
+        "https://en.wikipedia.org/wiki/Geno_(Super_Mario)",
+        "note: v1 decides one body (sea-green barrel robot with orange patches); the famous bronze chimney robot and the star-spirit doll are listed out"
+      ]
+    },
+    "P28": {
+      "base": "human",
+      "presentation": "A frail elderly sage drawn as a game character: a long white beard down to his belt, bushy white eyebrows, white hair tied in a low ponytail, a high-collared rust-red robe with cream trim and wide sleeves, sandals, and a tall gnarled wooden staff he leans on with both hands. Eyes squeezed shut and one finger at his temple, he has a thought cloud full of question marks and one bright spell rune above his head.",
+      "notOnPage": [
+        "a long white beard with round glasses and a high-collared purple coat together (one famous great sage’s exact look)",
+        "a blue pointed hat covered in stars (the storybook wizard)",
+        "a sickbed, illness",
+        "a skull, death imagery"
+      ],
+      "look": "Design recipe: frail elderly sage with a belt-length white beard and low ponytail, a high-collared rust-red robe with cream trim and a gnarled staff, finger to temple under a thought cloud of question marks and one bright rune.",
+      "core": "The greatest sage in the land joins the party for one last journey with a beard down to his belt and every spell in the world in his head, except that at his age he can only remember a few of them, and the big one comes back at exactly the wrong moment.",
+      "variants": [
+        "Great sage who remembers only a handful of his spells until the one moment that matters",
+        "Old king who arrives on a falling star with no memory and recalls his quest piece by piece",
+        "Retired sage who teaches the party everything except the one spell he forgot"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Tellah",
+        "https://allthetropes.org/wiki/Crutch_Character",
+        "https://finalfantasy.fandom.com/wiki/Galuf_Halm_Baldesion",
+        "note: v1 decides one body (rust-red robe, no glasses, white ponytail); the famous great sage’s glasses and purple coat are listed out"
+      ]
+    },
+    "P29": {
+      "base": "human",
+      "presentation": "A lithe adult dancer drawn as a game character, mid-twirl: a long-sleeved saffron wrap top, loose saffron trousers gathered at the ankle, a wide teal sash, long teal ribbons trailing from both wrists, soft slippers, a short black braid and a teal folding fan in one hand. Behind her the dungeon floor is sweeping away into a sunny beach like a painted stage backdrop rolling past.",
+      "notOnPage": [
+        "a bikini top with a long loincloth and jewelled bangles (one famous dancer’s exact look)",
+        "long purple hair with a jewelled hairpiece",
+        "a revealing costume",
+        "a belly dancer’s coin top"
+      ],
+      "look": "Design recipe: lithe adult dancer in a long-sleeved saffron wrap top and gathered trousers, a teal sash and wrist ribbons, a teal fan, mid-twirl as the floor behind her sweeps into a beach.",
+      "core": "The party dancer does not swing a sword: she dances, and the battlefield changes with her, the dungeon floor rolling away into a meadow, a snowfield and a stormy beach while every monster suddenly fights on her terms.",
+      "variants": [
+        "Stage dancer whose random dances charm monsters and change the battle’s footing",
+        "Elder sister of a fortune-teller who dances in the town square and throws fire spells on the walk home",
+        "Wing-flapping mascot whose dance calls a snowstorm into a cave"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Maya",
+        "https://finalfantasy.fandom.com/wiki/Dancer_(job)",
+        "https://finalfantasy.fandom.com/wiki/Mog_(Final_Fantasy_VI)",
+        "note: v1 decides one body (saffron outfit, teal ribbons and fan); the outfit is kept practical and the famous dancer’s revealing costume is listed out"
+      ]
+    },
+    "P30": {
+      "base": "human",
+      "presentation": "A young adult alchemist drawn as a game character: a long olive work apron over a cream blouse and brown trousers, a floppy rust-red beret with brass goggles perched on it, a bandolier of corked bottles across the chest, and a bubbling flask in each hand, one pink and one green, being poured together in mid-air with a big puff of rainbow smoke.",
+      "notOnPage": [
+        "a pointed straw hat with a shadowed face (the black mage’s look)",
+        "skull-marked poison clouds hurting people",
+        "a witch’s cauldron and a crooked nose",
+        "a lab coat with a mad-scientist grin"
+      ],
+      "look": "Design recipe: young adult alchemist in a long olive apron and a rust beret with goggles, a bottle bandolier, pouring a pink flask into a green one with a puff of rainbow smoke.",
+      "core": "The party alchemist can combine any two items in the bag into something new, usually something wonderful, and now and then the best healing draught and the strongest tonic combine into a cloud of glitter that makes everyone speak in rhyme.",
+      "variants": [
+        "Chemist who mixes two items mid-battle into a surprise result",
+        "Alchemist-in-training with five years to pass her exam who gathers ingredients on every quest",
+        "Boy with an alchemy satchel who pairs two ingredients into every spell"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Chemist_(job)",
+        "https://en.wikipedia.org/wiki/Atelier_Marie:_The_Alchemist_of_Salburg",
+        "https://en.wikipedia.org/wiki/Secret_of_Evermore",
+        "note: v1 decides one body (olive apron, rust beret, two flasks); kept clear of the black mage’s hat"
+      ]
+    },
+    "P31": {
+      "base": "human",
+      "presentation": "A stocky knight drawn as a game character in polished brass plate armour a size too big: a helmet with a tall crimson plume and the visor flipped up over a red, shouting face with a bristly ginger moustache, a crimson tabard with a big gold crown emblem, and a long sword held high. He is mid-dive in front of a princess, and a damage number bounces off his breastplate.",
+      "notOnPage": [
+        "silver armour worn with shorts and a white-plumed helmet together (one famous palace captain’s exact look)",
+        "a dark horned helmet (the dark knight’s look)",
+        "wounds, blood",
+        "romance with the princess"
+      ],
+      "look": "Design recipe: stocky knight in too-big brass plate with a tall crimson plume, visor up over a red shouting moustached face, a crimson crown tabard, mid-dive in front of the princess as a damage number bounces off.",
+      "core": "The captain of the palace guard has sworn to protect the princess with his life and announces it, loudly, at every opportunity; in battle he throws himself in front of every blow aimed at her, clanking, shouting and unbreakable, while she slips off to do the actual adventuring.",
+      "variants": [
+        "Pompous palace captain who dives in front of every blow meant for the princess",
+        "Armoured knight who covers the weakest party member and shouts a plan nobody follows",
+        "Retired royal guard who still salutes every door he walks through"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Adelbert_Steiner",
+        "https://finalfantasy.fandom.com/wiki/Knight_(job)",
+        "note: v1 decides one body (brass plate, crimson plume, ginger moustache); the famous captain’s silver armour and shorts are listed out"
+      ]
+    },
+    "P32": {
+      "base": "monster",
+      "presentation": "A towering, round-shouldered snow beast drawn as a game sprite, twice a person’s height: thick shaggy oatmeal-coloured fur over everything but its slate-grey face, hands and feet, a heavy brow over small kind black eyes, a big underbite grin with two blunt teeth, and a huge knobbly wooden club over one shoulder. It bends down so a small round friend can whisper in its ear, and an ice sculpture of that friend stands beside it.",
+      "notOnPage": [
+        "a white yeti with a bone club and a scarf (one famous yeti’s exact look)",
+        "fangs, claws, a scary roaring monster",
+        "blood, broken bones",
+        "chains, a leash"
+      ],
+      "look": "Design recipe: towering shaggy oatmeal-furred snow beast with a slate-grey face, kind eyes and an underbite grin, a knobbly club on its shoulder, bending to hear its small friend whisper, an ice sculpture beside it.",
+      "core": "A huge, shaggy snow beast from the mountain caves joins the party for one reason only: its small friend told it to. It obeys nobody else, charges into every battle on its own, and carves ice sculptures between fights.",
+      "variants": [
+        "Mountain snow beast who joins only because its small friend told it to",
+        "Wild snow ape from an ice cave who joins the monster team after a shared meal",
+        "Berserk brute who charges every turn and cannot be steered"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Umaro",
+        "https://dragonquest.fandom.com/wiki/Powie_yowie",
+        "https://en.wikipedia.org/wiki/Dragon_Warrior_Monsters",
+        "note: v1 decides one body (oatmeal fur, slate face, wooden club); the famous yeti’s bone club and scarf are listed out"
+      ]
+    },
+    "P33": {
+      "base": "human",
+      "presentation": "A mysterious figure drawn as a game character, completely hidden in many layered patchwork robes of coral, teal and mustard and a big hood, with a smooth blank white mask showing two dark eye holes and sleeves so long the hands never show. Behind them a see-through outline of the party’s swordsman repeats the very swing they are copying, one beat late.",
+      "notOnPage": [
+        "multicoloured robes with black-and-white triangle trim, spikes and sun-shaped polka dots (one famous mime’s exact look)",
+        "white face paint with a striped shirt and a beret (the street-mime cliché)",
+        "a creepy horror mask",
+        "an invisible-box routine"
+      ],
+      "look": "Design recipe: figure hidden in layered coral, teal and mustard patchwork robes and a big hood, a blank white mask, hand-hiding sleeves, a see-through outline of the copied ally repeating the move behind them.",
+      "core": "A mysterious figure wrapped head to toe in layered patchwork robes and a blank mask never says who they are, never casts a spell of their own and never needs to: on their turn they copy whatever the last party member did, perfectly, mistakes included.",
+      "variants": [
+        "Masked mime who copies the last thing any ally did, mistakes included",
+        "Mime at the bottom of a sunken tower who copies the hero’s look and runs off",
+        "Street performer who joins the party after the heroes copy its routine back at it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Gogo_(Final_Fantasy_VI)",
+        "https://finalfantasy.fandom.com/wiki/Gogo_(Final_Fantasy_V)",
+        "https://finalfantasy.fandom.com/wiki/Mime_(job)",
+        "note: v1 decides one body (coral, teal and mustard patchwork, white mask); the famous mime’s triangle trim, spikes and polka dots are listed out"
+      ]
+    },
+    "P34": {
+      "base": "human",
+      "presentation": "A lean, weathered mercenary drawn as a game character: a broad-brimmed slate traveller’s hat, a wine-red scarf pulled up over the lower face so only narrowed eyes show, a long dust-brown duster coat, a big two-handed sword strapped across the back and a fat coin purse at the hip. One gloved hand is held out, palm up, for the next payment.",
+      "notOnPage": [
+        "a black ninja suit with spiked shoulder pads and a crested headband with two spikes (one famous mercenary’s exact look)",
+        "a muscular older swordsman in a sleeveless top (one famous mercenary captain’s look)",
+        "a blade held to someone’s throat",
+        "blood, wounds"
+      ],
+      "look": "Design recipe: lean mercenary in a broad-brimmed slate hat, a wine-red scarf over the lower face, a long duster coat and a two-handed sword on the back, holding out a palm for payment beside a fat coin purse.",
+      "core": "The best sword for hire in the tavern joins the party for a fee, fights like three people and says almost nothing, and after any battle may simply decide the job is done and walk off into the night, leaving the party one fighter short at the worst possible moment.",
+      "variants": [
+        "Masked mercenary hired in a tavern who might walk out after any battle",
+        "Grizzled mercenary captain who signs on as a princess’s bodyguard and fades away after the war",
+        "Hired swordsman who quits mid-dungeon and turns up again at the boss door"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Shadow_(Final_Fantasy_VI)",
+        "https://fireemblem.fandom.com/wiki/Ogma",
+        "https://fireemblem.fandom.com/wiki/Template:Archetype",
+        "note: v1 decides one body (slate hat, wine-red scarf, duster coat); the famous mercenary’s spiked black ninja suit is listed out"
+      ]
+    },
+    "P35": {
+      "base": "spirit",
+      "presentation": "A colossal winged dragon of glowing jade crystal drawn as a summoned spirit, so big it fills the panel and runs off the top edge, bursting out of a huge golden summoning circle in the sky with a soft bright outline around its whole body, wings spread wide, breathing a broad white beam down onto the monsters. Far below, the small summoner holds up both arms, and a damage number too long to fit runs off the edge of the panel.",
+      "notOnPage": [
+        "a black-and-blue armoured dragon king with spread wings (one series’ exact dragon summon)",
+        "a blue-skinned ice maiden (one series’ exact ice summon)",
+        "a horned demon wreathed in fire (one series’ exact fire summon)",
+        "burned people, destruction with victims"
+      ],
+      "look": "Design recipe: colossal glowing jade-crystal dragon bursting from a golden summoning circle in the sky, wings spread, breathing a white beam, the summoner small below, a damage number running off the panel.",
+      "core": "Called down by a summoner’s spell, a gigantic beast bigger than the castle bursts through a glowing circle in the sky, delivers one enormous attack that fills the whole screen, and vanishes before anyone can say thank you.",
+      "variants": [
+        "Colossal dragon called through a sky circle for one beam attack that fills the screen",
+        "Elemental spirit carried as a small sprite until it is unleashed for one giant strike",
+        "Proud fire beast who makes the summoner prove themselves in a duel before the pact"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Summoned_monsters",
+        "https://finalfantasy.fandom.com/wiki/Bahamut",
+        "https://en.wikipedia.org/wiki/Golden_Sun",
+        "note: v1 decides one summon (jade crystal dragon) as a spirit; the series’ dragon king, ice maiden and fire demon are listed out"
+      ]
+    },
+    "P36": {
+      "base": "human",
+      "presentation": "A young adult warrior drawn as a game character: curly copper hair tied back, a gold-and-orange tunic with light bronze armour and a big sunburst crest on the chest, a short saffron cape, sandals and a curved sword glowing like sunlight. They stand back to back with a partner whose staff glows white like starlight, the two weapons crossing above them in a big X of light.",
+      "notOnPage": [
+        "a blond youth with a sun-shaped sword beside a blue-haired girl with a crescent staff (one famous pair’s exact look)",
+        "romance between the partners",
+        "a pointed straw hat",
+        "burns, injuries"
+      ],
+      "look": "Design recipe: young adult warrior with tied-back copper curls, a gold-and-orange tunic, bronze armour with a sunburst crest and a sun-glowing curved sword, back to back with a partner, weapons crossing in an X of light.",
+      "core": "One of two chosen warriors who have trained together since childhood, the sun-blade fighter is strong alone and unstoppable with a partner: the best moves in the kit only work when both partners strike at exactly the same moment.",
+      "variants": [
+        "Sun-blade warrior who trained beside a night-powered partner since childhood and fights best as a pair",
+        "Party member whose strongest techniques combine with a friend’s into one shared attack",
+        "Warrior-cook childhood friend who joins every combo swinging a frying pan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sea_of_Stars",
+        "https://chrono.fandom.com/wiki/Dual_Tech",
+        "note: v1 decides one body (copper curls, sunburst crest, glowing curved sword); the famous solstice pair’s hair and weapons are listed out"
+      ]
+    },
+    "P37": {
+      "base": "human",
+      "presentation": "A young teen girl drawn as a game character: brown pigtails tied with a big teal bow, a mustard dress with a white collar, white socks and teal sneakers, and a black frying pan hooked on her belt. She stands with her eyes closed and her hands pressed together in prayer while big swirls of pink psychic light rise around her.",
+      "notOnPage": [
+        "blonde hair with a red bow and a pink dress with a white collar together (one famous psychic girl’s exact look)",
+        "short pink hair on a tough princess (one famous psychic princess’s look)",
+        "a red baseball cap (the bat-wielding kid’s look)",
+        "kidnap ropes, gags"
+      ],
+      "look": "Design recipe: young teen girl with brown pigtails and a big teal bow, a mustard dress with a white collar and teal sneakers, frying pan on her belt, eyes closed and hands together in prayer amid swirls of pink psychic light.",
+      "core": "The party psychic is a kid with a frying pan and enormous mind powers (freezing blasts, shields, healing), and when every attack has failed against the final monster, she does the strangest thing in her kit: she closes her eyes and prays, and the whole world prays with her.",
+      "variants": [
+        "Psychic kid with a frying pan whose prayer finishes off the unbeatable final monster",
+        "Small-town girl who joins once the hero brings back her lost hat, and sings to end the battle",
+        "Tough princess of an abandoned castle with fierce mind powers and no patience"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://earthbound.fandom.com/wiki/Paula_Polestar",
+        "https://earthbound.fandom.com/wiki/Pray",
+        "https://en.wikipedia.org/wiki/Giygas",
+        "https://earthbound.fandom.com/wiki/Ana",
+        "https://en.wikipedia.org/wiki/EarthBound_Beginnings",
+        "https://en.wikipedia.org/wiki/Mother_3",
+        "note: v1 decides one body (brown pigtails, teal bow, mustard dress); the famous psychic girl’s blonde hair, red bow and pink dress are listed out"
+      ]
+    },
+    "P38": {
+      "base": "mascot",
+      "presentation": "A russet hound drawn as a sprite-style dog with a big head and simple shapes, standing knee-high to its person: big floppy ears, a white blaze down its long muzzle, a red collar with a big round brass tag and its tail straight up. It is mid-leap in front of the hero with paws spread, a blocked damage number bouncing off, and a dug-up key sticks out of the dirt behind it.",
+      "notOnPage": [
+        "a black-and-tan doberman beside a black-clad masked mercenary (one famous mercenary’s dog)",
+        "a dog shaped like a toaster (one famous shapeshifting dog’s robot form)",
+        "the dog hurt, kicked, on a short leash",
+        "snarling fangs, a dog biting a person"
+      ],
+      "look": "Design recipe: sprite-style russet hound with big floppy ears, a white blaze and a red collar with a big brass tag, leaping in front of the hero to block a hit, a dug-up key behind it.",
+      "core": "A loyal dog trots at its person’s heel through every dungeon and decides for itself when to join a fight: half the time it leaps in front of an attack and snaps back, the other half it is busy digging up buried treasure two rooms away.",
+      "variants": [
+        "Mercenary’s dog who leaps in to block an attack half the time and snaps back",
+        "Boy’s dog who changes breed in every era and sniffs out alchemy ingredients",
+        "Village dog who adopts the party and leads them to the hidden cave"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Interceptor_(Final_Fantasy_VI)",
+        "https://en.wikipedia.org/wiki/Secret_of_Evermore",
+        "note: v1 decides one body (russet hound with a white blaze and red collar); the famous mercenary’s doberman is listed out"
+      ]
+    },
+    "P39": {
+      "base": "dual",
+      "presentation": "A horse-bodied knight drawn as a game character: a woman’s torso, arms and head rising from the shoulders of a full chestnut horse body with four hooves and a swishing tail. She wears a copper breastplate and an open copper helmet with a short plume over a brown braid, holds a long lance upright, and has three spare lances, a rolled bedroll and a big dented cook pot strapped across her horse back, a ladle swinging from the pot.",
+      "notOnPage": [
+        "long pointed ears",
+        "a bare human torso",
+        "a separate rider sitting on a horse",
+        "a horse’s head in place of the human head"
+      ],
+      "look": "Design recipe: horse-bodied knight, a woman’s torso on a chestnut horse body, copper breastplate and plumed helmet, lance upright, spare lances, a bedroll and a dented cook pot strapped on her back.",
+      "core": "A horse-bodied centaur knight of the castle guard is the army’s fastest lancer, its pack animal and its camp cook all at once: she gallops across the battlefield with three spare lances strapped to her flanks and a cook pot clanking behind, and nobody else gets to complain about the load.",
+      "variants": [
+        "Horse-bodied knight who charges with a lance and cooks for the whole army",
+        "Young horse-bodied knight who is the only one of his kind in the village and the hero’s classmate",
+        "Horse-bodied archer from a timid town who drags the hero off on an adventure"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://shining.fandom.com/wiki/Mae",
+        "https://shining.fandom.com/wiki/Ken",
+        "https://shining.fandom.com/wiki/Centaur",
+        "https://shining.fandom.com/wiki/Chester_(Shining_Force_II)",
+        "https://shining.fandom.com/wiki/May_(Shining_Force_II)",
+        "note: v1 decides one body (chestnut horse body, copper armour, brown braid) on the dual base, described without species words"
+      ]
+    },
+    "P40": {
+      "base": "human",
+      "presentation": "A tall, pale sorcerer drawn as a game character: long straight violet hair, a permanent scowl, a high-collared black cape with a crimson lining billowing indoors, a fitted black coat, dark gloves and boots, and a long two-handed sword with a dark violet blade resting point-down in front of him as he stands with arms folded at the door of a tower, violet lightning crackling around his hands.",
+      "notOnPage": [
+        "pale grey skin, light blue hair, pointed ears, a hooded cape and a scythe together (one famous fallen prince’s exact look)",
+        "full dark armour with a horned helmet (one famous armoured sorcerer’s exact look)",
+        "a skull mask, demon horns",
+        "blood"
+      ],
+      "look": "Design recipe: tall pale sorcerer with long straight violet hair and a scowl, a high-collared black-and-crimson cape billowing, arms folded at a tower door, a dark violet sword point-down, violet lightning at his hands.",
+      "core": "The dark sorcerer who spent the first half of the story trying to destroy the heroes turns up at the door of the final dungeon, arms folded, cape billowing: he has his own score to settle with the real villain, and he is coming along uninvited.",
+      "variants": [
+        "Fallen prince turned dark mage who joins the heroes to settle his own score at the end",
+        "Armoured sorcerer freed from the villain’s control who turns out to be the hero’s older brother",
+        "Old rival who stops fighting the heroes at the last door and opens it for them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Magus",
+        "https://en.wikipedia.org/wiki/Golbez",
+        "note: v1 decides one body (violet hair, black-and-crimson cape, dark sword); the famous fallen prince and the armoured sorcerer are listed out"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "A short, round old king drawn as a game character, sitting on a huge gold throne at the end of a long red carpet: a long white beard, a big gold crown studded with red jewels, a scarlet robe with a white ermine collar and a short gold sceptre, one hand holding out a small drawstring purse of gold coins toward the hero. Three small open treasure chests sit beside the throne, and one holds a single torch.",
+      "notOnPage": [
+        "a white robe with blue trim, a scarlet cape and a sceptre taller than he is topped with an emerald and a cross together (one famous king’s exact look)",
+        "a sinister king on a throne of skulls",
+        "a modern suit and tie",
+        "a huge heap of treasure handed over"
+      ],
+      "look": "Design recipe: short round old king with a long white beard, a red-jewelled gold crown and a scarlet ermine robe on a huge gold throne, holding out a small purse of gold, three small open chests beside him, one holding a torch.",
+      "core": "The kindly old king on the big red throne summons the hero, explains that the whole world is in peril, and hands over the kingdom’s entire contribution to saving it: a small purse of gold, one torch and a key, followed by a royal wave toward the door.",
+      "variants": [
+        "Old king who sends the heir of a legendary hero off with a small purse of gold, a torch and a key",
+        "Worried king who asks four strangers to rescue his kidnapped daughter and rebuilds a bridge as their reward",
+        "Benevolent ruler of a long-lived realm who heals the hero for a tribute of gold and sets a great quest of virtue"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Lorik",
+        "https://dragon-quest.org/wiki/King_Lorik",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+        "https://finalfantasy.fandom.com/wiki/King_of_Cornelia",
+        "https://ultima.fandom.com/wiki/Lord_British",
+        "note: v1 decides one body (white beard, scarlet ermine robe, short sceptre); the connection states the attested gift (120 gold, a torch and a key) and the famous king’s white robe and tall sceptre are listed out"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A frail old man drawn as a game character, standing in a dark cave between two crackling campfires: a long white beard, a bald head and a plain floor-length brown robe with a rope belt, a walking stick leaning on the wall, both hands holding out a simple wooden sword toward the hero. The speech box beneath him holds exactly one line.",
+      "notOnPage": [
+        "a red robe with a white beard and arms held out between two flames on a black screen (one famous cave scene’s exact look)",
+        "a wizard’s pointed hat and staff",
+        "a frightening hermit with bones on the floor",
+        "a shop shelf of items"
+      ],
+      "look": "Design recipe: frail old man with a white beard and bald head in a brown rope-belted robe, between two campfires in a dark cave, holding out a wooden sword, one line in the speech box.",
+      "core": "Deep in a dark cave at the very start of the journey stands an old man between two crackling fires, who offers the hero a wooden sword, one sentence about danger and absolutely no further explanation.",
+      "variants": [
+        "Old man in a cave who hands the hero a wooden sword with one sentence of warning",
+        "Old townsman who shows the rookie how to catch a monster once he has had his morning coffee",
+        "Cave hermit who charges the hero for repairing the door they just broke"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/It%27s_dangerous_to_go_alone!",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+        "https://zelda.fandom.com/wiki/Old_Man",
+        "https://pokemon.fandom.com/wiki/Viridian_City",
+        "note: v1 decides one body (brown robe, bald head) and keeps the two fires as the nod; the famous red-robed sprite on black is listed out"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "An ordinary villager drawn as a game character, standing on one exact cobblestone beside a little town gate: a straw hat, a plaid shirt, blue overalls and boots, a big unchanging smile and hands at the sides. A text box above the head holds the same single welcome line, word for word, in every panel.",
+      "notOnPage": [
+        "the villager moving between panels",
+        "a crowd of townsfolk all talking at once",
+        "an angry villager with a pitchfork",
+        "a sign naming a real game town"
+      ],
+      "look": "Design recipe: villager in a straw hat, plaid shirt and overalls standing on one exact tile by the town gate with a fixed smile and the same welcome line in a text box.",
+      "core": "In the town square stands a cheerful villager whose entire purpose in life is to welcome visitors to the town, and who says exactly the same sentence every time anyone speaks to them: before the quest, after the quest and after the end of the world.",
+      "variants": [
+        "Townsperson by the gate who tells every visitor the name of the town, forever",
+        "Castle gate guard who welcomes heroes to the castle he is guarding, generation after generation",
+        "Shop kid who announces the shop’s opening every single time the party walks past"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://allthetropes.org/wiki/Welcome_to_Corneria",
+        "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+        "note: v1 decides one body (straw-hatted farmer); the joke is carried by the unchanged pose and text box"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "A mysterious villager drawn as a game character, sitting on a stool in a dim tavern corner: a deep moss-green hood shading the eyes so only a knowing smile shows, a patched brown cloak, one finger tapping the side of the nose, a steaming cup of tea in the other hand, and a speech balloon full of strange capital letters.",
+      "notOnPage": [
+        "a hooded reaper with a scythe",
+        "glowing eyes under the hood",
+        "a fortune-teller’s crystal ball",
+        "a monster lurking in a cave"
+      ],
+      "look": "Design recipe: villager in a deep moss-green hood and patched brown cloak in a dim tavern corner, tapping the nose with a knowing smile, tea in hand, a balloon of strange capital letters.",
+      "core": "A hooded villager in the corner of the tavern offers the hero a hint so strange it sounds like nonsense, and the party spends the whole adventure arguing about it until the last dungeon, where it turns out to be exactly, literally right.",
+      "variants": [
+        "Villager who announces their own odd name as if it were the answer to everything",
+        "Friendly monster in a cave who hands over coins and says it is a secret to everybody",
+        "Village elder whose clue might be a lie, which you only learn by trying it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://zelda.fandom.com/wiki/Error",
+        "https://knowyourmeme.com/memes/i-am-error",
+        "https://zelda.fandom.com/wiki/Moblin",
+        "https://en.wikipedia.org/wiki/Castlevania_II:_Simon%27s_Quest",
+        "note: v1 decides one body (moss-green hood, patched cloak, tea); the hint itself carries the plant-and-payoff"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A tall, gaunt sorcerer-king drawn as a game character, leaning forward on a black stone throne: a pale, sharp-featured face under a huge horned crimson hood, a sweeping crimson robe with a high black collar spilling across the floor, long clawed sleeves, and a staff topped with a glowing orange orb. One hand reaches toward the hero beside a two-answer question box, and on the wall behind him his shadow is a huge dragon.",
+      "notOnPage": [
+        "a blue-skinned robed sorcerer who turns into a huge purple-scaled dragon (one famous dark lord’s exact look)",
+        "a throne made of real bones, blood",
+        "a black armoured lord with a breathing mask",
+        "the dragon form fighting in the same panel"
+      ],
+      "look": "Design recipe: gaunt pale sorcerer-king in a horned crimson hood and black-collared crimson robe on a black throne, reaching out beside a two-answer box, his shadow on the wall a huge dragon.",
+      "core": "At the top of his castle, after the whole journey, the dark lord does not attack: he leans forward on his throne and offers the hero half the world to join him, and the whole comic hangs on one two-answer question box.",
+      "variants": [
+        "Dragon-shadowed sorcerer-king who offers the hero half the world from his throne",
+        "Same dark lord in a world where the hero once said yes, making the same offer to a humble builder",
+        "Polite dark lord who offers half the world and has already drawn the dividing line on the map"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Dragonlord",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_Builders",
+        "https://allthetropes.org/wiki/Dragon_Quest_Builders",
+        "note: v1 decides one body (pale face, crimson horned hood) and shows the dragon only as a wall shadow; the famous blue-skinned sorcerer and purple dragon are listed out"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A tall knight drawn as a game character in dark gunmetal plate armour, a crested great helm topped by one tall swept-back fin, a long crimson cape and a huge two-handed sword, pointing at the heroes mid-boast. In an inset above, the same fin-crested helm and crimson cape crown a towering giant of shadow on a final throne.",
+      "notOnPage": [
+        "a horned helmet with two big side horns and two small top horns over a blue cape with gold trim, glowing eyes in the visor (one famous first boss’s exact look)",
+        "a breathing mask (the masked dark lord’s look)",
+        "a skull for a face",
+        "blood"
+      ],
+      "look": "Design recipe: tall knight in gunmetal plate with a fin-crested great helm, a crimson cape and a huge two-handed sword, pointing mid-boast; an inset shows the same helm and cape on a towering shadow giant.",
+      "core": "The renegade knight who kidnapped the princess is the very first boss of the journey, beaten in two turns with a boast still in his mouth, and at the end of the whole adventure he is waiting again on the final throne, having looped time itself to come back bigger.",
+      "variants": [
+        "Fallen knight who is the first boss and returns as the final boss through a loop in time",
+        "Smug rival who was always one step ahead and is waiting in the champion’s chair at the end",
+        "Bandit captain beaten in the first chapter who comes back bigger in every chapter after"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Garland_(Final_Fantasy)",
+        "https://en.wikipedia.org/wiki/Garland_(Final_Fantasy)",
+        "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon_rivals",
+        "note: v1 decides one body (fin-crested helm, gunmetal plate, crimson cape); the famous first boss’s four-horned helm and blue gold-trimmed cape are listed out"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "A round-faced shopkeeper drawn as a game character behind a big wooden shop stall under a hanging sign shaped like a potion bottle: a bald head, a big curly moustache, a green apron over a striped shirt with the sleeves rolled up, a brass coin scale on the stall, and shelves of bottles and round shields behind. Both eyes have slid sideways to watch the hero’s hand hovering over a shovel.",
+      "notOnPage": [
+        "lightning striking a thief, anyone knocked out",
+        "a modern supermarket with a till",
+        "a goblin merchant",
+        "a hooded pawnbroker in a dark alley"
+      ],
+      "look": "Design recipe: bald shopkeeper with a big curly moustache and a green apron behind a wooden stall under a potion-bottle sign, a brass coin scale, shelves behind, eyes sliding sideways toward the hero’s hand.",
+      "core": "The town’s item shopkeeper sells everything at full price, buys everything back at exactly half, and has never once blinked: try to walk out with an unpaid shovel and the shopkeeper is already standing in the doorway.",
+      "variants": [
+        "Item shopkeeper who sells at full price and buys back at exactly half",
+        "Shopkeeper of a one-door shop who is always standing in the door",
+        "Travelling peddler who buys any junk at half price and sells it back at double"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+        "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening",
+        "note: v1 decides one body (bald, curly moustache, green apron); the shop is a wooden stall under a hanging sign, in the genre’s own furniture"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "A sturdy, cheerful innkeeper drawn as a game character in a cosy inn: a red headscarf, rosy cheeks, rolled sleeves and a long cream apron, holding up a big brass room key in one hand and a candle in the other. Behind her the whole party is tucked into a row of beds under a window full of stars, and a hanging sign painted with a bed swings above the doorway.",
+      "notOnPage": [
+        "a modern hotel with a lift",
+        "a nurse’s cap and a hospital ward",
+        "a spooky haunted inn",
+        "a tavern brawl"
+      ],
+      "look": "Design recipe: cheerful innkeeper in a red headscarf and long cream apron holding up a brass room key and a candle, the party tucked into a row of beds behind her under a starry window.",
+      "core": "The town innkeeper takes a handful of coins, shows the battered party upstairs, plays a little tune while the window goes dark and light again, and in the morning everyone is fully healed, fully rested and ready to walk straight back into the dungeon.",
+      "variants": [
+        "Innkeeper whose single night’s rest restores every hit point and refills every spell",
+        "Healing-centre nurse who restores every monster in seconds with a cheerful jingle",
+        "Innkeeper of a strange hotel whose free room always comes with a night-time event"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://allthetropes.org/wiki/Trauma_Inn",
+        "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+        "note: v1 decides one body (red headscarf, cream apron, brass key); the inn is drawn in the genre’s own furniture"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A solemn adult priest drawn as a game character, standing at a carved wooden lectern beneath a big round stained-glass window: long white robes with a gold stole, a tall white hat, and a long quill writing glowing golden letters into an enormous open book whose pages trail all the way down to the floor. A candle burns on each side of the lectern while the party waits, fidgeting, in the pews.",
+      "notOnPage": [
+        "a coffin, a skeleton, death imagery",
+        "a computer screen, a floppy disk",
+        "a priest scolding with a raised fist",
+        "a crowded wedding scene"
+      ],
+      "look": "Design recipe: solemn priest in white robes, a gold stole and a tall white hat at a carved lectern under a round stained-glass window, writing glowing letters into an enormous book that trails to the floor.",
+      "core": "In the town church a solemn priest keeps an enormous book, and when the hero kneels and asks, the priest writes down every deed of the journey so far, slowly, carefully and in full, every single time, while the party fidgets.",
+      "variants": [
+        "Church priest who writes the hero’s deeds into a great book before every dungeon",
+        "Old king who records the hero’s deeds onto royal scrolls of honour",
+        "Parent on the phone who saves the adventure every time the kid calls home"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Lorik",
+        "https://en.wikipedia.org/wiki/EarthBound",
+        "https://finalfantasy.fandom.com/wiki/Save_point",
+        "https://allthetropes.org/wiki/Save_Point",
+        "note: v1 decides one body (white robes, gold stole, giant book); saving is drawn as glowing letters in the genre’s church"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A kindly older scientist drawn as a game character: swept-back white hair, a big smile, a long white lab coat over a mustard sweater vest and brown slacks, holding a red monster-encyclopaedia device in one hand and gesturing with the other at a table that holds three orange-and-white capture balls. A thought bubble over his head holds a big question mark beside the outline of the rival kid.",
+      "notOnPage": [
+        "grey hair with a lab coat over a red shirt and khaki trousers together (one famous professor’s exact look)",
+        "a mad-scientist lab with bubbling beakers",
+        "red-topped capture balls with a black band (one franchise’s exact ball)",
+        "monsters in cages"
+      ],
+      "look": "Design recipe: kindly older scientist with swept-back white hair in a lab coat over a mustard sweater vest, holding a red encyclopaedia device beside a table of three orange-and-white capture balls, a question mark over his head.",
+      "core": "The town’s monster professor runs a lab at the edge of the first route, hands the young hero a choice of three starter monsters and an encyclopaedia to fill, and cannot for the life of him remember the name of his own grandson.",
+      "variants": [
+        "Kindly monster professor who hands out three starters and forgets his grandson’s name",
+        "Young professor whose starter monster is stolen through the lab window by a runaway rival",
+        "Professor who rings the hero mid-route to rate the monster collection"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Professor_Oak",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+        "note: v1 decides one body (white hair, mustard sweater vest); the famous professor’s red shirt and khakis and the franchise ball are listed out"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "Three crooks drawn as game characters, posing in a dramatic line: identical charcoal jumpsuits with one big bold orange letter on each chest, matching charcoal caps, orange gloves and boots, and a belt of capture balls each. The middle one points forward with a grin, and above them a speech balloon holds a long dramatic motto that runs off the panel.",
+      "notOnPage": [
+        "black uniforms with a big red R (one franchise’s exact villain gang)",
+        "red hooded uniforms, blue bandanas with striped shirts (that franchise’s rival gangs)",
+        "real weapons, guns",
+        "monsters in cages"
+      ],
+      "look": "Design recipe: three crooks in identical charcoal jumpsuits with a big orange chest letter, charcoal caps, orange gloves and boots and capture-ball belts, posing in a line under a long motto balloon.",
+      "core": "A gang of crooks in identical uniforms with one big letter on the chest turns up on every route, in every cave and on top of every tower, steals somebody’s monster, loses the battle, swears revenge and turns up again in the next town in the same uniform.",
+      "variants": [
+        "Crime gang in matching lettered uniforms who steal monsters and lose every battle",
+        "Two rival crime gangs, one out to flood the world and one to dry it out, who keep running into each other",
+        "Comic trio of crooks who fail every week in a bigger, flashier machine"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Team_Rocket",
+        "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Ruby_and_Sapphire",
+        "note: v1 decides one gang look (charcoal with an orange letter); the franchise’s three gang uniforms are listed out"
+      ]
+    },
+    "N12": {
+      "base": "monster",
+      "presentation": "A living treasure chest drawn as a game sprite, hopping off its stone pedestal: an ornate oak chest with brass bands and a big brass lock plate, the lid sprung open to show a ring of big blunt white teeth, a long lolling red tongue and two glowing yellow eyes under the lid. It has clamped gently onto a hero’s sleeve, and a big comic 1 pops up above them.",
+      "notOnPage": [
+        "blood, gore, a severed hand",
+        "needle-sharp fangs, a horror maw",
+        "a skull inside the chest",
+        "a coffin"
+      ],
+      "look": "Design recipe: ornate oak treasure chest with brass bands, lid sprung open on big blunt teeth, a long red tongue and glowing yellow eyes, hopping off its pedestal and nipping a hero’s sleeve for a comic 1.",
+      "core": "The glittering treasure chest at the end of the dungeon is not a treasure chest: it is a monster that has practised being a chest for a hundred years, and before the fight it would very much like someone to admire the craftsmanship.",
+      "variants": [
+        "Treasure chest monster that snaps at the hand that opens it and drops gold when beaten",
+        "Mimic chest that copies the look of every chest in the room and always gets the colour wrong",
+        "Retired mimic who runs the dungeon’s lost-and-found and still nips the customers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Mimic",
+        "https://finalfantasy.fandom.com/wiki/Mimic_(enemy)",
+        "note: v1 decides one chest (oak with brass bands, red tongue) with blunt comic teeth"
+      ]
+    },
+    "N13": {
+      "base": "monster",
+      "presentation": "A round floating flame monster drawn as a game sprite three times across the panel, small, bigger and huge: a body of green flame with a bright lime core, two big round white eyes, a wide toothy grin, stubby arms and a short black fuse sparking on top. At its biggest it fills the panel and is just about to burst into a giant puff of cartoon smoke.",
+      "notOnPage": [
+        "an orange flame-ball with yellow eyes and a jagged toothy grin (one series’ exact bomb monster)",
+        "a red-and-white ball with angry eyes (one franchise’s exact ball monster)",
+        "real explosions, burned people",
+        "a lit stick of dynamite"
+      ],
+      "look": "Design recipe: round floating green-flame monster with a lime core, big white eyes, a wide toothy grin, stubby arms and a sparking fuse, shown growing from small to huge before a puff of cartoon smoke.",
+      "core": "A round, grinning ball of living flame floats into the battle, and every time anyone hits it, it gets bigger; leave it alone and it still swells, until it pops in a huge harmless puff of smoke that leaves the whole party sooty, flat on the floor with swirly eyes.",
+      "variants": [
+        "Flame-ball monster that swells each time it is hit until it pops in a huge puff of smoke",
+        "Ball-shaped monster that looks exactly like a capture ball until someone touches it",
+        "King of the flame-ball monsters who calls its little ones to swell together"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Bomb_(creature)",
+        "https://pokemon.fandom.com/wiki/Voltorb",
+        "note: v1 decides one body (green flame with a fuse) and shows the growth as three sizes; the series’ orange bomb and the franchise ball monster are listed out"
+      ]
+    },
+    "N14": {
+      "base": "human",
+      "presentation": "A confident gym leader drawn as a game character, arms folded at the far end of a stone arena with a big boulder-shaped emblem painted on the floor: a broad-shouldered young adult with a short black beard, a yellow hard hat, a sleeveless canvas work vest over a grey shirt, cargo trousers and work boots, one hand holding up a big shiny badge shaped like a mountain peak.",
+      "notOnPage": [
+        "spiky brown hair with squinting eyes, an orange shirt and a green vest (one famous rock gym leader’s exact look)",
+        "pink pigtails beside a pink cow monster (one famous crying gym leader’s look)",
+        "red-topped capture balls with a black band",
+        "a boxing ring with real fighting"
+      ],
+      "look": "Design recipe: broad-shouldered young adult gym leader with a short black beard, a yellow hard hat and a canvas work vest, arms folded in a stone arena with a boulder emblem, holding up a mountain-peak badge.",
+      "core": "Every town on the route has a gym, and every gym has a leader who trains one kind of monster, builds a themed puzzle between the door and the arena, and hands a shiny badge to the challenger who wins, after a dramatic speech and, in one famous case, a good long cry.",
+      "variants": [
+        "Rock-hard gym leader with folded arms whose badge unlocks the next route",
+        "Cheerful gym leader whose one monster rolls over every challenger, and who cries when finally beaten",
+        "Former rival turned gym leader who has mellowed and runs the toughest gym in the region"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://pokemon.fandom.com/wiki/Brock",
+        "https://en.wikipedia.org/wiki/Gym_Leader",
+        "https://pokemon.fandom.com/wiki/Whitney",
+        "note: v1 decides one body (hard hat, canvas vest, short beard); both famous gym leaders’ looks are listed out"
+      ]
+    },
+    "N15": {
+      "base": "human",
+      "presentation": "A broad gate guard drawn as a game character, planted squarely across a narrow cobbled road between two stone walls: a round steel helmet, a mustard tabard over chainmail, and a long spear held crosswise in both hands like a barrier. A thought bubble above shows a steaming teacup, and the guard’s tongue is just poking out, thirsty.",
+      "notOnPage": [
+        "a toll booth with a striped barrier arm",
+        "a guard attacking the heroes",
+        "a modern police officer",
+        "a sleeping giant blocking the road"
+      ],
+      "look": "Design recipe: broad gate guard in a round steel helmet and mustard tabard blocking a narrow road with a crosswise spear, a thought bubble of a steaming teacup.",
+      "core": "A guard stands in the middle of the only road out of town and will not move, not for gold, not for threats, not for the fate of the world; bring one very specific item (a cup of tea, a slab of meat, a forgotten pass) and the guard steps aside at once.",
+      "variants": [
+        "Thirsty city guard who blocks the road until someone brings a drink",
+        "Hungry monster that will not leave the dungeon doorway until it is fed",
+        "Bridge warden who waits for the one pass the hero left at home"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://pokemon.fandom.com/wiki/Saffron_City",
+        "https://zelda.fandom.com/wiki/Goriya",
+        "note: v1 decides one body (steel helmet, mustard tabard, teacup bubble); the thirsty-guard version carries the plant and payoff"
+      ]
+    },
+    "N16": {
+      "base": "monster",
+      "presentation": "A colossal final-boss second form drawn as a game sprite so big it fills the panel and spills past every edge: a storm of dark violet stars and glowing gold cracks swirling around one enormous calm face whose closed eyes are just opening. Along the top of the panel a brand-new health bar is filling from empty to full, and the heroes stand small at the bottom holding an empty elixir bottle.",
+      "notOnPage": [
+        "a swirling red agonised face in a dark void (one famous cosmic final boss’s exact look)",
+        "a giant spiked shell that splits open on a core (one famous parasite boss’s exact look)",
+        "gore, body horror, screaming faces",
+        "the heroes injured"
+      ],
+      "look": "Design recipe: colossal second form of dark violet stars and glowing gold cracks swirling around one enormous calm face, spilling past the panel edges, a new health bar filling along the top, small heroes below with an empty elixir.",
+      "core": "The villain is beaten, the music stops, the party cheers, and then the ground shakes: the defeated foe rises again as something enormous, a second form so large it fills the whole screen and shows only its face, with a brand-new health bar.",
+      "variants": [
+        "Final boss who rises again as a screen-filling colossus with a brand-new health bar",
+        "Parasite asleep inside the planet that opens its shell to reveal its true core",
+        "Cosmic being beyond understanding that only the whole world’s prayers can beat"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zeromus",
+        "https://en.wikipedia.org/wiki/Lavos",
+        "https://en.wikipedia.org/wiki/Giygas",
+        "note: v1 decides one form (violet star storm around a calm face); the famous red-face and spiked-shell final bosses are listed out"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A lanky court magician drawn as a game character: a jester’s costume of clashing magenta and gold with puffed sleeves, a big ruffled collar, a short gold cape and curly pointed shoes, a face painted bright white with bold green diamond marks around the eyes, short spiky black hair, and a jewelled sceptre raised high. Behind him a stone statue tilts and topples in a cloud of dust while a huge jagged speech balloon spells out his cackle.",
+      "notOnPage": [
+        "white face paint with red lips, a blond ponytail and a red, yellow and green costume with a cape together (one famous court mage’s exact look)",
+        "long white hair with red marks across the eyes and a purple-and-red jester outfit (one famous evil jester’s exact look)",
+        "a sharp-toothed horror clown",
+        "people crushed under the statue"
+      ],
+      "look": "Design recipe: lanky court magician in a clashing magenta-and-gold jester costume with a ruffled collar and gold cape, white face paint with green diamond eye marks, sceptre raised, a statue toppling behind him under a jagged cackle balloon.",
+      "core": "The emperor’s court magician paints his face like a circus clown, giggles at every disaster and is far more dangerous than anyone on the throne: he topples statues, sets airships adrift and rearranges the whole map, laughing the entire time.",
+      "variants": [
+        "Clown-painted court magician who laughs while toppling the world’s statues",
+        "Jester who wins his way into a castle as the entertainment, steals the royal sceptre and laughs all the way out",
+        "Theatrical villain in feathers and silk who wants the final scene to be about him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kefka_Palazzo",
+        "https://dragonquest.fandom.com/wiki/Dhoulmagus",
+        "note: v1 decides one body (magenta-and-gold costume, green diamond eye marks, black hair); both famous jester villains are listed out"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A towering figure drawn as a game character, fully sealed in ornate deep-bronze plate armour with jade trim, a helm with two big forward-curving horns, horned shoulder plates and a long ivory cape, one gauntlet raised holding a glowing crystal. Behind him a rack holds a row of glowing crystals in four colours, with one empty slot left.",
+      "notOnPage": [
+        "dark armour with a horned helm and a long dark cape (one famous crystal-hunting sorcerer’s exact look)",
+        "armour with gold-and-purple trim, a light blue cape and a curved golden sword (one famous tree warlock’s exact look)",
+        "a visible face behind the visor",
+        "skulls, gore"
+      ],
+      "look": "Design recipe: towering figure sealed in deep-bronze plate with jade trim, a helm with two forward-curving horns and horned shoulder plates, a long ivory cape, holding up a glowing crystal before a rack with one empty slot.",
+      "core": "A towering sorcerer in full horned armour marches from shrine to shrine taking the elemental crystals one at a time, a step ahead of the heroes at every stop, and keeps them in a glowing row on a rack in his fortress like a prized collection.",
+      "variants": [
+        "Horned armoured sorcerer who takes the elemental crystals one shrine at a time",
+        "Ancient tree that grew a warrior’s armoured form to seize the crystals’ power",
+        "Mind-controlled warlord who turns out to be the hero’s long-lost brother"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Golbez",
+        "https://finalfantasy.fandom.com/wiki/Elemental_Archfiends",
+        "https://en.wikipedia.org/wiki/Exdeath",
+        "note: v1 decides one body (deep bronze with jade trim, ivory cape); both famous horned sorcerers are listed out"
+      ]
+    },
+    "N19": {
+      "base": "monster",
+      "presentation": "A knee-high round barrel cactus monster drawn as a game sprite, sprinting across sand: sage-green with neat rows of spines, stubby legs mid-stride, two arms bent at right angles like a sprinter’s, big determined black eyes, a red sweatband and a pink flower crown on top, with a long dust trail behind it. Over its shoulder a fan of needles flies back toward the party, and a big pop-up number reads 1000.",
+      "notOnPage": [
+        "a green cactus with a hollow three-hole face, bent arms and three tufts on its head (one series’ exact cactus)",
+        "needles stuck in people, wounds",
+        "a sombrero, a moustache, any ethnic caricature",
+        "a scary cactus with fangs"
+      ],
+      "look": "Design recipe: knee-high sage-green barrel cactus with big determined eyes, a red sweatband and a pink flower crown, arms bent like a sprinter, a dust trail, needles flying back and a pop-up 1000.",
+      "core": "A knee-high cactus with its arms bent mid-sprint dashes across the desert, dodges nearly every attack aimed at it, and, when finally cornered, fires a spray of needles that always lands for exactly one thousand, then sprints off again.",
+      "variants": [
+        "Running cactus that dodges everything and fires needles for exactly a thousand",
+        "Spiky cactus ball that hurls itself at the party and flees after one hit",
+        "Desert cactus monster with a flower on its head that swings its spiky arms like hammers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cactuar",
+        "https://dragonquest.fandom.com/wiki/Cactiball",
+        "https://pokemon.fandom.com/wiki/Cacnea",
+        "note: v1 keeps the family nod (a cactus with arms mid-sprint) and invents the eyes, sweatband and flower; the series cactus’s hollow face and tufts are listed out"
+      ]
+    },
+    "N20": {
+      "base": "monster",
+      "presentation": "A knee-high mushroom monster drawn as a game sprite, waddling out of the forest floor: a big round lilac cap with white spots, a thick cream stalk with a sleepy smiling face and half-closed eyes, stubby arms and little feet. It puffs a glittering cloud of lilac spores, and behind it two heroes lie curled up asleep with big Zs floating above them.",
+      "notOnPage": [
+        "a red cap with white spots and a fanged mouth with a lolling tongue (one series’ exact mushroom monster)",
+        "a red cap with white spots and two eyes (one famous plumber’s exact power-up mushroom)",
+        "a bug with mushrooms growing on its back",
+        "sick, poisoned people"
+      ],
+      "look": "Design recipe: knee-high mushroom with a lilac white-spotted cap and a cream stalk with a sleepy smiling face, puffing glittering lilac spores, two heroes asleep under big Zs behind it.",
+      "core": "A plump mushroom on stubby legs waddles out of the forest floor, puffs a cloud of sweet-smelling spores, and the whole party drops into a deep sleep mid-battle, snoring in bubbles, while it does a slow, happy little dance.",
+      "variants": [
+        "Waddling mushroom monster whose sweet spores send the whole party to sleep",
+        "Mushroom that waits buried with only its cap showing and pops up to dance",
+        "Bug with a mushroom on its back whose spores make good medicine"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://dragonquest.fandom.com/wiki/Funghoul",
+        "https://mana.fandom.com/wiki/Mushboom",
+        "https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon",
+        "note: v1 decides one body (lilac cap with white spots); the series’ red fanged mushroom and the power-up mushroom are listed out"
+      ]
+    },
+    "N21": {
+      "base": "object",
+      "presentation": "A tall faceted rose-quartz crystal, taller than a child, floating and slowly turning above a glowing gold circle on a dark dungeon floor just in front of a huge boss door, with sparkles rising around it and soft rings of light pulsing outward. A text box beside it holds one quiet, encouraging sentence.",
+      "notOnPage": [
+        "a small spinning yellow star (one famous indie game’s exact save point)",
+        "a computer screen, a floppy disk icon",
+        "a face on the crystal",
+        "a crystal ball on a stand"
+      ],
+      "look": "Design recipe: tall faceted rose-quartz crystal floating over a glowing gold circle before a boss door, sparkles rising, rings of light pulsing, one encouraging sentence in a text box.",
+      "core": "A tall glowing crystal floats above the dungeon floor, humming softly; touch it and it writes down everything the party has done so far, restores their strength and says one quiet sentence about how determined they look, which is somehow exactly what they needed to hear.",
+      "variants": [
+        "Floating save crystal that writes down the journey and restores the party before the boss",
+        "Glowing star beside the path that fills the traveller with resolve and says what they are feeling",
+        "Sparkling spot on the floor where the party pitches a tent to save and heal"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Save_point",
+        "https://allthetropes.org/wiki/Save_Point",
+        "https://undertale.fandom.com/wiki/SAVE_Point",
+        "note: v1 decides one object (rose-quartz crystal over a gold circle); the famous yellow save star is listed out"
+      ]
+    },
+    "N22": {
+      "base": "mascot",
+      "presentation": "A small group of knee-high, dumpling-shaped townsfolk drawn as game sprites, popping out of round thatched huts: cream round bodies, big rosy cheeks, wide happy mouths, dot eyes, stubby arms and feet, a single green sprout leaf on each head and little checkered aprons. Every one of them has a speech balloon holding the same odd, invented little word, and one holds out a steaming cup of coffee.",
+      "notOnPage": [
+        "round creatures with huge noses, four whiskers and one hair tied with a red bow (one famous cult-classic species’ exact look)",
+        "white cat-dog creatures with four ears (one famous indie shop creature’s exact look)",
+        "bearded miners with pickaxes",
+        "a famous series catchphrase in the balloons"
+      ],
+      "look": "Design recipe: a small group of knee-high cream dumpling-shaped townsfolk with rosy cheeks, sprout leaves and checkered aprons, popping out of round huts, all saying the same invented word, one offering coffee.",
+      "core": "In a hidden village lives a whole community of small, round, cheerful creatures who greet every visitor with the same odd little word, hand out free coffee and a bed, and are completely, joyfully unbothered by the end of the world.",
+      "variants": [
+        "Round, cheerful villagers who end every sentence with the same strange little word and hand out free coffee",
+        "Underground miners who greet everyone with a hearty two-syllable password",
+        "Cat-dog shopkeeper creatures who sell armour and dream of going to college"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://earthbound.fandom.com/wiki/Mr._Saturn",
+        "https://finalfantasy.fandom.com/wiki/Lali-ho",
+        "https://undertale.fandom.com/wiki/Temmie",
+        "note: v1 decides one body (cream dumpling townsfolk with sprout leaves) and an invented greeting word; the famous big-nosed species and the cat-dog creatures are listed out"
+      ]
+    },
+    "N23": {
+      "base": "human",
+      "presentation": "A stout, broad-armed smith drawn as a game character at a glowing anvil: a bald head, a long white beard braided into two plaits, a scorched leather apron over bare forearms, heavy gloves and soot on the cheeks, a huge hammer raised high over a glowing blade, a roaring forge behind, and a lump of glittering ore resting on the edge of the anvil.",
+      "notOnPage": [
+        "an old man in round dark sunglasses (one famous guru smith’s look)",
+        "a bearded smith in a horned helmet",
+        "burns, injuries at the forge",
+        "a modern factory"
+      ],
+      "look": "Design recipe: stout bald smith with a white beard in two plaits, a scorched leather apron and heavy gloves, a huge hammer raised over a glowing blade at the anvil, a lump of glittering ore beside it.",
+      "core": "At the edge of the map lives the greatest smith alive, who stopped taking ordinary commissions out of sheer boredom; bring the right legendary ore and the smith lights up, works through the night, and hands back the best sword in the world.",
+      "variants": [
+        "Retired master smith who forges the ultimate blade only for the legendary ore",
+        "Polite old weapon-maker who finds his own name engraved on a broken legendary sword",
+        "Bored smith who refuses every ordinary job until someone brings the rarest metal"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Melchior",
+        "https://finalfantasy.fandom.com/wiki/Kokkol_(Final_Fantasy_IV)",
+        "note: v1 decides one body (bald, braided white beard, scorched apron); the famous guru smith’s sunglasses are listed out"
+      ]
+    },
+    "N24": {
+      "base": "monster",
+      "presentation": "A towering monster general drawn as a game sprite: a knight built of mossy stone plates with glowing amber crystal spikes on the shoulders, a stone helm with two glowing amber eyes and a huge stone mace, standing in an arena whose floor is cracking into falling rocks. Behind it hang four banners marked with a flame, a wave, a swirl of wind and a mountain; three are torn, and the mountain banner still hangs proudly.",
+      "notOnPage": [
+        "a robed skeleton, a six-armed snake woman, a giant squid and a five-headed dragon (one series’ exact four fiends)",
+        "a man in a cloak of flame, a hooded undead, a turtle king and a whirlwind-haired empress (one series’ exact four generals)",
+        "gore, skulls",
+        "all four generals crowded into one panel"
+      ],
+      "look": "Design recipe: towering monster knight of mossy stone plates with amber crystal spikes and glowing eyes, a stone mace, in a cracking arena before four element banners, three torn and the mountain one still hanging.",
+      "core": "Four elemental generals (earth, fire, water and wind) each rule one dungeon, each wait at the bottom of it with a speech about their power, and each is beaten in turn, while the survivors grumble that the last one did not really try.",
+      "variants": [
+        "Four elemental generals who guard four dungeons and are beaten one by one",
+        "Four generals serving a crystal-hunting warlock, each weak to the element opposite their own",
+        "Last general standing who keeps rewriting the speech after the other three fall"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Four_Fiends",
+        "https://finalfantasy.fandom.com/wiki/Elemental_Archfiends",
+        "note: v1 decides one general (the earth general) and shows the other three as torn banners; both series’ fiend line-ups are listed out"
+      ]
+    },
+    "N25": {
+      "base": "human",
+      "presentation": "A gangly adult scientist drawn as a game character: wild white hair standing straight up, thick brass goggles pushed up on the forehead, a long lab coat covered in scorch marks and bulging pockets over a teal sweater, one hand holding up a strange gadget with a spinning antenna and the other a plate of doughnuts. A lightbulb pops into being above the head.",
+      "notOnPage": [
+        "a mad scientist with an evil laugh",
+        "explosions with injuries",
+        "a bubbling green chemistry lab with monsters in tanks",
+        "a modern computer screen"
+      ],
+      "look": "Design recipe: gangly scientist with wild white hair, brass goggles on the forehead and a scorched lab coat over a teal sweater, holding up an antenna gadget and a plate of doughnuts under a lightbulb.",
+      "core": "The parent of the hero’s friend is a world-famous inventor who has not left the lab in ten years, offers everyone doughnuts, does not recognise their own child at the door, and then, in one sleepless night, builds the exact machine the whole world needs.",
+      "variants": [
+        "Famous inventor parent who has not seen their child in ten years and builds the machine that saves the world",
+        "Inventor parent who builds the hero a battle vest from scraps and cries at every goodbye",
+        "Inventor who builds a perfectly safe capsule and forgets to give it a way out"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://earthbound.fandom.com/wiki/Dr._Andonuts",
+        "https://chrono.fandom.com/wiki/Taban",
+        "https://earthbound.fandom.com/wiki/Porky_Minch",
+        "note: v1 decides one body (wild white hair, scorched coat, teal sweater); the doughnut plate nods to the attested donut offer"
+      ]
+    },
+    "N26": {
+      "base": "machine",
+      "presentation": "A towering supercomputer drawn as a game sprite, filling a whole metal chamber: a huge glass dome of glowing teal circuitry with one calm round amber lens at its centre, banks of blinking amber lights, thick tubes running into the walls, and a window behind it showing green fields under a row of climate domes. A neat breakfast tray rests on a jointed robot arm reaching out toward the heroes.",
+      "notOnPage": [
+        "a huge pink thinking organ floating in a glass tank (one famous computer villain’s look)",
+        "a woman’s face on a screen",
+        "red evil eyes, laser turrets firing at people",
+        "sparks and damage"
+      ],
+      "look": "Design recipe: chamber-filling supercomputer with a glass dome of glowing teal circuitry, one calm amber lens, blinking lights and wall tubes, offering the heroes a breakfast tray on a robot arm.",
+      "core": "A vast, gentle-voiced computer was built to make the planet perfect, and it did: green fields, free food, climate-controlled domes and nobody needing to lift a finger, which is exactly how it has quietly taken charge of everyone.",
+      "variants": [
+        "Planet-running supercomputer that made life perfect and quietly took charge of everyone",
+        "Security computer that locks the heroes in for their own safety",
+        "Corrupted factory computer in a ruined future that builds robots and calls them its children"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phantasy_Star_II",
+        "https://phantasystar.fandom.com/wiki/Mother_Brain",
+        "https://chrono.fandom.com/wiki/Robo",
+        "note: v1 decides one machine (teal dome, amber lens); the organ-in-a-tank look is listed out"
+      ]
+    },
+    "N27": {
+      "base": "monster",
+      "presentation": "A broad, swaggering four-armed warrior drawn as a game sprite, posing on a wooden bridge: mismatched teal armour plates, a big helmet with a tall orange plume and a tattered orange cape, and each of the four hands holding a different weapon (a sword, an axe, a spear and a shiny legendary-looking blade with a price tag still dangling from its hilt). A smoke bomb is already hissing at his feet.",
+      "notOnPage": [
+        "an eight-armed samurai warrior (one famous recurring rival’s exact look)",
+        "a purple octopus with a mocking grin (one famous recurring octopus’s exact look)",
+        "blood, wounds",
+        "a skull face"
+      ],
+      "look": "Design recipe: broad four-armed warrior in mismatched teal armour with a tall orange plume and a tattered orange cape, a different weapon in each hand including a fake legendary blade with a price tag, a smoke bomb hissing at his feet on a bridge.",
+      "core": "A swaggering swordsman of the villain’s army keeps turning up at the worst moment (on a bridge, on the airship, in the middle of the opera), loses every fight, and escapes each time with a new trick, a new weapon he is sure is legendary, and a promise that next time will be different.",
+      "variants": [
+        "Multi-armed rival swordsman who escapes every fight and comes back with a fake legendary sword",
+        "Wisecracking octopus who keeps crashing the heroes’ big moments and slipping away",
+        "Recurring rival who becomes a friend after the fifth defeat and helps at the end"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gilgamesh_(Final_Fantasy)",
+        "https://finalfantasy.fandom.com/wiki/Ultros",
+        "note: v1 decides one body (four arms, teal armour, orange plume); the famous eight-armed samurai and the octopus are listed out"
+      ]
+    },
+    "N28": {
+      "base": "human",
+      "presentation": "A pudgy young teen drawn as a game character, hands on hips with a smug grin: ginger hair in a slicked quiff, a loud purple-and-lime striped shirt with a lime bow tie, brown short trousers, white socks and sneakers. Behind him stands a clanking six-legged walker machine with a cockpit bubble exactly his size, and he jerks a thumb at it as if he built it himself.",
+      "notOnPage": [
+        "a pudgy boy with a red bow tie inside a spider-legged walker (one famous bratty neighbour’s look)",
+        "jokes about his weight, pig masks",
+        "a bully hitting anyone",
+        "romance"
+      ],
+      "look": "Design recipe: pudgy young teen with a slicked ginger quiff, a purple-and-lime striped shirt and lime bow tie, hands on hips with a smug grin before a six-legged walker machine.",
+      "core": "The pudgy brat from next door bangs on the hero’s door at midnight, tags along when it suits him, runs to the villain when that suits him better, and keeps turning up with a smug grin and a bigger machine, desperate for anyone to be his friend.",
+      "variants": [
+        "Spoiled neighbour kid who joins the villain whenever the villain looks like winning",
+        "Bratty little brother next door who tags along and tells on everyone",
+        "Kid tyrant in a giant walking machine who still wants the hero to come and play"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://earthbound.fandom.com/wiki/Porky_Minch",
+        "https://en.wikipedia.org/wiki/Mother_3",
+        "note: v1 decides one body (ginger quiff, purple-and-lime shirt, six-legged walker); his body is never the joke"
+      ]
+    },
+    "N29": {
+      "base": "machine",
+      "presentation": "A colossal ancient war machine drawn as a game sprite, far bigger than any other boss, standing alone on a remote grassy plateau: shaped like a crowned beetle with six heavy legs, ornate gold plating streaked with green verdigris, one huge glowing red eye and a long cannon set into its horn. In front of it the whole party lies flat with swirly eyes, already reaching for another potion, while a shiny trophy badge glints on a pedestal behind it.",
+      "notOnPage": [
+        "a silver four-legged spider robot with a round body (one famous superboss’s exact look)",
+        "a huge divine dragon (one famous superboss dragon’s look)",
+        "gore, injuries, a destroyed village",
+        "a skull motif"
+      ],
+      "look": "Design recipe: colossal crowned-beetle war machine with six legs, verdigris-streaked gold plating, one glowing red eye and a horn cannon on a remote plateau, the party flat with swirly eyes before it, a trophy badge behind.",
+      "core": "Hidden in a corner of the map nobody needed to visit waits a monster far stronger than the villain who threatens the world; it guards nothing, wants nothing from the plot and exists only to see who is foolish enough to try.",
+      "variants": [
+        "Ancient war machine roaming a hidden corner that outclasses the final boss",
+        "Divine dragon waiting after the ending who must be beaten five times for all its wishes",
+        "Secret challenger behind the credits who wants one more fight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://finalfantasy.fandom.com/wiki/Omega_(enemy)",
+        "https://allthetropes.org/wiki/Bonus_Boss",
+        "https://finalfantasy.fandom.com/wiki/Shinryu",
+        "note: v1 decides one machine (verdigris-gold crowned beetle); the famous spider robot and divine dragon are listed out"
+      ]
+    },
+    "N30": {
+      "base": "human",
+      "presentation": "A thin, stooped royal advisor drawn as a game character beside a throne: long plum robes with a tall stiff collar and a heavy gold chain, a black skullcap, a long curling black moustache and a thin smile, rubbing his hands together while his eyes slide sideways toward the hero. A thick, scaly green tail curls out from under the hem of his robes.",
+      "notOnPage": [
+        "a blond captain in red armour with silver shoulder pads and a long red cape (one famous treacherous guard captain’s exact look)",
+        "a sinister hooded cultist",
+        "blood, an execution",
+        "a hunchback caricature"
+      ],
+      "look": "Design recipe: thin stooped advisor in plum robes with a stiff collar, a gold chain and a black skullcap, curling moustache and thin smile, rubbing his hands by the throne, a scaly green tail curling from under the hem.",
+      "core": "The king’s chancellor is all bows, smiles and helpful advice, which is why everyone except the king can see he is obviously the villain: he steers the court, frames the hero for kidnapping the princess, and turns out to be a monster wearing a chancellor’s robes.",
+      "variants": [
+        "Fawning royal advisor who is a monster in disguise and frames the hero for kidnapping the princess",
+        "Loyal captain of the guard who smells of monster and secretly serves the villain",
+        "Advisor who replaced the real one, who has been locked in a cathedral the whole time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://chrono.fandom.com/wiki/Chancellor",
+        "https://finalfantasy.fandom.com/wiki/Baigan",
+        "note: v1 decides one body (plum robes, skullcap, curling moustache, green tail); the famous red-armoured guard captain is listed out"
+      ]
+    }
+  }
+}
