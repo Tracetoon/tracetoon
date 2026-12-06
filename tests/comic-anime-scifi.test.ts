@@ -18,7 +18,7 @@ describe('anime sci-fi: a full package for anime science fiction and mecha', () 
     for (const part of ['archetypes', 'casting', 'presentation', 'memes', 'staples', 'settings'] as const) expect([part, !!pkg[part]]).toEqual([part, true]);
     expect(guide.archetypes.length).toBeGreaterThanOrEqual(100);
     expect(GENRE.status).toBe('ready');
-    expect(GENRE.replaces).toEqual(['mecha']);
+    expect(GENRE.replaces).toEqual(['mecha', 'kaiju']);
     expect(genreById('mecha')?.id).toBe('anime-scifi');
     expect(genreOptions([], { pinned: 'mecha' })[0]!.id).toBe('anime-scifi');
   });

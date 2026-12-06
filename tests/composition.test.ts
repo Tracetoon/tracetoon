@@ -325,7 +325,7 @@ describe('genre first, rotated', () => {
     expect(
       errors(checkScript(s, { genreOptions: offer('anime-fantasy'), pinnedGenre: 'space-opera' })),
     ).toEqual([]);
-    expect(errors(checkScript(s, { pinnedGenre: 'heist' }))[0]!.problem).toContain(
+    expect(errors(checkScript(s, { pinnedGenre: 'caper' }))[0]!.problem).toContain(
       'pins the genre',
     );
     // A pinned phrase longer than the usual limit is still satisfiable.
@@ -356,15 +356,15 @@ describe('genre first, rotated', () => {
   });
 
   test('the genre is recorded and sent to the image model with the archetype rule', () => {
-    const s = withGenre('Kaiju');
-    expect(comicSummary(s).genre).toBe('kaiju');
-    expect(pagePrompt(s)).toContain('Genre: Kaiju attack');
-    expect(artPrompt(s.panels[0]!, 0, s)).toContain('Genre: Kaiju attack');
+    const s = withGenre('Pirates');
+    expect(comicSummary(s).genre).toBe('pirates');
+    expect(pagePrompt(s)).toContain('Genre: High-seas pirates');
+    expect(artPrompt(s.panels[0]!, 0, s)).toContain('Genre: High-seas pirates');
     expect(pagePrompt(s)).toContain('genre parody of familiar character types and settings is welcome');
     expect(pagePrompt(withGenre())).not.toContain('Genre:');
     // A user request decides the cast: the genre line no longer forbids named characters.
     const asked = { ...s, request: 'the crew of a famous starship' };
-    expect(pagePrompt(asked)).toContain('Genre: Kaiju attack');
+    expect(pagePrompt(asked)).toContain('Genre: High-seas pirates');
     expect(pagePrompt(asked)).not.toContain("never any specific work's characters");
   });
 

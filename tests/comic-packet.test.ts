@@ -35,8 +35,8 @@ describe('comic check --file', () => {
 
   test("--context applies the packet's genre offer, such as its assigned style", () => {
     const dir = tempDir('tracetoon-check-file-');
-    writeFileSync(join(dir, 'comic.json'), JSON.stringify({ ...pageScript(), genre: 'kaiju' }));
-    const [offer] = genreOptions([], { pinned: 'kaiju' });
+    writeFileSync(join(dir, 'comic.json'), JSON.stringify({ ...pageScript(), genre: 'pirates' }));
+    const [offer] = genreOptions([], { pinned: 'pirates' });
     writeFileSync(join(dir, 'context.json'), JSON.stringify({ genreOptions: [{ ...offer, assignedStyle: 'noir' }] }));
     const r = check(dir, '--file', 'comic.json', '--context', 'context.json');
     expect(r.status).toBe(1);
@@ -56,7 +56,7 @@ import { DRAW_CARTOON_DIR, staleDrawCartoon } from '../scripts/draw-cartoon-skil
 const input = () => ({
   brief: 'changes[1]: CH1 adds a retry\n',
   description: 'Adds a retry with backoff.\n',
-  genres: genreOptions([], { pinned: 'kaiju' }),
+  genres: genreOptions([], { pinned: 'pirates' }),
   skillFiles: ['/skills/tracetoon-draw-cartoon/SKILL.md'],
   patchPath: '/run/changes.patch',
   out: { comic: '/run/comic.json', design: '/run/comic-design.json' },
@@ -70,7 +70,7 @@ describe('comic author packet', () => {
     expect(files[PACKET_FILES.brief]).toBe('changes[1]: CH1 adds a retry\n');
     expect(files[PACKET_FILES.description]).toBe('Adds a retry with backoff.\n');
     const ctx = JSON.parse(files[PACKET_FILES.context]!);
-    expect(ctx.genreOptions.map((g: { id: string }) => g.id)).toEqual(['kaiju']);
+    expect(ctx.genreOptions.map((g: { id: string }) => g.id)).toEqual(['pirates']);
     expect(ctx.recentComics).toEqual([]);
     const text = files[PACKET_FILES.instructions]!;
     expect(text).toContain('/skills/tracetoon-draw-cartoon/SKILL.md');

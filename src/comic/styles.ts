@@ -46,7 +46,7 @@ export const STYLES: Style[] = [
     prompt:
       'modern American superhero comic book, dynamic foreshortened poses, confident inking with feathered shadows, rich digital coloring, dramatic lighting',
     palettes: ['full-color'],
-    moods: ['heroic', 'rescue', 'big win', 'showdown', 'superhero', 'kaiju'],
+    moods: ['heroic', 'rescue', 'big win', 'showdown', 'superhero'],
     lettering:
       'uppercase comic-book lettering in oval balloons, bold caption boxes, big angular sound effects',
   },
@@ -202,7 +202,7 @@ export const STYLES: Style[] = [
     prompt:
       'noir graphic novel, heavy black ink shadows, venetian-blind light, rain, chiaroscuro, trench coats',
     palettes: ['bw-accent', 'limited'],
-    moods: ['mystery', 'debugging', 'investigation', 'confession', 'noir-detective', 'heist'],
+    moods: ['mystery', 'debugging', 'investigation', 'confession', 'noir-detective', 'caper'],
     lettering: 'typewriter caption boxes with hard-boiled narration, tight balloons',
   },
   {
@@ -212,7 +212,7 @@ export const STYLES: Style[] = [
     prompt:
       'inked European science-fiction comic, clean confident line, bold flat colors, sweeping starships and alien vistas, grounded proportions, cinematic wide shots, quiet backgrounds behind dialogue',
     palettes: ['full-color', 'limited'],
-    moods: ['sci-fi', 'space', 'epic', 'space-opera', 'mission-control'],
+    moods: ['sci-fi', 'space', 'epic', 'space-opera'],
     lettering:
       'clean uppercase comic lettering in white balloons, words in the scene lettered large on hull markings, crates and door signs, bold sound effects',
   },
@@ -305,7 +305,7 @@ export const STYLES: Style[] = [
     prompt:
       'inked fantasy adventure comic book, heroic poses, castles, dungeons and enchanted forests, rich flat coloring with dramatic torchlight',
     palettes: ['full-color'],
-    moods: ['quest', 'fantasy', 'dungeon', 'fantasy-quest', 'dungeon-crawl'],
+    moods: ['quest', 'fantasy', 'dungeon', 'fantasy-quest'],
     lettering:
       'classic comic lettering in balloons, parchment caption boxes, carved-rune signs in the scene',
   },
@@ -327,7 +327,7 @@ export const STYLES: Style[] = [
     prompt:
       'pixel-art comic, crisp 16-bit pixels, clear panel borders, chunky expressive sprites, video-game UI framing',
     palettes: ['limited', 'full-color'],
-    moods: ['quest', 'level up', 'boss fight', 'retro', 'retro-rpg', 'dungeon-crawl'],
+    moods: ['quest', 'level up', 'boss fight', 'retro', 'retro-rpg'],
     lettering: 'pixel-font RPG dialogue boxes',
   },
 ];

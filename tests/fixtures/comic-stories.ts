@@ -339,7 +339,7 @@ const ANCHORS: Record<
       mapping: [{ visual: 'the tiny turnstile', technical: 'the seat lock' }],
     },
     label: { panel: 3, points: 'the tiny turnstile', text: 'seat lock' },
-    genre: 'heist',
+    genre: 'caper',
   },
   'hero-inset': {
     anchor: {
@@ -357,7 +357,7 @@ const ANCHORS: Record<
       mapping: [{ visual: 'the ghost', technical: 'an orphaned background job' }],
     },
     label: { panel: 0, points: 'the ghost', text: 'orphaned job' },
-    genre: 'haunted-house',
+    genre: 'noir-detective',
   },
 };
 
