@@ -1,0 +1,1546 @@
+[
+  {
+    "id": "pa-001",
+    "name": "The last of the V8s",
+    "allusion": "A grizzled mechanic whips the cover off a black muscle car with a huge supercharger sticking up through its hood and pitches it as the last of its kind, the fastest thing left on the road ('The last of the V8 build runners').",
+    "cues": [
+      "A black muscle car with a giant supercharger poking through the hood",
+      "A grease-stained mechanic pulling off a dust cover with a flourish",
+      "A lone road warrior in a leather jacket staring, tempted"
+    ],
+    "series": "Mad Max (1979)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Pursuit_Special"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P19",
+      "M08",
+      "M09"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pa-002",
+    "name": "Just walk away",
+    "allusion": "A hulking masked warlord addresses the besieged settlers through a loudspeaker with a calm, reasonable offer: hand over the fuel, just walk away, and everyone lives ('Just walk away from the merge. Just walk away').",
+    "cues": [
+      "A hulking masked warlord standing on a spiked car with a loudspeaker",
+      "Raiders on dune bikes circling a scrap-wall compound",
+      "Worried settlers peeking over the fortified wall"
+    ],
+    "series": "Mad Max 2: The Road Warrior",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max_2"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pa-003",
+    "name": "The hype man's string of titles",
+    "allusion": "A scrawny herald leaps onto a car hood and announces the masked warlord with an absurd string of grand titles, the warrior of the wasteland, the archduke of rock and roll, before the boss says a single word ('Behold the Lord of the Linter, Warrior of the Wasteland, Archduke of Rebase!').",
+    "cues": [
+      "A scrawny herald with a megaphone on a spiked car hood",
+      "A huge masked warlord flexing behind him",
+      "A crowd of mohawked raiders on bikes roaring approval"
+    ],
+    "series": "Mad Max 2: The Road Warrior",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max_2"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "N15"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "pa-004",
+    "name": "The tanker full of sand",
+    "allusion": "After the most desperate chase on the road, the heavily defended tanker the raiders fought for crashes and spills sand, not fuel: it was the decoy all along, and the real fuel went out the back way ('It was a mock the whole time').",
+    "cues": [
+      "A battered tanker truck tipped on its side in the desert",
+      "Sand pouring out of the cracked tank instead of fuel",
+      "Raiders on bikes staring at the sand, then turning away"
+    ],
+    "series": "Mad Max 2: The Road Warrior",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mad_Max_2"
+    },
+    "suits": [
+      "M12",
+      "P13",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M06",
+      "P19"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pa-005",
+    "name": "Two men enter, one man leaves",
+    "allusion": "A dusty trading town settles every argument in a domed cage arena, where the crowd climbs the bars chanting the one rule, two enter and one leaves; played as comedy, the fighters bounce around on elastic harnesses and nobody gets hurt ('Two branches enter, one branch leaves').",
+    "cues": [
+      "A big domed cage of welded pipes packed with cheering spectators",
+      "Two contestants bouncing on elastic harnesses inside the dome",
+      "A ringmaster with a megaphone announcing the rules"
+    ],
+    "series": "Mad Max Beyond Thunderdome",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max_Beyond_Thunderdome"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M05",
+      "N01",
+      "P09",
+      "P24",
+      "N11"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pa-006",
+    "name": "Bust a deal, face the wheel",
+    "allusion": "In the trading town, anyone who breaks a deal must spin a giant carnival wheel of penalties, and the whole crowd chants the rule while it clicks round ('Break the build, face the wheel: Revert, Rebase, Spin Again, Write the Tests').",
+    "cues": [
+      "A giant carnival wheel painted with penalty wedges",
+      "A chanting crowd pointing at the spinning wheel",
+      "A nervous rule-breaker held up in front of it"
+    ],
+    "series": "Mad Max Beyond Thunderdome",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max_Beyond_Thunderdome"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "N01",
+      "P09",
+      "P24",
+      "N11"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pa-007",
+    "name": "Who runs the town? Embargo!",
+    "allusion": "A tiny genius engineer riding on the shoulders of a giant bodyguard controls the town's power plant, and whenever the boss argues with him he shouts 'Embargo!' and switches off every light in town until she gives in ('Who runs the build server?').",
+    "cues": [
+      "A small engineer in goggles riding in a harness on a giant's shoulders",
+      "A huge masked bodyguard carrying him through a junk-built plant",
+      "The whole trading town's lights blinking off at once"
+    ],
+    "series": "Mad Max Beyond Thunderdome",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max_Beyond_Thunderdome"
+    },
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M01",
+      "M02",
+      "M03",
+      "M06"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "pa-008",
+    "name": "The town runs on pig power",
+    "allusion": "The whole bustling trading town above ground is powered by a refinery underneath that turns pig manure into methane, and nobody upstairs wants to think about it ('Prod runs on a cron job nobody wants to look at').",
+    "cues": [
+      "A crowded junk-built market town glowing with lights",
+      "Below it, a muddy pen full of contented pigs",
+      "Pipes and gauges running from the pig pen up to the town"
+    ],
+    "series": "Mad Max Beyond Thunderdome",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome"
+    },
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "N01",
+      "P09",
+      "P24",
+      "P06"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "pa-009",
+    "name": "The kids' legend of the old world",
+    "allusion": "A tribe of lost kids in a desert oasis has pieced together a garbled legend of the old world from a crashed airliner and half-remembered stories, and they recite it word for word, hailing a dusty drifter as the pilot who will fly them home ('And lo, the README said: npm install will save us').",
+    "cues": [
+      "A ring of kids in patched furs reciting around a fire",
+      "Cave paintings of a giant flying machine on the canyon wall",
+      "A bewildered drifter being hailed as a hero"
+    ],
+    "series": "Mad Max Beyond Thunderdome",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "pa-010",
+    "name": "You maniacs! You blew it up!",
+    "allusion": "A castaway astronaut rides along a lonely beach, sees a giant torch-bearing statue half-buried in the sand, and drops to his knees, realising the strange world was home all along ('You maniacs! You force-pushed main!').",
+    "cues": [
+      "A giant green torch-bearing statue half-buried on a beach",
+      "A castaway on his knees pounding the sand",
+      "A horse standing patiently in the surf"
+    ],
+    "series": "Planet of the Apes (1968)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Planet_of_the_Apes_(1968_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N05"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pa-011",
+    "name": "Take your paws off me",
+    "allusion": "A captured castaway, voiceless until now, finally shouts at his ape captors to get their paws off him, and the whole room of apes freezes in shock that the human can talk ('Take your paws off my branch!').",
+    "cues": [
+      "A castaway tangled in a rope net",
+      "Ape guards in leather tunics recoiling in surprise",
+      "Onlookers' jaws dropping"
+    ],
+    "series": "Planet of the Apes (1968)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Planet_of_the_Apes_(1968_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M19",
+      "P05"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pa-012",
+    "name": "It's a madhouse!",
+    "allusion": "A castaway in a cage, surrounded by ape guards hosing him down, rattles the bars and yells that the whole place is a madhouse, a madhouse ('It's a merge queue! A merge queue!').",
+    "cues": [
+      "A castaway gripping the bars of a cage",
+      "Ape guards with a sputtering water hose",
+      "Chaos of spray and flailing arms"
+    ],
+    "series": "Planet of the Apes (1968)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://knowyourmeme.com/photos/679586-upvote-downvote-gifs"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N05"
+    ],
+    "priority": 81
+  },
+  {
+    "id": "pa-013",
+    "name": "The see-no-evil tribunal",
+    "allusion": "At the castaway's trial, the three ape judges on the high bench strike the see-no-evil, hear-no-evil, speak-no-evil poses all at once ('Three approvals: saw no bug, heard no bug, said no bug').",
+    "cues": [
+      "Three robed ape judges at a high bench",
+      "One covering its eyes, one its ears, one its mouth",
+      "A castaway in rags standing below, exasperated"
+    ],
+    "series": "Planet of the Apes (1968)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M19",
+      "P05"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "pa-014",
+    "name": "The moon broken in two",
+    "allusion": "Saturday-morning narration explains that a runaway planet split the moon in two and the old world fell to ruin, two thousand years ago; now a barbarian with a glowing energy sword rides through the ruins with a towering furry pal ('Two thousand years later, the build is reborn').",
+    "cues": [
+      "A moon cracked into two jagged halves hanging in the sky",
+      "A barbarian on horseback raising a glowing energy sword",
+      "A towering furry companion roaring beside him"
+    ],
+    "series": "Thundarr the Barbarian",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M19",
+      "P05"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "pa-015",
+    "name": "Living in a tank",
+    "allusion": "A cheerful punk girl lives, sleeps and throws parties in her own tank, rumbling across the outback with her mutant kangaroo pal riding shotgun ('Who needs a staging server when you live in prod?').",
+    "cues": [
+      "A punk girl in goggles lounging on a tank turret",
+      "A mutant kangaroo pal waving from the hatch",
+      "A tank covered in stickers and spray-painted doodles"
+    ],
+    "series": "Tank Girl",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Tank_Girl"
+    },
+    "suits": [
+      "M12",
+      "P13",
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "M01",
+      "M05"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "pa-016",
+    "name": "A jar of dirt is a fortune",
+    "allusion": "On a drowned world, a gilled drifter sails into a floating scrap atoll and trades a small jar of plain dirt, and the whole market gasps at the treasure ('A jar of real production data').",
+    "cues": [
+      "A gilled drifter tipping a jar of dirt onto a trader's scale",
+      "A crowd on a rusty floating atoll gasping",
+      "A patched trimaran moored below"
+    ],
+    "series": "Waterworld",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Waterworld"
+    },
+    "suits": [
+      "N01",
+      "P09",
+      "P24",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N11"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "pa-017",
+    "name": "The map on the kid's back",
+    "allusion": "Every raider on the ocean chases one little kid because the only map to the last dry land is drawn on her back, and nobody can read it ('The only docs for the deploy are on the intern').",
+    "cues": [
+      "A kid with a strange map drawn across her back",
+      "Raiders on jet skis racing across the waves",
+      "A grown-up squinting at the map, completely lost"
+    ],
+    "series": "Waterworld",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Waterworld"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "pa-018",
+    "name": "War never changes",
+    "allusion": "A gravelly narrator opens over a slow pan across ruins and old-world kitsch, intoning that war, war never changes ('Merge conflicts. Merge conflicts never change.').",
+    "cues": [
+      "A slow pan over a ruined city at dusk",
+      "An old tube radio crackling with a cheerful tune",
+      "A lone armored wanderer silhouetted on a ridge"
+    ],
+    "series": "Fallout",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/war-never-changes"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "N15",
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "pa-019",
+    "name": "The water chip",
+    "allusion": "The vault's water purifier breaks down, and the newest dweller is sent out into the wasteland with a canteen and a deadline to find the one replacement part that makes the whole vault work ('150 days to find the one missing dependency').",
+    "cues": [
+      "A dweller in a blue jumpsuit stepping out of a giant round vault door",
+      "A big countdown painted on the vault wall",
+      "A dead water pump with a gaping empty slot"
+    ],
+    "series": "Fallout",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Water_chip"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "P04",
+      "N04",
+      "N08",
+      "N16"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pa-020",
+    "name": "The dog who joins for the jacket",
+    "allusion": "A scruffy stray in the wasteland refuses to follow anyone until the hero puts on a battered leather jacket like its old owner's, and then it never leaves his side ('It only follows you if your config matches').",
+    "cues": [
+      "A scruffy cattle dog sizing up the hero",
+      "The hero shrugging on a battered leather jacket",
+      "The dog trotting at his heel, tail up"
+    ],
+    "series": "Fallout",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Dogmeat_(Fallout)"
+    },
+    "suits": [
+      "P09",
+      "P18",
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "P04"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "pa-021",
+    "name": "The scholarly beast",
+    "allusion": "A towering horned, clawed beast in a hooded robe joins the party, and turns out to be the gentlest, best-read scholar in the wasteland, quietly taking notes on everything ('LGTM, though I have eleven footnotes').",
+    "cues": [
+      "A huge horned clawed beast in a long hooded robe",
+      "A tiny notebook in its enormous claw",
+      "Startled party members backing away, then relaxing"
+    ],
+    "series": "Fallout 2",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Goris"
+    },
+    "suits": [
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "N04"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "pa-022",
+    "name": "The paragraph book with decoy entries",
+    "allusion": "The old wasteland game told its story through a printed book of numbered paragraphs, and slipped in fake paragraphs about a mission to Mars to trip up anyone reading ahead ('Do not read section 47 until the tests pass').",
+    "cues": [
+      "A thick printed booklet of numbered paragraphs",
+      "A player reading by lamplight, eyes wide",
+      "A decoy page with a cartoon rocket to Mars"
+    ],
+    "series": "Wasteland (1988)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Wasteland_(video_game)"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "pa-023",
+    "name": "The garden in a briefcase",
+    "allusion": "The vault's miracle kit is a gray briefcase that promises to grow a whole green town from nothing but dust, and the tribe sends its chosen one across the wasteland to find it ('One briefcase, one command: create-whole-app').",
+    "cues": [
+      "A plain gray briefcase glowing on a pedestal",
+      "A sprout bursting out of cracked desert ground",
+      "A tribal hero in a blue jumpsuit reaching for the case"
+    ],
+    "series": "Fallout 2",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Garden_of_Eden_Creation_Kit"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M08",
+      "M09",
+      "M15",
+      "N16"
+    ],
+    "priority": 75
+  },
+  {
+    "id": "pa-024",
+    "name": "Roll for mutations",
+    "allusion": "Tabletop players in a ruined future roll dice on the mutation table and walk away with a second head, wings, and a cactus arm, and play them with total conviction ('Feature flags rolled at random: you now have two heads').",
+    "cues": [
+      "A pile of dice on a mutation chart",
+      "A grinning mutant with two heads and little wings",
+      "Friends around a table cheering the roll"
+    ],
+    "series": "Gamma World",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Gamma_World"
+    },
+    "suits": [
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "M08",
+      "P02",
+      "P22",
+      "P21"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "pa-025",
+    "name": "The BMX wasteland",
+    "allusion": "In a neon-tinged eighties wasteland everyone rides BMX bikes, and a kid in a homemade comic-book hero helmet scavenges the ruins to trade junk for water ('My whole stack is one bike and a comic book').",
+    "cues": [
+      "A kid in a homemade hero helmet pedaling a BMX bike",
+      "A junk dealer's stall piled with old toys and gadgets",
+      "Neon-lit dust over a ruined skyline"
+    ],
+    "series": "Turbo Kid",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Turbo_Kid"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "pa-026",
+    "name": "The tri-wheel rover",
+    "allusion": "A huge armored twelve-wheeled rover crosses the ruined land on triangular wheel clusters that tumble right over boulders ('Rolls straight over every merge conflict').",
+    "cues": [
+      "A giant armored rover with triangular three-wheel clusters",
+      "One wheel cluster flipping over a big boulder",
+      "A crew peering out of a bubble windshield"
+    ],
+    "series": "Damnation Alley",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Landmaster"
+    },
+    "suits": [
+      "M12",
+      "P13",
+      "M03",
+      "P19",
+      "M18",
+      "P11",
+      "N02",
+      "N03",
+      "N10"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "pa-027",
+    "name": "Witness me",
+    "allusion": "A pale, bald young road warrior climbs onto the hood of a speeding car in the middle of a chase, spreads his arms and screams to his crew to witness his big moment ('Witness me! Merging on a Friday!').",
+    "cues": [
+      "A bald, chalk-pale road warrior standing on a speeding hood",
+      "Arms flung wide, mouth open in a scream",
+      "Crewmates on other cars pointing and cheering"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/witness-me"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P13",
+      "P20",
+      "N07",
+      "N09",
+      "N13"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "pa-028",
+    "name": "What a lovely day",
+    "allusion": "In the middle of a roaring sandstorm and an exploding chase, a wild-eyed road warrior grins at the chaos and shouts what a day, what a lovely day ('Oh, what a day! What a lovely deploy!').",
+    "cues": [
+      "A wild-eyed road warrior grinning out of a speeding car",
+      "Tornadoes and flying debris all around",
+      "Fireworks of sparks and sand behind the convoy"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P13",
+      "P11",
+      "P20",
+      "N07",
+      "N13"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "pa-029",
+    "name": "Shiny and chrome",
+    "allusion": "A warlord promises his road crew they will ride eternal down the highways of Valhalla, shiny and chrome, and they whoop and polish everything in sight ('You will ride eternal, green and passing!').",
+    "cues": [
+      "A war crew polishing chrome until it gleams",
+      "A highway rising into golden clouds",
+      "A warlord raising both arms from a war rig's roof"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/mad-max"
+    },
+    "suits": [
+      "M12",
+      "P13",
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M05",
+      "P20",
+      "N07",
+      "N13"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pa-030",
+    "name": "Mediocre!",
+    "allusion": "A towering warlord watches a crewman's big, flashy stunt fall flat and sneers a single word through his breathing mask: mediocre ('A 400-line PR for a typo? Mediocre!').",
+    "cues": [
+      "A towering warlord sneering through a big breathing mask",
+      "A crewman's stunt fizzling with a sad puff of smoke",
+      "The crew wincing in unison"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "N05"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pa-031",
+    "name": "The flame-guitar player",
+    "allusion": "A masked guitarist rides at the front of the war convoy on a rig stacked with speakers and drums, wailing a riff while his guitar shoots flame, so every chase has its own soundtrack ('Every deploy gets a guitar solo').",
+    "cues": [
+      "A masked guitarist in front of a towering wall of speakers",
+      "Flames shooting out of the guitar's headstock",
+      "Drummers pounding huge drums on the truck bed behind"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road"
+    },
+    "suits": [
+      "M12",
+      "P13",
+      "N15",
+      "M14",
+      "M16",
+      "P10",
+      "P11",
+      "P18",
+      "N09"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pa-032",
+    "name": "Who broke the world?",
+    "allusion": "Escapees from the warlord's citadel leave a defiant question scrawled on the wall behind them, and it hangs over the whole wasteland: who broke the world? ('WHO BROKE THE BUILD?')",
+    "cues": [
+      "A defiant question scrawled huge on a vault wall",
+      "An empty room with cut chains on the floor",
+      "A furious warlord reading it, steaming"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M06"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pa-033",
+    "name": "I live, I die, I live again",
+    "allusion": "A young war crewman, sure he's about to go out in a blaze of glory, chants his creed before every stunt, and keeps surviving to chant it again ('I deploy, I crash, I deploy again!').",
+    "cues": [
+      "A war crewman chanting with a fist raised",
+      "A rickety car mid-leap over a dune",
+      "The same crewman popping up from the sand, unhurt"
+    ],
+    "series": "Mad Max: Fury Road",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P13",
+      "N01",
+      "P09",
+      "N09"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "pa-034",
+    "name": "The living history book",
+    "allusion": "The warlord's archivist is an old man with the whole history of the old world written in ink across his skin, who recites facts on demand to whoever is in charge ('He IS the changelog').",
+    "cues": [
+      "An old man covered head to toe in handwritten text",
+      "A warlord leaning in to listen",
+      "A crowd of raiders hushed around them"
+    ],
+    "series": "Furiosa: A Mad Max Saga",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga"
+    },
+    "suits": [
+      "N15",
+      "M01",
+      "M02",
+      "M03",
+      "M06"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "pa-035",
+    "name": "Please stand by",
+    "allusion": "Whenever the world is loading, a cheerful old test-pattern card appears with a grinning cartoon fellow and the words please stand by ('Please stand by: CI is thinking').",
+    "cues": [
+      "An old TV showing a test-pattern card",
+      "A grinning cartoon fellow on the card",
+      "Big block letters: PLEASE STAND BY"
+    ],
+    "series": "Fallout 3 / Fallout 4",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Please_Stand_By"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "N15",
+      "M18",
+      "P01"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pa-036",
+    "name": "The winking thumbs-up",
+    "allusion": "A grinning vault dweller in a blue jumpsuit gives a big wink and a thumbs-up on every poster, manual and screen, no matter how bad things are ('Build failed! *wink, thumbs-up*').",
+    "cues": [
+      "A grinning vault dweller winking",
+      "A big thumbs-up held out at arm's length",
+      "A blue jumpsuit with a bold stripe"
+    ],
+    "series": "Fallout",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/vault-boy"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "P04",
+      "N04",
+      "N08",
+      "N14"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pa-037",
+    "name": "Here's a fun fact",
+    "allusion": "A cowboy showman at a kids' party shares a fun fact: that famous thumbs-up was really for sizing up trouble on the horizon, and if it's smaller than your thumb, you've got time to pack ('Fun fact: if the diff is smaller than your thumb, approve it').",
+    "cues": [
+      "A cowboy showman holding his thumb up at arm's length",
+      "A dust storm on the horizon, just thumb-sized",
+      "A kid at a birthday party listening, wide-eyed"
+    ],
+    "series": "Fallout (TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Fallout_(TV_series)"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "pa-038",
+    "name": "It just works",
+    "allusion": "A beaming showman on a big stage promises the crowd that everything in the new world just works, while behind him a horse floats sideways through a wall ('It just works.' Sixteen open bugs.).",
+    "cues": [
+      "A beaming showman on a stage under a giant screen",
+      "A horse floating sideways through a wall behind him",
+      "An audience clapping politely"
+    ],
+    "series": "Fallout 4 / Fallout 76 (E3 presentations)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/it-just-works"
+    },
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M11",
+      "M04",
+      "M07",
+      "N14",
+      "N16"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "pa-039",
+    "name": "Another settlement needs your help",
+    "allusion": "A tireless quest-giver in a tricorne hat jogs up again, and again, to say another settlement needs your help and he'll mark it on your map ('Another repo needs your review. I'll mark it on your map.').",
+    "cues": [
+      "A quest-giver in a tricorne hat and long coat hurrying up",
+      "A map covered in so many pins it's solid red",
+      "The hero sagging with an armful of quest notes"
+    ],
+    "series": "Fallout 4",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/another-settlement-needs-our-help"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "P09",
+      "P24",
+      "N02",
+      "N03",
+      "N10"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pa-040",
+    "name": "Patrolling the wastes",
+    "allusion": "A weary desert trooper in a beret mutters the same stock line to every passer-by: patrolling out here almost makes you wish for a long winter ('Watching the logs almost makes you wish for a code freeze').",
+    "cues": [
+      "A weary trooper in a beret leaning on a rifle",
+      "Endless empty desert behind him",
+      "The same speech bubble repeated on every passer-by"
+    ],
+    "series": "Fallout: New Vegas",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/patrolling-the-mojave"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01",
+      "P07"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pa-041",
+    "name": "The vault's greaser gang rules",
+    "allusion": "Deep in the vault, a gang of teens in matching leather jackets and slicked-back hair ends every sentence with their own gang's motto, at full volume ('Lint Snakes rule!').",
+    "cues": [
+      "Teens in matching leather jackets with slicked-back hair",
+      "A painted gang emblem on the back of each jacket",
+      "A vault corridor with a big round door at the end"
+    ],
+    "series": "Fallout 3",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tunnel-snakes-rule"
+    },
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "N08",
+      "N14"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pa-042",
+    "name": "The radio DJ with three songs",
+    "allusion": "The wasteland's only radio DJ plays the same handful of cheerful old records over and over, so every traveler knows every word and groans at the opening note ('Now playing, for the 400th time: the CI pipeline song').",
+    "cues": [
+      "A DJ in a ruined broadcast booth spinning an old record",
+      "Travelers across the wasteland groaning at their radios",
+      "Music notes looping in a circle over the radio tower"
+    ],
+    "series": "Fallout 3 / Fallout: New Vegas",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/fallout-songs"
+    },
+    "suits": [
+      "N15",
+      "M14",
+      "M16",
+      "M18",
+      "P01",
+      "P07",
+      "P10",
+      "P18"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pa-043",
+    "name": "Overencumbered",
+    "allusion": "A scavenger who picked up every tin can, teddy bear and toaster in the ruins can now only shuffle along at a crawl, too loaded to run ('Bundle overencumbered: cannot fast travel to production').",
+    "cues": [
+      "A scavenger buckled under a towering junk-stacked backpack",
+      "Teddy bears and toasters spilling off the pile",
+      "A snail overtaking him on the road"
+    ],
+    "series": "Fallout 3 / Fallout 4",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Overencumbered"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M09",
+      "M13",
+      "M15"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pa-044",
+    "name": "The robot butler who knows your name",
+    "allusion": "A hovering three-armed robot butler, still polishing the house centuries later, can greet you by name as long as your name is on its list of a thousand, so everyone tests it with silly ones ('Welcome home, Mister DROP TABLE').",
+    "cues": [
+      "A hovering three-armed robot butler with a little jet flame",
+      "A cheerful wave from one of its arms",
+      "A faded suburban house behind it"
+    ],
+    "series": "Fallout 4",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Codsworth"
+    },
+    "suits": [
+      "P16",
+      "M08",
+      "M10",
+      "M13",
+      "P08",
+      "P15",
+      "P17",
+      "N06"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "pa-045",
+    "name": "The mutant with a tree on his head",
+    "allusion": "A gentle, gravel-voiced old mutant has a small tree growing out of the top of his head, and he chats with it like an old friend while a little congregation tends it ('He didn't ask for the dependency, but he waters it').",
+    "cues": [
+      "A kindly old mutant with a small tree sprouting from his head",
+      "The mutant glancing up to talk to the tree",
+      "Followers in robes watering it with tiny cans"
+    ],
+    "series": "Fallout 3",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Harold"
+    },
+    "suits": [
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "P03",
+      "P23",
+      "N17",
+      "N18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "pa-046",
+    "name": "Bottle caps as money",
+    "allusion": "In the wasteland the currency is bottle caps, so every trader counts out clinking piles of them and every scavenger checks under every soda bottle ('Will merge for 300 caps').",
+    "cues": [
+      "Piles of bottle caps on a scrap-metal counter",
+      "A trader counting them with a jeweler's loupe",
+      "A jar labeled SAVINGS stuffed with caps"
+    ],
+    "series": "Fallout",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Bottle_cap"
+    },
+    "suits": [
+      "N01",
+      "P09",
+      "P24",
+      "P12",
+      "P14",
+      "N02",
+      "N03",
+      "N10"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pa-047",
+    "name": "The glowing blue soda",
+    "allusion": "The rarest treasure in the ruins is a bottle of old-world cola that glows electric blue, and every scavenger would trade their boots for one ('The one green build, glowing').",
+    "cues": [
+      "A soda bottle glowing electric blue",
+      "A scavenger holding it up like a trophy",
+      "A rusty old cooler of empty bottles behind"
+    ],
+    "series": "Fallout 3",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://fallout.wiki/wiki/Nuka-Cola_Quantum"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "N01",
+      "P09",
+      "P24",
+      "P12",
+      "P14"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pa-048",
+    "name": "The little robot versus the stairs",
+    "allusion": "A chatty one-wheeled robot rolls up to the grand staircase at the climax of the adventure and wails in despair, because it can't climb stairs ('Accessibility not implemented').",
+    "cues": [
+      "A small one-wheeled robot at the foot of a huge staircase",
+      "Its arms flung up in despair",
+      "The rest of the team already at the top, waving"
+    ],
+    "series": "Borderlands 2",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Claptrap"
+    },
+    "suits": [
+      "P16",
+      "M08",
+      "M10",
+      "M13",
+      "N12",
+      "P02"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pa-049",
+    "name": "Toss to reload",
+    "allusion": "The cheapest guns on the frontier planet are disposable: when one runs empty you just toss it away and a brand-new one blinks into your hand ('Don't patch the server. Toss it and spawn another.').",
+    "cues": [
+      "A hunter tossing a cheap gadget over a shoulder",
+      "A shiny new one materializing in his hand with a sparkle",
+      "A pile of tossed gadgets behind him"
+    ],
+    "series": "Borderlands 2 / Borderlands 3",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://steelseries.com/blog/5-reasons-tediore-best-gun-manufacturer-borderlands-3-134"
+    },
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M17",
+      "P06",
+      "P08",
+      "P15",
+      "P17",
+      "N06"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "pa-050",
+    "name": "Eighty-seven bazillion guns",
+    "allusion": "A frontier loot game advertised eighty-seven bazillion procedurally generated guns, a number nobody can check, and every chest spits out three more ('Eighty-seven bazillion config combinations, all untested').",
+    "cues": [
+      "A wall of guns stretching to the horizon",
+      "A loot chest bursting open in a shower of rainbow light",
+      "A hunter staring at the pile, overwhelmed"
+    ],
+    "series": "Borderlands",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.gameinformer.com/b/features/archive/2011/08/12/the-gun-peddlers-of-pandora.aspx"
+    },
+    "suits": [
+      "N01",
+      "P09",
+      "P24",
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M17",
+      "P06"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "pa-051",
+    "name": "The plant in the old boot",
+    "allusion": "A little boxy trash-compactor robot on an abandoned, garbage-covered Earth finds a single green seedling and proudly keeps it in a battered old boot ('The one passing test, carefully potted').",
+    "cues": [
+      "A boxy little trash-compactor robot on treads",
+      "A tiny green seedling growing in an old boot",
+      "Towers of compacted trash cubes behind"
+    ],
+    "series": "WALL-E",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.shmoop.com/study-guides/wall-e/plant-symbol.html"
+    },
+    "suits": [
+      "N12",
+      "P02",
+      "M08",
+      "M10",
+      "P12",
+      "P14"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pa-052",
+    "name": "The robot who collects a single plant",
+    "allusion": "A sleek white probe robot scans the whole wasteland for one thing, finds a single seedling, tucks it into her chest and shuts down to wait for pickup, and the whole mission hangs on that plant ('Directive: find one passing test').",
+    "cues": [
+      "A sleek white egg-shaped robot with glowing eyes",
+      "Its chest hatch opening to take a seedling",
+      "A boxy little robot reaching out, heartbroken"
+    ],
+    "series": "WALL-E",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/give-me-the-plant"
+    },
+    "suits": [
+      "N12",
+      "P02",
+      "M08",
+      "M10",
+      "P16",
+      "M13",
+      "P08",
+      "P15",
+      "P17",
+      "N06"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pa-053",
+    "name": "Unacceptable!",
+    "allusion": "A shrill lemon-headed earl in a tall frock coat inspects his castle and screams UNACCEPTABLE at every tiny flaw ('Trailing whitespace! UNACCEPTABLE!').",
+    "cues": [
+      "A lemon-headed earl in a tall frock coat screaming",
+      "A tiny speck of dust he is pointing at",
+      "Candy-colored subjects cowering"
+    ],
+    "series": "Adventure Time",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/earl-of-lemongrab"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "P03",
+      "P23",
+      "N17",
+      "N18"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pa-054",
+    "name": "Rule #32: enjoy the little things",
+    "allusion": "A nervous survivor who lives by a long numbered list of rules adds a new one in the middle of the chaos, enjoy the little things, and the rule appears in giant letters beside him ('Rule #32: enjoy the green checkmarks').",
+    "cues": [
+      "A nervous survivor scribbling in a notebook",
+      "Huge floating letters spelling out the rule beside him",
+      "A ruined amusement park in the background"
+    ],
+    "series": "Zombieland",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Zombieland"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pa-055",
+    "name": "Time to toughen up or pipe down",
+    "allusion": "A swaggering survivor in a cowboy hat and snakeskin jacket cracks his knuckles at the amusement park gates and growls that the rules are meant to be broken and it's time to toughen up or pipe down ('Time to merge up or shut up').",
+    "cues": [
+      "A survivor in a cowboy hat and snakeskin jacket",
+      "Knuckles cracking at the gates of a ruined theme park",
+      "Friends behind him exchanging nervous looks"
+    ],
+    "series": "Zombieland",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Zombieland"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M14",
+      "M16",
+      "P07",
+      "P10"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pa-056",
+    "name": "The last snack cake on earth",
+    "allusion": "A gruff survivor ignores every danger to tear through wrecked grocery trucks for the last cream-filled snack cake on earth, and is crushed to find only coconut ones ('Searching every branch for the one commit that fixed it').",
+    "cues": [
+      "A gruff survivor tearing open a wrecked delivery truck",
+      "One golden snack cake glowing on an empty shelf",
+      "Crates of the wrong snack scattered everywhere"
+    ],
+    "series": "Zombieland",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/events/hostess-bankruptcy-no-more-twinkies"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "M19",
+      "P02",
+      "P22"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "pa-057",
+    "name": "Apes together strong",
+    "allusion": "A wise young chimpanzee leader snaps a single stick with ease, then shows that a bundle of sticks won't break, and signs his lesson to the troop: apes alone weak, apes together strong ('Devs alone weak. Devs together strong.').",
+    "cues": [
+      "A chimpanzee leader holding a bundle of sticks",
+      "One snapped stick on the ground",
+      "A troop of apes watching, nodding"
+    ],
+    "series": "Rise of the Planet of the Apes",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/apes-together-strong"
+    },
+    "suits": [
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "P03",
+      "P23",
+      "N17",
+      "N18"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pa-058",
+    "name": "Robot dinosaurs",
+    "allusion": "Long after the old world fell, herds of huge mechanical grazing beasts roam overgrown valleys, and tribes in fur and feathers track them with bows ('The legacy services still roam the cluster').",
+    "cues": [
+      "A herd of giant long-necked mechanical beasts grazing",
+      "Glowing blue lenses for eyes",
+      "A hunter crouched in tall grass with a bow"
+    ],
+    "series": "Horizon Zero Dawn",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn"
+    },
+    "suits": [
+      "N12",
+      "P02",
+      "M08",
+      "M10",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P21"
+    ],
+    "priority": 81
+  },
+  {
+    "id": "pa-059",
+    "name": "The hero who narrates every puzzle",
+    "allusion": "A red-haired hunter with a bow stands in front of an old-world puzzle and says the answer out loud before anyone has finished looking ('Hmm, maybe the null check goes there?').",
+    "cues": [
+      "A red-haired hunter with a bow on her back, finger raised",
+      "A rusted old-world puzzle door with glowing panels",
+      "A speech bubble giving away the answer"
+    ],
+    "series": "Horizon Forbidden West",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.gamesradar.com/horizon-forbidden-west-is-the-latest-aaa-game-to-realize-players-arent-idiots-who-immediately-need-puzzles-explained-to-them"
+    },
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P21"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "pa-060",
+    "name": "Likes for a stranger's ladder",
+    "allusion": "A lone courier hauling cargo across a broken land finds a ladder some stranger left across a canyon, and leaves it a thumbs-up like that floats up into the sky ('Your drive-by fix got 1,000 likes').",
+    "cues": [
+      "A courier with a towering cargo backpack at a canyon edge",
+      "A ladder some stranger left bridging the gap",
+      "Thumbs-up icons floating up from the ladder"
+    ],
+    "series": "Death Stranding",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Death_Stranding"
+    },
+    "suits": [
+      "M12",
+      "M03",
+      "P19",
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M17"
+    ],
+    "priority": 78
+  }
+]

@@ -132,6 +132,10 @@ Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
 
+Packages still being benchmarked:
+
+- `post-apocalyptic` (Wasteland): the wasteland after the fall, played as adventure comedy: a convoy on a broken highway, a scrap fort, a vault door opening, a trading post, a ruined mall, an oasis, drawn as a wasteland comic; a generated cast from 61 archetypes; styles `wasteland-eighties`, `wasteland-modern`.
+
 Classic one-file genres awaiting conversion:
 
 - `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
@@ -142,7 +146,6 @@ Classic one-file genres awaiting conversion:
 - `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
-- `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
 - `superhero` (Superhero): city rooftops, a secret base, a villain lair; styles `superhero`, `silver-age`, `webcomic`.
 - `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.

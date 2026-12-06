@@ -164,6 +164,38 @@ export const STYLES: Style[] = [
     lettering:
       'hand-lettered words on objects in the scene, a short caption under the drawing',
   },
+  // Wasteland's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'wasteland-eighties',
+    name: '1980s wasteland comic',
+    family: 'american',
+    prompt:
+      '1980s wasteland comic book page, gritty scratchy pen inks with heavy crosshatching and big spotted blacks, rugged figures with realistic anatomy and grimy determined faces, no caricature, a sun-scorched palette of rust orange, sand, faded teal and black, visible halftone dots in skies, spiked vehicles and scrap forts drawn in chunky detailed line, dust clouds and exhaust in bold shapes, high-speed chase poses',
+    palettes: ['full-color'],
+    moods: ['adventure', 'chase', 'retro', 'scrappy', 'post-apocalyptic'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, rusty-metal caption boxes, words in the scene spray-painted large on scrap walls, road signs and vehicle doors, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed sand-and-sky color field, kept sharp',
+      detailed: 'Detailed scrap and desert background in gritty ink and flat printed color',
+    },
+  },
+  {
+    id: 'wasteland-modern',
+    name: 'Modern wasteland comic',
+    family: 'american',
+    prompt:
+      'modern wasteland adventure comic book art, clean confident black ink outlines with heavier outer contours, expressive characters with lively comic acting, no caricature, digital coloring with hard cel shadows in a bright desert palette of orange sand, teal sky and chrome, rusted machines and overgrown ruins in thinner quieter line behind the figures, dynamic action with bold speed lines and dust bursts',
+    palettes: ['full-color'],
+    moods: ['adventure', 'chase', 'epic', 'scrappy', 'post-apocalyptic'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, stenciled caption boxes, words in the scene spray-painted large on scrap walls, road signs and vault doors, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the ruins in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters with a dust trail, the figures kept sharp',
+    },
+  },
   {
     id: 'magazine-cartoon',
     name: 'Magazine gag cartoon',

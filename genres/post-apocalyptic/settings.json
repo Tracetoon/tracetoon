@@ -1,0 +1,340 @@
+{
+  "settings": [
+    {
+      "id": "highway",
+      "label": "a broken desert highway",
+      "examples": [
+        "a cracked four-lane highway running straight to the horizon",
+        "a fallen overpass slumped across the road",
+        "a bullet-dented road sign pointing to a town that's gone",
+        "a convoy's dust plume rising behind a war rig"
+      ],
+      "words": [
+        "highway",
+        "road",
+        "roads",
+        "freeway",
+        "interstate",
+        "overpass",
+        "convoy*",
+        "war rig",
+        "road sign*",
+        "asphalt",
+        "outback",
+        "mile marker*"
+      ]
+    },
+    {
+      "id": "scrapfort",
+      "label": "a scrap-metal fort",
+      "examples": [
+        "walls built from car doors and corrugated metal",
+        "a school bus wedged in as the main gate",
+        "oil-drum watchtowers with lookouts",
+        "a hand-painted sign welcoming travelers"
+      ],
+      "words": [
+        "fort",
+        "fortress",
+        "compound",
+        "stockade",
+        "barricade*",
+        "wall",
+        "walls",
+        "watchtower*",
+        "settlement*",
+        "outpost",
+        "camp",
+        "stronghold"
+      ]
+    },
+    {
+      "id": "vault",
+      "label": "an underground vault",
+      "examples": [
+        "a giant round cog-toothed vault door rolling aside",
+        "a corridor of steel bulkheads and spinning yellow lights",
+        "the vault's control room with its big wall screen",
+        "dwellers in matching blue jumpsuits lined up at the door"
+      ],
+      "words": [
+        "vault*",
+        "bunker*",
+        "shelter",
+        "blast door*",
+        "vault door*",
+        "control room",
+        "overseer*",
+        "underground",
+        "bulkhead*",
+        "jumpsuit*",
+        "dweller*",
+        "airlock"
+      ]
+    },
+    {
+      "id": "tradingpost",
+      "label": "a wasteland trading post",
+      "examples": [
+        "a ramshackle market of tarp-covered stalls",
+        "a hand-chalked price board full of crossings-out",
+        "a scrap-metal counter piled with odd goods",
+        "jars of bottle caps on a trader's shelf"
+      ],
+      "words": [
+        "trading post",
+        "market",
+        "marketplace",
+        "bazaar",
+        "market stall*",
+        "trader*",
+        "merchant*",
+        "barter*",
+        "haggl*",
+        "shopkeeper*",
+        "general store",
+        "bottle cap*"
+      ]
+    },
+    {
+      "id": "arena",
+      "label": "a warlord's arena",
+      "examples": [
+        "a domed cage of welded pipes crowded with spectators",
+        "challengers bouncing on bungee harnesses",
+        "a giant carnival wheel of penalties",
+        "a warlord's throne built from engine blocks"
+      ],
+      "words": [
+        "arena",
+        "dome",
+        "cage",
+        "cage match",
+        "colosseum",
+        "fighting ring",
+        "showdown",
+        "challenger*",
+        "champion*",
+        "throne",
+        "warlord*",
+        "spectator*"
+      ]
+    },
+    {
+      "id": "radiotower",
+      "label": "a radio tower in the wastes",
+      "examples": [
+        "a rusty lattice radio tower blinking a red light",
+        "a broadcast booth stacked with old records",
+        "a DJ hunched over a crackling microphone",
+        "antenna wires strung out to scrap dishes"
+      ],
+      "words": [
+        "radio",
+        "radio tower",
+        "radio station",
+        "tower",
+        "antenna*",
+        "broadcast booth",
+        "transmitter",
+        "dj",
+        "microphone",
+        "pirate radio",
+        "signal tower",
+        "airwaves"
+      ]
+    },
+    {
+      "id": "mall",
+      "label": "a ruined shopping mall",
+      "examples": [
+        "an escalator frozen and overgrown with vines",
+        "a dry fountain full of old coins",
+        "shop windows with faded mannequins",
+        "a food court turned into a scavenger camp"
+      ],
+      "words": [
+        "mall",
+        "shopping",
+        "escalator*",
+        "food court",
+        "mannequin*",
+        "storefront*",
+        "department store",
+        "atrium",
+        "fountain",
+        "parking lot",
+        "supermarket",
+        "plaza"
+      ]
+    },
+    {
+      "id": "oasis",
+      "label": "a desert oasis",
+      "examples": [
+        "a ring of palms around a clear pool",
+        "a creaking windmill pump drawing water",
+        "a little garden of tomatoes behind a fence",
+        "a sign warning travelers to keep out of the water"
+      ],
+      "words": [
+        "oasis",
+        "watering hole",
+        "water hole",
+        "water*",
+        "lagoon",
+        "palm tree*",
+        "windmill",
+        "garden*",
+        "green place",
+        "pump",
+        "irrigation",
+        "reservoir"
+      ]
+    },
+    {
+      "id": "junkyard",
+      "label": "a desert junkyard",
+      "examples": [
+        "towering stacks of crushed cars",
+        "a crane magnet dangling a rusty hulk",
+        "a tinkerer's workshop under a tarp",
+        "a dog sleeping in the shade of a dead bus"
+      ],
+      "words": [
+        "junkyard",
+        "scrapyard",
+        "scrap",
+        "scrap metal",
+        "scrap heap",
+        "junk",
+        "salvage*",
+        "wreck*",
+        "crusher",
+        "spare part*",
+        "workshop",
+        "garage"
+      ]
+    },
+    {
+      "id": "overgrown",
+      "label": "an overgrown city street",
+      "examples": [
+        "vines climbing the faces of empty skyscrapers",
+        "a deer grazing beside a rusted taxi",
+        "trees bursting through cracked pavement",
+        "a faded billboard half-hidden in leaves"
+      ],
+      "words": [
+        "overgrown",
+        "ruins",
+        "ruined city",
+        "city street*",
+        "skyscraper*",
+        "vines",
+        "abandoned",
+        "billboard*",
+        "downtown",
+        "jungle",
+        "reclaimed",
+        "pavement"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "desks",
+      "rows of desks",
+      "cubicle*",
+      "open-plan",
+      "open plan",
+      "corner office",
+      "paperwork",
+      "filing*",
+      "records room",
+      "personnel office",
+      "admin office",
+      "accounts department",
+      "payroll office",
+      "registry",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "waiting area",
+      "meeting room",
+      "conference room",
+      "boardroom",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service window",
+      "ticket window",
+      "insurance office",
+      "claims office",
+      "permit office",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "typing pool"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "expense report*",
+      "expense claim*",
+      "quarterly report*",
+      "tps report*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "all-hands",
+      "team building",
+      "office politics",
+      "org chart",
+      "requisition form*",
+      "approval form*",
+      "fill out",
+      "pencil pusher*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "annual leave",
+      "dress code",
+      "casual friday",
+      "water cooler"
+    ]
+  }
+}
