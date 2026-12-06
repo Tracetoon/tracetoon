@@ -52,9 +52,11 @@ export function rotationGenres(catalog: Genre[] = GENRES, allowed: string[] = []
 /**
  * The rotation, next genre first: genres the repo never used come first, in
  * an order shuffled by `seed` (the branch and repo) so offline PRs spread
- * evenly; then the rest, the one used longest ago first. Assigning the first
- * each time is a strict round-robin, and a newly added genre goes next.
- * `used` holds the genres of the repo's comics, newest first.
+ * evenly; then the rest, by how long ago each was used times its `weight`.
+ * With equal weights, assigning the first each time is a strict round-robin,
+ * and a newly added genre goes next; a genre of weight 0.5 waits about twice
+ * as long for its turn (close to half the turns once several genres rotate). `used` holds the genres of the repo's comics, newest
+ * first.
  */
 export function freshGenres(
   used: string[] = [],
@@ -66,11 +68,14 @@ export function freshGenres(
   const rank = (g: Genre) =>
     createHash('sha256').update(`${seed}\0${g.id}`).digest().readUInt32BE(0);
   const turns = rotationGenres(catalog, allowed);
-  const unused = turns.filter((g) => !keys.includes(g.id)).sort((a, b) => rank(a) - rank(b));
-  const usedOldestFirst = turns.filter((g) => keys.includes(g.id)).sort(
-    (a, b) => keys.indexOf(b.id) - keys.indexOf(a.id),
+  const weight = (g: Genre) => g.weight ?? 1;
+  const unused = turns.filter((g) => !keys.includes(g.id)).sort((a, b) => weight(b) - weight(a) || rank(a) - rank(b));
+  // How overdue each genre is: comics since its last use, scaled by its weight.
+  const due = (g: Genre) => (keys.indexOf(g.id) + 1) * weight(g);
+  const usedMostDueFirst = turns.filter((g) => keys.includes(g.id)).sort(
+    (a, b) => due(b) - due(a) || keys.indexOf(b.id) - keys.indexOf(a.id),
   );
-  return [...unused, ...usedOldestFirst];
+  return [...unused, ...usedMostDueFirst];
 }
 
 /** Roster entries written as `role: name — details`, parsed; malformed entries throw. */

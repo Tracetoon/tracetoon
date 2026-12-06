@@ -10,7 +10,7 @@ comic check` refuses any other genre, unless the user asked for one
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
 Only finished genre packages take turns: the 3 below. The
-16 genres listed at the end don't take turns yet (packages still
+12 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -134,19 +134,15 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
+- `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
+- `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
+- `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
-- `dungeon-crawl` (Dungeon crawl): torchlit dungeon corridors, trapped rooms, a boss chamber; styles `pixel-16bit`, `fantasy-adventure`, `chibi-anime`.
-- `everyday` (Everyday life): an office, a kitchen, a commute, a home desk; styles `webcomic`, `sunday-strip`, `yonkoma`.
-- `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
-- `haunted-house` (Haunted house): a creaky mansion, a candlelit hallway, an attic full of trunks; styles `alt-comix`, `webtoon`, `saturday-cartoon`.
-- `heist` (Heist caper): a vault, a casino back office, a getaway van; styles `noir`, `silver-age`, `webcomic`.
-- `kaiju` (Kaiju attack): a city skyline under attack, a command bunker, a news van; styles `superhero`, `manga-ink`, `saturday-cartoon`.
-- `mission-control` (Mission control): a launch control room, a rocket on the pad, a capsule in orbit; styles `ligne-claire`, `silver-age`, `space-opera`.
+- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session; styles `webcomic`, `sunday-strip`, `yonkoma`.
+- `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
-- `spy-thriller` (Spy thriller): a secret lair, a briefing room, a rooftop chase; styles `silver-age`, `ligne-claire`, `noir`.
 - `superhero` (Superhero): city rooftops, a secret base, a villain lair; styles `superhero`, `silver-age`, `webcomic`.
-- `time-travel` (Time travel): a time machine lab, the past, an alternate future; styles `webcomic`, `saturday-cartoon`, `euro-humor`.
 - `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.

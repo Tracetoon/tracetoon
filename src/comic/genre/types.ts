@@ -387,6 +387,8 @@ export interface Genre {
    * a repo can still pin it. Absent (a user's or repo's genre): takes turns.
    */
   status?: 'ready' | 'backlog';
+  /** How often it comes round in the rotation (default 1; 0.5 is about half as often). */
+  weight?: number;
   /** Genre ids this one replaced: a pin or a past comic naming one counts as this genre. */
   replaces?: string[];
   /** Where it came from: shipped with Tracetoon, the user's genres folder, or the repo's. */

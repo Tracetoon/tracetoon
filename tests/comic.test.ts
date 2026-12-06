@@ -178,8 +178,8 @@ describe('comic end to end', () => {
     const ctx = JSON.parse(readFileSync(join(dir, 'context.json'), 'utf8'));
     expect(ctx.genreOptions.length).toBeGreaterThan(0);
     // --genre offers only that genre.
-    const one = cli(repo.root, 'comic', 'packet', '--genre', 'kaiju');
-    expect(one.json.genres).toEqual(['kaiju']);
+    const one = cli(repo.root, 'comic', 'packet', '--genre', 'pirates');
+    expect(one.json.genres).toEqual(['pirates']);
   });
 
   test('makes the comic, puts only the image on the assets branch, and links it by commit', () => {

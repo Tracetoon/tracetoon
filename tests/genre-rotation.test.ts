@@ -88,6 +88,19 @@ describe('genres take turns', () => {
     for (const n of Object.values(counts)) expect(n).toBeGreaterThan(150);
   });
 
+  test('weights: a genre of weight 0.5 comes round about half as often, and order stays round-robin for equal weights', () => {
+    // Turns are whole comics, so the share is close to half once several genres take turns.
+    const catalog = [stub('a'), stub('b'), stub('d'), stub('e'), stub('f'), stub('c', { weight: 0.5 })];
+    const picks = simulate(600, { catalog });
+    const n = (id: string) => picks.filter((p) => p === id).length;
+    expect(Math.abs(n('a') - n('b'))).toBeLessThanOrEqual(2);
+    expect(n('c') / n('a')).toBeGreaterThan(0.45);
+    expect(n('c') / n('a')).toBeLessThan(0.62);
+    // Never-used genres still come first, the heavier ones before the lighter.
+    expect(freshGenres([], 's', catalog).slice(-1)[0]!.id).toBe('c');
+    expect(GENRES.filter((g) => g.weight === 0.5).map((g) => g.id).sort()).toEqual(['pirates', 'post-apocalyptic', 'wild-west']);
+  });
+
   test('a replaced id counts as the genre that replaced it', () => {
     const catalog = [stub('anime-x', { replaces: ['old-mecha'] }), stub('b')];
     expect(genreById('old-mecha', catalog)?.id).toBe('anime-x');
@@ -123,6 +136,18 @@ describe('genre status in the manifest', () => {
     expect(own.styleMix).toEqual({ webcomic: 1 });
   });
 
+  test('weight is a number above 0 and at most 10', () => {
+    expect(parseGenreFile(manifest('weight: 0.5\n')).genre?.weight).toBe(0.5);
+    expect(parseGenreFile(manifest('weight: 1\n')).genre?.weight).toBeUndefined();
+    for (const bad of ['0', '11', 'often']) expect(parseGenreFile(manifest(`weight: ${bad}\n`)).problems.map((p) => p.where)).toContain('weight');
+  });
+
+  test('merged genres resolve to the genre that absorbed them', () => {
+    for (const [old, now] of [['heist', 'caper'], ['spy-thriller', 'caper'], ['dungeon-crawl', 'fantasy-quest'], ['kaiju', 'anime-scifi'], ['mission-control', 'space-opera'], ['everyday', 'developer-humor'], ['mecha', 'anime-scifi']])
+      expect([old, genreById(old)?.id]).toEqual([old, now]);
+    for (const dropped of ['time-travel', 'haunted-house']) expect(genreById(dropped)).toBeUndefined();
+  });
+
   test('replaces lists other genre ids', () => {
     expect(parseGenreFile(manifest('replaces:\n  - Mecha\n')).genre?.replaces).toEqual(['mecha']);
     expect(parseGenreFile(manifest('replaces:\n  - bakery\n')).problems.map((p) => p.where)).toContain('replaces[0]');
@@ -144,9 +169,9 @@ describe('doctor notes on the rotation settings', () => {
     process.env.TRACETOON_CONFIG = config;
     try {
       mkdirSync(dir, { recursive: true });
-      writeFileSync(config, JSON.stringify({ genre: 'pirates', genres: ['space-opera', 'heist', 'nope'] }));
-      expect(loadConfig().genres).toEqual(['space-opera', 'heist', 'nope']);
-      expect(genreRotationReport()).toEqual({ backlog: ['pirates', 'heist'], unknown: ['nope'] });
+      writeFileSync(config, JSON.stringify({ genre: 'pirates', genres: ['space-opera', 'caper', 'nope'] }));
+      expect(loadConfig().genres).toEqual(['space-opera', 'caper', 'nope']);
+      expect(genreRotationReport()).toEqual({ backlog: ['pirates', 'caper'], unknown: ['nope'] });
       writeFileSync(config, JSON.stringify({ genres: 'space-opera,anime-fantasy' }));
       expect(genreRotationReport()).toEqual({ backlog: [], unknown: [] });
     } finally {

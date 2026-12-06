@@ -12,7 +12,7 @@ These lettering notes suggest a treatment, not a mandatory headline.
 | Style | Look | Family | Good for | Palettes |
 |---|---|---|---|---|
 | `webcomic` | Modern webcomic | webcomic | gag, relatable, everyday, any | full-color |
-| `superhero` | American superhero | american | heroic, rescue, big win, showdown, superhero, kaiju | full-color |
+| `superhero` | American superhero | american | heroic, rescue, big win, showdown, superhero | full-color |
 | `silver-age` | Silver Age comic | american | heroic, melodrama, retro, big claim | full-color, limited |
 | `alt-comix` | Indie alt-comix | indie | deadpan, awkward, dry humor, existential | limited, bw-accent |
 | `shonen-action` | Shonen manga | manga | epic, battle, comeback, speed, rivalry, mecha | bw-accent, full-color |
@@ -27,16 +27,16 @@ These lettering notes suggest a treatment, not a mandatory headline.
 | `magazine-cartoon` | Magazine gag cartoon | newspaper | dry wit, understatement, one-liner | bw-accent |
 | `webtoon` | Full-color webtoon | webcomic | drama, reaction, slow reveal, vertical | full-color |
 | `saturday-cartoon` | 90s Saturday-morning cartoon | american | zany, chaos, slapstick, villain plan | full-color |
-| `noir` | Noir graphic novel | american | mystery, debugging, investigation, confession, noir-detective, heist | bw-accent, limited |
-| `space-opera` | Space-opera comic | euro | sci-fi, space, epic, space-opera, mission-control | full-color, limited |
+| `noir` | Noir graphic novel | american | mystery, debugging, investigation, confession, noir-detective, caper | bw-accent, limited |
+| `space-opera` | Space-opera comic | euro | sci-fi, space, epic, space-opera | full-color, limited |
 | `space-modern` | Modern space-saga comic | american | sci-fi, space, epic, space-opera | full-color |
 | `space-classic` | Classic space-saga comic | american | sci-fi, space, retro, epic, space-opera | full-color |
 | `anime-scifi-retro` | Retro anime sci-fi | manga | sci-fi, space, mecha, anime, retro, anime-scifi | full-color |
 | `anime-scifi-nineties` | Nineties anime sci-fi | manga | sci-fi, space, mecha, anime, noir, anime-scifi | full-color |
 | `anime-scifi-modern` | Modern anime sci-fi | manga | sci-fi, space, mecha, anime, epic, anime-scifi | full-color |
-| `fantasy-adventure` | Fantasy adventure comic | american | quest, fantasy, dungeon, fantasy-quest, dungeon-crawl | full-color |
+| `fantasy-adventure` | Fantasy adventure comic | american | quest, fantasy, dungeon, fantasy-quest | full-color |
 | `anime-fantasy` | Fantasy anime | manga | fantasy, isekai, quest, cozy, level up, anime-fantasy | full-color |
-| `pixel-16bit` | Pixel comic | webcomic | quest, level up, boss fight, retro, retro-rpg, dungeon-crawl | limited, full-color |
+| `pixel-16bit` | Pixel comic | webcomic | quest, level up, boss fight, retro, retro-rpg | limited, full-color |
 
 Details (what the image model is asked for):
 
