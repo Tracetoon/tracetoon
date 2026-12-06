@@ -264,12 +264,22 @@ export function canonicalPair(
 export const DEFAULT_BUDGET = { renders: 3, judgeCalls: 14 };
 /** Judge calls one more revision needs: observe, check and both comparison orders. */
 const ROUND_CALLS = 4;
+/**
+ * What the one concept retry may spend beyond the budget: one image, and the
+ * judge calls it needs (misread, observe, check, both comparison orders and one
+ * spare for a judge's correction). Bounded: there is at most one retry a run.
+ */
+export const RETRY_EXTRA = { renders: 1, judgeCalls: 6 };
 
 export interface Candidate {
   id: string;
   parent: string | null;
-  /** initial, an independent second draft by a fresh author, a concrete repair, or a creative revision (premise/script). */
-  kind: 'initial' | 'draft' | 'concrete' | 'creative';
+  /**
+   * initial, an independent second draft by a fresh author, a concrete repair,
+   * a creative revision (premise/script), or the concept retry: a fresh author's
+   * different concept after the selected comic fell short on its joke.
+   */
+  kind: 'initial' | 'draft' | 'concrete' | 'creative' | 'retry';
   target?: IssueTarget;
   imageSha256: string;
   observation?: Observation;
@@ -311,13 +321,25 @@ export interface LoopState {
   /** Candidates already decided (accepted, rejected or kept as baseline). */
   decided: string[];
   rejectedInARow: number;
+  /**
+   * The one concept retry of a run, set when it is asked for: the candidate
+   * whose concept fell short and why. Once set, the loop stops after the retry
+   * is judged and compared (or when it adds no candidate).
+   */
+  conceptRetry?: { of: string; reasons: string[] };
   log: { candidate: string; decision: string; reason: string }[];
 }
 
 export type Next =
   | { action: 'observe' | 'check' | 'misread'; candidate: string }
   | { action: 'compare'; a: string; b: string; order: 1 | 2 }
-  | { action: 'draft'; instruction: string; reason: string }
+  | {
+      action: 'draft';
+      instruction: string;
+      reason: string;
+      /** A concept retry: the author must write a different concept than this one's. */
+      retry?: { of: string; reasons: string[] };
+    }
   | {
       action: 'revise';
       target: IssueTarget;
@@ -388,6 +410,8 @@ export function nextStep(s: LoopState): Next {
     if (hasConcern(latest.misread)) {
       const concerns = s.candidates.filter((c) => c.misread && hasConcern(c.misread)).length;
       reject(s, latest, `misread concern: ${latest.misread.items.filter((i) => i.likelihood !== 'possible').map((i) => `${i.what} could read as ${i.couldReadAs}`).join('; ')}`);
+      // A concept retry that could be misread is simply not used: the incumbent stays.
+      if (latest.kind === 'retry') return stop(s, 'the concept retry raised a misread concern; incumbent kept');
       if (concerns > MISREAD_REDRAWS) return stop(s, `the image still raised a misread concern after ${MISREAD_REDRAWS} redraws`);
       const avoid = avoidFrom(latest.misread);
       return {
@@ -421,6 +445,14 @@ export function nextStep(s: LoopState): Next {
 
   const inc = byId(s, s.incumbent);
   const base = inc ?? byId(s, baselineOf(s)) ?? latest;
+  // The concept retry was asked for and is judged (or added no candidate): the better concept is kept.
+  if (s.conceptRetry)
+    return stop(
+      s,
+      latest.kind === 'retry'
+        ? `concept retry judged; ${s.incumbent === latest.id ? 'the new concept won the blind comparison' : 'the earlier concept was kept'}`
+        : 'the concept retry added no new image; the earlier concept was kept',
+    );
   // Before any repair: another independent draft, while drafts are wanted and the budget allows one more round.
   const drafted = s.candidates.filter((c) => c.kind === 'initial' || c.kind === 'draft').length;
   if ((s.drafts ?? 1) > drafted && s.used.renders < s.budget.renders && callsLeft() >= ROUND_CALLS)
@@ -435,17 +467,17 @@ export function nextStep(s: LoopState): Next {
     !actionable(s, inc).length &&
     !(s.creative && creativeGoalMet(inc.observation) === false)
   )
-    return stop(s, 'eligible; no repair left to make');
-  if (s.rejectedInARow >= 2) return stop(s, 'two repairs in a row did not improve it');
-  if (s.used.renders >= s.budget.renders) return stop(s, 'render budget exhausted');
-  if (callsLeft() < ROUND_CALLS) return stop(s, 'judge budget too low for another round');
+    return finish(s, 'eligible; no repair left to make');
+  if (s.rejectedInARow >= 2) return finish(s, 'two repairs in a row did not improve it');
+  if (s.used.renders >= s.budget.renders) return finish(s, 'render budget exhausted');
+  if (callsLeft() < ROUND_CALLS) return finish(s, 'judge budget too low for another round');
   const issue = pickIssue(s, base);
   if (!issue)
-    return stop(
+    return finish(
       s,
       s.creative
         ? 'no actionable issue; nothing left to repair'
-        : 'no technical repair left (the joke itself is never rewritten automatically)',
+        : 'no technical repair left',
     );
   return {
     action: 'revise',
@@ -462,6 +494,47 @@ function baselineOf(s: LoopState): string | null {
 }
 
 const CREATIVE: IssueTarget[] = ['premise', 'script', 'facts'];
+
+/**
+ * Where a comic falls short on its joke rather than its drawing: the AI reader
+ * finds it flat, or the checker has a material premise, script or facts issue.
+ * A concept retry answers these; they are not reported to the user.
+ */
+export function shortfalls(c: Candidate): string[] {
+  const cut = (t: string) => (t.length > 300 ? `${t.slice(0, 297)}...` : t);
+  return [
+    ...(creativeGoalMet(c.observation) === false
+      ? [
+          `the AI reader found the joke flat (amusement ${amusement(c)} of 5${c.observation!.scores.amusement.reason ? `: ${cut(c.observation!.scores.amusement.reason)}` : ''})`,
+        ]
+      : []),
+    ...(c.check?.issues ?? [])
+      .filter((i) => i.severity !== 'minor' && CREATIVE.includes(i.target))
+      .map((i) => `${i.target}: ${cut(i.observed || i.instruction)}`),
+  ];
+}
+
+/**
+ * Where the loop would otherwise stop: when the selected comic falls short on
+ * its joke and no concept retry has run yet, ask ONE fresh author for a
+ * different concept instead (with its own small budget); else stop.
+ */
+function finish(s: LoopState, reason: string): Next {
+  const inc = byId(s, s.incumbent);
+  const reasons = inc ? shortfalls(inc) : [];
+  if (!inc || s.conceptRetry || !reasons.length) return stop(s, reason);
+  s.conceptRetry = { of: inc.id, reasons };
+  s.budget.renders = Math.max(s.budget.renders, s.used.renders + RETRY_EXTRA.renders);
+  s.budget.judgeCalls = Math.max(s.budget.judgeCalls, s.used.judgeCalls + RETRY_EXTRA.judgeCalls);
+  s.log.push({ candidate: inc.id, decision: 'concept-retry', reason: `${reason}; fell short: ${reasons.join('; ')}` });
+  return {
+    action: 'draft',
+    instruction:
+      'Start ONE fresh author subagent (not a fork, not an earlier author, no PR or drafting context) whose whole instruction is the comic packet, exactly as for the first draft, followed by the printed `avoid` text. The earlier concept fell short, so it writes a different concept (a different premise and joke), not a variation; the earlier comic is archived.',
+    reason: `concept retry: the selected comic fell short (${reasons.join('; ')}); the better of the two concepts is kept`,
+    retry: { of: inc.id, reasons },
+  };
+}
 
 /** Material issues, most severe first; creative ones only in creative mode. */
 function actionable(s: LoopState, c: Candidate): Issue[] {
@@ -562,16 +635,15 @@ function reject(s: LoopState, c: Candidate, reason: string) {
 }
 function stop(s: LoopState, reason: string): Next {
   const inc = byId(s, s.incumbent) ?? byId(s, s.fallback) ?? null;
-  const unresolved = inc
-    ? [
-        ...(creativeGoalMet(inc.observation) === false
-          ? ['the AI reader finds the joke flat (not rewritten automatically)']
-          : []),
-        ...(inc.check?.issues ?? [])
-          .filter((i) => i.severity !== 'minor' && CREATIVE.includes(i.target))
-          .map((i) => `${i.target}: ${i.observed}`),
-      ]
-    : ['no image passed every gate'];
+  // A joke that fell short is ours to fix (the concept retry), not the user's to hear
+  // about: it stays in the log for diagnostics. Only hard failures are reported.
+  const short = inc ? shortfalls(inc) : [];
+  if (inc && short.length) {
+    const entry = { candidate: inc.id, decision: 'shortfall', reason: short.join('; ') };
+    if (!s.log.some((l) => l.decision === entry.decision && l.candidate === entry.candidate && l.reason === entry.reason))
+      s.log.push(entry);
+  }
+  const unresolved = inc ? [] : ['no image passed every gate'];
   return {
     action: 'stop',
     reason,

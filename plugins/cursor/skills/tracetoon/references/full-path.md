@@ -181,8 +181,8 @@ image service) apply throughout.
      lettering against the printed list. Render archives each image as a
      candidate (`candidates/cN/`), so a later drawing never loses it.
    - **Quality loop (every path, after render):** the finished image is
-     always reviewed, technical defects are repaired within a budget, and the
-     joke is never rewritten automatically. Run `tracetoon comic loop --json`
+     always reviewed, technical defects are repaired within a budget, and a
+     joke that falls flat gets one fresh concept. Run `tracetoon comic loop --json`
      and do exactly what it says, repeating until it says `stop`:
      - `observe`, `check` or `compare`: start ONE fresh subagent (not
        a fork, no PR or drafting context; Claude Code: `Agent`, general-purpose,
@@ -198,16 +198,20 @@ image service) apply throughout.
        the first comic stays archived. When it passes the check, run `comic
        art --force`, `comic render` and `comic loop`. The loop compares the
        two drafts blind and keeps the funnier only if it wins in both orders
-       (`--drafts 1` turns this off).
+       (`--drafts 1` turns this off). A `draft` with `retry` is the concept
+       retry (once a run, when the selected comic's joke fell short): give
+       the fresh author the packet followed by the printed `avoid` text, so
+       it writes a different concept; the better of the two is kept.
      - `revise`: make that one technical repair, as `how` says: `comic art
        --repair "<instruction>"` (art or lettering), or a layout or balloon
        order change in `comic.json`. Keep every word, character and the joke; a repair that
        changes them is rejected. Then `comic render` and `comic loop` again.
      - `stop`: the loop has restored the selected image to `out/comic.png`.
-       Report what it lists as `unresolved` (for example a joke the AI reader
-       finds flat) and any `humorRegressed`; never call those a success.
-     The loop is bounded (3 image requests, 14 judge calls), keeps the
-     incumbent on ties or uncertainty, and never asks the user to rate a comic.
+       Report what it lists as `unresolved` (for example no image passed
+       every gate) and any `humorRegressed`; never call those a success.
+     The loop is bounded (3 image requests, 14 judge calls, plus one image
+     and 6 judge calls for the concept retry), keeps the incumbent on ties or
+     uncertainty, and never asks the user to rate a comic.
      Rewriting the joke is experimental (`comic loop --creative`); use it only
      when the user asks. Offer `tracetoon comic reroll` only if the user wants
      a different look.

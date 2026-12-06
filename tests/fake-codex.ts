@@ -6,11 +6,17 @@
  */
 import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { comicReply } from './fake-comic-agent.ts';
+import { comicReply, RETRY_HEADLINE } from './fake-comic-agent.ts';
 
 // A 1x1 PNG.
 const PNG = Buffer.from(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
+  'base64',
+);
+
+// Another 1x1 PNG (a red pixel): the art for the concept retry's different comic, so it is a new candidate.
+const RETRY_PNG = Buffer.from(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGM4ISf3HwAEugIEPlcfxwAAAABJRU5ErkJggg==',
   'base64',
 );
 
@@ -57,7 +63,7 @@ mkdirSync(dir, { recursive: true });
 const paths: string[] = [];
 for (let i = 0; i < make; i++) {
   const p = join(dir, `exec-${i}.png`);
-  writeFileSync(p, PNG);
+  writeFileSync(p, prompt.includes(RETRY_HEADLINE) ? RETRY_PNG : PNG);
   paths.push(p);
   // Distinct modification times, so order is stable.
   const until = Date.now() + 5;
