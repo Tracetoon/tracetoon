@@ -24,6 +24,12 @@ import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
+import f9_0 from '../../../genres/pirates/archetypes.json' with { type: 'json' };
+import f9_1 from '../../../genres/pirates/casting.json' with { type: 'json' };
+import f9_2 from '../../../genres/pirates/settings.json' with { type: 'json' };
+import f9_3 from '../../../genres/pirates/staples.json' with { type: 'json' };
+import f9_4 from '../../../genres/pirates/memes.json' with { type: 'json' };
+import f9_5 from '../../../genres/pirates/presentation.json' with { type: 'json' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m11 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
 import m12 from '../../../genres/space-opera/genre.md' with { type: 'text' };
@@ -47,7 +53,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'developer-humor', manifest: m6, files: {  } },
   { dir: 'fantasy-quest', manifest: m7, files: {  } },
   { dir: 'noir-detective', manifest: m8, files: {  } },
-  { dir: 'pirates', manifest: m9, files: {  } },
+  { dir: 'pirates', manifest: m9, files: { 'archetypes.json': f9_0, 'casting.json': f9_1, 'settings.json': f9_2, 'staples.json': f9_3, 'memes.json': f9_4, 'presentation.json': f9_5 } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
   { dir: 'retro-rpg', manifest: m11, files: {  } },
   { dir: 'space-opera', manifest: m12, files: { 'archetypes.json': f12_0, 'casting.json': f12_1, 'settings.json': f12_2, 'staples.json': f12_3, 'memes.json': f12_4, 'presentation.json': f12_5 } },

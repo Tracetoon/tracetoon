@@ -185,6 +185,38 @@ export const STYLES: Style[] = [
     moods: ['drama', 'reaction', 'slow reveal', 'vertical'],
     lettering: 'clean digital balloons, oversized reaction text',
   },
+  // Pirates' era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'pirates-golden',
+    name: 'Golden-age swashbuckler comic',
+    family: 'american',
+    prompt:
+      'golden-age swashbuckler adventure comic book page, bold confident brush inks, dashing heroic figures with realistic anatomy and expressive faces, no caricature, flat four-color process coloring in deep sea blues, sail whites, treasure golds and crimson, visible halftone dots in skies and seas, tall ships with billowing sails and rigging in clear line, dramatic poses on yardarms and gangplanks, rolling waves drawn in bold curls',
+    palettes: ['full-color'],
+    moods: ['adventure', 'treasure', 'retro', 'swashbuckling', 'pirates'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, parchment-colored narration boxes, words in the scene lettered large on treasure maps, wanted posters and tavern signs, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed sea-and-sky color field, kept sharp',
+      detailed: 'Detailed ship and harbor background in bold ink and flat printed color',
+    },
+  },
+  {
+    id: 'pirates-modern',
+    name: 'Modern pirate comic',
+    family: 'american',
+    prompt:
+      'modern pirate adventure comic book art, clean confident black ink outlines with heavier outer contours, weathered expressive characters with lively comic acting, no caricature, rich digital coloring with hard cel shadows, glowing lantern light and moonlit seas, detailed ships, rigging and docks in thinner quieter line behind the figures, dynamic swinging and sword-clanging action with bold speed lines',
+    palettes: ['full-color'],
+    moods: ['adventure', 'treasure', 'epic', 'swashbuckling', 'pirates'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, weathered parchment caption boxes, words in the scene lettered large on treasure maps, wanted posters and crates, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the ship in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled clean in the color of the sea, the figures kept sharp',
+    },
+  },
   {
     id: 'saturday-cartoon',
     name: '90s Saturday-morning cartoon',
