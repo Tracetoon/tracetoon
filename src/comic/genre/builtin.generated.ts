@@ -20,6 +20,12 @@ import f2_5 from '../../../genres/anime-scifi/presentation.json' with { type: 'j
 import m3 from '../../../genres/anime-shounen/genre.md' with { type: 'text' };
 import m4 from '../../../genres/caper/genre.md' with { type: 'text' };
 import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
+import f5_0 from '../../../genres/cyberpunk/archetypes.json' with { type: 'json' };
+import f5_1 from '../../../genres/cyberpunk/casting.json' with { type: 'json' };
+import f5_2 from '../../../genres/cyberpunk/settings.json' with { type: 'json' };
+import f5_3 from '../../../genres/cyberpunk/staples.json' with { type: 'json' };
+import f5_4 from '../../../genres/cyberpunk/memes.json' with { type: 'json' };
+import f5_5 from '../../../genres/cyberpunk/presentation.json' with { type: 'json' };
 import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
@@ -43,7 +49,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-scifi', manifest: m2, files: { 'archetypes.json': f2_0, 'casting.json': f2_1, 'settings.json': f2_2, 'staples.json': f2_3, 'memes.json': f2_4, 'presentation.json': f2_5 } },
   { dir: 'anime-shounen', manifest: m3, files: {  } },
   { dir: 'caper', manifest: m4, files: {  } },
-  { dir: 'cyberpunk', manifest: m5, files: {  } },
+  { dir: 'cyberpunk', manifest: m5, files: { 'archetypes.json': f5_0, 'casting.json': f5_1, 'settings.json': f5_2, 'staples.json': f5_3, 'memes.json': f5_4, 'presentation.json': f5_5 } },
   { dir: 'developer-humor', manifest: m6, files: {  } },
   { dir: 'fantasy-quest', manifest: m7, files: {  } },
   { dir: 'noir-detective', manifest: m8, files: {  } },

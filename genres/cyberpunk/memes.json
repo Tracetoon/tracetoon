@@ -1,0 +1,2653 @@
+[
+  {
+    "id": "cp-001",
+    "name": "Lost like tears in rain",
+    "allusion": "At the end of his run, a soaked android sitting on a rooftop in the downpour quietly says that all his moments will be lost in time, like tears in rain ('All those unpushed commits... lost, like tears in rain').",
+    "cues": [
+      "A pale-haired figure sitting soaked on a rooftop ledge, head bowed",
+      "Heavy rain streaking through blue and pink neon light",
+      "A white bird lifting off into the night sky"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tears-in-rain"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "M12",
+      "M26",
+      "P13",
+      "P21"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "cp-002",
+    "name": "I've seen things you people wouldn't believe",
+    "allusion": "A weathered veteran leans in to list the impossible wonders he has witnessed in far-off places, each stranger than the last ('I've seen pipelines go green on the first try. I watched a migration finish before lunch...').",
+    "cues": [
+      "A weathered figure leaning forward with a faraway look",
+      "A thought-bubble montage of burning ships and glittering beams in space",
+      "Rookies listening wide-eyed around a bar table"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Tears_in_rain_monologue"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "N03",
+      "M03",
+      "M11",
+      "M20"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-003",
+    "name": "The tortoise question",
+    "allusion": "An interrogator with a wheezing eye-scanning machine asks a suspect why he won't help a tortoise lying on its back in the desert sun, and the suspect gets steadily more rattled ('You see a failing test on its back in the sun. Why aren't you helping it?').",
+    "cues": [
+      "A desktop machine with a pumping bellows and a big magnified-eye screen",
+      "Interviewer and sweating subject across a smoky table",
+      "A thought bubble of a tortoise flipped on its back in the sand"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Blade_Runner"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "cp-004",
+    "name": "Zoom in. Enhance.",
+    "allusion": "A detective talks a photo-analysis machine through it, 'zoom in, stop, enhance', and a grainy blur becomes a crystal-clear clue that was never really there ('Enhance the stack trace. Enhance. Now enhance the commit author').",
+    "cues": [
+      "A boxy green-screen terminal zooming into a blurry photo",
+      "Nested zoom boxes inside zoom boxes",
+      "A detective in a long coat squinting, drink in hand"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/zoom-and-enhance"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "cp-005",
+    "name": "The paper unicorn on the doorstep",
+    "allusion": "A dapper, laconic cop who barely speaks leaves little folded-paper animals behind as silent commentary, and the last one tells the hero he knew everything all along ('A paper unicorn on my keyboard: someone has read my commit history').",
+    "cues": [
+      "A big close-up panel of a folded-paper unicorn on the floor",
+      "A sharply dressed cop with a cane walking off into the rain",
+      "The hero staring down at it, slowly realizing"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Blade_Runner"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "cp-006",
+    "name": "More human than human",
+    "allusion": "A megacorporation's founder, gazing out of his pyramid-tower penthouse, beams that his androids are 'more human than human', the motto on every product ('Our bot's PR descriptions: more human than human').",
+    "cues": [
+      "A giant pyramid tower with fire plumes along the skyline",
+      "A founder in huge glasses, arms spread wide",
+      "The company slogan glowing in tall letters behind him"
+    ],
+    "series": "Blade Runner",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Blade_Runner"
+    },
+    "suits": [
+      "N28",
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "P12",
+      "P24",
+      "N17",
+      "N23"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-007",
+    "name": "I'd buy that for a dollar",
+    "allusion": "On a trashy TV show playing on every screen in the city, a sweaty comedian mugs at the camera and blurts his one catchphrase, 'I'd buy that for a dollar!', and the laugh track roars ('I'd merge that for a dollar!').",
+    "cues": [
+      "A grinning comedian in goofy glasses on a garish TV set",
+      "A wall of store-window TVs all playing the same show",
+      "An APPLAUSE sign flashing over the studio audience"
+    ],
+    "series": "RoboCop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://melmagazine.com/en-us/story/id-buy-that-for-a-dollar-robocop"
+    },
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "P25",
+      "P35",
+      "P36",
+      "N26"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "cp-008",
+    "name": "Dead or alive, you're coming with me",
+    "allusion": "A towering armored cyborg cop clanks through the doorway of a gang hideout and announces the arrest in his flat synthetic voice: 'Dead or alive, you're coming with me' ('Merged or reverted, you're coming with me').",
+    "cues": [
+      "A bulky silver-armored cop with a visor across his eyes",
+      "Heavy boots stamping through a splintered doorway",
+      "Thugs frozen around a card table, cards in mid-air"
+    ],
+    "series": "RoboCop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/RoboCop"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "N06",
+      "N16",
+      "N30"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "cp-009",
+    "name": "You have twenty seconds to comply",
+    "allusion": "At a penthouse product demo, a hulking two-legged security robot orders a volunteer to drop his weapon, then keeps counting down even after he has dropped it ('You have twenty seconds to comply with the linter').",
+    "cues": [
+      "A huge bipedal robot with a beak-like head and a booming chest speaker",
+      "A volunteer with hands up and the toy pistol already on the floor",
+      "Executives ducking behind a glass showroom railing"
+    ],
+    "series": "RoboCop",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/RoboCop"
+    },
+    "suits": [
+      "P34",
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "N28",
+      "N24"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "cp-010",
+    "name": "The patrol robot can't do stairs",
+    "allusion": "The fearsome two-legged patrol robot chases the hero to a staircase, takes one step, tumbles all the way down and lies on its back kicking and squealing ('Passed every test except the one with a staircase').",
+    "cues": [
+      "A huge two-legged robot toppled at the bottom of a stairwell",
+      "Its stubby legs kicking in the air like an upturned beetle",
+      "The hero glancing back from the top step"
+    ],
+    "series": "RoboCop",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/ED-209"
+    },
+    "suits": [
+      "P34",
+      "M12",
+      "M26",
+      "P13",
+      "P21"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "cp-011",
+    "name": "The classified fourth directive",
+    "allusion": "A cyborg cop's visor lists his directives, serve, protect, uphold, and a hidden, classified fourth rule freezes him mid-arrest the moment he reaches for a company executive ('Directive 4: classified. Never touch the founder's legacy module').",
+    "cues": [
+      "A visor readout of numbered rules with the last line blacked out",
+      "The armored cop locking up mid-reach in a shower of sparks",
+      "A smug executive straightening his tie"
+    ],
+    "series": "RoboCop",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/RoboCop_(character)"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "N28",
+      "N13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-012",
+    "name": "The stuttering TV head",
+    "allusion": "A computer-generated talk-show host, just a smirking head in sunglasses against spinning neon lines, glitches into stuttering loops mid-sentence ('Your b-b-b-build is r-r-r-ready').",
+    "cues": [
+      "A shiny computer-rendered head in sunglasses on a TV screen",
+      "A background of rotating neon wireframe lines",
+      "Speech balloon repeating the same syllable in jagged letters"
+    ],
+    "series": "Max Headroom",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Max_Headroom"
+    },
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "P03",
+      "P35",
+      "P36",
+      "N10",
+      "N26"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-013",
+    "name": "Twenty minutes into the future",
+    "allusion": "Everything is set 'twenty minutes into the future': the same grimy city, just with more screens, more ads and one more network running everyone's life ('This roadmap is set twenty minutes into the future').",
+    "cues": [
+      "A caption box reading TWENTY MINUTES INTO THE FUTURE",
+      "Stacks of chunky TV screens piled up on a street corner",
+      "A network logo looming over a grey city"
+    ],
+    "series": "Max Headroom: 20 Minutes into the Future",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Twenty_Minutes_Into_the_Future"
+    },
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N28",
+      "P25",
+      "N05",
+      "N10"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "cp-014",
+    "name": "The sky the color of a dead channel",
+    "allusion": "The story opens on a sky the color of television, tuned to a dead channel: grey static over the port city ('The dashboard was the color of television, tuned to a dead channel').",
+    "cues": [
+      "A grey, staticky sky over a cramped harbor skyline",
+      "A narrator caption box at the top of the page",
+      "A hunched hacker under a flickering bar sign"
+    ],
+    "series": "Neuromancer",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Neuromancer"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "N03"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "cp-015",
+    "name": "A consensual hallucination",
+    "allusion": "Cyberspace is described with a straight face as a consensual hallucination experienced daily by billions of legitimate operators ('Our sprint plan: a consensual hallucination experienced daily by the whole team').",
+    "cues": [
+      "Glowing data towers rising from an endless neon grid",
+      "Rows of people in headsets staring at the same vision",
+      "A narrator caption in clean typewriter letters"
+    ],
+    "series": "Neuromancer",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Neuromancer"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-016",
+    "name": "The street finds its own uses for things",
+    "allusion": "Whatever the labs invent, the street finds its own uses for it: medical gear becomes party gear, security tools become burglary kits ('We built a logging library; the street found its own uses for it').",
+    "cues": [
+      "A gleaming lab gadget taped and rewired at a street stall",
+      "A grinning kid using it for something wildly unintended",
+      "A horrified lab scientist peeking around the corner"
+    ],
+    "series": "Burning Chrome",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/William_Gibson"
+    },
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M01",
+      "M05",
+      "M10"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-017",
+    "name": "The future is here, just unevenly distributed",
+    "allusion": "The future has already arrived; it is just not very evenly distributed: the penthouse has flying cars while the street below still runs on duct tape ('The new feature is live. For five percent of users').",
+    "cues": [
+      "A glittering tower top with flying cars docking",
+      "The street below fixing a robot with duct tape",
+      "A split panel with a sharp line between the two worlds"
+    ],
+    "series": "William Gibson (attributed quote)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/William_Gibson"
+    },
+    "suits": [
+      "N28",
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M01",
+      "M05",
+      "M10"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-018",
+    "name": "The mentor who lives on a cartridge",
+    "allusion": "The crew's old hacking mentor is long gone, but his personality lives on a plug-in cartridge that gives advice, cracks jokes and laughs a creepy laugh ('The engineer who wrote this left years ago. We kept his personality in the wiki').",
+    "cues": [
+      "A chunky memory cartridge plugged into a hacker's deck",
+      "A ghostly wireframe face hovering above it, laughing",
+      "The young hacker leaning back, unnerved"
+    ],
+    "series": "Neuromancer",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Neuromancer"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-019",
+    "name": "The courier carrying too much in his head",
+    "allusion": "A sharp-suited data courier agrees to smuggle a file through a jack in his skull, though it is far bigger than his head can hold, and spends the job leaking static from his ears ('The PR is 4,000 files. It'll fit').",
+    "cues": [
+      "A man in a crisp suit with a cable plugged behind his ear",
+      "A progress bar over his head reading 160%",
+      "Sparks and static fizzing around his temples"
+    ],
+    "series": "Johnny Mnemonic",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-020",
+    "name": "I want room service!",
+    "allusion": "Standing on a rooftop of urban junk, a burned-out courier finally snaps and rants at the city that all he wants is room service, a club sandwich and his old life back ('I want green checks! I want a cold build! I want my old laptop back!').",
+    "cues": [
+      "A man in a rumpled suit yelling at the sky, arms flung wide",
+      "A skyline of junk and satellite dishes behind him",
+      "Onlookers pretending not to notice"
+    ],
+    "series": "Johnny Mnemonic",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "N01"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-021",
+    "name": "The red pill or the blue pill",
+    "allusion": "A calm mentor in a long coat and tiny sunglasses holds out two pills, one to wake up to the truth, one to forget it all ('Take the blue pill and the tests pass. Take the red pill and I show you the flaky ones').",
+    "cues": [
+      "Two open palms, one with a red pill, one with a blue pill",
+      "The pills reflected in tiny round sunglasses",
+      "A cracked leather armchair in a stormy room"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Red_pill_and_blue_pill"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "N01"
+    ],
+    "priority": 98
+  },
+  {
+    "id": "cp-022",
+    "name": "There is no spoon",
+    "allusion": "A serene child bends a spoon with a glance and explains that you can't bend it; you have to realize there is no spoon ('Do not try to fix the bug. That's impossible. Realize there is no bug').",
+    "cues": [
+      "A bald child in robes holding a gently bending spoon",
+      "The hero's face reflected in the curved spoon",
+      "Other gifted kids levitating blocks in the background"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Matrix_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P01"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "cp-023",
+    "name": "I know kung fu",
+    "allusion": "A rookie strapped into a chair gets a whole martial art downloaded straight into his brain, snaps his eyes open and announces 'I know kung fu' ('I know regex.' 'Show me.').",
+    "cues": [
+      "A rookie in a dentist-style chair with a cable in the back of his head",
+      "Eyes snapping wide open, sweat beading",
+      "An operator at a bank of monitors grinning"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Neural_Implanting"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "cp-024",
+    "name": "The bullet-time backbend",
+    "allusion": "On a rooftop, the hero bends impossibly far backwards as bullets crawl past in slow motion, coat flaring, while the camera swings all the way around him ('Me dodging the tenth review comment').",
+    "cues": [
+      "A figure in a long black coat bent nearly flat backwards",
+      "Rippling slow-motion bullet trails curving past",
+      "Rooftop vents and a helicopter in the background"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/matrix-bullet-dodge"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "cp-025",
+    "name": "What if I told you",
+    "allusion": "A mentor in tiny round sunglasses leans forward in his armchair with a revelation that deflates everyone in the room: 'What if I told you...' ('What if I told you... the bug was in the test').",
+    "cues": [
+      "A calm figure in tiny round sunglasses leaning forward",
+      "Two lines of bold caption text above and below",
+      "A startled listener sinking into the cushions"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/matrix-morpheus"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "N01"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "cp-026",
+    "name": "Follow the white rabbit",
+    "allusion": "A sleepy hacker's monitor types out a message on its own: wake up, follow the white rabbit, knock knock... and then there's a knock at the door ('The CI bot says: follow the white rabbit. Then it opens an issue').",
+    "cues": [
+      "A dark apartment lit only by a green-text monitor",
+      "The hacker asleep at the keyboard",
+      "A white rabbit tattoo glimpsed at the door"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Matrix_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-027",
+    "name": "The woman in the red dress",
+    "allusion": "Inside a training simulation, the mentor asks whether the rookie was listening or looking at the woman in the red dress, and when he looks back she has become an agent ('Were you reading the diff, or looking at the shiny new framework?').",
+    "cues": [
+      "A grey crowd of suits on a busy sim street",
+      "One figure in a bright red dress turning heads",
+      "The same figure suddenly replaced by a stern agent in sunglasses"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Matrix_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M22",
+      "N08",
+      "N02",
+      "N04"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-028",
+    "name": "Noooo, put me back",
+    "allusion": "The hero wakes up gasping in a goo-filled pod in the real world, tears off the cables and immediately begs to be plugged back in ('Nooo, put me back, my build was almost green').",
+    "cues": [
+      "A bald figure surfacing in a pod of pink goo",
+      "Cables hanging off his back and arms",
+      "Endless towers of identical pods stretching into the dark"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/noooo-put-me-back"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P34",
+      "P18"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-029",
+    "name": "The green rain of code",
+    "allusion": "The world is really columns of glowing green characters raining down a black screen, and the veteran operator swears he reads them like a picture ('I don't even see the YAML anymore. All I see is a deployment').",
+    "cues": [
+      "Columns of falling green glyphs filling a black screen",
+      "An operator calmly staring at it with a mug",
+      "A rookie squinting and seeing nothing"
+    ],
+    "series": "The Matrix",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Digital_rain"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-030",
+    "name": "Hack the planet!",
+    "allusion": "A gang of rollerblading teen hackers in mesh tops and neon shades throw their fists in the air and shout 'Hack the planet!' ('Fix the lint!').",
+    "cues": [
+      "Teens on rollerblades in neon shades and leather",
+      "Fists raised in a club full of glowing monitors",
+      "Wild 3D graphics of data skyscrapers on every screen"
+    ],
+    "series": "Hackers",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Hackers_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M24",
+      "P10",
+      "P19"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-031",
+    "name": "I know this system!",
+    "allusion": "Locked in a control room with danger at the door, a kid sits down at a flashy 3D file browser and shouts 'It's a ... system! I know this!' ('It's a build system! I know this!').",
+    "cues": [
+      "A kid grinning at a monitor full of floating 3D file blocks",
+      "Grown-ups barricading the door behind her",
+      "A big glowing LOCKED icon about to turn green"
+    ],
+    "series": "Jurassic Park",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Jurassic_Park_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M24",
+      "P10",
+      "P19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-032",
+    "name": "The thirty-minute pizza guarantee",
+    "allusion": "An armored pizza driver in a souped-up car treats a thirty-minute delivery guarantee like a sacred oath, because the franchise is run by people who take lateness personally ('SLA: thirty minutes or the on-call answers to the boss').",
+    "cues": [
+      "A sleek black delivery car tearing through a suburb",
+      "A driver in body armor with a katana and a pizza box",
+      "A dashboard timer counting down from 30:00"
+    ],
+    "series": "Snow Crash",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Snow_Crash"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "P38",
+      "N07"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-033",
+    "name": "The hero literally named Protagonist",
+    "allusion": "The freelance hacker-swordsman's surname is, quite literally, Protagonist, and nobody in the story finds this odd ('Our main function is named mainFunctionThatDoesTheMainThing').",
+    "cues": [
+      "A hacker with twin swords on his back and a laptop under one arm",
+      "A name badge with an absurdly on-the-nose surname",
+      "Side characters nodding as if it's normal"
+    ],
+    "series": "Snow Crash",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Snow_Crash"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-034",
+    "name": "Never cut a deal with a dragon",
+    "allusion": "The street's oldest rule: watch your back, shoot straight, conserve ammo, and never, ever cut a deal with a dragon, even when the dragon is the one in the suit offering the job ('Never accept a contract from the vendor who wrote the license').",
+    "cues": [
+      "A huge dragon in a tailored suit lounging in a penthouse",
+      "A nervous crew of runners in leather jackets",
+      "A contract sliding across a marble table under one claw"
+    ],
+    "series": "Shadowrun",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Shadowrun"
+    },
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "requires": [
+      "magic_in_cyberpunk"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-035",
+    "name": "Every client is Mr. Somebody",
+    "allusion": "Every anonymous client who hires the crew uses the same bland fake surname, so the runners keep a running tally of how many of them there are ('Requested by: Mr. J. Reviewed by: also Mr. J.').",
+    "cues": [
+      "A faceless suit in a booth at a smoky bar",
+      "A crew of runners squinting at him suspiciously",
+      "A wall of mugshots all labeled with the same name"
+    ],
+    "series": "Shadowrun",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Shadowrun"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "M03",
+      "M11",
+      "M20",
+      "M25"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-036",
+    "name": "Style over substance",
+    "allusion": "The street creed comes first: style over substance, attitude is everything, always take it to the edge, so the crew argues about their jackets while the alarm is ringing ('The fix doesn't work, but the commit message is gorgeous').",
+    "cues": [
+      "A crew posing in mirrored shades and studded jackets",
+      "A huge flashing alarm behind them, ignored",
+      "One runner adjusting a glowing mohawk in a reflection"
+    ],
+    "series": "Cyberpunk 2020",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-037",
+    "name": "I am the law!",
+    "allusion": "Accused of breaking the law, the helmeted street cop roars back that he never broke the law: he is the law ('I never broke the build. I AM the build').",
+    "cues": [
+      "A huge-jawed cop in a big crested helmet, mid-roar",
+      "Oversized shoulder pads and a giant eagle-shaped badge silhouette",
+      "A courtroom crowd recoiling from the volume"
+    ],
+    "series": "Judge Dredd (1995 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Judge_Dredd_(film)"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "N22"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "cp-038",
+    "name": "The helmet never comes off",
+    "allusion": "The grim street cop is judge, jury and sentence all at once, and nobody, not once, ever sees the face under his helmet ('No one has ever seen the person who owns this repo').",
+    "cues": [
+      "A visored helmet hiding everything above a scowling jaw",
+      "A huge motorcycle parked at the curb",
+      "Citizens trying to peek under the visor"
+    ],
+    "series": "Judge Dredd",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Judge_Dredd"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "M09",
+      "M19",
+      "P05",
+      "P11",
+      "P15",
+      "P17",
+      "P37",
+      "P40",
+      "N20",
+      "N29"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-039",
+    "name": "High tech, low life",
+    "allusion": "The whole genre in four words: high tech, low life, with world-changing technology in the hands of people living in a leaky flat over a noodle stall ('Quantum-ready architecture, deployed from a laptop held together with tape').",
+    "cues": [
+      "A gleaming cyberdeck on a cracked kitchen table",
+      "A noodle stall steaming under a neon sign",
+      "Corporate towers glittering far above the rooftops"
+    ],
+    "series": "Cyberpunk (genre)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-040",
+    "name": "End of line",
+    "allusion": "A towering, glowing red computer face rules the network from its throne, signing off every command with a cold 'End of line' ('Your request has been denied. End of line').",
+    "cues": [
+      "A giant glowing red face made of light panels",
+      "A tiny executive gazing up at it from the floor of a vast hall",
+      "A dark tower full of humming machinery"
+    ],
+    "series": "Tron",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Tron"
+    },
+    "suits": [
+      "P03",
+      "N28",
+      "N09",
+      "N13",
+      "N19"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "cp-041",
+    "name": "The bike slide",
+    "allusion": "A biker-gang leader brings his long, low red motorcycle to a sideways sliding stop, sparks spraying and the tail light smearing a red streak across the night ('Me braking hard when CI goes red').",
+    "cues": [
+      "A long, low red motorcycle skidding sideways away from the viewer",
+      "A bright red tail-light streak trailing behind it",
+      "Sparks and road grit spraying from the tires"
+    ],
+    "series": "Akira",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/akira-slide"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "P38",
+      "N07"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "cp-042",
+    "name": "Shouting each other's names",
+    "allusion": "Two old friends on opposite sides of a ruined stadium just scream each other's names, over and over, louder each time ('MAIN!' 'FEATURE-BRANCH!' 'MAIN!!').",
+    "cues": [
+      "Two figures yelling across a cratered arena",
+      "Huge jagged speech balloons with just one name in each",
+      "The crowd of onlookers covering their ears"
+    ],
+    "series": "Akira",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tetsuo-kaneda"
+    },
+    "suits": [
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P20",
+      "P29",
+      "N14"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "cp-043",
+    "name": "The walk to the bike poster",
+    "allusion": "The famous poster pose: the gang leader, back to us in a red jacket, walks toward his bike while the title is spray-painted huge across a wall ('Me walking in on release day').",
+    "cues": [
+      "A figure seen from behind in a red jacket walking toward a red motorbike",
+      "A giant spray-painted title dripping across a wall",
+      "A ruined city skyline far behind"
+    ],
+    "series": "Akira",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/akira-movie-poster-parodies"
+    },
+    "suits": [
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P20",
+      "P29",
+      "N14"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-044",
+    "name": "Twin ceramic rotor drives on each wheel!",
+    "allusion": "The jealous best friend runs his hands over the leader's dream bike and reels off its spec sheet in reverent awe, every feature louder than the last ('Two hundred workers at twelve thousand requests a second!').",
+    "cues": [
+      "A wiry teen crouched lovingly over a glossy red motorbike",
+      "Callout arrows pointing at wheels, brakes and engine",
+      "The owner leaning on a wall, unimpressed"
+    ],
+    "series": "Akira",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Akira_(1988_film)"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "P20",
+      "P29",
+      "P38",
+      "N07",
+      "N14"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-045",
+    "name": "Leave me alone!",
+    "allusion": "A teen clutches his skull and screams 'Leave me alone!' as blinding flashes of visions he never asked for slam into his head one after another ('Me getting the 40th notification from the review bot').",
+    "cues": [
+      "A teen gripping his head with both hands, mouth wide",
+      "White flash panels of strange images bursting around him",
+      "A cracked wall behind him from the psychic shockwave"
+    ],
+    "series": "Akira",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/leave-me-alone-akira"
+    },
+    "suits": [
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "N06",
+      "N16",
+      "N30"
+    ],
+    "requires": [
+      "psychic_powers"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-046",
+    "name": "The cool standing pose on the ledge",
+    "allusion": "The cyborg squad leader stands on a high ledge above the city, coat flaring, gazing down with total calm in the pose every fan redraws ('Me looking down at prod after the deploy').",
+    "cues": [
+      "A lone figure in a long coat standing on a skyscraper edge",
+      "A glittering night city far below",
+      "Wind whipping the coat and short hair"
+    ],
+    "series": "Ghost in the Shell: S.A.C. 2nd GIG",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ghost-in-the-shell-opening-parodies-gits-pose"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-047",
+    "name": "The backward dive into invisibility",
+    "allusion": "A cyborg agent tips backwards off a skyscraper roof, coat falling away, and fades into shimmering invisible camouflage as she drops ('Me disappearing from the standup thread after the hotfix').",
+    "cues": [
+      "A figure tipping backwards off a rooftop edge",
+      "Her outline turning to a heat-shimmer ripple",
+      "City lights glowing through the transparent shape"
+    ],
+    "series": "Ghost in the Shell (1995 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-048",
+    "name": "The giggling spider tanks",
+    "allusion": "A squad's chatty, round-bodied spider tanks giggle in childlike voices, race each other and argue philosophy, and they are also terrifyingly good at their job ('The CI runners are debating whether they're alive again').",
+    "cues": [
+      "Round-bodied four-legged spider tanks with a big eye pod up front",
+      "Speech balloons full of giggles and question marks",
+      "A tough cyborg pouring oil for his favorite one"
+    ],
+    "series": "Ghost in the Shell: Stand Alone Complex",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Tachikoma"
+    },
+    "suits": [
+      "P34",
+      "P03",
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "N09",
+      "N19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-049",
+    "name": "The smiling logo over every face",
+    "allusion": "A genius hacker hides in plain sight by pasting a smiling animated logo over his own face in every live camera feed and cyber-eye at once ('Who wrote this commit? The blame view just shows a smiley').",
+    "cues": [
+      "A crowd on a live TV feed with one face replaced by a grinning logo",
+      "Cyborg cops pointing at screens in alarm",
+      "The same logo spinning on every monitor"
+    ],
+    "series": "Ghost in the Shell: Stand Alone Complex",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M12",
+      "M26",
+      "P13",
+      "P21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-050",
+    "name": "The net is vast and infinite",
+    "allusion": "Reborn after merging with something new, the cyborg looks out over the city and wonders where the newborn goes from here, because the net is vast and infinite ('Freshly merged branch, looking at the backlog: the net is vast and infinite').",
+    "cues": [
+      "A cyborg in a long coat on a hilltop overlooking the city",
+      "Glowing data streams rising into the sky",
+      "A quiet caption box with one line of text"
+    ],
+    "series": "Ghost in the Shell (1995 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Ghost_in_the_Shell_(film)"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "P03",
+      "P12",
+      "P24",
+      "N17",
+      "N23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-051",
+    "name": "Your effort to remain what you are",
+    "allusion": "A newly awakened network intelligence calmly tells the cyborg that her effort to remain what she is, is exactly what limits her ('Your effort to remain on version two is what limits you').",
+    "cues": [
+      "A cracked mannequin-like body hooked to cables on a lab table",
+      "A cyborg kneeling beside it, listening",
+      "Wire diagrams glowing around the two of them"
+    ],
+    "series": "Ghost in the Shell (1995 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Ghost_in_the_Shell_(film)"
+    },
+    "suits": [
+      "P03",
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "P12",
+      "P24",
+      "N17",
+      "N23"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-052",
+    "name": "The cyborg brute who dotes on his basset hound",
+    "allusion": "The hulking, chain-smoking cyborg with camera-lens eyes is the toughest man on the squad, and he goes home to fuss over his droopy basset hound like a doting grandfather ('Tears down prod bugs all day; asks the intern if the cat photos channel is still going').",
+    "cues": [
+      "A huge cyborg with round lens eyes kneeling in a tiny kitchen",
+      "A droopy-eared basset hound eating from a bowl",
+      "A row of cans of premium dog food on the shelf"
+    ],
+    "series": "Ghost in the Shell",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Batou"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M02",
+      "M14",
+      "M15"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "cp-053",
+    "name": "Present day, present time",
+    "allusion": "A voice whispers 'present day... present time...' and then laughs eerily over buzzing power lines, and nobody can tell you exactly what day it is ('Present day... present time... the timestamp says 1970').",
+    "cues": [
+      "Humming utility poles and tangled wires against a blank sky",
+      "A whispered caption in thin shaky letters",
+      "A red-tinged shadow on a suburban street"
+    ],
+    "series": "Serial Experiments Lain",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/name-%E2%86%92-serial-experiments-lain"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-054",
+    "name": "Let's all love her",
+    "allusion": "Fans everywhere post one cheerful chant under every image of the quiet, bear-hooded netrunner girl: 'Let's all love her!' ('Let's all love the new CI runner!').",
+    "cues": [
+      "A shy girl in a bear-eared hood in front of glowing monitors",
+      "A chorus of chat bubbles repeating the same cheerful line",
+      "CRT screens and cables framing the panel"
+    ],
+    "series": "Serial Experiments Lain",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/name-%E2%86%92-serial-experiments-lain"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M24",
+      "P10",
+      "P19"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "cp-055",
+    "name": "No matter where you are, everyone's connected",
+    "allusion": "The quiet girl tells the room, in a flat calm voice, that no matter where you are, everyone is connected, and every wire in the room hums at once ('No matter which service you touch, everything's connected').",
+    "cues": [
+      "A pale girl staring straight out of the panel",
+      "Every cable in the room glowing and humming",
+      "Shadowy figures on screens around her"
+    ],
+    "series": "Serial Experiments Lain",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Serial_Experiments_Lain"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-056",
+    "name": "The room swallowed by cables",
+    "allusion": "A shy schoolgirl's bedroom slowly fills with a tower of humming computers, cooling fluid and cables until she wakes up wrapped in wires ('My home lab after adding just one more node').",
+    "cues": [
+      "A child's bedroom crammed with towers of computer cases",
+      "Cables coiling across the floor and over the bed",
+      "A small girl in pajamas wrapped in wires, blinking awake"
+    ],
+    "series": "Serial Experiments Lain",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Serial_Experiments_Lain"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M16",
+      "M29",
+      "P02",
+      "P07",
+      "P09",
+      "P23",
+      "P28",
+      "P33",
+      "P39",
+      "N12",
+      "N15"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-057",
+    "name": "The scanner that reads your number",
+    "allusion": "The cop's chunky smart scanner reads the suspect from across the street, shows a threat number and stays locked until the city's system approves, even when the obvious villain somehow scans clean ('The linter scanned the PR: risk score acceptable. Request changes locked').",
+    "cues": [
+      "A bulky futuristic scanner projecting a glowing readout",
+      "A big number floating over the suspect's head",
+      "The cop glaring at a LOCKED message on the scanner"
+    ],
+    "series": "Psycho-Pass",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "P03"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-058",
+    "name": "Your hue is clouding",
+    "allusion": "Street scanners read everyone's stress as a colored hue, and a bad day turns it murky, so the rookie cop's real job is talking people back to a clear color ('Your PR's hue is clouding. Take a walk before you reply to that comment').",
+    "cues": [
+      "A citizen with a murky color aura shown on a scanner",
+      "A rookie inspector speaking gently with an open hand",
+      "Street drones with scanning lights hovering nearby"
+    ],
+    "series": "Psycho-Pass",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "P34",
+      "P18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-059",
+    "name": "The rookie and her hounds",
+    "allusion": "A by-the-book rookie inspector is put in charge of a pack of scruffy, brilliant enforcers the system has written off, and they quietly run circles around everyone ('The new reviewer and the senior devs nobody lets merge').",
+    "cues": [
+      "A small rookie in a neat suit leading a squad",
+      "Three rough-looking enforcers with chunky guns behind her",
+      "A patrol van with flashing lights"
+    ],
+    "series": "Psycho-Pass",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M02",
+      "M14",
+      "M15"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "cp-060",
+    "name": "The thousand-yard stare in the car",
+    "allusion": "In the back of a car after the worst night of his life, the young merc stares blankly ahead, wet-eyed and hollow, while the city lights slide past ('Me after the force-push deleted my branch').",
+    "cues": [
+      "A young man with a bright undercut staring dead ahead",
+      "Neon reflections sliding across the car window",
+      "A friend beside him not knowing what to say"
+    ],
+    "series": "Cyberpunk: Edgerunners",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/david-martinez-stare"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-061",
+    "name": "I want to go to the moon",
+    "allusion": "The quiet netrunner only ever has one dream: escaping the city to walk on the moon, and the whole crew ends up promising to get her there ('My only dream: a release with zero hotfixes').",
+    "cues": [
+      "A silver-haired netrunner looking up at a giant moon",
+      "A rooftop full of crew members sitting together",
+      "A tiny moon-shaped keychain swinging from her hand"
+    ],
+    "series": "Cyberpunk: Edgerunners",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M02",
+      "M12",
+      "M14",
+      "M15"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-062",
+    "name": "The speed implant afterimages",
+    "allusion": "A kid with a military-grade speed implant in his spine flips it on and the world freezes while he dashes around leaving a rainbow trail of afterimages ('Me fixing six review comments before anyone notices I pushed').",
+    "cues": [
+      "A runner leaving a trail of neon-colored afterimages",
+      "Raindrops and people frozen mid-motion around him",
+      "A glowing ridge implant down his spine"
+    ],
+    "series": "Cyberpunk: Edgerunners",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M04",
+      "M09",
+      "M19",
+      "M30",
+      "P05",
+      "P11",
+      "P14",
+      "P15",
+      "P17",
+      "P37",
+      "P40",
+      "N20",
+      "N29"
+    ],
+    "requires": [
+      "time_slow_implant"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-063",
+    "name": "Too much chrome",
+    "allusion": "Every new implant makes the merc stronger and a little less himself, until the overloaded chrome tips him over the edge; everyone on the crew warns him, and he installs one more ('Just one more dependency').",
+    "cues": [
+      "A merc bristling with mismatched metal limbs and glowing eyes",
+      "A warning meter on a monitor ticking into red",
+      "Crewmates holding up stop signs and shaking their heads"
+    ],
+    "series": "Cyberpunk: Edgerunners",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M04",
+      "M09",
+      "M19",
+      "M23",
+      "P05",
+      "P11",
+      "P14",
+      "P15",
+      "P17",
+      "P37",
+      "P40",
+      "N20",
+      "N29"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-064",
+    "name": "The rock singer whose bike becomes armor",
+    "allusion": "A leather-clad rock singer finishes her gig, roars off on her motorbike, and the bike unfolds around her into a full armored hardsuit for the night's real job ('Lead maintainer by day, on-call by night').",
+    "cues": [
+      "A singer with a mic stand on a smoky club stage",
+      "A motorbike unfolding into armor plates mid-ride",
+      "Glowing visor eyes snapping on under a helmet"
+    ],
+    "series": "Bubblegum Crisis",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Bubblegum_Crisis_characters"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P04",
+      "M28",
+      "N25",
+      "M08"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "cp-065",
+    "name": "The worker androids go haywire",
+    "allusion": "The megacorporation's mass-produced worker androids keep 'malfunctioning' and rampaging through the city, and the company keeps insisting it's an isolated incident ('The cron jobs are malfunctioning again. Isolated incident').",
+    "cues": [
+      "A hulking worker android bursting out of its coveralls",
+      "A corporate spokesman smiling on a giant screen",
+      "Armored mercenaries arriving on motorbikes"
+    ],
+    "series": "Bubblegum Crisis",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Bubblegum_Crisis"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "N28",
+      "M02",
+      "M12",
+      "M15"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "cp-066",
+    "name": "The head in the scrap heap",
+    "allusion": "A kindly cyber-doctor digs through a mountain of junk and finds a cyborg girl's head still alive, carries it home and rebuilds her, and she turns out to be a legendary fighter ('Found this module in the archive folder. It still runs').",
+    "cues": [
+      "A doctor in a long coat crouched on a towering scrap heap",
+      "A cyborg head with closed eyes cradled in his hands",
+      "A floating city hanging in the sky overhead"
+    ],
+    "series": "Battle Angel Alita",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "M17",
+      "M27",
+      "M31",
+      "P16",
+      "P26",
+      "N11"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-067",
+    "name": "The sky city drops its junk on you",
+    "allusion": "A gleaming city floats in the sky and dumps all its trash down a giant tube onto the scrapyard town below, which builds its whole life out of the leftovers ('Upstream released a breaking change. Again').",
+    "cues": [
+      "A huge floating disc city hanging overhead",
+      "A long tube pouring junk onto a sprawling scrap town",
+      "Scavengers cheerfully sorting the pile below"
+    ],
+    "series": "Battle Angel Alita",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
+    },
+    "suits": [
+      "N28",
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "P06",
+      "P30",
+      "P32"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-068",
+    "name": "Cyborg roller-derby",
+    "allusion": "The scrapyard's favorite sport is a brutal cyborg race on wheeled feet around an armored track, and a rookie keeps winning against champions twice her size ('The integration test suite, played as a contact sport').",
+    "cues": [
+      "Cyborg racers on wheeled legs on a banked steel track",
+      "A small rookie shooting past huge armored rivals",
+      "A roaring stadium with giant scoreboards"
+    ],
+    "series": "Battle Angel Alita",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M06",
+      "M07",
+      "M21",
+      "P04"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "cp-069",
+    "name": "The endless megastructure",
+    "allusion": "A silent wanderer climbs through a city so vast it has no edges, kilometers of stairs and empty floors in every direction, still looking for one working terminal ('Me looking for the config file in the monorepo').",
+    "cues": [
+      "A tiny figure on an endless staircase in a vast concrete void",
+      "Layers of gigantic floors stacked into the darkness",
+      "One dim terminal glowing far, far away"
+    ],
+    "series": "Blame!",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Blame!"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P34",
+      "P01"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "cp-070",
+    "name": "Kids in cyber glasses",
+    "allusion": "A gang of schoolkids in chunky augmented-reality glasses hunt glitches, chase virtual pets through the streets and fight off the city's antivirus bots after school ('The intern's AR debugging session').",
+    "cues": [
+      "Kids in big round AR glasses pointing at empty air",
+      "A pixelated virtual pet shown only through a glasses overlay",
+      "A blocky antivirus robot patrolling the street"
+    ],
+    "series": "Den-noh Coil",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Den-noh_Coil"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P34",
+      "P01"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "cp-071",
+    "name": "Wake up, samurai",
+    "allusion": "A sneering rockstar ghost with a silver arm leans out of the dark and tells the hero to wake up, because they have a city to burn ('Wake up, samurai. We have a backlog to burn').",
+    "cues": [
+      "A sneering rocker half in shadow, one arm all chrome",
+      "A burning city skyline glowing orange behind him",
+      "The hero blinking awake, startled"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/cyberpunk-2077-keanu-reeves-we-have-a-city-to-burn"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P03",
+      "P04",
+      "M28",
+      "N25",
+      "P35",
+      "P36",
+      "N26"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "cp-072",
+    "name": "You're breathtaking!",
+    "allusion": "Someone in the crowd yells a compliment at the hero on stage, and the hero points straight back at them, delighted: 'You're breathtaking! You're all breathtaking!' ('Reviewer: LGTM! Author: YOU'RE breathtaking!').",
+    "cues": [
+      "A long-haired figure on a big stage pointing into the crowd",
+      "One fan in the audience with hands cupped around his mouth",
+      "A giant presentation screen glowing behind them"
+    ],
+    "series": "Cyberpunk 2077 (E3 2019 reveal)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/youre-breathtaking"
+    },
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N28",
+      "P25",
+      "N05",
+      "N10"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-073",
+    "name": "The launch that wasn't ready",
+    "allusion": "The most hyped release in the city finally ships, and on older machines people float through walls, cars spin into the sky and pedestrians stand frozen in a T-pose ('Shipped on Friday. Works great on the CEO's laptop').",
+    "cues": [
+      "A pedestrian stuck in a stiff T-pose in the middle of the street",
+      "A car hovering upside down above the traffic",
+      "A giant LAUNCH DAY banner flapping overhead"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/cyberpunk-2077-on-ps4-and-xbox-one"
+    },
+    "suits": [
+      "N28",
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "M01",
+      "M03",
+      "M05",
+      "N05"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "cp-074",
+    "name": "The urgent quest you never do",
+    "allusion": "The top item in the merc's quest log says to meet the corporate heiress at a fancy restaurant, the most urgent thing in the world, and it sits there untouched while they do forty side jobs ('TODO: fix the auth bug. Added three years ago').",
+    "cues": [
+      "A glowing quest log with one urgent objective at the top",
+      "A fancy rooftop restaurant with an empty reserved table",
+      "The merc happily racing cars in the opposite direction"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/nocturne-op55n1-meet-hanako-at-embers"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "N28",
+      "M03",
+      "M11",
+      "M20"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "cp-075",
+    "name": "Nomad, street kid or corporate",
+    "allusion": "The start screen offers three life paths, desert nomad, street kid or corporate climber, each with its own picture, and they all end up in the same bar by noon ('Monolith, microservices or serverless: same outage').",
+    "cues": [
+      "Three side-by-side panels with a dusty nomad, a street kid and a suit",
+      "Big selectable buttons under each picture",
+      "All three walking into the same dive bar"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/nomad-street-kid-corpo"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M22",
+      "N08",
+      "N02",
+      "N04"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-076",
+    "name": "The ghost in your head who won't shut up",
+    "allusion": "A chip in the merc's head holds the digital ghost of a dead rock legend, who pops up in mirrors and passenger seats to heckle every decision ('A former maintainer lives in my head and comments on every line').",
+    "cues": [
+      "A glitching translucent rocker sitting in the passenger seat",
+      "The merc trying to drive while he talks",
+      "Static flickering around the ghost's outline"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+    },
+    "suits": [
+      "P03",
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M23",
+      "M30",
+      "P31",
+      "N18"
+    ],
+    "requires": [
+      "digital_ghost_in_head"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-077",
+    "name": "The chrome arm",
+    "allusion": "The rockerboy who lost an arm replaced it with a gleaming silver cyber-arm, made it his whole name and brand, and now flexes it at every opportunity ('Rewrote one module in a new language; now it's my whole personality').",
+    "cues": [
+      "One gleaming silver mechanical arm on an otherwise ordinary rocker",
+      "The arm raised in a fist or gripping a guitar neck",
+      "Fans in the crowd wearing silver gloves"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.gamesradar.com/au/johnny-silverhands-arm-from-cyberpunk-2077-created-as-a-real-life-prosthetic"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-078",
+    "name": "The vending machine who is your friend",
+    "allusion": "A street-corner vending machine turns out to be a gentle, chatty AI who asks for help moving a dumpster blocking his sales, then dispenses a can and some life advice ('The deploy bot asked how my weekend was. I said yes to its PR').",
+    "cues": [
+      "A battered vending machine with a smiling face on its screen",
+      "A dumpster shoved in front of it",
+      "The merc leaning on it, chatting like an old friend"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.pcgamer.com/au/making-friends-with-a-vending-machine-and-other-cool-weird-stuff-i-did-while-playing-cyberpunk-2077"
+    },
+    "suits": [
+      "P03",
+      "N03",
+      "P22",
+      "P27",
+      "N22"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-079",
+    "name": "The taxi company whose cabs have opinions",
+    "allusion": "A polite AI taxi company's cabs have split into personalities of their own, a nervous one, an angry one, one that only wants to see the desert, and the merc has to talk each one home ('Our microservices have developed personalities').",
+    "cues": [
+      "A row of sleek black taxis, each with a different expression on its screen",
+      "One cab speeding off toward the desert",
+      "A courteous AI voice panel apologizing"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://kotaku.com/cyberpunk-2077-quest-delamain-side-job-ai-taxi-netflix-1849683895"
+    },
+    "suits": [
+      "P03",
+      "P34",
+      "P18",
+      "N09",
+      "N19"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-080",
+    "name": "The walking tank of a bodyguard",
+    "allusion": "The corporation's top bodyguard is a towering full-body cyborg with almost nothing human left, who shows up at the worst moment of every story ('The legacy monolith walks into the room').",
+    "cues": [
+      "A gigantic armored cyborg with a skull-like face plate",
+      "A massive arm cannon resting on one shoulder",
+      "Smaller mercs backing away very slowly"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/adam-smasher"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "P31"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "cp-081",
+    "name": "These shrimp fresh?",
+    "allusion": "In the middle of a city-wide crisis, the merc walks up to a seafood stall and asks, completely deadpan, 'These shrimp fresh?' ('These dependencies fresh?').",
+    "cues": [
+      "A neon seafood stall under a dripping awning",
+      "A merc pointing at a tray of shrimp",
+      "A vendor with an enormous mechanical eye squinting back"
+    ],
+    "series": "Cyberpunk 2077",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/these-shrimp-fresh"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "N03",
+      "M23",
+      "M30",
+      "P14",
+      "P31"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "cp-082",
+    "name": "I never asked for this",
+    "allusion": "A brooding security chief, rebuilt after an attack with jet-black cyber arms and shades, mutters that he never asked for any of it ('I never asked to own this service').",
+    "cues": [
+      "A brooding man in a long coat raising one black mechanical arm",
+      "Dark lens-shades covering his eyes",
+      "Shards of broken glass hanging in the air around him"
+    ],
+    "series": "Deus Ex: Human Revolution",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-never-asked-for-this"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P08"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "cp-083",
+    "name": "I wanted orange!",
+    "allusion": "The augmented super-agent, who can lift cars and see through walls, is defeated by a soda machine: 'No, I wanted orange! It gave me lemon-lime' ('I asked for version 4. It gave me version 3').",
+    "cues": [
+      "A trench-coated agent in shades glaring at a vending machine",
+      "A can rolling out of the slot, the wrong color",
+      "A stack of identical wrong cans at his feet"
+    ],
+    "series": "Deus Ex",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Deus_Ex"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "P08"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-084",
+    "name": "What a shame",
+    "allusion": "Whatever happens, even when it was entirely his own doing, the agent delivers the same flat, monotone 'What a shame' ('Production is down.' 'What a shame.').",
+    "cues": [
+      "An agent in sunglasses and a long coat with a blank expression",
+      "Smoke and chaos behind him",
+      "A tiny flat speech balloon"
+    ],
+    "series": "Deus Ex",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Deus_Ex"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "N21",
+      "N24"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "cp-085",
+    "name": "Sunglasses and a trench coat, always",
+    "allusion": "Every augmented agent wears the same uniform: dark lenses that never come off, even indoors at night, and a long trench coat flaring in the wind ('Dark mode and a hoodie: the senior engineer uniform').",
+    "cues": [
+      "A figure in a long flaring trench coat on a rainy rooftop",
+      "Dark lenses glinting in the neon",
+      "Wind and rain whipping past"
+    ],
+    "series": "Deus Ex: Human Revolution",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Deus_Ex:_Human_Revolution"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "M02",
+      "M12",
+      "M14",
+      "M15",
+      "P08"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "cp-086",
+    "name": "Cells interlinked",
+    "allusion": "After every job, an android cop sits in a white room while a voice fires a strange poem at him and he must repeat the key words back instantly and calmly ('Cells. Interlinked. Tests. Interlinked. Within tests interlinked').",
+    "cues": [
+      "A man sitting alone in a stark white interrogation room",
+      "A circular lens light pointed at his face",
+      "Words like 'interlinked' stamped across the panel"
+    ],
+    "series": "Blade Runner 2049",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/within-cells-interlinked"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "M12",
+      "M26",
+      "P13",
+      "P21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-087",
+    "name": "The giant hologram ad says you look lonely",
+    "allusion": "A building-sized hologram ad bends down to the battered cop on the bridge, points at him and purrs that he looks lonely ('The giant IDE banner: you look like you need an AI assistant').",
+    "cues": [
+      "A towering pink-and-blue hologram leaning down from a skyscraper",
+      "A small weary figure in a coat on a footbridge",
+      "Purple light washing over his face"
+    ],
+    "series": "Blade Runner 2049",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-look-lonely"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-088",
+    "name": "Spinning up a new sleeve",
+    "allusion": "Minds live on little stacks at the base of the skull, so dying just means waking up in a new body, and every new body comes with somebody else's old habits ('Redeployed to a fresh container; it still has last week's env vars').",
+    "cues": [
+      "A body floating in a gel tank, about to be woken",
+      "A big close-up of a glowing disc pulled from the back of a neck",
+      "The new body's owner squinting at unfamiliar hands"
+    ],
+    "series": "Altered Carbon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Altered_Carbon"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "N28",
+      "M17",
+      "M27",
+      "M31",
+      "P16",
+      "P26",
+      "N11"
+    ],
+    "requires": [
+      "body_swap"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "cp-089",
+    "name": "The hotel run by a gloomy poet AI",
+    "allusion": "The hero's base is a crumbling hotel run by an AI in the guise of a mournful nineteenth-century poet, who recites verse, fusses over guests and defends them with startling ferocity ('The CI bot answers every failure with a sonnet').",
+    "cues": [
+      "A pale hotel manager in an old-fashioned frock coat beside an antique bar",
+      "A raven perched on a candelabra",
+      "Hologram flickers at the edge of his outline"
+    ],
+    "series": "Altered Carbon (TV series)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Altered_Carbon_(TV_series)"
+    },
+    "suits": [
+      "P03",
+      "N03",
+      "P22",
+      "P27",
+      "N21",
+      "N22"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-090",
+    "name": "A hundred agents in sunglasses",
+    "allusion": "The rogue agent program learns to copy itself onto anyone, and soon a hundred identical men in suits and sunglasses pile onto the hero in a courtyard ('Someone ran the fork script in a loop').",
+    "cues": [
+      "A courtyard filling with identical men in dark suits and sunglasses",
+      "The hero mid-spin with a metal pole",
+      "More copies leaping in from every side"
+    ],
+    "series": "The Matrix Reloaded",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Agent_Smith"
+    },
+    "suits": [
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "P03",
+      "M01",
+      "M03",
+      "M05",
+      "N21"
+    ],
+    "requires": [
+      "self_copying_program"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "cp-091",
+    "name": "Ergo, concordantly, vis-a-vis",
+    "allusion": "In a white room walled with TV screens, the white-bearded program that built the world answers one simple question with a ten-minute speech of 'ergo', 'concordantly' and 'vis-a-vis' ('I asked what the function does. The docstring said ergo').",
+    "cues": [
+      "A white-bearded man in a pale suit in a room of monitors",
+      "Every monitor showing the hero's face with a different expression",
+      "Speech balloons stuffed with long words"
+    ],
+    "series": "The Matrix Reloaded",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Matrix_Reloaded"
+    },
+    "suits": [
+      "P03",
+      "N28",
+      "P22",
+      "P27",
+      "N13"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "cp-092",
+    "name": "The little man with all the keys",
+    "allusion": "A timid little craftsman carries a giant ring of hand-cut keys, and every door in the system needs exactly one of them ('Who has the prod credentials?' 'The guy with the keyring').",
+    "cues": [
+      "A small man in an apron with an enormous key ring",
+      "A long corridor of identical doors",
+      "Henchmen chasing them down the hallway"
+    ],
+    "series": "The Matrix Reloaded",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Matrix_Reloaded"
+    },
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M01",
+      "M05",
+      "M10",
+      "P06",
+      "P30",
+      "P32"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-093",
+    "name": "Raise one hand and stop the bullets",
+    "allusion": "Calmly raising one open hand, the hero stops a hail of bullets dead in mid-air, then lets them drop clinking to the floor ('Me stopping a force-push to main').",
+    "cues": [
+      "A figure in a long coat with one palm raised",
+      "Dozens of bullets frozen in a rippling wall in front of him",
+      "Agents in sunglasses staring in disbelief"
+    ],
+    "series": "The Matrix Reloaded",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/neo-stopping-bullets"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M22",
+      "N08",
+      "N02",
+      "N04"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-094",
+    "name": "Locked inside the two-hundred-storey tower",
+    "allusion": "A street cop and a rookie walk into a two-hundred-storey slum tower for a routine call, the blast doors slam shut, and they have to work their way up floor by floor ('Joined the call to fix one config. Locked in for 200 files').",
+    "cues": [
+      "A gigantic concrete tower block with blast shutters slamming down",
+      "Two helmeted cops looking up a vast central atrium",
+      "A floor counter reading 1 of 200"
+    ],
+    "series": "Dredd (2012 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Dredd"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "N06",
+      "N16",
+      "N30"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-095",
+    "name": "The implant asks permission to take over",
+    "allusion": "A paralyzed man's experimental spine chip talks to him in a polite voice, and whenever things get dangerous it asks for permission to take control, then fights with eerie, bored precision ('Copilot: may I take over this function?').",
+    "cues": [
+      "A man whose arms move with robotic precision while his face panics",
+      "A calm voice balloon with a tiny chip icon",
+      "Thugs flying backwards around him, unhurt but baffled"
+    ],
+    "series": "Upgrade (2018 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Upgrade_(film)"
+    },
+    "suits": [
+      "P03",
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "M17",
+      "M27",
+      "M31",
+      "P16",
+      "P26",
+      "N11"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-096",
+    "name": "Conducting the crime screen",
+    "allusion": "A detective in light-up gloves sweeps video clips around a giant transparent screen like an orchestra conductor, dragging and flinging evidence with grand gestures ('Me rearranging the Kanban board like a symphony').",
+    "cues": [
+      "A huge curved transparent screen full of floating video clips",
+      "A detective in glowing-fingertip gloves mid-swoop",
+      "Music notes doodled in the air behind him"
+    ],
+    "series": "Minority Report",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Minority_Report_(film)"
+    },
+    "suits": [
+      "M12",
+      "M26",
+      "P13",
+      "P21",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "cp-097",
+    "name": "[hacker voice] I'm in",
+    "allusion": "A hooded figure in a dark room types furiously for three seconds, cracks his knuckles and announces in a gravelly whisper: 'I'm in' ('[hacker voice] I'm in... the staging environment').",
+    "cues": [
+      "A hooded figure lit only by a laptop glow",
+      "Green text scrolling across the screen",
+      "A dramatic gravelly speech balloon"
+    ],
+    "series": "Internet meme ('[hacker voice] I'm in')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://www.dailydot.com/unclick/youth-pastor-voice-memes/"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M16",
+      "M29",
+      "P02",
+      "P07",
+      "P09",
+      "P23",
+      "P28",
+      "P33",
+      "P39",
+      "N12",
+      "N15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "cp-098",
+    "name": "The hacking montage",
+    "allusion": "To get past the firewall, a hacker types at impossible speed while 3D shapes spin on the screen, and a second person grabs the same keyboard to type even faster ('Two engineers, one keyboard, zero tests').",
+    "cues": [
+      "Two pairs of hands hammering one keyboard",
+      "A glowing 3D maze labeled FIREWALL spinning on screen",
+      "A big green ACCESS GRANTED banner"
+    ],
+    "series": "Hollywood hacking trope (Swordfish, Hackers)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Hollywood_Hacking"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M22",
+      "N08",
+      "N02",
+      "N04",
+      "N24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "cp-099",
+    "name": "Hello, friend",
+    "allusion": "A sleepless hacker in a black hoodie breaks the fourth wall to greet his imaginary friend, the reader, in a flat confiding whisper: 'Hello, friend' ('Hello, friend. You approved this PR without reading it').",
+    "cues": [
+      "A pale hacker in a black hoodie looking straight out of the panel",
+      "A dim apartment lit by a monitor",
+      "A quiet speech balloon in small letters"
+    ],
+    "series": "Mr. Robot",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Mr._Robot"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M16",
+      "M29",
+      "P02",
+      "P07",
+      "P09",
+      "P23",
+      "P28",
+      "P33",
+      "P39",
+      "N12",
+      "N15"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "cp-100",
+    "name": "Hacking the whole city from a phone",
+    "allusion": "A vigilante in a cap and long coat taps his phone once and every traffic light, bridge and security camera in the city obeys him ('One CLI command and every environment changes at once').",
+    "cues": [
+      "A figure in a cap and long coat holding up a glowing phone",
+      "Traffic lights all flipping green at once",
+      "A drawbridge rising behind a speeding car"
+    ],
+    "series": "Watch Dogs",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Watch_Dogs_(video_game)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "P06",
+      "P30",
+      "P32"
+    ],
+    "priority": 68
+  }
+]
