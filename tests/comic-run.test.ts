@@ -149,6 +149,39 @@ describe('tracetoon comic run', () => {
     expect(calls().some((c) => c.prompt.startsWith('Your reply was not valid JSON'))).toBe(false);
   });
 
+  test('a flat first concept gets one fresh author for a different concept, and the better comic is kept', () => {
+    approveCodex();
+    env.TRACETOON_REVIEW_RUNNER = 'claude';
+    env.FAKE_COMIC_FLAT = 'first';
+    const { repo, runDir } = prepared();
+    const r = cli(repo.root, '--json', 'comic', 'run');
+    expect({ code: r.code, state: r.json?.state, reason: r.json?.reason ?? r.json?.error ?? r.stderr }).toMatchObject({
+      code: 0,
+      state: 'drawn',
+    });
+    // The first author, the independent second draft (same packet, same comic here), then the retry.
+    const fresh = calls().filter((c) => c.prompt.includes('(The packet files sit in'));
+    expect(fresh.length).toBe(3);
+    for (const c of fresh) expect(c.args).not.toContain('--resume');
+    expect(fresh.slice(0, 2).some((c) => c.prompt.includes('Write a different concept'))).toBe(false);
+    const retry = fresh[2]!.prompt;
+    expect(retry).toContain('## A different concept');
+    expect(retry).toContain('Write a different concept (a different premise and joke), not a variation of it.');
+    expect(retry).toContain('"The Link You Can Click"');
+    expect(retry).toMatch(/fell short: the AI reader found the joke flat/);
+    // The retry's comic won the blind comparison in both orders and is the comic now.
+    const loop = JSON.parse(readFileSync(join(runDir, 'comic-loop.json'), 'utf8'));
+    const retried = loop.candidates.find((c: any) => c.kind === 'retry');
+    expect(retried).toBeDefined();
+    expect(r.json.selected).toBe(retried.id);
+    expect(loop.incumbent).toBe(retried.id);
+    expect(JSON.parse(readFileSync(join(runDir, 'comic.json'), 'utf8')).title).toBe('The Second Idea');
+    // Nothing about the flat first joke reaches the drafter; the loop's log keeps it.
+    expect(r.json.unresolved).toEqual([]);
+    expect(loop.log.some((l: any) => l.decision === 'concept-retry')).toBe(true);
+    expect(loop.candidates.filter((c: any) => c.kind === 'retry').length).toBe(1);
+  });
+
   test('image setup pending: records the skip and prints a COMIC SETUP line, asking no one', () => {
     env.TRACETOON_REVIEW_RUNNER = 'claude';
     const { repo, runDir } = prepared();

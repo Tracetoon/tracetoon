@@ -54,9 +54,11 @@ const SCALARS = ['id', 'name', 'setting'] as const;
  * office check still applies); `tropes: off` offers no genre staples or memes;
  * `status: ready` marks a finished package that takes turns in the genre
  * rotation, `status: backlog` one that is never assigned but can still be
- * pinned (config `genre`). A genre without a status takes turns.
+ * pinned (config `genre`). A genre without a status takes turns. `weight`
+ * (default 1) sets how often it comes round: 0.5 is about half as often once
+ * several genres take turns, for a genre with less source material.
  */
-const OPTIONAL_SCALARS = ['extends', 'audience', 'brainstorm', 'settings', 'tropes', 'status'] as const;
+const OPTIONAL_SCALARS = ['extends', 'audience', 'brainstorm', 'settings', 'tropes', 'status', 'weight'] as const;
 /** Fields an earlier Tracetoon read, with what replaced them. */
 const RETIRED_FIELDS: Record<string, string> = { casting: 'reuse a built-in genre’s archetype guide with `extends: <genre id>`' };
 const KNOWN = new Set<string>([...SCALARS, ...OPTIONAL_SCALARS, ...Object.keys(LISTS)]);
@@ -182,6 +184,9 @@ export function parseGenreFile(
   if (tropes !== undefined && tropes !== 'on' && tropes !== 'off') bad('tropes', 'must be on or off');
   const status = fields.get('status');
   if (status !== undefined && status !== 'ready' && status !== 'backlog') bad('status', 'must be ready or backlog');
+  const weightField = fields.get('weight');
+  const weight = typeof weightField === 'string' && /^\d+(\.\d+)?$/.test(weightField.trim()) ? Number(weightField) : NaN;
+  if (weightField !== undefined && !(weight > 0 && weight <= 10)) bad('weight', 'must be a number above 0 and at most 10 (1 is the default)');
   const archetypes = list('archetypes');
   const props = list('props');
   const jokeHooks = list('jokeHooks');
@@ -282,6 +287,7 @@ export function parseGenreFile(
       ...(settings === 'choose' ? { settingChoice: true } : settings === 'free' ? { settingFree: true } : {}),
       ...(tropes === 'off' ? { tropes: false } : {}),
       ...(status === 'ready' || status === 'backlog' ? { status } : {}),
+      ...(weightField !== undefined && weight > 0 && weight <= 10 && weight !== 1 ? { weight } : {}),
       ...(replaces.length ? { replaces } : {}),
       ...(rawMemes.length ? { memes: withIds(rawMemes) } : {}),
       ...(Object.keys(styleMix).length ? { styleMix } : {}),

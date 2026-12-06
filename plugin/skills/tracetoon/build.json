@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0-rc.60",
-  "buildId": "ead09b317347c850c80f1202c1f69b49181d185269ab4d3c7b4347c5a9880fae",
-  "revision": "b23a8c6894279f7d36681fc13ea13d443103e3d7",
+  "version": "1.0.0-rc.61",
+  "buildId": "3a6358cfea01863031f8ed93952d51bbe0e6e1749941ae5045bcd218ca073ee3",
+  "revision": "084e740851e26b7a6060d04629a6e2b4d73cfd71",
   "protocol": 2,
   "dependencies": [
     {

@@ -66,6 +66,16 @@ describe('the plugin hook', () => {
       pluginAnswer('claude', 'PostToolUse', claude('gh pr create'), env),
     ).toBeUndefined();
   });
+  test('advises on a release command without deciding its permission', () => {
+    const out = JSON.parse(
+      pluginAnswer('claude', 'PreToolUse', claude('git push origin v1.2.3'), env)!,
+    ).hookSpecificOutput;
+    expect(out.additionalContext).toContain('tracetoon prepare --kind release');
+    expect(out.permissionDecision).toBeUndefined();
+    expect(
+      pluginAnswer('claude', 'PostToolUse', claude('git push origin v1.2.3'), env),
+    ).toBeUndefined();
+  });
   test('the PR check works even when observation has no session to record', () => {
     const answer = pluginAnswer('claude', 'PreToolUse', claude('gh pr create'), env);
     expect(answer).toContain('Tracetoon');

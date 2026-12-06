@@ -340,7 +340,8 @@ async function drive(root: string, run: Run, opts: ComicRunOpts): Promise<ComicR
       };
     }
     if (n.action === 'draft') {
-      // An independent second draft: a FRESH author session (never the first author's) from the same packet.
+      // An independent second draft, or the concept retry: a FRESH author session (never an
+      // earlier author's) from the same packet; the retry also reads the earlier concept to avoid.
       const packetPath = String(n.packet);
       if (!author?.readDirs.length) {
         const packet = await tt(['comic', 'packet']);
@@ -349,7 +350,15 @@ async function drive(root: string, run: Run, opts: ComicRunOpts): Promise<ComicR
       }
       const failed = existsSync(packetPath)
         ? await authorRounds(
-            [readFileSync(packetPath, 'utf8').trimEnd(), '', `(The packet files sit in ${dirname(packetPath)}.)`, '', AUTHOR_OVERRIDE, ''].join('\n'),
+            [
+              readFileSync(packetPath, 'utf8').trimEnd(),
+              '',
+              `(The packet files sit in ${dirname(packetPath)}.)`,
+              '',
+              ...(n.avoid ? [String(n.avoid), ''] : []),
+              AUTHOR_OVERRIDE,
+              '',
+            ].join('\n'),
           )
         : 'the comic packet is missing';
       let ok = !failed;
@@ -364,6 +373,7 @@ async function drive(root: string, run: Run, opts: ComicRunOpts): Promise<ComicR
       }
       // One draft attempt per run, whatever happened: a failed draft keeps the first comic, and a
       // draft whose image matches an earlier one adds no candidate (the loop would ask again).
+      // The concept retry is once per run by the loop's own state.
       draftsOff = true;
       void ok;
       continue;

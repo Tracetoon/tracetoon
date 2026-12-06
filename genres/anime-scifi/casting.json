@@ -1,0 +1,184 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} robot or creature sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "mecha_cap",
+      "count": {
+        "ids_in": "mecha_ids"
+      },
+      "message": "This preset prefers at most {cap} mecha on the page; found {count}.",
+      "coverage": "mecha_count"
+    }
+  ],
+  "preset_weights": {
+    "battleship_bridge": 2,
+    "mech_squad": 2,
+    "bounty_boat": 2,
+    "combining_team": 2,
+    "super_robot_crossover": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Each cast mecha nods to its classic design family with one or two signature cues from its presentation, in its own invented colours and markings; never one show's exact machine, name, emblem or complete colour scheme. Pilots, crews and mechanics still do the talking."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (a shield, a feint, a rescue, a long shot) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A teen or child pilot needs an adult on the page (a captain, a coach, a chief mechanic or a parent figure); romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several pilots: give one the cockpit and the others a different job in this story (the bridge, the radio, the hangar, the gun turret) so their beats differ."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M05",
+            "M06",
+            "M07",
+            "P13"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two hot-blooded or team-leader types: give one the shout and the other the plan, so the finishing move has a set-up and a payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mecha"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two machines from different lineages: give each its own signature move (the flying fist, the drone swarm, the drill) and one beat where their systems clash or combine; keep their silhouettes and colours clearly different."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mecha"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast machine needs a pilot, operator or mechanic on the page with it, and it is drawn at its own scale: an armoured trooper or knight-frame is a few times a person's height, a super robot towers over buildings."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "U13",
+            "U14",
+            "U29"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Grunt machines come in squads, but draw at most three, and nobody inside is hurt when they go down."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "living_robot_partner",
+      "main": "M17",
+      "supporter": {
+        "ids_any": [
+          "P08",
+          "P20"
+        ]
+      },
+      "message": "The kid's story is the friendship with a living machine: cast P08 or P20 beside M17."
+    },
+    {
+      "rule": "combining_teammates",
+      "main": "M06",
+      "supporter": {
+        "ids_any": [
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "message": "A combining-team captain needs at least one teammate on the page to herd: cast P13, P14, P15 or P16 beside M06."
+    },
+    {
+      "rule": "idol_needs_squadron",
+      "main": "M24",
+      "supporter": {
+        "functions_any": [
+          "piloting"
+        ]
+      },
+      "message": "An idol on a battlefield needs a pilot who flies her in or covers her stage: cast a companion with the piloting function."
+    },
+    {
+      "rule": "radio_needs_pilot",
+      "main": "M32",
+      "supporter": {
+        "functions_any": [
+          "piloting"
+        ]
+      },
+      "message": "The bridge officer's joke is the radio argument: cast a companion with the piloting function on the other end of the channel."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "retro": "anime-scifi-retro",
+    "nineties": "anime-scifi-nineties",
+    "modern": "anime-scifi-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

@@ -1,6 +1,6 @@
 ---
 name: tracetoon
-description: "Create GitHub pull requests with a description and comic written from agent session logs. Load this whenever you are about to open, create or submit a pull request: when the user asks for one, when you decide to submit, push or ship code changes for review, or when the repository's workflow requires changes to land through a PR, whether or not anyone mentions Tracetoon. Also use when a hook redirects PR creation here, or when the user asks Tracetoon to describe or update an existing PR. Not for coding, planning or questions that don't end in a PR."
+description: "Create GitHub pull requests with a description and comic written from agent session logs. Load this whenever you are about to open, create or submit a pull request: when the user asks for one, when you decide to submit, push or ship code changes for review, or when the repository's workflow requires changes to land through a PR, whether or not anyone mentions Tracetoon. Also use when a hook redirects PR creation here, when the user asks Tracetoon to describe or update an existing PR, or when preparing or cutting a release (a version-bump PR, pushing a version tag, creating a GitHub release): its release mode writes the release PR and the release notes. Not for coding, planning or questions that don't end in a PR."
 license: Apache-2.0
 compatibility: Requires Node.js 18 or later (npx), git and the GitHub CLI (gh) signed in; macOS, Linux or Windows.
 ---
@@ -18,7 +18,7 @@ request for the cheapest PR.
 ## The tool
 
 Tracetoon's runtime comes from npm, at the version this plugin was reviewed
-with. Below, `tracetoon` means `npx -y tracetoon@1.0.0-rc.60` (exactly that
+with. Below, `tracetoon` means `npx -y tracetoon@1.0.0-rc.61` (exactly that
 version). Run it from inside the user's repository. Every command accepts
 `--json`. The first run downloads the runtime; later runs use npm's cache.
 
@@ -68,6 +68,19 @@ POST or a connector's create operation). Any PR creation starts this workflow:
 a user's request, a hook redirect, or your own decision to submit the work for
 review because the task or the repository's workflow calls for it. Existing PR title/body edits use the agent's normal tools
 unless the user explicitly asks Tracetoon to update or describe the PR.
+
+**Releases use release mode.** When you prepare or cut a release (a
+version-bump or release PR, pushing a version tag, or `gh release create`),
+open the release PR with `tracetoon prepare --kind release`, which describes it
+from the pull requests it ships, and write a GitHub release's body with
+`tracetoon release notes --format github > notes.md` (then
+`gh release create <tag> --notes-file notes.md`; `--format changelog` for a
+CHANGELOG entry, `--run <id>` to reuse a release run's PRs).
+See [references/release.md](references/release.md). Tagging and creating the
+release itself stay with the agent's normal tools and the user's approval; a
+hook may remind you of this when it sees a tag push or `gh release create`, and
+the command still runs.
+
 Tracetoon doesn't decide whether to create a PR or change the user's
 authorization; coding, tests, pushes, CI and merges follow the user's request
 and host rules. Questions and mentions are not publication requests.
@@ -105,8 +118,9 @@ not switch to another run.
    in [references/full-path.md](references/full-path.md) once, before
    drafting. `ambiguous` sessions are left out (`--include <refs>` only if the
    user says one belongs). No sessions matched: say so and describe the diff.
-   A release PR (a version bump; prepare's `next` suggests it): prepare again
-   with `--kind release` so it is described from the PRs it ships
+   A release PR (a version bump or release branch, whether or not prepare's
+   `next` suggests it): prepare with `--kind release` so it is described from
+   the PRs it ships
    ([references/release.md](references/release.md)).
    With a `brief`, take 2b unless the user's own message asks for the quickest PR
    ([references/quick-path.md](references/quick-path.md)) or the most thorough

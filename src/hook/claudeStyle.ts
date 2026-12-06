@@ -94,6 +94,16 @@ export function parseClaudeStyle(raw: unknown): HookPayload | undefined {
   };
 }
 
+/**
+ * Context for the agent before the tool runs, with no permissionDecision: the
+ * host's usual permission flow still decides (Claude Code and Codex both read
+ * PreToolUse `additionalContext`).
+ */
+export const adviseClaudeStyle = (text: string) =>
+  JSON.stringify({
+    hookSpecificOutput: { hookEventName: 'PreToolUse', additionalContext: text },
+  });
+
 export const denyClaudeStyle = (reason: string) =>
   JSON.stringify({
     hookSpecificOutput: {

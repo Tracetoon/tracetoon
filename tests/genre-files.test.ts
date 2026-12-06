@@ -101,7 +101,7 @@ describe('genre files', () => {
     expect(genres.length).toBe(GENRES.length + 1);
     const pirates = genres.find((g) => g.id === 'build-pirates')!;
     expect(pirates).toMatchObject({ name: 'Repo pirates', source: 'repo' });
-    expect(genres.find((g) => g.id === 'kaiju')?.source).toBe('built-in');
+    expect(genres.find((g) => g.id === 'pirates')?.source).toBe('built-in');
     expect(files.filter((f) => !f.genre).map((f) => f.source)).toEqual(['user']);
   });
 

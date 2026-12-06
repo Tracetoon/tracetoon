@@ -8,7 +8,7 @@
 import { switchState } from './switches.ts';
 import { leadingCd } from '../trace/pathMatch.ts';
 import { splitCommands } from '../util/shell.ts';
-import { otherPrWrite, commandWords, ghCreatesPr } from './prCommands.ts';
+import { otherPrWrite, commandWords, ghCreatesPr, releaseCommand } from './prCommands.ts';
 import { resolveHookHost } from '../integrations/registry.ts';
 import type { Integration } from '../integrations/types.ts';
 
@@ -33,9 +33,17 @@ export const DENY_REASON =
   'Only if the user said not to use Tracetoon for this PR, re-run the command with TRACETOON=0 in front ' +
   "(PowerShell: $env:TRACETOON='0'; ...).";
 
+/** Said to the agent (never blocking) when a command publishes a release. */
+export const releaseAdvice = (what: string) =>
+  `This publishes a release (${what}). Tracetoon describes releases from the pull requests they ship: ` +
+  'open the release PR with `tracetoon prepare --kind release`, and write the GitHub release notes with ' +
+  '`tracetoon release notes --format github > notes.md` (then `gh release create <tag> --notes-file notes.md`). ' +
+  'The command runs as you wrote it.';
+
 /**
  * The answer that blocks the command, in the format of the host that sent the
- * payload, or undefined to allow it.
+ * payload, or undefined to allow it. A command that publishes a release (and
+ * creates no PR) is allowed with advice, for hosts that can take it.
  */
 export function decide(
   agent: HookAgent,
@@ -50,7 +58,10 @@ export function decide(
   if (!command || BYPASS_RE.test(command)) return undefined;
   const effectiveCwd = leadingCd(command, cwd ?? process.cwd()) ?? cwd ?? process.cwd();
   if (!switchState(effectiveCwd, env).enabled) return undefined;
-  if (!writesPr(command)) return undefined;
+  if (!writesPr(command)) {
+    const release = releaseCommand(command);
+    return release ? resolved.host.hook!.advise?.(releaseAdvice(release)) : undefined;
+  }
   onDeny?.(resolved.host);
   return resolved.host.hook!.deny(DENY_REASON);
 }

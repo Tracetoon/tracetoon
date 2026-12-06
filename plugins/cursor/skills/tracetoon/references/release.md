@@ -43,9 +43,12 @@ instructions.
   release [RV1].
 - Highlights: two to five changes users will notice, each tagged with its PR
   ([RP12]).
-- Then the changes by group, under short headings: one line per PR, a plain
-  restatement of its title or summary [RP<n>]. A group too long to list gets
-  one sentence tagged with the group ([RG2]).
+- Then the other PRs, one line each: a plain restatement of its title or
+  summary [RP<n>]. A PR named in Highlights is not listed again.
+- More than six PRs: list them by group, under the group titles as short
+  headings; a group too long to list gets one sentence tagged with the group
+  ([RG2]). Six or fewer: one list with no group headings. Three or fewer: no
+  Highlights either, only the list. The `release` row's note says which.
 - Breaking changes and upgrade notes only when a PR is in that group;
   otherwise leave the section out.
 - Say about a PR only what its row says. No test, performance or quality
@@ -68,3 +71,14 @@ to that PR, is not read as a run claim.
 
 A release PR's comic is about the release: the author's packet carries the
 release brief, and the comic's anchor terms may come from the released PRs.
+
+## Release notes
+
+When the release is tagged and published, write its GitHub release body from
+the same PRs: `tracetoon release notes --format github > notes.md`, then
+`gh release create <tag> --notes-file notes.md`. `--run <id>` reuses a release
+run's PRs; `--format changelog --release-version <version>` writes a CHANGELOG
+entry instead. The notes are a draft like any other: read them before the
+release goes out. Tracetoon's hook (on hosts that can take advice before a
+command runs) reminds the agent of this when it sees a version tag pushed or
+`gh release create`; it never blocks either.

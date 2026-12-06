@@ -158,6 +158,11 @@ export interface CastingRules {
   generation_note?: string;
   /** The comic's style, by the lead archetype's `era` (style ids from styles.ts); a genre `styleMix` takes precedence. */
   style_by_era?: Record<string, string>;
+  /**
+   * Cast companions and contacts from the lead's era first, so the era's look (style_by_era)
+   * matches every character and machine on the page; other eras only fill what it can't.
+   */
+  match_lead_era?: boolean;
   /** How the trope offer picks its meme: `uniform` (default) or `weighted` by priority and by suiting the cast. */
   meme_offer?: 'uniform' | 'weighted';
 }
@@ -382,6 +387,8 @@ export interface Genre {
    * a repo can still pin it. Absent (a user's or repo's genre): takes turns.
    */
   status?: 'ready' | 'backlog';
+  /** How often it comes round in the rotation (default 1; 0.5 is about half as often). */
+  weight?: number;
   /** Genre ids this one replaced: a pin or a past comic naming one counts as this genre. */
   replaces?: string[];
   /** Where it came from: shipped with Tracetoon, the user's genres folder, or the repo's. */

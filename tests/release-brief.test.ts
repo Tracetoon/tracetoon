@@ -186,3 +186,13 @@ describe('release review packet', () => {
     }
   });
 });
+
+describe('release layout by size', () => {
+  const sized = (n: number) =>
+    releaseSections(evidence(Array.from({ length: n }, (_, i) => pr(200 + i, `Change ${i}`))))[0]!.rows[0]!.note as string;
+  test('three or fewer: one list; six or fewer: Highlights then one list; more: by group', () => {
+    expect(sized(3)).toContain('no Highlights and no group headings');
+    expect(sized(5)).toContain('Highlights, then one list of the other PRs with no group headings');
+    expect(sized(9)).toContain('Highlights, then the other PRs by group; a highlighted PR is not listed again');
+  });
+});

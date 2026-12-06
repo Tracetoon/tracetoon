@@ -291,6 +291,29 @@ export function restoreCandidate(run: Run, id: string) {
   }
 }
 
+/**
+ * What the concept retry's fresh author reads after the packet: the earlier
+ * concept and why it fell short, so it writes a different one.
+ */
+export function retryNote(run: Run, retry: { of: string; reasons: string[] }): string {
+  let concept = '';
+  try {
+    const sc = JSON.parse(
+      readFileSync(join(run.dir, 'candidates', retry.of, 'comic.json'), 'utf8'),
+    ) as Partial<ComicScript>;
+    concept = [sc.title ? `"${sc.title}"` : '', sc.synopsis?.trim().replace(/[.!]+$/, '') ?? '']
+      .filter(Boolean)
+      .join(': ');
+  } catch {
+    /* no archived script: the reasons still say what to avoid */
+  }
+  return [
+    '## A different concept',
+    '',
+    `A comic was already drawn for this PR and fell short: ${retry.reasons.join('; ')}.${concept ? ` Its concept was: ${concept}.` : ''} Write a different concept (a different premise and joke), not a variation of it.`,
+  ].join('\n');
+}
+
 const REVISE_HOW: Record<IssueTarget, string> = {
   lettering:
     'fix the words in comic.json if they are wrong, then `tracetoon comic art --repair "<instruction>"` (edits the current page), or `--lettering overlay` if model lettering keeps failing',
@@ -329,11 +352,13 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
   const n = nextStep(s);
   let extra: Record<string, unknown> = {};
   if (n.action === 'draft') {
-    s.pendingRevision = { target: 'premise', kind: 'draft' };
+    s.pendingRevision = { target: 'premise', kind: n.retry ? 'retry' : 'draft' };
     const packet = join(run.dir, 'comic-packet', 'instructions.md');
+    const avoid = n.retry ? retryNote(run, n.retry) : undefined;
     extra = {
       packet,
-      how: `${n.instruction} Its whole instruction is ${packet}. When it reports that comic.json passes the check, run tracetoon comic art --force, then tracetoon comic render, then tracetoon comic loop.`,
+      ...(avoid ? { avoid } : {}),
+      how: `${n.instruction} Its whole instruction is ${packet}${avoid ? ', followed by the `avoid` text' : ''}. When it reports that comic.json passes the check, run tracetoon comic art --force, then tracetoon comic render, then tracetoon comic loop.`,
     };
   } else if (n.action === 'revise') {
     s.pendingRevision = {
@@ -355,7 +380,7 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
               ? 'Kept the only eligible image, but the AI reader found the unreadable original funnier.'
               : 'Kept the best eligible image.',
             n.unresolved.length
-              ? `Unresolved (not rewritten automatically): ${n.unresolved.join('; ')}. Say so; do not call it a success.`
+              ? `Unresolved: ${n.unresolved.join('; ')}. Say so; do not call it a success.`
               : '',
           ]
             .filter(Boolean)
@@ -375,7 +400,9 @@ export async function comicLoopCmd(run: Run, opts: LoopOpts): Promise<void> {
       ? `Revise (${n.target}): ${n.instruction}\nWhy: ${n.reason}${n.preserve.length ? `\nKeep: ${n.preserve.join('; ')}` : ''}\nHow: ${extra.how}\nThen: ${extra.then}`
       : n.action === 'stop'
         ? `Stop: ${n.reason}. Selected: ${n.selected ?? 'none'}. ${extra.note}`
-        : `${n.action}: ${extra.spawn}`,
+        : n.action === 'draft'
+          ? `Draft (${n.reason}): ${extra.how}${extra.avoid ? `\n\n${extra.avoid}` : ''}`
+          : `${n.action}: ${extra.spawn}`,
   );
 }
 

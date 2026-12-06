@@ -14,6 +14,7 @@ This page is the plan for converting them, one at a time.
 | --- | --- | --- |
 | `space-opera` | archetypes, casting, presentation, memes, settings, staples | by the lead's era: `space-modern`, `space-classic` |
 | `anime-fantasy` | archetypes, casting, presentation, memes, settings, staples, scenes | `anime-fantasy` (style mix) |
+| `anime-scifi` | archetypes (100 people, 30 mecha), casting, presentation, memes, settings, staples | by the lead's era: `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern` |
 
 ## The bar for `status: ready`
 
@@ -52,26 +53,34 @@ conversion's own evidence.
 The space opera rebuild is the worked example (comicbench write-ups
 `docs/rounds/r22-space-opera.md` to `r24-space-opera-v21.md`).
 
-## Backlog, in suggested order
+## Backlog
 
-Reorder freely; merges are suggestions to decide when the genre comes up.
+Unranked for now: the order is the user's call. Ids that a genre absorbed keep
+working as pins and in comic history through its `replaces`.
 
-| # | Genre | Notes |
+| Genre | Notes | Weight |
 | --- | --- | --- |
-| — | `mecha` | Being absorbed by the new `anime-scifi` package (space anime, super and real robot mecha, near-future anime sci-fi); `replaces: [mecha]` keeps old pins working. |
-| 1 | `superhero` | Western capes and teams, golden age to modern; era styles likely (`silver-age`, modern). |
-| 2 | `fantasy-quest` | Western sword and sorcery, the counterpart to `anime-fantasy`; could absorb `dungeon-crawl`. |
-| 3 | `cyberpunk` | Western and anime cyberpunk together (anime cyberpunk stays out of `anime-scifi`). |
-| 4 | `noir-detective` | Hard-boiled and neo-noir. |
-| 5 | `spy-thriller` | Could merge with `heist` as one caper genre. |
-| 6 | `heist` | See `spy-thriller`. |
-| 7 | `retro-rpg` | 8/16-bit game worlds; could take `dungeon-crawl`'s tabletop side. |
-| 8 | `dungeon-crawl` | Merge candidate (see `fantasy-quest`, `retro-rpg`). |
-| 9 | `kaiju` | Kaiju and tokusatsu. |
-| 10 | `pirates` | High-seas adventure. |
-| 11 | `wild-west` | Frontier westerns. |
-| 12 | `haunted-house` | Haunted-house horror comedy. |
-| 13 | `post-apocalyptic` | Wasteland road stories. |
-| 14 | `time-travel` | Time machines and paradoxes. |
-| 15 | `mission-control` | Real-world spaceflight; space opera covers the fictional side. |
-| 16 | `everyday` | Office and home life; may stay a light genre for repos that pin it. |
+| `developer-humor` | New. Developer humor strips and the jokes developers share, mirroring the audience (as the Tracetoon homepage does); a clean modern look, never stick figures. Absorbs `everyday`. | 1 |
+| `anime-shounen` | New. Battle and adventure shounen (pirate crews, ninjas, spirit swordsmen, tournament fighters, hero academies); excludes what the other anime genres cover. | 1 |
+| `anime-magical-girls` | New. Magical girl anime and manga; excludes what the other anime genres cover. | 1 |
+| `superhero` | Western capes and teams, golden age to modern; era styles likely. | 1 |
+| `fantasy-quest` | Western sword and sorcery, the counterpart to `anime-fantasy`. Absorbs `dungeon-crawl`. | 1 |
+| `cyberpunk` | Western and anime cyberpunk together (kept out of `anime-scifi`). | 1 |
+| `noir-detective` | Hard-boiled and neo-noir. | 1 |
+| `caper` | Spy and heist capers. Merges `heist` and `spy-thriller`. | 1 |
+| `retro-rpg` | 8/16-bit video game worlds. | 1 |
+| `pirates` | High-seas adventure; less source material, so fewer turns. | 0.5 |
+| `wild-west` | Frontier westerns; less source material, so fewer turns. | 0.5 |
+| `post-apocalyptic` | Wasteland road stories; less source material, so fewer turns. | 0.5 |
+
+**Absorbed by ready genres:** `mecha` and `kaiju` by `anime-scifi`;
+`mission-control` by `space-opera`.
+
+**Dropped:** `time-travel` and `haunted-house` (low value for PR comics). A
+repo that pinned one now gets it as a custom genre phrase.
+
+**Weights.** A genre's `weight` (default 1) sets how often it comes round once
+it takes turns: the rotation picks the genre that is most overdue, counting
+comics since its last use times its weight. With equal weights that is a strict
+round-robin; a genre of weight 0.5 waits about twice as long for its turn,
+close to half the turns once several genres rotate.

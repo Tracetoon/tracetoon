@@ -9,9 +9,10 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 2 below. The
-17 classic one-file genres listed at the end await conversion
-and are used only when pinned or listed in `config genres`.
+Only finished genre packages take turns: the 3 below. The
+12 genres listed at the end don't take turns yet (packages still
+being benchmarked, and classic one-file genres awaiting conversion); each is
+used only when pinned or listed in `config genres`.
 
 **Parody the trope, not the property.** Evoke the familiar settings and
 character types of a genre's famous works (a cantina of odd aliens, an away
@@ -78,7 +79,10 @@ genres (which live as packages in Tracetoon's `genres/` folder):
   Each comic then gets a `generatedCast` (a lead, companions and contacts);
   cast from it as the packet says.
 - `casting.json`: the cast rules (dependencies, caps, editorial notes, preset
-  weights, retired archetypes, how many appear on the page, cooldowns).
+  weights, retired archetypes, how many appear on the page, cooldowns), a
+  style per era (`style_by_era`: the lead's era picks the comic's style) and
+  `match_lead_era` (cast the companions and contacts from the lead's era, so
+  the look fits everyone on the page).
 - `settings.json`: settings, one assigned per comic (`assignedSetting`),
   and `officeParody` words the check refuses.
 - `staples.json` and `memes.json`: genre staples and documented fan memes;
@@ -103,6 +107,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 106 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style mix:** `anime-fantasy` 1; each comic's style is assigned in `assignedStyle`.
 
+## `anime-scifi`: Anime sci-fi
+
+- **Setting:** anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime
+- **Archetypes:** anime sci-fi pilots, crews, captains, mechanics, rivals and contacts from the archetype guide
+- **Props that carry the PR's words:** giant hangar banner; huge stenciled hull lettering; launch deck warning sign; big bridge main screen; mech maintenance board; bounty poster pasted on a wall
+- **Joke hooks:** the ultimate attack needs one config flag; the mech won't launch until the checks pass; the combining sequence stalls on one missing part; the test pilot has been flying the simulator all along; the sortie fails until the chief mechanic tightens one bolt; the main screen shows the one red line holding the launch; the ace's legendary custom tuning is one changed setting; the superweapon charges for a whole episode and fizzles on a typo
+- **Styles that suit it:** `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern`
+- **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -112,26 +126,23 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (modern `space-modern`, classic `space-classic`) in `assignedStyle`.
 
-## Classic genres awaiting conversion
+## Genres not taking turns yet
 
 Used only when a repo pins one (`config genre`) or lists it in `config
-genres`; each will be rebuilt as a full package
+genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
 
+Classic one-file genres awaiting conversion:
+
+- `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
+- `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
+- `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
-- `dungeon-crawl` (Dungeon crawl): torchlit dungeon corridors, trapped rooms, a boss chamber; styles `pixel-16bit`, `fantasy-adventure`, `chibi-anime`.
-- `everyday` (Everyday life): an office, a kitchen, a commute, a home desk; styles `webcomic`, `sunday-strip`, `yonkoma`.
-- `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
-- `haunted-house` (Haunted house): a creaky mansion, a candlelit hallway, an attic full of trunks; styles `alt-comix`, `webtoon`, `saturday-cartoon`.
-- `heist` (Heist caper): a vault, a casino back office, a getaway van; styles `noir`, `silver-age`, `webcomic`.
-- `kaiju` (Kaiju attack): a city skyline under attack, a command bunker, a news van; styles `superhero`, `manga-ink`, `saturday-cartoon`.
-- `mecha` (Giant robot): a mech hangar, a cockpit, a city-scale battlefield; styles `shonen-action`, `manga-ink`, `space-opera`.
-- `mission-control` (Mission control): a launch control room, a rocket on the pad, a capsule in orbit; styles `ligne-claire`, `silver-age`, `space-opera`.
+- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session; styles `webcomic`, `sunday-strip`, `yonkoma`.
+- `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
-- `spy-thriller` (Spy thriller): a secret lair, a briefing room, a rooftop chase; styles `silver-age`, `ligne-claire`, `noir`.
 - `superhero` (Superhero): city rooftops, a secret base, a villain lair; styles `superhero`, `silver-age`, `webcomic`.
-- `time-travel` (Time travel): a time machine lab, the past, an alternate future; styles `webcomic`, `saturday-cartoon`, `euro-humor`.
 - `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.
