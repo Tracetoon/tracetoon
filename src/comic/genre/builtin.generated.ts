@@ -35,6 +35,12 @@ import f12_4 from '../../../genres/space-opera/memes.json' with { type: 'json' }
 import f12_5 from '../../../genres/space-opera/presentation.json' with { type: 'json' };
 import m13 from '../../../genres/superhero/genre.md' with { type: 'text' };
 import m14 from '../../../genres/wild-west/genre.md' with { type: 'text' };
+import f14_0 from '../../../genres/wild-west/archetypes.json' with { type: 'json' };
+import f14_1 from '../../../genres/wild-west/casting.json' with { type: 'json' };
+import f14_2 from '../../../genres/wild-west/settings.json' with { type: 'json' };
+import f14_3 from '../../../genres/wild-west/staples.json' with { type: 'json' };
+import f14_4 from '../../../genres/wild-west/memes.json' with { type: 'json' };
+import f14_5 from '../../../genres/wild-west/presentation.json' with { type: 'json' };
 import type { BuiltInGenreFiles } from './builtins.ts';
 
 export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
@@ -52,5 +58,5 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'retro-rpg', manifest: m11, files: {  } },
   { dir: 'space-opera', manifest: m12, files: { 'archetypes.json': f12_0, 'casting.json': f12_1, 'settings.json': f12_2, 'staples.json': f12_3, 'memes.json': f12_4, 'presentation.json': f12_5 } },
   { dir: 'superhero', manifest: m13, files: {  } },
-  { dir: 'wild-west', manifest: m14, files: {  } },
+  { dir: 'wild-west', manifest: m14, files: { 'archetypes.json': f14_0, 'casting.json': f14_1, 'settings.json': f14_2, 'staples.json': f14_3, 'memes.json': f14_4, 'presentation.json': f14_5 } },
 ];

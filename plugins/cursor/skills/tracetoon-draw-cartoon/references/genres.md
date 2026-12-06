@@ -132,6 +132,10 @@ Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
 
+Packages still being benchmarked:
+
+- `wild-west` (Wild West): the frontier's worlds: a dusty main street at high noon, the saloon, the sheriff's jail, a train roof, a stagecoach on a canyon road, a cattle drive campfire, a gold mine, drawn as a western comic; a generated cast from 60 archetypes; styles `western-classic`, `western-spaghetti`.
+
 Classic one-file genres awaiting conversion:
 
 - `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
@@ -145,4 +149,3 @@ Classic one-file genres awaiting conversion:
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
 - `superhero` (Superhero): city rooftops, a secret base, a villain lair; styles `superhero`, `silver-age`, `webcomic`.
-- `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.
