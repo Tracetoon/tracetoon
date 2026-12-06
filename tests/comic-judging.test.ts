@@ -451,6 +451,20 @@ describe('concept retry', () => {
     }
   });
 
+  test('a factual error left on the selected comic is still reported', () => {
+    const s = spent();
+    nextStep(s);
+    const loser = flat('c2', 'retry');
+    s.candidates.push(loser);
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('tie'), second: j('tie') });
+    s.used.judgeCalls += 2;
+    const c1 = s.candidates.find((c) => c.id === 'c1')!;
+    c1.check!.issues.push({ severity: 'major', target: 'facts', observed: 'the sign names the wrong command', instruction: 'fix the sign', preserve: '' } as any);
+    const n = nextStep(s) as { unresolved?: string[] };
+    expect(n.unresolved).toEqual(['facts: the sign names the wrong command']);
+  });
+
   test('only one retry a run: a flat winner, or a retry that added no image, stops', () => {
     const s = spent();
     nextStep(s);

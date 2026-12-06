@@ -636,14 +636,18 @@ function reject(s: LoopState, c: Candidate, reason: string) {
 function stop(s: LoopState, reason: string): Next {
   const inc = byId(s, s.incumbent) ?? byId(s, s.fallback) ?? null;
   // A joke that fell short is ours to fix (the concept retry), not the user's to hear
-  // about: it stays in the log for diagnostics. Only hard failures are reported.
+  // about: it stays in the log for diagnostics. Hard failures and factual errors are reported.
   const short = inc ? shortfalls(inc) : [];
   if (inc && short.length) {
     const entry = { candidate: inc.id, decision: 'shortfall', reason: short.join('; ') };
     if (!s.log.some((l) => l.decision === entry.decision && l.candidate === entry.candidate && l.reason === entry.reason))
       s.log.push(entry);
   }
-  const unresolved = inc ? [] : ['no image passed every gate'];
+  // A factual error is not a matter of taste: the reader is told about one that remains.
+  const facts = (inc?.check?.issues ?? [])
+    .filter((i) => i.severity !== 'minor' && i.target === 'facts')
+    .map((i) => `facts: ${i.observed || i.instruction}`);
+  const unresolved = inc ? facts : ['no image passed every gate'];
   return {
     action: 'stop',
     reason,
