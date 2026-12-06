@@ -132,6 +132,38 @@ export const STYLES: Style[] = [
     moods: ['adventure', 'investigation', 'clever', 'travel'],
     lettering: 'neat hand lettering in clean rounded balloons',
   },
+  // Caper's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'caper-sixties',
+    name: '1960s spy-fi comic',
+    family: 'american',
+    prompt:
+      '1960s spy-fi and caper comic book page, clean confident ink line with stylish graphic shapes, sleek elegant figures with realistic proportions, no caricature, flat bold colors in mod orange, teal, mustard and cherry red, visible halftone dots in tints, op-art patterns and geometric color fields behind the figures, sleek gadgets, sports cars and villain lairs drawn in crisp line, dramatic poses with a wink of humor',
+    palettes: ['full-color'],
+    moods: ['spy', 'heist', 'retro', 'clever', 'caper'],
+    lettering:
+      'stylish hand-lettered all-caps dialogue in white balloons, bold typewriter captions stamped like dossiers, words in the scene lettered large on vault doors, casino signs and gadget tags, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat mod color field with a bold geometric pattern, kept sharp',
+      detailed: 'Detailed background in crisp ink and flat printed color',
+    },
+  },
+  {
+    id: 'caper-modern',
+    name: 'Modern caper comic',
+    family: 'american',
+    prompt:
+      'modern caper and spy comic book art, crisp clean black ink outlines, stylish realistic characters with confident poses and sharp expressive faces, no caricature, digital coloring in flat base colors with hard cel shadows, cool teal and warm amber lighting, laser grids and gadget lights glowing bright, sleek vaults, casinos and city rooftops in thinner quieter line behind the figures, bold speed lines and tilted angles in the chase',
+    palettes: ['full-color'],
+    moods: ['spy', 'heist', 'clever', 'chase', 'caper'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, sleek caption boxes with a time stamp, words in the scene lettered large on vault doors, blueprints and casino signs, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean, the figures kept sharp',
+    },
+  },
   {
     id: 'euro-humor',
     name: 'Franco-Belgian humor',

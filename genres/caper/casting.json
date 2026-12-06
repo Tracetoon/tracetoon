@@ -1,0 +1,257 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} animal sidekicks or henchman hordes; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "vehicle_cap",
+      "count": {
+        "ids_in": "vehicle_ids"
+      },
+      "message": "This preset prefers at most {cap} cast vehicles on the page; found {count}.",
+      "coverage": "vehicle_count"
+    }
+  ],
+  "preset_weights": {
+    "crew_briefing": 2,
+    "vault_break_in": 2,
+    "volcano_lair": 2,
+    "gadget_lab": 2,
+    "getaway_chase": 2,
+    "embassy_ball": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Nobody gets hurt in comic action: punches land on furniture, chases end in haystacks, awnings and fountains, an explosion leaves soot-blackened faces and a doorless doorway, and a henchman knocked over lands on cushions and gets up grumbling."
+    },
+    {
+      "note": "Guns are never aimed at people on the page. Agents carry gadgets (a grappling gun, a laser pen, a tranquilliser-dart pen, a trick umbrella); a dart bounces off a briefcase or a silver tray with a comic ping; villains aim lasers and rays at doors, safes, landmarks or the doomsday device, never at a person."
+    },
+    {
+      "note": "Romance stays off. Charm is banter and a raised eyebrow; a dance is cover for a handoff; nobody kisses, flirts as the joke or is drawn as decoration."
+    },
+    {
+      "note": "Gadgets are big and readable: a briefcase, a grappling gun, a laser pen held up to the viewer, a shoe held to the ear. A wristwatch gadget appears only as a held-up prop moment, drawn large."
+    },
+    {
+      "note": "Signature cars, cats, robots, henchmen and sharks nod to their design family with one or two cues from their presentation, in invented colours and markings; never one film's exact car, number plate, name, emblem or complete colour scheme."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "planning"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two planners: one owns the plan on the board and the other the backup plan, so the moment the first plan breaks has a set-up and a payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A kid or teen spy needs an adult on the page (a parent, an uncle, a handler or the quartermaster); romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two drivers: one takes the wheel and the other navigates, rides shotgun on the radio or drives the swap car, so their beats differ."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "vehicle"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast car has its driver on the page and is drawn at true car scale beside the people; its personality shows in what it does (the ejector seat, the stairs, the cloaking), not in a cartoon face."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "animal",
+            "robot"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A villain's cat, henchman horde, robot, shark or guard dog has its own goal (the warm chair, the boss's approval, a treat): it is an obstacle the crew outwits or a pet that switches sides, never hurt and never the butt for what it is."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fighters: give each a different beat (a judo throw, an umbrella parry, a rooftop leap, a pratfall) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M16",
+            "M25"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A villain lead explains the plan at length; give the hero, the cat or the henchmen one beat during the monologue to undo it, and keep the doomsday device aimed at a landmark or a vault, never at people."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "long_con"
+        ]
+      },
+      "note": "The con is a play: show the fake set from the mark's side (a painted backdrop, a rented office, a phony betting board) so the reveal can show the plywood back."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "embassy_ball"
+        ]
+      },
+      "note": "The waltz is cover for a handoff; keep the double agent's allegiance readable with a big prop (a microfilm in a compact, two briefcases, a swapped name card)."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "crew_briefing",
+          "vault_break_in"
+        ]
+      },
+      "note": "Letter the plan's numbered steps large on the blueprint board or the vault door, and let the step that fails be the one the PR changes."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "kid_spies_adult",
+      "main": "M24",
+      "supporter": {
+        "ages_any": [
+          "adult"
+        ]
+      },
+      "message": "The kid spies need an adult on the page: cast an adult companion or contact (a handler, a quartermaster, a parent figure)."
+    },
+    {
+      "rule": "forger_handler",
+      "main": "M27",
+      "supporter": {
+        "ids_any": [
+          "N20",
+          "N19"
+        ]
+      },
+      "message": "The charming forger's joke is the leash: cast the federal agent N20 (or the insurance nemesis N19) beside M27."
+    },
+    {
+      "rule": "village_overseer",
+      "main": "M08",
+      "supporter": {
+        "ids_any": [
+          "N11"
+        ]
+      },
+      "message": "The resigned agent needs his jailer: cast the cheerful village overseer N11 beside M08."
+    },
+    {
+      "rule": "professor_needs_crew",
+      "main": "M18",
+      "supporter": {
+        "functions_any": [
+          "stealth",
+          "utility",
+          "frontline"
+        ]
+      },
+      "message": "The shy planner runs the job by phone: cast a crew member on site (stealth, utility or frontline) on the other end of the line."
+    },
+    {
+      "rule": "mastermind_court",
+      "main": "M16",
+      "supporter": {
+        "ids_any": [
+          "P11",
+          "P34",
+          "N02",
+          "N10",
+          "N12",
+          "N15",
+          "N16"
+        ]
+      },
+      "message": "The swivel-chair mastermind needs his court: cast his white cat, a henchman, his second-in-command, his budget manager, the shark or the lair technicians."
+    },
+    {
+      "rule": "supervillain_household",
+      "main": "M25",
+      "supporter": {
+        "ids_any": [
+          "P34",
+          "P32",
+          "N27",
+          "N28"
+        ]
+      },
+      "message": "The suburban supervillain needs his household or his nemesis: cast the henchman horde, the secret-agent pet, the junior rival or the robot henchman."
+    },
+    {
+      "rule": "braggart_foil",
+      "main": "M21",
+      "supporter": {
+        "ids_any": [
+          "P02",
+          "P36",
+          "N26"
+        ]
+      },
+      "message": "The braggart needs someone competent to contradict him: cast the competent partner, the rival-agency partner or the agency director."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "sixties": "caper-sixties",
+    "modern": "caper-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

@@ -73,7 +73,8 @@ describe('meme offers', () => {
     expect(picks.filter((p) => p === 'anime-fantasy').length / picks.length).toBeGreaterThan(0.48);
     expect(stylePick(undefined, 'x')).toBeUndefined();
     // A genre with neither a style mix nor era styles leaves the style to the author.
-    expect(genreOptions([], { pinned: 'caper', seed: 's' })[0]!.assignedStyle).toBeUndefined();
+    const plain = parseGenreFile('---\nid: plain\nname: Plain\nsetting: a room\narchetypes:\n  - person\nprops:\n  - door\n---\n').genre!;
+    expect(genreOptions([], { pinned: 'plain', seed: 's', catalog: [plain] })[0]!.assignedStyle).toBeUndefined();
   });
 
   test('genre files carry memes and a style mix', () => {

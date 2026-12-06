@@ -19,6 +19,12 @@ import f2_4 from '../../../genres/anime-scifi/memes.json' with { type: 'json' };
 import f2_5 from '../../../genres/anime-scifi/presentation.json' with { type: 'json' };
 import m3 from '../../../genres/anime-shounen/genre.md' with { type: 'text' };
 import m4 from '../../../genres/caper/genre.md' with { type: 'text' };
+import f4_0 from '../../../genres/caper/archetypes.json' with { type: 'json' };
+import f4_1 from '../../../genres/caper/casting.json' with { type: 'json' };
+import f4_2 from '../../../genres/caper/settings.json' with { type: 'json' };
+import f4_3 from '../../../genres/caper/staples.json' with { type: 'json' };
+import f4_4 from '../../../genres/caper/memes.json' with { type: 'json' };
+import f4_5 from '../../../genres/caper/presentation.json' with { type: 'json' };
 import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
 import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
@@ -42,7 +48,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-magical-girls', manifest: m1, files: {  } },
   { dir: 'anime-scifi', manifest: m2, files: { 'archetypes.json': f2_0, 'casting.json': f2_1, 'settings.json': f2_2, 'staples.json': f2_3, 'memes.json': f2_4, 'presentation.json': f2_5 } },
   { dir: 'anime-shounen', manifest: m3, files: {  } },
-  { dir: 'caper', manifest: m4, files: {  } },
+  { dir: 'caper', manifest: m4, files: { 'archetypes.json': f4_0, 'casting.json': f4_1, 'settings.json': f4_2, 'staples.json': f4_3, 'memes.json': f4_4, 'presentation.json': f4_5 } },
   { dir: 'cyberpunk', manifest: m5, files: {  } },
   { dir: 'developer-humor', manifest: m6, files: {  } },
   { dir: 'fantasy-quest', manifest: m7, files: {  } },
