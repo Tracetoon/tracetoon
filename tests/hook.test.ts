@@ -16,8 +16,8 @@ import {
   writeFileSync,
 } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { decide, DENY_REASON, writesPr } from '../src/hook/prHook.ts';
-import { parseAliases } from '../src/hook/prCommands.ts';
+import { decide, DENY_REASON, releaseAdvice, writesPr } from '../src/hook/prHook.ts';
+import { parseAliases, releaseCommand } from '../src/hook/prCommands.ts';
 import {
   hookCommand,
   hookStatus,
@@ -440,6 +440,104 @@ describe('hook decisions', () => {
       enabled: false,
       decidedBy: 'user',
     });
+  });
+});
+
+describe('release commands get advice, never a block', () => {
+  test.each([
+    ['gh release create v1.2.0 --notes-file notes.md', 'gh release create v1.2.0'],
+    ['gh release create --generate-notes', 'gh release create'],
+    ['GH_TOKEN=x gh release create v2.0.0 --draft', 'gh release create v2.0.0'],
+    ['gh release view v1.2.0', undefined],
+    ['gh release list', undefined],
+    ['gh release create --help', undefined],
+    ['git push origin v1.2.3', 'git push of tag v1.2.3'],
+    ['git push origin 1.2.3-rc.4', 'git push of tag 1.2.3-rc.4'],
+    ['git push --tags', 'git push --tags'],
+    ['git push --follow-tags origin main', 'git push --follow-tags'],
+    ['git push origin tag v1.2.3', 'git push of tag v1.2.3'],
+    ['git push origin HEAD:refs/tags/v1.2.3', 'git push of tag v1.2.3'],
+    ['git -C ../repo push origin +v1.2.3', 'git push of tag v1.2.3'],
+    ['cd repo && git push origin refs/tags/1.2.3-rc.4', 'git push of tag 1.2.3-rc.4'],
+    ['git tag v1.2.3 && git push origin v1.2.3', 'git push of tag v1.2.3'],
+    ['git push origin main', undefined],
+    ['git push -u origin feat/1.2.3-notes', undefined],
+    ['git push --dry-run origin v1.2.3', undefined],
+    ['git push -n --tags', undefined],
+    ['git push origin --delete v1.2.3', undefined],
+    ['git push origin :v1.2.3', undefined],
+    ['git tag v1.2.3', undefined],
+    ['git tag -a v1.2.3 -m "Release 1.2.3"', undefined],
+    ['echo "git push origin v1.2.3"', undefined],
+    ['gh pr create --title "Release 1.2.3"', undefined],
+  ])('%p → %p', (command, expected) => {
+    expect(releaseCommand(command)).toBe(expected);
+  });
+
+  test('Claude Code and Codex get additionalContext, with no permission decision', () => {
+    for (const agent of ['claude', 'codex']) {
+      const answer = decide(
+        agent,
+        claude('gh release create v1.2.0 --notes-file x'),
+        env(),
+      );
+      const out = JSON.parse(answer!).hookSpecificOutput;
+      expect(out.hookEventName).toBe('PreToolUse');
+      expect(out.additionalContext).toBe(releaseAdvice('gh release create v1.2.0'));
+      expect(out).not.toHaveProperty('permissionDecision');
+      expect(out).not.toHaveProperty('permissionDecisionReason');
+      expect(out).not.toHaveProperty('updatedInput');
+    }
+    const advice = releaseAdvice('git push of tag v1.2.3');
+    expect(advice).toContain('tracetoon prepare --kind release');
+    expect(advice).toContain('tracetoon release notes --format github');
+    expect(advice).toContain('The command runs as you wrote it.');
+    for (const command of [
+      'git push origin v1.2.3',
+      'git push --tags',
+      'git push --follow-tags',
+      'cd repo && git push origin refs/tags/1.2.3-rc.4',
+    ])
+      expect(
+        JSON.parse(decide('claude', claude(command), env())!).hookSpecificOutput
+          .additionalContext,
+      ).toContain('This publishes a release');
+  });
+
+  test('non-release commands are untouched and PR creation is still denied', () => {
+    for (const command of [
+      'git push origin main',
+      'git push --dry-run origin v1.2.3',
+      'git tag v1.2.3',
+      'gh release view v1.2.3',
+    ])
+      expect(decide('claude', claude(command), env())).toBeUndefined();
+    const pr = JSON.parse(
+      decide('claude', claude('git push origin v1.2.3 && gh pr create --fill'), env())!,
+    ).hookSpecificOutput;
+    expect(pr.permissionDecision).toBe('deny');
+    expect(pr.additionalContext).toBeUndefined();
+  });
+
+  test('a host with no way to advise gets nothing', () => {
+    expect(
+      decide(
+        'antigravity',
+        { toolCall: { args: { CommandLine: JSON.stringify('git push origin v1.2.3') } } },
+        env(),
+      ),
+    ).toBeUndefined();
+  });
+
+  test('every bypass and switch turns the advice off', () => {
+    const release = 'gh release create v1.2.0';
+    expect(decide('claude', claude(release), env())).toBeDefined();
+    expect(decide('claude', claude(`TRACETOON=0 ${release}`), env())).toBeUndefined();
+    expect(decide('claude', claude(release), env({ TRACETOON: '0' }))).toBeUndefined();
+    expect(decide('claude', claude(release), env({ CI: 'true' }))).toBeUndefined();
+    const repo = makeRepo();
+    git(repo.root, ['config', 'tracetoon.enabled', 'false']);
+    expect(decide('claude', claude(release, repo.root), env())).toBeUndefined();
   });
 });
 

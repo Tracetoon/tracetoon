@@ -2,6 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import {
+  adviseClaudeStyle,
   applyClaudeStyle,
   denyClaudeStyle,
   installedClaudeStyle,
@@ -28,6 +29,7 @@ export const integration: Integration = {
     installedCommand: installedClaudeStyle,
     parse: parseClaudeStyle,
     deny: denyClaudeStyle,
+    advise: adviseClaudeStyle,
     installNote(file) {
       try {
         const toml = readFileSync(join(dirname(file), 'config.toml'), 'utf8');

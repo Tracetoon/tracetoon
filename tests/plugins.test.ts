@@ -18,7 +18,11 @@ import {
   stalePlugins,
 } from '../scripts/plugins.ts';
 import { listingDescription } from '../scripts/agent-surfaces.ts';
-import { PR_COMMAND_GLOBS } from '../src/hook/prCommands.ts';
+import {
+  PR_COMMAND_GLOBS,
+  RELEASE_COMMAND_GLOBS,
+  releaseCommand,
+} from '../src/hook/prCommands.ts';
 import { writesPr } from '../src/hook/prHook.ts';
 
 const root = join(import.meta.dir, '..');
@@ -375,7 +379,7 @@ describe('Claude Code (Anthropic plugin directory)', () => {
         }
     const shell = hooks.PreToolUse.find((g: any) => g.matcher === 'Bash');
     expect(shell.hooks.map((h: any) => h.if)).toEqual(
-      PR_COMMAND_GLOBS.map((g) => `Bash(${g})`),
+      [...PR_COMMAND_GLOBS, ...RELEASE_COMMAND_GLOBS].map((g) => `Bash(${g})`),
     );
   });
 
@@ -471,6 +475,31 @@ describe('the PR command filter', () => {
   test('ordinary commands start no runtime', () => {
     for (const command of ['ls -la', 'git status', 'bun test', 'npm run build'])
       expect(PR_COMMAND_GLOBS.some((g) => glob(g).test(command))).toBe(false);
+  });
+  const releases = [
+    'gh release create v1.2.0 --notes-file notes.md',
+    'git push origin v1.2.3',
+    'git push origin 1.2.3-rc.4',
+    'git push --tags',
+    'git push --follow-tags origin main',
+    'git -C ../repo push origin refs/tags/v1.2.3',
+    'cd repo && git push origin HEAD:refs/tags/1.2.3',
+    'git push origin tag v1.2.3',
+  ];
+  const claudeGlobs = [...PR_COMMAND_GLOBS, ...RELEASE_COMMAND_GLOBS];
+  test.each(releases)('the Claude Code hook filter catches release %p', (command) => {
+    expect(releaseCommand(command)).toBeDefined();
+    expect(claudeGlobs.some((g) => glob(g).test(command))).toBe(true);
+  });
+  test('branch pushes start no runtime', () => {
+    for (const command of [
+      'git push',
+      'git push origin main',
+      'git push -u origin HEAD',
+      'git push -u origin feat/release-hook',
+      'git push --force-with-lease origin fix-2',
+    ])
+      expect(claudeGlobs.some((g) => glob(g).test(command))).toBe(false);
   });
 });
 

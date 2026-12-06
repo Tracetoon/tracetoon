@@ -66,6 +66,13 @@ export interface HookIntegration {
   /** The answer that blocks the tool call, in this host's format. */
   deny(reason: string): string;
   /**
+   * The answer that lets the tool call run unchanged and adds `text` to the
+   * agent's context, for hosts with a documented way to do that before a tool
+   * runs. It must not approve the call or change the permission flow. Hosts
+   * without one are left out and get no advice.
+   */
+  advise?(text: string): string;
+  /**
    * For a host that ignores a JSON answer and blocks on the hook's exit status
    * (Kiro): the status to exit with. The `deny` text then goes to stderr, which
    * is what such hosts show the agent, instead of stdout.

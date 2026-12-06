@@ -24,7 +24,7 @@ import {
 } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import pkg from '../package.json';
-import { PR_COMMAND_GLOBS } from '../src/hook/prCommands.ts';
+import { PR_COMMAND_GLOBS, RELEASE_COMMAND_GLOBS } from '../src/hook/prCommands.ts';
 import { SIBLING_SKILLS } from '../src/skills.ts';
 import {
   ACTIVATION,
@@ -215,10 +215,12 @@ export function thinSkill(hooks = true): Map<string, string> {
 
 /**
  * Claude Code: the PR check runs only for commands a PR_COMMAND_GLOBS rule
- * matches (one handler per rule: `if` takes a single rule), and for GitHub
+ * matches, or a RELEASE_COMMAND_GLOBS rule for the release advice (one handler
+ * per rule: `if` takes a single rule), and for GitHub
  * connector tools that create a PR. Observation runs asynchronously so no tool
  * call waits for npx; SessionStart also warms npm's cache.
  */
+const CLAUDE_GLOBS = [...PR_COMMAND_GLOBS, ...RELEASE_COMMAND_GLOBS];
 export function claudeHooks() {
   const pre = (rule: string) => ({
     type: 'command',
@@ -229,10 +231,10 @@ export function claudeHooks() {
   return {
     hooks: {
       PreToolUse: [
-        { matcher: 'Bash', hooks: PR_COMMAND_GLOBS.map((g) => pre(`Bash(${g})`)) },
+        { matcher: 'Bash', hooks: CLAUDE_GLOBS.map((g) => pre(`Bash(${g})`)) },
         {
           matcher: 'PowerShell',
-          hooks: PR_COMMAND_GLOBS.map((g) => pre(`PowerShell(${g})`)),
+          hooks: CLAUDE_GLOBS.map((g) => pre(`PowerShell(${g})`)),
         },
         {
           matcher: 'mcp__.*(create_pull_request|create_pr)',

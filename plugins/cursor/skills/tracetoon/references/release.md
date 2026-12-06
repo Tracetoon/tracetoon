@@ -71,3 +71,14 @@ to that PR, is not read as a run claim.
 
 A release PR's comic is about the release: the author's packet carries the
 release brief, and the comic's anchor terms may come from the released PRs.
+
+## Release notes
+
+When the release is tagged and published, write its GitHub release body from
+the same PRs: `tracetoon release notes --format github > notes.md`, then
+`gh release create <tag> --notes-file notes.md`. `--run <id>` reuses a release
+run's PRs; `--format changelog --release-version <version>` writes a CHANGELOG
+entry instead. The notes are a draft like any other: read them before the
+release goes out. Tracetoon's hook (on hosts that can take advice before a
+command runs) reminds the agent of this when it sees a version tag pushed or
+`gh release create`; it never blocks either.

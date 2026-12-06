@@ -328,3 +328,78 @@ export const PR_COMMAND_GLOBS = [
   '*pulls*', // REST calls through curl, wget, HTTPie or PowerShell
   '*createPullRequest*', // GraphQL mutations
 ] as const;
+
+/** A version tag: `v1.2.3`, `1.2.3-rc.4`, `refs/tags/v1.2.3`. */
+const VERSION_TAG = /^(?:refs\/tags\/)?v?\d+\.\d+\.\d+(?:[-+.][\w.+-]*)?$/i;
+/** `git push` options that take the next word as their value. */
+const PUSH_VALUE_FLAG = /^(-o|--push-option|--repo|--receive-pack|--exec)$/;
+
+/**
+ * What a `git push` publishes as a release, or undefined: version tags it names,
+ * or `--tags` / `--follow-tags`. Dry runs and deletions publish nothing.
+ */
+function pushRelease(args: string[]): string | undefined {
+  const positional: string[] = [];
+  let all: string | undefined;
+  for (let i = 0; i < args.length; i++) {
+    const arg = args[i]!;
+    if (arg === '--') {
+      positional.push(...args.slice(i + 1));
+      break;
+    }
+    if (['--dry-run', '-n', '--delete', '-d', '--help', '-h'].includes(arg)) return;
+    if (arg === '--tags' || arg === '--follow-tags') all ??= arg;
+    else if (PUSH_VALUE_FLAG.test(arg)) i++;
+    else if (!arg.startsWith('-')) positional.push(arg);
+  }
+  const refspecs = positional.slice(1);
+  const tags: string[] = [];
+  for (let i = 0; i < refspecs.length; i++) {
+    const spec = refspecs[i]!;
+    if (spec === 'tag' && refspecs[i + 1]) {
+      tags.push(refspecs[++i]!);
+      continue;
+    }
+    if (spec.startsWith(':')) continue; // `:v1.2.3` deletes the tag
+    const ref = spec.replace(/^\+/, '').split(':').pop()!;
+    if (VERSION_TAG.test(ref)) tags.push(ref.replace(/^refs\/tags\//, ''));
+  }
+  if (tags.length) return `git push of tag ${tags.join(', ')}`;
+  return all ? `git push ${all}` : undefined;
+}
+
+/**
+ * A short description of the release a command publishes (`gh release create`,
+ * or a `git push` of version tags), or undefined. Creating a tag locally is not
+ * a release; pushing it is.
+ */
+export function releaseCommand(command: string): string | undefined {
+  for (const segment of splitCommands(command)) {
+    const { program, args } = commandWords(segment);
+    if (program === 'gh' && args[0] === 'release' && args[1] === 'create') {
+      if (previewOnly(args.slice(2), true)) continue;
+      const tag = args[2] && !args[2].startsWith('-') ? ` ${args[2]}` : '';
+      return `gh release create${tag}`;
+    }
+    if (program !== 'git') continue;
+    while (args[0]?.startsWith('-')) {
+      const flag = args.shift();
+      if (flag === '-C' || flag === '-c') args.shift();
+    }
+    if (args[0]?.toLowerCase() !== 'push') continue;
+    const found = pushRelease(args.slice(1));
+    if (found) return found;
+  }
+  return;
+}
+
+/**
+ * Coarse globs for the tag pushes releaseCommand recognizes (`gh release create`
+ * already matches `*gh *`). Kept narrow so a plugin doesn't start the runtime on
+ * every branch push; a test checks each recognized push matches one.
+ */
+export const RELEASE_COMMAND_GLOBS = [
+  '*git *push*--tags*',
+  '*git *push*--follow-tags*',
+  '*git *push* *.*.*', // a version tag: v1.2.3, 1.2.3-rc.4, refs/tags/v1.2.3
+] as const;
