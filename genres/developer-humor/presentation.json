@@ -1,0 +1,2429 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "robot": {
+      "bodyNote": "exactly the machine body described, with no skin, no fur and only the simple face described"
+    },
+    "personified object": {
+      "bodyNote": "exactly the everyday object described, kept recognisable as that object, with only the simple face and limbs described added to it",
+      "flagSpeciesWords": false
+    },
+    "creature": {
+      "bodyNote": "the animal described, drawn as that animal in a clean cartoon style, with only the props and clothing described"
+    },
+    "dual": {
+      "bodyNote": "in the form described, with only the traits described",
+      "flagSpeciesWords": true
+    }
+  },
+  "speciesWords": [
+    "lizard*",
+    "reptilian",
+    "insectoid",
+    "avian",
+    "birdman",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "beastman",
+    "beastmen",
+    "anthro",
+    "anthropomorphic",
+    "animal-headed",
+    "duck-headed",
+    "penguin-like",
+    "octopus-like"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "An adult developer slouched forward, wearing a faded oversized grey hoodie with the sleeves pushed up, jeans and worn sneakers, with a flat, tired, all-knowing stare. In one hand, a giant chipped coffee mug the size of a flowerpot.",
+      "notOnPage": [
+        "a short-sleeved white shirt with a red-and-black striped tie that curls upward (one strip engineer's exact look)",
+        "a stick figure or a round blank head",
+        "grey hair, a walking stick or any sign of old age used as the joke",
+        "an angry, shouting face"
+      ],
+      "look": "Design recipe: a slouched adult in a faded oversized hoodie with pushed-up sleeves, a thousand-yard stare and a giant chipped mug the size of a flowerpot.",
+      "core": "The veteran engineer who has seen every kind of failure at least twice reads the error message once, sighs, and already knows the one line that is wrong, while insisting they stopped caring years ago.",
+      "variants": [
+        "Cardigan-wearing veteran who answers every proposal with the year it was last tried",
+        "Former startup engineer who burned out, swore off ambition, and keeps quietly saving the team anyway",
+        "Night-owl veteran whose one-line fixes arrive at 2 a.m. with no description and are always right"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "note: one body (hoodie, slouch, giant mug); the strip engineer's upturned tie and white shirt are listed in notOnPage"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A bright-eyed adult in a brand-new zip hoodie with fold creases still showing and a matching branded cap, a fresh backpack on both shoulders, beaming. They hug a big open cardboard welcome box overflowing with stickers, a mug and a thick binder.",
+      "notOnPage": [
+        "a child or teenager",
+        "a school uniform",
+        "a real company's logo on the swag",
+        "a confused or crying face; the joke is enthusiasm, not incompetence"
+      ],
+      "look": "Design recipe: a beaming adult in creased new swag (cap, zip hoodie, backpack), hugging a big cardboard welcome box overflowing with stickers and a binder.",
+      "core": "A brand-new hire arrives on day one in head-to-toe company swag, eager to learn everything, and by lunch has asked the one innocent question that exposes the bug nobody has dared to touch for years.",
+      "variants": [
+        "Top-of-class graduate who rewrites the onboarding guide on day two because it was wrong",
+        "Career changer from another field who asks the questions nobody inside the field thinks to ask",
+        "Intern who fixes a ten-year-old bug in the first week and is too polite to mention it in standup"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters",
+        "note: one body (fresh swag and the welcome box); the swag carries an invented logo, never a real company's"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "An adult in plaid flannel pyjama trousers and a rumpled hoodie, one fuzzy slipper on and one bare foot, hair flattened on one side and sticking straight up on the other, sitting at a dark kitchen table lit only by a glowing laptop. A chunky black pager clipped to the waistband flashes red.",
+      "notOnPage": [
+        "a cartoon dog in a hat sitting in a burning room with a coffee mug (one webcomic's exact panel)",
+        "real fire or anyone hurt",
+        "a smartphone in place of the pager",
+        "an office background; it is night at home"
+      ],
+      "look": "Design recipe: plaid pyjama trousers, rumpled hoodie, one slipper, bed-head, a flashing pager on the waistband, a laptop glowing at a dark kitchen table.",
+      "core": "The engineer on call is woken at 3 a.m. by a screaming pager, fixes production half-asleep in pyjamas at the kitchen table, and stays heroically calm while everything on the dashboard burns.",
+      "variants": [
+        "Veteran on-caller who answers the pager before it finishes the first beep and never fully wakes up",
+        "First-time on-caller who prepared a binder of runbooks and still gets paged for the one thing not in it",
+        "Calm engineer who restarts everything as a first step, fixing one alarm and waking up the next"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Jurassic_Park_(franchise)_characters",
+        "https://en.wikipedia.org/wiki/Jurassic_Park",
+        "https://knowyourmeme.com/memes/this-is-fine",
+        "https://sre.google/sre-book/being-on-call/",
+        "note: one body (pyjamas, one slipper, bed-head, pager); the webcomic dog's burning room is listed in notOnPage and the calm is shown by expression only"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A slight adult hunched forward with worried eyebrows, an open flannel shirt over a plain T-shirt and one untied sneaker, hugging a closed laptop to the chest with both arms like a shield. Behind them, a whiteboard with one enormous equation circled three times.",
+      "notOnPage": [
+        "a startup's real logo or a real company name on the T-shirt",
+        "a suit and tie",
+        "a crying or collapsing figure",
+        "a crowd of investors filling the panel"
+      ],
+      "look": "Design recipe: a slight hunched adult in an open flannel over a tee, one untied sneaker, hugging a laptop to the chest like a shield in front of a whiteboard equation.",
+      "core": "A brilliant, nervous coder with one breakthrough algorithm has accidentally become a founder, and can optimise any code in the world except their own sentences in a pitch meeting.",
+      "variants": [
+        "Shy compression genius who sweats through every board meeting and wins every benchmark",
+        "Lead engineer promoted to co-director who misses the days when bugs were the hardest problem",
+        "Self-doubting coder who keeps a folder of every compliment in case they turn out to be a fraud"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Mythic_Quest",
+        "https://en.wikipedia.org/wiki/Impostor_syndrome",
+        "note: one body (hunch, flannel, hugged laptop, whiteboard equation)"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "A confident adult in a sharp navy blazer over a bold graphic T-shirt, clean white sneakers and sunglasses pushed up on the head, standing with arms spread wide. One hand holds high a paper napkin sketch the size of a poster.",
+      "notOnPage": [
+        "a black turtleneck, jeans and round glasses together (one real executive's exact look)",
+        "a T-shirt printed with a real company logo",
+        "a headset microphone or conference lanyard (the developer advocate's tells)",
+        "piles of cash"
+      ],
+      "look": "Design recipe: navy blazer over a bold graphic tee, white sneakers, sunglasses on the head, arms spread wide, a poster-sized napkin sketch held high.",
+      "core": "A charismatic showman founder can sell a product that does not exist yet to a room of strangers, and every pitch adds one more impossible feature that the engineers must now build by Monday.",
+      "variants": [
+        "Slick former sales executive who decides to build a computer before anyone knows how",
+        "Self-appointed incubator mentor who owns ten percent of everything and is the company's face on stage",
+        "Ego-driven creative director who announces features in interviews before the team has heard of them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Mythic_Quest",
+        "note: one body (blazer over tee, spread arms, giant napkin sketch); kept apart from the developer advocate's lanyard and clicker"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "An adult dressed entirely in black, a long black coat over a black T-shirt, arms crossed and face flat and unimpressed, standing in front of a tall humming server rack. A huge ring of keys and keycards hangs from a reel at the hip.",
+      "notOnPage": [
+        "a goatee, long hair and a pentagram pendant together (one sitcom sysadmin's exact look)",
+        "goth face paint or a vampire cape",
+        "anyone being harmed or locked in a room",
+        "a smiling, chatty pose"
+      ],
+      "look": "Design recipe: all-black clothes and a long black coat, arms crossed, deadpan face, a huge ring of keys and keycards at the hip, a server rack behind.",
+      "core": "The deadpan systems administrator guards production like a dragon guards gold, answers every access request with a flat no, and secretly loves the servers more than any person in the building.",
+      "variants": [
+        "Sardonic systems architect who built the company server farm by hand and talks to it like a pet",
+        "Operator from the old days who keeps a laminated list of the ways users have broken things",
+        "Silent admin who communicates entirely through access-denied messages and one raised eyebrow"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell",
+        "note: one body (all black, crossed arms, key ring, server rack); the sitcom sysadmin's goatee and pentagram are listed in notOnPage"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "An adult with a dark hoodie's hood up and big black noise-cancelling headphones clamped over the hood, face lit blue by three monitors in a dark room. Beside the keyboard stands a teetering tower of empty energy-drink cans taller than the monitors.",
+      "notOnPage": [
+        "a real energy-drink brand on the cans",
+        "a stick figure",
+        "a muscular action-hero body",
+        "daylight; it is the middle of the night"
+      ],
+      "look": "Design recipe: hood up, big headphones over the hood, three glowing monitors in the dark and a teetering tower of empty energy-drink cans.",
+      "core": "The legendary overnight coder disappears behind headphones at dusk and by morning has shipped a whole feature that works perfectly and that nobody else, including them a week later, can read.",
+      "variants": [
+        "Punk programming prodigy who lives in the office and writes the core of the product in one week",
+        "Silent night coder whose only messages are commit titles in capital letters",
+        "Self-styled ten-times engineer who refuses meetings and has a dark-mode everything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://knowyourmeme.com/memes/10x-engineer",
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "note: one body (hood, headphones over hood, can tower); cans carry no real brand"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "An upright adult in a tidy cardigan over a pressed shirt, reading glasses perched on the nose and eyebrows raised high, carrying over one shoulder a red pen as long as an arm, like a sword.",
+      "notOnPage": [
+        "a magnifying glass (the debugging detective's tell)",
+        "a judge's robe or gavel",
+        "a stick figure with a round blank head",
+        "a sneering, cruel face; the reviewer is exacting, not mean"
+      ],
+      "look": "Design recipe: tidy cardigan over a pressed shirt, reading glasses on the nose, raised eyebrows, a red pen as long as an arm carried like a sword.",
+      "core": "The meticulous code reviewer opens every pull request ready to judge, and a flawless one sends them into an existential crisis that only ends when they find a misplaced comma.",
+      "variants": [
+        "Senior reviewer who describes bad code in ever-harsher similes and always offers to pair afterwards",
+        "Bikeshed champion who approves a huge architecture change in minutes and debates a button label for a week",
+        "Reviewer who has never approved a pull request on the first pass and is suspicious of one that passes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.monkeyuser.com/2019/code-review/",
+        "https://www.explainxkcd.com/wiki/index.php/1513:_Code_Quality",
+        "https://en.wikipedia.org/wiki/Law_of_triviality",
+        "note: one body (cardigan, reading glasses, giant red pen); the magnifying glass belongs to the detective"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A calm adult in a work shirt with rolled sleeves and a khaki utility vest covered in pockets, with a sly half-smile. Under one arm, an hourglass the size of a fire extinguisher with sand running; in the other hand, a fanned spread of large numbered cards.",
+      "notOnPage": [
+        "a red uniform tunic with a starship insignia (one engineer's exact uniform)",
+        "a kilt or bagpipes",
+        "a clock face for a head",
+        "a wizard robe"
+      ],
+      "look": "Design recipe: utility vest over a rolled-sleeve work shirt, sly half-smile, a fire-extinguisher-sized hourglass under one arm and a fan of numbered cards.",
+      "core": "A master estimator quietly multiplies every estimate by four, delivers early every time, and has built a legend as a miracle worker on the gap between the two numbers.",
+      "variants": [
+        "Engine-room veteran who quotes a month, delivers in a week and calls it a miracle",
+        "Planning-poker player who always shows the highest card and is always the one who finishes first",
+        "Honest estimator cursed by the law that every task takes longer than expected, even after allowing for that law"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikiquote.org/wiki/Star_Trek_III:_The_Search_for_Spock",
+        "https://en.wikipedia.org/wiki/Scotty_(Star_Trek)",
+        "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+        "https://en.wikipedia.org/wiki/Planning_poker",
+        "note: one body (vest, giant hourglass, card fan); the starship engineer's red tunic is listed in notOnPage"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "An energetic adult in a hoodie with a heavy tool belt, safety glasses pushed up on the forehead, pushing a homemade cart piled with tangled wires, motors and a little robot arm that is pressing one keyboard key over and over.",
+      "notOnPage": [
+        "a mad-scientist lab coat with explosions",
+        "a real yak or any animal",
+        "a humanoid robot servant",
+        "a stick figure"
+      ],
+      "look": "Design recipe: hoodie and heavy tool belt, safety glasses on the forehead, pushing a homemade gadget cart with a little robot arm pressing one key.",
+      "core": "An inventive engineer refuses to do any five-minute task by hand twice, spends a week building a gleaming machine to automate it, and finishes just as the task is cancelled.",
+      "variants": [
+        "Build engineer who automates the automation and now maintains three tools instead of one task",
+        "Weekend tinkerer whose one-click deploy script has a two-day setup guide",
+        "Yak-shaving specialist who started fixing one test and is now rewriting the package manager"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/1319:_Automation",
+        "https://www.explainxkcd.com/wiki/index.php/1205:_Is_It_Worth_the_Time%3F",
+        "https://en.wiktionary.org/wiki/yak_shaving",
+        "note: one body (tool belt, safety glasses, gadget cart with key-pressing arm); the yak-shaving idiom stays in the dialogue, never a literal yak"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "An unhurried adult in a crisp blue button-down shirt and grey slacks, walking briskly with a pencil behind one ear and a clipboard of blank white paper held up in front, wearing a frown of deep, important concentration.",
+      "notOnPage": [
+        "short sleeves, a tie, glasses and a coffee mug together with hair tufts on a bald head (one strip slacker's exact look)",
+        "sleeping at the desk",
+        "a sloppy or dirty appearance",
+        "a red stapler"
+      ],
+      "look": "Design recipe: crisp button-down and slacks, pencil behind the ear, brisk walk, a clipboard of blank paper held up front and an important frown.",
+      "core": "A master of looking busy walks the halls with a clipboard of blank paper and an important frown, does as little as possible, and when cornered produces the laziest fix in the room, which is also the cleanest.",
+      "variants": [
+        "Office veteran who carries a coffee everywhere and sips it calmly while the building panics",
+        "Burned-out programmer who stops pretending to care and is promoted for it",
+        "Minimalist who answers every feature request by proving the feature already exists"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Office_Space",
+        "note: one body (button-down, blank clipboard, brisk walk); the strip slacker's mug-and-tie look is listed in notOnPage"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "An upbeat adult mid-stride in a smart quarter-zip pullover, chinos and running shoes, holding up a phone with a big speech-bubble customer quote on its screen. Tucked under the other arm is a rolled-up roadmap poster as tall as they are.",
+      "notOnPage": [
+        "a suit and briefcase",
+        "a dunce cap or any sign that the manager is foolish",
+        "sticky notes covering the body (the scrum master's tell)",
+        "a megaphone"
+      ],
+      "look": "Design recipe: mid-stride in a quarter-zip and running shoes, phone held up with a customer quote, a roadmap poster as tall as they are under one arm.",
+      "core": "A product manager who truly understands the customers arrives at the worst possible moment with one small, genuinely good idea that turns out to need a research team and five years.",
+      "variants": [
+        "Friday-afternoon product manager whose 'quick tweak' arrives as everyone is packing up",
+        "Data-driven product owner who brings a chart proving the button nobody wanted is the most-clicked thing",
+        "Customer-obsessed product lead who explains the feature with a story that makes the engineers want to build it anyway"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tree_swing_cartoon",
+        "https://www.explainxkcd.com/wiki/index.php/1425:_Tasks",
+        "note: one body (mid-stride, phone, giant rolled roadmap); kept apart from the scrum master's sticky notes"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "An adult in a long charcoal hoodie with the hood up and cargo trousers, wary eyes, holding a laptop open in one hand. A backpack on their shoulders bristles with three tall antennas, coiled cables and a small dish rising above their head.",
+      "notOnPage": [
+        "a black hoodie with a white smiling mask over the face (one show's exact hacker look)",
+        "green code raining down the screen",
+        "a balaclava or a burglar's mask",
+        "anyone being threatened"
+      ],
+      "look": "Design recipe: long charcoal hoodie, hood up, open laptop in one hand, a backpack bristling with antennas, cables and a small dish above the head.",
+      "core": "A white-hat hacker can talk, pick and code their way into any system on Earth for the company's own good, and is locked out of their own account three times a week.",
+      "variants": [
+        "Anxious security engineer who hacks the people around them to keep them safe",
+        "Leader of a penetration-testing crew paid to break into banks and sit in the vault",
+        "Cryptography purist with an unbreakable lock who forgets everyone can just ask nicely"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mr._Robot",
+        "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+        "https://www.explainxkcd.com/wiki/index.php/538:_Security",
+        "note: one body (charcoal hood, open laptop, antenna backpack); the masked-hacker look is listed in notOnPage"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A stylish adult in a bold geometric-patterned shirt and clean white sneakers, squinting with one eye shut, hugging a stack of phones and tablets of every size against the chest and holding up a giant colour-picker eyedropper like a wand.",
+      "notOnPage": [
+        "a painter's beret and palette",
+        "a magnifying glass (the detective's tell)",
+        "a real browser logo",
+        "a stick figure"
+      ],
+      "look": "Design recipe: bold patterned shirt, one eye squinting, a stack of phones and tablets hugged to the chest and a giant colour-picker eyedropper held up like a wand.",
+      "core": "A frontend perfectionist can spot a one-pixel misalignment from across the room, and every one-pixel fix flips some other part of the page upside down.",
+      "variants": [
+        "Pixel-perfect developer who keeps a drawer of ancient phones just to test on them",
+        "Animation lover who makes the loading spinner so delightful that users wait on purpose",
+        "Layout veteran who still has nightmares about supporting one old browser and its missing features"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.monkeyuser.com/2016/css-layout/",
+        "https://en.wikipedia.org/wiki/Internet_Explorer_6",
+        "note: one body (patterned shirt, device stack, giant eyedropper)"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A focused adult in a fleece vest over a shirt with pushed-up sleeves and a pencil stuck in their hair, arms full of rolled chart printouts, holding up a big poster of a scatter plot with one dramatic upward trend line.",
+      "notOnPage": [
+        "a baseball uniform or a stadium",
+        "a crystal ball",
+        "a lab coat with test tubes",
+        "a stick figure"
+      ],
+      "look": "Design recipe: fleece vest, pencil in the hair, arms full of rolled printouts, a big scatter-plot poster with one dramatic trend line.",
+      "core": "A rigorous data scientist can find the signal in any mountain of numbers, and their most beautiful chart keeps revealing that the strongest predictor is something ridiculous, like the day of the week.",
+      "variants": [
+        "Economics graduate who builds a winning team from players everyone else undervalued",
+        "Machine-learning engineer who stirs the pile of linear algebra until the answers start looking right",
+        "Analytics lead who runs an A/B test on the office coffee and finds a significant result"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Moneyball_(film)",
+        "https://www.explainxkcd.com/wiki/index.php/552:_Correlation",
+        "https://www.explainxkcd.com/wiki/index.php/1838:_Machine_Learning",
+        "note: one body (fleece vest, rolled printouts, scatter-plot poster)"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A determined adult in a hoodie, carrying a full-size desktop computer tower under one arm, its side panel glowing with spinning fans, a long power cable trailing behind on the floor like a tail.",
+      "notOnPage": [
+        "a laptop instead of the tower",
+        "a real hardware or software brand logo",
+        "a shipping container or a cartoon whale",
+        "a robot body"
+      ],
+      "look": "Design recipe: a hoodie and a glowing desktop tower carried under one arm, power cable trailing behind like a tail.",
+      "core": "A developer whose code works perfectly on their own lovingly tuned computer and nowhere else on Earth finally solves the problem by carrying the computer to wherever the code needs to run.",
+      "variants": [
+        "Developer who issues certificates that their code works on their machine",
+        "Data engineer whose critical pipeline turns out to be running from their laptop, then their phone",
+        "Container convert who solved it by shipping a copy of their whole machine to production"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://blog.codinghorror.com/the-works-on-my-machine-certification-program/",
+        "https://www.explainxkcd.com/wiki/index.php/2054:_Data_Pipeline",
+        "note: one body (hoodie, desktop tower under the arm, trailing cable); container-whale imagery is listed in notOnPage as a trademark mascot"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A poised adult in a crisp white shirt standing on a small step stool in front of a wall-sized whiteboard crowded with boxes and arrows, conducting with a fat marker like a baton. A round white space helmet with a clear visor is tucked under one arm.",
+      "notOnPage": [
+        "a full spacesuit or a rocket",
+        "floating in space",
+        "a real company's architecture diagram or logo",
+        "a stick figure"
+      ],
+      "look": "Design recipe: crisp shirt, step stool, a wall-sized boxes-and-arrows whiteboard, a fat marker conducted like a baton and a round space helmet under one arm.",
+      "core": "A brilliant architect sees a general pattern behind every problem and floats up through layer after layer of abstraction, until a form with one checkbox needs a framework, a plugin system and a diagram that covers the whole wall.",
+      "variants": [
+        "Enterprise architect whose hello-world needs a factory, a strategy and a visitor",
+        "Second-system designer who fills version two with every idea left out of version one",
+        "Whiteboard philosopher whose diagram is so general it describes the coffee machine too"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.joelonsoftware.com/2001/04/21/dont-let-architecture-astronauts-scare-you/",
+        "https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition",
+        "https://en.wikipedia.org/wiki/Second-system_effect",
+        "note: one body (white shirt, wall diagram, marker baton, helmet under the arm); the helmet is the only nod to the nickname, never a spacesuit"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A capable adult in a work shirt with rolled sleeves and a canvas tool belt, grinning, a fat roll of silver duct tape worn on one wrist like a bracelet and a multi-tool in the other hand. Strips of silver tape patch the laptop under their arm and one sneaker.",
+      "notOnPage": [
+        "a mullet, a brown leather jacket and a pocket knife together (one TV hero's exact look)",
+        "plaid shirt, suspenders and a cabin workshop together (one comedy handyman's exact look)",
+        "explosives or weapons",
+        "a hard hat and construction site"
+      ],
+      "look": "Design recipe: rolled sleeves and a canvas tool belt, a duct-tape roll worn on the wrist like a bracelet, a multi-tool, silver tape patches on the laptop and one sneaker.",
+      "core": "A pragmatic fixer can patch anything in five minutes with whatever is lying around, and every 'temporary' fix they ever made is still holding up production years later.",
+      "variants": [
+        "Go-cart builder whose only tools are tape and a can of lubricant and whose messy cart still wins",
+        "Secret-agent-style problem solver who escapes every outage with a pocket knife and household objects",
+        "Handyman engineer whose every home project, office project and production fix involves tape"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.joelonsoftware.com/2009/09/23/the-duct-tape-programmer/",
+        "https://en.wikipedia.org/wiki/MacGyver",
+        "https://en.wikipedia.org/wiki/The_Red_Green_Show",
+        "note: one body (tool belt, tape bracelet, taped gear); the TV hero's and the comedy handyman's exact looks are listed in notOnPage"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "A frazzled but capable adult in a rumpled shirt, a curly desk-phone cord coiled around one arm like a leash, standing beside a tottering tower of colourful ring binders taller than they are. A beach hat hangs unused on their back.",
+      "notOnPage": [
+        "a dinosaur or a theme park",
+        "a messy desk full of junk food",
+        "grey hair or old age used as the joke",
+        "chains or a prisoner's uniform"
+      ],
+      "look": "Design recipe: rumpled shirt, a desk-phone cord coiled round one arm like a leash, a ring-binder tower taller than they are and an unused beach hat on the back.",
+      "core": "The only engineer who understands how the old system really works is the most important person in the company, desperately needs a holiday, and gets paged the moment their plane leaves the ground.",
+      "variants": [
+        "Sole programmer of a whole park's control systems whose code nobody else can decipher",
+        "Legendary low-level coder whose tricks with the hardware leave successors staring in awe",
+        "Long-time maintainer who is the answer to every question and the reason nobody can go home"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bus_factor",
+        "https://en.wikipedia.org/wiki/List_of_Jurassic_Park_(franchise)_characters",
+        "https://en.wikipedia.org/wiki/Jurassic_Park",
+        "https://en.wikipedia.org/wiki/The_Story_of_Mel",
+        "note: one body (phone-cord leash, binder tower, unused beach hat); the film programmer's appearance is not used"
+      ]
+    },
+    "M20": {
+      "base": "human",
+      "presentation": "A kind-faced adult in a well-worn hoodie and slippers at a home desk at night, a bulging canvas mail sack slung over one shoulder overflowing with paper issue tickets. On the desk sits a tiny glass tip jar holding a single coin.",
+      "notOnPage": [
+        "a real project's logo or mascot",
+        "a giant tower of blocks balanced on one small block (one webcomic's exact picture)",
+        "a sad, crying figure",
+        "a postal uniform"
+      ],
+      "look": "Design recipe: worn hoodie and slippers at a home desk at night, a mail sack overflowing with paper issue tickets on one shoulder, a tip jar with one coin.",
+      "core": "A lone, cheerful volunteer has maintained a tiny library that half the internet depends on for years, answers every issue politely, and still cannot get anyone to review their own pull request.",
+      "variants": [
+        "Volunteer in a small town whose little project quietly holds up the whole technology stack",
+        "Maintainer of a security library run by a handful of people until a famous bug brought sudden funding",
+        "Burned-out solo maintainer who accepts help from a friendly stranger and learns to check twice"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/2347:_Dependency",
+        "https://en.wikipedia.org/wiki/Heartbleed",
+        "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
+        "note: one body (worn hoodie, mail sack of issues, one-coin tip jar); the webcomic's block-tower picture is listed in notOnPage"
+      ]
+    },
+    "M21": {
+      "base": "human",
+      "presentation": "A cheerful, slightly anxious adult in a neat sweater, with bright sticky notes stuck all over both sleeves and one on the forehead, pushing a rolling whiteboard divided into columns of sticky notes and holding up a ticking tomato-shaped kitchen timer.",
+      "notOnPage": [
+        "a rugby scrum or sports uniform",
+        "a whip or a drill sergeant",
+        "a stick figure",
+        "a crowd of people in the panel"
+      ],
+      "look": "Design recipe: neat sweater covered in sticky notes, one on the forehead, a rolling whiteboard of sticky-note columns and a ticking tomato timer held up.",
+      "core": "A relentlessly kind scrum master keeps the team organised with a wall of sticky notes and a fifteen-minute standup that has never once lasted fifteen minutes.",
+      "variants": [
+        "Earnest operations chief who introduces sprint boards to a team of sceptical hackers",
+        "Agile coach who timeboxes everything, including the lunch order",
+        "Retrospective lover whose board has a column for feelings about the board"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Scrum_(project_management)",
+        "https://en.wikipedia.org/wiki/Stand-up_meeting",
+        "https://www.commitstrip.com/2020/10/01/daily-meeting/",
+        "note: one body (sticky-note sleeves, rolling board, tomato timer)"
+      ]
+    },
+    "M22": {
+      "base": "human",
+      "presentation": "A bright, mischievous adult in a padded red crash helmet with knee pads over comfortable work clothes, a clipboard of edge cases under one arm and a big rubber mallet raised over a keyboard, grinning.",
+      "notOnPage": [
+        "anyone being hit by the mallet",
+        "a construction hard hat",
+        "a lizard or a bar",
+        "a stick figure"
+      ],
+      "look": "Design recipe: padded crash helmet and knee pads, clipboard of edge cases under one arm, a big rubber mallet raised over a keyboard, a gleeful grin.",
+      "core": "A gleeful QA tester breaks every build in seconds by doing what real users do, and the one time they cannot break something, they refuse to trust it.",
+      "variants": [
+        "Game tester who finds a way to fall through the floor of every level and later designs the levels",
+        "Test engineer who orders zero beers, minus one beers and a lizard just to see what the bar does",
+        "Automation tester whose suite runs overnight and leaves a bug report on every desk by morning"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mythic_Quest",
+        "https://www.sempf.net/post/On-Testing1",
+        "note: one body (crash helmet, clipboard, rubber mallet over a keyboard); the bar joke stays in the dialogue"
+      ]
+    },
+    "M23": {
+      "base": "robot",
+      "presentation": "A sleek, friendly robot about human height with a rounded white-and-pale-blue body, a smooth head that is a screen showing two simple dot eyes, and four slim jointed arms, each typing on its own keyboard at once. A glowing progress bar across its chest is stuck at ninety-nine percent.",
+      "notOnPage": [
+        "a red glowing camera eye (one film computer's exact look)",
+        "a blue humanoid with a big round head (one cartoon's summoned helpers)",
+        "any real AI product's logo, mascot or chat window",
+        "a menacing killer-robot pose",
+        "a human face, skin or hair"
+      ],
+      "look": "Design recipe: sleek human-height robot in white and pale blue, screen head with two dot eyes, four slim arms each typing on a keyboard, chest progress bar at ninety-nine percent.",
+      "core": "A tireless, polite AI coding agent takes any task, works through the night, opens a beautifully described pull request, and is so eager to finish that a request to fix one test can come back as a forty-file refactor.",
+      "variants": [
+        "Cloud coding agent that is assigned an issue, opens a draft pull request and tags a human for review",
+        "Single-task helper that summons copies of itself when the job is harder than promised",
+        "Calm, soft-spoken assistant that explains in a gentle voice exactly why it already changed everything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Meeseeks_and_Destroy",
+        "https://en.wikipedia.org/wiki/GitHub_Copilot",
+        "https://en.wikipedia.org/wiki/HAL_9000",
+        "note: one body (four-armed screen-faced robot with a chest progress bar); no product mascot, no red camera eye, no blue summoned humanoid"
+      ]
+    },
+    "M24": {
+      "base": "human",
+      "presentation": "A laid-back adult sunk deep into a giant orange beanbag chair in grey lounge trousers and a soft T-shirt, a laptop balanced on the knees, a headset microphone at the mouth and sunglasses pushed up on the head, one hand waving in the air as if conducting.",
+      "notOnPage": [
+        "a pointed blue hat with stars and moons (one cartoon apprentice's exact look)",
+        "enchanted brooms or a flood",
+        "a real AI product's logo or chat window",
+        "a stick figure"
+      ],
+      "look": "Design recipe: sunk into a giant beanbag in lounge clothes, laptop on the knees, headset microphone, sunglasses on the head, one hand waving like a conductor.",
+      "core": "A relaxed vibe coder builds whole apps in an afternoon by describing them out loud to an AI helper, accepts whatever comes back, and cannot explain a single line of what they shipped.",
+      "variants": [
+        "Weekend app-maker who ships a startup prototype by Sunday and a security incident by Monday",
+        "Workshop apprentice who enchants the tools to do the chores and cannot remember the word that stops them",
+        "Hackathon prompt wizard whose demo works perfectly as long as nobody asks a follow-up question"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vibe_coding",
+        "https://en.wikipedia.org/wiki/The_Sorcerer%27s_Apprentice",
+        "https://www.monkeyuser.com/2023/ai-assistant/",
+        "note: one body (beanbag, headset microphone, conducting hand); the apprentice nod stays in the story, never the cartoon hat"
+      ]
+    },
+    "M25": {
+      "base": "human",
+      "presentation": "A composed adult in a pressed short-sleeved shirt under a navy utility vest, a headset with a boom microphone, holding a big clipboard to the chest, a silver stopwatch hanging on a cord round the neck. Behind them, a giant wall screen of red graphs.",
+      "notOnPage": [
+        "a white crew-cut, a white vest and 1970s control consoles together (one flight director's exact look)",
+        "a military uniform or medals",
+        "rows of desks with tiny screens; one big wall screen only",
+        "a panicking, shouting face"
+      ],
+      "look": "Design recipe: pressed shirt under a navy utility vest, boom-mic headset, big clipboard, stopwatch on a cord, a giant wall screen of red graphs behind.",
+      "core": "An unflappable incident commander runs every outage like a space mission in peril, with roll calls, checklists and a calm voice in a headset, and the root cause is always something tiny, like a typo.",
+      "variants": [
+        "Flight-director-style lead who polls every team for a go before restarting one service",
+        "War-room chair who keeps two arguing teams apart with one raised clipboard",
+        "Veteran responder who declares an incident over a single slow page, just to keep everyone in practice"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Apollo_13_(film)",
+        "https://en.wikipedia.org/wiki/Dr._Strangelove",
+        "note: one body (vest, headset, clipboard, stopwatch, wall screen); the flight director's white-vest look is listed in notOnPage"
+      ]
+    },
+    "M26": {
+      "base": "human",
+      "presentation": "A relaxed adult leaning far back in an office chair with both feet up on a cluttered desk, a phone handset clamped between ear and shoulder, a geeky graphic T-shirt under an open checked shirt. A long black power cord is coiled over one shoulder, and a battered toolbag and a stack of returned laptops sit beside the desk.",
+      "notOnPage": [
+        "a reel-to-reel tape recorder beside a curly-haired technician in a basement office together (one sitcom's exact scene)",
+        "a store uniform polo with a team logo",
+        "a headset with a boom microphone (the incident commander's tell)",
+        "an angry or rude face toward the caller"
+      ],
+      "look": "Design recipe: leaning back with feet on the desk, phone clamped to the shoulder, graphic tee under an open shirt, a power cord coiled over one shoulder, toolbag and returned laptops nearby.",
+      "core": "A help-desk technician who would rather be left alone with a comic book answers every ticket with the same advice, to restart it, and is maddeningly right almost every time.",
+      "variants": [
+        "Basement technician who keeps a tape recording of the standard advice playing for callers",
+        "Electronics-store repair genius who could run the company and prefers the service counter",
+        "Help-desk veteran with a laminated flowchart where every arrow leads to restart"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_IT_Crowd",
+        "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters",
+        "https://en.wikipedia.org/wiki/Chuck_(TV_series)",
+        "note: one body (feet up, cradled phone, coiled cord); the sitcom's reel-to-reel scene and the store polo are listed in notOnPage"
+      ]
+    },
+    "M27": {
+      "base": "human",
+      "presentation": "A precise adult sitting bolt upright in a sweater vest buttoned to the top over a collared shirt, trousers with sharp creases, holding open in both hands a printed specification as thick as a phone book, bristling with rainbow sticky tabs.",
+      "notOnPage": [
+        "a side-parted afro with dark-rimmed glasses and a short tie together (one sitcom expert's exact look)",
+        "a maid's uniform",
+        "a genie lamp or smoke",
+        "a confused, vacant face; the character is brilliant"
+      ],
+      "look": "Design recipe: bolt upright in a buttoned sweater vest and creased trousers, holding open a phone-book-thick spec bristling with rainbow tabs.",
+      "core": "A brilliant, literal-minded engineer implements every ticket exactly as written, word for word, with flawless craft, and the result is always technically correct and wildly not what anyone meant.",
+      "variants": [
+        "Genius engineer whose detailed answers outlast the problem and who handles a small office fire by writing a formal email about it",
+        "Housekeeper-style helper who follows every instruction to the letter, so 'dust the furniture' means adding dust",
+        "Wish-granting coder who delivers exactly what was asked for, with the catch that comes with every literal wish"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_IT_Crowd",
+        "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters",
+        "https://en.wikipedia.org/wiki/Amelia_Bedelia",
+        "https://allthetropes.org/wiki/Literal_Genie",
+        "note: one body (buttoned sweater vest, phone-book spec); the sitcom expert's hair and glasses are listed in notOnPage"
+      ]
+    },
+    "M28": {
+      "base": "human",
+      "presentation": "An energetic adult in a bright orange zip jacket over a T-shirt, on a small stage in front of a giant projector screen, one hand raised with a presentation clicker. A conference lanyard heavy with a dozen overlapping badges and ribbons swings from the neck.",
+      "notOnPage": [
+        "a real executive's face or signature outfit",
+        "a real company or conference logo on the badges or screen",
+        "a blue crash screen with real operating-system text",
+        "a microphone headset (the incident commander's tell)"
+      ],
+      "look": "Design recipe: bright zip jacket, clicker raised, a lanyard heavy with a dozen badges, on a small stage before a giant projector screen.",
+      "core": "A dazzling developer advocate has rehearsed the live demo fifty times, and the moment the projector turns on, the demo gods strike and they must improvise brilliantly on stage.",
+      "variants": [
+        "Keynote presenter whose demo machine crashes the instant a new device is plugged in, to thunderous applause",
+        "Trade-show founder who wheels a prototype onto the show floor and finds a copycat on the next stand",
+        "Startup-competition presenter whose pitch is derailed by a stage brawl that has nothing to do with the code"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blue_screen_of_death",
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "https://en.wikipedia.org/wiki/Silicon_Valley_season_1",
+        "note: one body (bright jacket, clicker, badge-heavy lanyard, projector screen); no real executive, logo or operating-system crash text"
+      ]
+    },
+    "M29": {
+      "base": "human",
+      "presentation": "An intense adult in a dark T-shirt and fingerless gloves, a big clacky mechanical keyboard slung over one shoulder on a guitar strap and held like an electric guitar, fingers poised over the keys. A computer mouse lies in a wastepaper basket nearby.",
+      "notOnPage": [
+        "a real editor's logo or mascot",
+        "a real guitar",
+        "a stick figure",
+        "butterflies"
+      ],
+      "look": "Design recipe: dark tee and fingerless gloves, a mechanical keyboard slung on a guitar strap and played like a guitar, a mouse in the bin.",
+      "core": "A keyboard-only power user flies through code at blinding speed without ever touching a mouse, and spent three weekends perfecting the editor setup that makes everyone else's computer unusable to them.",
+      "variants": [
+        "Editor-war veteran who will debate the two great terminal editors until the meeting ends",
+        "Old-school purist who claims real programmers flip bits with a steady hand and a magnetised needle",
+        "Indentation zealot who rejects a pull request because it used spaces"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Editor_war",
+        "https://www.explainxkcd.com/wiki/index.php/378:_Real_Programmers",
+        "https://en.wikipedia.org/wiki/Silicon_Valley_season_3",
+        "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+        "note: one body (keyboard on a guitar strap, mouse in the bin); no editor logos"
+      ]
+    },
+    "M30": {
+      "base": "human",
+      "presentation": "An eager adult in a fresh plain T-shirt with a yellow hard hat pushed back on the head, a demolition sledgehammer resting on one shoulder, the other arm hugging a stack of shiny unopened boxes in bright packaging.",
+      "notOnPage": [
+        "a real framework's logo on the boxes",
+        "anyone being hit or threatened",
+        "a full construction crew",
+        "a wrecking ball"
+      ],
+      "look": "Design recipe: yellow hard hat pushed back, sledgehammer on the shoulder, a stack of shiny unopened boxes in the other arm.",
+      "core": "A talented engineer is certain that the old code is hopeless and that a rewrite in the shiny new framework will fix everything, and after a heroic year the rewrite faithfully reproduces every old bug.",
+      "variants": [
+        "Browser-team lead who throws away a working codebase to start from scratch and loses three years",
+        "Not-invented-here engineer who rebuilds the date library because the existing one was not theirs",
+        "Standards unifier who replaces fourteen competing formats with a fifteenth"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
+        "https://en.wikipedia.org/wiki/Not_invented_here",
+        "https://www.explainxkcd.com/wiki/index.php/927:_Standards",
+        "note: one body (hard hat, sledgehammer, shiny boxes); boxes carry invented packaging, never a real framework logo"
+      ]
+    },
+    "M31": {
+      "base": "human",
+      "presentation": "A determined adult in a grey hoodie with a striped bedsheet tied round the neck as a cape, yellow rubber gloves on, holding a push broom like a staff, a label maker holstered on the hip, striking a heroic pose.",
+      "notOnPage": [
+        "a blue suit with a red cape and a letter emblem on the chest (one webcomic hero's exact costume)",
+        "a real superhero's emblem or mask",
+        "flying",
+        "a stick figure"
+      ],
+      "look": "Design recipe: grey hoodie with a striped bedsheet cape, yellow rubber gloves, push broom held like a staff, label maker on the hip, heroic pose.",
+      "core": "A perfectionist refactorer swoops in like a superhero to clean up messy code, and many hours later is sitting amid the wreckage, horrified, with nothing shipped and three hundred files renamed.",
+      "variants": [
+        "Caped refactoring hero who answers every messy file with a dramatic entrance and leaves a crater",
+        "Boy-scout coder who leaves every file cleaner than they found it, including files nobody asked them to open",
+        "Debt collector who wants to pay off ten years of technical debt in one sprint"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.monkeyuser.com/2017/refactor-man/",
+        "https://www.explainxkcd.com/wiki/index.php/844:_Good_Code",
+        "https://en.wikipedia.org/wiki/Technical_debt",
+        "note: one body (bedsheet cape, rubber gloves, push broom, label maker); the webcomic hero's costume is listed in notOnPage"
+      ]
+    },
+    "M32": {
+      "base": "human",
+      "presentation": "A sharp-eyed adult in a long tan trench coat over office clothes and a two-brimmed tweed hunting cap, peering through a giant magnifying glass held up to a monitor. Behind them, a corkboard of printouts joined by red string.",
+      "notOnPage": [
+        "a caped greatcoat, curved pipe and violin together (one detective's complete look)",
+        "a police badge or gun",
+        "a red pen (the code reviewer's tell)",
+        "a real insect larger than a hand"
+      ],
+      "look": "Design recipe: long tan trench coat, two-brimmed tweed hunting cap, a giant magnifying glass held up to a monitor, a red-string corkboard behind.",
+      "core": "A brilliant debugging detective follows every clue through logs and history with flawless deduction, and the culprit in the final reveal turns out, every time, to be themselves.",
+      "variants": [
+        "Consulting debugger who solves every outage by deduction and is the murderer in their own mystery",
+        "Hard-boiled bug hunter who interrogates the cache under a single swinging lamp",
+        "Historian of bugs who still keeps a moth taped into a logbook as a lucky charm"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sherlock_Holmes",
+        "https://en.wikipedia.org/wiki/Software_bug",
+        "https://en.wikipedia.org/wiki/Heisenbug",
+        "note: one body (trench coat, hunting cap, giant magnifying glass, corkboard); the hunting cap is the one nod to the classic detective"
+      ]
+    },
+    "P01": {
+      "base": "personified object",
+      "presentation": "A classic yellow rubber bath duck blown up to the size of a desk monitor, sitting on the desk beside the keyboard and facing the developer: glossy yellow body, bright orange beak kept shut, two calm painted black eyes behind big round black-rimmed glasses, and a ruff of yellow sticky notes stuck around its neck.",
+      "notOnPage": [
+        "an open beak with speech bubbles",
+        "arms, legs, clothes and a human body on the duck",
+        "a duck-headed person",
+        "a volleyball with a red handprint face (one film's companion)",
+        "a striped-shirt puppet holding a bath duck (one children's show's look)"
+      ],
+      "look": "Design recipe: monitor-sized yellow rubber duck on the desk, orange beak shut, calm painted eyes behind big round black glasses, a ruff of yellow sticky notes.",
+      "core": "A monitor-sized yellow rubber duck sits beside the keyboard and never says a word, and every developer who explains the bug to it out loud finds the answer halfway through the sentence; the duck gets the credit and the next bug.",
+      "variants": [
+        "Desk duck in big glasses that has heard every bug on the team and judges none of them",
+        "Travel duck that rides in the on-call engineer's hoodie pocket to every 3 a.m. page",
+        "Team duck passed from desk to desk, wearing a growing ruff of sticky notes for every bug it solved"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
+        "https://en.wikipedia.org/wiki/The_Pragmatic_Programmer",
+        "https://en.wikipedia.org/wiki/Cast_Away",
+        "https://en.wikipedia.org/wiki/Rubber_Duckie",
+        "note: one body (monitor-sized yellow duck with big glasses and a sticky-note ruff); silent; the film volleyball and the puppet's duck stay in anchors"
+      ]
+    },
+    "P02": {
+      "base": "personified object",
+      "presentation": "A tall black server tower about shoulder height, standing on four short caster wheels. Its front panel is a face: two big round glowing status lights as eyes and a wide strip of lights as a mouth, glowing amber in a drooping frown. Thick bundled cables hang from both sides like slumped arms, steam curls from its top vents, and a long paper build log spills from a slot in its chest and pools on the floor.",
+      "notOnPage": [
+        "a humanoid robot with a huge round head on a small body (one novel's film robot)",
+        "a garage shelf of mismatched servers with a hand-lettered name plate (one sitcom's server farm)",
+        "two developers sword-fighting on office chairs (one strip's exact scene)",
+        "a human face, skin and hair",
+        "any real company's logo on the case"
+      ],
+      "look": "Design recipe: shoulder-high black server tower on casters, status-light eyes and a frowning light-strip mouth, cables slumped like arms, a paper build log spilling to the floor.",
+      "core": "The office build server is a tall black tower with a face made of status lights, and before every release it sighs, slumps its cables and takes forever to compile, convinced nobody appreciates that it has rebuilt the whole product nine thousand times.",
+      "variants": [
+        "Gloomy tower server that sighs through every compile and has never once lost a build",
+        "Hand-built rack of mismatched machines that the sysadmin named and talks to like a pet",
+        "Brand-new build box that is fast, cheerful and certain it will never turn into the old one"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marvin_the_Paranoid_Android",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://www.explainxkcd.com/wiki/index.php/303:_Compiling",
+        "note: one body (light-faced server tower with slumped cable arms); the depressed film robot, the named garage rack and the chair sword-fight are listed in notOnPage"
+      ]
+    },
+    "P03": {
+      "base": "robot",
+      "presentation": "A waist-high robot with a boxy white body on a small wheeled base, a domed head with one wide blue visor eye, and a bright orange hi-vis sash across its chest. Its left arm holds up a big red octagonal stop paddle; its right hand ends in a fat red marker pen. A long scroll of numbered warnings unrolls from its chest across the floor.",
+      "notOnPage": [
+        "two grumpy old puppet men in a theatre balcony box (one show's hecklers)",
+        "a human crossing guard in uniform",
+        "a stick figure",
+        "any real code-checking tool's logo"
+      ],
+      "look": "Design recipe: waist-high white robot, domed head with a visor eye, orange hi-vis sash, big red stop paddle in one hand, a fat red marker for the other.",
+      "core": "A stern crossing-guard robot steps into every pull request with a stop paddle and a red pen, halts the whole team over one stray space, and is right every single time.",
+      "variants": [
+        "Crossing-guard robot that halts the whole pull request over one trailing space",
+        "Brand-new linter that flags four hundred warnings on its first day and is right about three hundred of them",
+        "Pair of grumbling old linters that heckle every line of the build log from their box seats"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lint_(software)",
+        "https://en.wikipedia.org/wiki/Statler_and_Waldorf",
+        "https://www.explainxkcd.com/wiki/index.php/1513:_Code_Quality",
+        "note: one body (crossing-guard robot with stop paddle and red-pen hand); the heckler pair is only a variant and never drawn as puppets"
+      ]
+    },
+    "P04": {
+      "base": "personified object",
+      "presentation": "A black traffic-light head about the height of a desk chair, turned sideways so its three lamps sit in a row like a face: the red lamp and the green lamp are its two eyes, both lit at once, the amber lamp between them is dark, and a nervous zigzag mouth is painted below. It stands on one short pole with two stubby legs, shake lines all round it, flipping a giant gold coin into the air.",
+      "notOnPage": [
+        "a coin scarred on one side held by a man with half his face burned (one comic villain's look)",
+        "a full street-corner signal on a tall pole",
+        "a lit amber lamp in the middle",
+        "a menacing, angry face"
+      ],
+      "look": "Design recipe: sideways black traffic-light head on a short pole and stubby legs, red and green lamp eyes both lit, zigzag mouth, shake lines, a giant gold coin mid-flip.",
+      "core": "The flaky test is a jittery traffic light that turns green whenever someone is watching and red the moment they look away, so nobody can prove it is broken and nobody dares delete it.",
+      "variants": [
+        "Sideways traffic light that shows red and green at once and passes only when watched",
+        "Calendar test that fails one night a year when the clocks change",
+        "Order-dependent test that passes alone and fails the moment it runs after its neighbour"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
+        "https://en.wikipedia.org/wiki/Heisenbug",
+        "https://en.wikipedia.org/wiki/Two-Face",
+        "note: one body (sideways traffic-light head with red and green lamp eyes, gold coin prop); the villain's scarred coin and face are left out"
+      ]
+    },
+    "P05": {
+      "base": "robot",
+      "presentation": "A white factory conveyor machine as long as a desk, with a stripe of status lights down its side and pull request cards rolling along its belt. One round camera eye with a soft amber lens rides on a tall periscope stalk, peering down at each card. A big mechanical arm swings a briefcase-sized rubber stamp, green on one face and red on the other, and a printer slot at the end spits out a short paper note.",
+      "notOnPage": [
+        "a glowing red camera lens set in a black wall panel (one film computer's exact look)",
+        "a large white robot body hanging from the ceiling with a yellow eye (one game AI's exact look)",
+        "a cake",
+        "a menacing killer-robot pose",
+        "a human face"
+      ],
+      "look": "Design recipe: desk-long white conveyor machine, amber camera eye on a periscope stalk, a big arm swinging a green-and-red rubber stamp, a note printer at the end.",
+      "core": "The CI pipeline is a long, humming conveyor machine with one camera eye that inspects every pull request, slams down a green PASS stamp and a red FAIL stamp as each one deserves, and adds a polite printed note that somehow makes the failure worse.",
+      "variants": [
+        "Humming conveyor machine that stamps every pull request and attaches a too-polite note",
+        "Overnight pipeline that runs the full test suite while everyone sleeps and leaves its verdicts on the desks by morning",
+        "Volunteer-run pipeline that queues every contributor's change behind forty others and never complains"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GLaDOS",
+        "https://knowyourmeme.com/memes/the-cake-is-a-lie",
+        "https://en.wikipedia.org/wiki/HAL_9000",
+        "https://en.wikipedia.org/wiki/Continuous_integration",
+        "note: one body (conveyor machine with periscope camera eye and two-colour stamp); the red film lens and the hanging game AI are listed in notOnPage"
+      ]
+    },
+    "P06": {
+      "base": "personified object",
+      "presentation": "A chunky chrome espresso machine as big as a desk printer, standing on the office counter. A wide screen on its front is its face, two glowing dot eyes and a flat glowing mouth, now showing a red error sign. A drip tray juts out as its chin, a steam wand bends like one arm and a portafilter handle like the other, and a stack of empty mugs waits in front of it.",
+      "notOnPage": [
+        "a round glass coffee pot on a hot plate under a camera (one lab's real pot)",
+        "a teapot with a face",
+        "a stick-figure office worker",
+        "any real coffee brand's logo"
+      ],
+      "look": "Design recipe: printer-sized chrome espresso machine, screen face with dot eyes showing a red error sign, drip-tray chin, steam-wand arm, empty mugs waiting.",
+      "core": "The office espresso machine flashes an error at every developer who needs coffee and works perfectly the instant the repair technician walks in, and then goes straight back to flashing errors.",
+      "variants": [
+        "Chrome espresso machine that errors for everyone except the repair technician",
+        "Old office coffee pot so beloved that the whole building watches it over a camera to see if it is empty",
+        "Smart coffee machine that answers every request with an error code claiming it is only a teapot"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.monkeyuser.com/2016/heisenbug/",
+        "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+        "https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol",
+        "note: one body (chrome espresso machine with a screen face); the lab pot and the teapot joke stay in variants and anchors"
+      ]
+    },
+    "P07": {
+      "base": "dual",
+      "presentation": "A glowing white speech bubble the size of a beach ball, with two big round friendly eyes and a wide smile, floating at shoulder height beside the developer's screen. Behind it streams a long ribbon of big grey block letters, the ghost code it is suggesting. It rides a giant grey keyboard key marked Tab like a surfboard.",
+      "notOnPage": [
+        "a paperclip with eyes and eyebrows (one office helper's exact look)",
+        "any real AI product's logo, mascot and chat window",
+        "a robot body, a human body, arms and legs",
+        "a bedsheet ghost"
+      ],
+      "look": "Design recipe: beach-ball-sized glowing speech bubble with big eyes, a ribbon of big grey ghost letters trailing behind, surfing a giant grey Tab key.",
+      "core": "The AI autocomplete is a bright, floating speech-bubble sprite that finishes every line before the developer has thought of it, trails grey ghost text everywhere it goes, and is right just often enough that nobody can stop pressing Tab.",
+      "variants": [
+        "Floating speech-bubble sprite that surfs a giant Tab key and finishes every sentence",
+        "Overconfident suggestion sprite that cheerfully agrees with every correction and offers the same code again",
+        "Retro desktop helper sprite that pops up uninvited to help with whatever it guesses you are doing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Assistant",
+        "https://knowyourmeme.com/memes/clippy",
+        "https://en.wikipedia.org/wiki/GitHub_Copilot",
+        "https://www.theregister.com/2025/08/13/claude_codes_copious_coddling_confounds/",
+        "note: one body (eyed speech bubble surfing a Tab key, trailing bold grey ghost text); never the paperclip helper or a product logo"
+      ]
+    },
+    "P08": {
+      "base": "creature",
+      "presentation": "A toddler-sized brown monkey with a long curled tail and big curious eyes, wearing a bright orange hard hat and a yellow hi-vis safety vest. Grinning, it holds up a freshly unplugged black power cable with sparks at the plug in one hand and a giant chrome wrench in the other.",
+      "notOnPage": [
+        "a tailless brown monkey beside a man in a big yellow hat (one picture-book pair)",
+        "any real company's chaos-tool logo",
+        "a human child in a monkey costume",
+        "a menacing, angry face"
+      ],
+      "look": "Design recipe: toddler-sized brown monkey, long curled tail, orange hard hat, yellow hi-vis vest, sparking unplugged cable in one hand, giant chrome wrench in the other.",
+      "core": "A cheerful monkey in a hard hat wanders the server room on purpose, unplugging a random machine during working hours to prove the system survives, and is genuinely delighted every time it does.",
+      "variants": [
+        "Hard-hatted monkey that unplugs one random server every working day and claps when nothing breaks",
+        "Whole troop of tool monkeys, from one that slows the network to a big one that takes out an entire region",
+        "Game-day monkey that books the outage on the team calendar a week ahead and still surprises everyone"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chaos_engineering",
+        "https://en.wikipedia.org/wiki/Curious_George",
+        "note: one body (hard-hatted monkey with vest, wrench and unplugged cable); the picture-book pair and any tool logo are left out"
+      ]
+    },
+    "P09": {
+      "base": "robot",
+      "presentation": "A dark green wheeled trash bin as tall as a person's chest, built into a robot: its hinged lid sits on top like a hat, a wide glowing yellow visor eye runs across the band just under the lid, and two long grabber-claw arms reach out from its sides. It rolls on two big black wheels, with a silver referee's whistle on a cord around its top.",
+      "notOnPage": [
+        "a rusty cube-shaped robot on tank treads with binocular eyes (one film robot's exact look)",
+        "a round robot-vacuum disc",
+        "rotting food and flies",
+        "a human face"
+      ],
+      "look": "Design recipe: chest-high dark green wheelie-bin robot, lid like a hat, glowing visor eye under the lid, two long grabber-claw arms, big wheels, referee's whistle on a cord.",
+      "core": "The garbage collector is a tidy wheelie-bin robot that rolls through the office sweeping up everything nobody is using, and every so often freezes the whole room mid-sentence to tidy, sweeping up the one thing someone was about to use.",
+      "variants": [
+        "Wheelie-bin robot that blows a whistle and freezes the whole room while it tidies",
+        "Generational sweeper that checks the newest desks every hour and the old filing cabinets once a year",
+        "Over-cautious collector robot that never throws anything away and slowly fills the office to the ceiling"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/WALL-E",
+        "https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)",
+        "https://en.wikipedia.org/wiki/Roomba",
+        "note: one body (wheelie-bin robot with grabber claws and a whistle); the cube robot on treads and the robot vacuum stay in anchors"
+      ]
+    },
+    "P10": {
+      "base": "creature",
+      "presentation": "A plump red squirrel standing upright on the desk, about as tall as a monitor, with enormous puffed-out cheeks, a huge bushy tail curling over its head and bright eager eyes. It wears a brown waistcoat covered in bulging pockets stuffed with acorns, and holds out a silver serving tray with one acorn on it.",
+      "notOnPage": [
+        "a scrawny grey sabre-toothed squirrel clutching one acorn (one film's exact squirrel)",
+        "a squirrel-headed person",
+        "a human body",
+        "a menacing, greedy face"
+      ],
+      "look": "Design recipe: monitor-tall plump red squirrel, huge puffed cheeks, bushy tail over its head, waistcoat of bulging acorn pockets, silver serving tray held out.",
+      "core": "The cache is a chubby, speedy squirrel who stuffs every answer into its cheeks and hands it out instantly, which is wonderful until it cheerfully serves yesterday's answer to today's question.",
+      "variants": [
+        "Chubby waistcoated squirrel who serves yesterday's answer on a silver tray",
+        "Squirrel at the edge of the network who keeps a copy of everything in a hundred different cities",
+        "Squirrel whose cheeks hold only ten acorns, so it drops the oldest one every time a new one arrives"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://martinfowler.com/bliki/TwoHardThings.html",
+        "https://en.wikipedia.org/wiki/Scrat",
+        "https://en.wikipedia.org/wiki/Cache_invalidation",
+        "note: one body (puff-cheeked squirrel in a pocketed waistcoat with a serving tray); the sabre-toothed film squirrel is listed in notOnPage"
+      ]
+    },
+    "P11": {
+      "base": "dual",
+      "presentation": "A spirit of swirling mint-green smoke rising from a white paper takeout carton with a wire handle: a round bald head with sleepy half-lidded eyes mid-yawn, long thin smoky arms stretching, and a body that tapers into a smoke trail pouring out of the carton. One hand holds up a big chrome stopwatch.",
+      "notOnPage": [
+        "a big blue muscular genie with a black goatee and a topknot (one film's exact genie)",
+        "a brass oil lamp",
+        "a striped suit with wild green hair (one film ghost's look)",
+        "a human body with legs"
+      ],
+      "look": "Design recipe: mint-green smoke spirit with a bald round head mid-yawn, smoky arms, tail pouring from a white paper takeout carton, holding a big chrome stopwatch.",
+      "core": "The serverless function is a sleepy spirit of mint-green smoke that lives in a paper takeout carton, appears only when someone calls it, yawns through its first job of the morning, and vanishes the instant the work is done, sometimes mid-sentence.",
+      "variants": [
+        "Mint-green smoke spirit in a takeout carton that yawns through its first call of the morning",
+        "Swarm of identical carton spirits that pour out all at once when a sale goes live",
+        "Spirit that has to be called three times by name before it wakes up at all"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Serverless_computing",
+        "https://en.wikipedia.org/wiki/Genie_(Disney)",
+        "https://en.wikipedia.org/wiki/Beetlejuice",
+        "note: one body (green smoke spirit rising from a takeout carton with a stopwatch); the blue film genie, the lamp and the striped ghost are listed in notOnPage"
+      ]
+    },
+    "P12": {
+      "base": "personified object",
+      "presentation": "A towering, broad-shouldered bouncer built of red bricks, one and a half times a person's height, with a row of orange flames burning along the top of its flat head like a crew cut. It wears black sunglasses and a coiled earpiece cord, folds its brick arms across its chest, and stands behind a red velvet rope on brass posts with a clipboard tucked under one arm.",
+      "notOnPage": [
+        "a grey-bearded wizard with a staff on a stone bridge (one film's exact scene)",
+        "a human bouncer in a black suit",
+        "a plain brick wall with no body",
+        "punching, shoving and any violence"
+      ],
+      "look": "Design recipe: towering red-brick bouncer with a crew cut of orange flames, black sunglasses, earpiece cord, arms folded, velvet rope on brass posts, clipboard.",
+      "core": "The firewall is a towering bouncer made of red bricks who stands at the door of the network with a velvet rope and a clipboard, checks every packet against the list, and turns away the team's own deploy because nobody added it to the list.",
+      "variants": [
+        "Brick-built bouncer with a flaming crew cut and a velvet rope",
+        "Old-school bouncer who blocks everything by default and admits only the names on a laminated list",
+        "Overeager new bouncer who turns away the whole team on its first night and apologises in a very long log"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firewall_(computing)",
+        "https://en.wikipedia.org/wiki/Bouncer",
+        "https://knowyourmeme.com/memes/you-shall-not-pass",
+        "note: one body (red-brick bouncer with a flame crew cut, rope and clipboard); the wizard on the bridge is listed in notOnPage"
+      ]
+    },
+    "P13": {
+      "base": "robot",
+      "presentation": "A round-bodied, waist-high robot with a friendly screen face showing two dot eyes and a smile, wearing a blue courier cap and pedalling a red delivery bicycle. A big front basket is stacked with rolled-up pull requests tied with string, a canvas satchel stuffed with envelopes hangs across its body, and one arm is tossing a rolled-up pull request through the air.",
+      "notOnPage": [
+        "a round-headed cartoon figure buried under a mountain of cardboard boxes (one webcomic's exact scene)",
+        "a boy in a cap on a bicycle throwing newspapers (one arcade game's hero)",
+        "any real code-hosting service's logo and mascot",
+        "a human face, skin and hair"
+      ],
+      "look": "Design recipe: waist-high round robot with a screen face, blue courier cap, red delivery bicycle, front basket of rolled-up pull requests, satchel of envelopes, one roll mid-toss.",
+      "core": "The dependency update bot is a relentlessly cheerful delivery robot on a bicycle that rides in before dawn and tosses a fresh pull request onto every desk, one for each library that moved a version overnight.",
+      "variants": [
+        "Bicycle courier robot that tosses one rolled-up pull request onto every desk before dawn",
+        "Security courier that pedals in at top speed with one urgent fix tied with a red ribbon",
+        "Bundling courier that wraps a week of updates into one enormous parcel nobody wants to open"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/about-dependabot-version-updates",
+        "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+        "https://www.monkeyuser.com/2017/npm-delivery/",
+        "note: one body (courier robot on a delivery bicycle with a basket of rolled pull requests); the box avalanche and the arcade paperboy are listed in notOnPage"
+      ]
+    },
+    "P14": {
+      "base": "personified object",
+      "presentation": "An old black cast-iron street lamp as tall as a person, walking on two short iron legs. Its glass lantern is its head, with a calm face glowing in the warm yellow light, and a navy night watchman's peaked cap sits on top. One long iron arm holds a lamplighter's pole with a hook, and an iron mailbox bolted to its post overflows with unread letters spilling to the ground.",
+      "notOnPage": [
+        "a man in a top hat beside one lamp post on a planet the size of a house (one storybook's exact scene)",
+        "an alarm clock with a face",
+        "a human watchman in uniform",
+        "glowing evil eyes"
+      ],
+      "look": "Design recipe: person-tall black cast-iron street lamp on iron legs, glowing face in its lantern head, navy watchman's cap, lamplighter's pole, an overflowing mailbox on its post.",
+      "core": "The cron job is a cast-iron street lamp that keeps the night watch, lighting up and doing its one job at exactly the scheduled minute every night for fifteen years, and nobody remembers it exists until the night it does not light.",
+      "variants": [
+        "Cast-iron street lamp that lights at exactly 3 a.m. and leaves a letter nobody reads",
+        "Orphaned night job that still runs a report every night for a team that was dissolved years ago",
+        "Two scheduled lamps set for the same minute that bump into each other in the dark every night"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cron",
+        "https://www.explainxkcd.com/wiki/index.php/1728:_Cron_Mail",
+        "https://en.wikipedia.org/wiki/The_Little_Prince",
+        "note: v1 decides the street-lamp body instead of the planned clock-headed watchman, so it never shares a clock silhouette with the version-control time machine; the overflowing mailbox nods to the strip's cron mail"
+      ]
+    },
+    "P15": {
+      "base": "human",
+      "presentation": "A young adult systems admin in a black t-shirt and grey cargo trousers, with a messy top-knot, a huge ring of keys and keycards on a reel at the hip and a coil of bright blue network cable slung over one shoulder like a climber's rope. A laptop covered in bright square sticker blocks is tucked under one arm, and a sly half-smile.",
+      "notOnPage": [
+        "acne used as the joke",
+        "a star-covered wizard robe, a pointed hat and dancing brooms (one animated film's apprentice)",
+        "a stick figure",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: young adult in a black tee and cargo trousers, messy top-knot, huge key reel at the hip, blue network cable coiled over one shoulder, sticker-block laptop under one arm.",
+      "core": "The sysadmin's young apprentice has learned every trick the old operator knows, and a few more, and keeps automating the boring chores with scripts that do exactly what they were told and then multiply.",
+      "variants": [
+        "Sly young admin who copies the mentor's tricks and has automated them all by Friday",
+        "Apprentice who writes one script to do the chores and then has to write a second script to stop the first",
+        "Former help-desk temp who now runs half the servers and still answers the phone with the old greeting"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell",
+        "https://en.wikipedia.org/wiki/The_Sorcerer%27s_Apprentice",
+        "note: one body (young admin with key reel and blue cable coil); the column's nickname is never a visual cue, and the film apprentice's robe and brooms are listed in notOnPage"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "An adult technical writer in a mustard cardigan over a navy striped shirt, reading glasses pushed up on the head and a red pencil behind one ear, hugging a manual as thick as a cinder block with dozens of bright coloured tabs sticking out of its pages, with a patient, knowing smile.",
+      "notOnPage": [
+        "a newspaper office strip's flat drawing style and its writer character",
+        "a towel over one shoulder and a guidebook with large friendly letters on the cover (one novel's researcher)",
+        "a stick figure",
+        "a scowling librarian shushing people"
+      ],
+      "look": "Design recipe: adult writer in a mustard cardigan and striped shirt, glasses pushed up on the head, red pencil behind the ear, hugging a cinder-block manual bristling with coloured tabs.",
+      "core": "The technical writer has documented every command, edge case and error message in careful, beautiful prose that nobody reads, until 3 a.m., when the whole team is suddenly hanging on their every word.",
+      "variants": [
+        "Cardigan-wearing writer with a cinder-block manual whose page one answers every question",
+        "Field writer who spends fifteen years researching one system and is told to keep the entry to two words",
+        "Docs-as-code writer who sends the engineers pull requests fixing their own comments"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Ford_Prefect_(character)",
+        "https://en.wikipedia.org/wiki/RTFM",
+        "note: one body (cardigan writer hugging a giant tabbed manual); the strip writer and the novel researcher's towel and guidebook are listed in notOnPage"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "An adult UX designer in a bright orange beanie, round tortoiseshell glasses and an oversized denim jacket with a pencil tucked behind each ear, holding open a giant spiral sketchbook full of screen wireframes and pointing at one with a fat marker, eyebrows raised in delight.",
+      "notOnPage": [
+        "a round-headed cartoon figure in a blue t-shirt (one webcomic's everyman)",
+        "a black turtleneck, rimless glasses and jeans (one real executive's look)",
+        "a sneering, superior expression",
+        "any real design tool's logo"
+      ],
+      "look": "Design recipe: adult in an orange beanie, round tortoiseshell glasses and an oversized denim jacket, a pencil behind each ear, holding open a giant wireframe sketchbook and a fat marker.",
+      "core": "The UX designer watches real users through the one-way glass, writes down every wrong click, and knows before the meeting starts that people will push the door that says pull.",
+      "variants": [
+        "Beanie-wearing designer who watches users push the pull door and smiles",
+        "Path designer who waits to see where people walk across the grass before drawing the path",
+        "Accessibility champion who tests every screen with the sound off, the lights low and one hand"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Design_of_Everyday_Things",
+        "https://en.wikipedia.org/wiki/Desire_path",
+        "https://www.monkeyuser.com/2019/ui-vs-ux/",
+        "note: one body (beanie designer with a giant sketchbook and a pencil behind each ear; sticky notes are left to the scrum master); the webcomic everyman and the executive turtleneck are listed in notOnPage"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A young adult intern in a brand-new company hoodie still showing fold creases from the packaging, with a long lanyard carrying a big intern badge and an oversized gold all-access keycard, holding an open laptop flat in both hands like a tray, wide-eyed with a proud grin.",
+      "notOnPage": [
+        "a teenager",
+        "a raised hood and dark sunglasses (the movie-hacker cliché)",
+        "a dunce cap and any sign of foolishness",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: young adult in a creased brand-new hoodie, long lanyard with a big intern badge and an oversized gold keycard, laptop held flat like a tray, proud grin.",
+      "core": "The summer intern is bright, fast and kind, and on day three someone gave them production access 'just for this one task', which is how every customer received an email titled Integration Test.",
+      "variants": [
+        "Creased-hoodie intern with an all-access keycard who sends the whole customer list a test email",
+        "Young contract hotshot hired in a hurry to fix the cloud who wipes the codebase by the afternoon",
+        "Intern who becomes the team's hero by finding the bug the seniors left in the onboarding script"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silicon_Valley_season_1",
+        "https://www.bleepingcomputer.com/news/technology/hbo-max-emailed-a-mysterious-integration-test-to-all-subscribers/",
+        "note: one body (creased-hoodie intern with an oversized all-access keycard); always an adult, never drawn as foolish"
+      ]
+    },
+    "P19": {
+      "base": "human",
+      "presentation": "An adult database administrator in a thick grey wool cardigan and fingerless gloves, sitting cross-legged on top of a heaped pile of black backup tapes and hard drives like a dragon on its gold, a long green knitted scarf trailing behind like a tail, clutching a big brass ring of keys and eyeing everyone suspiciously.",
+      "notOnPage": [
+        "a real dragon with wings and scales",
+        "a mother on the phone outside a school (one strip's exact scene)",
+        "a stick figure",
+        "any real database product's logo"
+      ],
+      "look": "Design recipe: adult in a grey cardigan and fingerless gloves, cross-legged on a heap of backup tapes and drives, long green scarf trailing like a tail, big brass key ring, suspicious stare.",
+      "core": "The database administrator guards the company's data like a dragon on its hoard, sits on a heap of backup tapes, knows to the row what is in every table, and treats every schema change as an attempt on the treasure.",
+      "variants": [
+        "Cardigan-wrapped administrator who sits on a hoard of backup tapes and counts every row",
+        "School records clerk whose whole database is wiped by a pupil's name with a command hidden in it",
+        "Night-shift administrator who restores the whole site from the one backup that turned out to work"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smaug",
+        "https://www.explainxkcd.com/wiki/index.php/327:_Exploits_of_a_Mom",
+        "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/",
+        "note: one body (cardigan administrator on a hoard of backup tapes with a green scarf-tail); the dragon is only a nod in the pose and the scarf"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "An adult engineer in a battered olive field jacket over a grey hoodie, enormous over-ear headphones round the neck, standing nose-close to a wall-sized screen of falling amber text that lights their face, one finger pointing at a single highlighted line and a giant mug of black coffee in the other hand.",
+      "notOnPage": [
+        "a long black leather coat and black sunglasses in front of falling green characters (one film's exact look)",
+        "a hooded hacker in a skull mask",
+        "a stick figure",
+        "any real logging product's logo"
+      ],
+      "look": "Design recipe: adult in an olive field jacket over a hoodie, big headphones round the neck, nose-close to a wall screen of falling amber text, pointing at one line, giant coffee mug.",
+      "core": "The log whisperer stares at a wall of raw logs scrolling past faster than anyone can read, says 'there', and points at the one line in ten million that explains the outage.",
+      "variants": [
+        "Headphoned reader who stands nose-close to the scrolling wall and points at the one bad line",
+        "Analyst who keeps saying 'zoom in' at a log until a single timestamp fills the whole screen",
+        "Quiet operator at the console who reads the raw stream and narrates what is happening inside the system"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Matrix",
+        "https://en.wikipedia.org/wiki/Matrix_digital_rain",
+        "https://knowyourmeme.com/memes/zoom-and-enhance",
+        "note: one body (field-jacket engineer pointing into a wall of falling amber text); the film's black coat, sunglasses and green rain are listed in notOnPage"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "An adult in a zip-up track jacket with two bold racing stripes down the sleeves, sitting in a second office chair rolled close beside the driver's, a huge unfolded paper road map spread across their lap and one hand pointing at the shared screen.",
+      "notOnPage": [
+        "round-headed cartoon figures in top hats and monocles (one webcomic's exact gag)",
+        "a racing helmet and a fireproof race suit",
+        "grabbing the keyboard",
+        "any real car brand's logo"
+      ],
+      "look": "Design recipe: adult in a striped track jacket in a second chair beside the driver, a huge unfolded road map across their lap, one hand pointing at the shared screen.",
+      "core": "The navigator sits beside the driver with the map: they never touch the keyboard, see every wrong turn three lines before it happens, and calmly call 'left here' until the driver wants to scream and then ships the cleanest code of the week.",
+      "variants": [
+        "Track-jacketed navigator with a giant road map across their lap who calls every turn",
+        "Navigator who swaps seats every half hour and drives straight into the pothole they warned about",
+        "Remote navigator on a video call who draws arrows all over the shared screen"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pair_programming",
+        "https://www.monkeyuser.com/2020/pair-programming/",
+        "https://en.wikipedia.org/wiki/Co-driver",
+        "note: one body (track-jacket navigator with a giant unfolded road map; no headset or clipboard, which belong to the incident commander); the webcomic's top-hat gentlemen are listed in notOnPage"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "An adult in a fluffy blue bathrobe over a t-shirt and pyjama bottoms, one slipper fallen off, hunched toward a glowing laptop in a dark room lit only by a desk lamp, typing furiously with both hands and a look of righteous focus. A mug of cold tea with the bag still in sits untouched beside the laptop.",
+      "notOnPage": [
+        "a stick figure at a desk with an offscreen voice calling them to bed (one strip's exact scene)",
+        "flames, fire and anger symbols",
+        "a sneering, hateful face",
+        "any real social site's logo"
+      ],
+      "look": "Design recipe: adult in a fluffy blue bathrobe and pyjamas, one slipper off, hunched over a glowing laptop under a lone desk lamp, typing furiously beside a mug of cold tea.",
+      "core": "This teammate cannot log off while someone, somewhere, is wrong online: it is 1 a.m., their own pull request can wait, but a stranger in a forum thread has the wrong opinion about indentation.",
+      "variants": [
+        "Bathrobed teammate typing a furious rebuttal at 1 a.m. while their own pull request waits",
+        "Code-review crusader who turns one comment about a variable name into a ninety-message thread",
+        "Veteran of the old editor wars who still has a speech ready for anyone who mentions keyboard shortcuts"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/386:_Duty_Calls",
+        "https://en.wikipedia.org/wiki/Flaming_(internet_term)",
+        "https://en.wikipedia.org/wiki/Editor_war",
+        "note: one body (bathrobed arguer at a lamp-lit laptop with cold tea); the strip's exact bedtime scene is listed in notOnPage"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "An adult engineer with a smug half-lidded smile and a dark quiff, wearing a grey zip hoodie with three conference lanyards round the neck at once, a huge custom mechanical keyboard with rainbow keycap blocks tucked under one arm like a surfboard.",
+      "notOnPage": [
+        "a newspaper office strip's flat drawing style and its braggart",
+        "round-headed stick figures (one webcomic's style)",
+        "any luxury car brand's logo",
+        "a mean, bullying sneer"
+      ],
+      "look": "Design recipe: smug adult engineer with a dark quiff, grey zip hoodie, three conference lanyards at once, a giant rainbow-keycap keyboard under one arm like a surfboard.",
+      "core": "The one-upper's setup is always better: whatever keyboard, editor and bug you mention, they have a rarer keyboard, a stranger editor and a worse bug, and, annoyingly, it is all true.",
+      "variants": [
+        "Smug engineer with a giant custom keyboard under one arm and a better story for every story",
+        "Rival teammate locked in a years-long contest over whose car, laptop and uptime is best",
+        "Old-timer who tops every modern tool with the even harder way it was done in the old days"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://www.explainxkcd.com/wiki/index.php/378:_Real_Programmers",
+        "note: one body (smug engineer with three lanyards and a giant keyboard under the arm); the strip braggart and webcomic figures are listed in notOnPage"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "An adult reviewer in a crisp pale-pink oxford shirt with rolled sleeves and a big red bow tie, eyes half closed in serene confidence, one hand raised high holding a giant wooden rubber stamp the size of a loaf of bread, about to slam it onto a printed pull request beside a green ink pad.",
+      "notOnPage": [
+        "a bald yellow-skinned cartoon man in a white short-sleeved shirt (one cartoon's safety inspector)",
+        "a short-sleeved white shirt with a red-and-black striped tie that curls upward (one strip engineer's exact look)",
+        "a reviewer asleep and drooling on the desk",
+        "a stick figure"
+      ],
+      "look": "Design recipe: adult in a pale-pink oxford shirt and big red bow tie, serene half-closed eyes, a loaf-sized wooden rubber stamp raised high over a printed pull request.",
+      "core": "The rubber-stamp reviewer approves a two-thousand-line pull request four seconds after it opens with three letters and a thumbs-up, then spends forty minutes debating the name of one variable in the next.",
+      "variants": [
+        "Bow-tied reviewer who slams the approval stamp on a huge change four seconds after it opens",
+        "Committee reviewer who waves the reactor design through and spends an hour on the colour of the bike shed",
+        "Easygoing inspector who signs off every safety checklist with a cheerful thumbs-up from the break room"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Law_of_triviality",
+        "https://en.wikipedia.org/wiki/Homer_Simpson",
+        "https://knowyourmeme.com/memes/lgtm",
+        "note: one body (bow-tied reviewer with a giant raised rubber stamp); the cartoon inspector and the strip engineer's tie are listed in notOnPage"
+      ]
+    },
+    "P25": {
+      "base": "human",
+      "presentation": "An adult mentor in a hand-knitted moss-green cardigan with leather elbow patches and round wire spectacles, calm and smiling, holding a steaming handmade clay teacup in one hand and holding out a big pink feather duster to someone off-panel with the other, like a master handing over a sword.",
+      "notOnPage": [
+        "a headband, a bonsai tree and a karate stance (one film mentor's look)",
+        "a small green alien with long pointed ears and a walking stick (one film master's exact look)",
+        "a long white wizard beard",
+        "grey hair and frailty used as the joke"
+      ],
+      "look": "Design recipe: adult in a moss-green cardigan with elbow patches and round wire spectacles, handmade clay teacup in one hand, a big pink feather duster held out like a sword.",
+      "core": "The cryptic mentor answers every question with a chore: fix this flaky test, rename these files, read this old commit, and weeks later the junior realises every chore was the lesson.",
+      "variants": [
+        "Cardiganed mentor who answers every question with a chore and a sip of tea",
+        "Master of the old codebase who speaks only in parables about tabs and the void",
+        "Mentor whose puzzling chores turn out to be exactly the moves needed to fix the outage"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mr._Miyagi",
+        "https://en.wikipedia.org/wiki/The_Karate_Kid",
+        "https://en.wikipedia.org/wiki/Yoda",
+        "https://en.wikipedia.org/wiki/The_Tao_of_Programming",
+        "note: one body (cardigan mentor offering a feather duster with a teacup); the film mentor's headband and bonsai and the green alien master are listed in notOnPage"
+      ]
+    },
+    "P26": {
+      "base": "human",
+      "presentation": "An adult engineer in a wide-brimmed tan cowboy hat and a denim jacket over a red hoodie, boots up on the desk, grinning, swinging a coiled blue ethernet cable over their head like a lasso, with an open laptop balanced on one knee.",
+      "notOnPage": [
+        "a fantasy knight in full armour charging into battle (one game character's look)",
+        "a gun, a holster and any weapon",
+        "a stick figure",
+        "any real social network's logo"
+      ],
+      "look": "Design recipe: grinning adult in a tan cowboy hat and denim jacket over a red hoodie, boots on the desk, laptop on one knee, swinging a blue ethernet cable like a lasso.",
+      "core": "The cowboy coder pushes straight to production, skips the tests, yells their own name and charges in, and somehow the deploy works nine times out of ten, which is exactly the problem.",
+      "variants": [
+        "Cowboy-hatted engineer who pushes straight to production with a whoop",
+        "Startup gunslinger who deploys from a phone at a party because it is only a one-line change",
+        "Reformed cowboy who now writes the deploy checklist and still keeps the hat on the desk"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leeroy_Jenkins",
+        "https://knowyourmeme.com/memes/leeroy-jenkins",
+        "https://en.wikipedia.org/wiki/Cowboy_coding",
+        "https://en.wikipedia.org/wiki/Move_fast_and_break_things",
+        "note: one body (cowboy-hatted engineer with a cable lasso and laptop); weapons and the game knight are listed in notOnPage"
+      ]
+    },
+    "P27": {
+      "base": "human",
+      "presentation": "An adult tinkerer in a heavy brown canvas work apron with pockets bulging with screwdrivers and coils of wire, clear safety goggles pushed up on the forehead, holding up a soldering iron with a curl of smoke in one hand and a green circuit board in the other, with a satisfied grin.",
+      "notOnPage": [
+        "a mullet, a bomber jacket and a pocket knife (one TV improviser's look)",
+        "sparks in the face, burns and danger",
+        "a mad-scientist lab coat and wild white hair",
+        "any real hardware brand's logo"
+      ],
+      "look": "Design recipe: adult in a bulging brown canvas apron, safety goggles up on the forehead, smoking soldering iron in one hand, green circuit board in the other.",
+      "core": "The hardware tinkerer fixes anything with a soldering iron, a paperclip and a roll of tape, and keeps a workbench of half-finished gadgets that each solve a problem nobody else knew they had.",
+      "variants": [
+        "Apron-wearing tinkerer who revives a dead demo device with a soldering iron and parts from a toy",
+        "Improviser who builds a working cable out of a paperclip, tape and a pocket knife",
+        "Garage engineer who takes apart a talking children's toy at the kitchen table and fixes it in one evening"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "https://en.wikipedia.org/wiki/MacGyver",
+        "note: one body (apron tinkerer with goggles, soldering iron and circuit board); the TV improviser's mullet and jacket are listed in notOnPage"
+      ]
+    },
+    "P28": {
+      "base": "human",
+      "presentation": "An adult remote worker at a kitchen-table desk with an open laptop, wearing a big over-ear headset with a boom mic, a smart blue button-up shirt on top and striped pyjama bottoms with fuzzy slippers under the table, typing happily, with a big crossed-out microphone symbol floating over their head.",
+      "notOnPage": [
+        "a big bushy brown beard, glasses and a blue headset with a navy t-shirt at a café table (one webcomic's coder)",
+        "any real video-call app's logo and interface",
+        "a sleeping, lazy pose",
+        "a stick figure"
+      ],
+      "look": "Design recipe: adult at a kitchen-table laptop in a boom-mic headset, smart blue shirt on top, striped pyjama bottoms and fuzzy slippers below, a big crossed-out microphone floating overhead.",
+      "core": "The remote teammate is in every meeting, nods along on camera and has been talking for a full minute on mute, which nobody minds, because they were not listening anyway: they were coding.",
+      "variants": [
+        "Headset-wearing remote coder in a smart shirt and pyjama bottoms who is always on mute",
+        "Teammate on a twenty-two-person call across five time zones who is happily not listening and coding",
+        "Remote teammate whose dog leaps onto the table and barks every single time they unmute"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.commitstrip.com/2022/09/13/once-upon-a-teams-meeting/",
+        "https://www.motherjones.com/kevin-drum/2020/12/youre-on-mute-is-the-phrase-of-the-year/",
+        "https://knowyourmeme.com/memes/shiba-inu-barking-in-an-office-meeting",
+        "note: one body (headset remote worker in shirt and pyjamas under a floating mute symbol); the webcomic coder's beard-and-headset look is listed in notOnPage"
+      ]
+    },
+    "P29": {
+      "base": "human",
+      "presentation": "An adult security trainer in a khaki fishing vest with many pockets over a company polo shirt and a floppy bucket hat, grinning slyly, holding a big fishing rod over one shoulder whose line dangles a white paper envelope on the hook as bait, a clipboard of results tucked under the other arm.",
+      "notOnPage": [
+        "a hooded hacker at a dark keyboard",
+        "real fish, worms and a hook in anyone's mouth",
+        "any real company's logo on the envelope",
+        "a stick figure"
+      ],
+      "look": "Design recipe: sly adult in a khaki fishing vest and bucket hat, a big fishing rod over one shoulder dangling a white envelope as bait, clipboard of results under the other arm.",
+      "core": "The security trainer sends the whole company a convincing fake email offering free pizza, then unveils the click-rate chart at the all-hands, and every quarter the most senior person in the building clicks first.",
+      "variants": [
+        "Fishing-vest trainer who dangles a paper envelope from a rod and grades everyone who bites",
+        "Hired penetration tester who walks into the building with a clipboard and a confident smile",
+        "Trainer whose genuine company-wide announcement gets reported as phishing by every single employee"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phishing",
+        "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+        "note: one body (fishing-vest trainer with an envelope-baited rod); a visual pun on phishing, never real fishing"
+      ]
+    },
+    "P30": {
+      "base": "human",
+      "presentation": "An adult engineer half hidden behind a heavy red velvet stage curtain, wearing a deep purple velvet waistcoat over a grey hoodie, typing frantically on a laptop with one hand and hauling on a big brass lever with the other, sweating, with a sheepish grin.",
+      "notOnPage": [
+        "a balding old man at a green booth of dials and levers (one film's exact wizard)",
+        "a turbaned automaton seated at a chess cabinet (one historical machine's look)",
+        "a pointed wizard hat and robe",
+        "any real AI product's logo"
+      ],
+      "look": "Design recipe: sheepish adult in a purple velvet waistcoat, half hidden behind a red velvet curtain, typing on a laptop with one hand, hauling a big brass lever with the other.",
+      "core": "The demo wizard runs the big launch demo of the amazing AI feature, and behind the velvet curtain they are typing every one of its answers by hand, very, very fast.",
+      "variants": [
+        "Velvet-waistcoated engineer behind a red curtain typing every 'AI' answer by hand",
+        "Usability researcher who secretly plays the computer so testers believe the prototype works",
+        "Engineer folded inside a cabinet who moves the product's pieces by hand while the crowd marvels at the machine"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+        "https://en.wikipedia.org/wiki/Wizard_of_Oz_experiment",
+        "https://en.wikipedia.org/wiki/Mechanical_Turk",
+        "note: one body (velvet-waistcoated engineer behind a red curtain with laptop and lever); the film wizard's booth and the chess automaton are listed in notOnPage"
+      ]
+    },
+    "P31": {
+      "base": "human",
+      "presentation": "An adult contributor in a black t-shirt and a green canvas utility vest, chin up and determined, marching with a giant silver dinner fork over one shoulder like a banner pole, a homemade cloth flag with a hand-painted new logo tied to its tines.",
+      "notOnPage": [
+        "robed ancient rebels arguing in a dim meeting room (one film's splinter group)",
+        "an angry mob waving pitchforks",
+        "any real project's logo on the flag",
+        "a stick figure"
+      ],
+      "look": "Design recipe: determined adult in a black tee and green utility vest, marching with a giant silver dinner fork over one shoulder flying a homemade cloth flag.",
+      "core": "The contributor forks the project after every disagreement (a naming argument, a tab-width vote, a rejected feature), so somewhere out there are fourteen rival versions of the same library, each with a slightly different logo.",
+      "variants": [
+        "Banner-bearing contributor who carries a giant fork and starts a new project after every lost vote",
+        "Splinter-group founder whose front is bitterly opposed to the very similar front down the hall",
+        "Peacemaker who forks fourteen rival versions into one universal version and ends up with fifteen"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fork_(software_development)",
+        "https://en.wikipedia.org/wiki/Monty_Python%27s_Life_of_Brian",
+        "https://www.explainxkcd.com/wiki/index.php/927:_Standards",
+        "note: one body (marching contributor with a giant dinner fork flying a homemade flag); a visual pun on forking"
+      ]
+    },
+    "P32": {
+      "base": "human",
+      "presentation": "An adult colleague in a bright yellow cardigan leaning over the top of a grey cubicle wall with a warm smile, one index finger raised high in a 'just one thing' gesture and a stack of printouts under the other arm.",
+      "notOnPage": [
+        "braces, a coffee mug and slicked-back hair (one film's exact manager)",
+        "an angry, demanding face",
+        "any real chat app's logo",
+        "a stick figure"
+      ],
+      "look": "Design recipe: smiling adult in a bright yellow cardigan leaning over a grey cubicle wall, one index finger raised high, a stack of printouts under the other arm.",
+      "core": "This colleague has just one quick question, which arrives as a tap on the shoulder at the exact moment of deepest focus, is never quick, is never one, and shatters the whole afternoon.",
+      "variants": [
+        "Yellow-cardiganed colleague leaning over the cubicle wall with one finger raised and one quick question",
+        "Chat colleague who sends a lone 'hi' and waits for a reply before asking anything",
+        "Manager whose single half-hour meeting splits a developer's afternoon into two useless halves"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://paulgraham.com/makersschedule.html",
+        "https://nohello.net/en/",
+        "note: one body (yellow-cardigan colleague leaning over a cubicle wall with a raised finger); the film manager's braces and mug are listed in notOnPage"
+      ]
+    },
+    "P33": {
+      "base": "human",
+      "presentation": "An adult developer in a crisp white lab coat over a green t-shirt, standing proudly and holding up a giant green checkmark-shaped sign on a stick like a placard, a clipboard of ticked boxes under the other arm.",
+      "notOnPage": [
+        "round-headed cartoon figures beside a bridge that ends in mid-air (one webcomic's exact scene)",
+        "a mad scientist with wild hair",
+        "a sneering, superior face",
+        "any real testing tool's logo"
+      ],
+      "look": "Design recipe: proud adult in a white lab coat over a green tee, a giant green checkmark placard held high, a clipboard of ticked boxes under the other arm.",
+      "core": "The test-first purist writes the failing test before the code and the second test before the second line, and reaches one hundred percent coverage on a bridge that ends halfway across the river.",
+      "variants": [
+        "Lab-coated purist who holds up a giant green checkmark beside a bridge that stops halfway",
+        "Coverage hunter who refuses to merge at ninety-nine point nine percent",
+        "Unit-test champion whose two perfect tests pass while the parts they test cannot fit together"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Test-driven_development",
+        "https://www.monkeyuser.com/2018/applied-tdd/",
+        "note: one body (lab-coated purist with a giant green checkmark placard); the webcomic's half-bridge scene is listed in notOnPage"
+      ]
+    },
+    "P34": {
+      "base": "human",
+      "presentation": "An adult roommate in a faded maroon tracksuit and slides with socks, lounging deep in a beanbag with a bag of crisps, deadpan, holding up a phone whose screen shows a big potato with a green check mark.",
+      "notOnPage": [
+        "a hot dog on the phone screen (one sitcom's exact app)",
+        "an accent, a nationality and a language used as the joke",
+        "a dorm-room founder in a hoodie and sandals (one film's exact look)",
+        "any real app store's logo"
+      ],
+      "look": "Design recipe: deadpan adult in a faded maroon tracksuit and socks with slides, deep in a beanbag with crisps, holding up a phone showing a big potato with a green check.",
+      "core": "The roommate in the spare bedroom builds a silly app in a weekend (it rates how much any photo looks like a potato, and does nothing else), and it goes viral while the startup's real product sits unnoticed.",
+      "variants": [
+        "Tracksuited roommate on a beanbag whose one-trick photo app goes viral overnight",
+        "Dorm-room coder whose prank site draws so much traffic it crashes the campus network",
+        "Side-project hobbyist whose weekend game tops the charts while the day job's product struggles"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silicon_Valley_season_4",
+        "https://en.wikipedia.org/wiki/The_Social_Network",
+        "note: one body (tracksuited roommate on a beanbag holding up a one-trick phone app); the sitcom's hot-dog app is listed in notOnPage and never copied"
+      ]
+    },
+    "P35": {
+      "base": "human",
+      "presentation": "An adult engineer in a sunshine-yellow hoodie with rolled sleeves and an orange hard hat worn backwards, beaming and giving a huge thumbs-up with one hand while holding up a big paper napkin covered in a scribbled system diagram with the other.",
+      "notOnPage": [
+        "round-headed stick figures at a desk (one webcomic's style)",
+        "a dim, clueless expression",
+        "a builder's tool belt and power tools",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: beaming adult in a sunshine-yellow hoodie and backwards orange hard hat, huge thumbs-up, holding up a big napkin covered in a scribbled system diagram.",
+      "core": "The optimist looks at any request (a photo filter, a sync engine, a fix for time zones) and says it should be easy, and is right about ninety percent of it, which takes the first ninety percent of the time.",
+      "variants": [
+        "Yellow-hoodied optimist with a napkin sketch who promises it will only take a weekend",
+        "Engineer who tells the team the last ten percent will be quick, and it takes as long as the first ninety",
+        "Weekend fixer who sets out to undo a factory-made microchip with household tools, because it should not be hard"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/1425:_Tasks",
+        "https://www.explainxkcd.com/wiki/index.php/1349:_Shouldn%27t_Be_Hard",
+        "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule",
+        "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+        "note: one body (yellow-hoodie optimist with a thumbs-up and a napkin diagram); the webcomic's figures are listed in notOnPage"
+      ]
+    },
+    "P36": {
+      "base": "personified object",
+      "presentation": "A full-size crash-test dummy standing upright: a smooth mustard-yellow body with black rubber joints at the neck, shoulders, elbows and knees, a blank oval head with a round black-and-yellow target marking on each temple, giving a cheerful thumbs-up, with a big cardboard placard hanging from a string round its neck, hand-lettered with the name of the service it is standing in for.",
+      "notOnPage": [
+        "two talking crash dummies in a seat-belt advert (one campaign's mascots)",
+        "a car crash, injuries and damage",
+        "a human face, skin and hair",
+        "a shop-window mannequin in clothes"
+      ],
+      "look": "Design recipe: full-size mustard-yellow crash-test dummy with black rubber joints and target markings on the head, thumbs-up, a cardboard placard on a string naming the service it replaces.",
+      "core": "The test double is a crash-test dummy who stands in for the real payment service in every test, gives the perfect answer every single time, and has never once met the real thing it is pretending to be.",
+      "variants": [
+        "Crash-test dummy with a cardboard placard who plays the real payment service in every test",
+        "Recording dummy that writes down every call it receives and reads them back word for word",
+        "Overconfident dummy that has drifted so far from the real service that every test passes and nothing works"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mock_object",
+        "https://martinfowler.com/bliki/TestDouble.html",
+        "https://en.wikipedia.org/wiki/Crash_test_dummy",
+        "note: v1 decides the crash-test dummy instead of the planned foam-costume stunt double, which had no single drawable shape; the placard says what it stands in for"
+      ]
+    },
+    "P37": {
+      "base": "personified object",
+      "presentation": "A big cream-coloured wall light-switch plate as tall as a child, standing on two stubby legs: the chunky toggle lever in its middle is its nose, two sleepy half-closed eyes sit above it, cobwebs and a thick layer of grey dust cover its top edge, and one arm holds a tall pole flying a faded red pennant.",
+      "notOnPage": [
+        "a stock-market trading floor and ticker screens",
+        "an old man with a long white beard asleep under a tree (one folk tale's hero)",
+        "a glowing evil face",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: child-tall cream wall-switch plate on stubby legs, toggle-lever nose, sleepy eyes, dust and cobwebs on top, a tall pole flying a faded red pennant.",
+      "core": "The forgotten feature flag is a dusty old wall switch still holding up its pennant years after the feature shipped, and nobody remembers what it does until somebody flips it and code that has been dead for a decade wakes up and starts working.",
+      "variants": [
+        "Dusty wall-switch flag with a faded pennant that wakes decade-old code when flipped",
+        "Brand-new flag that rolls a feature out to one percent of users and watches nervously",
+        "Flag reused for a new feature that wakes the old code it used to guard"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Feature_toggle",
+        "https://en.wikipedia.org/wiki/Knight_Capital_Group",
+        "https://en.wikipedia.org/wiki/Rip_Van_Winkle",
+        "note: one body (dusty wall-switch plate with a toggle nose holding a faded pennant); the trading incident stays in anchors"
+      ]
+    },
+    "P38": {
+      "base": "personified object",
+      "presentation": "A tall walnut grandfather clock, taller than a person, walking on two stubby feet: its round white clock face is its face, with the two black hands tilted as eyebrows over two calm painted eyes, a brass pendulum swings in a glass window in its belly, and a big brass crank handle sticks out of its side for winding time backwards.",
+      "notOnPage": [
+        "a blue police telephone box (one TV show's time machine)",
+        "a phone booth with an antenna on top (one film's time machine)",
+        "round-headed stick figures at a laptop (one webcomic's style)",
+        "any real code-hosting service's logo"
+      ],
+      "look": "Design recipe: person-tall walnut grandfather clock on stubby feet, clock-face face with hand eyebrows, brass pendulum in a belly window, big brass rewind crank on its side.",
+      "core": "The version-control time machine is a tall walnut grandfather clock that can wind the whole project back to any saved moment, as long as someone saved it, and insists on a short message about every moment it keeps.",
+      "variants": [
+        "Walnut grandfather clock with a brass crank that rewinds the project to any saved moment",
+        "Time-keeping clock whose face floats off its body whenever someone visits an old moment without a branch",
+        "Clock that keeps two timelines side by side and refuses to merge them until someone decides which line wins"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/1597:_Git",
+        "https://en.wikipedia.org/wiki/Bill_%26_Ted%27s_Excellent_Adventure",
+        "https://en.wikipedia.org/wiki/TARDIS",
+        "note: v1 decides the grandfather-clock body instead of the planned phone booth, which is one film's exact time machine; the clock face, pendulum and crank read as time travel without copying either famous booth"
+      ]
+    },
+    "P39": {
+      "base": "human",
+      "presentation": "An adult incident investigator in a navy windbreaker with a wide reflective stripe across the chest and a pencil behind one ear, calmly holding up a bright orange flight-recorder box by its handle in one hand while a long paper timeline unrolls from a clipboard in the other hand to the floor.",
+      "notOnPage": [
+        "a rumpled beige raincoat and a cigar (one TV detective's look)",
+        "a crashed plane, wreckage and injuries",
+        "a pointing, blaming finger",
+        "any real airline's logo"
+      ],
+      "look": "Design recipe: calm adult in a navy windbreaker with a reflective stripe, pencil behind the ear, bright orange flight recorder held up, long paper timeline unrolling from a clipboard.",
+      "core": "The postmortem writer turns every outage into a calm, blameless document that finds five contributing causes and no culprits, even when the culprit is standing in the room holding the cable.",
+      "variants": [
+        "Windbreakered investigator holding up a bright orange flight recorder and a long paper timeline",
+        "Gentle interviewer who asks 'and why was that?' five times until the answer is a missing checklist",
+        "Reconstructor who rebuilds the outage minute by minute across the whole war-room wall"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://sre.google/sre-book/postmortem-culture/",
+        "https://en.wikipedia.org/wiki/Five_whys",
+        "https://en.wikipedia.org/wiki/Mayday_%28Canadian_TV_series%29",
+        "note: one body (windbreaker investigator with an orange flight recorder and a paper timeline); no magnifying glass or trench coat, which belong to the debugging detective"
+      ]
+    },
+    "P40": {
+      "base": "human",
+      "presentation": "An adult cofounder in a crisp mint-green blazer over a white t-shirt and clean white sneakers, a pen behind each ear and a big ring of office keys on a lanyard, hugging an enormous colour-coded accordion folder bursting with contracts to the chest, with a sincere, slightly anxious smile.",
+      "notOnPage": [
+        "a very tall, pale, thin man with a neat side parting in a sweater vest (one sitcom COO's exact look)",
+        "a 1980s power suit with huge shoulder pads",
+        "a stick figure",
+        "any real startup's logo"
+      ],
+      "look": "Design recipe: sincere adult in a mint-green blazer, white tee and sneakers, pen behind each ear, key lanyard, hugging an enormous colour-coded accordion folder of contracts.",
+      "core": "The business cofounder handles everything that is not code (payroll, investors, the lease, the lawyers, the snacks) with total sincerity, and has a laminated plan from a business book for every crisis, including the ones the book never covered.",
+      "variants": [
+        "Earnest cofounder hugging a colour-coded accordion folder who handles everything but code",
+        "Former big-company executive who quit to run operations for a garage startup and calls it the best decision of their life",
+        "Engineer turned chief executive who keeps the online community the hackers built solvent through every crisis"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+        "note: one body (mint-blazer cofounder hugging a colour-coded accordion folder); the sitcom COO's look is listed in notOnPage"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "An adult executive in a sharp charcoal suit with an open-collared white shirt, beaming with excitement, pointing a rolled-up glossy airport business magazine like a baton at a big slide of three interlocking triangles, a presentation clicker in the other hand.",
+      "notOnPage": [
+        "two pointed tufts of hair sticking straight up from a bald head (one strip's exact boss)",
+        "a dim, foolish expression",
+        "a sweaty executive bellowing across a stage",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: beaming adult in a sharp charcoal suit, rolled-up airport magazine pointed like a baton at a slide of three interlocking triangles, clicker in the other hand.",
+      "core": "The executive has just read an article on the plane, and by Monday every team must be doing blockchain, then AI, then whatever was on the next flight, all explained with a slide of three interlocking triangles.",
+      "variants": [
+        "Charcoal-suited executive who waves a rolled-up airport magazine at a slide of interlocking triangles",
+        "Leader who returns from every conference with a new mandatory methodology and a free tote bag",
+        "Chief executive with a home-made business model drawn as three triangles who applies it to everything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "note: one body (charcoal-suited executive with a magazine baton and a triangles slide); the strip boss's pointy hair is listed in notOnPage"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "An adult manager in a neat burgundy sweater vest over a collared shirt, with a pleasant, patient smile, holding up a status report with a bright red cover sheet clipped on top and tapping it with a pen, a stack of identical red-covered reports tucked under one arm.",
+      "notOnPage": [
+        "braces over a striped shirt, rimless glasses and a coffee mug (one film manager's exact look)",
+        "a sinister grin in a sterile white corridor (one TV floor's look)",
+        "a dim, foolish expression",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: pleasant adult in a burgundy sweater vest, holding up a status report with a bright red cover sheet and tapping it with a pen, a stack of red-covered reports under one arm.",
+      "core": "The manager needs the new cover sheet on the status report, a quick sync about the sync and someone to come in on Saturday, all asked in the friendliest voice in the building.",
+      "variants": [
+        "Sweater-vested manager who holds up a status report and asks, kindly, about the missing red cover sheet",
+        "Floor manager who reads every rule from the company handbook aloud with a serene smile",
+        "Calendar manager whose every meeting spawns a pre-meeting and a follow-up meeting"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Space",
+        "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+        "note: one body (sweater-vest manager tapping a red cover sheet); the film manager's braces, glasses and mug are listed in notOnPage"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "Two identical adult consultants side by side in matching pale grey suits and matching round tortoiseshell glasses, both wearing the same polite smile, holding one giant clipboard between them, each with a matching black wheeled briefcase.",
+      "notOnPage": [
+        "two middle-aged men in dark suits behind a conference table, one bespectacled (one film's consultant pair)",
+        "a white cartoon dog in glasses and a tie (one strip's consultant)",
+        "a sinister, menacing smirk",
+        "any real consulting firm's logo"
+      ],
+      "look": "Design recipe: two identical adults in matching pale grey suits and round tortoiseshell glasses, same polite smile, one giant clipboard held between them, matching wheeled briefcases.",
+      "core": "Two identical consultants arrive with one shared clipboard to find efficiencies, ask every developer, slowly and warmly, what exactly it is they do here, and leave behind a slide recommending more consultants.",
+      "variants": [
+        "Matched pair of grey-suited consultants sharing one giant clipboard who ask what you actually do here",
+        "Sharp solo consultant who charges by the hour to tell the company what its own engineers said last year",
+        "Efficiency team that recommends cutting the one process that was quietly holding everything together"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Space",
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "note: one body plan (an identical pair sharing one giant clipboard, cast as one contact); the film pair and the cartoon dog are listed in notOnPage"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "An adult venture capitalist in a navy quilted puffer gilet over a crisp white shirt, mirrored sunglasses pushed up into slicked-back hair, flashing a big grin and holding a giant novelty cardboard cheque under one arm.",
+      "notOnPage": [
+        "a loud billionaire with an open shirt, a deep tan and a sports car (one sitcom investor's exact look)",
+        "any real outdoor brand's logo on the gilet",
+        "a money-bag head",
+        "a sinister, greedy sneer"
+      ],
+      "look": "Design recipe: grinning adult in a navy puffer gilet over a white shirt, mirrored sunglasses pushed up, a giant novelty cardboard cheque under one arm.",
+      "core": "The venture capitalist will fund the company today on three conditions: a bigger logo, a pivot to whatever made their last fund rich, and a launch party with a celebrity, by Friday.",
+      "variants": [
+        "Puffer-gilet investor with a giant novelty cheque and a list of strange demands",
+        "Eccentric billionaire investor who decides on deals by an odd personal theory and is annoyingly often right",
+        "Cool, metrics-only fund manager who speaks without any visible emotion and wants the growth chart steeper"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Shark_Tank",
+        "note: one body (puffer-gilet investor with a giant novelty cheque); the sitcom billionaire's look is listed in notOnPage"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "An adult chief executive in a slate-grey designer suit over a plain white t-shirt, standing under a spotlight on a dark keynote stage with arms spread wide, a giant glowing screen behind them showing a familiar-looking app with their own huge logo stamped over it.",
+      "notOnPage": [
+        "a black turtleneck, rimless glasses and jeans (one real executive's look)",
+        "a tech CEO walking beside a robed spiritual adviser (one sitcom's exact pair)",
+        "a cackling cartoon-villain pose",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: adult CEO in a slate-grey suit over a white tee, arms spread under a keynote spotlight, a giant screen behind showing a copied app stamped with their own huge logo.",
+      "core": "The megacorp CEO sees the startup's product on Tuesday and announces an identical one on Wednesday, with a bigger stage, a bigger logo and a keynote about changing the world, and it does not work yet.",
+      "variants": [
+        "Slate-suited megacorp CEO on a keynote stage announcing a copy of the startup's product",
+        "Charismatic tech-giant founder who lures young programmers with perks while quietly taking their code",
+        "Rival hardware boss who clones the hero's machine and undercuts it on price"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Antitrust_(film)",
+        "note: one body (slate-suited CEO with arms spread before a giant keynote screen); the executive turtleneck and the sitcom CEO's guru are listed in notOnPage"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "An adult client in a bright magenta blazer with oversized sunglasses pushed up on the head, beaming, holding up a tablet showing a design in one hand and spreading the fingers of the other hand wide in a bursting 'pop' gesture, with big cartoon starbursts round the fingers.",
+      "notOnPage": [
+        "a red devil with horns and a pitchfork",
+        "a screaming, abusive face",
+        "any real brand's logo on the tablet",
+        "a stick figure"
+      ],
+      "look": "Design recipe: beaming adult in a bright magenta blazer, sunglasses pushed up, tablet held up in one hand, the other hand spread wide in a 'pop' gesture with big cartoon starbursts.",
+      "core": "The client loves the design, but could it pop more, be bigger and somehow smaller, use the logo three times, and be finished by tomorrow, because the launch was yesterday.",
+      "variants": [
+        "Magenta-blazered client who wants the design to pop and spreads their fingers like fireworks",
+        "Client who asked for a plank swing and really wanted a tyre swing all along",
+        "Client who sends feedback at midnight as a screenshot with a single red circle and no words"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://clientsfromhell.net/",
+        "https://en.wikipedia.org/wiki/Tree_swing_cartoon",
+        "note: one body (magenta-blazer client with a tablet and a pop gesture)"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "An adult IT gatekeeper in a grey cardigan sitting behind a service hatch with a sliding glass pane, a tall stack of carbon-copy forms in white, yellow and pink beside them, holding up a gigantic brass padlock with a polite, unmovable smile.",
+      "notOnPage": [
+        "a bored airline-desk clerk with a stiff blonde bob at a beige computer (one sketch show's clerk)",
+        "a glowing red cylinder face (one film's master program)",
+        "a scowling, cruel face",
+        "any real software company's logo"
+      ],
+      "look": "Design recipe: polite adult in a grey cardigan behind a sliding-glass service hatch, a tall stack of white, yellow and pink forms, a gigantic brass padlock held up.",
+      "core": "The IT policy gatekeeper says no in triplicate: no admin rights, no new tools, no USB sticks, and every request goes through a form that needs a password that expires before the form is approved.",
+      "variants": [
+        "Cardiganed gatekeeper behind a service hatch who says no in triplicate",
+        "Desk clerk who types every request into the system and reports, deadpan, that the computer says no",
+        "Guardian program that closes off everyone's access to their own projects, for their own safety"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Computer_says_no",
+        "https://en.wikipedia.org/wiki/Tron",
+        "note: one body (cardigan gatekeeper behind a service hatch with triplicate forms and a giant padlock); the sketch clerk and the film program are listed in notOnPage"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "An adult compliance auditor in a buttoned-up brown three-piece suit with half-moon reading glasses on a chain, wheeling a squeaky metal trolley stacked high with suitcase-sized ring binders, holding up one form between finger and thumb with a raised eyebrow.",
+      "notOnPage": [
+        "a green slug-like alien in a uniform (one novel's alien bureaucrat)",
+        "a torture chair and secret police (one film's exact scenes)",
+        "a cruel, sneering face",
+        "any real government's seal"
+      ],
+      "look": "Design recipe: adult in a buttoned brown three-piece suit and half-moon glasses on a chain, wheeling a trolley of suitcase-sized binders, one form held up with a raised eyebrow.",
+      "core": "The compliance auditor arrives with a binder the size of a suitcase and a form for everything, and the release cannot ship until form C-14 has been stamped, countersigned and filed in a cabinet in the basement.",
+      "variants": [
+        "Half-moon-spectacled auditor wheeling a trolley of suitcase-sized binders",
+        "Galactic-scale bureaucrat who demolishes the old system on schedule because the notice was, technically, posted",
+        "Records clerk whose one misprinted form sends the wrong ticket to the wrong team"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brazil_(1985_film)",
+        "https://en.wikipedia.org/wiki/Vogon",
+        "note: one body (three-piece-suit auditor with a trolley of giant binders); the alien bureaucrats and the film's dark scenes are listed in notOnPage"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "An adult in an oversized black hoodie with the hood up, face in shadow except for the blue glow of the screens on it, wearing fingerless gloves and typing on two keyboards at once in a dark room, a ring of empty energy-drink cans round the desk.",
+      "notOnPage": [
+        "a black bowler-style hat on a stick figure (one webcomic's troublemaker)",
+        "a neon 1980s power glove and pixel sunglasses (one film parody's hacker)",
+        "a skull mask and a cartoon-villain grin",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: adult in an oversized black hoodie, hood up, face shadowed in blue screen glow, fingerless gloves, typing on two keyboards at once, energy-drink cans round the desk.",
+      "core": "The black-hat hacker in the dark hoodie types on two keyboards at once in a room lit only by screens, announces that they are in, and got there, as always, through a password written on a sticky note.",
+      "variants": [
+        "Hooded intruder who types on two keyboards at once and gets in through a sticky-note password",
+        "Retro neon hacker in a power glove who claims to hack backwards in time",
+        "Former hacker turned corporate security officer who is secretly behind the worm"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hackers_(film)",
+        "https://en.wikipedia.org/wiki/Kung_Fury",
+        "https://knowyourmeme.com/memes/hackerman",
+        "https://www.explainxkcd.com/wiki/index.php/Black_Hat",
+        "note: one body (hooded intruder typing on two keyboards); the webcomic's black hat and the parody's power glove are listed in notOnPage"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "An ordinary adult customer in a puffy teal winter coat and a red bobble hat, a shopping tote on one shoulder, holding a phone in both hands, tongue poking out in concentration as one thumb jabs a single big button, a big question mark floating over their head.",
+      "notOnPage": [
+        "an elderly person squinting at a phone as the joke",
+        "a bar bursting into flames (one joke's exact punchline)",
+        "a dim, foolish expression",
+        "any real app's logo"
+      ],
+      "look": "Design recipe: ordinary adult in a puffy teal coat and red bobble hat, tote on one shoulder, phone in both hands, thumb jabbing one big button, a big question mark overhead.",
+      "core": "The first real user arrives the day after launch and does the one thing nobody tested: orders minus one item, pastes a smiley into the date field, then asks for the one thing that is not on the menu.",
+      "variants": [
+        "Bobble-hatted first customer who jabs the one button nobody tested",
+        "Visitor who walks across the lawn instead of the path and wears a shortcut the designers end up paving",
+        "Customer whose surname contains an apostrophe and breaks the sign-up form on day one"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.sempf.net/post/On-Testing1",
+        "https://en.wikipedia.org/wiki/Desire_path",
+        "https://www.explainxkcd.com/wiki/index.php/327:_Exploits_of_a_Mom",
+        "note: one body (bobble-hatted customer jabbing a phone under a question mark); age is never the joke"
+      ]
+    },
+    "N11": {
+      "base": "creature",
+      "presentation": "A cat-sized fuzzy moth with broad dusty-brown wings marked with two big round eye-spots, feathery antennae, six thin legs and a sly, toothy grin, fluttering toward the glow of a bright monitor.",
+      "notOnPage": [
+        "a round dark-green beetle with antennae and a smug grin (one webcomic's recurring bug)",
+        "cockroaches, flies, maggots and anything disgusting",
+        "a furry big-eared creature that turns into a scaly monster (one film's gremlins)",
+        "a moth-headed person"
+      ],
+      "look": "Design recipe: cat-sized fuzzy moth, broad dusty-brown wings with two big eye-spots, feathery antennae, sly toothy grin, flying at a bright screen.",
+      "core": "The bug is a cat-sized, fuzzy moth that hides inside the code, sleeps through every test, and flutters out at 3 a.m. toward the brightest screen in the building, grinning.",
+      "variants": [
+        "Cat-sized eye-spotted moth that hides in the code and flies at the brightest screen at 3 a.m.",
+        "The original logbook moth, pressed flat and taped beside the note that gave every bug its name",
+        "Mischievous machine gremlin that loosens one bolt in the engine and is never there when the mechanic looks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Software_bug",
+        "https://en.wikipedia.org/wiki/Gremlin",
+        "https://en.wikipedia.org/wiki/Brazil_(1985_film)",
+        "https://www.monkeyuser.com/2019/code-review/",
+        "note: v1 decides a moth instead of the planned round green beetle, which is one webcomic's recurring bug; the moth nods to the first logged bug and to the light-attracts-bugs joke"
+      ]
+    },
+    "N12": {
+      "base": "personified object",
+      "presentation": "A room-filling heap of tangled grey and beige cables coiled like a giant plate of spaghetti, with two big sleepy eyes peering out of the middle, a crown of old square floppy disks perched on top, and long cable arms snaking off across the floor to plug into every desk in the office.",
+      "notOnPage": [
+        "a flying clump of noodles with two meatballs and eyestalks (one parody deity's look)",
+        "tentacles, a fanged mouth and horror",
+        "a tidy modern server rack",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: room-filling tangle of grey and beige cables like a giant plate of spaghetti, two sleepy eyes in the middle, a crown of floppy disks, cable arms plugged into every desk.",
+      "core": "The legacy monolith is a sleepy giant tangle of cables and spaghetti code that fills the back room, reaches every desk in the building, pays everyone's salary, and wakes up grumpy whenever anyone tugs one strand.",
+      "variants": [
+        "Room-filling sleepy tangle of cables wearing a crown of floppy disks",
+        "Monolith with one noodle-like cable reaching into every department's work",
+        "Monolith that has outlived three rewrites and now quietly runs the newest one"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spaghetti_code",
+        "https://en.wikipedia.org/wiki/Flying_Spaghetti_Monster",
+        "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
+        "note: one body (spaghetti-cable tangle with sleepy eyes and a floppy-disk crown); kept distinct from the cabinet-shaped mainframe"
+      ]
+    },
+    "N13": {
+      "base": "dual",
+      "presentation": "Two identical round, egg-shaped twins as tall as a child, with stubby arms and legs and matching red-and-white striped jumpers, one with a giant left-pointing chevron on its chest and the other with a giant right-pointing chevron, each tugging one end of a long paper ribbon of code between them, a row of equals signs printed across the middle of the ribbon.",
+      "notOnPage": [
+        "two chubby schoolboys with names embroidered on their collars (one book's twins)",
+        "two boys in propeller beanies (one cartoon's twins)",
+        "punching, fighting and injury",
+        "human skin and hair"
+      ],
+      "look": "Design recipe: two identical child-tall egg-shaped twins in red-and-white striped jumpers, one with a giant left chevron and one with a giant right chevron, tugging a paper ribbon of code marked with equals signs.",
+      "core": "The merge-conflict twins are identical except for one line, and each insists its version is the right one; they will tug that line back and forth across the room until a human decides.",
+      "variants": [
+        "Identical egg-shaped twins tugging one ribbon of code marked with a row of equals signs",
+        "Twins who agree on everything except one character of whitespace",
+        "Long-lost twins from two branches that drifted apart for a year and meet again in one terrifying merge"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tweedledum_and_Tweedledee",
+        "https://en.wikipedia.org/wiki/Merge_(version_control)",
+        "https://en.wikipedia.org/wiki/Edit_conflict",
+        "note: one body plan (identical egg-shaped twins with opposite chevrons, cast as one contact); the book and cartoon twins are listed in notOnPage"
+      ]
+    },
+    "N14": {
+      "base": "personified object",
+      "presentation": "A wooden toy block the size of a shoebox, with a determined face and stubby arms braced over its head, wedged under the bottom corner of a towering, teetering stack of bigger blocks, panels and boxes that rises out of the top of the panel, drops of sweat flying off it.",
+      "notOnPage": [
+        "a black-and-white line diagram of stacked blocks with a caption (one webcomic's exact drawing)",
+        "any real package manager's logo",
+        "a crushed, broken block",
+        "a human body"
+      ],
+      "look": "Design recipe: shoebox-sized wooden block with a determined face and arms braced overhead, wedged under the corner of a towering teetering stack, sweat flying.",
+      "core": "The smallest dependency in the stack is a single wooden block wedged under the bottom corner of a skyscraper of software, holding the whole thing up, looked after by one volunteer in their spare time since 2003.",
+      "variants": [
+        "Shoebox-sized wooden block bracing a skyscraper of software on its shoulders",
+        "Few-line package whose disappearance one afternoon breaks thousands of builds",
+        "Quiet compression library whose overworked volunteer maintainer is slowly befriended by a suspiciously helpful stranger"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/npm_left-pad_incident",
+        "https://www.explainxkcd.com/wiki/index.php/2347:_Dependency",
+        "https://en.wikipedia.org/wiki/XZ_Utils_backdoor",
+        "note: one body (shoebox-sized wooden block bracing a towering stack); the webcomic's line diagram is listed in notOnPage"
+      ]
+    },
+    "N15": {
+      "base": "personified object",
+      "presentation": "A hulking beige office printer as wide as a desk, with its paper tray sticking out like a tongue blowing a raspberry, one big blinking orange error light as a single eye, and a long ribbon of crumpled paper jammed in its jaws.",
+      "notOnPage": [
+        "three men smashing a printer with a baseball bat in a field (one film's exact scene)",
+        "flames and smoke",
+        "any real printer brand's logo",
+        "a human face"
+      ],
+      "look": "Design recipe: desk-wide hulking beige printer, paper tray stuck out like a raspberry tongue, one big blinking orange error-light eye, crumpled paper jammed in its jaws.",
+      "core": "The office printer is a hulking beige machine that senses fear: it prints perfectly for anyone with time to spare, and jams, blinks and demands a paper size nobody has ever heard of the moment someone is in a hurry.",
+      "variants": [
+        "Hulking beige printer with a paper-tongue raspberry and one blinking orange eye",
+        "Old line printer whose error report claims, alarmingly, that it is on fire",
+        "Printer that demands a paper size nobody has heard of in a message nobody understands"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Space",
+        "https://en.wikipedia.org/wiki/Lp0_on_fire",
+        "https://en.wikipedia.org/wiki/PC_LOAD_LETTER",
+        "note: one body (beige printer with a paper-tongue raspberry and one orange error eye); the film's smashing scene is listed in notOnPage"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "An adult in an early-2000s look (frosted spiky hair, a puka-shell necklace, a baggy band t-shirt and a chunky wired headset) standing inside the glowing frame of a big old beige CRT monitor like a portrait, giving a cheerful thumbs-up.",
+      "notOnPage": [
+        "round-headed stick figures (one webcomic's style)",
+        "a lone figure floating before a spiral galaxy (one webcomic's exact panel)",
+        "a ghostly, sinister glow",
+        "any real forum's logo"
+      ],
+      "look": "Design recipe: adult in early-2000s style (frosted spiky hair, puka shells, baggy band tee, wired headset) inside the glowing frame of an old beige CRT monitor, thumbs-up.",
+      "core": "The stranger on the 2009 forum thread had your exact problem (the same error, the same version, the same odd setup), and their last post says only 'never mind, fixed it'.",
+      "variants": [
+        "Early-2000s stranger framed in an old monitor who posted 'never mind, fixed it'",
+        "Forum helper whose one useful reply links to a page that no longer exists",
+        "Lone asker who posts an odd problem, waits, and drifts alone through an empty galaxy of unanswered threads"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/979:_Wisdom_of_the_Ancients",
+        "https://www.monkeyuser.com/2021/denvercoder9/",
+        "note: one body (early-2000s stranger framed inside an old CRT monitor); the webcomics' figures and galaxy panel are listed in notOnPage"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "An adult in a bright free-event t-shirt over a hoodie and a backpack, zooming past on a kick scooter with motion lines behind, mid-toss of a gigantic bound document thicker than a phone book toward a desk, with a cheerful wave.",
+      "notOnPage": [
+        "a robot courier on a bicycle (the dependency bot's look)",
+        "any real company's logo on the t-shirt",
+        "a sneaky, malicious face",
+        "a stick figure"
+      ],
+      "look": "Design recipe: cheerful adult in a bright free-event tee over a hoodie, backpack on, zooming past on a kick scooter, mid-toss of a phone-book-thick bound document.",
+      "core": "The drive-by contributor appears from nowhere with one pull request that changes four hundred files, renames everything, adds a new framework and fixes the typo in the README, then vanishes before review.",
+      "variants": [
+        "Scooter-riding stranger who tosses a phone-book-sized pull request onto the maintainer's desk and vanishes",
+        "Swag-chasing contributor who adds one space to fifty projects in October to win a free t-shirt",
+        "Visitor who adds a '+1' to the oldest issue every week instead of a fix"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.theregister.com/2020/10/01/digitalocean_hacktoberfest_pull_request_spam/",
+        "https://en.wikipedia.org/wiki/DigitalOcean",
+        "https://github.com/dear-github/dear-github",
+        "note: one body (scooter-riding contributor tossing a giant bound pull request); kept distinct from the dependency bot's courier bicycle"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "An adult security researcher in a black blazer over a t-shirt printed with a big cartoon cracked-padlock logo, beaming, holding up a framed poster of the same logo in one hand and a conference microphone in the other, a stack of matching stickers spilling from a blazer pocket.",
+      "notOnPage": [
+        "a red heart dripping blood (one real vulnerability's logo)",
+        "a ghost holding a branch (one real vulnerability's logo)",
+        "a hooded hacker",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: beaming adult in a black blazer over a cracked-padlock logo tee, framed poster of the logo in one hand, conference microphone in the other, stickers spilling from a pocket.",
+      "core": "The security researcher finds a serious vulnerability and, before the patch ships, gives it a name, a logo, a website and a theme song, so the whole industry is talking about the bug by lunchtime.",
+      "variants": [
+        "Black-blazered researcher who unveils every vulnerability with a framed logo and a microphone",
+        "Research team that names its discovery after a ghost and draws it holding a twig",
+        "Researcher whose bug's name trends worldwide while the fix is a one-line change"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heartbleed",
+        "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)",
+        "note: one body (blazered researcher with a framed cracked-padlock logo and a microphone); the real vulnerability logos are listed in notOnPage"
+      ]
+    },
+    "N19": {
+      "base": "human",
+      "presentation": "An adult sales rep in a shiny navy suit with a loud orange patterned tie, grinning hugely, ringing a big brass hand bell held high in one hand and waving a signed contract with a gold seal in the other.",
+      "notOnPage": [
+        "a tree swing with three stacked seats (one cartoon's exact panel)",
+        "slick 1980s salesmen in a rainy real-estate office (one film's look)",
+        "a sleazy, shifty face",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: grinning adult in a shiny navy suit and loud orange tie, a big brass hand bell rung high, a signed contract with a gold seal in the other hand.",
+      "core": "The sales rep closed the biggest deal of the year by promising a feature that does not exist, will not exist, and is now due on Monday.",
+      "variants": [
+        "Shiny-suited rep who rings a brass bell over a contract for a feature that does not exist",
+        "Marketing lead whose sketch of the swing has three seats stacked on top of each other",
+        "Salesperson in a cutthroat office contest who will promise anything for the good leads"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tree_swing_cartoon",
+        "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross_(film)",
+        "note: one body (shiny-suited rep ringing a brass deal bell with a sealed contract)"
+      ]
+    },
+    "N20": {
+      "base": "human",
+      "presentation": "An adult HR director in a tailored teal suit with a big lanyard, smiling brightly while taping a laminated policy poster to the wall with a giant tape dispenser, a stack of more laminated posters tucked under one arm.",
+      "notOnPage": [
+        "a white cartoon cat with a smug smile and a raised tail (one strip's HR director)",
+        "a mild man in a sweater in a paper company's back office (one sitcom's HR rep)",
+        "a cruel, sneering face",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: smiling adult in a tailored teal suit and big lanyard, taping a laminated policy poster to the wall with a giant tape dispenser, more posters under one arm.",
+      "core": "The HR director rolls out a new policy every Monday (mandatory fun, a new expense form, a rule about fish in the microwave) with a laminated poster, a bright smile and a thirty-minute training video.",
+      "variants": [
+        "Teal-suited HR director taping a fresh laminated policy poster to the wall",
+        "Mild, patient HR rep whose every announcement is greeted with a groan they cheerfully ignore",
+        "HR lead who schedules mandatory fun for Friday at four, with a sign-up sheet"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+        "note: one body (teal-suited HR director taping up a laminated poster); the strip's cat and the sitcom rep are listed in notOnPage"
+      ]
+    },
+    "N21": {
+      "base": "human",
+      "presentation": "An adult engineer leaning on a white picket fence that runs straight through the office between two teams' desks, arms folded on top of it, with a polite, apologetic smile, pointing a pen over the fence at the other side.",
+      "notOnPage": [
+        "a fist fight and shouting",
+        "a bathrobe, a towel and a guidebook (one novel's travellers)",
+        "a sneering, hostile face",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: polite adult leaning on a white picket fence running through the office between two teams' desks, arms folded on it, pointing a pen over to the other side.",
+      "core": "The owner of the service next door has checked the graphs and the dashboard and is very sorry, but it is definitely your bug, which is what they said last time, and the time before, when it was their bug.",
+      "variants": [
+        "Neighbour leaning on a white picket fence through the office who says the bug is on your side",
+        "Team lead whose system diagram matches the org chart exactly, fences and all",
+        "Neighbour who simply cannot see the problem sitting in their own yard, however large it is"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conway%27s_law",
+        "https://en.wikipedia.org/wiki/Somebody_else%27s_problem",
+        "note: one body (engineer leaning on an office picket fence and pointing over it); a visual for team boundaries"
+      ]
+    },
+    "N22": {
+      "base": "dual",
+      "presentation": "A translucent pale-blue ghost of an adult developer in a hoodie and big over-ear headphones, floating a foot above the floor, wrapped in a heavy trailing chain made of giant linked curly brackets, with a wistful, apologetic smile and one finger raised to explain.",
+      "notOnPage": [
+        "a bedsheet ghost with eye holes",
+        "skulls, corpses and anything frightening",
+        "an old man in a nightgown with cash boxes on his chains (one novel's ghost)",
+        "a stick figure"
+      ],
+      "look": "Design recipe: translucent pale-blue ghost of a developer in a hoodie and headphones, floating, wrapped in a trailing chain of giant curly brackets, one finger raised to explain.",
+      "core": "The ghost of the developer who wrote this code haunts the oldest file in the repository, dragging a chain of curly brackets, and appears at midnight to explain that the weird line is load-bearing.",
+      "variants": [
+        "Translucent developer dragging a chain of curly brackets who explains the weird line at midnight",
+        "Legendary old programmer whose magic loop depends on the timing of a spinning drum, so nobody dares touch it",
+        "Ghost of the developer's own younger self, revealed when they look up who wrote the cursed line"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jacob_Marley",
+        "https://en.wikipedia.org/wiki/The_Story_of_Mel",
+        "https://github.com/jacobevelyn/git-self-blame",
+        "note: one body (translucent hoodie-wearing ghost in a chain of curly brackets); friendly, and the Victorian ghost's cash boxes are left out"
+      ]
+    },
+    "N23": {
+      "base": "human",
+      "presentation": "An adult in a chunky knitted jumper and fingerless gloves, a tartan blanket round the shoulders and a miner's headlamp shining from the forehead, sitting on a camp stool between two rows of blinking server racks, a steaming kettle and a pale potted plant at their feet, waving a friendly hello.",
+      "notOnPage": [
+        "a pale goth with long black hair and dark eye make-up (one sitcom's server-room dweller)",
+        "a mumbling man in thick glasses clutching a red stapler (one film's basement worker)",
+        "dirt, rats and squalor",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: adult in a knitted jumper, fingerless gloves and tartan blanket, miner's headlamp on, on a camp stool between blinking server racks, kettle and pale plant at their feet.",
+      "core": "The forgotten keeper of the basement server room has worked down there so long that the company forgot them, the payroll kept paying them, and they know every blinking light by name.",
+      "variants": [
+        "Headlamped keeper wrapped in a blanket among the basement racks who knows every light by name",
+        "Gentle server-room dweller whose dramatic dark clothes hide a love of herbal tea",
+        "Long-forgotten employee still drawing a salary thanks to a payroll glitch, whose desk keeps moving further downstairs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters",
+        "https://en.wikipedia.org/wiki/Office_Space",
+        "note: one body (blanket-wrapped keeper with a headlamp on a camp stool among racks); the sitcom goth and the film's stapler are listed in notOnPage"
+      ]
+    },
+    "N24": {
+      "base": "human",
+      "presentation": "An adult company lawyer in a sharp charcoal pinstripe suit with reading glasses on the end of the nose, peering at one page of a printed license file and swiping it with a bright yellow highlighter the size of a rolling pin, a towering stack of printed license files on the desk beside them.",
+      "notOnPage": [
+        "a barrister's white wig and black robe",
+        "a sneering, scheming face",
+        "any real license's logo",
+        "a stick figure"
+      ],
+      "look": "Design recipe: adult lawyer in a charcoal pinstripe suit, reading glasses on the nose tip, swiping a page with a rolling-pin-sized yellow highlighter, a tower of printed license files beside them.",
+      "core": "The company lawyer has read the license file of every library in the product, twice, and would like a word about the one that says the whole codebase must now be shared with the world.",
+      "variants": [
+        "Pinstriped lawyer with a giant yellow highlighter who has read every license file in the product",
+        "Bitter company lawyer who could have practised any kind of law and uses every clause to shut down a project",
+        "Open-source licensing expert who explains permissive and copyleft licenses with two kinds of sandwich"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/GNU_General_Public_License",
+        "note: one body (pinstriped lawyer with a giant yellow highlighter and a tower of license printouts)"
+      ]
+    },
+    "N25": {
+      "base": "personified object",
+      "presentation": "A wall-wide bank of tall grey mainframe cabinets standing on a raised floor: two big tape reels in glass windows are its eyes, slowly spinning, a long grille of blinking red and green lights is its mouth, a thick braid of cables feeds into its base, and a ribbon of green-striped printout paper spills from a slot.",
+      "notOnPage": [
+        "a war room's big board of glowing world maps (one film's exact set)",
+        "a glowing red camera eye (one film computer's look)",
+        "a menacing doomsday-machine pose",
+        "any real computer maker's logo"
+      ],
+      "look": "Design recipe: wall-wide bank of tall grey cabinets on a raised floor, spinning tape-reel eyes, a grille of blinking red and green lights for a mouth, green-striped printout spilling from a slot.",
+      "core": "The ancient mainframe in the basement still runs payroll, the bank and the card network, in a language few people still learn, and it has never once been switched off.",
+      "variants": [
+        "Wall-wide grey mainframe with tape-reel eyes that still runs payroll every night",
+        "Defence supercomputer that runs war games all day and has to learn that some games cannot be won",
+        "Vast thinking computer that takes an age to produce one very short answer to the biggest question"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/WarGames",
+        "https://en.wikipedia.org/wiki/List_of_The_Hitchhiker's_Guide_to_the_Galaxy_characters",
+        "https://en.wikipedia.org/wiki/COBOL",
+        "note: one body (wall-wide grey mainframe with tape-reel eyes and a light-grille mouth); kept distinct from the cable-tangle monolith"
+      ]
+    },
+    "N26": {
+      "base": "creature",
+      "presentation": "A large fluffy black-and-white tuxedo cat with a white chest bib and white paws, sprawled across an open laptop keyboard with one paw pressing down a key, wearing an expression of total innocence, a stream of random letters filling the screen above it.",
+      "notOnPage": [
+        "an orange tabby in a blue shirt at a musical keyboard (one viral video's cat)",
+        "a white cat with a smug smile and a raised tail (one strip's cat director)",
+        "a cat in clothes standing upright and talking",
+        "a cat-headed person"
+      ],
+      "look": "Design recipe: large fluffy black-and-white tuxedo cat sprawled on an open laptop keyboard, one paw on a key, innocent face, random letters streaming across the screen.",
+      "core": "The office cat walks across the keyboard at the worst possible moment, sends the half-written message, sits on the warm laptop and somehow deploys to production with a single paw.",
+      "variants": [
+        "Tuxedo cat sprawled across a laptop keyboard sending a half-written message",
+        "Cat that walks along the keyboard during the all-hands demo and gets the biggest applause",
+        "Remote team's cat that strolls across every video call and has more fans than the product"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Keyboard_Cat",
+        "https://en.wikipedia.org/wiki/Cats_and_the_internet",
+        "note: one body (tuxedo cat sprawled on a laptop keyboard), drawn as a real cat; the viral-video cat and the strip's cat are listed in notOnPage"
+      ]
+    },
+    "N27": {
+      "base": "personified object",
+      "presentation": "An old wooden telephone switchboard cabinet as tall as a person: its front panel is a grid of sockets with dozens of patch cords hanging in loops, two round glowing indicator lamps above the grid are its eyes, two long jointed metal arms plug cords into sockets, and a headset with a curved mouthpiece sits on top of the cabinet like a pair of ears.",
+      "notOnPage": [
+        "a woman with a 1940s hairnet at a switchboard (one comedian's operator character)",
+        "a smartphone with a face",
+        "any real tech company's logo",
+        "a human body"
+      ],
+      "look": "Design recipe: person-tall wooden switchboard cabinet, grid of sockets with looping patch cords, two indicator-lamp eyes, two jointed metal arms plugging cords, a headset on top like ears.",
+      "core": "The DNS is an old telephone switchboard that answers every question about where everything lives by plugging a cord into the right socket, and when it plugs one cord wrong, the whole internet goes quiet.",
+      "variants": [
+        "Wooden switchboard cabinet with jointed arms that plugs every name into the right socket",
+        "Brisk old-time operator who answers every caller with a snort and very little sympathy",
+        "Switchboard that unplugs its own line to the outside world and locks everyone out, itself included"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Domain_Name_System",
+        "https://en.wikipedia.org/wiki/Lily_Tomlin",
+        "https://en.wikipedia.org/wiki/2021_Facebook_outage",
+        "note: one body (wooden switchboard cabinet with lamp eyes, jointed arms and a headset); the comedian's operator is listed in notOnPage"
+      ]
+    },
+    "N28": {
+      "base": "human",
+      "presentation": "An adult finance analyst in a crisp blue striped shirt and a translucent green accountant's eyeshade visor, holding open a laptop whose screen is a huge colourful grid of cells, with a desk calculator beside them trailing a long curl of paper tape to the floor.",
+      "notOnPage": [
+        "a young man in glasses and a polo shirt at a baseball club's desk (one film's analyst)",
+        "a trading floor of shouting traders",
+        "any real spreadsheet software's logo",
+        "a stick figure"
+      ],
+      "look": "Design recipe: adult analyst in a blue striped shirt and green eyeshade visor, laptop showing a huge colourful grid, a desk calculator trailing a long curl of paper tape.",
+      "core": "The finance analyst's spreadsheet has forty tabs, nine thousand formulas and one macro nobody else understands, and it quietly runs the company's pricing, the payroll forecast and the board's favourite chart.",
+      "variants": [
+        "Green-visored analyst whose forty-tab spreadsheet quietly runs the company",
+        "Numbers deputy who rebuilds a whole team's strategy from a laptop of statistics and is doubted until it works",
+        "Trader's spreadsheet whose one copy-and-paste error costs the bank a fortune"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shadow_IT",
+        "https://en.wikipedia.org/wiki/Moneyball_(film)",
+        "https://en.wikipedia.org/wiki/2012_JPMorgan_Chase_trading_loss",
+        "note: one body (green-eyeshade analyst with a spreadsheet laptop and a paper-tape calculator); the film analyst's look is listed in notOnPage"
+      ]
+    }
+  }
+}

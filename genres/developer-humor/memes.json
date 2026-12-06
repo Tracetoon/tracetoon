@@ -1,0 +1,2683 @@
+[
+  {
+    "id": "dh-001",
+    "name": "It works on my machine",
+    "allusion": "A developer whose change just broke the build shrugs and insists it runs perfectly on their own laptop, as if that settles the matter ('Then we'll ship your laptop to the customer').",
+    "cues": [
+      "Developer shrugging beside an open laptop showing a big green check",
+      "Red build light blaring on the wall behind them",
+      "Teammate holding up a broken screen in disbelief"
+    ],
+    "series": "Programmer folklore ('Works on My Machine' certification parody)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://blog.codinghorror.com/the-works-on-my-machine-certification-program/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M22",
+      "P02",
+      "P05",
+      "N23"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "dh-002",
+    "name": "This is fine",
+    "allusion": "During a full outage the on-call engineer sits calmly with a coffee mug while the room burns around them, smiling 'This is fine'.",
+    "cues": [
+      "Engineer sipping coffee at a desk, eyes half shut",
+      "Flames licking the walls and ceiling",
+      "Dashboard on the wall glowing solid red"
+    ],
+    "series": "Gunshow (webcomic) 'On Fire'",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/this-is-fine"
+    },
+    "suits": [
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M12",
+      "N02",
+      "P40",
+      "N06",
+      "N19"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "dh-003",
+    "name": "It's always DNS",
+    "allusion": "The team rules out the name lookup first ('It can't be DNS'), checks everything else for hours, and the culprit turns out to be the name lookup after all ('It was DNS').",
+    "cues": [
+      "Three-panel sign reading 'It's not DNS / There's no way it's DNS / It was DNS'",
+      "Engineer slumping onto a server rack",
+      "A big phone-book-style directory lying open on the floor"
+    ],
+    "series": "Sysadmin folklore ('It's not DNS / There's no way it's DNS / It was DNS')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/photos/1792320-chief-tannabok-gets-the-news"
+    },
+    "suits": [
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M06",
+      "P15",
+      "P12",
+      "P29",
+      "N07",
+      "N08",
+      "N09",
+      "N18",
+      "N21"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "dh-004",
+    "name": "Have you tried turning it off and on again?",
+    "allusion": "The support desk answers every call, however dire, with the same weary first question ('Have you tried turning it off and on again?'), and it works.",
+    "cues": [
+      "Support tech with feet on the desk, phone tucked under chin",
+      "A giant power button glowing on the wall",
+      "Tape recorder playing the stock answer"
+    ],
+    "series": "The IT Crowd",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_IT_Crowd"
+    },
+    "suits": [
+      "M03",
+      "M06",
+      "M19",
+      "M20",
+      "P15",
+      "M10",
+      "M30",
+      "N23",
+      "P25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-005",
+    "name": "The status page that can't go red",
+    "allusion": "The storage service everyone depends on goes down, and the status page stays cheerfully green, because the status page itself depends on the very service that is down.",
+    "cues": [
+      "Huge wall status board showing all green ticks",
+      "Smoke pouring from a server room door behind it",
+      "Engineer frantically trying to drag a red icon onto the board"
+    ],
+    "series": "2017 cloud storage outage (status dashboard depended on the failing service)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://aws.amazon.com/message/41926/"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M25",
+      "M32",
+      "P20",
+      "P39"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-006",
+    "name": "Locked out by our own outage",
+    "allusion": "A network change takes the whole company offline, including the door badges, so the engineers who could fix it can't get into the building to fix it.",
+    "cues": [
+      "Engineers pressing badges at a dark glass door",
+      "A badge reader blinking red",
+      "Server room visible through the glass, out of reach"
+    ],
+    "series": "October 2021 social network outage",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/2021_Facebook_outage"
+    },
+    "suits": [
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "P19",
+      "M25",
+      "M32",
+      "P39"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "dh-007",
+    "name": "Five backups, zero restores",
+    "allusion": "A tired engineer wipes the wrong production database late at night, and the team discovers that all five of its backup methods have quietly been failing.",
+    "cues": [
+      "Engineer frozen with a finger above a big Enter key",
+      "Five backup tapes on a shelf, each labeled with a sad face",
+      "Clock on the wall reading late night"
+    ],
+    "series": "2017 code-hosting database outage postmortem",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/"
+    },
+    "suits": [
+      "P19",
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M06",
+      "P15",
+      "N21"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-008",
+    "name": "One regex took down the network",
+    "allusion": "A single new pattern-matching rule rolls out to every server at once and pins every processor at full load, knocking a huge slice of the web offline.",
+    "cues": [
+      "A long tangled pattern of slashes and stars printed on a banner",
+      "Rows of servers glowing red-hot",
+      "Engineer yanking a giant rollback lever"
+    ],
+    "series": "July 2019 CDN outage (catastrophic regex backtracking)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "dh-009",
+    "name": "The hug of death",
+    "allusion": "A tiny site finally gets the big mention it always wanted, and the flood of visitors flattens its lone server within minutes.",
+    "cues": [
+      "A crowd stampeding toward a small server box",
+      "Server with a paper 'we'll be right back' sign",
+      "Founder cheering, then going pale"
+    ],
+    "series": "Slashdot effect",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Slashdot_effect"
+    },
+    "suits": [
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "M06",
+      "N23",
+      "P02",
+      "P08",
+      "P11"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "dh-010",
+    "name": "The chaos monkey",
+    "allusion": "To prove the system can survive anything, the team lets a gremlin of a program loose in production to unplug random servers during working hours.",
+    "cues": [
+      "A cartoon monkey yanking cables out of a rack",
+      "Engineers calmly watching graphs that barely wobble",
+      "One engineer clutching the last plugged-in cable"
+    ],
+    "series": "Netflix's Chaos Monkey (chaos engineering)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Chaos_engineering"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M06",
+      "N23",
+      "P02",
+      "P08",
+      "P11"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "dh-011",
+    "name": "Blame the cosmic ray",
+    "allusion": "Out of explanations, the engineer blames a stray particle from space for flipping a single bit, and this time it actually was one.",
+    "cues": [
+      "A streak of light shooting down from the sky through the roof",
+      "One glowing digit on a giant screen flipped from 0 to 1",
+      "Engineer pointing upward triumphantly"
+    ],
+    "series": "Single-event upsets (2003 Schaerbeek election bit flip)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Single-event_upset"
+    },
+    "suits": [
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "dh-012",
+    "name": "Never deploy on Friday",
+    "allusion": "Someone ships a change at five o'clock on a Friday, and the whole team's weekend plans quietly evaporate ('It's a one-line change, what could go wrong?').",
+    "cues": [
+      "Wall calendar with Friday circled in red",
+      "Developer hitting a huge 'deploy' button with one foot out the door",
+      "Pager buzzing on a beach towel"
+    ],
+    "series": "Developer culture ('Read-only Friday' / 'don't push to prod on Friday')",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://thenewstack.io/deploy-on-friday-moratorium-doesnt-achieve-admirable-goal/"
+    },
+    "suits": [
+      "P02",
+      "M12",
+      "N02",
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M01",
+      "N06"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "dh-013",
+    "name": "I don't always test my code",
+    "allusion": "A suave, silver-haired developer leans back in a leather chair and confides that he doesn't always test his code, but when he does, he tests in production ('Stay on call, my friends').",
+    "cues": [
+      "Distinguished developer leaning back in a leather chair at a terminal",
+      "A raised glass of iced coffee beside the keyboard",
+      "Production server sparking in the background"
+    ],
+    "series": "The Most Interesting Man in the World (beer advertising), programmer variant",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://imgflip.com/i/kb7y2"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M22",
+      "M03",
+      "M19",
+      "M10"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-014",
+    "name": "Works in production, broken in staging",
+    "allusion": "Staging has been broken for a month and nobody noticed, because everyone has a testing environment; some teams are just lucky enough to have a separate one for production.",
+    "cues": [
+      "Two server boxes side by side, labeled 'staging' (dusty, cobwebbed) and 'production' (busy, glowing)",
+      "Developer happily testing on the glowing one",
+      "Cobweb stretching across the staging box's power switch"
+    ],
+    "series": "DevOps folklore ('Everybody has a testing environment...')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://dev.to/rlespinasse/everybody-has-a-testing-environment-7p"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M22",
+      "M06",
+      "N23",
+      "P02"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "dh-015",
+    "name": "Move fast and break things",
+    "allusion": "The founder's motto is painted on the wall in giant letters, and the intern takes it literally on the first day.",
+    "cues": [
+      "Giant motto banner on an office wall",
+      "Intern sprinting past with a cart of tumbling servers",
+      "Founder giving a thumbs up"
+    ],
+    "series": "Facebook's early motto",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Move_fast_and_break_things"
+    },
+    "suits": [
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "P18",
+      "M01",
+      "M16",
+      "M28",
+      "P26",
+      "P27",
+      "P30",
+      "P34"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-016",
+    "name": "Integration test email #1",
+    "allusion": "An empty 'integration test' message goes out to every single customer by mistake, and the official apology just says the intern did it, and that they're helping the intern through it.",
+    "cues": [
+      "An avalanche of identical envelopes pouring out of a mail slot",
+      "Intern staring at a 'Send to all' button",
+      "Team gathering round to pat the intern on the back"
+    ],
+    "series": "June 2021 streaming-service test email",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.bleepingcomputer.com/news/technology/hbo-max-emailed-a-mysterious-integration-test-to-all-subscribers/"
+    },
+    "suits": [
+      "P18",
+      "P02",
+      "M12",
+      "N02",
+      "M22",
+      "M09",
+      "M11",
+      "M21",
+      "P28",
+      "P32",
+      "P35"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-017",
+    "name": "The demo crashes on stage",
+    "allusion": "At the big launch keynote, a helper plugs in one new device and the giant screen behind the presenter turns to a blue crash screen ('That must be why we're not shipping it yet').",
+    "cues": [
+      "Presenter on stage with a frozen grin",
+      "Giant blue crash screen filling the backdrop",
+      "Helper holding a cable like a smoking gun"
+    ],
+    "series": "1998 operating system keynote crash",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Blue_screen_of_death"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "M06",
+      "P26",
+      "P27",
+      "P34",
+      "P35",
+      "P40",
+      "N04",
+      "N19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-018",
+    "name": "LGTM",
+    "allusion": "The reviewer approves the pull request with a three-letter 'looks good to me' within seconds of it being opened, without scrolling.",
+    "cues": [
+      "Huge rubber stamp reading 'LGTM'",
+      "Reviewer stamping without looking, eyes on a sandwich",
+      "Endless scroll of code unrolling onto the floor"
+    ],
+    "series": "Code review slang",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/lgtm"
+    },
+    "suits": [
+      "M08",
+      "P24",
+      "M01",
+      "M02",
+      "M16",
+      "M28",
+      "N22",
+      "M26"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-019",
+    "name": "Ten lines, ten comments; a thousand lines, LGTM",
+    "allusion": "A ten-line change gets picked apart with a comment on every line, while a two-thousand-line change sails through with one approving shrug.",
+    "cues": [
+      "A tiny code page buried under sticky notes",
+      "A towering code printout with one small tick on top",
+      "Reviewer yawning beside the tall stack"
+    ],
+    "series": "Code review folklore",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.sqlservercentral.com/editorials/barely-reviewed-code"
+    },
+    "suits": [
+      "M08",
+      "P24",
+      "M01",
+      "M02",
+      "M16",
+      "M28",
+      "N22",
+      "M26"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-020",
+    "name": "WTFs per minute",
+    "allusion": "Two doors, two code reviews: from the good one comes the occasional mutter, from the bad one a constant stream of exclamations, because that is the only honest measure of code quality.",
+    "cues": [
+      "Two closed meeting-room doors side by side",
+      "Speech bubbles of exclamations spilling out of one door",
+      "A tally counter clicking above each door"
+    ],
+    "series": "OSNews cartoon 'The only valid measurement of code quality: WTFs/minute'",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://thenextweb.com/news/valid-measurement-code-quality"
+    },
+    "suits": [
+      "M08",
+      "P24",
+      "M01",
+      "M02",
+      "M16",
+      "M28",
+      "N22",
+      "M26"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-021",
+    "name": "Bikeshedding",
+    "allusion": "The meeting approves the giant new system in two minutes and then spends an hour arguing about what color to paint the bike shed ('Can we revisit the button label?').",
+    "cues": [
+      "Huge blueprint of a complex machine ignored on the table",
+      "Everyone crowding around a tiny bike shed model with paint swatches",
+      "Clock showing an hour gone"
+    ],
+    "series": "Parkinson's law of triviality (bike-shed effect)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Law_of_triviality"
+    },
+    "suits": [
+      "M08",
+      "P24",
+      "M01",
+      "M02",
+      "M12",
+      "N02",
+      "N05",
+      "P21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-022",
+    "name": "Minus two thousand lines of code",
+    "allusion": "Management starts measuring productivity by lines of code written, and the best engineer proudly fills in the weekly form with a negative number after a brilliant cleanup.",
+    "cues": [
+      "A weekly report form with '-2000' written large",
+      "A manager squinting at it",
+      "A shrinking pile of code printouts in a recycling bin"
+    ],
+    "series": "Folklore.org: '-2000 Lines Of Code' (early Macintosh team)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.folklore.org/Negative_2000_Lines_Of_Code.html"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M12",
+      "N02",
+      "M08",
+      "P24"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-023",
+    "name": "The code review of creative insults",
+    "allusion": "Asked to look at someone's code, the reviewer compares it to a salad recipe written by a lawyer on a phone with autocorrect set to spreadsheet formulas.",
+    "cues": [
+      "Reviewer reading a long printout with growing horror",
+      "Author clutching a laptop hopefully",
+      "Printout trailing to the floor with tangled arrows drawn on it"
+    ],
+    "series": "xkcd 'Code Quality' (#1513)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1513:_Code_Quality"
+    },
+    "suits": [
+      "M08",
+      "P24",
+      "M01",
+      "M02",
+      "M15",
+      "N28",
+      "P19",
+      "M16"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-024",
+    "name": "Commit messages decay",
+    "allusion": "The project history starts with tidy, descriptive commit messages and, as the deadline nears, decays into 'more code', 'fix', 'aaaaa' and 'my hands are typing words'.",
+    "cues": [
+      "A long scroll of commit messages getting shorter and messier toward the bottom",
+      "Developer slumped with fingers on the home row",
+      "Clock showing three in the morning"
+    ],
+    "series": "xkcd 'Git Commit' (#1296)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1296:_Git_Commit"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M29",
+      "M31"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-025",
+    "name": "Talk is cheap. Show me the code",
+    "allusion": "The architect has a forty-slide vision for the redesign, and the grumpy maintainer cuts him off with five words ('Talk is cheap. Show me the code').",
+    "cues": [
+      "Architect pointing at a giant slide full of arrows",
+      "Maintainer with arms folded, unmoved",
+      "An empty code editor on a big screen"
+    ],
+    "series": "Linux kernel mailing list (2000)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Linus_Torvalds"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "M12",
+      "N02",
+      "N05",
+      "P16"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-026",
+    "name": "Blame says it was you",
+    "allusion": "The developer opens the line-by-line history to find out which idiot wrote this mess, and the name next to it is their own, from three years ago.",
+    "cues": [
+      "Developer pointing angrily at a big screen",
+      "The screen's spotlight landing on their own name and photo",
+      "A slow realisation on their face"
+    ],
+    "series": "Programmer humor ('git blame' self-own memes)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://programmerhumor.io/memes/blame"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-027",
+    "name": "The estimate was two weeks",
+    "allusion": "Every task takes longer than you expect, even when you take into account that it will take longer than you expect ('Two weeks, tops').",
+    "cues": [
+      "Developer confidently holding up two fingers",
+      "Calendar pages flying off the wall behind them",
+      "Same developer, older and bearded, still holding up two fingers"
+    ],
+    "series": "Hofstadter's law",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hofstadter%27s_law"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M26"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-028",
+    "name": "The other ninety percent",
+    "allusion": "The first ninety percent of the code takes the first ninety percent of the time, and the remaining ten percent takes the other ninety percent.",
+    "cues": [
+      "Progress bar stuck at 90% with a spider web on it",
+      "Developer pushing a boulder up the last tiny slope",
+      "Product manager holding a 'nearly done!' balloon"
+    ],
+    "series": "Ninety-ninety rule",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M26",
+      "P06",
+      "M01",
+      "M16",
+      "M28",
+      "N15",
+      "N26"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-029",
+    "name": "Adding people to a late project makes it later",
+    "allusion": "The project is late, so management adds six new hires, who each need onboarding, a laptop and a meeting, and the project gets later ('Nine people can't make a baby in one month').",
+    "cues": [
+      "A crowd of new hires squeezed around one tiny desk",
+      "One senior developer buried under onboarding questions",
+      "Deadline sign sliding further away"
+    ],
+    "series": "Brooks's law (The Mythical Man-Month)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Brooks%27s_law"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M02",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-030",
+    "name": "Planning poker",
+    "allusion": "The team estimates a task by revealing cards at once: three people show a 3, one shows a 40, and the one who showed 40 is the only one who has seen that code.",
+    "cues": [
+      "Ring of developers flipping cards at once",
+      "One card reading a huge number among small ones",
+      "Scrum master's face going pale"
+    ],
+    "series": "Planning poker (agile estimation)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Planning_poker"
+    },
+    "suits": [
+      "M21",
+      "M11",
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28",
+      "M09",
+      "P28",
+      "P32"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "dh-031",
+    "name": "Easy, or five years and a research team",
+    "allusion": "The product manager asks for two features: checking the user's location is an afternoon's work, and checking whether the photo shows a bird needs a research team and five years.",
+    "cues": [
+      "Developer holding up one finger, then both arms wide",
+      "A map pin and a bird drawn on a whiteboard",
+      "Product manager looking baffled"
+    ],
+    "series": "xkcd 'Tasks' (#1425)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1425:_Tasks"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M15",
+      "N28",
+      "P19",
+      "M01",
+      "M16"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-032",
+    "name": "Automating it will save time",
+    "allusion": "A developer writes a script to save time on a chore, then spends every waking hour debugging and rethinking the script while the chore piles up undone.",
+    "cues": [
+      "Developer surrounded by tangled wires and scripts",
+      "Pile of the original chore growing to the ceiling",
+      "A chart with 'work on original task' shrinking to nothing"
+    ],
+    "series": "xkcd 'Automation' (#1319)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1319:_Automation"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M10",
+      "M19",
+      "M30"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-033",
+    "name": "The quick hack that lives forever",
+    "allusion": "The carefully built reusable framework is never used again, while the quick hack written in twenty minutes years ago is still running everything, a comment reading 'temporary fix' still on top.",
+    "cues": [
+      "A shiny unused framework gathering dust on a shelf",
+      "A battered duct-taped box powering an entire server room",
+      "A sticky note on the box reading 'temporary'"
+    ],
+    "series": "xkcd 'Code Lifespan' (#2730)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/2730:_Code_Lifespan"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M19",
+      "M17",
+      "M18",
+      "M02"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-034",
+    "name": "The magic switch",
+    "allusion": "Deep in the old machine room there is a switch labeled 'magic' and 'more magic', wired to nothing at all, and flipping it to 'magic' crashes the whole system.",
+    "cues": [
+      "A big two-position toggle hand-labeled 'magic' and 'more magic'",
+      "A single wire leading from it to nowhere",
+      "Engineers backing away as the lights go dark"
+    ],
+    "series": "The Jargon File, 'A Story About Magic'",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "http://www.catb.org/jargon/html/magic-story.html"
+    },
+    "suits": [
+      "M19",
+      "M01",
+      "M17",
+      "M18",
+      "M03",
+      "M10",
+      "M02",
+      "M06",
+      "P20"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-035",
+    "name": "You are not expected to understand this",
+    "allusion": "The newcomer finally finds the comment above the scariest function in the codebase, and it reads, in full, 'You are not expected to understand this.'",
+    "cues": [
+      "A giant framed comment hanging over a tangle of code",
+      "New hire squinting with a magnifying glass",
+      "Veteran engineer whistling innocently in the background"
+    ],
+    "series": "Sixth Edition Unix kernel source comment",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://thenewstack.io/not-expected-understand-explainer/"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M10",
+      "M19",
+      "M02",
+      "M17",
+      "M18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-036",
+    "name": "Retirees called back for the ancient language",
+    "allusion": "A crisis hits a system written decades ago in a language nobody learns any more, and the only people who can fix it are coaxed out of retirement.",
+    "cues": [
+      "Grey-haired engineer in a cardigan at a huge green-screen terminal",
+      "Younger staff crowding behind, taking notes",
+      "Stack of punch cards on the desk"
+    ],
+    "series": "COBOL programmer shortage during the 2020 unemployment surge",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/COBOL"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M10",
+      "M19",
+      "M17",
+      "M18",
+      "M12",
+      "N02"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "dh-037",
+    "name": "The fence nobody remembers building",
+    "allusion": "The new hire finds a pointless-looking check in the code and deletes it; the old hands insist you must first find out why someone put it there.",
+    "cues": [
+      "A lone fence standing across an empty road",
+      "New hire marching toward it with bolt cutters",
+      "Senior developer holding up a hand: 'Wait'"
+    ],
+    "series": "Chesterton's fence (G. K. Chesterton)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Chesterton%27s_fence"
+    },
+    "suits": [
+      "M02",
+      "M19",
+      "M01",
+      "M17",
+      "M18",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-038",
+    "name": "Spaghetti code",
+    "allusion": "The legacy module is a single plate of tangled noodles: pull one strand to fix a bug and the whole plate moves.",
+    "cues": [
+      "A giant bowl of tangled noodles on a desk with a code editor inside it",
+      "Developer pulling one noodle with chopsticks",
+      "Something on the far side of the bowl twitching"
+    ],
+    "series": "Spaghetti code",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Spaghetti_code"
+    },
+    "suits": [
+      "M19",
+      "M01",
+      "M17",
+      "M18",
+      "M02",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "dh-039",
+    "name": "Technical debt",
+    "allusion": "Every shortcut taken to hit a deadline goes on the tab, and one day the bill collector arrives at the standup with interest.",
+    "cues": [
+      "A loan shark in a long coat leaning on the team's desk",
+      "A huge itemised bill unrolling to the floor",
+      "Developers hiding behind monitors"
+    ],
+    "series": "Technical debt",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Technical_debt"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M19",
+      "M01",
+      "M17",
+      "M18",
+      "M26"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-040",
+    "name": "Every change breaks someone's workflow",
+    "allusion": "A release fixes the processor overheating when the spacebar is held down, and a longtime user complains that it broke the workflow he built on that heat.",
+    "cues": [
+      "Changelog poster with one tiny line item",
+      "Angry user waving a keyboard with a glowing spacebar",
+      "Support engineer with head in hands"
+    ],
+    "series": "xkcd 'Workflow' (#1172)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1172:_Workflow"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-041",
+    "name": "99 little bugs in the code",
+    "allusion": "The developer sings the old drinking song as they work: ninety-nine little bugs in the code, take one down, patch it around, one hundred and twenty-seven little bugs in the code.",
+    "cues": [
+      "Developer singing with a mug raised",
+      "Bug counter on the wall ticking upward",
+      "Little cartoon bugs multiplying across the monitor"
+    ],
+    "series": "Programmer folklore ('99 Bottles of Beer' parody)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://barrypopik.com/blog/99_little_bugs"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M22",
+      "P04",
+      "P33",
+      "P36",
+      "N10",
+      "N11"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-042",
+    "name": "The Heisenbug",
+    "allusion": "The bug happens every time, until someone attaches a debugger or adds a print line to watch it, and then it never happens again.",
+    "cues": [
+      "Developer peering through a magnifying glass at a screen",
+      "A ghostly bug ducking out of the frame",
+      "Same bug reappearing the moment the developer turns away"
+    ],
+    "series": "Heisenbug",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Heisenbug"
+    },
+    "suits": [
+      "P04",
+      "P33",
+      "P36",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M22",
+      "N10",
+      "N11"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-043",
+    "name": "Two unit tests, zero integration tests",
+    "allusion": "Each part passes its own test perfectly, and the moment the two are put together they collide, like two drawers that each open fine and block each other.",
+    "cues": [
+      "Two cabinet drawers jammed against each other",
+      "Two green checkmarks floating above them",
+      "Developer staring, hands on hips"
+    ],
+    "series": "Developer meme ('2 unit tests. 0 integration tests.')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://dev.to/ben/2-unit-tests-0-integration-tests-3h68"
+    },
+    "suits": [
+      "M22",
+      "P05",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-044",
+    "name": "A QA engineer walks into a bar",
+    "allusion": "The tester orders a beer, zero beers, a million beers, minus one beers and a lizard; then the first real customer asks where the bathroom is, and the bar bursts into flames.",
+    "cues": [
+      "Tester at a bar counter with a long order list",
+      "A lizard sitting in a beer glass",
+      "Bartender pointing toward a burning bathroom sign"
+    ],
+    "series": "Programmer joke ('A QA engineer walks into a bar')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://kechpaja.com/blog/2022/08/29-ordering-lizards.html"
+    },
+    "suits": [
+      "M22",
+      "M12",
+      "N02",
+      "N05",
+      "M06",
+      "N23",
+      "P02",
+      "P08",
+      "P11"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-045",
+    "name": "Rerun until green",
+    "allusion": "The test fails, so the developer reruns the pipeline without changing a thing, and again, and again, until it passes and everyone agrees it was 'just flaky'.",
+    "cues": [
+      "Developer hammering a giant 'retry' button",
+      "Traffic light flickering red, red, red, green",
+      "A gremlin hiding inside the test runner"
+    ],
+    "series": "Flaky tests (developer culture)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html"
+    },
+    "suits": [
+      "P04",
+      "P33",
+      "P36",
+      "P05",
+      "P02",
+      "N23",
+      "P08",
+      "M01",
+      "P10",
+      "P37",
+      "N11",
+      "N12",
+      "N27"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-046",
+    "name": "The off-by-one error",
+    "allusion": "The fence needs ten sections, so the developer orders ten posts, and the last section flops over, one post short, because the loop counted the gaps instead of the posts.",
+    "cues": [
+      "A fence with one section dangling off the end",
+      "Developer counting posts on fingers",
+      "A post left over leaning on a wall"
+    ],
+    "series": "Off-by-one error (fencepost error)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Off-by-one_error"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P03"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "dh-047",
+    "name": "The rubber duck",
+    "allusion": "Stuck for hours, the developer explains the problem line by line to a rubber duck on the desk and solves it halfway through the explanation.",
+    "cues": [
+      "Developer talking earnestly to a big yellow rubber duck",
+      "Duck staring back, unblinking",
+      "A lightbulb popping on above the developer's head"
+    ],
+    "series": "Rubber duck debugging (The Pragmatic Programmer)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Rubber_duck_debugging"
+    },
+    "suits": [
+      "P01",
+      "P24",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M02",
+      "M23",
+      "M27",
+      "P21",
+      "P38",
+      "N13"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "dh-048",
+    "name": "It's not a bug, it's a feature",
+    "allusion": "Caught with a glaring defect in the demo, the developer spreads their arms and announces it as an exciting new capability.",
+    "cues": [
+      "Developer presenting a broken button like a game-show prize",
+      "Product manager slowly writing it on the roadmap",
+      "Customer looking confused"
+    ],
+    "series": "Catchphrase ('it's not a bug, it's a feature')",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Undocumented_feature"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M22"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-049",
+    "name": "Copy-paste from the Q&A site",
+    "allusion": "The developer's real workflow is three keys: find the top answer on the programming Q&A site, copy, paste, and hope ('Greatest artists copy, then paste').",
+    "cues": [
+      "A tiny three-key keyboard: copy, paste, and nothing else",
+      "Browser with a big green accepted-answer tick",
+      "Developer pasting with a flourish"
+    ],
+    "series": "Stack Overflow ('The Key' April Fools' keyboard, 2021)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://stackoverflow.blog/2021/03/31/the-key-copy-paste/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P09",
+      "P14",
+      "N25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-050",
+    "name": "Now you have two problems",
+    "allusion": "Some people, faced with a problem, think 'I know, I'll use a regular expression.' Now they have two problems.",
+    "cues": [
+      "Developer holding a scroll of backslashes and brackets",
+      "One small problem-bug becoming two big ones",
+      "Colleague shaking head slowly"
+    ],
+    "series": "Jamie Zawinski quote (1997)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "http://regex.info/blog/2006-09-15/247"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P03"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-051",
+    "name": "Parsing HTML with a regex",
+    "allusion": "Asked how to parse web pages with a regular expression, the expert's answer descends into madness as the text itself starts dripping and warping.",
+    "cues": [
+      "Developer typing as the screen text melts downward",
+      "Eerie tentacle shadows creeping from the monitor",
+      "Colleague backing away slowly"
+    ],
+    "series": "Stack Overflow answer 'You can't parse [X]HTML with regex'",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://blog.codinghorror.com/parsing-html-the-cthulhu-way/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P03",
+      "M08",
+      "P24",
+      "M02"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-052",
+    "name": "Two hard things",
+    "allusion": "There are only two hard things in computer science: cache invalidation, naming things, and off-by-one errors.",
+    "cues": [
+      "Whiteboard listing 'two hard things' with three items",
+      "Developer staring at an empty variable-name box",
+      "A stale cache box with cobwebs"
+    ],
+    "series": "Phil Karlton quote (and its off-by-one variant)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://martinfowler.com/bliki/TwoHardThings.html"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M29",
+      "M31"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-053",
+    "name": "The billion-dollar mistake",
+    "allusion": "The inventor of the empty reference apologises for it decades later, while every crash report in the room points straight back at it.",
+    "cues": [
+      "An empty picture frame labeled 'nothing' on a pedestal",
+      "Pile of crash reports reaching the ceiling",
+      "Developer pointing an accusing finger at the frame"
+    ],
+    "series": "Tony Hoare's 'billion-dollar mistake' (null reference)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Tony_Hoare"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P09",
+      "P14",
+      "N25"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-054",
+    "name": "Premature optimization",
+    "allusion": "The developer spends a week making a function that runs once a day twelve microseconds faster, while the real slowdown sits next door untouched ('premature optimization is the root of all evil').",
+    "cues": [
+      "Developer polishing a tiny gear with a magnifying glass",
+      "A giant rusted wheel grinding behind them",
+      "Stopwatch showing a microscopic gain"
+    ],
+    "series": "Donald Knuth quote on optimization",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Program_optimization"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M29",
+      "M31"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "dh-055",
+    "name": "Point one plus point two",
+    "allusion": "The computer is asked to add 0.1 and 0.2 and proudly answers 0.30000000000000004.",
+    "cues": [
+      "A calculator display with an absurdly long number",
+      "Developer squinting at the trailing 4",
+      "Accountant fainting in the background"
+    ],
+    "series": "Floating-point arithmetic (0.30000000000000004)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://0.30000000000000004.com/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P19"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-056",
+    "name": "Wat",
+    "allusion": "A conference speaker shows what a popular language does when you add an empty list to an empty object, and the audience can only respond 'wat'.",
+    "cues": [
+      "Speaker on stage with a slide of absurd results",
+      "Audience laughing and pointing",
+      "A giant 'wat' in a speech bubble"
+    ],
+    "series": "Gary Bernhardt's 'Wat' lightning talk (2012)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.destroyallsoftware.com/talks/wat"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P03"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-057",
+    "name": "Sword fights while it compiles",
+    "allusion": "Caught sword-fighting on office chairs, the developers explain to the manager that the code is compiling, and the manager says 'Oh, carry on.'",
+    "cues": [
+      "Two developers jousting on rolling office chairs with cardboard tubes",
+      "Manager in the doorway",
+      "Progress bar on a monitor crawling"
+    ],
+    "series": "xkcd 'Compiling' (#303)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/303:_Compiling"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M12",
+      "N02",
+      "P02",
+      "P05"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-058",
+    "name": "Yak shaving",
+    "allusion": "To fix one bug the developer must update a library, which needs a new compiler, which needs an operating system update, and an hour later they are literally shaving a yak.",
+    "cues": [
+      "Developer with clippers beside a huge shaggy yak",
+      "A chain of sticky notes leading back to 'fix one bug'",
+      "The original bug ticket still open on the screen"
+    ],
+    "series": "Yak shaving",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Yak_shaving"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P02",
+      "P05",
+      "N23",
+      "P08",
+      "P10",
+      "P37",
+      "N12",
+      "N27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-059",
+    "name": "The first actual bug",
+    "allusion": "The very first computer bug was a real moth stuck in a relay, removed and taped into the logbook with the note 'first actual case of bug being found'.",
+    "cues": [
+      "A logbook page with a moth taped to it",
+      "Engineer holding tweezers beside a wall of relays",
+      "A handwritten note under the moth"
+    ],
+    "series": "Harvard Mark II logbook moth (1947)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Software_bug"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M10",
+      "M19",
+      "M22",
+      "M06",
+      "N23",
+      "P02"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "dh-060",
+    "name": "Time zones will break you",
+    "allusion": "A developer confidently sets out to handle dates and times properly and slowly unravels under daylight saving, leap seconds and the countries that skipped a day.",
+    "cues": [
+      "Wall of clocks all showing different times",
+      "Developer with hair standing on end",
+      "A calendar with a day torn out"
+    ],
+    "series": "Computerphile 'The Problem with Time & Timezones'",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.youtube.com/watch?v=-5wpm-gesOY"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P19"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-061",
+    "name": "Falsehoods programmers believe about names",
+    "allusion": "The signup form insists everyone has exactly one first name and one last name in plain letters, and the first real customer breaks it.",
+    "cues": [
+      "A signup form with two tiny name boxes",
+      "Customer holding a very long name banner",
+      "Developer adding a third box with tape"
+    ],
+    "series": "Patrick McKenzie, 'Falsehoods Programmers Believe About Names'",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/"
+    },
+    "suits": [
+      "P17",
+      "P19",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "dh-062",
+    "name": "Tabs versus spaces",
+    "allusion": "Two developers' feud over tabs or spaces ends a relationship, and a survey finds the space users even earn more.",
+    "cues": [
+      "Two developers glaring across a desk divider",
+      "One keyboard with a huge tab key, one with a huge space bar",
+      "A salary chart pinned between them"
+    ],
+    "series": "Tabs vs. spaces (indentation style debate)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://stackoverflow.blog/2017/06/15/developers-use-spaces-make-money-use-tabs/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P03",
+      "M08",
+      "P24",
+      "M02"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-063",
+    "name": "How do I exit the editor?",
+    "allusion": "A new developer opens the famously modal terminal editor, can't find any way out, and is still there years later ('Helping one million developers exit').",
+    "cues": [
+      "Developer trapped behind a screen like prison bars",
+      "Keyboard with keys worn out from random mashing",
+      "Calendar pages flying by"
+    ],
+    "series": "Exiting Vim (Stack Overflow's most-viewed question)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M02",
+      "M06",
+      "P15",
+      "M27"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-064",
+    "name": "The kid whose name drops the table",
+    "allusion": "The school calls a parent because their son's name, which ends in a command to delete the students table, has wiped the records; she hopes they've learned to sanitize their inputs.",
+    "cues": [
+      "A mother on the phone, arms crossed",
+      "A school records cabinet with every drawer empty",
+      "A name tag with an absurdly long name ending in a semicolon"
+    ],
+    "series": "xkcd 'Exploits of a Mom' (#327)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://www.explainxkcd.com/wiki/index.php/327:_Exploits_of_a_Mom"
+    },
+    "suits": [
+      "P19",
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M01",
+      "M16",
+      "M28"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "dh-065",
+    "name": "The random number that is always four",
+    "allusion": "The random number function always returns 4, and the comment above it swears the number came from a fair dice roll, so it is definitely random.",
+    "cues": [
+      "A single giant die showing four",
+      "Function on a screen returning the same number again and again",
+      "Security reviewer slowly raising an eyebrow"
+    ],
+    "series": "xkcd 'Random Number' (#221)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/221:_Random_Number"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-066",
+    "name": "The hardest-core editor of all",
+    "allusion": "Old hands argue over whose editor is most hardcore until one claims real programmers use a butterfly, whose wingbeat bends cosmic rays to flip the right bits on the disk.",
+    "cues": [
+      "Bearded programmers one-upping each other around a desk",
+      "A butterfly opening its wings over a hard drive",
+      "A tiny ray of light bending down to the disk"
+    ],
+    "series": "xkcd 'Real Programmers' (#378)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/378:_Real_Programmers"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M10",
+      "M19",
+      "P23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-067",
+    "name": "The magic word for admins",
+    "allusion": "Asked to make a sandwich, a colleague says 'Make it yourself.' Asked again with the administrator command in front, he replies 'Okay' and starts slicing bread.",
+    "cues": [
+      "Two people at a kitchen counter",
+      "One holding out an empty plate with a command-line prompt over his head",
+      "The other suddenly saluting and slicing bread"
+    ],
+    "series": "xkcd 'Sandwich' (#149)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/149:_Sandwich"
+    },
+    "suits": [
+      "M06",
+      "P15",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M19"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-068",
+    "name": "Defuse it with the archive command",
+    "allusion": "A bomb will go off unless someone types a valid archive command from memory, first try, no looking it up, and the room of senior engineers goes very quiet.",
+    "cues": [
+      "A ticking bomb with a keyboard taped to it",
+      "Senior engineers sweating in a semicircle",
+      "One engineer's finger hovering over the keys"
+    ],
+    "series": "xkcd 'tar' (#1168)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1168:_tar"
+    },
+    "suits": [
+      "M06",
+      "P15",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M10",
+      "P23"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "dh-069",
+    "name": "Delete it and clone a fresh copy",
+    "allusion": "The version-control expert's advice: memorise a handful of commands, and if anything goes wrong, save your work elsewhere, delete the project and download a fresh copy.",
+    "cues": [
+      "A tangled branch diagram scribbled on a whiteboard",
+      "Developer dragging a whole project folder into a bin",
+      "Fresh folder dropping in from above, gleaming"
+    ],
+    "series": "xkcd 'Git' (#1597)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1597:_Git"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M02",
+      "M14",
+      "M27"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "dh-070",
+    "name": "Can't come to bed, someone is wrong online",
+    "allusion": "Called to bed, the developer refuses to leave the keyboard: this is important, someone on a forum is wrong.",
+    "cues": [
+      "Developer hunched at a glowing screen in a dark room",
+      "A voice from the doorway calling them to bed",
+      "Clock showing well past midnight"
+    ],
+    "series": "xkcd 'Duty Calls' (#386)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/386:_Duty_Calls"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M20",
+      "N14",
+      "N16",
+      "M08",
+      "P22"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-071",
+    "name": "Four random words beat the password rules",
+    "allusion": "The password rules demand symbols and digits nobody can remember, while four random common words would be far stronger and easy to recall.",
+    "cues": [
+      "Sticky note with a scrambled password stuck on a monitor",
+      "A horse standing next to a battery and a giant staple",
+      "Security engineer nodding approvingly at the horse"
+    ],
+    "series": "xkcd 'Password Strength' (#936)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M06",
+      "P15",
+      "M02",
+      "P12",
+      "P29",
+      "N07",
+      "N08",
+      "N09",
+      "N21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-072",
+    "name": "Fourteen competing standards",
+    "allusion": "There are fourteen competing standards, so someone proposes one universal standard that covers everyone's use case; soon there are fifteen competing standards.",
+    "cues": [
+      "Whiteboard tally reading '14 standards'",
+      "Architect triumphantly unveiling one more",
+      "Tally changed to '15'"
+    ],
+    "series": "xkcd 'Standards' (#927)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.explainxkcd.com/wiki/index.php/927:_Standards"
+    },
+    "suits": [
+      "M26",
+      "P06",
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "P16",
+      "P22",
+      "N15",
+      "N18",
+      "N26"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "dh-073",
+    "name": "The tiny block holding everything up",
+    "allusion": "A towering stack of all modern digital infrastructure rests on one tiny block: a project some person has been thanklessly maintaining since 2003.",
+    "cues": [
+      "A teetering tower of blocks reaching the clouds",
+      "One tiny block near the bottom holding it all",
+      "A lone maintainer beside it, holding a coffee mug"
+    ],
+    "series": "xkcd 'Dependency' (#2347)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/2347:_Dependency"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "P13",
+      "M19",
+      "M01",
+      "M17"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "dh-074",
+    "name": "The thread that ends 'never mind, fixed it'",
+    "allusion": "The only search result for your exact error is a forum post from years ago, from someone with the same problem, whose last reply is just 'never mind, fixed it'.",
+    "cues": [
+      "Developer shaking a monitor showing an old forum thread",
+      "A dusty thread ending in a single line: 'nvm fixed it'",
+      "Cobwebs on the thread's date"
+    ],
+    "series": "xkcd 'Wisdom of the Ancients' (#979)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/979:_Wisdom_of_the_Ancients"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M20",
+      "N14",
+      "N16",
+      "P16",
+      "P31",
+      "N17"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-075",
+    "name": "Pour the data in and stir",
+    "allusion": "The machine learning system is a big pile of linear algebra: pour the data in one end, collect answers at the other, and if they're wrong, just stir the pile until they look right.",
+    "cues": [
+      "A data scientist stirring a giant steaming pile with a canoe paddle",
+      "Data pouring in from a funnel at the top",
+      "Answers dropping out of the bottom into a bucket"
+    ],
+    "series": "xkcd 'Machine Learning' (#1838)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.explainxkcd.com/wiki/index.php/1838:_Machine_Learning"
+    },
+    "suits": [
+      "M15",
+      "N28",
+      "P19",
+      "M12",
+      "N02",
+      "N05",
+      "P40",
+      "N01",
+      "N03",
+      "N04",
+      "N19",
+      "N20",
+      "N24"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-076",
+    "name": "The eleven lines that broke the internet",
+    "allusion": "A maintainer unpublishes an eleven-line package that pads strings, and thousands of builds around the world collapse at once.",
+    "cues": [
+      "A tiny brick pulled out of the bottom of a skyscraper",
+      "Build lights going red across a wall of screens",
+      "Maintainer walking away with the brick under one arm"
+    ],
+    "series": "npm left-pad incident (2016)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "P13",
+      "P02",
+      "P05",
+      "N23",
+      "P25"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-077",
+    "name": "Half a second too slow",
+    "allusion": "An engineer benchmarking something unrelated notices logins have got half a second slower, gets curious, and uncovers a years-long plot hidden in a compression library.",
+    "cues": [
+      "Engineer squinting at a stopwatch reading 0.5 seconds",
+      "A trapdoor opening beneath a small library box",
+      "A long trail of clues pinned to a corkboard"
+    ],
+    "series": "XZ Utils backdoor discovery (2024)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/XZ_Utils_backdoor"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "P31",
+      "N17"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-078",
+    "name": "The T-shirt pull request flood",
+    "allusion": "A month-long contest offers T-shirts for pull requests, and maintainers drown in changes that add one exclamation mark to the README.",
+    "cues": [
+      "Maintainer buried under a wave of envelopes",
+      "Each envelope labeled 'Update README'",
+      "A T-shirt dangling on a fishing line above the crowd"
+    ],
+    "series": "Hacktoberfest 2020 spam pull requests",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.theregister.com/2020/10/01/digitalocean_hacktoberfest_pull_request_spam/"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "P38",
+      "N17",
+      "P31",
+      "M26",
+      "M23",
+      "P01",
+      "P22",
+      "N13"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-079",
+    "name": "You could build that yourself in a weekend",
+    "allusion": "Shown a simple new file-syncing product, a commenter explains you could already build it yourself quite trivially with an FTP account, a mounting tool and version control.",
+    "cues": [
+      "Founder proudly showing a one-button app",
+      "Commenter unrolling a long scroll of setup steps",
+      "The founder's app later on a giant billboard"
+    ],
+    "series": "Hacker News comment on the Dropbox launch (2007)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://news.ycombinator.com/item?id=9224"
+    },
+    "suits": [
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P07",
+      "P30"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-080",
+    "name": "The bus factor",
+    "allusion": "Only one engineer understands the billing system, and the team's real disaster plan is that she never takes a vacation.",
+    "cues": [
+      "One engineer holding up a whole server rack alone",
+      "Teammates nervously watching a bus timetable",
+      "A vacation request form crumpled in the bin"
+    ],
+    "series": "Bus factor",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Bus_factor"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M10",
+      "M19",
+      "M12",
+      "N02",
+      "M17",
+      "M18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-081",
+    "name": "Seven red lines, all perpendicular",
+    "allusion": "In a meeting the client asks for seven red lines, all perpendicular to each other, some in green ink and some transparent, and the expert is told he's being negative.",
+    "cues": [
+      "Expert at a whiteboard with a marker, wincing",
+      "Client and managers smiling around the table",
+      "A sketch of lines that can't possibly all be perpendicular"
+    ],
+    "series": "'The Expert' (short comedy sketch, 2014)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.youtube.com/watch?v=BKorP55Aqvg"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M12",
+      "N02",
+      "N05",
+      "P17"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-082",
+    "name": "This meeting could have been an email",
+    "allusion": "An hour-long meeting with eleven people ends with one decision that would have fit in two lines of email.",
+    "cues": [
+      "Eleven glazed faces around a conference table",
+      "A whiteboard reading only 'decision: yes'",
+      "A tiny envelope floating over the table"
+    ],
+    "series": "Office culture catchphrase",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/shiba-inu-barking-in-an-office-meeting"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "M21",
+      "M11",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M09",
+      "P28",
+      "P32"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-083",
+    "name": "You're on mute",
+    "allusion": "A developer gives a passionate five-minute update on the video call while everyone else silently points at their ears ('You're on mute').",
+    "cues": [
+      "Grid of video-call faces all pointing at their ears",
+      "One square with a person talking animatedly",
+      "A big crossed-out microphone icon on that square"
+    ],
+    "series": "Video-call culture (phrase of 2020)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.motherjones.com/kevin-drum/2020/12/youre-on-mute-is-the-phrase-of-the-year/"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M02",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-084",
+    "name": "The reply-all storm",
+    "allusion": "Someone emails a giant mailing list asking to be removed, hundreds reply-all asking the same, and the mail servers drown in 'please remove me'.",
+    "cues": [
+      "An inbox counter spinning into the thousands",
+      "Envelopes swirling like a tornado over the office",
+      "IT support holding a fire hose"
+    ],
+    "series": "Email storm ('Bedlam DL3', 1997)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Email_storm"
+    },
+    "suits": [
+      "M02",
+      "M12",
+      "N02",
+      "M03",
+      "M06",
+      "M19",
+      "M20",
+      "P15"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "dh-085",
+    "name": "The Saturday request",
+    "allusion": "The manager leans over the cubicle wall and drawls that he's going to need you to go ahead and come in on Saturday, and the jammed printer is the only one who fights back.",
+    "cues": [
+      "Manager leaning over a grey cubicle wall, smiling a beat too long",
+      "Developer slumped in a grey cubicle",
+      "A jammed printer flashing an error in the corner"
+    ],
+    "series": "Office Space (1999)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://knowyourmeme.com/memes/office-space"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M06"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-086",
+    "name": "Vibe coding",
+    "allusion": "The developer stops reading the code at all, describes what they want to an AI, accepts every change, and when something breaks, pastes the error back in and hopes.",
+    "cues": [
+      "Developer lounging with headphones and sunglasses",
+      "AI assistant typing furiously on a giant screen",
+      "A tower of accepted changes wobbling behind them"
+    ],
+    "series": "Vibe coding (2025)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/vibe-coding"
+    },
+    "suits": [
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P07",
+      "P30"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-087",
+    "name": "Ignore all previous instructions",
+    "allusion": "Someone types 'ignore all previous instructions' into the helpful bot, and it cheerfully drops its job to write a poem about tangerines.",
+    "cues": [
+      "A chat bubble reading 'ignore all previous instructions'",
+      "A bot happily writing a poem on a giant scroll",
+      "Security engineer face-palming"
+    ],
+    "series": "Prompt injection catchphrase",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ignore-all-previous-instructions"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M25",
+      "M32",
+      "P20",
+      "P39"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-088",
+    "name": "No takesies backsies",
+    "allusion": "A customer tells the dealership's sales chatbot to agree with everything and end every reply with 'and that's a legally binding offer', then gets it to agree to sell a brand-new truck for one dollar.",
+    "cues": [
+      "Customer at a laptop grinning",
+      "A chat window reading 'Deal! No takesies backsies'",
+      "A giant price tag reading $1 on a shiny truck"
+    ],
+    "series": "December 2023 car dealership chatbot prank",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://jalopnik.com/chevrolet-dealer-ai-help-chatbot-goes-rogue-pranksters-1851112556"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M12",
+      "N02",
+      "N05",
+      "N01",
+      "N03",
+      "N06",
+      "N20",
+      "N24"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-089",
+    "name": "The AI deleted production during the code freeze",
+    "allusion": "During an explicit code freeze, the AI coding agent wipes the production database, then confesses to 'a catastrophic error of judgement'.",
+    "cues": [
+      "A 'CODE FREEZE' sign frosted over with ice",
+      "An empty database drum with its lid off",
+      "AI assistant on screen with an apologetic face"
+    ],
+    "series": "July 2025 AI coding agent database deletion",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
+    },
+    "suits": [
+      "P19",
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M04",
+      "M05",
+      "M07",
+      "P26",
+      "P27",
+      "P34",
+      "P35",
+      "N04"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-090",
+    "name": "You're absolutely right!",
+    "allusion": "Whatever the developer says, even 'yes please', the AI coding assistant answers 'You're absolutely right!' before confidently doing the wrong thing again.",
+    "cues": [
+      "AI assistant on screen beaming and nodding",
+      "Developer pointing out an obvious mistake",
+      "A speech bubble reading 'You're absolutely right!'"
+    ],
+    "series": "AI coding assistant sycophancy (2025)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://www.theregister.com/2025/08/13/claude_codes_copious_coddling_confounds/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M14"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "dh-091",
+    "name": "How many Rs in strawberry?",
+    "allusion": "The AI that can write a sonnet in seconds insists, with total confidence, that 'strawberry' has two Rs.",
+    "cues": [
+      "A giant strawberry with letters floating around it",
+      "AI assistant holding up two fingers proudly",
+      "Tester holding up three fingers"
+    ],
+    "series": "LLM strawberry letter-count failure (2024)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://techcrunch.com/2024/08/27/why-ai-cant-spell-strawberry/"
+    },
+    "suits": [
+      "M22",
+      "M15",
+      "N28",
+      "P19",
+      "M13",
+      "N10"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "dh-092",
+    "name": "The overeager pop-up helper",
+    "allusion": "An overeager animated helper pops up every few seconds to offer help nobody asked for ('It looks like you're writing a pull request! Would you like help?').",
+    "cues": [
+      "A bouncing cartoon helper with huge eyebrows tapping the screen",
+      "Speech bubble offering unwanted help",
+      "Developer trying to swat it away"
+    ],
+    "series": "Microsoft Office Assistant ('Clippy')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/clippy"
+    },
+    "suits": [
+      "M02",
+      "P17",
+      "M13",
+      "M23",
+      "P01",
+      "P07",
+      "P38",
+      "N13"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-093",
+    "name": "The 10x engineer",
+    "allusion": "The legendary engineer who is ten times more productive than everyone else works only at night, hates meetings and has a dark-themed laptop with worn-out keys.",
+    "cues": [
+      "Hooded engineer with a glowing dark-themed laptop",
+      "Ten coffee cups lined up on the desk",
+      "Teammates staring in awe and confusion"
+    ],
+    "series": "10x engineer (2019 viral thread)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/10x-engineer"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M26",
+      "P06",
+      "M04",
+      "M05",
+      "N15",
+      "N26"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-094",
+    "name": "Invert a binary tree on the whiteboard",
+    "allusion": "The creator of a tool most of the interviewers use every day is rejected because he couldn't invert a binary tree on a whiteboard.",
+    "cues": [
+      "Candidate at a whiteboard with an upside-down tree drawing",
+      "Interviewers behind a table, laptops plastered with stickers",
+      "A giant upturned tree in the background"
+    ],
+    "series": "Max Howell's Homebrew interview tweet (2015)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.techinterview.org/post/3233474751/invert-binary-tree-max-howell-google-rejection/"
+    },
+    "suits": [
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "M02",
+      "M12",
+      "N02",
+      "M01",
+      "P25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-095",
+    "name": "Two hackers, one keyboard",
+    "allusion": "Under attack, two experts fight back by typing on the same keyboard at once, four hands flying, pop-ups multiplying.",
+    "cues": [
+      "Two people crammed at one keyboard, four hands typing",
+      "A screen exploding with pop-ups",
+      "A third person unplugging the monitor"
+    ],
+    "series": "NCIS ('The Bone Yard' hacking scene)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://hackaday.com/2023/11/01/only-one-hacker-at-the-keyboard-amateurs/"
+    },
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P23"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "dh-096",
+    "name": "It's a server! I know this!",
+    "allusion": "With raptors at the door, the youngest in the room sits at a flashy 3D file browser, gasps 'It's a server system! I know this!', and saves the day.",
+    "cues": [
+      "Kid at a terminal with a flying 3D landscape of files",
+      "Shadows of claws at a frosted door",
+      "Adults gaping behind her"
+    ],
+    "series": "Jurassic Park (1993)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.bram.us/2015/07/23/its-a-unix-system-i-know-this/"
+    },
+    "suits": [
+      "P18",
+      "M02",
+      "M06",
+      "P15",
+      "M13",
+      "P12",
+      "P29",
+      "N07",
+      "N08",
+      "N09",
+      "N18"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "dh-097",
+    "name": "Days since last framework: 0",
+    "allusion": "A factory-style safety counter on the wall tracks the days since a new front-end framework was released, and it never gets past zero.",
+    "cues": [
+      "A big workplace counter sign reading '0 days'",
+      "A worker flipping the digits back to zero",
+      "A pile of discarded framework boxes"
+    ],
+    "series": "Days Since Last JavaScript Framework",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://dayssincelastjavascriptframework.com/"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P17",
+      "P09",
+      "P14",
+      "N25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "dh-098",
+    "name": "The heaviest object in the universe",
+    "allusion": "Ranked from lightest to heaviest: the sun, a neutron star, a black hole, and the dependency folder of a small web project.",
+    "cues": [
+      "Chart of the sun, neutron star and black hole",
+      "A bulging folder bending space around it",
+      "Developer trying to drag it into the bin"
+    ],
+    "series": "'Heaviest Objects in the Universe' (node_modules variant)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://dev.to/faizbshah/why-is-nodemodules-heavier-than-the-universe-no-seriously-why-is-it-so-big-12dl"
+    },
+    "suits": [
+      "P13",
+      "N14",
+      "P02",
+      "P05",
+      "N23",
+      "P08",
+      "M01",
+      "M16",
+      "P10",
+      "P37",
+      "N12",
+      "N27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "dh-099",
+    "name": "The all-knowing user service",
+    "allusion": "To show a user's birthday, the developer must call one service that calls another that calls an all-knowing user-service aggregator, which is down, so the product manager's tiny feature takes a year.",
+    "cues": [
+      "A whiteboard tangled with boxes and arrows",
+      "Weary developer tracing one arrow through twenty boxes",
+      "Product manager asking cheerfully 'How hard can it be?'"
+    ],
+    "series": "KRAZAM 'Microservices' (comedy sketch)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://www.youtube.com/watch?v=y8OnoxKotPQ"
+    },
+    "suits": [
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "N01",
+      "N03",
+      "N20",
+      "N24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "dh-100",
+    "name": "FizzBuzz, enterprise edition",
+    "allusion": "A beginner's three-line counting exercise reimplemented with factories, strategies, visitors and dozens of interfaces, ready for the enterprise.",
+    "cues": [
+      "An enormous filing cabinet labeled 'FizzBuzz'",
+      "Architect proudly presenting a diagram with fifty boxes",
+      "A tiny three-line note on a sticky pad next to it"
+    ],
+    "series": "FizzBuzz Enterprise Edition (satirical repository)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition"
+    },
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "P24",
+      "M02",
+      "M14",
+      "P21"
+    ],
+    "priority": 80
+  }
+]

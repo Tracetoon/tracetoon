@@ -132,13 +132,16 @@ Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
 
+Packages still being benchmarked:
+
+- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon; a generated cast from 100 archetypes; styles `developer-strip`.
+
 Classic one-file genres awaiting conversion:
 
 - `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
 - `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
-- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session; styles `webcomic`, `sunday-strip`, `yonkoma`.
 - `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.

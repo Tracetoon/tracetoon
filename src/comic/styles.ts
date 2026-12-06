@@ -153,6 +153,23 @@ export const STYLES: Style[] = [
     moods: ['gag', 'everyday', 'relatable', 'small fix'],
     lettering: 'friendly hand-lettered balloons',
   },
+  // Developer humor's house look (genre.md styleMix): the Tracetoon homepage comics, so
+  // readers see themselves; never the stick figures many developer strips use.
+  {
+    id: 'developer-strip',
+    name: 'Developer humor strip',
+    family: 'webcomic',
+    prompt:
+      'modern developer humor comic page, thick confident black outlines with rounded ends, bright cel-shaded color with one hard shadow tone, very expressive cartoon faces with big eyes, wide grins, gritted teeth and sweat drops, real proportions slightly stylized with big heads and hands, no stick figures, everyday developer gear drawn large and readable: laptops, hoodies, headphones, mugs, sticky notes and big glowing monitors, each panel on one bright flat color field with radiating burst lines behind the reaction, simple desks and rooms in thinner line behind the characters',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'deadpan', 'everyday', 'developer-humor'],
+    lettering:
+      'bold rounded hand lettering in white balloons with thick black borders, cream caption boxes with big hand-lettered titles, words on screens, sticky notes and signs lettered large, punchy sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one bright flat color field with a few radiating burst lines, kept sharp',
+      detailed: 'Detailed desk and room in thinner line that stays quieter than the characters',
+    },
+  },
   {
     id: 'editorial-cartoon',
     name: 'Editorial cartoon',

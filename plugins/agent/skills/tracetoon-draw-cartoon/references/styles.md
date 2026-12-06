@@ -23,6 +23,7 @@ These lettering notes suggest a treatment, not a mandatory headline.
 | `ligne-claire` | Ligne claire | euro | adventure, investigation, clever, travel | full-color |
 | `euro-humor` | Franco-Belgian humor | euro | slapstick, chaos, escalation, ensemble | full-color |
 | `sunday-strip` | Sunday funnies | newspaper | gag, everyday, relatable, small fix | full-color, limited |
+| `developer-strip` | Developer humor strip | webcomic | gag, relatable, deadpan, everyday, developer-humor | full-color |
 | `editorial-cartoon` | Editorial cartoon | newspaper | commentary, irony, big picture, satire | bw-accent |
 | `magazine-cartoon` | Magazine gag cartoon | newspaper | dry wit, understatement, one-liner | bw-accent |
 | `webtoon` | Full-color webtoon | webcomic | drama, reaction, slow reveal, vertical | full-color |
@@ -52,6 +53,7 @@ Details (what the image model is asked for):
 - **`ligne-claire`**: ligne claire European comic, clean uniform ink outlines, flat bright colors, detailed tidy backgrounds, no hatching. Lettering: neat hand lettering in clean rounded balloons.
 - **`euro-humor`**: Franco-Belgian humor comic, round bouncy cartoon characters with big noses, lively brush ink, bright flat colors, busy funny background details. Lettering: lively hand lettering in rounded balloons, onomatopoeia drawn into the scene.
 - **`sunday-strip`**: classic Sunday newspaper comic strip, simple expressive cartoon characters, warm flat colors, confident brush outlines, slight newsprint texture. Lettering: friendly hand-lettered balloons.
+- **`developer-strip`**: modern developer humor comic page, thick confident black outlines with rounded ends, bright cel-shaded color with one hard shadow tone, very expressive cartoon faces with big eyes, wide grins, gritted teeth and sweat drops, real proportions slightly stylized with big heads and hands, no stick figures, everyday developer gear drawn large and readable: laptops, hoodies, headphones, mugs, sticky notes and big glowing monitors, each panel on one bright flat color field with radiating burst lines behind the reaction, simple desks and rooms in thinner line behind the characters. Lettering: bold rounded hand lettering in white balloons with thick black borders, cream caption boxes with big hand-lettered titles, words on screens, sticky notes and signs lettered large, punchy sound effects.
 - **`editorial-cartoon`**: newspaper editorial cartoon, scratchy pen-and-ink crosshatching, exaggerated original figures, words written on the objects that matter, single gray wash. Lettering: hand-lettered words on objects in the scene, a short caption under the drawing.
 - **`magazine-cartoon`**: sophisticated magazine gag cartoon, loose confident pen line, light gray wash, understated deadpan characters. Lettering: a single typeset caption beneath the drawing, set in quotes when someone speaks.
 - **`webtoon`**: full-color webtoon, clean digital lineart, soft gradient cel shading, glossy modern characters, big reaction close-ups, generous space between panels. Lettering: clean digital balloons, oversized reaction text.
