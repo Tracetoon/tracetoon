@@ -10,6 +10,12 @@ import f0_5 from '../../../genres/anime-fantasy/presentation.json' with { type: 
 import f0_6 from '../../../genres/anime-fantasy/scenes.json' with { type: 'json' };
 import f0_7 from '../../../genres/anime-fantasy/scene-premises.json' with { type: 'json' };
 import m1 from '../../../genres/anime-magical-girls/genre.md' with { type: 'text' };
+import f1_0 from '../../../genres/anime-magical-girls/archetypes.json' with { type: 'json' };
+import f1_1 from '../../../genres/anime-magical-girls/casting.json' with { type: 'json' };
+import f1_2 from '../../../genres/anime-magical-girls/settings.json' with { type: 'json' };
+import f1_3 from '../../../genres/anime-magical-girls/staples.json' with { type: 'json' };
+import f1_4 from '../../../genres/anime-magical-girls/memes.json' with { type: 'json' };
+import f1_5 from '../../../genres/anime-magical-girls/presentation.json' with { type: 'json' };
 import m2 from '../../../genres/anime-scifi/genre.md' with { type: 'text' };
 import f2_0 from '../../../genres/anime-scifi/archetypes.json' with { type: 'json' };
 import f2_1 from '../../../genres/anime-scifi/casting.json' with { type: 'json' };
@@ -39,7 +45,7 @@ import type { BuiltInGenreFiles } from './builtins.ts';
 
 export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-fantasy', manifest: m0, files: { 'archetypes.json': f0_0, 'casting.json': f0_1, 'settings.json': f0_2, 'staples.json': f0_3, 'memes.json': f0_4, 'presentation.json': f0_5, 'scenes.json': f0_6, 'scene-premises.json': f0_7 } },
-  { dir: 'anime-magical-girls', manifest: m1, files: {  } },
+  { dir: 'anime-magical-girls', manifest: m1, files: { 'archetypes.json': f1_0, 'casting.json': f1_1, 'settings.json': f1_2, 'staples.json': f1_3, 'memes.json': f1_4, 'presentation.json': f1_5 } },
   { dir: 'anime-scifi', manifest: m2, files: { 'archetypes.json': f2_0, 'casting.json': f2_1, 'settings.json': f2_2, 'staples.json': f2_3, 'memes.json': f2_4, 'presentation.json': f2_5 } },
   { dir: 'anime-shounen', manifest: m3, files: {  } },
   { dir: 'caper', manifest: m4, files: {  } },

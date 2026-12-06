@@ -2,7 +2,7 @@
  "note": "Hashes of the genre pipeline output recorded on origin/main 50e0866 (isekai code) before the genre-engine refactor; the space-opera entries were regenerated when space opera moved to its own package. See tests/genreSnapshot.ts.",
  "genres": {
   "anime-fantasy": "8894844da29c4e1af8e2",
-  "anime-magical-girls": "2a7aa5232a1ceae0ab5b",
+  "anime-magical-girls": "b4997f38fc4bab9ea820",
   "anime-scifi": "51e335ffc80170a024fa",
   "anime-shounen": "4533f661cf83c47fd52e",
   "caper": "47de9701bd1162770810",
