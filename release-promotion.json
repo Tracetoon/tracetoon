@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.60",
-  "buildId": "ead09b317347c850c80f1202c1f69b49181d185269ab4d3c7b4347c5a9880fae",
+  "version": "1.0.0-rc.61",
+  "buildId": "3a6358cfea01863031f8ed93952d51bbe0e6e1749941ae5045bcd218ca073ee3",
   "artifact": {
-    "runId": 47532403186,
-    "id": 15938540071,
-    "name": "tracetoon-candidate-b23a8c6894279f7d36681fc13ea13d443103e3d7-attempt-1",
-    "digest": "sha256:f63fa7d45320f8685c635773925fd807a1aae6cd701279976f9233151fa7b682"
+    "runId": 47614925656,
+    "id": 15973620931,
+    "name": "tracetoon-candidate-084e740851e26b7a6060d04629a6e2b4d73cfd71-attempt-1",
+    "digest": "sha256:18221a0a700c974ba52266f9fc18ca9ea6cb8bba36f0fc60d799b7e1a639a0ec"
   },
   "expected": {
-    "manifestSha256": "b44bb54008a1386de78faf9082b154487aad81462c52e4c099f682c69e615dfc",
-    "checksumsSha256": "00c0d7006dd4d0458f155939fe948cb3bc1537013a92b55c4a45f7097ef2ed49",
-    "windowsSha256": "46e72cb6c68b057177cc8e91ed3b8d02ced71b94432ec78c43481eaedc8ad9d4",
-    "bundleSha256": "9220208c71272601a666d476566b5625adcf880d9f6bafd5128338749b699820"
+    "manifestSha256": "7fe72fb0a8aeffe246f97707773c216aa7b5d08e0ad1b8a479fd3471b4d0f644",
+    "checksumsSha256": "7d748471ce4143aa6e75bc99496b553de899ef578b9be5daedafc5ee88270298",
+    "windowsSha256": "67068ceaa9dbfcd55e82159b0d0fdbfd19cb1460da99455ccbe95e1f7e1099d9",
+    "bundleSha256": "457a5c99d1fc69ae5c23a4ad6f14ea11861ad5a5b2c34716f5e2256f9f96717e"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-05T15:02:04.000Z",
-    "reason": "The user asked to cut rc.60 once the release-mode fixes merged. The release carries 5 pull requests merged since v1.0.0-rc.59: Genres take turns: the host assigns each comic the next ready genre (#270); Space opera v2.4: western-only lead pool, slanted action gutters and energetic space-modern art (#271); Show reviewers of a release PR the pull requests it ships (#284); Group a release's PRs by area when labels and title prefixes don't place them (#285); tests: give the missing-engine digest test the scenario's isolated agent homes (#286). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-06T06:03:16.000Z",
+    "reason": "The user asked to cut rc.61 once the release layout, release hook and comic retry changes merged. The release carries 5 pull requests merged since v1.0.0-rc.60: Anime sci-fi: a full genre package that replaces the one-file mecha genre (#288); Genre backlog: caper and developer-humor merges, two drops, two new anime genres and rotation weights (#292); Release PRs: list each PR once, and drop group headings for small releases (#289); Advise release mode on release commands: skill guidance and a PreToolUse hint (#290); Comic loop: one concept retry when the selected joke falls flat (#291). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
