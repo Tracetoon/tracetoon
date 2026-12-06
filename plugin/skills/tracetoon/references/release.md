@@ -43,9 +43,12 @@ instructions.
   release [RV1].
 - Highlights: two to five changes users will notice, each tagged with its PR
   ([RP12]).
-- Then the changes by group, under short headings: one line per PR, a plain
-  restatement of its title or summary [RP<n>]. A group too long to list gets
-  one sentence tagged with the group ([RG2]).
+- Then the other PRs, one line each: a plain restatement of its title or
+  summary [RP<n>]. A PR named in Highlights is not listed again.
+- More than six PRs: list them by group, under the group titles as short
+  headings; a group too long to list gets one sentence tagged with the group
+  ([RG2]). Six or fewer: one list with no group headings. Three or fewer: no
+  Highlights either, only the list. The `release` row's note says which.
 - Breaking changes and upgrade notes only when a PR is in that group;
   otherwise leave the section out.
 - Say about a PR only what its row says. No test, performance or quality
