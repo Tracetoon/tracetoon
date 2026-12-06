@@ -23,6 +23,12 @@ import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
 import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
+import f8_0 from '../../../genres/noir-detective/archetypes.json' with { type: 'json' };
+import f8_1 from '../../../genres/noir-detective/casting.json' with { type: 'json' };
+import f8_2 from '../../../genres/noir-detective/settings.json' with { type: 'json' };
+import f8_3 from '../../../genres/noir-detective/staples.json' with { type: 'json' };
+import f8_4 from '../../../genres/noir-detective/memes.json' with { type: 'json' };
+import f8_5 from '../../../genres/noir-detective/presentation.json' with { type: 'json' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m11 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
@@ -46,7 +52,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'cyberpunk', manifest: m5, files: {  } },
   { dir: 'developer-humor', manifest: m6, files: {  } },
   { dir: 'fantasy-quest', manifest: m7, files: {  } },
-  { dir: 'noir-detective', manifest: m8, files: {  } },
+  { dir: 'noir-detective', manifest: m8, files: { 'archetypes.json': f8_0, 'casting.json': f8_1, 'settings.json': f8_2, 'staples.json': f8_3, 'memes.json': f8_4, 'presentation.json': f8_5 } },
   { dir: 'pirates', manifest: m9, files: {  } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
   { dir: 'retro-rpg', manifest: m11, files: {  } },

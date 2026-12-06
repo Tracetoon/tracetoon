@@ -205,6 +205,37 @@ export const STYLES: Style[] = [
     moods: ['mystery', 'debugging', 'investigation', 'confession', 'noir-detective', 'caper'],
     lettering: 'typewriter caption boxes with hard-boiled narration, tight balloons',
   },
+  // Noir detective's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'noir-classic',
+    name: 'Classic noir comic',
+    family: 'american',
+    prompt:
+      '1940s and 1950s crime comic book page, heavy black brush inks with deep shadows and stark contrast, venetian-blind light falling across figures in hard stripes, realistic hard-boiled faces with no caricature, black ink and grey wash on cream newsprint with one accent color per scene, rain in ruled ink lines, streetlamps throwing hard cones of light, fedoras and trench coats in strong silhouettes, cars, neon and fire escapes drawn in bold line',
+    palettes: ['limited', 'bw-accent'],
+    moods: ['mystery', 'investigation', 'confession', 'retro', 'noir-detective'],
+    lettering:
+      'typewriter-style narration in cream caption boxes, hand-lettered all-caps dialogue in tight white balloons, words in the scene lettered large on frosted office doors, neon signs and newspaper headlines',
+    backgrounds: {
+      soft: 'Simple background behind the characters: deep black shadow with one shape of light, kept sharp',
+      detailed: 'Detailed city background in heavy brush ink and grey wash',
+    },
+  },
+  {
+    id: 'noir-neo',
+    name: 'Neo-noir graphic novel',
+    family: 'american',
+    prompt:
+      'neo-noir graphic novel art, bold high-contrast inks with big shapes of solid black and white, figures in stark silhouettes, realistic faces carved by strong shadows, no caricature, black and white with one saturated accent color per scene, rain and neon reflected on wet streets, extreme angles and dramatic close-ups, sparse backgrounds dropped to black behind the characters',
+    palettes: ['bw-accent', 'limited'],
+    moods: ['mystery', 'investigation', 'tense', 'confession', 'noir-detective'],
+    lettering:
+      'hard-boiled narration in black caption boxes with white lettering, tight white balloons, words in the scene lettered large on neon signs, office doors and headlines, stark sound effects',
+    backgrounds: {
+      soft: 'Background dropped to solid black behind the characters, kept sharp',
+      detailed: 'Detailed city background in bold high-contrast ink',
+    },
+  },
   {
     id: 'space-opera',
     name: 'Space-opera comic',
