@@ -23,7 +23,7 @@
       "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
     },
     {
-      "note": "Costumes are nods, not copies: each hero, villain or design shows one or two signature cues from its presentation (a cape and a chest-emblem shape, a mask shape, a utility belt, a hammer, a ring) in its own invented colours and emblem; never one character's complete costume, emblem, logo or colour scheme."
+      "note": "Costumes are nods, not copies: each hero, villain or design shows one or two genre cues from its presentation (a cape, a mask shape, a utility belt, goggles, a signature gadget) in its own invented colours; chest motifs are original shapes or none, and no series logo or insignia appears anywhere; never one character's complete costume, emblem, logo or colour scheme."
     },
     {
       "note": "Comic combat is welcome and nobody gets hurt: punches land on robots, walls and props with big sound-effect words, rays miss or turn things into jelly, villains end up tied up, stuck in goo or caught in a net, and property gets dented, never people."
@@ -105,7 +105,7 @@
         "distinct": true,
         "atLeast": 2
       },
-      "note": "The labelled-gadget detective and the grim night detective are one lineage in two eras: never cast both in the same comic."
+      "note": "The cheerful gadget inventor and the grim night detective both work the night streets with a belt of gadgets: never cast both in the same comic."
     },
     {
       "when": {
@@ -151,7 +151,7 @@
           "P27"
         ]
       },
-      "message": "The clawed loner's joke is the teenager who tags along: cast P01, P18, P20 or P27 beside M14."
+      "message": "The gruff old brawler's joke is the teenager who tags along: cast P01, P18, P20 or P27 beside M14."
     },
     {
       "rule": "too_nice_villain_needs_hero",

@@ -14,10 +14,10 @@
       "url": "https://en.wikipedia.org/wiki/With_great_power_comes_great_responsibility"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M14",
       "M01",
       "M05",
@@ -40,10 +40,10 @@
       "url": "https://knowyourmeme.com/memes/spider-man-pointing-at-spider-man"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M10",
       "M11",
       "M20",
@@ -66,10 +66,10 @@
       "url": "https://knowyourmeme.com/memes/my-parents-are-dead-batman-slapping-robin"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M02",
       "M03",
       "M14",
@@ -92,21 +92,15 @@
       "url": "https://en.wikiquote.org/wiki/Batman_(1989_film)"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "N27",
       "P26",
       "P35",
-      "M24",
-      "M29",
-      "M32",
-      "P39",
       "P40",
-      "N07",
-      "N13",
-      "N15"
+      "N07"
     ],
     "priority": 95
   },
@@ -126,13 +120,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
-      "M12"
+      "M12",
+      "N16"
     ],
     "priority": 94
   },
@@ -141,7 +135,7 @@
     "name": "Everyone, assemble",
     "allusion": "Battered and alone, the team leader hears a voice in his ear, portals blaze open behind him, every hero ever arrives, and he raises his arm and calls them to assemble ('Reviewers... assemble').",
     "cues": [
-      "A lone leader with a cracked round shield",
+      "A lone, battered team leader standing in the rubble",
       "Glowing ring-shaped portals opening behind him",
       "An army of heroes stepping through"
     ],
@@ -156,7 +150,8 @@
       "M04",
       "M06",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 94
@@ -164,11 +159,11 @@
   {
     "id": "su-007",
     "name": "The glasses are the disguise",
-    "allusion": "The world's mightiest hero walks into the newspaper in a suit, slouches a little and puts on big glasses, and no colleague ever notices it's the same face ('Totally different service, it has a new hostname').",
+    "allusion": "The mightiest hero on the team walks back into everyday life, slouches a little and adds one flimsy disguise, a pair of glasses, and nobody who sees that face every day ever notices ('Totally different service, it has a new hostname').",
     "cues": [
-      "A tall man in thick-rimmed glasses and a rumpled suit",
-      "A coworker looking straight at him, oblivious",
-      "A hint of a costume collar under his shirt"
+      "The comic's hero in everyday clothes, the only disguise a pair of glasses",
+      "A friend looking straight at the hero, oblivious",
+      "A corner of the costume peeking out at the collar"
     ],
     "series": "Superman",
     "evidence": {
@@ -177,14 +172,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
       "M01",
-      "M05",
-      "N01"
+      "M12"
     ],
     "priority": 93
   },
@@ -204,13 +198,13 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
-      "M15",
-      "N27",
-      "P26"
+      "M15"
     ],
     "priority": 92
   },
@@ -229,15 +223,12 @@
       "url": "https://en.wikiquote.org/wiki/Batman_v_Superman:_Dawn_of_Justice"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "P08",
-      "M02",
-      "M03",
-      "M22",
-      "P12"
+      "M13"
     ],
     "priority": 92
   },
@@ -246,7 +237,7 @@
     "name": "The press conference confession",
     "allusion": "At a press conference, handed a carefully written cover story, the billionaire inventor ignores the cue cards and announces that he IS the armoured hero ('The truth is... I am the one who broke prod').",
     "cues": [
-      "A goateed man at a podium dropping cue cards",
+      "The comic's inventor at a podium dropping cue cards",
       "A wall of camera flashes",
       "A PR handler wincing at the side"
     ],
@@ -256,14 +247,19 @@
       "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
     },
     "suits": [
-      "M27",
+      "M08",
       "M09",
       "N16",
-      "P10",
-      "P14",
-      "P17",
-      "P27",
-      "P29"
+      "M22",
+      "P02",
+      "P12",
+      "P33",
+      "N01",
+      "N02",
+      "N03",
+      "N18",
+      "N21",
+      "N24"
     ],
     "priority": 92
   },
@@ -283,11 +279,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -296,9 +291,9 @@
   {
     "id": "su-012",
     "name": "No capes!",
-    "allusion": "A tiny, imperious costume designer in giant round glasses refuses point-blank to add a cape, listing every hero whose cape got snagged ('No capes! No dangling dependencies!').",
+    "allusion": "The team's imperious costume maker refuses point-blank to add a cape, listing every hero whose cape got snagged ('No capes! No dangling dependencies!').",
     "cues": [
-      "A tiny designer in huge round glasses wagging a finger",
+      "The costume maker wagging a finger at a cape sample",
       "A hero holding a cape sample hopefully",
       "Slides of snagged capes on a screen"
     ],
@@ -308,18 +303,17 @@
       "url": "https://knowyourmeme.com/memes/no-capes"
     },
     "suits": [
-      "N22",
+      "M26",
       "M29",
+      "N22",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M24",
-      "M32",
+      "M30",
       "P15",
-      "P28",
-      "P30",
-      "P39"
+      "P30"
     ],
     "priority": 92
   },
@@ -342,10 +336,10 @@
       "M03",
       "M14",
       "M15",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13"
+      "M11"
     ],
     "priority": 90
   },
@@ -365,22 +359,22 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
-      "M15",
-      "M28",
-      "M30"
+      "M15"
     ],
     "priority": 90
   },
   {
     "id": "su-015",
     "name": "Only the worthy may lift it",
-    "allusion": "An enchanted hammer sits on the ground, and strongmen, trucks and helicopters all fail to budge it, because only the worthy may lift it ('Only the worthy may merge to main').",
+    "allusion": "The comic's enchanted weapon sits on the ground, and strongmen, trucks and helicopters all fail to budge it, because only the worthy may lift it ('Only the worthy may merge to main').",
     "cues": [
-      "A stubby, square-headed hammer resting on a rock",
+      "The comic's enchanted weapon resting on a rock",
       "A helicopter straining on a cable tied to its handle",
       "A row of exhausted strongmen"
     ],
@@ -392,22 +386,22 @@
     "suits": [
       "P04",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
-      "M09"
+      "M09",
+      "M12"
     ],
     "priority": 90
   },
   {
     "id": "su-016",
     "name": "Why so serious?",
-    "allusion": "A cackling clown-faced villain leans in close and asks the grim hero why he's so serious ('Why so many required reviewers?').",
+    "allusion": "A cackling villain leans in close and asks the grim hero why he's so serious ('Why so many required reviewers?').",
     "cues": [
-      "A grinning villain in smeared clown make-up",
-      "A playing card flicked between two fingers",
+      "The comic's villain grinning far too widely",
+      "The villain leaning in nose to nose",
       "The hero's stony glare"
     ],
     "series": "The Dark Knight",
@@ -420,10 +414,9 @@
       "M11",
       "M20",
       "M21",
-      "M05",
-      "M08",
       "M12",
-      "M13"
+      "M05",
+      "M08"
     ],
     "priority": 90
   },
@@ -449,11 +442,12 @@
       "M11",
       "M20",
       "M21",
-      "M16",
+      "M23",
       "N04",
       "N05",
       "N06",
       "N08",
+      "N10",
       "N12",
       "N25"
     ],
@@ -490,9 +484,9 @@
   {
     "id": "su-019",
     "name": "The puny god",
-    "allusion": "A preening god of mischief lectures the giant green brute about his divinity, gets swung side to side like a rag doll, and is left in a dazed dent in the floor while the brute mutters 'puny god' ('Puny linter').",
+    "allusion": "A preening villain lectures the team's biggest bruiser about his own greatness, gets swung side to side like a rag doll, and is left in a dazed dent in the floor while the bruiser mutters 'puny god' ('Puny linter').",
     "cues": [
-      "A huge green brute holding a caped figure by the ankle",
+      "The team's biggest bruiser holding a caped villain by the ankle",
       "Motion lines swinging left and right",
       "A villain-shaped dent in a marble floor"
     ],
@@ -502,13 +496,11 @@
       "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
     },
     "suits": [
-      "N10",
+      "M01",
       "M10",
       "M11",
       "M20",
-      "M21",
-      "N06",
-      "N12"
+      "M21"
     ],
     "priority": 90
   },
@@ -528,11 +520,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -554,11 +545,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -567,9 +557,9 @@
   {
     "id": "su-022",
     "name": "It's smashing time",
-    "allusion": "A craggy, rock-skinned strongman cracks his huge knuckles and announces it's time for clobbering ('It's refactorin' time!').",
+    "allusion": "The team's biggest bruiser cracks his huge knuckles and announces it's time for clobbering ('It's refactorin' time!').",
     "cues": [
-      "A hulking man made of rocky plates",
+      "The team's hulking bruiser rolling up his sleeves",
       "Huge fists cracking together",
       "A battle-cry balloon in bold letters"
     ],
@@ -593,9 +583,9 @@
   {
     "id": "su-023",
     "name": "The editor who wants pictures of the menace",
-    "allusion": "A cigar-chomping, flat-top newspaper editor bellows for photos of the masked hero for tomorrow's front page, while calling him a public menace ('Get me screenshots of that bug: it's a menace!').",
+    "allusion": "A bellowing newspaper boss demands photos of the masked hero for tomorrow's front page, while calling him a public menace ('Get me screenshots of that bug: it's a menace!').",
     "cues": [
-      "A flat-top editor jabbing a cigar",
+      "The newspaper boss jabbing a finger at the front page",
       "A front page headline about the masked menace",
       "A nervous young photographer clutching a camera"
     ],
@@ -605,22 +595,12 @@
       "url": "https://en.wikipedia.org/wiki/J._Jonah_Jameson"
     },
     "suits": [
-      "N02",
       "M09",
       "N16",
-      "M16",
-      "M02",
-      "M03",
-      "M13",
-      "P02",
-      "P05",
-      "P09",
-      "P38",
-      "N01",
-      "N03",
-      "N21",
-      "N23",
-      "N24"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ],
     "priority": 88
   },
@@ -640,11 +620,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
+      "P02",
+      "N01",
       "N02",
       "N03",
       "N21",
@@ -676,7 +658,8 @@
       "M01",
       "M05",
       "M09",
-      "M12"
+      "M12",
+      "N25"
     ],
     "requires": [
       "monster_transformation"
@@ -702,10 +685,11 @@
       "M05",
       "M09",
       "M12",
-      "M02",
-      "M03",
+      "M08",
       "M13",
-      "M15"
+      "M15",
+      "M10",
+      "N20"
     ],
     "priority": 88
   },
@@ -728,14 +712,16 @@
       "M11",
       "M20",
       "M21",
-      "M27",
+      "M08",
       "N19",
       "P06",
       "P13",
-      "M19",
       "N04",
       "N05",
+      "N06",
       "N08",
+      "N10",
+      "N12",
       "N25"
     ],
     "priority": 88
@@ -755,17 +741,12 @@
       "url": "https://knowyourmeme.com/memes/dormammu-ive-come-to-bargain"
     },
     "suits": [
-      "M07",
       "M10",
       "M11",
       "M20",
       "M21",
-      "P07",
-      "P11",
-      "P19",
-      "P20",
-      "P31",
-      "N09"
+      "P25",
+      "N12"
     ],
     "requires": [
       "time_loop"
@@ -787,14 +768,14 @@
       "url": "https://knowyourmeme.com/memes/canon-events-spider-verse"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M01",
+      "M03",
       "M04",
-      "M06",
-      "M14"
+      "M06"
     ],
     "requires": [
       "multiverse"
@@ -817,11 +798,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -847,8 +827,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 86
@@ -869,13 +849,18 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
-      "P14",
-      "P27"
+      "P02",
+      "N01",
+      "N02",
+      "N03",
+      "N15",
+      "N21",
+      "N24"
     ],
     "priority": 86
   },
@@ -894,27 +879,23 @@
       "url": "https://knowyourmeme.com/memes/some-men-just-want-to-watch-the-world-burn"
     },
     "suits": [
-      "P02",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
-      "M10",
       "M11",
+      "M10",
       "M20",
-      "P05",
-      "P09",
-      "P38"
+      "M21"
     ],
     "priority": 86
   },
   {
     "id": "su-034",
     "name": "He vanished while you were talking",
-    "allusion": "The police commissioner turns back to finish briefing the caped vigilante beside the signal light, and finds he has already vanished into the night, again ('Turned to assign the reviewer; he'd already left').",
+    "allusion": "The weary police captain turns back to finish talking to the vigilante on the rooftop, and finds he has already vanished into the night, again ('Turned to assign the reviewer; he'd already left').",
     "cues": [
-      "A mustached commissioner talking to an empty rooftop",
-      "A signal light blazing into the clouds",
+      "The comic's police captain talking to an empty rooftop",
+      "Rain sweeping across the water towers",
       "A fluttering curtain of rain where the hero stood"
     ],
     "series": "Batman: The Animated Series",
@@ -923,19 +904,13 @@
       "url": "https://allthetropes.org/wiki/Batman:_The_Animated_Series"
     },
     "suits": [
-      "N01",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
-      "M22",
-      "M24",
-      "M29",
-      "M32",
-      "P12",
-      "P39",
-      "N15",
-      "N18"
+      "M11",
+      "N04",
+      "N05",
+      "N08"
     ],
     "priority": 86
   },
@@ -954,10 +929,10 @@
       "url": "https://allthetropes.org/wiki/Crazy_Prepared"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M01",
       "M03",
       "M04",
@@ -970,7 +945,7 @@
     "name": "The big guy's one-word order",
     "allusion": "The team leader hands out precise battle orders to everyone, then turns to the giant green brute and says just one word: 'Smash' ('...and you: refactor').",
     "cues": [
-      "A leader with a round shield pointing at a skyline",
+      "The team leader pointing at a skyline",
       "A giant brute grinning",
       "Heroes fanning out in every direction"
     ],
@@ -984,21 +959,22 @@
       "M03",
       "M04",
       "M06",
-      "P16",
-      "P23",
-      "P34",
-      "P36"
+      "P15",
+      "P28",
+      "P30",
+      "N22",
+      "N23"
     ],
     "priority": 86
   },
   {
     "id": "su-037",
     "name": "The party trick with the hammer",
-    "allusion": "At a party every hero takes a turn trying to lift the god's enchanted hammer and fails; the team leader nudges it a tiny bit and the god looks worried, and years later he lifts it for real ('I knew it!').",
+    "allusion": "At a party every hero takes a turn trying to lift the comic's enchanted weapon and fails; the team leader nudges it a tiny bit and its owner looks worried, and years later he lifts it for real ('I knew it!').",
     "cues": [
-      "A square-headed hammer on a coffee table",
+      "An enchanted weapon on a coffee table",
       "Heroes straining at the handle one after another",
-      "A god's face going pale at a tiny wobble"
+      "Its owner's face going pale at a tiny wobble"
     ],
     "series": "Avengers: Age of Ultron / Avengers: Endgame",
     "evidence": {
@@ -1011,7 +987,7 @@
       "M04",
       "M06",
       "P04",
-      "M27"
+      "M08"
     ],
     "priority": 86
   },
@@ -1020,7 +996,7 @@
     "name": "Fine. I'll do it myself.",
     "allusion": "After his minions fail him yet again, a giant warlord pulls on an empty armoured glove and grumbles 'Fine. I'll do it myself.' ('Fine. I'll write the tests myself.').",
     "cues": [
-      "A giant hand sliding into an ornate golden glove",
+      "A giant hand sliding into an ornate armoured glove",
       "An empty vault behind him",
       "A sour, impatient scowl"
     ],
@@ -1061,8 +1037,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 86
@@ -1070,9 +1046,9 @@
   {
     "id": "su-040",
     "name": "Think! Think!",
-    "allusion": "A mustachioed hero father in a cape grabs his son and shouts at him to think about what he's saying ('THINK, intern!').",
+    "allusion": "A hero father grabs his son and shouts at him to think about what he's saying ('THINK, intern!').",
     "cues": [
-      "A mustached caped hero gripping a teen's shoulders",
+      "The comic's hero parent gripping a teen's shoulders",
       "Rubble and a burning skyline",
       "The teen's horrified face"
     ],
@@ -1083,11 +1059,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M16",
+      "M23",
       "M26",
+      "P27",
+      "M16",
       "P24"
     ],
     "priority": 86
@@ -1109,7 +1087,8 @@
     "suits": [
       "M03",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13",
       "N19",
       "P06",
@@ -1125,7 +1104,7 @@
     "name": "The soldier thawed out of the ice",
     "allusion": "A wartime super-soldier is found frozen in a block of ice, thawed out decades later, and has to catch up on everything he missed ('He's been in a code freeze since version two').",
     "cues": [
-      "A hero with a round shield frozen in a block of ice",
+      "A wartime hero frozen in a block of ice",
       "Explorers chipping at the ice",
       "The hero later baffled by a modern gadget"
     ],
@@ -1136,10 +1115,11 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
+      "M03",
       "M04",
       "M06"
     ],
@@ -1163,10 +1143,10 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man_2"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M01",
       "M05",
       "M09",
@@ -1194,8 +1174,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 84
@@ -1203,10 +1183,10 @@
   {
     "id": "su-045",
     "name": "The best there is at what he does",
-    "allusion": "A short, stocky loner with wild swept-up hair and a gruff growl declares he's the best there is at what he does, but what he does isn't very nice ('...and what I do is legacy migrations').",
+    "allusion": "A gruff loner declares he's the best there is at what he does, but what he does isn't very nice ('...and what I do is legacy migrations').",
     "cues": [
-      "A short, broad-shouldered man with wild swept-up hair",
-      "A cigar and a scowl",
+      "The comic's gruff loner, arms folded",
+      "A deep scowl",
       "A smoking wreck behind him"
     ],
     "series": "Wolverine (1982 limited series)",
@@ -1215,13 +1195,15 @@
       "url": "https://en.wikipedia.org/wiki/Wolverine_(character)"
     },
     "suits": [
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M15",
-      "M18",
-      "M28",
-      "M30"
+      "M24",
+      "M29",
+      "M30",
+      "P34",
+      "N15"
     ],
     "priority": 84
   },
@@ -1240,12 +1222,11 @@
       "url": "https://en.wikiquote.org/wiki/Batman:_The_Animated_Series"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
-      "M10",
       "M11",
+      "M10",
       "M20",
       "M21"
     ],
@@ -1301,16 +1282,23 @@
       "M06",
       "M07",
       "M16",
-      "N25"
+      "M19",
+      "M27",
+      "P07",
+      "P11",
+      "P16",
+      "P19",
+      "P20",
+      "P31"
     ],
     "priority": 84
   },
   {
     "id": "su-049",
     "name": "Pizza time",
-    "allusion": "A late, flustered student hero swings through traffic with a stack of delivery pizzas, catching boxes one by one as they fly off ('Deploy time!').",
+    "allusion": "A late, flustered student hero dashes through traffic, vaulting car roofs, with a stack of delivery pizzas, catching boxes one by one as they fly off ('Deploy time!').",
     "cues": [
-      "A young hero swinging with a tall stack of pizza boxes",
+      "A young hero leaping a car roof with a tall stack of pizza boxes",
       "A box sliding off the top",
       "Honking cars below"
     ],
@@ -1320,10 +1308,10 @@
       "url": "https://knowyourmeme.com/memes/pizza-time"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M01",
       "M05",
       "M09",
@@ -1336,7 +1324,7 @@
     "name": "Genius, billionaire, philanthropist",
     "allusion": "Asked what he is without his armour, the billionaire lists himself proudly: genius, billionaire, philanthropist ('Senior, full-stack, 10x, open-source maintainer').",
     "cues": [
-      "A goateed man counting on his fingers",
+      "The comic's inventor counting on his fingers",
       "A sceptical teammate with folded arms",
       "An empty suit of armour behind him"
     ],
@@ -1346,7 +1334,7 @@
       "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
     },
     "suits": [
-      "M27",
+      "M08",
       "M01",
       "M03",
       "M04",
@@ -1370,11 +1358,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -1383,10 +1370,10 @@
   {
     "id": "su-052",
     "name": "He's a friend from work!",
-    "allusion": "Thrown into an alien arena, a thunder god sees the champion stride out, recognises his old green teammate and cheers that they know each other, he's a friend from work! ('He's a friend from the platform team!').",
+    "allusion": "Thrown into an alien arena, a hero sees the champion stride out, recognises his old teammate and cheers that they know each other, he's a friend from work! ('He's a friend from the platform team!').",
     "cues": [
-      "A god in gladiator armour pumping his fists",
-      "A giant green champion in arena armour",
+      "A hero in gladiator armour pumping his fists",
+      "The team's biggest bruiser as the arena champion",
       "A stunned alien crowd"
     ],
     "series": "Thor: Ragnarok",
@@ -1396,14 +1383,15 @@
     },
     "suits": [
       "P04",
+      "M01",
       "M17",
-      "P10",
-      "P15",
-      "P17",
+      "P05",
+      "P09",
       "P22",
       "P28",
-      "P29",
-      "P32"
+      "P32",
+      "P38",
+      "N09"
     ],
     "priority": 84
   },
@@ -1414,7 +1402,7 @@
     "cues": [
       "Warriors with arms crossed in an X over the chest",
       "A sleek futuristic city behind them",
-      "A regal figure in a sleek black suit"
+      "A regal figure in ceremonial armour"
     ],
     "series": "Black Panther (2018 film)",
     "evidence": {
@@ -1428,8 +1416,8 @@
       "M04",
       "M06",
       "P21",
-      "P25",
       "N11",
+      "N17",
       "N20"
     ],
     "priority": 84
@@ -1439,7 +1427,7 @@
     "name": "Perfectly balanced",
     "allusion": "A giant warlord balances a knife on one fingertip and says everything should be perfectly balanced, as all things should be ('Perfectly balanced, as all load balancers should be').",
     "cues": [
-      "A huge armoured warlord with a ridged chin",
+      "A huge armoured warlord, calm and smug",
       "A dagger balanced on one fingertip",
       "A 50/50 split image behind him"
     ],
@@ -1453,21 +1441,21 @@
       "M11",
       "M20",
       "M21",
-      "N04",
-      "N05",
-      "N06",
-      "N08",
-      "N12"
+      "P15",
+      "P25",
+      "P28",
+      "N22",
+      "N23"
     ],
     "priority": 84
   },
   {
     "id": "su-055",
     "name": "Three words only",
-    "allusion": "A walking tree only ever says the same three words, his own name, yet his scrappy partner understands whole paragraphs from it ('I am LGTM').",
+    "allusion": "A big, gentle teammate only ever says the same three words, his own name, yet his scrappy partner understands whole paragraphs from it ('I am LGTM').",
     "cues": [
-      "A tall humanoid tree with a gentle face",
-      "A small furry mechanic translating",
+      "A big, gentle teammate with a one-line vocabulary",
+      "A scrappy partner translating",
       "Teammates squinting in confusion"
     ],
     "series": "Guardians of the Galaxy (2014 film)",
@@ -1484,14 +1472,15 @@
       "M04",
       "M06",
       "M17",
-      "P22"
+      "N11",
+      "N17"
     ],
     "priority": 84
   },
   {
     "id": "su-056",
     "name": "The leap of faith",
-    "allusion": "A teen hero in a hoodie stands on a skyscraper ledge, takes a breath and falls; the city turns upside down around him and he lands his first swing ('Merging without a dry run: leap of faith').",
+    "allusion": "A teen hero in a hoodie stands on a skyscraper ledge, takes a breath and falls; the city turns upside down around him and he lands on his feet ('Merging without a dry run: leap of faith').",
     "cues": [
       "A teen in a hoodie and sneakers falling headfirst",
       "The city drawn upside down",
@@ -1503,14 +1492,15 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
-      "P15",
-      "P28",
-      "N22",
-      "N23"
+      "P10",
+      "P14",
+      "P17",
+      "P18",
+      "P29"
     ],
     "priority": 84
   },
@@ -1530,8 +1520,8 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M10",
       "M11",
@@ -1563,6 +1553,11 @@
       "M11",
       "M20",
       "M21",
+      "P07",
+      "P11",
+      "P19",
+      "P20",
+      "P31",
       "N28"
     ],
     "priority": 82
@@ -1570,11 +1565,11 @@
   {
     "id": "su-059",
     "name": "The lasso that makes you confess",
-    "allusion": "A warrior princess loops a glowing golden lasso around a scheming villain, who at once blurts out the whole plan ('Wrap it in verbose logging and it confesses').",
+    "allusion": "The comic's hero loops a glowing rope around a scheming villain, who at once blurts out the whole plan ('Wrap it in verbose logging and it confesses').",
     "cues": [
-      "A glowing golden rope coiled around a villain",
+      "A glowing rope coiled around a villain",
       "The villain's mouth wide in a confession balloon",
-      "The heroine holding the rope's end calmly"
+      "The hero holding the rope's end calmly"
     ],
     "series": "Wonder Woman (Lasso of Truth)",
     "evidence": {
@@ -1588,10 +1583,9 @@
       "M20",
       "M21",
       "P21",
+      "P23",
       "P25",
-      "N11",
-      "N17",
-      "N20"
+      "N10"
     ],
     "priority": 82
   },
@@ -1614,10 +1608,10 @@
       "M03",
       "M14",
       "M15",
-      "M16",
-      "M13",
-      "M18",
-      "P03"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ],
     "priority": 82
   },
@@ -1636,15 +1630,14 @@
       "url": "https://en.wikiquote.org/wiki/Watchmen"
     },
     "suits": [
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M15",
       "N27",
       "P26",
       "P35",
-      "P40",
-      "N07"
+      "P01"
     ],
     "priority": 82
   },
@@ -1667,8 +1660,8 @@
       "M11",
       "M20",
       "M21",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M15"
     ],
@@ -1677,9 +1670,9 @@
   {
     "id": "su-063",
     "name": "The strut in the new black suit",
-    "allusion": "Under a mysterious new suit's influence, a nice young hero swaggers down the street with emo bangs, finger guns and dance moves, convinced he's irresistible ('Me after one green build').",
+    "allusion": "Under a mysterious new suit's influence, a nice young hero swaggers down the street with finger guns and dance moves, convinced he's irresistible ('Me after one green build').",
     "cues": [
-      "A young man with floppy black bangs strutting",
+      "The comic's nice young hero strutting in a glossy black suit",
       "Finger guns aimed at baffled passers-by",
       "A jazz-hands dance pose"
     ],
@@ -1689,10 +1682,10 @@
       "url": "https://knowyourmeme.com/memes/bully-maguire"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M01",
       "M05",
       "M09",
@@ -1720,7 +1713,8 @@
       "M04",
       "M06",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 82
@@ -1741,11 +1735,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -1756,7 +1749,7 @@
     "name": "Falling for thirty minutes",
     "allusion": "A sorcerer drops a trickster through a portal and forgets him; when he finally lands he snarls that he has been falling for thirty minutes ('I have been waiting on CI for thirty minutes!').",
     "cues": [
-      "A horned trickster sprawled on a library floor",
+      "A trickster sprawled on a library floor",
       "A sparkling portal closing above",
       "A sorcerer sipping tea, unbothered"
     ],
@@ -1766,27 +1759,24 @@
       "url": "https://en.wikiquote.org/wiki/Thor:_Ragnarok"
     },
     "suits": [
-      "N10",
-      "M07",
+      "M01",
+      "M02",
+      "M03",
       "M17",
-      "P07",
-      "P11",
-      "P19",
-      "P20",
+      "P10",
+      "P17",
       "P22",
-      "P31",
-      "P32",
-      "N09"
+      "P29"
     ],
     "priority": 82
   },
   {
     "id": "su-067",
     "name": "Are you sure?",
-    "allusion": "A teen bursts in to announce that he finally has his powers, and his mustachioed hero father, barely looking up, asks flatly: 'Are you sure?' ('Tests pass now!' — 'Are you sure?').",
+    "allusion": "A teen bursts in to announce that he finally has his powers, and his hero father, barely looking up, asks flatly: 'Are you sure?' ('Tests pass now!' — 'Are you sure?').",
     "cues": [
       "A teen floating excitedly in a doorway",
-      "A mustached father with a newspaper, deadpan",
+      "The hero father behind a newspaper, deadpan",
       "A mother pausing mid-sip"
     ],
     "series": "Invincible (2021 TV series)",
@@ -1796,13 +1786,15 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
-      "M13",
-      "M16",
-      "M01",
       "M05",
-      "M09"
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M25",
+      "P37"
     ],
     "priority": 82
   },
@@ -1825,10 +1817,10 @@
       "M11",
       "M20",
       "M21",
-      "M27",
+      "M08",
       "P08",
-      "M02",
-      "M03"
+      "M05",
+      "M13"
     ],
     "priority": 82
   },
@@ -1849,10 +1841,10 @@
     "suits": [
       "M03",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13",
-      "M25",
-      "P24"
+      "P30"
     ],
     "requires": [
       "time_travel"
@@ -1862,11 +1854,11 @@
   {
     "id": "su-070",
     "name": "Maximum effort",
-    "allusion": "A wisecracking masked mercenary turns to the reader, announces 'Maximum effort!', and then fumbles the very first step ('Maximum effort!' — sets one flag).",
+    "allusion": "A wisecracking hero turns to the reader, announces 'Maximum effort!', and then fumbles the very first step ('Maximum effort!' — sets one flag).",
     "cues": [
-      "A masked mercenary winking at the reader",
-      "Two swords crossed on his back",
-      "A bag of weapons spilling everywhere"
+      "The comic's wisecracker winking at the reader",
+      "A gear bag slung over one shoulder",
+      "Gadgets spilling everywhere"
     ],
     "series": "Deadpool (2016 film)",
     "evidence": {
@@ -1874,24 +1866,26 @@
       "url": "https://en.wikiquote.org/wiki/Deadpool_(film)"
     },
     "suits": [
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M15",
-      "M18",
+      "M24",
       "M28",
-      "M30"
+      "M29",
+      "M30",
+      "N15"
     ],
     "priority": 82
   },
   {
     "id": "su-071",
     "name": "The death that doesn't stick",
-    "allusion": "The mightiest hero falls in an epic final battle, his torn cape fluttering like a flag, and a few issues later he's back with a mullet and a black suit ('Deprecated, then quietly un-deprecated').",
+    "allusion": "The mightiest hero falls in an epic final battle, his torn cape fluttering like a flag, and a few issues later he's back with a dramatic new haircut and a darker costume ('Deprecated, then quietly un-deprecated').",
     "cues": [
       "A torn cape fluttering on a broken pole",
       "Weeping crowds holding newspapers",
-      "The hero returning with long hair and a black suit"
+      "The hero returning in a darker costume, smiling sheepishly"
     ],
     "series": "The Death of Superman / The Return of Superman",
     "evidence": {
@@ -1900,8 +1894,8 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
@@ -1926,13 +1920,13 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
-      "M15",
-      "M10",
-      "M11"
+      "M15"
     ],
     "priority": 80
   },
@@ -1956,8 +1950,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 80
@@ -1965,10 +1959,10 @@
   {
     "id": "su-074",
     "name": "The monarch who speaks of himself in the third person",
-    "allusion": "An iron-masked monarch in a hooded cloak refers to himself only by his own title, in the third person, about everything ('The Monarch does not write unit tests. The Monarch's code is perfect.').",
+    "allusion": "A villain monarch refers to himself only by his own title, in the third person, about everything ('The Monarch does not write unit tests. The Monarch's code is perfect.').",
     "cues": [
-      "An iron mask under a heavy hood",
-      "A cloaked figure gesturing grandly from a throne",
+      "The comic's monarch villain in a towering crown",
+      "A grand sweeping gesture from a throne",
       "Minions exchanging tired glances"
     ],
     "series": "Fantastic Four (Doctor Doom)",
@@ -1993,7 +1987,7 @@
   {
     "id": "su-075",
     "name": "The invisible jet",
-    "allusion": "The warrior princess sits in mid-air at cruising altitude, steering an invisible jet, while everyone on the ground can see her perfectly well ('The UI is invisible, the bugs are not').",
+    "allusion": "A heroine sits in mid-air at cruising altitude, steering an invisible jet, while everyone on the ground can see her perfectly well ('The UI is invisible, the bugs are not').",
     "cues": [
       "A heroine seated in a pilot's pose with nothing around her",
       "Faint outline lines of a plane",
@@ -2007,14 +2001,14 @@
     "suits": [
       "P04",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "P21",
-      "P25",
-      "N11",
-      "N17",
-      "N20"
+      "M32",
+      "P22",
+      "P32",
+      "P39",
+      "N13"
     ],
     "priority": 80
   },
@@ -2023,7 +2017,7 @@
     "name": "The danger sense tingles",
     "allusion": "Wavy lines flare around the young hero's head a split second before trouble arrives, and he flips out of the way ('My flaky-test sense is tingling').",
     "cues": [
-      "Jagged wavy lines radiating from a masked head",
+      "Jagged wavy lines radiating from the hero's head",
       "A hero mid-backflip",
       "A falling piano or flying car just missing him"
     ],
@@ -2033,15 +2027,16 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man"
     },
     "suits": [
-      "M16",
-      "M02",
-      "M03",
-      "M13",
       "M23",
       "M26",
-      "P01",
+      "P27",
+      "M16",
+      "P10",
+      "P14",
+      "P17",
       "P18",
-      "N18"
+      "P29",
+      "N23"
     ],
     "priority": 80
   },
@@ -2061,13 +2056,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
-      "M12"
+      "M12",
+      "N16"
     ],
     "priority": 80
   },
@@ -2086,15 +2081,14 @@
       "url": "https://en.wikipedia.org/wiki/Hulk"
     },
     "suits": [
+      "M01",
       "N19",
       "P06",
       "P13",
       "M19",
-      "P10",
-      "P17",
-      "P23",
-      "P29",
-      "P36"
+      "M27",
+      "P36",
+      "N06"
     ],
     "requires": [
       "monster_transformation"
@@ -2116,14 +2110,15 @@
       "url": "https://allthetropes.org/wiki/Fastball_Special"
     },
     "suits": [
-      "M02",
-      "M03",
+      "M01",
+      "M05",
+      "M08",
       "M13",
       "M15",
-      "M01",
+      "M03",
       "M04",
       "M06",
-      "P34"
+      "M28"
     ],
     "priority": 80
   },
@@ -2149,7 +2144,12 @@
       "M07",
       "M16",
       "P08",
-      "M02",
+      "M05",
+      "P07",
+      "P11",
+      "P19",
+      "P20",
+      "P31",
       "N28"
     ],
     "requires": [
@@ -2172,24 +2172,25 @@
       "url": "https://en.wikipedia.org/wiki/Watchmen"
     },
     "suits": [
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M15",
       "M01",
-      "M05",
       "M09",
-      "M12"
+      "M12",
+      "P01",
+      "N18"
     ],
     "priority": 80
   },
   {
     "id": "su-082",
     "name": "Stopping the runaway train",
-    "allusion": "Unmasked and exhausted, the young hero braces against the front of a runaway train with webs strung to both sides until it screeches to a stop, and the passengers gently carry him back aboard ('Rate-limiting a runaway job by hand').",
+    "allusion": "Unmasked and exhausted, the young hero braces against the front of a runaway train with cables strung to both sides until it screeches to a stop, and the passengers gently carry him back aboard ('Rate-limiting a runaway job by hand').",
     "cues": [
       "A hero braced against the front of a speeding train",
-      "Lines stretched to buildings on both sides",
+      "Cables stretched to buildings on both sides",
       "Sparks flying from the wheels"
     ],
     "series": "Spider-Man 2",
@@ -2198,10 +2199,10 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man_2"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M01",
       "M05",
       "M09",
@@ -2238,10 +2239,10 @@
   {
     "id": "su-084",
     "name": "One take down the hallway",
-    "allusion": "A blindfolded vigilante fights his way down a narrow hallway full of thugs in one long unbroken take, slumping exhausted against the wall between rounds ('One unbroken take through the whole migration').",
+    "allusion": "A street vigilante fights his way down a narrow hallway full of thugs in one long unbroken take, slumping exhausted against the wall between rounds ('One unbroken take through the whole migration').",
     "cues": [
       "A narrow corridor with doors on one side",
-      "A masked figure in black wrapping cloth",
+      "The comic's street hero with his sleeves rolled up",
       "Thugs piling up, comically dazed"
     ],
     "series": "Daredevil (2015 TV series)",
@@ -2250,15 +2251,15 @@
       "url": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "N27",
       "P26",
       "P35",
-      "M22",
-      "P12"
+      "P40",
+      "N07"
     ],
     "priority": 80
   },
@@ -2278,28 +2279,22 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
-      "P02",
       "M14",
-      "M15",
-      "P03",
-      "P05",
-      "P09",
-      "P24",
-      "P30",
-      "P37",
-      "P38"
+      "M15"
     ],
     "priority": 78
   },
   {
     "id": "su-086",
-    "name": "The ring oath",
-    "allusion": "A hero holds a glowing ring up to a lantern and solemnly recites a rhyming oath about the brightest day and the blackest night before every recharge ('In brightest prod, in blackest night, no bug shall escape my sight').",
+    "name": "The recharge oath",
+    "allusion": "A space cop holds his power gear up to its glowing charger and solemnly recites a rhyming oath about the brightest day and the blackest night before every recharge ('In brightest prod, in blackest night, no bug shall escape my sight').",
     "cues": [
-      "A hero pressing a ring to a big glowing lantern",
+      "A hero pressing his power gear to a big glowing charger",
       "Rays of light streaming between them",
       "The oath lettered in a glowing caption"
     ],
@@ -2310,10 +2305,11 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
+      "M03",
       "M04",
       "M06"
     ],
@@ -2339,9 +2335,9 @@
       "M03",
       "M04",
       "M06",
-      "M16",
-      "M02",
-      "M13"
+      "M23",
+      "M26",
+      "P27"
     ],
     "priority": 78
   },
@@ -2365,10 +2361,12 @@
       "M05",
       "M09",
       "M12",
-      "P14",
-      "P27",
-      "N15",
-      "N24"
+      "P21",
+      "P23",
+      "P34",
+      "P36",
+      "N11",
+      "N17"
     ],
     "requires": [
       "magic_transformation"
@@ -2394,10 +2392,11 @@
       "M03",
       "M04",
       "M06",
-      "M02",
+      "M05",
+      "M08",
       "M13",
       "M15",
-      "M14"
+      "M28"
     ],
     "requires": [
       "time_travel"
@@ -2411,7 +2410,7 @@
     "cues": [
       "A teen leader in a domino mask thrusting a fist forward",
       "Five teens leaping in different directions",
-      "A big T-shaped tower behind them"
+      "A big team tower behind them"
     ],
     "series": "Teen Titans (2003 TV series)",
     "evidence": {
@@ -2423,9 +2422,10 @@
       "M03",
       "M04",
       "M06",
-      "M16",
-      "M02",
-      "M13"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ],
     "priority": 78
   },
@@ -2445,25 +2445,26 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
       "M15",
-      "M10",
-      "M11",
-      "P33"
+      "M18",
+      "P03"
     ],
     "priority": 76
   },
   {
     "id": "su-092",
     "name": "Powerless against one colour",
-    "allusion": "A hero's ring can conjure anything he imagines, except it can't touch anything coloured yellow, so the villain simply paints the getaway car yellow ('Works on every browser except one').",
+    "allusion": "A hero's power can conjure anything he imagines, except it can't touch anything coloured yellow, so the villain simply paints the getaway car yellow ('Works on every browser except one').",
     "cues": [
       "A giant glowing fist bouncing off a yellow car",
       "A smug villain with a dripping paint brush",
-      "The hero staring at his ring in disbelief"
+      "The hero staring at his glowing fist in disbelief"
     ],
     "series": "Green Lantern",
     "evidence": {
@@ -2472,8 +2473,8 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M10",
       "M11",
@@ -2497,18 +2498,16 @@
       "url": "https://en.wikipedia.org/wiki/Shazam_(DC_Comics)"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "P08",
-      "M07",
-      "P07",
-      "P11",
-      "P19",
-      "P20",
-      "P31",
-      "N09"
+      "M05",
+      "M08",
+      "M13",
+      "M25",
+      "P37"
     ],
     "requires": [
       "magic_transformation"
@@ -2530,14 +2529,16 @@
       "url": "https://en.wikipedia.org/wiki/Mister_Mxyzptlk"
     },
     "suits": [
-      "N10",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M25",
-      "P30",
-      "P37"
+      "M22",
+      "M32",
+      "P12",
+      "P33",
+      "P39",
+      "N13"
     ],
     "priority": 76
   },
@@ -2565,7 +2566,6 @@
       "P35",
       "M31",
       "P40",
-      "N07",
       "N14",
       "N26"
     ],
@@ -2591,7 +2591,8 @@
       "M04",
       "M06",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 76
@@ -2599,7 +2600,7 @@
   {
     "id": "su-097",
     "name": "The giant robot summoned by a wall-crawler",
-    "allusion": "A masked wall-crawler strikes a dramatic posed stance, booms out his self-introduction, then summons a giant robot from his flying fortress to fight the monster of the week ('Messenger from QA!').",
+    "allusion": "A masked hero strikes a dramatic posed stance, booms out his self-introduction, then summons a giant robot from his flying fortress to fight the monster of the week ('Messenger from QA!').",
     "cues": [
       "A masked hero in a sharp kabuki-style pose",
       "A giant robot landing behind him",
@@ -2611,10 +2612,10 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man_(Japanese_TV_series)"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M10",
       "M11",
       "M20",
@@ -2638,15 +2639,13 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
-      "M14",
-      "M15",
-      "P33",
-      "N13"
+      "M02",
+      "M03"
     ],
     "priority": 74
   },
@@ -2655,7 +2654,7 @@
     "name": "Selling photos of himself",
     "allusion": "A broke student hero sets a camera on a timer, poses mid-fight, and sells the photos of himself to the newspaper that keeps calling him a menace ('Writes the feature and the glowing review').",
     "cues": [
-      "A camera on a timer webbed to a lamp post",
+      "A camera on a timer strapped to a lamp post",
       "A hero striking a pose mid-punch",
       "An editor scowling at the photos"
     ],
@@ -2665,16 +2664,15 @@
       "url": "https://en.wikipedia.org/wiki/Spider-Man"
     },
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
-      "N02",
-      "N03",
-      "N17",
-      "N21",
-      "N22",
-      "N23"
+      "P05",
+      "P09",
+      "P24",
+      "P38",
+      "N09"
     ],
     "priority": 74
   },
@@ -2693,16 +2691,16 @@
       "url": "https://en.wikipedia.org/wiki/Batmobile"
     },
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M02",
       "M03",
       "M14",
       "M15",
-      "P33",
-      "N13"
+      "M18",
+      "P03"
     ],
     "priority": 74
   },
@@ -2726,7 +2724,8 @@
       "M04",
       "M06",
       "P08",
-      "M02",
+      "M05",
+      "M08",
       "M13"
     ],
     "priority": 74
@@ -2746,15 +2745,17 @@
       "url": "https://en.wikipedia.org/wiki/Secret_Wars"
     },
     "suits": [
-      "M16",
-      "M02",
-      "M03",
-      "M13",
       "M23",
       "M26",
-      "P01",
+      "P27",
+      "M16",
+      "P05",
+      "P09",
+      "P14",
       "P18",
-      "N18"
+      "P24",
+      "P38",
+      "N09"
     ],
     "priority": 74
   },
@@ -2764,7 +2765,7 @@
     "allusion": "Turned sour by tainted rock, the hero splits into a grumpy unshaven version in a dulled costume and his mild-mannered alter ego, who fight it out in a junkyard ('The bad commit and the good commit, battling in the repo').",
     "cues": [
       "A stubbled hero in a muddy, dulled costume",
-      "A bespectacled man in a suit squaring up to him",
+      "The hero's mild civilian self squaring up to him",
       "Car crushers and scrap heaps"
     ],
     "series": "Superman III",
@@ -2774,11 +2775,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -2800,13 +2800,14 @@
     },
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
       "M15",
-      "M01",
-      "M05",
+      "M18",
       "P03"
     ],
     "priority": 72
@@ -2817,7 +2818,7 @@
     "allusion": "A grinning villain doses the harbour so that every fish comes up wearing his own grin, then crashes the morning fish auction demanding royalties on every fish sold ('My face is on every function: I want a licence fee').",
     "cues": [
       "A fish market stall piled with grinning fish",
-      "A clown-grinned villain slamming a royalty demand on the auction block",
+      "A grinning villain slamming a royalty demand on the auction block",
       "A terrified fishmonger peering over his spectacles"
     ],
     "series": "Detective Comics #475–476 ('The Laughing Fish')",
@@ -2842,7 +2843,7 @@
     "name": "He just talks to fish",
     "allusion": "The undersea hero's power is mocked as 'just talking to fish', until a school of fish, an octopus and a whale do exactly what the plan needs ('Just talks to fish' — and the fish fix the pipeline).",
     "cues": [
-      "A hero in a scaly shirt with a hand to his temple",
+      "The undersea hero with a hand to his temple",
       "Telepathy rings rippling through the water",
       "A whale nodding along"
     ],
@@ -2853,11 +2854,10 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
-      "M05",
       "M09",
       "M12"
     ],
@@ -2879,13 +2879,15 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M10",
-      "M11",
-      "M20"
+      "M25",
+      "P37"
     ],
     "priority": 72
   },
@@ -2908,10 +2910,12 @@
       "M05",
       "M09",
       "M12",
-      "M02",
-      "M03",
+      "M08",
       "M13",
-      "M15"
+      "M15",
+      "P01",
+      "N18",
+      "N20"
     ],
     "priority": 72
   },
@@ -2937,7 +2941,8 @@
       "M05",
       "M09",
       "M12",
-      "M19"
+      "M19",
+      "M27"
     ],
     "priority": 66
   },
@@ -2957,14 +2962,16 @@
     },
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M23",
-      "M25",
-      "P01",
-      "P18",
-      "P37"
+      "M22",
+      "M32",
+      "P12",
+      "P33",
+      "P39",
+      "N07",
+      "N13"
     ],
     "priority": 66
   }

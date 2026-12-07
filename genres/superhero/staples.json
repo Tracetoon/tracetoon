@@ -41,10 +41,10 @@
       "https://en.wikipedia.org/wiki/Hulk"
     ],
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "N19",
       "P06",
       "P13",
@@ -93,13 +93,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M16",
-      "M09",
-      "N16",
-      "N02"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ]
   },
   {
@@ -108,12 +108,12 @@
     "what": "The mild-mannered alter ego ducks into a phone booth, an alley or a revolving door, there's a whirl of flying clothes, and a heartbeat later the hero bursts out in full costume.",
     "cues": [
       "a glass phone booth full of flying clothes",
-      "a tie and glasses tossed in the air",
+      "a tie and a hat tossed in the air",
       "a cape unfurling out of the door",
       "a passer-by doing a double take"
     ],
     "jokeHandles": [
-      "the alter ego hangs his glasses on the booth's hook in panel 1; last panel, the hero is flying off heroically and the glasses are still hanging there for the whole street to see",
+      "the alter ego hangs his hat on the booth's hook in panel 1; last panel, the hero is flying off heroically and the hat is still hanging there for the whole street to see",
       "the hero changes in record time, and the passer-by asks, dry, why it took three costume changes to switch one environment variable",
       "every phone booth in the city has been removed, so the hero has to change inside a portable toilet",
       "the switch is a context switch: the hero comes out wearing half of each outfit"
@@ -143,13 +143,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
       "M01",
-      "M05"
+      "M12"
     ]
   },
   {
@@ -198,8 +198,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ]
   },
@@ -249,8 +249,8 @@
       "M20",
       "M21",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13"
     ]
   },
@@ -296,13 +296,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
-      "M13",
       "M05",
       "M08",
+      "M13",
       "M12",
-      "M16"
+      "M11",
+      "M23",
+      "M26"
     ]
   },
   {
@@ -345,11 +345,10 @@
       "https://allthetropes.org/wiki/Bat_Signal"
     ],
     "suits": [
-      "N01",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M01",
       "M09"
     ]
@@ -398,10 +397,10 @@
       "M03",
       "M14",
       "M15",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13"
+      "M11"
     ]
   },
   {
@@ -450,9 +449,9 @@
       "M04",
       "M06",
       "P08",
-      "M02",
-      "M13",
-      "M07"
+      "M05",
+      "M08",
+      "M13"
     ]
   },
   {
@@ -495,14 +494,14 @@
       "https://en.wikipedia.org/wiki/Secret_Wars"
     ],
     "suits": [
-      "M27",
+      "M08",
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "M14",
-      "N22",
-      "M29"
+      "M29",
+      "N22"
     ]
   },
   {
@@ -545,12 +544,11 @@
       "https://en.wikiquote.org/wiki/Iron_Man_(2008_film)"
     ],
     "suits": [
-      "M27",
+      "M08",
       "M09",
       "N16",
       "P08",
-      "M02",
-      "M03",
+      "M05",
       "M13"
     ]
   },
@@ -595,12 +593,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M16",
-      "N10",
-      "N02"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ]
   },
   {
@@ -645,8 +644,8 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M10",
       "M11",
@@ -694,14 +693,14 @@
       "https://allthetropes.org/wiki/Superhero_Trophy_Shelf"
     ],
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
-      "P02",
-      "M10",
       "M11",
-      "M20"
+      "M10",
+      "M20",
+      "M21",
+      "M02"
     ]
   },
   {
@@ -745,13 +744,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M16",
-      "M14",
-      "M01",
-      "M05"
+      "M23",
+      "M26",
+      "P27",
+      "M16"
     ]
   },
   {
@@ -797,11 +796,11 @@
     "suits": [
       "M09",
       "N16",
-      "N02",
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
+      "M12",
       "M05"
     ]
   },
@@ -847,13 +846,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
+      "M03",
       "M04",
-      "M06",
-      "M09"
+      "M06"
     ]
   },
   {
@@ -898,11 +897,13 @@
     ],
     "suits": [
       "M03",
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M13",
       "P08",
-      "M14"
+      "M05",
+      "M08"
     ]
   },
   {
@@ -950,9 +951,9 @@
       "M04",
       "M06",
       "P08",
-      "M02",
-      "M13",
-      "M16"
+      "M05",
+      "M08",
+      "M13"
     ]
   },
   {
@@ -996,11 +997,12 @@
     ],
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M15",
       "M02",
       "M03",
-      "M13",
-      "M27",
-      "M15",
       "M14"
     ]
   },
@@ -1045,8 +1047,8 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M10",
       "M11",
@@ -1145,13 +1147,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M09",
       "N16",
       "M01",
-      "M05"
+      "M12"
     ]
   },
   {
@@ -1194,14 +1196,14 @@
       "https://en.wikipedia.org/wiki/J._Jonah_Jameson"
     ],
     "suits": [
-      "N02",
       "M09",
       "N16",
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
-      "M16"
+      "M23",
+      "M26"
     ]
   },
   {
@@ -1244,13 +1246,13 @@
     ],
     "suits": [
       "P08",
+      "M05",
+      "M08",
+      "M13",
       "M02",
       "M03",
-      "M13",
       "M14",
-      "M15",
-      "N27",
-      "P26"
+      "M15"
     ]
   },
   {
@@ -1299,9 +1301,9 @@
       "M03",
       "M04",
       "M06",
-      "M16",
-      "M02",
-      "M13"
+      "M23",
+      "M26",
+      "P27"
     ]
   },
   {
@@ -1344,14 +1346,14 @@
       "https://en.wikipedia.org/wiki/Batcave"
     ],
     "suits": [
-      "M02",
-      "M03",
-      "M13",
-      "M15",
-      "P02",
       "M05",
       "M08",
-      "M12"
+      "M13",
+      "M15",
+      "M12",
+      "M11",
+      "M23",
+      "M26"
     ]
   },
   {
@@ -1394,12 +1396,14 @@
       "https://en.wikipedia.org/wiki/Nomad_(Marvel_Comics)"
     ],
     "suits": [
+      "M23",
+      "M26",
+      "P27",
       "M16",
-      "M02",
-      "M03",
-      "M13",
       "P08",
-      "N01"
+      "M05",
+      "M08",
+      "M13"
     ]
   },
   {
@@ -1442,8 +1446,8 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M10",
       "M11",
@@ -1543,13 +1547,13 @@
     ],
     "suits": [
       "P08",
-      "M02",
-      "M03",
+      "M05",
+      "M08",
       "M13",
       "M01",
+      "M03",
       "M04",
-      "M06",
-      "M05"
+      "M06"
     ]
   },
   {
@@ -1592,14 +1596,14 @@
       "https://allthetropes.org/wiki/Combination_Attack"
     ],
     "suits": [
-      "M02",
-      "M03",
+      "M01",
+      "M05",
+      "M08",
       "M13",
       "M15",
-      "M01",
+      "M03",
       "M04",
-      "M06",
-      "M16"
+      "M06"
     ]
   },
   {
@@ -1647,8 +1651,7 @@
       "M09",
       "M12",
       "P08",
-      "M02",
-      "M03",
+      "M08",
       "M13"
     ]
   },
@@ -1692,14 +1695,14 @@
       "https://allthetropes.org/wiki/Elaborate_Underground_Base"
     ],
     "suits": [
-      "P02",
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M02",
       "M03",
-      "M14"
+      "M14",
+      "M15"
     ]
   },
   {
@@ -1742,10 +1745,10 @@
       "https://en.wikipedia.org/wiki/Batman_(TV_series)"
     ],
     "suits": [
+      "M12",
       "M05",
       "M08",
-      "M12",
-      "M13",
+      "M11",
       "M02",
       "M03",
       "M14",
