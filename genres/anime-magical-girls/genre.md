@@ -1,8 +1,8 @@
 ---
 id: anime-magical-girls
 name: Magical girl anime
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, a witch's shop, the mascot's secret hideout, an idol stage, drawn as magical girl anime
 audience: a long-time magical girl anime fan
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
