@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 5 below. The
-10 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 6 below. The
+9 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `anime-shounen`: Shounen anime
+
+- **Setting:** battle and adventure shounen's worlds: a training ground, a tournament arena, a pirate crew's ship, a ninja village gate, a spirit swordsmen's battlefield, a hero academy yard, a sports court, drawn as shounen anime
+- **Archetypes:** shounen heroes, rivals, mentors, crews and spirits from the archetype guide
+- **Props that carry the PR's words:** giant training scroll; tournament bracket board; wanted poster pasted on a wall; attack-name banner across the panel; ramen stand sign; dojo signboard
+- **Joke hooks:** a whole training arc to fix one test; the power reading goes off the scale on a one-line diff; shouting the attack name before the deploy; the rival turns out to be the linter; the friendship speech that turns the fight is a code review; a flashback in the middle of the fight explains the bug; the tournament bracket is the test matrix; the sealed beast is a config flag
+- **Styles that suit it:** `shounen-classic`, `shounen-modern`
+- **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `shounen-classic`, modern `shounen-modern`) in `assignedStyle`.
+
 ## `developer-humor`: Developer humor
 
 - **Setting:** a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon
@@ -155,7 +165,6 @@ genres`
 Classic one-file genres awaiting conversion:
 
 - `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
-- `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
 - `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
