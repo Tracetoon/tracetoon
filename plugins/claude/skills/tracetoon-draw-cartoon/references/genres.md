@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 6 below. The
-9 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 7 below. The
+8 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -107,6 +107,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 106 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style mix:** `anime-fantasy` 1; each comic's style is assigned in `assignedStyle`.
 
+## `anime-magical-girls`: Magical girl anime
+
+- **Setting:** magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, a witch's shop, the mascot's secret hideout, an idol stage, drawn as magical girl anime
+- **Archetypes:** magical girls, mascots, mentors, rivals and monsters from the archetype guide
+- **Props that carry the PR's words:** transformation brooch held up big; wand taller than its owner; team pose banner; school locker; the mascot's contract scroll; sparkle burst
+- **Joke hooks:** the transformation sequence takes longer than the fix; the mascot's contract hides one clause; the team pose before the deploy; the monster of the week is a flaky test; the purification beam is a rollback; the disguise nobody sees through is a renamed variable; the card captured is the missing config; the friendship power merges the branches
+- **Styles that suit it:** `magical-girl-classic`, `magical-girl-modern`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `magical-girl-classic`, modern `magical-girl-modern`) in `assignedStyle`.
+
 ## `anime-scifi`: Anime sci-fi
 
 - **Setting:** anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime
@@ -164,7 +174,6 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
-- `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
 - `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
