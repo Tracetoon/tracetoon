@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "ww-001",
+    "name": "The three-way standoff",
+    "allusion": "Three gunslingers stand in a triangle around a sunbaked stone circle, each eyeing the other two, nobody willing to move first while the music swells forever ('Three teams, one shared config, nobody merging first').",
+    "cues": [
+      "Three gunslingers spaced around a stone circle",
+      "Hands hovering over holsters, every gun still holstered",
+      "Long shadows and swelling music notes"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mexican_standoff"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "ww-002",
+    "name": "This town ain't big enough",
+    "allusion": "A pint-sized gunslinger with an enormous mustache stomps nose-to-nose with a newcomer and growls that this town ain't big enough for the two of them; the newcomer obligingly builds an entire city skyline on the spot ('This repo ain't big enough for two config loaders').",
+    "cues": [
+      "A tiny cowboy with a giant mustache and two holstered oversized pistols",
+      "Two characters nose to nose in the middle of main street",
+      "A whole city skyline suddenly sprouting behind them"
+    ],
+    "series": "Bugs Bunny Rides Again (Looney Tunes)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Bugs_Bunny_Rides_Again"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P21",
+      "N01",
+      "N02",
+      "N10",
+      "N11",
+      "N15"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ww-003",
+    "name": "The clock ticks toward noon",
+    "allusion": "The lone marshal keeps glancing at the big wall clock as its pendulum swings toward twelve; the outlaw's train is due at noon and nobody in town will stand with him ('Release at noon. Reviewers: zero').",
+    "cues": [
+      "A big pendulum clock at two minutes to twelve",
+      "A grim marshal checking it one more time",
+      "Shuttered windows all along an empty street"
+    ],
+    "series": "High Noon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/High_Noon"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "N04"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ww-004",
+    "name": "The stranger with no name",
+    "allusion": "A squinting, unshaven stranger in a blanket poncho rides into town with a stalk of straw chewed in the corner of his mouth, says almost nothing, and nobody ever learns his name ('Author: unknown. Reviewer: unknown. It works.').",
+    "cues": [
+      "A lean stranger in a striped blanket poncho and a flat-brimmed hat",
+      "Narrowed eyes in deep hat-brim shadow",
+      "A stalk of straw chewed in the corner of his mouth"
+    ],
+    "series": "Dollars Trilogy (A Fistful of Dollars, For a Few Dollars More, The Good, the Bad and the Ugly)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Man_with_No_Name"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P07",
+      "P16"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ww-005",
+    "name": "I'm your huckleberry",
+    "allusion": "When the hothead demands that somebody step up and face him, the pale, impeccably dressed gambler strolls forward with a lazy smile: I'm your huckleberry ('Who wants to review the 3,000-line PR? — I'm your huckleberry').",
+    "cues": [
+      "A pale gambler in a long coat and silk vest stepping forward",
+      "A lazy, confident smile under a mustache",
+      "A hothead's eyes going wide"
+    ],
+    "series": "Tombstone (1993)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Tombstone_(film)"
+    },
+    "suits": [
+      "P07",
+      "P16",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ww-006",
+    "name": "X, X everywhere",
+    "allusion": "A beaming space-ranger toy throws an arm around a worried cowboy toy and sweeps his other hand across the horizon ('Flaky tests. Flaky tests everywhere.').",
+    "cues": [
+      "A grinning toy spaceman with an arm around a nervous cowboy toy",
+      "A sweeping open-palm gesture at the horizon",
+      "The cowboy toy's wide, horrified eyes"
+    ],
+    "series": "Toy Story",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/x-x-everywhere"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M01",
+      "M14",
+      "M16",
+      "N17"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ww-007",
+    "name": "It's high noon",
+    "allusion": "A gunslinger in a cowboy hat and serape steps into the open under a blazing sun and drawls that it's high noon, and everybody who hears it dives for cover ('It's high noon. The deploy freeze is over').",
+    "cues": [
+      "A gunslinger silhouetted under a blazing midday sun",
+      "A hand hovering over a holstered revolver",
+      "Everyone else diving behind barrels"
+    ],
+    "series": "Overwatch (Cassidy)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-high-noon"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ww-008",
+    "name": "There's a snake in my boot",
+    "allusion": "Somebody tugs the cowboy doll's pull-string at the worst possible moment and the voice box cheerfully announces there's a snake in its boot ('There's a snake in my build!').",
+    "cues": [
+      "A cowboy doll caught mid pull-string yank",
+      "A small cartoon snake peeking out of a tall boot",
+      "Everyone else frozen in embarrassed silence"
+    ],
+    "series": "Toy Story",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Toy_Story"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "P08",
+      "P10"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ww-009",
+    "name": "The rallying cry on a rearing white horse",
+    "allusion": "A masked rider on a magnificent white horse rears up against the skyline, shouts a rallying cry to the horse and gallops off at full speed ('Hi-yo, Hotfix! Away!').",
+    "cues": [
+      "A white horse rearing on its hind legs on a ridge",
+      "A rider in a white hat waving it high",
+      "A dust trail stretching to the horizon"
+    ],
+    "series": "The Lone Ranger",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Lone_Ranger"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ww-010",
+    "name": "Faster than his own shadow",
+    "allusion": "The hero draws so fast that his own shadow is still reaching for its holster a beat later, left behind on the dirt ('Our new CI is so fast the status badge hasn't caught up').",
+    "cues": [
+      "A cowboy with his pistol already pointed straight up at the sky",
+      "His shadow on the ground still reaching for its holster",
+      "Speed lines and one smoke puff drifting from the raised barrel"
+    ],
+    "series": "Lucky Luke",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Lucky_Luke"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ww-011",
+    "name": "The extreme close-up",
+    "allusion": "In the middle of a standoff the framing cuts closer and closer until the panel is nothing but two squinting eyes, a twitching finger and a bead of sweat ('Me, watching the last CI run before the release').",
+    "cues": [
+      "A panel-wide strip of two squinting eyes",
+      "A gloved finger twitching beside an untouched holster",
+      "A single bead of sweat sliding down a temple"
+    ],
+    "series": "Sergio Leone's westerns",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sergio_Leone"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ww-012",
+    "name": "Two kinds of people: you dig",
+    "allusion": "In a dusty cemetery the cool stranger tosses his grumbling partner a shovel: in this world there are two kinds of people, those with loaded guns and those who dig ('Two kinds of devs: those with merge rights, and those who write the migration. You write the migration.').",
+    "cues": [
+      "A cool stranger leaning on a wooden grave marker",
+      "A shovel landing at his grumbling partner's feet",
+      "A big hole only half dug"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+    },
+    "suits": [
+      "N07",
+      "N08",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ww-013",
+    "name": "Reach for the sky",
+    "allusion": "A pull-string cowboy doll's tinny voice box barks the classic hold-up command, reach for the sky, and every toy in the room throws its hands up ('Reach for the rollback!').",
+    "cues": [
+      "A lanky cowboy doll with a pull-string ring in its back",
+      "A jagged speech balloon from a tinny voice box",
+      "A crowd of toys with their hands thrown up"
+    ],
+    "series": "Toy Story",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Toy_Story"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M01",
+      "M14",
+      "M16",
+      "N17"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ww-014",
+    "name": "The tumbleweed rolls by",
+    "allusion": "Someone makes a big announcement, cracks a joke and calls for volunteers, and nobody answers; the only reply is a lone tumbleweed bouncing across the empty street while the wind whistles ('Any reviewers for my 4,000-line PR?').",
+    "cues": [
+      "A single tumbleweed rolling down an empty dirt street",
+      "One character with a hopeful hand still raised",
+      "A long whistle of wind lettered across the panel"
+    ],
+    "series": "Western film convention (the tumbleweed gag)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Chirping_Crickets"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "N04",
+      "N05",
+      "N03",
+      "N09",
+      "M08",
+      "P02",
+      "P03",
+      "P17",
+      "N16"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ww-015",
+    "name": "The poor lonesome cowboy",
+    "allusion": "At the end of every adventure the lanky hero rides away alone into a huge setting sun, singing that he's a poor lonesome cowboy a long way from home ('I'm a poor lonesome maintainer, and a long way from main').",
+    "cues": [
+      "A lone rider silhouetted against a giant setting sun",
+      "Musical notes drifting back from the rider",
+      "The little town shrinking behind him"
+    ],
+    "series": "Lucky Luke",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Lucky_Luke"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "P08",
+      "P10",
+      "P09"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ww-016",
+    "name": "The coyote-howl theme",
+    "allusion": "A two-note wail like a coyote's howl echoes across the desert every time a gunslinger appears, ah-ee-ah-ee-ah, wah wah wahhh ('The pager, 3 a.m.').",
+    "cues": [
+      "Big wavy musical notes rolling across a desert",
+      "A coyote howling on a rock at dusk",
+      "A rider appearing on the horizon"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P21",
+      "P23",
+      "N01",
+      "N02",
+      "N10",
+      "N11",
+      "N15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ww-017",
+    "name": "The piano stops",
+    "allusion": "The saloon piano player is pounding out a jaunty tune until somebody says the name of the most feared outlaw in the territory; one last slammed chord, and the whole room goes dead silent ('Did someone just say... the legacy monolith?').",
+    "cues": [
+      "A piano player frozen with both hands slammed on the keys",
+      "Card players turned to stone mid-hand",
+      "Swinging saloon doors still flapping behind a stranger"
+    ],
+    "series": "Western film convention (the saloon piano player)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Piano_Player"
+    },
+    "suits": [
+      "N05",
+      "N03",
+      "N09",
+      "P07",
+      "P16",
+      "M10",
+      "M11",
+      "M12",
+      "P04"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ww-018",
+    "name": "When you have to do it, do it. Don't talk",
+    "allusion": "A long-lost rival corners a man in his bubble bath and launches into a long, gloating speech about how long he has waited for this moment; the bather pops up from the suds and cuts him off with the famous advice: when you have to do it, do it, don't talk ('When you have to merge, merge. Don't talk.').",
+    "cues": [
+      "A man in a wooden tub full of bubbles, hat still on",
+      "A rival mid-speech holding a long scroll of grievances",
+      "Soap bubbles drifting everywhere"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P21",
+      "P23",
+      "N01",
+      "N02",
+      "N10",
+      "N11",
+      "N15"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ww-019",
+    "name": "WANTED, for the following crimes",
+    "allusion": "A wanted poster nailed to the wall shows a scowling face, a big reward and a list of crimes that starts serious and ends ridiculous ('WANTED: force-pushed to main, merged without review, tabs in a spaces file').",
+    "cues": [
+      "A weathered poster with a huge WANTED headline",
+      "A sketch of a scowling face over a big dollar reward",
+      "A list of crimes trailing off the bottom of the poster"
+    ],
+    "series": "Western film convention (the wanted poster)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Wanted_Poster"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "M06",
+      "M15"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ww-020",
+    "name": "White hats and black hats",
+    "allusion": "In the old westerns you could tell the hero from the villain at a glance, good guys in white hats and bad guys in black ones, which is exactly why the security folks call themselves white hats ('Your penetration tester is here. He's the one in the white hat').",
+    "cues": [
+      "A hero in a spotless white hat facing a villain in a black one",
+      "Both hats comically oversized",
+      "A crowd instantly knowing whom to cheer"
+    ],
+    "series": "1950s Western film convention (white hat, black hat)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Black_hat_(computer_security)"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ww-021",
+    "name": "The tollbooth in the middle of nowhere",
+    "allusion": "A thundering gang of raiders comes to a dead stop at a lone tollbooth in the empty desert, and instead of riding around it they line up and send someone back for change ('The rate limiter on the one endpoint nobody uses').",
+    "cues": [
+      "A tiny tollbooth with a striped barrier alone in the desert",
+      "A long line of riders waiting their turn",
+      "One rider galloping off with an empty coin purse"
+    ],
+    "series": "Blazing Saddles",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Blazing_Saddles"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "P04",
+      "N12"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ww-022",
+    "name": "The good, the bad and the...",
+    "allusion": "A movie-poster triptych of three gunslingers, each captioned with one word, the good, the bad and the... something ('The Good, the Bad and the Flaky').",
+    "cues": [
+      "Three gunslingers side by side in poster panels",
+      "A one-word caption under each face",
+      "Desert-orange poster lettering"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-good-the-bad-and-the-ugly"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ww-023",
+    "name": "I have a plan",
+    "allusion": "The silver-tongued gang leader insists, every single time things go wrong, that he has a plan; they just need a little more money and a little faith, and then it's paradise and mango farming ('One more sprint. I have a plan.').",
+    "cues": [
+      "A slick-haired gang leader with one finger raised",
+      "A weary gang slumped around a campfire",
+      "A daydream bubble of a tropical beach and mango trees"
+    ],
+    "series": "Red Dead Redemption 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dutch-van-der-linde"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P07",
+      "P16",
+      "N14",
+      "M04",
+      "M05",
+      "M18",
+      "P05",
+      "P06",
+      "P20",
+      "P22",
+      "N06"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ww-024",
+    "name": "We don't need no stinking badges",
+    "allusion": "A ragged band of riders claims to be the law; asked to show their badges, the grinning leader scoffs that they don't need no stinking badges ('Tests? We don't need no stinking tests').",
+    "cues": [
+      "A grinning bandit leader in a battered hat",
+      "Bare vests where tin stars should be",
+      "A suspicious prospector clutching his gold sack"
+    ],
+    "series": "The Treasure of the Sierra Madre (1948)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Stinking_badges"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "N07",
+      "N08",
+      "M06",
+      "M15"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ww-025",
+    "name": "Who are those guys?",
+    "allusion": "Two outlaws on the run look back from every ridge, and the same relentless posse is still on their trail, never losing the track, so they keep asking each other who those guys are ('Who ARE those guys? — The dependency scanner').",
+    "cues": [
+      "Two outlaws peering back over a rocky ridge",
+      "A distant posse with a tracker crouched at its head",
+      "A trail of hoofprints the outlaws failed to hide"
+    ],
+    "series": "Butch Cassidy and the Sundance Kid",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Butch_Cassidy_and_the_Sundance_Kid"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "M07",
+      "P01"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ww-026",
+    "name": "The long wait at the station",
+    "allusion": "Three long-coated gunmen wait at a lonely desert station for the train through an eternity of silent minutes, a creaking windmill, a dripping water tank, a buzzing fly, before anything happens at all ('Waiting for a CI runner to pick up the job').",
+    "cues": [
+      "Three men in long dusters slouched on a lonely platform",
+      "A creaking windmill and a dripping water tank",
+      "A smudge of train smoke on the far horizon"
+    ],
+    "series": "Once Upon a Time in the West",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "P04",
+      "N12"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ww-027",
+    "name": "The tin cup twirl",
+    "allusion": "A show-off gunslinger twirls his revolver through an elaborate routine to intimidate the room; the gambler answers by twirling a tin cup through exactly the same tricks ('Your 400-line framework demo, reproduced in a 4-line shell script').",
+    "cues": [
+      "A show-off spinning a revolver around his fingers",
+      "A gambler spinning a tin cup in perfect imitation",
+      "Onlookers snickering behind their cards"
+    ],
+    "series": "Tombstone (1993)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Gun_Twirling"
+    },
+    "suits": [
+      "P07",
+      "P16",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "N05",
+      "N03",
+      "M05",
+      "P20"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ww-028",
+    "name": "Who was that masked man?",
+    "allusion": "A mysterious masked rider fixes the town's trouble, leaves a single silver bullet behind as his calling card and rides off before anyone can thank him, and the townsfolk ask each other who that masked man was ('Who was that anonymous contributor? He left no silver bullet, just a passing test').",
+    "cues": [
+      "Townsfolk staring at a single silver bullet left on a fence post",
+      "A masked rider shrinking into the distance",
+      "A repaired water pump gushing behind them"
+    ],
+    "series": "The Lone Ranger",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Lone_Ranger"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "P08",
+      "P10"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-029",
+    "name": "Four brothers, one face, four heights",
+    "allusion": "Four outlaw brothers stand in a lineup with exactly the same scowl and mustache, sorted from shortest to tallest like a staircase ('v1, v2, v3 and v4 of the same bug, sorted by size').",
+    "cues": [
+      "Four identical scowling outlaws lined up shortest to tallest",
+      "Matching striped jailbird outfits",
+      "A wanted poster showing four copies of the same face"
+    ],
+    "series": "Lucky Luke (the Dalton cousins)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Daltons_(Lucky_Luke)"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "P11",
+      "N18"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-030",
+    "name": "Come back!",
+    "allusion": "A boy shouts desperately after the quiet drifter riding away toward the mountains, and the drifter doesn't turn around ('Senior dev! Come back! Who else knows how the build works?').",
+    "cues": [
+      "A small boy running after a lone rider",
+      "Snowy mountains on the horizon",
+      "The rider never turning his head"
+    ],
+    "series": "Shane (1953)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Shane_(film)"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "P08",
+      "P10"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-031",
+    "name": "Instead of talking, he plays",
+    "allusion": "A mysterious stranger answers every question with a mournful wail on his harmonica; as one outlaw puts it, instead of talking he plays, and when he'd better play, he talks ('Asked for a status update, the senior dev pastes a stack trace').",
+    "cues": [
+      "A lean stranger in a duster blowing a harmonica",
+      "A frustrated outlaw waiting for an answer",
+      "Wavering harmonica notes in the air"
+    ],
+    "series": "Once Upon a Time in the West",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Once_Upon_a_Time_in_the_West"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "M02",
+      "M03",
+      "P15"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-032",
+    "name": "The gunslinger who naps on a sled",
+    "allusion": "The fastest gun in the territory is so lazy he travels fast asleep on a pole sled dragged behind his horse, and only opens one eye when there's trouble ('The weekly cron job that wakes up and fixes everything').",
+    "cues": [
+      "A scruffy drifter asleep on a pole sled dragged behind a horse",
+      "A hat tipped down over his face",
+      "Two long dust trails behind the poles"
+    ],
+    "series": "They Call Me Trinity",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/They_Call_Me_Trinity"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-033",
+    "name": "The frantic graveyard search",
+    "allusion": "Somewhere among thousands of identical grave markers in a vast circular cemetery lies the buried gold, and a sweaty bandit runs in circles reading every single one while the music soars ('grep across the monorepo for the one config value').",
+    "cues": [
+      "A huge spiral of identical wooden grave markers",
+      "A sweaty bandit sprinting between the rows",
+      "Soaring music notes swirling overhead"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Ecstasy_of_Gold"
+    },
+    "suits": [
+      "N07",
+      "N08",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ww-034",
+    "name": "Anything you can do, I can do better",
+    "allusion": "Two rival sharpshooters turn their contest into a song, each trick shot answered by a fancier one and every boast topped by a bigger one ('Anything your framework can do, mine can do better').",
+    "cues": [
+      "Two sharpshooters back to back with rifles aimed at tin cans",
+      "Tin cans flying in perfect arcs",
+      "Each rival's chin raised higher than the last"
+    ],
+    "series": "Annie Get Your Gun (1950 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Anything_You_Can_Do_(song)"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M06",
+      "M15",
+      "P07",
+      "P16"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ww-035",
+    "name": "The painted tunnel",
+    "allusion": "A desert schemer paints a perfect tunnel mouth on a sheer rock wall to trap his speedy rival; the rival zooms straight into the painting and away down the tunnel, but when the schemer follows he bounces off solid rock in a puff of dust ('Works on the bot's machine').",
+    "cues": [
+      "A tunnel mouth painted on a cliff face, with a ladder and a paint bucket",
+      "A speedy bird vanishing into the painted tunnel",
+      "A scrawny coyote flattened against the rock in a puff of dust"
+    ],
+    "series": "Looney Tunes (Wile E. Coyote and the Road Runner)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Road_Runner"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "M02",
+      "M03",
+      "P15"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ww-036",
+    "name": "A fistful of...",
+    "allusion": "Every scrappy western knockoff, and plenty of things that aren't westerns, gets a title in the same mold, a fistful of this, for a few more of that ('A Fistful of Merge Conflicts', 'For a Few Commits More').",
+    "cues": [
+      "A gloved fist clutching a wad of something absurd",
+      "A weathered title poster in big western letters",
+      "A squinting stranger under the title"
+    ],
+    "series": "A Fistful of Dollars (and its many title parodies)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://en.wikipedia.org/wiki/A_Fistful_of_Datas"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "P07",
+      "P16",
+      "N13"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ww-037",
+    "name": "The stove door under the poncho",
+    "allusion": "Challenged to a showdown, a visitor borrows a trick from an old western he once saw and straps a cast-iron stove door under his poncho; when the bully calls his bluff, the poncho goes CLANG ('Yes, the hotfix has tests. Hear that?').",
+    "cues": [
+      "A young man in an oversized poncho knocking on his chest",
+      "A loud CLANG sound effect",
+      "The bully's jaw dropping"
+    ],
+    "series": "Back to the Future Part III",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "M17",
+      "P18"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ww-038",
+    "name": "The bluffer who becomes sheriff",
+    "allusion": "A nervous drifter spins the townsfolk a tall tale about how tough he is, then accidentally topples a water tower that sends the town's menace flapping away for good; everyone believes the legend and pins a sheriff's star on him ('Fixed one typo, now I'm CODEOWNER of the whole repo').",
+    "cues": [
+      "A skinny little drifter wearing a sheriff's star far too big for him",
+      "A toppled wooden water tower behind him",
+      "Townsfolk cheering with their hats in the air"
+    ],
+    "series": "Rango (2011 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Rango_(2011_film)"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "N14",
+      "M04",
+      "M18",
+      "P05",
+      "N06"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ww-039",
+    "name": "The line in the dirt that keeps moving",
+    "allusion": "A hothead is dared to step over a line drawn in the dirt; he stomps across it, so a new line is drawn a step farther back, then another, and another, until he marches right off a cliff edge and hangs in mid-air for one look at the reader ('Fine. The acceptance criteria are THIS line now').",
+    "cues": [
+      "A stick scratching a fresh line in the sand",
+      "A long row of older lines trailing back across the desert",
+      "A furious little cowboy standing on thin air past a cliff edge"
+    ],
+    "series": "Bugs Bunny Rides Again (Looney Tunes)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Bugs_Bunny_Rides_Again"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "P11",
+      "N18"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ww-040",
+    "name": "Print the legend",
+    "allusion": "A frontier newspaperman hears the true, unglamorous story behind the town's famous hero, then feeds his notes to the stove: when the legend becomes fact, print the legend ('When the demo becomes fact, ship the demo').",
+    "cues": [
+      "A newspaperman tearing up his notes",
+      "Pages curling in a pot-bellied stove",
+      "A printing press rolling out a heroic headline"
+    ],
+    "series": "The Man Who Shot Liberty Valance",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Man_Who_Shot_Liberty_Valance"
+    },
+    "suits": [
+      "N04",
+      "M06",
+      "M15",
+      "M08",
+      "P17",
+      "N13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ww-041",
+    "name": "When the chimes end",
+    "allusion": "A musical pocket watch is snapped open in the dusty square and plays its little tune; everyone knows that when the chimes end, it's time to draw ('When the timeout ends, retry').",
+    "cues": [
+      "An open musical pocket watch dangling on a chain",
+      "Tiny music notes rising from it",
+      "Two figures frozen at opposite ends of a dusty square"
+    ],
+    "series": "For a Few Dollars More",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/For_a_Few_Dollars_More"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M02",
+      "M03",
+      "P15"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ww-042",
+    "name": "Blow up the bridge",
+    "allusion": "Two drifters find two armies endlessly fighting over one bridge, so they quietly wire it with dynamite and blow it to splinters; with nothing left to fight over, both sides wander home ('Deleted the shared utils file. The edit war is over').",
+    "cues": [
+      "A wooden bridge bursting into a huge cartoon cloud of smoke and planks",
+      "Two drifters ducking behind a rock with fingers in their ears",
+      "Two crowds on opposite banks blinking in surprise"
+    ],
+    "series": "The Good, the Bad and the Ugly",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "N07",
+      "N08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ww-043",
+    "name": "Dropping the star in the dirt",
+    "allusion": "After the town left him to face the trouble alone, the marshal wins anyway, looks at the townsfolk, drops his star in the dirt and rides off without a word ('The maintainer steps down; the badge stays in the README').",
+    "cues": [
+      "A sheriff's star lying in the dust",
+      "A marshal climbing onto a wagon without looking back",
+      "Townsfolk gaping in stunned silence"
+    ],
+    "series": "High Noon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/High_Noon"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M01",
+      "M14",
+      "M16",
+      "N17"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ww-044",
+    "name": "I can't swim!",
+    "allusion": "Cornered at the top of a canyon cliff above a river, one outlaw refuses to jump and finally confesses he can't swim; his partner laughs that swimming is the least of their worries, and they leap together, hollering ('I can't write migrations! — The migration is the least of our problems').",
+    "cues": [
+      "Two outlaws at the edge of a towering cliff",
+      "A tiny river far below",
+      "One of them sheepishly admitting something"
+    ],
+    "series": "Butch Cassidy and the Sundance Kid",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Butch_Cassidy_and_the_Sundance_Kid"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P06",
+      "P11",
+      "P17",
+      "P22"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ww-045",
+    "name": "The decoy town",
+    "allusion": "Facing a raid, the townsfolk build a copy of their whole town overnight out of painted fronts and dummies, and the raiders storm the fake one ('Relax, they're attacking the staging environment').",
+    "cues": [
+      "Flat painted building fronts propped up with sticks",
+      "Dummy townsfolk on posts",
+      "The real town peeking out from behind a hill"
+    ],
+    "series": "Blazing Saddles",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Blazing_Saddles"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M10",
+      "M11",
+      "M12"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ww-046",
+    "name": "Belt and suspenders",
+    "allusion": "A gunslinger sneers that you can't trust a man who wears both a belt and suspenders: the man can't even trust his own pants ('Retries AND a circuit breaker AND a fallback? You can't even trust your own code').",
+    "cues": [
+      "A nervous man wearing a belt and suspenders at once",
+      "A sneering gunslinger jabbing a thumb at the suspenders",
+      "A pair of trousers that clearly isn't going anywhere"
+    ],
+    "series": "Once Upon a Time in the West",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Once_Upon_a_Time_in_the_West"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "N12",
+      "N06",
+      "M08",
+      "N14",
+      "M04",
+      "M09",
+      "M18",
+      "P05",
+      "P06",
+      "P22",
+      "N13",
+      "N18"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ww-047",
+    "name": "Playing both sides of main street",
+    "allusion": "A lone stranger rides into a town split between two feuding gangs at opposite ends of main street and quietly works for both, until they cancel each other out ('Two teams, two competing PRs, one contractor reviewing both').",
+    "cues": [
+      "Two rival gangs glaring from opposite ends of a street",
+      "A stranger perched in a bell tower between them",
+      "A coin flipping in the air"
+    ],
+    "series": "A Fistful of Dollars",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spaghetti_Western"
+    },
+    "suits": [
+      "M17",
+      "P18",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "N05",
+      "N03",
+      "P02",
+      "P03",
+      "N16"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ww-048",
+    "name": "The smartest horse in the West",
+    "allusion": "While his cowboy naps under his hat, the horse plays chess against himself, reads the newspaper and offers dry advice, plainly the brains of the partnership ('The CI bot already fixed it and left a polite comment').",
+    "cues": [
+      "A saddled horse moving a chess piece with one hoof",
+      "The cowboy snoring against a fence post",
+      "The horse raising one eyebrow at the reader"
+    ],
+    "series": "Lucky Luke (the hero's horse)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Jolly_Jumper"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "P09"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ww-049",
+    "name": "The burning map",
+    "allusion": "The show opens on a map of the family ranch that bursts into flames from the middle, and the riders gallop out through the burning hole toward the viewer to a galloping theme ('This quarter's roadmap').",
+    "cues": [
+      "A parchment map burning outward from the middle",
+      "Four riders galloping out through the hole",
+      "Galloping musical notes across the top of the panel"
+    ],
+    "series": "Bonanza",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Bonanza"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M07",
+      "P01",
+      "P19",
+      "P24",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ww-050",
+    "name": "The brawl breaks out of the picture",
+    "allusion": "The big main-street brawl grows so large it bursts through the scenery into the next stage set, tumbles through a top-hat dance number and spills out onto a modern city street ('The refactor touched one module and ended up in three other repos').",
+    "cues": [
+      "Cowboys bursting through a painted western backdrop",
+      "Startled dancers in top hats and tails",
+      "A cream pie sailing through the chaos"
+    ],
+    "series": "Blazing Saddles",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Blazing_Saddles"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "P24",
+      "N05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ww-051",
+    "name": "You've yeed your last haw",
+    "allusion": "A cowboy's cheerful 'yeehaw' lands him face to face with a grim gunslinger, who informs him he has yeed his last haw ('You've pushed your last push, partner').",
+    "cues": [
+      "A cowboy mid-whoop tossing his hat in the air",
+      "A grim gunslinger with hands hovering near untouched holsters",
+      "Big lettering: YEE... HAW?"
+    ],
+    "series": "Online meme (yeehaw, sad cowboy emoji)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/youve-yeed-your-last-haw"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "M07",
+      "P01"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ww-052",
+    "name": "The giant pan of beans",
+    "allusion": "A starving drifter walks into a lonely way station and wolfs down an entire skillet of beans with a hunk of bread in one unbroken, heroic take while the cook stares ('The new hire reading the whole codebase over one lunch').",
+    "cues": [
+      "A drifter scraping a huge skillet of beans with bread",
+      "A stunned cook holding an empty ladle",
+      "A growing stack of empty pans"
+    ],
+    "series": "They Call Me Trinity",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/They_Call_Me_Trinity"
+    },
+    "suits": [
+      "P24",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "P23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ww-053",
+    "name": "Get out of Dodge",
+    "allusion": "The marshal of a rowdy cow town gives the troublemaker one instruction, get out of town, and the old phrase about getting out of Dodge outlives the town itself ('Production's on fire. Time to get out of Dodge: roll it back').",
+    "cues": [
+      "A marshal pointing down the road toward the town limits",
+      "A troublemaker hurrying off with his saddlebags",
+      "A dusty sign at the edge of town"
+    ],
+    "series": "Gunsmoke",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Get_out_of_Dodge"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M10",
+      "M11",
+      "M12"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "ww-054",
+    "name": "Happy trails",
+    "allusion": "Two singing cowpokes close every show waving from the saddle and wishing everyone happy trails until they meet again ('Happy trails, v1 API. Until we meet again in the incident review').",
+    "cues": [
+      "Two riders waving their hats from the saddle",
+      "A winding trail into rolling hills",
+      "A big sunset with 'THE END' lettered across it"
+    ],
+    "series": "The Roy Rogers Show",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Happy_Trails_(song)"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "P09"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "ww-055",
+    "name": "Lassoing the tornado",
+    "allusion": "The tallest-tale cowboy of them all ropes a whole twister and rides it like a bucking bronco until it wears itself out ('On-call grabs the incident by the horns').",
+    "cues": [
+      "A cowboy riding a swirling tornado with a lasso",
+      "Fence posts and a startled cow spinning in the funnel",
+      "A tiny town watching from below"
+    ],
+    "series": "Pecos Bill (American tall tale; Disney's Melody Time)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Pecos_Bill"
+    },
+    "suits": [
+      "M06",
+      "M15",
+      "P08",
+      "P10",
+      "M07",
+      "P01",
+      "P19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ww-056",
+    "name": "My name is nobody",
+    "allusion": "A cheerful young drifter who insists his name is nobody idolizes an aging gunfighter, so every boast comes out as a riddle: nobody is faster, nobody can beat him ('Who approved this PR? Well... nobody.').",
+    "cues": [
+      "A grinning young drifter with his hat pushed back",
+      "A weary old gunfighter rolling his eyes",
+      "A wanted poster with a blank where the name should be"
+    ],
+    "series": "My Name Is Nobody",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/My_Name_Is_Nobody"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18",
+      "P07",
+      "P16",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ww-057",
+    "name": "The kid who out-haggles the trader",
+    "allusion": "A stern fourteen-year-old marches into the horse trader's place and haggles him into the ground, citing her lawyer, his past deals and who owns which horse, until the worn-out trader pays for a horse he never had ('The new contributor quoting the contributing guide back at the maintainer').",
+    "cues": [
+      "A small girl in a long coat and braids jabbing a finger",
+      "A frazzled horse trader counting out money",
+      "Ponies peering in through a window"
+    ],
+    "series": "True Grit (1969 and 2010 films)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/True_Grit"
+    },
+    "suits": [
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "M09",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ww-058",
+    "name": "The strolling balladeers",
+    "allusion": "Two cheerful balladeers with a banjo keep wandering into scenes to sing the story so far, including the parts the heroes would rather keep quiet ('The changelog, now as a ballad').",
+    "cues": [
+      "Two singers in straw hats strumming a banjo and a guitar",
+      "Music notes floating over a frontier scene",
+      "The heroes glaring at them from the background"
+    ],
+    "series": "Cat Ballou",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Cat_Ballou"
+    },
+    "suits": [
+      "N05",
+      "N03",
+      "N09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "P02",
+      "P03",
+      "P20",
+      "N16"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "ww-059",
+    "name": "The old-timer's lumbago",
+    "allusion": "The oldest member of the gang always comes down with a terrible case of lumbago the moment any work needs doing, and makes a remarkable recovery by suppertime ('Can't review today, my lumbago is acting up').",
+    "cues": [
+      "A scruffy old-timer lying in a hammock clutching his back",
+      "Everyone else hauling crates past him",
+      "A dinner bell ringing and the old-timer sitting bolt upright"
+    ],
+    "series": "Red Dead Redemption 2",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://knowyourmeme.com/memes/uncle"
+    },
+    "suits": [
+      "P24",
+      "N07",
+      "N08",
+      "M10",
+      "M11",
+      "M12",
+      "M13"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "ww-060",
+    "name": "Seldom is heard a discouraging word",
+    "allusion": "Out on the open range of the old cowboy song, never is heard a discouraging word and the skies are not cloudy all day ('Every review on this team: LGTM').",
+    "cues": [
+      "Buffalo and antelope grazing on a wide open range",
+      "A cowboy strumming a guitar by a campfire",
+      "A perfectly clear sky"
+    ],
+    "series": "Home on the Range (cowboy song)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Home_on_the_Range"
+    },
+    "suits": [
+      "P24",
+      "P08",
+      "P10",
+      "M09",
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "priority": 78
+  }
+]

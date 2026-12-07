@@ -1,0 +1,2978 @@
+[
+  {
+    "id": "su-001",
+    "name": "Great power, great responsibility",
+    "allusion": "A teenager with brand-new powers learns, too late and in one huge caption box, the lesson a kindly elder tried to give him: great power brings great responsibility ('With great permissions comes great code review').",
+    "cues": [
+      "A masked teen standing alone on a rooftop at dusk",
+      "A giant caption box spelling out the lesson",
+      "The city skyline glowing behind him"
+    ],
+    "series": "Amazing Fantasy #15 (Spider-Man)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/With_great_power_comes_great_responsibility"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M14",
+      "M01",
+      "M05",
+      "M09"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "su-002",
+    "name": "Two identical heroes pointing at each other",
+    "allusion": "Two identical masked heroes in identical suits point accusingly at each other, each certain the other one is the impostor ('No, YOU'RE the duplicate dependency!').",
+    "cues": [
+      "Two identical masked heroes mirroring each other's pose",
+      "Each one jabbing a finger at the other",
+      "A flat, brightly coloured warehouse backdrop"
+    ],
+    "series": "Spider-Man (1967 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/spider-man-pointing-at-spider-man"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "su-003",
+    "name": "The slap that stops the sidekick mid-sentence",
+    "allusion": "A caped vigilante cuts off his chattering boy sidekick mid-sentence with a theatrical cartoon slap and a stern correction lettered in a jagged balloon ('Nobody pushes to main on a Friday!').",
+    "cues": [
+      "A cowled hero swinging an open hand with motion lines",
+      "The boy sidekick's speech balloon cut off mid-word",
+      "A huge SMACK sound effect"
+    ],
+    "series": "World's Finest Comics #153 (Batman and Robin)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/my-parents-are-dead-batman-slapping-robin"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "su-004",
+    "name": "The three-word introduction",
+    "allusion": "A crook dangling off a rooftop asks what the dark caped shape holding him is, and gets a three-word growl of an introduction ('I'm the on-call engineer').",
+    "cues": [
+      "A cowled figure holding a crook over a ledge",
+      "Wide, terrified eyes on the crook",
+      "A city skyline and rain behind them"
+    ],
+    "series": "Batman (1989 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Batman_(1989_film)"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "N27",
+      "P26",
+      "P35",
+      "P40",
+      "N07"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "su-005",
+    "name": "Is it a bird? Is it a plane?",
+    "allusion": "Pedestrians crane their necks at a streak across the sky, guess bird, then plane, before realising it's the caped hero ('Is it a bug? Is it a feature?').",
+    "cues": [
+      "A row of pedestrians pointing up at the sky",
+      "A streak across the sky trailing a fluttering cape",
+      "Speech balloons stacked one after another"
+    ],
+    "series": "The Adventures of Superman (radio and animated openings)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Superman"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12",
+      "N16"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "su-006",
+    "name": "Everyone, assemble",
+    "allusion": "Battered and alone, the team leader hears a voice in his ear, portals blaze open behind him, every hero ever arrives, and he raises his arm and calls them to assemble ('Reviewers... assemble').",
+    "cues": [
+      "A lone, battered team leader standing in the rubble",
+      "Glowing ring-shaped portals opening behind him",
+      "An army of heroes stepping through"
+    ],
+    "series": "Avengers: Endgame",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Avengers:_Endgame"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "su-007",
+    "name": "The glasses are the disguise",
+    "allusion": "The mightiest hero on the team walks back into everyday life, slouches a little and adds one flimsy disguise, a pair of glasses, and nobody who sees that face every day ever notices ('Totally different service, it has a new hostname').",
+    "cues": [
+      "The comic's hero in everyday clothes, the only disguise a pair of glasses",
+      "A friend looking straight at the hero, oblivious",
+      "A corner of the costume peeking out at the collar"
+    ],
+    "series": "Superman",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Clark_Kenting"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "M01",
+      "M12"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "su-008",
+    "name": "POW! BAM! ZONK!",
+    "allusion": "Every punch in the climactic brawl is drowned out by a giant jagged sound-effect card, POW!, BAM!, ZONK!, flashing over a tilted warehouse full of henchmen.",
+    "cues": [
+      "Giant spiky sound-effect bursts in primary colours",
+      "Henchmen in striped shirts tumbling over crates",
+      "The whole scene shot at a tilted angle"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "su-009",
+    "name": "Our mothers have the same name",
+    "allusion": "Two titans locked in a brutal fight discover their mothers share the same first name and instantly become best friends ('Wait... your service also listens on port 8080?').",
+    "cues": [
+      "An armoured vigilante frozen mid-strike over a fallen caped hero",
+      "A shocked face in close-up",
+      "A spear clattering to the floor"
+    ],
+    "series": "Batman v Superman: Dawn of Justice",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Batman_v_Superman:_Dawn_of_Justice"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "P08",
+      "M13"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "su-010",
+    "name": "The press conference confession",
+    "allusion": "At a press conference, handed a carefully written cover story, the billionaire inventor ignores the cue cards and announces that he IS the armoured hero ('The truth is... I am the one who broke prod').",
+    "cues": [
+      "The comic's inventor at a podium dropping cue cards",
+      "A wall of camera flashes",
+      "A PR handler wincing at the side"
+    ],
+    "series": "Iron Man (2008 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)"
+    },
+    "suits": [
+      "M08",
+      "M09",
+      "N16",
+      "M22",
+      "P02",
+      "P12",
+      "P33",
+      "N01",
+      "N02",
+      "N03",
+      "N18",
+      "N21",
+      "N24"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "su-011",
+    "name": "I can do this all day",
+    "allusion": "A scrawny kid gets knocked down in an alley again and again, staggers up every time with his fists raised, and says he can do this all day ('Retry number 487: I can do this all day').",
+    "cues": [
+      "A small young man with fists raised and a bloody-nose bandage",
+      "A bully twice his size",
+      "A trash-can lid held like a shield"
+    ],
+    "series": "Captain America: The First Avenger",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Captain_America:_The_First_Avenger"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "su-012",
+    "name": "No capes!",
+    "allusion": "The team's imperious costume maker refuses point-blank to add a cape, listing every hero whose cape got snagged ('No capes! No dangling dependencies!').",
+    "cues": [
+      "The costume maker wagging a finger at a cape sample",
+      "A hero holding a cape sample hopefully",
+      "Slides of snagged capes on a screen"
+    ],
+    "series": "The Incredibles",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/no-capes"
+    },
+    "suits": [
+      "M26",
+      "M29",
+      "N22",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M24",
+      "M30",
+      "P15",
+      "P30"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "su-013",
+    "name": "Holy everything!",
+    "allusion": "The eager young sidekick greets every new disaster with 'Holy' plus whatever object happens to be nearby ('Holy merge conflict!').",
+    "cues": [
+      "A boy sidekick in a mask and short cape gasping",
+      "The disaster-object looming behind him",
+      "An exclamation balloon twice his size"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Batman_(TV_series)"
+    },
+    "suits": [
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M12",
+      "M05",
+      "M08",
+      "M11"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-014",
+    "name": "The spray for exactly this occasion",
+    "allusion": "Dangling from a rope ladder over the sea with a rubber shark clamped to his leg, the hero calmly calls for the can of shark-repellent spray kept on the ladder for just this occasion ('Pass the null-check spray').",
+    "cues": [
+      "A hero dangling from a ladder under a helicopter",
+      "An obviously rubber shark biting his boot",
+      "A labelled spray can handed down from above"
+    ],
+    "series": "Batman (1966 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-015",
+    "name": "Only the worthy may lift it",
+    "allusion": "The comic's enchanted weapon sits on the ground, and strongmen, trucks and helicopters all fail to budge it, because only the worthy may lift it ('Only the worthy may merge to main').",
+    "cues": [
+      "The comic's enchanted weapon resting on a rock",
+      "A helicopter straining on a cable tied to its handle",
+      "A row of exhausted strongmen"
+    ],
+    "series": "Journey into Mystery / Thor",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+    },
+    "suits": [
+      "P04",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-016",
+    "name": "Why so serious?",
+    "allusion": "A cackling villain leans in close and asks the grim hero why he's so serious ('Why so many required reviewers?').",
+    "cues": [
+      "The comic's villain grinning far too widely",
+      "The villain leaning in nose to nose",
+      "The hero's stony glare"
+    ],
+    "series": "The Dark Knight",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/why-so-serious"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M12",
+      "M05",
+      "M08"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-017",
+    "name": "Something of a scientist myself",
+    "allusion": "A wealthy industrialist with a manic grin peers at a student's lab work and announces that he's something of a scientist himself ('I'm something of a developer myself').",
+    "cues": [
+      "A grinning older man in a suit leaning over a lab bench",
+      "A nervous student with a test tube",
+      "Bubbling beakers"
+    ],
+    "series": "Spider-Man (2002 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-something-of-a-scientist-myself"
+    },
+    "suits": [
+      "N19",
+      "P06",
+      "P13",
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M23",
+      "N04",
+      "N05",
+      "N06",
+      "N08",
+      "N10",
+      "N12",
+      "N25"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-018",
+    "name": "That's my secret: always angry",
+    "allusion": "Told it's time to get angry for the big fight, the quiet scientist turns around and says his secret is that he's always angry ('That's my secret: the build is always red').",
+    "cues": [
+      "A rumpled scientist glancing back over his shoulder",
+      "A giant monster striding in at street level",
+      "A team leader's raised eyebrow"
+    ],
+    "series": "The Avengers (2012 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
+    },
+    "suits": [
+      "N19",
+      "P06",
+      "P13",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "requires": [
+      "monster_transformation"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-019",
+    "name": "The puny god",
+    "allusion": "A preening villain lectures the team's biggest bruiser about his own greatness, gets swung side to side like a rag doll, and is left in a dazed dent in the floor while the bruiser mutters 'puny god' ('Puny linter').",
+    "cues": [
+      "The team's biggest bruiser holding a caped villain by the ankle",
+      "Motion lines swinging left and right",
+      "A villain-shaped dent in a marble floor"
+    ],
+    "series": "The Avengers (2012 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
+    },
+    "suits": [
+      "M01",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-020",
+    "name": "Where is my super suit?",
+    "allusion": "With the city in danger, a hero shouts through the apartment to ask where his super suit is, and his offscreen spouse flatly refuses to say ('Where is my .env file?!').",
+    "cues": [
+      "A hero in a bathrobe yelling down a hallway",
+      "Drawers and cupboards flung open",
+      "An emergency glowing outside the window"
+    ],
+    "series": "The Incredibles",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/wheres-my-super-suit"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "su-021",
+    "name": "Some days you just can't get rid of a bomb",
+    "allusion": "The hero runs along a pier holding a huge round cartoon bomb with a fizzing fuse over his head, and every spot he could throw it has nuns, ducklings or a marching band ('Some days you just can't get rid of a bug').",
+    "cues": [
+      "A hero holding a black round bomb above his head",
+      "A fizzing fuse with sparks",
+      "Ducklings and a band blocking every escape"
+    ],
+    "series": "Batman (1966 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/some-days-you-just-cant-get-rid-of-a-bomb"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-022",
+    "name": "It's smashing time",
+    "allusion": "The team's biggest bruiser cracks his huge knuckles and announces it's time for clobbering ('It's refactorin' time!').",
+    "cues": [
+      "The team's hulking bruiser rolling up his sleeves",
+      "Huge fists cracking together",
+      "A battle-cry balloon in bold letters"
+    ],
+    "series": "Fantastic Four (the Thing)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Thing_(Marvel_Comics)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P16",
+      "P23",
+      "P34",
+      "P36"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-023",
+    "name": "The editor who wants pictures of the menace",
+    "allusion": "A bellowing newspaper boss demands photos of the masked hero for tomorrow's front page, while calling him a public menace ('Get me screenshots of that bug: it's a menace!').",
+    "cues": [
+      "The newspaper boss jabbing a finger at the front page",
+      "A front page headline about the masked menace",
+      "A nervous young photographer clutching a camera"
+    ],
+    "series": "The Amazing Spider-Man (J. Jonah Jameson)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/J._Jonah_Jameson"
+    },
+    "suits": [
+      "M09",
+      "N16",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-024",
+    "name": "Flying around the world to turn back time",
+    "allusion": "Too late to stop a disaster, the hero flies around the planet so fast that time runs backwards to before it happened ('Planet-scale revert').",
+    "cues": [
+      "A tiny caped figure circling the globe in a streak",
+      "Clocks spinning backwards",
+      "The disaster un-happening below"
+    ],
+    "series": "Superman (1978 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Superman_(1978_film)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "P02",
+      "N01",
+      "N02",
+      "N03",
+      "N21",
+      "N24"
+    ],
+    "requires": [
+      "time_travel"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-025",
+    "name": "You wouldn't like me when I'm angry",
+    "allusion": "A mild-mannered scientist politely warns a bully that he wouldn't like him when he's angry, and his shirt seams are already starting to pop ('You wouldn't like the build when it's angry').",
+    "cues": [
+      "A soft-spoken man in glasses holding up a calming hand",
+      "Shirt seams beginning to split",
+      "A bully looming, unaware"
+    ],
+    "series": "The Incredible Hulk (1978 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hulk"
+    },
+    "suits": [
+      "N19",
+      "P06",
+      "P13",
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "N25"
+    ],
+    "requires": [
+      "monster_transformation"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-026",
+    "name": "Die a hero or live to become the villain",
+    "allusion": "A crusading lawyer warns that you either die a hero or live long enough to see yourself become the villain ('...or live long enough to become the legacy code').",
+    "cues": [
+      "A sharp-suited lawyer flipping a coin",
+      "Half his face in shadow",
+      "A city skyline at night behind him"
+    ],
+    "series": "The Dark Knight",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Dark_Knight_(film)"
+    },
+    "suits": [
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "M08",
+      "M13",
+      "M15",
+      "M10",
+      "N20"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-027",
+    "name": "Built in a cave with a box of scraps",
+    "allusion": "A furious villain berates his engineers: the rival inventor built a whole armoured suit in a cave with a box of scraps, so why can't they? ('He shipped it from a cave with a box of scraps!').",
+    "cues": [
+      "A bald villain pointing at a blueprint",
+      "Engineers cowering by a half-built suit",
+      "A battered prototype helmet on a crate"
+    ],
+    "series": "Iron Man (2008 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tony-stark-was-able-to-build-this-in-a-cave-with-a-box-of-scraps"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M08",
+      "N19",
+      "P06",
+      "P13",
+      "N04",
+      "N05",
+      "N06",
+      "N08",
+      "N10",
+      "N12",
+      "N25"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-028",
+    "name": "I've come to bargain",
+    "allusion": "A sorcerer traps a giant cosmic tyrant in a time loop and keeps coming back with the same line, 'I've come to bargain', until the tyrant gives up ('I've come to retry').",
+    "cues": [
+      "A small caped sorcerer floating before a colossal fiery face",
+      "A glowing green loop of time around them",
+      "Copies of the same scene stacking up"
+    ],
+    "series": "Doctor Strange (2016 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dormammu-ive-come-to-bargain"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P25",
+      "N12"
+    ],
+    "requires": [
+      "time_loop"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-029",
+    "name": "It's a canon event",
+    "allusion": "A brooding future hero explains that some disasters are 'canon events' that every version of the hero must go through, and no one may interfere ('Every service must hit this outage: it's a canon event').",
+    "cues": [
+      "A tall hero in a dark suit pointing at a glowing web of timelines",
+      "A diagram of many worlds linked together",
+      "A younger hero defiantly shaking his head"
+    ],
+    "series": "Spider-Man: Across the Spider-Verse",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/canon-events-spider-verse"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "requires": [
+      "multiverse"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "su-030",
+    "name": "Faster than a bullet, stronger than a train",
+    "allusion": "A booming announcer rattles off the hero's credentials, faster than a bullet, stronger than a train, able to clear a skyscraper in one jump, while the hero demonstrates each one ('...able to rebuild the monorepo in a single bound').",
+    "cues": [
+      "A hero overtaking a bullet in mid-air",
+      "A steam train being out-pushed",
+      "A tall building cleared in one leap"
+    ],
+    "series": "The Adventures of Superman (radio and TV opening)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Superman"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-031",
+    "name": "Kneel before the general",
+    "allusion": "A haughty exiled general in a black uniform hovers over the city and demands that everyone, the hero included, kneel before him ('Kneel before the new linter!').",
+    "cues": [
+      "A stern figure in a black high-collared uniform hovering in mid-air",
+      "A crowd dropping to its knees",
+      "A hero standing alone, unimpressed"
+    ],
+    "series": "Superman II",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Superman_II"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-032",
+    "name": "You've got me? Who's got you?",
+    "allusion": "A reporter falling from a skyscraper is caught in mid-air by the hero, who says he's got her; she gasps back, 'You've got me? Who's got YOU?' ('The fallback has a fallback? Who's catching the fallback?').",
+    "cues": [
+      "A caped hero catching a falling reporter in mid-air",
+      "A helicopter dangling off a rooftop above",
+      "The reporter's wide-eyed look straight down"
+    ],
+    "series": "Superman (1978 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Superman_(1978_film)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "P02",
+      "N01",
+      "N02",
+      "N03",
+      "N15",
+      "N21",
+      "N24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-033",
+    "name": "Some just want to watch it burn",
+    "allusion": "The hero's wise old butler explains that some villains don't want money at all, they just want to watch the world burn ('Some engineers just want to watch the build burn').",
+    "cues": [
+      "An elderly butler polishing a tray thoughtfully",
+      "A grim hero in the background",
+      "A pile of money set alight on a screen"
+    ],
+    "series": "The Dark Knight",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/some-men-just-want-to-watch-the-world-burn"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M10",
+      "M20",
+      "M21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-034",
+    "name": "He vanished while you were talking",
+    "allusion": "The weary police captain turns back to finish talking to the vigilante on the rooftop, and finds he has already vanished into the night, again ('Turned to assign the reviewer; he'd already left').",
+    "cues": [
+      "The comic's police captain talking to an empty rooftop",
+      "Rain sweeping across the water towers",
+      "A fluttering curtain of rain where the hero stood"
+    ],
+    "series": "Batman: The Animated Series",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Batman:_The_Animated_Series"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "N04",
+      "N05",
+      "N08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-035",
+    "name": "A plan to beat every teammate",
+    "allusion": "The hero without powers reveals a locked file holding a contingency plan to defeat every one of his superpowered teammates, just in case ('The rollback plan for every service, including yours').",
+    "cues": [
+      "A cowled hero opening a secret file drawer",
+      "Folders labelled with teammates' symbols",
+      "Teammates staring, scandalised"
+    ],
+    "series": "JLA: Tower of Babel (Batman)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Crazy_Prepared"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-036",
+    "name": "The big guy's one-word order",
+    "allusion": "The team leader hands out precise battle orders to everyone, then turns to the giant green brute and says just one word: 'Smash' ('...and you: refactor').",
+    "cues": [
+      "The team leader pointing at a skyline",
+      "A giant brute grinning",
+      "Heroes fanning out in every direction"
+    ],
+    "series": "The Avengers (2012 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P15",
+      "P28",
+      "P30",
+      "N22",
+      "N23"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-037",
+    "name": "The party trick with the hammer",
+    "allusion": "At a party every hero takes a turn trying to lift the comic's enchanted weapon and fails; the team leader nudges it a tiny bit and its owner looks worried, and years later he lifts it for real ('I knew it!').",
+    "cues": [
+      "An enchanted weapon on a coffee table",
+      "Heroes straining at the handle one after another",
+      "Its owner's face going pale at a tiny wobble"
+    ],
+    "series": "Avengers: Age of Ultron / Avengers: Endgame",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Avengers:_Age_of_Ultron"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P04",
+      "M08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-038",
+    "name": "Fine. I'll do it myself.",
+    "allusion": "After his minions fail him yet again, a giant warlord pulls on an empty armoured glove and grumbles 'Fine. I'll do it myself.' ('Fine. I'll write the tests myself.').",
+    "cues": [
+      "A giant hand sliding into an ornate armoured glove",
+      "An empty vault behind him",
+      "A sour, impatient scowl"
+    ],
+    "series": "Avengers: Age of Ultron (mid-credits scene)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.slashfilm.com/558084/age-of-ultron-credits-scene/"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-039",
+    "name": "He started monologuing",
+    "allusion": "A captured hero survives because the villain launches into a long gloating speech; afterwards he shrugs that the bad guy 'started monologuing' ('He started monologuing in the PR description').",
+    "cues": [
+      "A villain gesturing grandly at a podium",
+      "A hero quietly wriggling free of restraints",
+      "A clock showing how long the speech has run"
+    ],
+    "series": "The Incredibles",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Incredibles"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-040",
+    "name": "Think! Think!",
+    "allusion": "A hero father grabs his son and shouts at him to think about what he's saying ('THINK, intern!').",
+    "cues": [
+      "The comic's hero parent gripping a teen's shoulders",
+      "Rubble and a burning skyline",
+      "The teen's horrified face"
+    ],
+    "series": "Invincible (2021 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/think-mark"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "su-041",
+    "name": "Two speedsters, two worlds",
+    "allusion": "A speedster vibrates at just the right frequency and runs straight into a parallel world, where he meets an older hero with the same power and a different helmet ('Staging and production, both called prod').",
+    "cues": [
+      "Two speedsters in different costumes shaking hands",
+      "A shimmering vibration line between two cities",
+      "A cover-style banner announcing the meeting"
+    ],
+    "series": "The Flash #123 ('Flash of Two Worlds')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Flash_of_Two_Worlds"
+    },
+    "suits": [
+      "M03",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "N19",
+      "P06",
+      "P13"
+    ],
+    "requires": [
+      "multiverse"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-042",
+    "name": "The soldier thawed out of the ice",
+    "allusion": "A wartime super-soldier is found frozen in a block of ice, thawed out decades later, and has to catch up on everything he missed ('He's been in a code freeze since version two').",
+    "cues": [
+      "A wartime hero frozen in a block of ice",
+      "Explorers chipping at the ice",
+      "The hero later baffled by a modern gadget"
+    ],
+    "series": "The Avengers #4 (Captain America)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Captain_America"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "requires": [
+      "man_out_of_time"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-043",
+    "name": "The costume in the trash can",
+    "allusion": "A fed-up young hero stuffs his costume into an alley trash can and walks away in the rain, the masked face peeking out of the lid ('I quit the on-call rotation').",
+    "cues": [
+      "A hero's mask and suit spilling out of a metal trash can",
+      "A young man walking away in the rain",
+      "A lone street lamp"
+    ],
+    "series": "The Amazing Spider-Man #50 ('Spider-Man No More!') and Spider-Man 2",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_2"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M01",
+      "M05",
+      "M09",
+      "M12"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-044",
+    "name": "The deathtrap nobody stays to watch",
+    "allusion": "The villain straps the hero to a slow, elaborate deathtrap with a long countdown, explains every part of it, then leaves the room without watching it finish ('Kicked off the job and went to lunch').",
+    "cues": [
+      "A hero tied to a slowly descending contraption",
+      "A huge countdown dial ticking",
+      "The villain's cape vanishing through a door"
+    ],
+    "series": "Batman (1966 TV series) and countless Silver Age serials",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Death_Trap"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-045",
+    "name": "The best there is at what he does",
+    "allusion": "A gruff loner declares he's the best there is at what he does, but what he does isn't very nice ('...and what I do is legacy migrations').",
+    "cues": [
+      "The comic's gruff loner, arms folded",
+      "A deep scowl",
+      "A smoking wreck behind him"
+    ],
+    "series": "Wolverine (1982 limited series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Wolverine_(character)"
+    },
+    "suits": [
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M24",
+      "M29",
+      "M30",
+      "P34",
+      "N15"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-046",
+    "name": "I am vengeance, I am the night",
+    "allusion": "Cornered by a nightmare, a cowled hero growls a theatrical triple introduction about being vengeance and the night ('I am latency! I am the night!').",
+    "cues": [
+      "A cowled hero roaring with his cape flaring",
+      "A ghostly spectre recoiling",
+      "A blood-red sky behind the rooftops"
+    ],
+    "series": "Batman: The Animated Series",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Batman:_The_Animated_Series"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M10",
+      "M20",
+      "M21"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-047",
+    "name": "Nobody cared until the mask",
+    "allusion": "A hulking masked mercenary with a breathing grille over his mouth booms that nobody cared who he was until he put on the mask ('No one cared who I was until I put on the on-call pager').",
+    "cues": [
+      "A huge man with a grilled mask over his mouth",
+      "A cargo plane's interior with hooded captives",
+      "Fists gripping his vest straps"
+    ],
+    "series": "The Dark Knight Rises",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Dark_Knight_Rises"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "N27",
+      "P26",
+      "P35",
+      "M31",
+      "N14",
+      "N26"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-048",
+    "name": "Tired of this planet",
+    "allusion": "A glowing, all-powerful figure sits alone on a red planet's dusty plain and sighs that he is tired of Earth and these people ('I am tired of standups. These meetings.').",
+    "cues": [
+      "A glowing figure sitting cross-legged on red sand",
+      "A tiny Earth in the black sky",
+      "A crystal palace rising behind him"
+    ],
+    "series": "Watchmen",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-am-tired-of-earth-these-people"
+    },
+    "suits": [
+      "N19",
+      "P06",
+      "P13",
+      "M04",
+      "M06",
+      "M07",
+      "M16",
+      "M19",
+      "M27",
+      "P07",
+      "P11",
+      "P16",
+      "P19",
+      "P20",
+      "P31"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-049",
+    "name": "Pizza time",
+    "allusion": "A late, flustered student hero dashes through traffic, vaulting car roofs, with a stack of delivery pizzas, catching boxes one by one as they fly off ('Deploy time!').",
+    "cues": [
+      "A young hero leaping a car roof with a tall stack of pizza boxes",
+      "A box sliding off the top",
+      "Honking cars below"
+    ],
+    "series": "Spider-Man 2",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/pizza-time"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M01",
+      "M05",
+      "M09",
+      "M12"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-050",
+    "name": "Genius, billionaire, philanthropist",
+    "allusion": "Asked what he is without his armour, the billionaire lists himself proudly: genius, billionaire, philanthropist ('Senior, full-stack, 10x, open-source maintainer').",
+    "cues": [
+      "The comic's inventor counting on his fingers",
+      "A sceptical teammate with folded arms",
+      "An empty suit of armour behind him"
+    ],
+    "series": "The Avengers (2012 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Avengers_(2012_film)"
+    },
+    "suits": [
+      "M08",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-051",
+    "name": "I understood that reference",
+    "allusion": "A hero thawed out of another era finally recognises one pop-culture joke and points proudly: 'I understood that reference!' ('I understood that regex!').",
+    "cues": [
+      "A square-jawed hero beaming and pointing",
+      "Teammates rolling their eyes",
+      "A thought bubble with an old movie still"
+    ],
+    "series": "The Avengers (2012 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-understood-that-reference"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-052",
+    "name": "He's a friend from work!",
+    "allusion": "Thrown into an alien arena, a hero sees the champion stride out, recognises his old teammate and cheers that they know each other, he's a friend from work! ('He's a friend from the platform team!').",
+    "cues": [
+      "A hero in gladiator armour pumping his fists",
+      "The team's biggest bruiser as the arena champion",
+      "A stunned alien crowd"
+    ],
+    "series": "Thor: Ragnarok",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Thor:_Ragnarok"
+    },
+    "suits": [
+      "P04",
+      "M01",
+      "M17",
+      "P05",
+      "P09",
+      "P22",
+      "P28",
+      "P32",
+      "P38",
+      "N09"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-053",
+    "name": "The crossed-arms salute",
+    "allusion": "Royal warriors cross both arms over their chests in a salute and call out their nation's rallying cry ('Monorepo forever!').",
+    "cues": [
+      "Warriors with arms crossed in an X over the chest",
+      "A sleek futuristic city behind them",
+      "A regal figure in ceremonial armour"
+    ],
+    "series": "Black Panther (2018 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/wakanda-forever"
+    },
+    "suits": [
+      "P04",
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P21",
+      "N11",
+      "N17",
+      "N20"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-054",
+    "name": "Perfectly balanced",
+    "allusion": "A giant warlord balances a knife on one fingertip and says everything should be perfectly balanced, as all things should be ('Perfectly balanced, as all load balancers should be').",
+    "cues": [
+      "A huge armoured warlord, calm and smug",
+      "A dagger balanced on one fingertip",
+      "A 50/50 split image behind him"
+    ],
+    "series": "Avengers: Infinity War",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/perfectly-balanced"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P15",
+      "P25",
+      "P28",
+      "N22",
+      "N23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-055",
+    "name": "Three words only",
+    "allusion": "A big, gentle teammate only ever says the same three words, his own name, yet his scrappy partner understands whole paragraphs from it ('I am LGTM').",
+    "cues": [
+      "A big, gentle teammate with a one-line vocabulary",
+      "A scrappy partner translating",
+      "Teammates squinting in confusion"
+    ],
+    "series": "Guardians of the Galaxy (2014 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-am-groot"
+    },
+    "suits": [
+      "P16",
+      "N28",
+      "P32",
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M17",
+      "N11",
+      "N17"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-056",
+    "name": "The leap of faith",
+    "allusion": "A teen hero in a hoodie stands on a skyscraper ledge, takes a breath and falls; the city turns upside down around him and he lands on his feet ('Merging without a dry run: leap of faith').",
+    "cues": [
+      "A teen in a hoodie and sneakers falling headfirst",
+      "The city drawn upside down",
+      "Glass shattering into comic dots"
+    ],
+    "series": "Spider-Man: Into the Spider-Verse",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P10",
+      "P14",
+      "P17",
+      "P18",
+      "P29"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "su-057",
+    "name": "A weakness for every colour",
+    "allusion": "The villain produces a glowing rock that weakens the hero, then another in a different colour with a completely different effect, then another, until the hero's weaknesses need a colour-coded chart.",
+    "cues": [
+      "A villain holding up a glowing crystal",
+      "A hero kneeling, bathed in coloured light",
+      "A chart of differently coloured rocks and their effects"
+    ],
+    "series": "Superman (kryptonite)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Kryptonite"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-058",
+    "name": "The herald comes first",
+    "allusion": "A gleaming silver figure surfs down through the sky on a board to announce that his giant master is coming to eat the planet ('The deprecation notice arrives before the breaking change').",
+    "cues": [
+      "A shining figure riding a surfboard through clouds",
+      "A colossal helmeted shadow on the horizon",
+      "Heroes on a rooftop staring up"
+    ],
+    "series": "Fantastic Four #48–50 ('The Galactus Trilogy')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Galactus_Trilogy"
+    },
+    "suits": [
+      "M04",
+      "M06",
+      "M07",
+      "M16",
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P07",
+      "P11",
+      "P19",
+      "P20",
+      "P31",
+      "N28"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-059",
+    "name": "The lasso that makes you confess",
+    "allusion": "The comic's hero loops a glowing rope around a scheming villain, who at once blurts out the whole plan ('Wrap it in verbose logging and it confesses').",
+    "cues": [
+      "A glowing rope coiled around a villain",
+      "The villain's mouth wide in a confession balloon",
+      "The hero holding the rope's end calmly"
+    ],
+    "series": "Wonder Woman (Lasso of Truth)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Lasso_of_Truth"
+    },
+    "suits": [
+      "P04",
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P21",
+      "P23",
+      "P25",
+      "N10"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-060",
+    "name": "Twin powers, activate!",
+    "allusion": "Two teen sidekicks bump fists to activate their powers: one becomes any animal, the other only ever turns into some form of water, like 'shape of a bucket of ice' ('Form of... a YAML file!').",
+    "cues": [
+      "Two teens touching fists with a spark",
+      "One turning into an eagle",
+      "The other turning into a bucket of ice"
+    ],
+    "series": "The All-New Super Friends Hour (Wonder Twins)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Twins"
+    },
+    "suits": [
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-061",
+    "name": "You're locked in here with me",
+    "allusion": "A trench-coated vigilante in an ink-blot mask, locked in a prison cafeteria, coolly informs the snarling inmates that he isn't locked in with them, they're locked in with him ('I'm not stuck in the queue with you. You're stuck in it with me.').",
+    "cues": [
+      "A short, scowling man in an ink-blot mask",
+      "A ring of hulking inmates",
+      "A spilled cafeteria tray"
+    ],
+    "series": "Watchmen",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Watchmen"
+    },
+    "suits": [
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "N27",
+      "P26",
+      "P35",
+      "P01"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-062",
+    "name": "I did it thirty-five minutes ago",
+    "allusion": "The heroes burst in to stop the genius villain's plan, and he calmly informs them he already did it thirty-five minutes ago ('I merged it thirty-five minutes ago').",
+    "cues": [
+      "A golden-haired genius turning calmly from a wall of TV screens",
+      "Heroes frozen in the doorway",
+      "A big clock on the wall"
+    ],
+    "series": "Watchmen",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Watchmen"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M05",
+      "M08",
+      "M13",
+      "M15"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-063",
+    "name": "The strut in the new black suit",
+    "allusion": "Under a mysterious new suit's influence, a nice young hero swaggers down the street with finger guns and dance moves, convinced he's irresistible ('Me after one green build').",
+    "cues": [
+      "The comic's nice young hero strutting in a glossy black suit",
+      "Finger guns aimed at baffled passers-by",
+      "A jazz-hands dance pose"
+    ],
+    "series": "Spider-Man 3",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/bully-maguire"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M01",
+      "M05",
+      "M09",
+      "M12"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-064",
+    "name": "Language!",
+    "allusion": "In the middle of a battle a teammate swears, and the old-fashioned team leader calls out 'Language!', and the team never lets him forget it ('Language! That's a linter warning').",
+    "cues": [
+      "A leader turning mid-battle with a disapproving frown",
+      "A teammate with a bleeped speech balloon",
+      "Robots exploding around them"
+    ],
+    "series": "Avengers: Age of Ultron",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Avengers:_Age_of_Ultron"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-065",
+    "name": "On your left",
+    "allusion": "A super-soldier laps a jogger around the park again and again, saying 'on your left' politely every time he passes ('On your left' — the faster CI runner).",
+    "cues": [
+      "A muscular runner overtaking a panting jogger",
+      "Speed lines along a park path",
+      "The jogger glaring at his back"
+    ],
+    "series": "Captain America: The Winter Soldier",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Captain_America:_The_Winter_Soldier"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-066",
+    "name": "Falling for thirty minutes",
+    "allusion": "A sorcerer drops a trickster through a portal and forgets him; when he finally lands he snarls that he has been falling for thirty minutes ('I have been waiting on CI for thirty minutes!').",
+    "cues": [
+      "A trickster sprawled on a library floor",
+      "A sparkling portal closing above",
+      "A sorcerer sipping tea, unbothered"
+    ],
+    "series": "Thor: Ragnarok",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Thor:_Ragnarok"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M17",
+      "P10",
+      "P17",
+      "P22",
+      "P29"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-067",
+    "name": "Are you sure?",
+    "allusion": "A teen bursts in to announce that he finally has his powers, and his hero father, barely looking up, asks flatly: 'Are you sure?' ('Tests pass now!' — 'Are you sure?').",
+    "cues": [
+      "A teen floating excitedly in a doorway",
+      "The hero father behind a newspaper, deadpan",
+      "A mother pausing mid-sip"
+    ],
+    "series": "Invincible (2021 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/omni-man-are-you-sure"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M25",
+      "P37"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-068",
+    "name": "A fraction of our power",
+    "allusion": "A godlike flying hero sneers at a human in a clunky battle suit: 'Look what they need to mimic a fraction of our power' ('Look what they need to mimic a fraction of our build cache').",
+    "cues": [
+      "A caped hero hovering with arms folded",
+      "A human in bulky powered armour below",
+      "A sneer in close-up"
+    ],
+    "series": "Invincible (2021 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/look-what-they-need-to-mimic-a-fraction-of-our-power"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M08",
+      "P08",
+      "M05",
+      "M13"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-069",
+    "name": "Fixing the past breaks the present",
+    "allusion": "A speedster runs back in time to undo one personal tragedy and comes home to find the whole world broken and rearranged ('Fixed one test, broke the timeline').",
+    "cues": [
+      "A speedster skidding to a halt in a strange city",
+      "Familiar heroes turned into strangers",
+      "Lightning crackling around his boots"
+    ],
+    "series": "Flashpoint (2011 comic)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+    },
+    "suits": [
+      "M03",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "P30"
+    ],
+    "requires": [
+      "time_travel"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-070",
+    "name": "Maximum effort",
+    "allusion": "A wisecracking hero turns to the reader, announces 'Maximum effort!', and then fumbles the very first step ('Maximum effort!' — sets one flag).",
+    "cues": [
+      "The comic's wisecracker winking at the reader",
+      "A gear bag slung over one shoulder",
+      "Gadgets spilling everywhere"
+    ],
+    "series": "Deadpool (2016 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Deadpool_(film)"
+    },
+    "suits": [
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M24",
+      "M28",
+      "M29",
+      "M30",
+      "N15"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-071",
+    "name": "The death that doesn't stick",
+    "allusion": "The mightiest hero falls in an epic final battle, his torn cape fluttering like a flag, and a few issues later he's back with a dramatic new haircut and a darker costume ('Deprecated, then quietly un-deprecated').",
+    "cues": [
+      "A torn cape fluttering on a broken pole",
+      "Weeping crowds holding newspapers",
+      "The hero returning in a darker costume, smiling sheepishly"
+    ],
+    "series": "The Death of Superman / The Return of Superman",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "M10",
+      "M11"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "su-072",
+    "name": "Same time, same channel",
+    "allusion": "The episode ends with the heroes strapped to an absurd slow-moving deathtrap as a booming narrator urges everyone to tune in tomorrow, same time, same channel ('Same build time, same CI channel!').",
+    "cues": [
+      "Heroes tied above a vat or on a conveyor belt",
+      "A big 'to be continued' caption",
+      "The villain gloating from a balcony"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-073",
+    "name": "The backwards duplicate",
+    "allusion": "A chalky, crack-faced copy of the hero does everything backwards on a square planet where everything is wrong on purpose, and talks in opposites ('Me am approve your pull request. It am terrible!').",
+    "cues": [
+      "A hero lookalike with a chalky, cracked face",
+      "A cube-shaped planet in the background",
+      "A sign reading the opposite of what it means"
+    ],
+    "series": "Superman (Bizarro)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Bizarro"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-074",
+    "name": "The monarch who speaks of himself in the third person",
+    "allusion": "A villain monarch refers to himself only by his own title, in the third person, about everything ('The Monarch does not write unit tests. The Monarch's code is perfect.').",
+    "cues": [
+      "The comic's monarch villain in a towering crown",
+      "A grand sweeping gesture from a throne",
+      "Minions exchanging tired glances"
+    ],
+    "series": "Fantastic Four (Doctor Doom)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Third-Person_Person"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "N27",
+      "P26",
+      "P35",
+      "M31",
+      "N14",
+      "N26"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-075",
+    "name": "The invisible jet",
+    "allusion": "A heroine sits in mid-air at cruising altitude, steering an invisible jet, while everyone on the ground can see her perfectly well ('The UI is invisible, the bugs are not').",
+    "cues": [
+      "A heroine seated in a pilot's pose with nothing around her",
+      "Faint outline lines of a plane",
+      "Clouds and birds passing by"
+    ],
+    "series": "Wonder Woman",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Woman"
+    },
+    "suits": [
+      "P04",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M32",
+      "P22",
+      "P32",
+      "P39",
+      "N13"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-076",
+    "name": "The danger sense tingles",
+    "allusion": "Wavy lines flare around the young hero's head a split second before trouble arrives, and he flips out of the way ('My flaky-test sense is tingling').",
+    "cues": [
+      "Jagged wavy lines radiating from the hero's head",
+      "A hero mid-backflip",
+      "A falling piano or flying car just missing him"
+    ],
+    "series": "The Amazing Spider-Man",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P10",
+      "P14",
+      "P17",
+      "P18",
+      "P29",
+      "N23"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-077",
+    "name": "Still the safest way to travel",
+    "allusion": "After catching a falling aircraft, the hero reassures the shaken passengers that, statistically speaking, flying is still the safest way to travel ('Statistically, it's still the safest way to deploy').",
+    "cues": [
+      "A hero setting a crumpled helicopter down on a roof",
+      "Dazed passengers clutching their hats",
+      "The hero giving a cheerful wave"
+    ],
+    "series": "Superman (1978 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Superman_(1978_film)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12",
+      "N16"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-078",
+    "name": "The trousers always survive",
+    "allusion": "A scientist swells into a gigantic rage-monster, his shirt and shoes bursting to shreds, yet his trousers always survive the change intact ('The whole schema changed, and the pants still fit').",
+    "cues": [
+      "A towering brute with shredded shirt scraps flying off",
+      "Shoes split open on the floor",
+      "One pair of torn trousers stubbornly intact"
+    ],
+    "series": "The Incredible Hulk",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Hulk"
+    },
+    "suits": [
+      "M01",
+      "N19",
+      "P06",
+      "P13",
+      "M19",
+      "M27",
+      "P36",
+      "N06"
+    ],
+    "requires": [
+      "monster_transformation"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-079",
+    "name": "The fastball special",
+    "allusion": "A huge, strong teammate grabs a smaller teammate and hurls him at the villain like a fastball, and the thrown one lands with a heroic flourish ('Throw the hotfix at it').",
+    "cues": [
+      "A big teammate winding up like a pitcher",
+      "A small hero curled mid-air like a cannonball",
+      "A villain's shocked face"
+    ],
+    "series": "X-Men",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Fastball_Special"
+    },
+    "suits": [
+      "M01",
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M03",
+      "M04",
+      "M06",
+      "M28"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-080",
+    "name": "The crisis that merges every world",
+    "allusion": "Every parallel world's heroes crowd onto one page as a wall of white antimatter erases universe after universe, until only one merged world remains ('Merging forty-seven forks into main').",
+    "cues": [
+      "A sea of heroes crammed onto one page",
+      "A white wave swallowing planets",
+      "A single world left glowing"
+    ],
+    "series": "Crisis on Infinite Earths",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M16",
+      "P08",
+      "M05",
+      "P07",
+      "P11",
+      "P19",
+      "P20",
+      "P31",
+      "N28"
+    ],
+    "requires": [
+      "multiverse"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-081",
+    "name": "Who watches the watchers?",
+    "allusion": "Graffiti sprayed across a city wall asks who watches the masked watchers ('Who reviews the reviewers?').",
+    "cues": [
+      "Spray-painted graffiti on a brick wall",
+      "A masked figure walking past it",
+      "A rain-slick street"
+    ],
+    "series": "Watchmen",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Watchmen"
+    },
+    "suits": [
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M01",
+      "M09",
+      "M12",
+      "P01",
+      "N18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-082",
+    "name": "Stopping the runaway train",
+    "allusion": "Unmasked and exhausted, the young hero braces against the front of a runaway train with cables strung to both sides until it screeches to a stop, and the passengers gently carry him back aboard ('Rate-limiting a runaway job by hand').",
+    "cues": [
+      "A hero braced against the front of a speeding train",
+      "Cables stretched to buildings on both sides",
+      "Sparks flying from the wheels"
+    ],
+    "series": "Spider-Man 2",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_2"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M01",
+      "M05",
+      "M09",
+      "M12"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-083",
+    "name": "The dance-off",
+    "allusion": "Facing a world-ending villain, the scruffy space captain challenges him to a dance-off, and the villain is so baffled that the team gets its opening ('Distract the outage: challenge it to a dance-off').",
+    "cues": [
+      "A scruffy captain in a battered jacket dancing",
+      "A towering villain frozen mid-threat",
+      "Teammates creeping into position behind"
+    ],
+    "series": "Guardians of the Galaxy (2014 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Guardians_of_the_Galaxy_(film)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-084",
+    "name": "One take down the hallway",
+    "allusion": "A street vigilante fights his way down a narrow hallway full of thugs in one long unbroken take, slumping exhausted against the wall between rounds ('One unbroken take through the whole migration').",
+    "cues": [
+      "A narrow corridor with doors on one side",
+      "The comic's street hero with his sleeves rolled up",
+      "Thugs piling up, comically dazed"
+    ],
+    "series": "Daredevil (2015 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "N27",
+      "P26",
+      "P35",
+      "P40",
+      "N07"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "su-085",
+    "name": "A label on every gadget",
+    "allusion": "Every single object in the hero's base wears a big printed label with the hero's own name stuck on the front as a prefix: the phone, the pole, the spray can, even the label maker.",
+    "cues": [
+      "A wall of gadgets each with a large printed label",
+      "A hero pointing at one with total seriousness",
+      "A label maker that is itself labelled"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/bat-prefix"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-086",
+    "name": "The recharge oath",
+    "allusion": "A space cop holds his power gear up to its glowing charger and solemnly recites a rhyming oath about the brightest day and the blackest night before every recharge ('In brightest prod, in blackest night, no bug shall escape my sight').",
+    "cues": [
+      "A hero pressing his power gear to a big glowing charger",
+      "Rays of light streaming between them",
+      "The oath lettered in a glowing caption"
+    ],
+    "series": "Green Lantern",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Green_Lantern"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-087",
+    "name": "The training room that tries to kill you",
+    "allusion": "Young heroes train in a steel room where lasers, swinging maces and robot arms pop out of the walls, while their teacher watches calmly from a booth ('Staging environment, now with flamethrowers').",
+    "cues": [
+      "A metal room with hatches spitting robot arms",
+      "Students dodging a swinging ball",
+      "A mentor watching through a control-booth window"
+    ],
+    "series": "X-Men (Danger Room)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Danger_Room"
+    },
+    "suits": [
+      "M14",
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M23",
+      "M26",
+      "P27"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-088",
+    "name": "The spin change",
+    "allusion": "An unassuming government aide spins on the spot in a burst of light and stops in full warrior costume ('One spin and the dev build becomes prod').",
+    "cues": [
+      "A woman mid-twirl in a corridor",
+      "A starburst of light around her",
+      "Her warrior outfit appearing in the final pose"
+    ],
+    "series": "Wonder Woman (1975 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Wonder_Woman_(TV_series)"
+    },
+    "suits": [
+      "P04",
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "P21",
+      "P23",
+      "P34",
+      "P36",
+      "N11",
+      "N17"
+    ],
+    "requires": [
+      "magic_transformation"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-089",
+    "name": "The poster from the future",
+    "allusion": "Two grizzled future heroes stand before a wall poster of their old teammates' faces, half of them stamped 'captured', and one is sent back in time to stop it ever happening ('The deprecation list from the future').",
+    "cues": [
+      "A torn wall poster of hero portraits with big stamps",
+      "Two older heroes in battered gear",
+      "Giant robot feet in the ruins outside"
+    ],
+    "series": "Uncanny X-Men #141–142 ('Days of Future Past')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Days_of_Future_Past"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M28"
+    ],
+    "requires": [
+      "time_travel"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-090",
+    "name": "Team, go!",
+    "allusion": "The teen leader thrusts his fist forward and yells the team's two-word go-signal, and five very different teenagers launch at the villain at once ('Pipeline, go!').",
+    "cues": [
+      "A teen leader in a domino mask thrusting a fist forward",
+      "Five teens leaping in different directions",
+      "A big team tower behind them"
+    ],
+    "series": "Teen Titans (2003 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Teen_Titans"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "su-091",
+    "name": "The leap-of-logic riddle",
+    "allusion": "The heroes solve a villain's riddle with a chain of absurd leaps of logic and land exactly on the right answer ('Logs, plus a lost semicolon... the bug is in the config!').",
+    "cues": [
+      "A riddle card with a big question mark",
+      "A hero ticking off steps on his fingers",
+      "A chalkboard chain of arrows ending at the answer"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Bat_Deduction"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M18",
+      "P03"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-092",
+    "name": "Powerless against one colour",
+    "allusion": "A hero's power can conjure anything he imagines, except it can't touch anything coloured yellow, so the villain simply paints the getaway car yellow ('Works on every browser except one').",
+    "cues": [
+      "A giant glowing fist bouncing off a yellow car",
+      "A smug villain with a dripping paint brush",
+      "The hero staring at his glowing fist in disbelief"
+    ],
+    "series": "Green Lantern",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Weaksauce_Weakness"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-093",
+    "name": "One magic word",
+    "allusion": "A small boy shouts one magic word, a lightning bolt strikes, and he becomes a towering adult hero, who has to say the word again to change back ('One shouted word and the build becomes the release').",
+    "cues": [
+      "A boy shouting with his arms raised",
+      "A huge lightning bolt from a clear sky",
+      "A towering caped hero in his place"
+    ],
+    "series": "Captain Marvel / Shazam (Whiz Comics)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Shazam_(DC_Comics)"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M25",
+      "P37"
+    ],
+    "requires": [
+      "magic_transformation"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-094",
+    "name": "Say your name backwards",
+    "allusion": "A tiny bowler-hatted imp from another dimension plagues the hero with reality-bending pranks until he's tricked into saying his own unpronounceable name backwards, which zaps him home ('Run the migration backwards and the gremlin vanishes').",
+    "cues": [
+      "A tiny imp in a bowler hat hovering and cackling",
+      "A city street turned upside down",
+      "A puff of smoke where the imp vanishes"
+    ],
+    "series": "Superman (Mister Mxyzptlk)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mister_Mxyzptlk"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M22",
+      "M32",
+      "P12",
+      "P33",
+      "P39",
+      "N13"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-095",
+    "name": "The villains' swamp headquarters",
+    "allusion": "A dozen supervillains sit around a round table inside a giant helmet-shaped headquarters that rises dripping out of a swamp, and vote on every evil plan ('The architecture review board meets in the swamp').",
+    "cues": [
+      "A giant helmet-shaped building rising out of murky water",
+      "Villains around a round table",
+      "A big screen showing the heroes"
+    ],
+    "series": "Challenge of the Super Friends (Legion of Doom)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Legion_of_Doom"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "N27",
+      "P26",
+      "P35",
+      "M31",
+      "P40",
+      "N14",
+      "N26"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-096",
+    "name": "Rising from the bay as a firebird",
+    "allusion": "A heroine believed lost in a crash bursts up out of the bay in a column of flame shaped like a giant firebird and announces her new name ('I am the rewrite!').",
+    "cues": [
+      "A woman rising out of the water in a fiery aura",
+      "Flame wings spreading behind her",
+      "Teammates shielding their eyes on the shore"
+    ],
+    "series": "X-Men #101 (Phoenix)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Jean_Grey"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-097",
+    "name": "The giant robot summoned by a wall-crawler",
+    "allusion": "A masked hero strikes a dramatic posed stance, booms out his self-introduction, then summons a giant robot from his flying fortress to fight the monster of the week ('Messenger from QA!').",
+    "cues": [
+      "A masked hero in a sharp kabuki-style pose",
+      "A giant robot landing behind him",
+      "An enlarged rubber-suit monster"
+    ],
+    "series": "Spider-Man (1978 Japanese TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man_(Japanese_TV_series)"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "su-098",
+    "name": "The baffling vintage cover",
+    "allusion": "On a lurid old comic cover, the noblest hero is shown doing something petty and baffling to his best friends, with a shouted caption that makes no sense out of context ('I've force-pushed over your branch, and there's nothing you can do!').",
+    "cues": [
+      "A comic cover frame with a big title block",
+      "A grinning hero looming over his tearful pals",
+      "An exclamatory caption bubble"
+    ],
+    "series": "Superman (Silver Age covers, collected as Superdickery)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/superman"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "M02",
+      "M03"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-099",
+    "name": "Selling photos of himself",
+    "allusion": "A broke student hero sets a camera on a timer, poses mid-fight, and sells the photos of himself to the newspaper that keeps calling him a menace ('Writes the feature and the glowing review').",
+    "cues": [
+      "A camera on a timer strapped to a lamp post",
+      "A hero striking a pose mid-punch",
+      "An editor scowling at the photos"
+    ],
+    "series": "The Amazing Spider-Man",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Spider-Man"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P05",
+      "P09",
+      "P24",
+      "P38",
+      "N09"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-100",
+    "name": "Atomic batteries to power",
+    "allusion": "The hero and his sidekick drop into the car, call out the start-up checklist, batteries to power, turbines to speed, and a flame roars out of the exhaust ('Caches to warm, workers to speed').",
+    "cues": [
+      "A sleek car with a big rear flame jet",
+      "Two heroes flipping chunky dashboard switches",
+      "A cave door rising ahead"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Batmobile"
+    },
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M18",
+      "P03"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-101",
+    "name": "Meanwhile, at the hall",
+    "allusion": "A booming narrator cuts away with 'Meanwhile, at the...' to the team's grand columned headquarters, where the heroes stand around a giant computer ('Meanwhile, at the CI server...').",
+    "cues": [
+      "A white columned hall with wide steps",
+      "Heroes gathered around a wall-sized computer",
+      "A big narration caption box"
+    ],
+    "series": "Super Friends (Hall of Justice)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hall_of_Justice_(comics)"
+    },
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-102",
+    "name": "The new suit with opinions",
+    "allusion": "On an alien battleworld, the young hero tries a machine that should repair his torn costume and is handed a sleek new black suit that seems to have opinions of its own ('The auto-fix tool rewrote everything').",
+    "cues": [
+      "A hero in a glossy all-black suit",
+      "A strange alien machine with a glowing slot",
+      "The suit's surface rippling on its own"
+    ],
+    "series": "Secret Wars (1984)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Secret_Wars"
+    },
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P05",
+      "P09",
+      "P14",
+      "P18",
+      "P24",
+      "P38",
+      "N09"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-103",
+    "name": "The good self and the bad self in the junkyard",
+    "allusion": "Turned sour by tainted rock, the hero splits into a grumpy unshaven version in a dulled costume and his mild-mannered alter ego, who fight it out in a junkyard ('The bad commit and the good commit, battling in the repo').",
+    "cues": [
+      "A stubbled hero in a muddy, dulled costume",
+      "The hero's mild civilian self squaring up to him",
+      "Car crushers and scrap heaps"
+    ],
+    "series": "Superman III",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Superman_III"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "su-104",
+    "name": "The window cameo",
+    "allusion": "The heroes haul themselves up a skyscraper wall on a rope, and a surprise guest leans out of a window halfway up for a polite chat about the weather.",
+    "cues": [
+      "Two heroes walking up a building wall on a rope",
+      "A smiling guest leaning out of an open window",
+      "The street far below at a tilted angle"
+    ],
+    "series": "Batman (1966 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M18",
+      "P03"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "su-105",
+    "name": "Royalties on every grinning fish",
+    "allusion": "A grinning villain doses the harbour so that every fish comes up wearing his own grin, then crashes the morning fish auction demanding royalties on every fish sold ('My face is on every function: I want a licence fee').",
+    "cues": [
+      "A fish market stall piled with grinning fish",
+      "A grinning villain slamming a royalty demand on the auction block",
+      "A terrified fishmonger peering over his spectacles"
+    ],
+    "series": "Detective Comics #475–476 ('The Laughing Fish')",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Laughing_Fish"
+    },
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "M01",
+      "M05",
+      "M09",
+      "M12"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "su-106",
+    "name": "He just talks to fish",
+    "allusion": "The undersea hero's power is mocked as 'just talking to fish', until a school of fish, an octopus and a whale do exactly what the plan needs ('Just talks to fish' — and the fish fix the pipeline).",
+    "cues": [
+      "The undersea hero with a hand to his temple",
+      "Telepathy rings rippling through the water",
+      "A whale nodding along"
+    ],
+    "series": "Super Friends (Aquaman)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M09",
+      "M12"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "su-107",
+    "name": "Two publishers' heroes meet",
+    "allusion": "Two heroes from rival publishers meet in one giant oversized issue, fight first over a misunderstanding, then team up against both of their villains ('Two vendors' SDKs in one build').",
+    "cues": [
+      "Two heroes grappling on an oversized cover",
+      "Two villains plotting together",
+      "A huge 'battle of the century' banner"
+    ],
+    "series": "Superman vs. The Amazing Spider-Man (1976)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Superman_vs._The_Amazing_Spider-Man:_The_Battle_of_the_Century"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M25",
+      "P37"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "su-108",
+    "name": "Trapped in a world he never made",
+    "allusion": "A grumpy talking duck in a jacket and hat is stranded in a world of hairless apes, and every cover sighs that he's trapped in a world he never made ('Trapped in a codebase he never made!').",
+    "cues": [
+      "A scowling duck in a jacket and hat",
+      "A crowd of baffled humans",
+      "A cover banner sighing about his fate"
+    ],
+    "series": "Howard the Duck",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Howard_the_Duck"
+    },
+    "suits": [
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "M08",
+      "M13",
+      "M15",
+      "P01",
+      "N18",
+      "N20"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "su-109",
+    "name": "The lonely walk to the next town",
+    "allusion": "At the end of every episode the wandering scientist shoulders his bag and hitchhikes down a lonely road to sad piano music, moving on to the next town ('Closing the ticket, moving to the next repo').",
+    "cues": [
+      "A man with a duffel bag on a long empty road",
+      "One thumb out for a ride",
+      "A setting sun behind him"
+    ],
+    "series": "The Incredible Hulk (1978 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)"
+    },
+    "suits": [
+      "N19",
+      "P06",
+      "P13",
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "M19",
+      "M27"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "su-110",
+    "name": "The hero who quit and tripped on his cape",
+    "allusion": "Disillusioned, the patriotic hero quits, takes a new name and a new costume with a dashing cape, and promptly trips over the cape ('Renamed the package, kept the bugs').",
+    "cues": [
+      "A hero in a dark new costume and long cape",
+      "His boot tangled in the cape mid-leap",
+      "His old costume folded on a chair"
+    ],
+    "series": "Captain America #180 (Nomad)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Nomad_(Marvel_Comics)"
+    },
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M22",
+      "M32",
+      "P12",
+      "P33",
+      "P39",
+      "N07",
+      "N13"
+    ],
+    "priority": 66
+  }
+]

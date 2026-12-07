@@ -1,0 +1,1514 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "animal": {
+      "bodyNote": "the animal described, drawn bold and plainly that species (its head, ears, muzzle, hide and tail as described), at its real shape and stance as described, with tack, clothes and an upright stance only where described, with nothing else added",
+      "flagSpeciesWords": false
+    },
+    "toy": {
+      "bodyNote": "a toy-sized toy exactly as described, with visible stitching, painted features and toy joints, plainly a toy beside real objects and people, with only the traits described",
+      "flagSpeciesWords": false
+    },
+    "machine": {
+      "bodyNote": "exactly the machine described, drawn at true scale beside the people, with no face, no eyes and no mouth unless described",
+      "flagSpeciesWords": false
+    },
+    "object": {
+      "bodyNote": "exactly the thing described, at its true size; a face, eyes and limbs appear only when described",
+      "flagSpeciesWords": false
+    }
+  },
+  "speciesWords": [
+    "anthro",
+    "anthropomorphic",
+    "furry",
+    "animal-headed",
+    "horse-headed",
+    "centaur",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "werewolf",
+    "beastman",
+    "beastmen",
+    "beastwoman",
+    "beastwomen",
+    "foxman",
+    "birdman",
+    "avian",
+    "lizard*",
+    "reptilian",
+    "snakeman",
+    "insectoid",
+    "amphibian",
+    "skeletal",
+    "zombie",
+    "ghoul",
+    "cyborg",
+    "android",
+    "elf",
+    "elven",
+    "goblin*",
+    "orc"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "A tall, lean adult marshal with a weathered, patient face, standing very still in the middle of a dusty main street. A wide-brimmed grey hat, a brown leather vest over a blue work shirt and a big five-pointed star badge on the chest, drawn large. One revolver rests in a low holster, his hand nowhere near it; the other hand holds up a big pocket watch on its chain. Behind him a town clock shows nearly twelve, and the shutters along the street are slammed shut.",
+      "notOnPage": [
+        "a black vest, white shirt, black string tie and pale hat together (one film marshal's exact outfit)",
+        "a gun aimed at a person",
+        "anyone lying wounded in the street",
+        "a lit cigarette"
+      ],
+      "look": "Design recipe: tall, lean, very still marshal with a weathered patient face; wide-brimmed grey hat, brown leather vest, blue work shirt, big star badge; holstered revolver; pocket watch held up on its chain; a town clock at nearly twelve behind him.",
+      "core": "A steady town marshal is one day from hanging up his star when trouble is due on the midday train, and while the whole town finds reasons to be elsewhere he stays put, checks the clock and walks out alone.",
+      "variants": [
+        "Marshal on his last day before retirement who refuses to leave town until the midday trouble is settled",
+        "Big, slow-spoken territorial marshal who keeps a whole cow town in line with one look",
+        "Sheriff holding one prisoner in the jail against a whole gang with only a cranky old deputy and a has-been gunman to help"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/High_Noon",
+        "https://en.wikipedia.org/wiki/Matt_Dillon_(Gunsmoke)",
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "https://en.wikipedia.org/wiki/Rio_Bravo_(film)",
+        "note: one body: the clock-watching marshal in grey, brown and blue; the black-vest-and-string-tie outfit of the best-known noon marshal is in notOnPage so the recipe stays a class"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "An athletic adult rider in a black eye mask, a broad flat-brimmed charcoal hat and a short charcoal riding cape flaring behind, on a rearing dapple-grey horse. A fitted dusty-green riding shirt, a pale neckerchief, gloves and tall boots, two revolvers holstered low. A carved wooden calling card the size of a playing card spins through the air where the rider just tossed it, and the townsfolk below are only now turning to look.",
+      "notOnPage": [
+        "a white horse with a rider in a pale-blue outfit, black eye mask and white hat, all together (one radio and TV hero's exact look)",
+        "an all-black outfit with a flat Spanish hat, a cape, a rapier and a letter emblem, all together (one swordsman's exact look)",
+        "a gun aimed at a person",
+        "a full face mask hiding the mouth",
+        "a stock 'Indian' sidekick in a headband and feather",
+        "a letter carved or slashed as a signature mark"
+      ],
+      "look": "Design recipe: athletic rider in a black eye mask, broad flat-brimmed charcoal hat and short charcoal cape, on a rearing dapple-grey horse; dusty-green riding shirt, pale neckerchief, holstered twin revolvers; a calling card spinning in the air.",
+      "core": "A masked rider appears out of nowhere whenever a town is in trouble, rights the wrong with dazzling riding and trick shots that only ever hit hats, ropes and lanterns, and gallops away before anyone can thank him, ask his name and pay him.",
+      "variants": [
+        "Former lawman in a black eye mask who rides a rearing horse and leaves a gleaming calling card behind",
+        "Foppish nobleman by day, masked swordsman by night, who leaves a carved wooden calling card on the villain's fence post",
+        "Quiet rancher's son who becomes a masked rider to drive out the land-grabber who wronged his family"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lone_Ranger",
+        "https://allthetropes.org/wiki/Riding_Into_the_Sunset",
+        "https://en.wikipedia.org/wiki/Zorro",
+        "https://en.wikipedia.org/wiki/Zorro_(1957_TV_series)",
+        "https://en.wikipedia.org/wiki/The_Durango_Kid",
+        "note: one body: the green-and-charcoal masked rider on a dapple grey; nods used: the eye mask and the calling card; the white horse with pale-blue outfit and the all-black swordsman are both in notOnPage"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A very tall, very thin cowboy with long legs and a lazy half-smile, a stalk of straw in the corner of his mouth, under a wide sand-coloured hat. A faded turquoise shirt, a brown leather vest, a rust-red neckerchief and dusty jeans. He has already holstered his revolver, while his shadow on the ground is still reaching for its own holster a beat behind; in the background a hat spins off a fence post.",
+      "notOnPage": [
+        "a yellow shirt, black vest, red neckerchief and white hat together (one comic cowboy's exact outfit)",
+        "a cigarette in the mouth",
+        "a gun aimed at a person",
+        "anyone hurt by the shot"
+      ],
+      "look": "Design recipe: very tall, very thin cowboy with a stalk of straw; sand-coloured hat, faded turquoise shirt, brown vest, rust neckerchief; already holstered while his shadow still draws a beat behind; a hat spinning off a fence post.",
+      "core": "A lanky, unhurried cowboy drifts from town to town righting wrongs with a draw so fast it beats his own shadow, never needs to hurt anyone, and rides off alone into the sunset at the end of every story.",
+      "variants": [
+        "Gangling drifter whose shadow is still reaching for its holster after he has already holstered his",
+        "Famous fastest gun who just wants a quiet meal but is challenged by every young show-off in each new town",
+        "Rangy cowgirl who outdraws the whole saloon and still rides off alone singing at sunset"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lucky_Luke",
+        "https://allthetropes.org/wiki/Quick_Draw",
+        "https://en.wikipedia.org/wiki/The_Gunfighter",
+        "note: one body: the turquoise-and-brown lanky cowboy; nods used: the stalk of straw and the lagging shadow; the comic cowboy's yellow-shirt outfit is in notOnPage"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A friendly adult cowboy with a huge grin under a tall white hat with a high crown, mouth open mid-song. A cream western shirt embroidered with red roses and piping along the yoke, a bright red neckerchief, tooled boots and a big oval belt buckle. A large round-bodied guitar hangs on a strap across his chest, one hand strumming, and musical notes float up around him.",
+      "notOnPage": [
+        "a golden palomino horse rearing beside him (one singing star's exact horse)",
+        "a gun aimed at a person",
+        "a cigarette",
+        "a dance-hall partner on his arm"
+      ],
+      "look": "Design recipe: grinning cowboy mid-song under a tall white high-crowned hat; cream shirt embroidered with roses, red neckerchief, oval buckle; big round guitar across the chest; musical notes floating up.",
+      "core": "A clean-cut cowboy crooner settles range wars, rustlers and runaway herds with a guitar and a song, and is somehow always mid-verse when the trouble starts.",
+      "variants": [
+        "Rhinestone-shirted crooner who sings a ballad to a stampeding herd until it lies down",
+        "Clean-cut cowboy who solves the mystery of the week between verses at the campfire",
+        "Cheerful singing rancher who rides to a friend's rescue and serenades the land-grabber's gang into a standstill"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gene_Autry",
+        "https://en.wikipedia.org/wiki/Singing_cowboy",
+        "https://en.wikipedia.org/wiki/Roy_Rogers",
+        "https://en.wikipedia.org/wiki/The_Bronze_Buckaroo",
+        "https://en.wikipedia.org/wiki/Herb_Jeffries",
+        "note: one body: the rose-embroidered crooner with a big guitar; the palomino of one singing star is in notOnPage"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "A compact, energetic young woman with a big grin and two short braids, her hat pushed back on her head. A fringed tan buckskin jacket with a row of gleaming medals across the chest, a dark-red split riding skirt and boots. She fires a long rifle backwards over her shoulder while sighting in a hand mirror, and a playing card hangs in the air, split cleanly in two.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a red-haired cowgirl in a cow-print vest and a red hat (one toy cowgirl's exact look)",
+        "a revealing show costume",
+        "a chief in a feathered headdress beside her"
+      ],
+      "look": "Design recipe: compact grinning young woman with two short braids, hat pushed back; fringed tan buckskin jacket with a row of medals, dark-red split skirt; shooting a long rifle backwards over her shoulder with a hand mirror; a playing card split in mid-air.",
+      "core": "A small-town sharpshooter can split a playing card edge-on, shoot backwards over her shoulder with a mirror and knock a coin out of the air, and she cannot let anyone else win a single contest, which keeps costing her friends, partners and prizes she never needed.",
+      "variants": [
+        "Backwoods sharpshooter who joins a travelling show and outshoots its star in front of the whole crowd",
+        "Straight-shooting heroine who rides with her deputy friend and little brother whenever the town sheriff is away",
+        "Rough-and-ready frontierswoman who can outshoot and out-holler every man in the saloon"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_(film)",
+        "https://en.wikipedia.org/wiki/Annie_Oakley_(TV_series)",
+        "https://en.wikipedia.org/wiki/Calamity_Jane_(1953_film)",
+        "note: one body: the braided sharpshooter in fringed buckskin with medals; the mirror shot and the split card are the tells"
+      ]
+    },
+    "M06": {
+      "base": "toy",
+      "presentation": "A toy-sized floppy cloth cowboy doll with long stitched limbs, a painted grin and a tan felt hat one size too big that slips over his eyes. A faded blue shirt with white piping, a brown felt vest, a painted gold star badge and a little holster with a toy pistol. A big white ring on a pull string sticks out of his back. He strikes a heroic pose on the edge of a shelf, one arm raised, next to wooden alphabet blocks bigger than his head.",
+      "notOnPage": [
+        "a yellow plaid shirt, a cow-print vest, a red neckerchief and a brown hat together (one toy cowboy's exact outfit)",
+        "a human-sized cowboy",
+        "a gun aimed at anyone",
+        "the doll torn, burned and broken"
+      ],
+      "look": "Design recipe: toy-sized floppy cloth cowboy doll, painted grin, too-big tan hat, faded blue shirt, brown felt vest, painted star, a pull-string ring on his back; posing on a shelf beside giant toy blocks.",
+      "core": "A floppy pull-string cowboy doll is the self-appointed sheriff of the toy shelf, keeping the other toys in line with stock phrases from his voice box, and the moment any person looks his way he has to drop limp, whatever he was in the middle of.",
+      "variants": [
+        "Floppy ragdoll sheriff who has led the toy shelf for years and is jealous of the shiny new toy",
+        "Freckled puppet cowboy on strings who hosts a children's show set in a cardboard frontier town",
+        "Collectible doll from an old TV western who discovers there is a whole matching set of him and his friends"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Woody_(Toy_Story)",
+        "https://en.wikipedia.org/wiki/Toy_Story_2",
+        "https://en.wikipedia.org/wiki/Howdy_Doody",
+        "note: one body: the blue-and-brown floppy cloth doll; nods used: the pull-string ring and the too-big hat; the yellow plaid and cow-print outfit is in notOnPage"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "A tall, gangly, mild-mannered deputy with an aw-shucks smile and a plain grey hat. A neat waistcoat over a white shirt, a thin dark string tie and a big star badge drawn large; his gun belt hangs empty, with no holster at all. He leans on a mop standing in a bucket and holds up a tall glass of sarsaparilla, while a big rough cowhand beside him laughs.",
+      "notOnPage": [
+        "a gun in his hand",
+        "a gun aimed at anyone",
+        "a drunk, slurring deputy",
+        "a dance-hall singer on his arm"
+      ],
+      "look": "Design recipe: gangly mild deputy with an aw-shucks smile; plain grey hat, waistcoat, string tie, big star badge, an empty gun belt; leaning on a mop in a bucket, a glass of sarsaparilla held up.",
+      "core": "A soft-spoken deputy rides into a lawless town without a gun on his hip, gets laughed at and handed a mop and bucket, and quietly cleans the place up anyway with patience, long homespun stories and, once, a demonstration of marksmanship that ends all the laughing.",
+      "variants": [
+        "Deputy who refuses to wear a gun, is handed a mop and bucket by the laughing town and cleans it up anyway",
+        "Teetotal gunslinger who orders a soft drink in the roughest saloon in the territory and wins the whole bar over",
+        "Easygoing sheriff who holds a prisoner in a jail that has no bars yet and talks him into staying put"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Destry_Rides_Again",
+        "https://en.wikipedia.org/wiki/Support_Your_Local_Sheriff!",
+        "https://en.wikipedia.org/wiki/Lemonade_Joe",
+        "note: one body: the gangly deputy with the empty gun belt, mop and soft drink"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "An athletic adult agent in a tight cropped navy bolero jacket over a fitted grey waistcoat and a flat-crowned black hat, crouched in a fighting stance on the roof of a moving railway carriage. A grappling line shoots from a brass rig strapped to his forearm toward a water tower. Behind him trails an ornate burgundy private railway car with gold trim and velvet curtains in the windows.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a giant eight-legged mechanical spider (one film's exact contraption)",
+        "a top hat and tails",
+        "anyone falling from the train"
+      ],
+      "look": "Design recipe: athletic agent in a tight cropped navy bolero jacket, grey waistcoat and flat-crowned hat; fighting crouch on a moving carriage roof; grappling line firing from a brass forearm rig; ornate burgundy private car behind.",
+      "core": "A dapper government agent rides the frontier rails in a luxurious private train, foils megalomaniac inventors and their absurd contraptions with fists, charm and gadgets hidden up his sleeves, and never once gets his tight cropped jacket dirty.",
+      "variants": [
+        "Government agent in a short bolero jacket who fights megalomaniac inventors from a luxury private train",
+        "College-educated lawyer turned bounty hunter who carries an anachronistic gadget from a professor friend",
+        "Wisecracking army captain who teams with a gadget-mad marshal to stop a giant mechanical spider"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wild_Wild_West",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Brisco_County,_Jr.",
+        "https://en.wikipedia.org/wiki/Wild_Wild_West",
+        "note: one body: the navy-bolero agent on a carriage roof; the private car and the grappling rig are the tells"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A weathered, square-shouldered trail boss with a jaw like granite, sitting tall on a big bay horse. A long tan canvas duster coat falls over leather chaps, a battered wide-brimmed brown hat is pulled low, and a coiled lasso hangs from the saddle horn. One gloved hand holds up a notched tally stick; behind him stretches a sea of long-horned cattle under a cloud of dust.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a stampede trampling anyone",
+        "a cowhand being whipped",
+        "a lit cigarette"
+      ],
+      "look": "Design recipe: weathered granite-jawed trail boss tall on a big bay horse; long tan duster over leather chaps, battered brown hat, lasso on the saddle horn; holding up a notched tally stick; long-horned cattle and dust behind.",
+      "core": "An iron-willed trail boss drives three thousand head of cattle a thousand miles to the railhead, counts every single one every morning, and lets nothing change the plan: not a stampede, not a flooded river, not his own exhausted crew.",
+      "variants": [
+        "Trail boss of a long cattle drive who opens each day with a speech and a head count",
+        "Stubborn rancher who drives ten thousand head to a distant railhead and refuses every shorter route",
+        "Gruff, leathery trail guide who terrifies a group of city tourists on a two-week cattle drive and turns out to be kind"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rawhide_(TV_series)",
+        "https://en.wikipedia.org/wiki/Red_River_(1948_film)",
+        "https://en.wikipedia.org/wiki/City_Slickers",
+        "note: one body: the duster-coated trail boss with the tally stick and the herd behind"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A lean, unshaven adult stranger with a permanent squint and a matchstick in his teeth, a dusty grey hat pulled low over his eyes. A coarse woven poncho in rust and olive stripes is thrown back over one shoulder, showing a gun belt worn low; dusty boots with big spurs. Seen from a low angle against a white-hot sky, so still that a tumbleweed rolls past behind him.",
+      "notOnPage": [
+        "a brown hat, a brown-and-green sarape, a sheepskin vest and a cigarillo together (one actor's exact stranger costume)",
+        "a lit cigar, cigarillo, cigarette and smoke",
+        "a gun aimed at a person",
+        "bodies in the street"
+      ],
+      "look": "Design recipe: lean unshaven stranger with a squint and a matchstick in his teeth; dusty grey hat pulled low; rust-and-olive striped poncho thrown back over one shoulder; low gun belt, big spurs; low angle against a white-hot sky.",
+      "core": "A squinting stranger in a poncho rides into a town split between two feuding families, says almost nothing, and plays both sides against each other until the town is quiet again and he rides out a little richer.",
+      "variants": [
+        "Poncho-wrapped stranger who plays two feuding families against each other in a dusty border town",
+        "Silent avenger who answers every question with a mournful mouth-organ tune and waits for the right moment",
+        "Squinting drifter who teams up with a talkative bandit and a gentleman bounty hunter to find a buried fortune"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Man_with_No_Name",
+        "https://en.wikipedia.org/wiki/A_Fistful_of_Dollars",
+        "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West",
+        "note: one body: the squinting stranger in a rust-and-olive poncho; nods used: the poncho and the squint; the brown hat, sheepskin vest and cigarillo of the trilogy's stranger are in notOnPage"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A lanky young drifter with tousled hair, a week of stubble and a sleepy grin, lying flat on a travois of two long poles and a blanket dragged along behind a patient brown horse. A ragged shirt open at the collar, patched trousers, bare feet crossed, and a battered hat tipped over his eyes. A huge skillet of stew is balanced on his chest with a spoon standing up in it.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a fistfight with anyone bleeding",
+        "a cigarette",
+        "a tall bearded giant in a bowler hat beside him (one film duo's exact partner)"
+      ],
+      "look": "Design recipe: lanky young drifter with tousled hair, stubble and a sleepy grin, lying on a travois dragged behind a patient horse; ragged open shirt, patched trousers, bare feet, hat over his eyes; a huge skillet of stew on his chest.",
+      "core": "A lazy, scruffy drifter who would rather nap on a travois dragged behind his horse turns out to have the fastest hands in the territory, wins every saloon brawl with slaps too quick to see, and goes straight back to his skillet of stew.",
+      "variants": [
+        "Sleepy drifter dragged into town on a travois who wins every brawl with blurring slaps",
+        "Grinning trickster who wins every contest of speed with a slapping game no rival can follow",
+        "Lazy vagabond who shares a skillet, a horse and every fight with his enormous grumpy half-brother"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/They_Call_Me_Trinity",
+        "https://en.wikipedia.org/wiki/Trinity_Is_Still_My_Name",
+        "https://en.wikipedia.org/wiki/My_Name_Is_Nobody",
+        "note: one body: the sleepy drifter on a travois with a skillet; the travois is the family nod"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A stocky, scruffy bandit with a big unshaven grin and a battered round-crowned hat pushed back on his head. A sweat-stained shirt with rolled sleeves, braces and dusty trousers; a revolver on a cord round his neck sits tucked in its holster. He holds up a crumpled wanted poster with his own face on it, jabbing an indignant finger at the reward, mouth wide open mid-complaint.",
+      "notOnPage": [
+        "a sombrero, crossed bandoliers and a droopy moustache (a bandit caricature)",
+        "a hangman's noose",
+        "a gun aimed at a person",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: stocky, scruffy bandit with a big unshaven grin; battered round-crowned hat pushed back, sweat-stained rolled-sleeve shirt, braces, holstered revolver on a neck cord; holding up his own wanted poster and jabbing at the reward, mid-complaint.",
+      "core": "A sweaty, motor-mouthed bandit with a price on his head never stops talking, scheming and bargaining, and takes his wanted poster personally: he checks the reward every time he passes one and is outraged whenever it is too low.",
+      "variants": [
+        "Motor-mouthed bandit who lets his partner collect his bounty in town after town and wants a bigger share each time",
+        "Wisecracking outlaw falsely blamed for a crime he would never be organised enough to commit",
+        "Fast-talking robber who brags about his reward to the very lawman sitting next to him on the train"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly",
+        "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West",
+        "note: one body: the scruffy motor-mouth with braces and his own wanted poster; the bandit caricature and the noose are in notOnPage"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "A big, broad-shouldered outlaw with a short brown beard, a tired, kind face and a worn flat-brimmed hat. A heavy tan canvas work coat over a dark waistcoat and a gun belt, a coiled rope at his hip. He holds a battered leather journal open in one big hand, showing a pencil sketch of a bird, and a scruffy stray dog sits at his heel looking up at him.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a robbery victim in danger",
+        "coughing blood",
+        "a red bandana tied over the face (a stock robber mask)"
+      ],
+      "look": "Design recipe: big bearded outlaw with a tired, kind face and a worn flat-brimmed hat; tan canvas work coat, dark waistcoat, gun belt, coiled rope; an open leather journal with a bird sketch; a scruffy stray dog at his heel.",
+      "core": "The gang's most feared enforcer rides out to collect debts and rob trains, keeps getting sidetracked helping every stranger, stray dog and lost traveller he meets, and sketches each of them in the battered journal he carries everywhere.",
+      "variants": [
+        "Gang enforcer who stops on every robbery to help a stranger and sketches each one in his journal",
+        "Farmer turned outlaw who keeps collecting strays (an old man, a lost traveller, a dog) as he rides from the law",
+        "Reformed gunman building a little ranch who keeps getting dragged back into one more job by his old gang"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arthur_Morgan",
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+        "https://en.wikipedia.org/wiki/The_Outlaw_Josey_Wales",
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "note: one body: the big bearded enforcer with the open journal and a stray dog"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A small, upright teenage girl with two tight braids, a too-big man's hat and a fierce, determined scowl. A dark wool coat buttoned to the chin over a long plain grey dress and sturdy boots. She rides a small black pony straight into a river, the water up to the stirrups, carpetbag clutched under one arm, while two grown men on the bank stare with their mouths open.",
+      "notOnPage": [
+        "a gun in her hands",
+        "a gun aimed at anyone",
+        "a romantic glance",
+        "an eyepatch on her"
+      ],
+      "look": "Design recipe: small upright teen girl with two tight braids, a too-big man's hat and a fierce scowl; dark wool coat buttoned to the chin over a long grey dress; riding a small black pony across a river, carpetbag under one arm, grown men gaping on the bank.",
+      "core": "A fourteen-year-old with a head for sums and no patience for excuses hires the meanest marshal in town to bring in an outlaw, out-haggles every horse trader on the way and flatly refuses to be left behind.",
+      "variants": [
+        "Fourteen-year-old who hires the meanest one-eyed marshal in town and haggles a horse trader into paying her",
+        "Determined teen who swims her pony across a river rather than be left behind by the grown-ups",
+        "Teen ranch girl who hires a legendary gunfighter to save her family's ranch and finds a has-been instead"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/True_Grit_(1969_film)",
+        "https://en.wikipedia.org/wiki/True_Grit_(2010_film)",
+        "https://en.wikipedia.org/wiki/Cat_Ballou",
+        "note: one body: the braided teen in a buttoned coat and a too-big hat; she carries no gun on the page"
+      ]
+    },
+    "M15": {
+      "base": "animal",
+      "presentation": "A small, skinny lizard standing upright on two legs, sandy orange with brown speckles, huge goggling eyes and a long tail curled in a nervous spiral. He wears a loud teal shirt printed with big yellow flowers, a too-big tin sheriff's star pinned crookedly on it, a dusty hat far too large for his head and a gun belt sliding down his hips. He poses heroically in front of a toppled wooden water tower, as if he had meant to knock it over.",
+      "notOnPage": [
+        "a green chameleon in a red flowered shirt (one film's exact hero)",
+        "a human body with a lizard head",
+        "a gun aimed at anyone",
+        "a predator hurt under the water tower"
+      ],
+      "look": "Design recipe: small skinny upright lizard, sandy orange with speckles, huge goggling eyes, tail curled in a nervous spiral; loud teal shirt with yellow flowers, too-big crooked tin star, oversized dusty hat, sliding gun belt; posing in front of a toppled water tower.",
+      "core": "A small, theatrical desert critter wanders into a town of animals, invents a tough-guy past on the spot, gets made sheriff after an accident everyone mistakes for heroism, and has to keep bluffing while the town's real trouble closes in.",
+      "variants": [
+        "Theatrical pet lizard who invents a gunslinger past and becomes sheriff of a parched animal town",
+        "Young mouse who dreams of being a lawman and talks a nervous cat into becoming his deputy",
+        "Jittery horned toad who wins a duel by accident and spends the rest of the story trying to stay a legend"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rango_(2011_film)",
+        "https://en.wikipedia.org/wiki/An_American_Tail:_Fievel_Goes_West",
+        "note: one body: the sandy-orange lizard in a teal flowered shirt; nods used: the bug eyes and the loud shirt under a too-big badge; the green chameleon in a red shirt is in notOnPage"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A tall, steely lawman with a thick drooping moustache and a calm, hard stare, in a long black frock coat, a black flat-crowned hat, a white shirt and a dark string tie, a gold watch chain across his waistcoat. A long-barrelled revolver stays holstered under the coat and a deck of cards is fanned in one hand. He walks down a dusty street in a line beside two lookalike brothers in identical long black coats.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "bodies at a corral",
+        "red sashes on anyone (one film's exact outlaw gang)",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: tall steely lawman with a thick drooping moustache; long black frock coat, black flat-crowned hat, white shirt, string tie, gold watch chain; holstered long-barrelled revolver, cards fanned in one hand; walking in a line beside two lookalike brothers in black coats.",
+      "core": "A legendary lawman rides into a boomtown with his brothers intending to retire, run a card table and get rich quietly, and keeps getting dragged back to the badge by every outlaw who wants to test him.",
+      "variants": [
+        "Retired lawman who rides into a silver boomtown to get rich and is pulled back to the badge by an outlaw gang",
+        "Upright marshal who walks to the corral beside his brothers in a line of long black coats",
+        "Cattle-driving brother who takes the empty marshal's job in a lawless town to set things right"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tombstone_(film)",
+        "https://en.wikipedia.org/wiki/Wyatt_Earp_(film)",
+        "https://en.wikipedia.org/wiki/My_Darling_Clementine",
+        "note: one body: the moustached lawman in a black frock coat with his brothers in a line; one famous gang's red sashes are in notOnPage"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A lean, hard-eyed woman with windblown dark hair tied back, a wide flat-brimmed hat and a long dark-brown riding duster over trousers, a waistcoat and boots. A gun belt slung low and a rifle in a saddle scabbard on the horse beside her. A thick sheaf of wanted posters bristles out of her coat pocket, and an outlaw sits hog-tied backwards on the horse behind her, scowling.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a revealing outfit",
+        "a burning farmhouse",
+        "a cigarette"
+      ],
+      "look": "Design recipe: lean hard-eyed woman, windblown hair tied back, wide flat-brimmed hat, long dark-brown duster over trousers and waistcoat; low gun belt, saddle rifle; a sheaf of wanted posters in her pocket; a hog-tied outlaw sitting backwards on the horse behind her.",
+      "core": "A frontier widow learned to ride, shoot and track out of necessity, became the most feared bounty hunter in the hills, and has no patience at all for men who would rather argue about the plan than ride.",
+      "variants": [
+        "Widow who joins the outlaws who rescued her and becomes their fiercest gunwoman and bounty hunter",
+        "Mysterious gunwoman who enters a town's quick-draw tournament and shoots through a rope to free a prisoner",
+        "Ranch widow who hands out bounty-hunting jobs to an old friend to keep his ranch afloat"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "https://en.wikipedia.org/wiki/The_Quick_and_the_Dead_(1995_film)",
+        "note: one body: the duster-coated huntress with a sheaf of wanted posters and a hog-tied outlaw"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A soft-handed adult greenhorn in a cowboy outfit so new it gleams: a spotless white hat with a big price tag dangling from the brim on a string, a fringed purple shirt with sparkly embroidery, stiff dark unworn jeans, shiny red boots and a gun belt bright as a toy. He clutches an open guidebook and leans away from a horse that is giving him a long, unimpressed look; cowhands laugh in the background.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a silver sports car with gull-wing doors (one film's exact time machine)",
+        "three men in matching black sequinned sombreros (one comedy's exact costumes)",
+        "anyone trampled by cattle"
+      ],
+      "look": "Design recipe: soft-handed greenhorn in a gleaming brand-new outfit: spotless white hat with a dangling price tag, fringed purple shirt with sparkly embroidery, stiff dark jeans, shiny red boots, toy-bright gun belt; clutching a guidebook beside an unimpressed horse.",
+      "core": "A city slicker turns up on the frontier in a brand-new costume-shop cowboy outfit, knows the West only from the movies, causes a stampede within the hour, and saves the day with a piece of city know-how nobody out here has ever seen.",
+      "variants": [
+        "Time-lost young man in a garish brand-new cowboy outfit who borrows a film star's name and wears an iron stove plate under his poncho for the showdown",
+        "City salesman on a vacation cattle drive who causes a stampede and then delivers a calf",
+        "Silent-film cowboy stars in sequinned costumes who are mistaken for real heroes by a desperate frontier town"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+        "https://en.wikipedia.org/wiki/City_Slickers",
+        "https://en.wikipedia.org/wiki/Three_Amigos",
+        "note: one body: the gleaming purple-shirted greenhorn with a price tag on his hat; the time-machine car and the sequinned trio are in notOnPage"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "A wiry old deputy with a huge scraggly white beard, a gap-toothed grin and a floppy battered hat with the brim turned up at the front. Red long johns show under his braces and baggy trousers. He rocks in a rocking chair on the jailhouse porch, a big double-barrelled shotgun propped on his shoulder with the barrels pointing at the sky and a big ring of jail keys on his belt; the porch roof above him is full of little holes letting in beams of sunlight.",
+      "notOnPage": [
+        "a gun pointed at a person",
+        "spit and tobacco juice",
+        "a drunk, falling-down old man",
+        "a man wearing nothing but long johns"
+      ],
+      "look": "Design recipe: wiry old deputy with a huge scraggly white beard, gap-toothed grin, floppy hat brim turned up; red long johns under braces; rocking on the jailhouse porch, shotgun on his shoulder pointing at the sky, ring of jail keys; a porch roof full of holes.",
+      "core": "A bewhiskered, cantankerous old deputy with a stiff leg and a voice like a rusty hinge guards the jail, complains about everything, fires warning blasts into the sky at every noise, and is braver and more loyal than any young gun in town.",
+      "variants": [
+        "Bewhiskered comic sidekick who backs the cowboy star in every scrape and complains the whole time",
+        "Old deputy with a stiff leg who guards the jail with a shotgun and blasts warning shots through the roof whenever the door opens",
+        "Scruffy, cantankerous deputy who rides into town on a stubborn mule and argues with it all the way"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_%22Gabby%22_Hayes",
+        "https://en.wikipedia.org/wiki/Rio_Bravo_(film)",
+        "https://en.wikipedia.org/wiki/Ken_Curtis",
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "note: one body: the bearded codger on the jailhouse porch with the shotgun pointing at the sky"
+      ]
+    },
+    "P02": {
+      "base": "human",
+      "presentation": "A rumpled frontier physician with a grey moustache, spectacles perched on the end of the nose and a battered brown bowler hat. A black frock coat with the sleeves rolled to the elbows over a waistcoat, a stethoscope round the neck and a roll of bandages trailing from one pocket. A big black leather carpetbag hangs from one hand while the other wags a stern finger at a sheepish cowhand with a tiny splinter.",
+      "notOnPage": [
+        "blood, wounds and surgery gore",
+        "a white lab coat",
+        "a red cross emblem",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: rumpled physician with a grey moustache, spectacles on the nose tip and a battered bowler; black frock coat with rolled sleeves, stethoscope, trailing bandages; big black carpetbag; wagging a finger at a cowhand with a splinter.",
+      "core": "The town's only physician patches up everybody in the territory (cowhands, outlaws, horses, the marshal again) while grumbling that nobody ever takes the advice, and turns out to be the steadiest hand in any crisis.",
+      "variants": [
+        "Grumpy town physician who has patched up the marshal for twenty years and still tells him to retire",
+        "Rumpled coach passenger with a flask who sobers up instantly when a baby has to be delivered on the trip",
+        "Proper physician from back East who moves to a rough little frontier town and earns its trust one patient at a time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "https://en.wikipedia.org/wiki/Stagecoach_(1939_film)",
+        "https://en.wikipedia.org/wiki/Dr._Quinn,_Medicine_Woman",
+        "note: one body: the rumpled physician with spectacles, rolled sleeves and the black carpetbag"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "An upright young schoolteacher in a high-collared white blouse, a long navy skirt, a straw boater hat with a ribbon and neat button boots. She holds a stack of books bound with a leather strap in one arm and swings a big brass school bell on a wooden handle with the other, and a line of big rough cowhands is shuffling into the schoolhouse behind her with their hats in their hands.",
+      "notOnPage": [
+        "a romantic glance",
+        "a revealing outfit",
+        "a gun in her hand",
+        "a dunce cap on anyone"
+      ],
+      "look": "Design recipe: upright young schoolteacher in a high-collared white blouse, long navy skirt, straw boater, button boots; strapped stack of books; ringing a big brass school bell; rough cowhands lining up at the schoolhouse door, hats in hand.",
+      "core": "A prim young schoolteacher arrives from back East with a trunk of books and firm opinions about grammar, and turns out to be tougher, braver and better organised than every cowhand who laughed at her bonnet.",
+      "variants": [
+        "Schoolteacher from back East who sets up the territory's first school and tames the cowhand who teased her",
+        "Proper young woman from the city who stays on as the frontier town's schoolmarm after the dust settles",
+        "Town's new schoolteacher who is saved from a ravine by an inventor and refuses to believe his wild stories"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Virginian_(novel)",
+        "https://en.wikipedia.org/wiki/My_Darling_Clementine",
+        "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+        "note: one body: the boater-hatted schoolteacher ringing the school bell"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A barrel-chested stagecoach driver perched high on the driver's box of a red-and-yellow stagecoach, mouth wide open in a holler. A dusty tan duster, a battered hat jammed down and a neckerchief pulled up under the nose against the dust. The reins of a six-horse team are bunched in one big fist and a long whip cracks in a loop high above the galloping horses; a passenger is half out of the coach window behind him, waving to stop.",
+      "notOnPage": [
+        "the whip touching a horse",
+        "a gun aimed at a person",
+        "riders in feathered headdresses chasing the coach (no stock raiders)",
+        "a coach overturned with people hurt"
+      ],
+      "look": "Design recipe: barrel-chested driver high on a red-and-yellow stagecoach's box, hollering; dusty tan duster, jammed-down hat, neckerchief over the nose; reins of six galloping horses in one fist, a whip cracking in a loop overhead; a passenger half out of the window.",
+      "core": "The stagecoach driver hollers at a six-horse team across a hundred miles of desert, keeps up a running commentary on every passenger, and will not stop the coach for anything: not a gang on the ridge, not a lost hat, not a passenger begging to get off.",
+      "variants": [
+        "Squeaky-voiced stage driver who never stops talking from one way station to the next",
+        "Driver of a coach whose company policy is never to stop for any reason, whatever the passengers say",
+        "Hard-riding frontierswoman who drives the stage into town singing at the top of her lungs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stagecoach_(1939_film)",
+        "https://en.wikipedia.org/wiki/The_Ballad_of_Buster_Scruggs",
+        "note: one body: the hollering driver on the box with the six-horse team; stock raiders chasing the coach are in notOnPage"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "A small, wide-eyed boy of about eight with a cowlick sticking up under a hat far too big for him, in patched blue overalls over a red checked shirt and bare feet. He clutches a whittled wooden horse in one fist and stands with his thumbs hooked in his overall straps, copying exactly the stance of the grown hero beside him, chin up.",
+      "notOnPage": [
+        "a gun in the child's hands",
+        "a child in danger",
+        "a romantic subplot",
+        "a slingshot aimed at anyone"
+      ],
+      "look": "Design recipe: wide-eyed boy of about eight with a cowlick under a too-big hat; patched blue overalls, red checked shirt, bare feet; a whittled wooden horse in his fist; copying the hero's stance, thumbs in his straps.",
+      "core": "A homesteader's young child worships the quiet stranger working on the family farm, copies his walk, his hat tilt and his every word, and follows him everywhere he is told not to go.",
+      "variants": [
+        "Homesteader's boy who idolises the quiet gunfighter hired as a farmhand and follows him to town on foot",
+        "Rancher's son who rides beside his widowed father, a crack shot, and learns each week's lesson the hard way",
+        "Little brother who tags along on every rescue his sharpshooting big sister makes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shane_(film)",
+        "https://en.wikipedia.org/wiki/The_Rifleman",
+        "https://en.wikipedia.org/wiki/Annie_Oakley_(TV_series)",
+        "note: one body: the overalled boy in a too-big hat copying the hero's stance; no gun in his hands"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A lean, quiet farmhand with a calm, watchful face, in a faded blue work shirt with the sleeves rolled and a weathered pale hat. He rests an axe on one shoulder beside a woodpile split into perfectly identical logs and stacked like bricks. His gun belt hangs holstered on a nail on the barn wall behind him, and a fringed buckskin jacket is draped over the fence rail.",
+      "notOnPage": [
+        "a fringed buckskin outfit worn with a pale hat on a horse in front of mountains (one film gunfighter's exact look)",
+        "a gun in his hand",
+        "a gun aimed at a person",
+        "a guitar"
+      ],
+      "look": "Design recipe: lean quiet farmhand with a calm, watchful face; faded blue work shirt, sleeves rolled, weathered pale hat; axe on one shoulder beside a perfectly split, brick-neat woodpile; holstered gun belt on a nail on the barn wall; buckskin jacket on the fence.",
+      "core": "A quiet stranger with a mysterious past hires on as a farmhand, swears he's done with gunfighting, and does every humble chore (splitting logs, stringing fence, fixing the pump) with the eerie speed and precision of the deadliest gun in the territory.",
+      "variants": [
+        "Gunfighter turned farmhand who splits a woodpile like a quick-draw and orders soda pop at the saloon",
+        "Reformed gunslinger who carries a banjo instead of a gun and won't tell anyone why",
+        "Weary gun for hire who just wants a quiet life, but every young challenger in the valley recognises him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shane_(film)",
+        "https://en.wikipedia.org/wiki/Johnny_Guitar",
+        "note: one body: the farmhand with the axe, the perfect woodpile and the gun belt on a nail; the buckskin-and-pale-hat rider look is in notOnPage"
+      ]
+    },
+    "P07": {
+      "base": "human",
+      "presentation": "A lean, handsome card player with a sly smile and a pencil moustache, in a black frock coat over a gold-and-burgundy brocade waistcoat with a gold watch chain, a ruffled white shirt, a string tie and a flat-crowned black hat. He leans back in his chair holding up a fan of playing cards, a tall stack of poker chips in front of him, looking perfectly relaxed while a big scowling cowboy across the table stands up.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a lit cigar",
+        "a derringer pointed across the table",
+        "a dance-hall partner on his knee"
+      ],
+      "look": "Design recipe: lean card player with a sly smile and pencil moustache; black frock coat, gold-and-burgundy brocade waistcoat, watch chain, ruffled shirt, string tie, flat-crowned hat; leaning back with a fan of cards and a tall stack of chips.",
+      "core": "A smooth, charming card player drifts between riverboats and saloons, wins by reading people instead of shooting them, and has turned cowardice into a well-reasoned philosophy with a proverb for every occasion.",
+      "variants": [
+        "Poker-playing drifter who quotes his father's advice and runs from every fair fight",
+        "Dapper gambler in a derby hat who prefers to settle trouble with his walking cane",
+        "Slick card player duped into caring for three orphans who strike gold"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maverick_(TV_series)",
+        "https://en.wikipedia.org/wiki/Bat_Masterson_(TV_series)",
+        "https://en.wikipedia.org/wiki/The_Apple_Dumpling_Gang_(film)",
+        "note: one body: the brocade-waistcoated gambler with a fan of cards"
+      ]
+    },
+    "P08": {
+      "base": "animal",
+      "presentation": "A lean, long-legged dapple-grey horse with a dark grey mane and tail, under a well-worn brown saddle, standing on all four legs with heavy-lidded, knowing eyes and one tuft of forelock raised like an eyebrow. It holds a folded newspaper open in its teeth and gives a sidelong, unimpressed look at its rider, who is pointing confidently the wrong way.",
+      "notOnPage": [
+        "a white horse with a yellow-blond mane and a cowboy in a yellow shirt (one comic's exact horse and rider)",
+        "a golden palomino with a silver-trimmed saddle (one film star's exact horse)",
+        "a horse standing on two legs like a person",
+        "a horse being whipped"
+      ],
+      "look": "Design recipe: lean dapple-grey horse with a dark mane, worn brown saddle, heavy-lidded knowing eyes and a raised forelock eyebrow; a folded newspaper in its teeth; an unimpressed sidelong look at its rider.",
+      "core": "The hero's horse is clearly the smartest one in the partnership: it reads the newspaper, plays chess, rolls its eyes at its rider's plans, and quietly saves the day while the rider takes the bow.",
+      "variants": [
+        "Lanky pale horse who plays chess, reads the paper and comments on its cowboy's every decision",
+        "Golden movie horse who does tricks, unties ropes and gallops off alone to fetch help",
+        "Drowsy cow pony who has to be woken up for every emergency and still gets there first"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jolly_Jumper",
+        "https://en.wikipedia.org/wiki/Lucky_Luke",
+        "https://en.wikipedia.org/wiki/Trigger_(horse)",
+        "https://en.wikipedia.org/wiki/Roy_Rogers",
+        "https://en.wikipedia.org/wiki/Tumbleweeds_(comic_strip)",
+        "note: one body: the dapple-grey horse with a newspaper in its teeth; nods used: the knowing side-eye and impossible horse behaviour; the comic's white horse and the star's palomino are in notOnPage"
+      ]
+    },
+    "P09": {
+      "base": "toy",
+      "presentation": "A toy-sized cloth cowgirl doll with black yarn hair in one long braid flying out behind her, a painted grin and a turquoise felt hat on a chin string. An orange fringed vest over a white shirt, stitched patchwork chaps in green and purple, and boots with painted spurs. She is caught mid-cartwheel across a toy chest, a yarn lasso looping from one hand, mouth open in a yodel.",
+      "notOnPage": [
+        "red yarn hair, a red hat, cow-print chaps and a white-and-yellow shirt together (one toy cowgirl's exact outfit)",
+        "a human-sized cowgirl",
+        "a gun in her hand",
+        "the doll torn and broken"
+      ],
+      "look": "Design recipe: toy-sized cloth cowgirl doll, black yarn braid flying, painted grin, turquoise felt hat on a chin string; orange fringed vest, green-and-purple patchwork chaps, painted spurs; mid-cartwheel with a yarn lasso, yodeling.",
+      "core": "A rag-doll cowgirl from an old TV-show toy set is all yodels, cartwheels and big feelings: brave, loud, fiercely loyal and terrified of being packed away in a box again.",
+      "variants": [
+        "Yodeling rag-doll cowgirl from a vintage toy set who fears being packed in a box again",
+        "Doll of a singing cowgirl TV star who leads the toy shelf in a sign-off duet every night",
+        "Straight-shooting TV cowgirl doll who rescues the toy town whenever the toy sheriff is away"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jessie_(Toy_Story)",
+        "https://en.wikipedia.org/wiki/List_of_Toy_Story_characters",
+        "https://en.wikipedia.org/wiki/Roy_Rogers",
+        "https://en.wikipedia.org/wiki/Dale_Evans",
+        "https://en.wikipedia.org/wiki/Annie_Oakley_(TV_series)",
+        "note: one body: the black-braided cloth cowgirl in turquoise, orange and patchwork; nods used: the yarn braid and the yodel; the red-hair, red-hat, cow-print outfit is in notOnPage"
+      ]
+    },
+    "P10": {
+      "base": "toy",
+      "presentation": "A toy-sized plush horse in dapple-grey fabric with a scarlet yarn mane and tail, big shiny black button eyes, a stitched smile and long floppy legs, wearing a little blue felt saddle. It gallops in a happy circle across a wooden floor with its stitched tongue out and its yarn tail wagging like a dog's, a toy-sized rider clinging on sideways.",
+      "notOnPage": [
+        "a brown toy horse with a dark mane and a white blaze (one film's exact toy horse)",
+        "a real, full-sized horse",
+        "a toy horse that talks in words",
+        "the toy torn and broken"
+      ],
+      "look": "Design recipe: toy-sized dapple-grey plush horse with a scarlet yarn mane and tail, button eyes, stitched smile, floppy legs and a little blue felt saddle; galloping in a happy circle, tongue out, tail wagging, a toy rider clinging on sideways.",
+      "core": "A plush toy horse from the same old toy set acts exactly like an overexcited puppy: it gallops in circles, nuzzles faces, hides when anyone argues and carries the toy sheriff anywhere at top speed.",
+      "variants": [
+        "Plush toy horse from a vintage TV-western set who acts like a puppy and carries its sheriff everywhere",
+        "Wooden rocking pony that clatters across the floorboards at full gallop during toy-shelf rescues",
+        "Hobby horse on a stick that comes alive at night and nuzzles every toy in the playroom"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Toy_Story_characters",
+        "https://en.wikipedia.org/wiki/Toy_Story_2",
+        "note: one body: the dapple-grey plush horse with a scarlet yarn mane; confidence is medium because the anchors come from one film franchise, so the recipe leans on general toy-horse forms (plush, rocking colt, hobby horse) in its variants"
+      ]
+    },
+    "P11": {
+      "base": "machine",
+      "presentation": "A big frontier steam locomotive drawn at true scale beside the people on the platform: forest-green boiler with polished brass bands, a tall flared balloon smokestack pouring black smoke and sparks, a huge square headlamp, a brass bell, big red spoked driving wheels and a pointed cowcatcher at the front. Its cab carries an invented name lettered large in gold, and a whistle blast of white steam shoots up as the crew shovels frantically at the open firebox.",
+      "notOnPage": [
+        "a face, eyes and mouth on the locomotive",
+        "a blue tank engine with a number on its side (one children's series' exact engine)",
+        "a train crash with people hurt",
+        "a flying train with wings unless the story calls for one"
+      ],
+      "look": "Design recipe: big frontier steam locomotive at true scale; forest-green boiler with brass bands, tall flared balloon smokestack pouring smoke and sparks, square headlamp, brass bell, red spoked wheels, pointed cowcatcher; an invented name lettered on the cab; a whistle blast of steam.",
+      "core": "A proud old steam locomotive with a balloon smokestack and a brass bell is the pride of the line: it hauls the train through every robbery, flood and chase, and it simply will not go until its boiler is good and ready.",
+      "variants": [
+        "Beloved locomotive its engineer calls one of the two loves of his life, chased across the country in a stolen-train pursuit",
+        "Steam engine that pushes an impossible machine down the line to top speed and later gets fitted with a flight kit",
+        "Express engine of a pioneering western railroad whose engineer and crew run it through an adventure every week"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_General_(1926_film)",
+        "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+        "https://en.wikipedia.org/wiki/Emmett_Brown",
+        "https://en.wikipedia.org/wiki/Casey_Jones_(TV_series)",
+        "note: one body: the forest-green balloon-stack locomotive with no face; the cab name is where a PR's words can be lettered"
+      ]
+    },
+    "P12": {
+      "base": "animal",
+      "presentation": "A shaggy grey-brown mule drawn at real size, with enormous upright ears, a pale muzzle, a stiff brush of a mane and a skeptical half-lidded stare. It carries a teetering pack of tin pans, a pick, a shovel and a rolled bedroll, and stands with all four hooves planted firmly in the dust while a man strains at the taut lead rope with both hands, leaning back at a steep angle.",
+      "notOnPage": [
+        "a talking donkey with a big toothy grin (one animated film's exact donkey)",
+        "a mule standing upright like a person",
+        "the mule being beaten",
+        "a mule in a military cap"
+      ],
+      "look": "Design recipe: shaggy grey-brown mule at real size, enormous upright ears, pale muzzle, brush mane, skeptical half-lidded stare; teetering pack of pans, pick, shovel and bedroll; hooves planted while someone strains at the taut rope.",
+      "core": "A long-eared mule who has seen every trail in the territory moves only when it decides to, plants its hooves at the worst possible moment, and turns out every time to have been right about the cliff, the quicksand and the stranger.",
+      "variants": [
+        "Wild canyon burro who befriends an old prospector and a boy and refuses to belong to anyone",
+        "Supposedly talking mule that a ranch hand tries to sell to a gullible cowboy with a bit of ventriloquism",
+        "Experienced army mule who talks only to one young private and is always right about the battle"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brighty_of_the_Grand_Canyon",
+        "https://en.wikipedia.org/wiki/The_Bronze_Buckaroo",
+        "https://en.wikipedia.org/wiki/Francis_the_Talking_Mule",
+        "note: one body: the shaggy grey-brown pack mule with planted hooves; confidence is medium because the stubborn-mule joke is a broad genre staple and only one anchor (the burro novel) is a western character in its own right"
+      ]
+    },
+    "P13": {
+      "base": "animal",
+      "presentation": "A scrawny black vulture drawn at real size, hunched on top of a tall green cactus against a hot blue sky. It has a bald, wrinkled red head on a long thin bent neck, a big hooked pale beak and ragged black wing feathers held half open like a tattered cloak. A napkin is tucked under its chin and a knife and fork are clutched under one wing as it peers hopefully down at a stare-down in the street below.",
+      "notOnPage": [
+        "a dopey buzzard with a huge orange beak, a white neck ruff and a bulging Adam's apple (one studio's exact cartoon buzzard)",
+        "a vulture eating anything",
+        "bones and skulls",
+        "a vulture standing upright like a person"
+      ],
+      "look": "Design recipe: scrawny black vulture at real size hunched on a tall cactus; bald wrinkled red head, long thin bent neck, hooked pale beak, ragged wings like a tattered cloak; napkin under its chin, knife and fork under one wing; peering hopefully at a stare-down below.",
+      "core": "A scrawny, long-necked vulture perches on the tallest cactus in sight and waits for something to happen at every showdown, but since nobody in this town ever gets hurt it is permanently hungry, gloomy and rather fond of everyone.",
+      "variants": [
+        "Dim-witted young vulture sent out by its domineering mother to catch a rabbit that keeps outwitting it",
+        "Undertaker's pet vulture that waits on the coffin shop roof for business that never comes",
+        "Pair of vultures on a cactus who bet on every duel and lose every bet because no one ever falls"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beaky_Buzzard",
+        "https://allthetropes.org/wiki/Undertaker",
+        "note: one body: the black vulture with a napkin and cutlery on a cactus; the cartoon buzzard's orange beak and neck ruff are in notOnPage"
+      ]
+    },
+    "P14": {
+      "base": "object",
+      "presentation": "A big round tumbleweed, a tangle of dry twiggy brush as tall as a person's knee, pale straw-gold, bouncing across a sunbaked dirt street in mid-roll with little puffs of dust under it and a few loose twigs trailing behind. It rolls slowly through the gap between two silent characters facing each other, with nothing else moving in the panel.",
+      "notOnPage": [
+        "a face, eyes, mouth and arms on the tumbleweed",
+        "a tumbleweed on fire",
+        "a green bush with leaves",
+        "a cartoon cowboy hat on the tumbleweed"
+      ],
+      "look": "Design recipe: big round tumbleweed of dry twiggy brush, knee-high, pale straw-gold, bouncing across a sunbaked street with dust puffs and trailing twigs; rolling through the gap between two silent characters.",
+      "core": "A tumbleweed rolls through town at every awkward silence, stare-down and unanswered question, with impeccable comic timing, as if it has been waiting just off-panel for its cue.",
+      "variants": [
+        "Tumbleweed that rolls across the main street exactly when the two gunfighters stop talking",
+        "Tumbleweed that drifts wherever folly carries it, just like the lazy cowpoke who is named after it",
+        "Tumbleweed that rolls through a ghost town at the end of the line with a lost note snagged in its twigs"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tumbleweed",
+        "https://en.wikipedia.org/wiki/Gene_Autry",
+        "https://en.wikipedia.org/wiki/Tumbleweeds_(comic_strip)",
+        "https://allthetropes.org/wiki/The_Western",
+        "note: one body: the plain straw-gold tumbleweed with no face; confidence is medium because the anchors support a genre convention and a namesake rather than a tumbleweed character"
+      ]
+    },
+    "P15": {
+      "base": "human",
+      "presentation": "A big, slumped, rumpled older gunslinger with grey stubble, a black eyepatch and a battered brown hat, in a stained long coat hanging open over a crumpled shirt and a sagging gun belt. He leans heavily on a hitching post outside the saloon, and beside him his swaybacked horse leans against the wall just as wearily, its front legs crossed. A neatly brushed black-and-silver gunfighter suit hangs on a peg in the window behind them.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a man passed out drunk in the mud",
+        "a bottle raised to his mouth",
+        "a big man in a black hat with a black eyepatch and a red shirt on a bay horse, charging with reins in his teeth (one film marshal's exact scene)"
+      ],
+      "look": "Design recipe: big, slumped older gunslinger with grey stubble, a black eyepatch and a battered brown hat; stained open long coat, sagging gun belt; leaning on a hitching post beside a horse leaning on the wall with its legs crossed; a brushed black-and-silver suit on a peg behind.",
+      "core": "Once the most feared gun in the territory and now a slumped has-been propping up the end of the bar, he gets hired for one last job by someone desperate, pulls himself together in a ridiculous overnight transformation, and turns out to still be the fastest hand in the room, on his good days.",
+      "variants": [
+        "Cantankerous one-eyed marshal hired by a stubborn teenager for his grit",
+        "Washed-up former fastest gun who becomes the new sheriff's best friend and saves the town with one perfect shot",
+        "Legendary gunfighter who turns out to be a has-been and has to dry out in a day before the showdown"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/True_Grit_(1969_film)",
+        "https://en.wikipedia.org/wiki/Rooster_Cogburn_(character)",
+        "https://en.wikipedia.org/wiki/Blazing_Saddles",
+        "https://en.wikipedia.org/wiki/Cat_Ballou",
+        "note: one body: the slumped one-eyed has-been with a weary horse; nods used: the eyepatch and the horse leaning on the wall; one marshal's exact charge scene is in notOnPage"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "A slim, pale gambler-gunfighter with a neat moustache, slicked-back hair and a sardonic half-smile, in an immaculate pale grey suit with a long frock coat, a silk cravat and a long white silk scarf hanging loose, and a flat-crowned grey hat. He leans on a silver-topped cane with one hand and holds a fan of cards in the other, utterly relaxed, while a red-faced loudmouth shouts at him across a saloon table.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "coughing blood",
+        "a lit cigarette",
+        "a black frock coat with a brocade waistcoat and a ruffled shirt (the riverboat gambler's look)"
+      ],
+      "look": "Design recipe: slim pale gambler-gunfighter with a neat moustache and sardonic half-smile; immaculate pale grey suit and frock coat, silk cravat, loose white scarf, flat-crowned grey hat; silver-topped cane and a fan of cards; relaxed while a loudmouth shouts at him.",
+      "core": "A pale, elegant former dentist turned gambler and gunfighter, in an immaculate suit, smiles at everyone, drawls exquisitely polite threats over a hand of cards, and is the most dangerous person in any room, loyal to his best friend to the last card.",
+      "variants": [
+        "Dentist turned gambler and gunslinger who sides with his marshal friend against the town's outlaws",
+        "Elegant card player who refuses to be goaded into a gunfight until his friend needs him",
+        "Pale dandy who exaggerates his illness so he can ride ahead and face his friend's rival in his place"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tombstone_(film)",
+        "https://en.wikipedia.org/wiki/Gunfight_at_the_O.K._Corral_(film)",
+        "https://en.wikipedia.org/wiki/My_Darling_Clementine",
+        "note: one body: the pale-grey dandy with a silver-topped cane; the riverboat gambler's black-and-brocade look is in notOnPage to keep the two apart"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "A wiry, wild-haired tinkerer with huge round brass goggles pushed up on the forehead, a scorched leather blacksmith's apron over rolled shirtsleeves and a belt of oversized wrenches and pliers. One hand raises a hammer, the other clutches a rolled diagram. Behind him glows a forge beside an anvil, and a tall contraption of copper pipes, gears and a steam whistle puffs and rattles, a few springs already flying off it.",
+      "notOnPage": [
+        "a white-haired scientist in a white radiation suit beside a silver car with gull-wing doors (one film's exact inventor and machine)",
+        "an explosion that hurts anyone",
+        "a giant mechanical spider",
+        "a lab full of computers"
+      ],
+      "look": "Design recipe: wiry wild-haired tinkerer with big brass goggles pushed up, scorched leather apron, rolled sleeves, belt of oversized tools; hammer and rolled diagram; glowing forge, anvil and a tall rattling contraption of copper pipes, gears and a steam whistle shedding springs.",
+      "core": "The town blacksmith-inventor works out of a forge crammed with half-built contraptions (an ice machine, a steam-powered horse, a rocket-propelled handcar) that are fifty years ahead of their time and work brilliantly, once, before rattling apart in a shower of springs.",
+      "variants": [
+        "Gadgeteer and master of disguise who builds tricks into every cufflink for his agent partner aboard their private train",
+        "Wild-haired inventor stranded on the frontier who builds a time machine out of a steam locomotive",
+        "Eccentric professor who supplies a bounty hunter with anachronistic inventions that almost work"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wild_Wild_West",
+        "https://en.wikipedia.org/wiki/Emmett_Brown",
+        "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Brisco_County,_Jr.",
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "note: one body: the goggled tinkerer at a forge with a rattling contraption"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A tall, lean older bounty hunter with a hawk nose, a neat grey moustache and narrow, appraising eyes, in a long black frock coat, a black waistcoat and a flat-brimmed black hat. Beside him stands his dark horse with four long rifles in saddle scabbards bristling from the saddle. A fat leather-bound book of wanted posters is open in his hands, and he studies one page like a scholar, a long-barrelled pistol holstered on his hip.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a corpse slung over a saddle",
+        "a black hat, black coat and a pipe with a musical pocket watch held up, all together (one film bounty hunter's exact look)",
+        "a lit pipe"
+      ],
+      "look": "Design recipe: tall lean older bounty hunter, hawk nose, neat grey moustache, appraising eyes; long black frock coat, waistcoat, flat-brimmed black hat; a horse with four long rifles bristling from the saddle; studying a fat book of wanted posters.",
+      "core": "A courtly older bounty hunter in a black frock coat travels with a saddle bristling with long rifles and a fat book of wanted posters, settles every hunt by meticulous planning, and turns out to have a soft heart and a habit of giving the reward away.",
+      "variants": [
+        "Former army officer turned bounty hunter who settles a sharpshooting contest with a rival by shooting hats down the street",
+        "Soft-hearted bounty hunter who gives his earnings to the needy and helps prisoners who were wrongly accused",
+        "Pair of genteel bounty hunters who sing to their fellow coach passengers and politely explain their trade"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/For_a_Few_Dollars_More",
+        "https://en.wikipedia.org/wiki/Wanted_Dead_or_Alive_(TV_series)",
+        "https://en.wikipedia.org/wiki/The_Ballad_of_Buster_Scruggs",
+        "note: one body: the black-coated older hunter with the rifle-laden saddle and the book of wanted posters"
+      ]
+    },
+    "P19": {
+      "base": "animal",
+      "presentation": "A big, soft, round-bellied grey tabby cat standing upright on its hind legs, with a worried brow, wide nervous eyes and a tail bristled out like a bottle brush. He wears a brown deputy's vest a size too small that won't button over his belly, a tiny tin star and a small hat perched on one ear. He stands behind a tiny mouse townsperson half his height, trying to look fierce and failing.",
+      "notOnPage": [
+        "a fat orange tabby in a cowboy hat (one film's exact cat)",
+        "a cat chasing, catching and eating a mouse",
+        "a human body with a cat's head",
+        "a gun aimed at anyone"
+      ],
+      "look": "Design recipe: big soft round-bellied grey tabby cat standing upright; worried brow, nervous eyes, bottle-brush tail; brown deputy's vest too small to button, tiny tin star, small hat on one ear; trying to look fierce behind a tiny mouse townsperson.",
+      "core": "A big, gentle critter is talked into becoming deputy of a town of small animals and has to look fierce, though it is scared of the dark, the job and its own reflection, and is brave only when a small friend is in danger.",
+      "variants": [
+        "Big soft-hearted cat trained as a lawman to help a frontier town of mice",
+        "Nervous townsfolk owl who joins the new sheriff's posse and keeps hooting the wrong warnings",
+        "Gangly jackrabbit deputy who is the fastest runner in the desert and always runs the wrong way first"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/An_American_Tail:_Fievel_Goes_West",
+        "https://en.wikipedia.org/wiki/Rango_(2011_film)",
+        "note: one body: the big grey tabby in a too-small vest; confidence is medium because only one anchor is a deputy in its own right and the owl anchor supports the posse role only"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "A lanky young admirer with an eager grin, a hand-me-down hat a size too big, a too-short brown coat over a patched shirt and a shiny new gun belt that creaks. A thick scrapbook stuffed with clippings is tucked under one arm and a street-sweeper's broom is still in his other hand, as he hurries a step behind a weary older gunfighter, talking a mile a minute.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a gun in his hand",
+        "a hundred outlaws on the page at once",
+        "a cigarette"
+      ],
+      "look": "Design recipe: lanky eager young admirer in a too-big hand-me-down hat, too-short brown coat, patched shirt, shiny creaking gun belt; scrapbook of clippings under one arm, street broom in hand; hurrying behind a weary older gunfighter, talking.",
+      "core": "An eager young admirer has memorised every legend about a famous old gunfighter and follows him everywhere, determined to steer him into one last legendary showdown, and secretly learns every trick he is shown until the apprentice is faster than the master.",
+      "variants": [
+        "Cheerful young drifter who wants his aging hero to face a whole gang of outlaws single-handed before he retires",
+        "Downtrodden young street sweeper who becomes a feared gunman's apprentice and learns every one of his rules",
+        "Starstruck youngster with a dime novel who follows a famous lawman from town to town quoting his own legend at him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Name_Is_Nobody",
+        "https://en.wikipedia.org/wiki/Day_of_Anger",
+        "note: one body: the lanky admirer with a scrapbook and a broom, a step behind his hero"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "An enormous, barrel-shaped brawler with a big bushy black beard, a scowl and a battered bowler hat, in a straining waistcoat with rolled sleeves over forearms like hams. He brings one fist down like a hammer on a saloon table, which folds clean in half, sending playing cards, chips and two hats flying, while the small tough across from him stands frozen with his hat squashed down over his ears.",
+      "notOnPage": [
+        "a punch landing on a horse",
+        "blood, bruises and broken teeth",
+        "a gun aimed at a person",
+        "a giant in a bowler beside a lanky blue-eyed partner on a travois (one film duo's exact pairing)"
+      ],
+      "look": "Design recipe: enormous barrel-shaped brawler, bushy black beard, scowl, battered bowler; straining waistcoat, rolled sleeves, forearms like hams; one hammer fist folding a saloon table in half, cards and hats flying.",
+      "core": "A huge, bearded, grumpy brute with fists like hammers ends every bar fight with one slow downward thump that flattens the table, wants nothing but a quiet meal, and is a softie with children, philosophy and candy.",
+      "variants": [
+        "Huge grumpy horse thief posing as a town sheriff whose lazy half-brother keeps ruining his schemes",
+        "Immensely strong, philosophical henchman who rides into town on an ox and changes sides after the sheriff outwits him",
+        "Warm, lovable giant son of a ranch patriarch who lifts wagons out of the mud single-handed"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/They_Call_Me_Trinity",
+        "https://en.wikipedia.org/wiki/Blazing_Saddles",
+        "https://en.wikipedia.org/wiki/Bonanza",
+        "note: one body: the bearded giant in a bowler flattening a table; the fist only ever hits furniture"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "A wiry, bow-legged rodeo rider with a cocky grin and a sticking plaster across his nose, flying through the air above a kicking dark bronco, his dented oversized cowboy hat spinning away. He wears a bright red satin shirt with a big contest number pinned on the back, long-fringed leather chaps and spurs, and a prize belt buckle the size of a dinner plate gleams at his waist. A water trough waits below where he is about to land.",
+      "notOnPage": [
+        "a rider trampled by the horse",
+        "a man in a suit covered in electric light bulbs on a racehorse in a casino (one film's exact costume and scene)",
+        "the bronco being whipped",
+        "a gun aimed at a person"
+      ],
+      "look": "Design recipe: wiry bow-legged rodeo rider with a cocky grin and a plaster on his nose, flying above a kicking bronco, hat spinning away; red satin shirt with a contest number, fringed chaps, spurs, a dinner-plate buckle; a water trough below.",
+      "core": "A cocky, banged-up rodeo bronc rider has been thrown by every horse and bull in the territory, never once stays on for the full count, and always gets back up grinning, dusting off a belt buckle as big as a dinner plate.",
+      "variants": [
+        "Rodeo veteran past his prime who tapes up his scrapes after every failed ride and signs up for the next one",
+        "Retired rodeo star touring as a show mascot in a flashy costume who rides off with the stallion he is meant to show off",
+        "Ranch foreman who keeps trying to ride the indomitable bronco that nobody on the spread has ever stayed on"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Junior_Bonner",
+        "https://en.wikipedia.org/wiki/The_Electric_Horseman",
+        "https://en.wikipedia.org/wiki/The_Big_Country",
+        "note: one body: the satin-shirted bronc rider in mid-air with a dinner-plate buckle"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "A lean, handsome outlaw with a thick moustache, a cool unblinking stare and a dark flat-brimmed hat, in a dark waistcoat over a pale shirt, arms folded across his chest and a gun belt tied low on the thigh. He leans against a porch post with one boot crossed over the other, deadpan, while his partner beside him talks and waves a map around.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a bow and arrows",
+        "a bicycle",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: lean handsome outlaw with a thick moustache, cool unblinking stare, dark flat-brimmed hat; dark waistcoat, pale shirt, arms folded, holster tied low; leaning deadpan on a porch post while his partner waves a map.",
+      "core": "The quiet half of an outlaw partnership is a dead shot who barely speaks, lets his talkative partner do all the planning and all the explaining, and answers every brilliant idea with one dry word.",
+      "variants": [
+        "Laconic dead-shot who rides with a talkative outlaw leader, robs trains with him and flees a posse that never quits",
+        "Quiet, principled tracker and hunter who speaks only when it matters and is the gang's surest shot",
+        "Silent partner who answers his friend's every grand scheme with a single raised eyebrow"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid",
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "note: one body: the moustached partner with folded arms; the bow and arrows are in notOnPage so no anchor's heritage becomes a costume"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A stocky trail cook with a scowl, a stubbly chin and a battered hat with the brim pinned up at the front, in a flour-dusted apron over a faded shirt with the sleeves pushed up. He brandishes a huge ladle in one fist beside an open chuckwagon with an iron triangle hanging from it, and a big black pot of stew bubbles over the campfire while hungry cowhands line up with tin plates.",
+      "notOnPage": [
+        "a chef's tall white hat",
+        "a cigarette",
+        "a gun aimed at a person",
+        "a stereotyped foreign cook"
+      ],
+      "look": "Design recipe: stocky scowling trail cook with stubble and a pinned-up hat brim; flour-dusted apron, sleeves pushed up; huge ladle in one fist; an open chuckwagon with an iron triangle, a pot of stew bubbling over the fire, cowhands queuing with tin plates.",
+      "core": "The chuckwagon cook is the true boss of any cattle drive: cantankerous, superstitious and armed with a ladle, he feeds thirty drovers the same stew three times a day and will not let anyone touch his wagon, his coffee and his sourdough.",
+      "variants": [
+        "Cantankerous trail cook with an assistant he never stops scolding",
+        "Dignified cook who joins a cattle drive crewed by schoolboys and becomes the voice of reason",
+        "Gang's cook and butcher, once a sailor, who frets over supplies while the outlaws plan the next job"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rawhide_(TV_series)",
+        "https://en.wikipedia.org/wiki/The_Cowboys",
+        "https://en.wikipedia.org/wiki/City_Slickers",
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "note: one body: the scowling cook with the ladle beside the chuckwagon and its triangle"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "Four identical outlaw brothers lined up in a perfect staircase from shortest to tallest, all with the same face, the same drooping moustache, matching red shirts, black trousers and matching black hats. The shortest, at the front, scowls and shakes a furious fist; the tallest, at the back, grins vacantly and holds a half-eaten sandwich. Their holsters are empty and a jailhouse wall with a freshly dug hole is behind them.",
+      "notOnPage": [
+        "four brothers in matching black-and-yellow striped prison suits (one comic's exact outlaw brothers)",
+        "a gun aimed at a person",
+        "a bank teller held up",
+        "a lit cigarette"
+      ],
+      "look": "Design recipe: four identical moustached outlaw brothers in matching red shirts and black hats, in a staircase from shortest to tallest; the shortest shaking a fist, the tallest grinning with a sandwich; a jailhouse wall with a fresh hole behind.",
+      "core": "Four outlaw brothers who look exactly alike except for their height rob banks and trains in a staircase line: the shortest is the furious, scheming leader, the tallest is sweet, dim and always hungry, and they break out of jail more often than they eat dinner.",
+      "variants": [
+        "Four identical outlaw brothers lined up by height whose shortest is the angry mastermind and tallest the dim, hungry one",
+        "Gang of four real-life-inspired brothers drawn identical except for height who plan a double bank robbery",
+        "Big rough clan of cousins who all ride into town together the moment their father calls"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Daltons_(Lucky_Luke)",
+        "https://en.wikipedia.org/wiki/Lucky_Luke",
+        "https://en.wikipedia.org/wiki/Support_Your_Local_Sheriff!",
+        "note: one body set: four identical brothers in red and black in height order; the striped prison suits of the comic's brothers are in notOnPage"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A very short, round cartoon outlaw barely waist-high to the townsfolk, with an enormous bushy coal-black moustache sweeping out past his ears and tiny furious eyes under a gigantic towering cream hat. A dusty blue vest, a big belt and two oversized pistols held straight up, firing at the sky with big BANG bursts. He hops in a rage on the saloon porch, a little stepladder leaning against his huge horse behind him.",
+      "notOnPage": [
+        "a huge bushy red moustache, a big brown hat and two pistols together (one studio's exact cartoon outlaw)",
+        "a gun aimed at a person",
+        "a face blackened with soot after an explosion",
+        "a sombrero and bandoliers"
+      ],
+      "look": "Design recipe: very short round cartoon outlaw with an enormous coal-black moustache past his ears, gigantic cream hat, dusty blue vest; two oversized pistols firing straight up; hopping in a rage, a stepladder against his huge horse.",
+      "core": "A tiny, hot-tempered outlaw with a moustache wider than his hat, two pistols he fires into the sky at the slightest provocation and a voice like a foghorn declares every town too small for the both of them, and is outwitted every single time.",
+      "variants": [
+        "Tiny, furious cowboy outlaw who orders every soul out of the saloon and is outwitted by a calm cartoon trickster",
+        "Pint-sized train robber who needs a little stepladder to climb onto his horse",
+        "Short-fused villain who swaps costumes every week but always ends with his hat smoking and his moustache frizzled"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yosemite_Sam",
+        "https://en.wikipedia.org/wiki/Bugs_Bunny_Rides_Again",
+        "note: one body: the tiny outlaw with a coal-black moustache and a cream hat; nods used: the huge moustache under a huge hat and the pistols fired at the sky; the red-moustached original and the soot-face gag are in notOnPage"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "A poised saloon owner with upswept auburn hair in a high-collared jewel-green dress with a lace collar, arms folded, standing behind a long polished mahogany bar with a big gilt mirror and rows of bottles behind her. One eyebrow is raised at the stranger leaning on the bar, and she slides a gleaming glass aside as a chair sails past in a brawl behind him.",
+      "notOnPage": [
+        "a low-cut dance-hall costume",
+        "a romantic glance",
+        "a gun aimed at a person",
+        "a lit cigarette in a holder"
+      ],
+      "look": "Design recipe: poised saloon owner with upswept auburn hair, high-collared jewel-green dress, lace collar, arms folded; long polished bar, gilt mirror and bottles behind; one raised eyebrow, sliding a glass out of harm's way.",
+      "core": "The owner of the busiest saloon in town has seen every kind of trouble come through the swinging doors, keeps the peace with a look and a raised eyebrow, knows everybody's secrets and gives the marshal advice he didn't ask for.",
+      "variants": [
+        "Saloon owner who has advised the marshal for twenty years and keeps the town's secrets behind the bar",
+        "Strong-willed saloon owner who plays the saloon piano while an angry posse gathers outside",
+        "Grizzled bartender who slides a drink the full length of the bar and knows every stranger's business by the second sip"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "https://en.wikipedia.org/wiki/Johnny_Guitar",
+        "note: one body: the auburn-haired owner in a high-collared green dress behind the bar; outfits stay practical"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "A thin, jittery telegraph agent with a green eyeshade visor, sleeve garters, round spectacles and a pencil behind each ear, hunched over a big brass telegraph key, tapping furiously. A long paper tape curls off the table and across the floor in loops. Through the window of his little shack at the depot, telegraph poles and wires stretch away to the horizon.",
+      "notOnPage": [
+        "a desk with paperwork",
+        "a computer screen",
+        "a gun aimed at a person",
+        "a cigar"
+      ],
+      "look": "Design recipe: thin jittery telegraph agent with a green eyeshade, sleeve garters, round spectacles, a pencil behind each ear; tapping a big brass key; a long paper tape curling across the floor; telegraph poles and wires to the horizon through the shack window.",
+      "core": "The town's telegraph agent sits in a little shack at the depot hammering out messages in dots and dashes, hears every piece of news first, gets every message slightly wrong, and spreads the rumour all over town before the sender has even paid.",
+      "variants": [
+        "Telegraph agent at the depot who taps out every message and repeats it to the whole town by noon",
+        "Agent whose one garbled message frees the shortest outlaw brother for good behaviour",
+        "Line-builder's assistant stringing the first telegraph wire across the plains while a gang keeps cutting it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "https://en.wikipedia.org/wiki/List_of_Lucky_Luke_comics_albums",
+        "https://en.wikipedia.org/wiki/Western_Union_(film)",
+        "note: one body: the eyeshaded agent at a brass key with curling paper tape; the tape is where a PR's message can be lettered large"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A plump, fussy storekeeper with a waxed moustache, wire spectacles, sleeve garters and a long white apron, wrapping a parcel in brown paper while leaning over to whisper to a customer. Around him rise barrels of flour and pickles, sacks of coffee, tall glass candy jars, coils of rope and a high shelf of toys, with a big brass cash register at his elbow.",
+      "notOnPage": [
+        "a modern shop till with a screen",
+        "a gun aimed at a person",
+        "a desk with ledgers",
+        "a cigar"
+      ],
+      "look": "Design recipe: plump fussy storekeeper with a waxed moustache, wire spectacles, sleeve garters, long white apron; wrapping a parcel and whispering gossip; barrels, sacks, candy jars, rope coils, a toy shelf and a big brass cash register.",
+      "core": "The general-store keeper sells everything from flour and nails to dynamite and toy cowboys, gives credit to nobody, and repeats every bit of gossip that crosses the threshold to every customer before noon.",
+      "variants": [
+        "Henpecked storekeeper whose gossiping wife repeats everything the customers say",
+        "Owner of the general store beside the saloon where the quiet stranger buys supplies and a soda pop",
+        "Fussy storekeeper who keeps the town's only pot-bellied stove going and hosts the gossip circle around it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Little_House_on_the_Prairie_characters",
+        "https://en.wikipedia.org/wiki/Gunsmoke_(TV_series)",
+        "https://en.wikipedia.org/wiki/Shane_(film)",
+        "note: one body: the aproned storekeeper among barrels and candy jars with a brass cash register"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A big, ruddy older cattle baron with white mutton-chop whiskers and a huge pale hat, in a long buckskin coat over a brocade waistcoat with a heavy gold watch chain and polished boots, sitting on a tall white horse at the top of a ridge. One gloved hand sweeps across the green valley below, and coils of barbed wire and a long line of new fence posts stretch out behind him.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a farmhouse on fire",
+        "a lit cigar",
+        "cattle trampling anyone"
+      ],
+      "look": "Design recipe: big ruddy older cattle baron with white mutton-chops and a huge pale hat; long buckskin coat, brocade waistcoat, gold watch chain; tall white horse on a ridge, gloved hand sweeping over the valley; barbed wire and new fence posts behind.",
+      "core": "The richest cattle baron in the territory wants the whole valley, every waterhole and every homestead fenced into his range, and fights farmers, rival ranchers and the marshal with hired guns, bribes and stampedes until the people he tried to fence out outsmart him.",
+      "variants": [
+        "Cattle baron who leans on the valley's homesteaders and hires a gunfighter to drive them out",
+        "Feuding ranch patriarch who fights his rival for the one ranch with the water both their herds need",
+        "Fattened-up cattle king who drives his herds across the farmers' crops until barbed wire stops him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shane_(film)",
+        "https://en.wikipedia.org/wiki/The_Big_Country",
+        "https://en.wikipedia.org/wiki/List_of_Lucky_Luke_comics_albums",
+        "https://allthetropes.org/wiki/Cattle_Baron",
+        "note: one body: the mutton-chopped baron on a ridge-top white horse with barbed wire behind"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "A stooped, wiry old prospector with a long wild grey beard and a squashed felt hat, in a faded checked shirt, braces and patched trousers tucked into big boots, a battered pick slung over one shoulder. He holds a gold pan high over his head with one tiny nugget glinting in it, caught mid-jig with one boot kicked up, beside a rushing mountain creek.",
+      "notOnPage": [
+        "a little tramp in a bowler hat with a cane and a toothbrush moustache (one silent star's exact look)",
+        "a gun aimed at a person",
+        "a corncob pipe",
+        "a claim jumper's victim"
+      ],
+      "look": "Design recipe: stooped wiry old prospector with a wild grey beard and squashed felt hat; faded checked shirt, braces, patched trousers, big boots; pick over one shoulder; gold pan held high with one glinting nugget, mid-jig beside a creek.",
+      "core": "A grizzled old prospector who has panned every creek in the hills talks to his mule, his pan and his gold vein, dances a jig over every speck of colour, and knows more about the mountains than anyone, though nobody believes a word he says.",
+      "variants": [
+        "Talkative old ex-miner who outwalks two younger partners, spots the gold they missed and laughs when the wind blows the fortune away",
+        "Little gold seeker snowbound in a mountain cabin with a fellow prospector and nothing to eat but a boot",
+        "Grizzled prospector alone in a mountain meadow who sings to the gold vein he calls by a pet name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Treasure_of_the_Sierra_Madre_(film)",
+        "https://en.wikipedia.org/wiki/The_Gold_Rush",
+        "https://en.wikipedia.org/wiki/The_Ballad_of_Buster_Scruggs",
+        "note: one body: the bearded prospector mid-jig with a gold pan held high"
+      ]
+    },
+    "N08": {
+      "base": "toy",
+      "presentation": "A toy-sized old-man prospector doll with a big woolly white beard, bushy white eyebrows, a squashed brown felt hat, a faded green flannel shirt, braces and a tiny painted pickaxe, standing stiffly beside the clear plastic window of his pristine cardboard box. His painted face wears a kindly granddad smile while his eyes slide sideways, scheming, at a toy cowgirl climbing down from the shelf.",
+      "notOnPage": [
+        "a white-bearded prospector doll in a blue shirt and a red neckerchief inside a box with a TV-western logo (one film's exact toy)",
+        "a human-sized old man",
+        "the doll torn and broken",
+        "a gun"
+      ],
+      "look": "Design recipe: toy-sized old prospector doll with a woolly white beard, bushy brows, squashed brown hat, faded green flannel shirt, braces, tiny pickaxe; standing stiffly by his pristine boxed window; kindly smile, scheming sideways eyes.",
+      "core": "A grumpy old prospector doll, still in mint condition after decades on a shelf, schemes to keep the whole toy set together for a collector's glass case, and will sabotage any toy who dreams of being played with.",
+      "variants": [
+        "Mint-in-box prospector doll from an old TV-western toy set who schemes to have the whole set sold to a museum",
+        "Skinflint puppet villain of a children's western puppet show who is also the mayor of the puppet town",
+        "Wind-up tin miner who rattles round the toy shelf hoarding everyone's shiny buttons"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Toy_Story_characters",
+        "https://en.wikipedia.org/wiki/Toy_Story_2",
+        "https://en.wikipedia.org/wiki/Howdy_Doody",
+        "note: one body: the green-shirted boxed prospector doll; the film's exact boxed toy is in notOnPage"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A portly, bewhiskered older judge with a bushy grey beard and a fierce squint, in a rumpled black frock coat over a red waistcoat, sitting behind a green-baize poker table that doubles as his bench. He raises a horseshoe to bang down like a gavel, a battered law book open in his other hand. A framed portrait of a glamorous actress hangs on the saloon wall behind him, and a big brown bear dozes at his feet.",
+      "notOnPage": [
+        "a hangman's noose",
+        "a courtroom with a desk and filing cabinets",
+        "a gun aimed at a person",
+        "a cigar"
+      ],
+      "look": "Design recipe: portly bewhiskered older judge with a bushy grey beard and fierce squint; rumpled black frock coat, red waistcoat; behind a green-baize poker table; raising a horseshoe gavel, law book open; an actress's portrait on the wall, a bear dozing at his feet.",
+      "core": "A self-appointed frontier judge holds court in his own saloon with a law book nobody else has read, fines everyone for everything, confiscates the bets on his own trials, and worships a stage actress he has never met.",
+      "variants": [
+        "Self-appointed judge who calls himself the only law for a hundred miles and holds trials between poker hands",
+        "Saloon-keeper judge who renames his saloon after the stage actress he idolises and hangs her portrait over the bar",
+        "Pseudo-judge with a pet bear who fines everyone for silly reasons and is outplayed at his own poker table"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Westerner_(1940_film)",
+        "https://en.wikipedia.org/wiki/The_Life_and_Times_of_Judge_Roy_Bean",
+        "https://en.wikipedia.org/wiki/List_of_Lucky_Luke_comics_albums",
+        "note: one body: the bearded judge at a poker-table bench with a horseshoe gavel and a sleepy bear; the gallows side of the historical judge is in notOnPage"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A tall, lean hired gun dressed entirely in black: a black flat-crowned hat, a long black frock coat, a black waistcoat and a black gun belt with an ivory-handled revolver in its holster. He slowly pulls on a black glove finger by finger, a cold, narrow stare and a thin smile on his lined face, standing at the far end of a sunbaked street. A black hat hangs on a fence post beside him.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a long tan duster with a blue-eyed stare and a family in danger (one film's exact villain scene)",
+        "a lit cigarette",
+        "anyone shot"
+      ],
+      "look": "Design recipe: tall lean hired gun all in black, flat-crowned hat, long frock coat, waistcoat, black gun belt with a holstered ivory-handled revolver; pulling on a black glove finger by finger; cold narrow stare, thin smile; a black hat on a fence post beside him.",
+      "core": "A hired gun dressed head to toe in black rides in for whoever pays most, smiles a slow, cold smile before every stare-down and explains his menace in long, soft speeches that he never quite gets to finish.",
+      "variants": [
+        "Hired gunfighter in black who taunts a hot-tempered homesteader outside the saloon with a slow smile",
+        "Cold gunman in a long duster who works for a railway tycoon and decides he wants the land for himself",
+        "Mercenary in black who tracks a stolen fortune and takes the job and the bribe alike"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shane_(film)",
+        "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West",
+        "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly",
+        "note: one body: the all-black hired gun pulling on a glove; the glove is the family nod"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "A handsome, well-groomed outlaw boss with slicked dark hair, a neat moustache and a confident grin, in a sharp but travel-worn dark suit with a waistcoat, a long coat and a flat-brimmed hat. He stands on a crate with one hand raised in an inspiring gesture and holds up a big map with an X and a dozen crossed-out arrows in the other, while his gang gazes up at him and one partner beside him folds his arms.",
+      "notOnPage": [
+        "a gun aimed at a person",
+        "a burning boat",
+        "a lit cigar",
+        "a gang member hurt"
+      ],
+      "look": "Design recipe: handsome slick-haired outlaw boss with a neat moustache and a confident grin; travel-worn dark suit, waistcoat, long coat, flat-brimmed hat; standing on a crate mid-speech, one hand raised, holding up a map with a dozen crossed-out arrows.",
+      "core": "A charismatic outlaw boss with a silver tongue and a grand philosophy always has one more plan (one more train, one more bank, then they'll all retire somewhere sunny), and every plan is brilliant right up until it collides with reality.",
+      "variants": [
+        "Charismatic gang leader who promises his outlaws one last big job before they all retire somewhere sunny",
+        "Affable, clever, talkative leader of an outlaw gang who robs the same train twice and flees to another country",
+        "Smooth-talking boss who answers every failed robbery with an even grander plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid",
+        "note: one body: the slick gang boss on a crate with the over-annotated map"
+      ]
+    },
+    "N12": {
+      "base": "human",
+      "presentation": "A sleek railroad baron in a tall black top hat, a pinstriped frock coat, a silk waistcoat with a gold watch chain and spats, standing beside a huge map on an easel with a thick red railway line drawn straight through the middle of a little town. He holds a golden railroad spike in one hand and a fat roll of banknotes in the other, smirking, with a private railway car and unfinished tracks ending in the desert behind him.",
+      "notOnPage": [
+        "a man on crutches in a railway carriage (one film's exact tycoon)",
+        "a gun aimed at a person",
+        "a desk covered in paperwork",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: sleek railroad baron in a tall black top hat, pinstriped frock coat, silk waistcoat, gold watch chain, spats; beside a huge easel map with a red railway line through a little town; golden spike and a roll of banknotes; private car and unfinished tracks behind.",
+      "core": "A railroad baron in a top hat has drawn his new line straight through the middle of town on a big map, and schemes, bribes and hires thugs to empty the town before the tracks arrive, while every scheme somehow ends up helping the townsfolk he wants gone.",
+      "variants": [
+        "Scheming territorial official who plans to drive a whole town out so the new railroad can run through it",
+        "Railway tycoon who runs his empire from a private carriage and hires an outlaw who soon stops taking orders",
+        "Ruthless railroad investor who will stop at nothing to push the transcontinental line west on schedule"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blazing_Saddles",
+        "https://allthetropes.org/wiki/Railroad_Baron",
+        "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West",
+        "https://en.wikipedia.org/wiki/Hell_on_Wheels_(TV_series)",
+        "note: one body: the top-hatted baron beside the map with the red line; the map is where a PR's change can be drawn"
+      ]
+    },
+    "N13": {
+      "base": "human",
+      "presentation": "A stiff, unsmiling detective with a heavy moustache in a white straw skimmer hat, a neat dark three-piece suit and a long tan duster, riding a tall grey horse at the head of a small posse of riders in matching skimmers. He peers through a brass spyglass held in one hand, a folded wanted poster in the other, and a long plume of dust trails behind them across the desert.",
+      "notOnPage": [
+        "an agency's eye logo and the words 'we never sleep' (one real agency's trademark)",
+        "a gun aimed at a person",
+        "a badge with a real agency's name",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: stiff unsmiling moustached detective in a white straw skimmer, dark three-piece suit, long tan duster; on a tall grey horse leading a posse in matching skimmers; brass spyglass and folded wanted poster; a long plume of dust behind.",
+      "core": "A relentless detective from a big private agency, hired by the railroad to bring the gang in, is always visible as a dust cloud on the horizon: he never sleeps, never loses the trail and never seems to get any closer.",
+      "variants": [
+        "Elite posse leader in a white straw skimmer hired by a railroad boss to hunt two train robbers across any distance",
+        "Agency detective hired by a wealthy businessman whose train was robbed, who never gives up the gang's trail",
+        "Government agent who forces a reformed outlaw to hunt down his old gang members"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid",
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+        "https://en.wikipedia.org/wiki/List_of_Red_Dead_Redemption_2_characters",
+        "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+        "note: one body: the skimmer-hatted detective with a spyglass and the dust plume; no real agency's name, badge and logo on the page"
+      ]
+    },
+    "N14": {
+      "base": "human",
+      "presentation": "A lanky, flamboyant showman with a waxed handlebar moustache, a tall battered top hat, a loud yellow-and-brown checked suit, a flowered waistcoat and spats, standing on the fold-down stage of a brightly painted red-and-gold wagon covered in big lettering about a miracle cure. He spreads his arms wide and holds up a brown bottle with a fancy label, while an 'old man' in the crowd with a fake beard has thrown away his cane and is dancing a jig.",
+      "notOnPage": [
+        "real medicine logos and brands",
+        "anyone sick and suffering",
+        "a skull-and-crossbones label",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: lanky flamboyant showman with a waxed handlebar moustache, battered top hat, loud yellow-and-brown checked suit, flowered waistcoat, spats; on the fold-down stage of a painted red-and-gold wagon; holding up a brown bottle; a fake-bearded 'old man' dancing in the crowd.",
+      "core": "A silver-tongued travelling showman sells a miracle elixir from the back of a painted wagon, promising it cures everything from baldness to bad luck, and the joke is that it really does work, for exactly one unexpected thing.",
+      "variants": [
+        "Unscrupulous charlatan whose partner disguises himself as a frail old man, swallows the elixir and frolics like a twenty-year-old",
+        "Fast-talking huckster whose 'vitality elixir' really does sharpen a gunfighter's eye",
+        "Aging impresario who tours the towns with a wagon that unfolds into a little stage and trades up to a chicken that does sums"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Lucky_Luke_comics_albums",
+        "https://allthetropes.org/wiki/Snake_Oil_Salesman",
+        "https://en.wikipedia.org/wiki/The_Ballad_of_Buster_Scruggs",
+        "note: one body: the checked-suit showman on a painted wagon stage with a brown bottle; the wagon lettering is where a PR's claim can be written large"
+      ]
+    },
+    "N15": {
+      "base": "animal",
+      "presentation": "A big, sleek desert snake with sandy diamond-patterned scales, coiled high so its head is above the small townsfolk, wearing a black flat-crowned hat. Its tail rattle is raised and buzzing with little motion lines, its dark slit eyes are half closed and a slow forked-tongue smile curls across its face as it looms over a tiny mouse townsperson who holds up a sign.",
+      "notOnPage": [
+        "a rattle shaped like a machine gun, and a gun aimed at anyone (one film's exact snake)",
+        "a snake swallowing anyone",
+        "an aristocratic cat in a top hat and monocle with a spider henchman (one film's exact villain)",
+        "a human body with a snake head"
+      ],
+      "look": "Design recipe: big sleek sandy diamond-patterned desert snake coiled high above the small townsfolk, in a black flat-crowned hat; tail rattle raised and buzzing; half-closed slit eyes and a slow forked-tongue smile; looming over a tiny mouse townsperson.",
+      "core": "A big, sly predator in outlaw finery looks at the small critters of the desert town like a buffet, runs the local rackets with silky manners, and is always one bite away from dinner and one trick away from being outwitted by the smallest townsfolk.",
+      "variants": [
+        "Gunslinging snake summoned by the crooked mayor to run a bluffing sheriff out of town",
+        "Aristocratic cat who tricks a town of mice into building him a saloon with a giant trap hidden inside",
+        "Hulking lizard enforcer who challenges every newcomer to a duel in the street"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rango_(2011_film)",
+        "https://en.wikipedia.org/wiki/An_American_Tail:_Fievel_Goes_West",
+        "https://allthetropes.org/wiki/Saloon_Owner",
+        "note: one body: the sandy diamond-patterned snake in a black hat; the machine-gun rattle and the monocled cat villain are in notOnPage"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A tall, thin undertaker with a long pale face, a huge friendly grin and a tall black stovepipe hat with a ribbon, in a long black coat, a black waistcoat and white gloves. He stretches a long cloth tape measure between his hands toward a stranger who leans away in alarm, and behind him a shopfront displays a row of empty, upright, polished wooden coffins under a hand-painted sign promising a discount.",
+      "notOnPage": [
+        "a body in a coffin",
+        "a grave with a name on it",
+        "a skull",
+        "a gun aimed at a person"
+      ],
+      "look": "Design recipe: tall thin undertaker with a long pale face and a huge friendly grin; black stovepipe hat, long black coat, waistcoat, white gloves; stretching a tape measure toward an alarmed stranger; empty polished coffins under a discount sign behind.",
+      "core": "The town undertaker is the cheeriest soul in the territory, sizes up every stranger for a coffin with a glance and a tape measure the moment they ride in, and never gets any business, because in this town nobody ever gets hurt.",
+      "variants": [
+        "Cheery coffin-maker who is the only person earning an honest living in a feuding border town",
+        "Undertaker who can tell a newcomer's height at a glance while they are still on horseback",
+        "Pale, grinning undertaker with a pet vulture who shoos away customers who refuse to be measured"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Fistful_of_Dollars",
+        "https://en.wikipedia.org/wiki/Man_with_No_Name",
+        "https://allthetropes.org/wiki/Undertaker",
+        "note: one body: the grinning stovepipe-hatted undertaker with a tape measure; the coffins stay empty"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A short, portly mayor in a tall top hat, a red-white-and-blue sash across a straining waistcoat, a frock coat and a big gold watch chain, standing on a soapbox with a brass speaking trumpet, one finger raised mid-speech. Behind him the townsfolk all raise their hands to vote, and a water trough waits conveniently close by.",
+      "notOnPage": [
+        "an elderly tortoise in a wheelchair (one film's exact mayor)",
+        "a gun aimed at a person",
+        "a cigar",
+        "a desk and a gavel"
+      ],
+      "look": "Design recipe: short portly mayor in a tall top hat, red-white-and-blue sash, straining waistcoat, frock coat, gold watch chain; on a soapbox with a brass speaking trumpet, finger raised; townsfolk raising hands to vote behind; a water trough close by.",
+      "core": "The town's mayor is a pompous, cowardly politician who makes rousing speeches about law and order, calls a town vote to hide, pay up and leave the moment real trouble arrives, and still takes credit for everything once it's over.",
+      "variants": [
+        "Mayor who persuades the townsfolk to vote against helping their own sheriff",
+        "Dim-witted territorial official who appoints whatever new sheriff his scheming adviser suggests",
+        "Elderly desert turtle who is mayor of a parched critter town and secretly controls its water"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Support_Your_Local_Sheriff!",
+        "https://en.wikipedia.org/wiki/Blazing_Saddles",
+        "https://en.wikipedia.org/wiki/Rango_(2011_film)",
+        "https://en.wikipedia.org/wiki/Destry_Rides_Again",
+        "note: one body: the top-hatted, sashed mayor on a soapbox calling a vote"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A small, earnest express-car guard with round spectacles, a neat moustache, a peaked railroad cap and a buttoned dark-blue uniform vest with brass buttons and a polished company badge, standing with his arms spread wide in front of a giant black iron safe inside a wooden express car. Through the open sliding door, outlaws on horseback gallop alongside the moving train, one holding up a stick of dynamite with a fizzing fuse.",
+      "notOnPage": [
+        "a gun aimed at the guard",
+        "the guard hurt in an explosion",
+        "a real railroad company's logo",
+        "a lit cigar"
+      ],
+      "look": "Design recipe: small earnest guard with round spectacles, neat moustache, peaked railroad cap, brass-buttoned dark-blue vest, polished badge; arms spread in front of a giant black iron safe in a wooden express car; outlaws galloping alongside outside the open door, one with a fizzing stick of dynamite.",
+      "core": "The railroad's express-car guard is a small, earnest, utterly loyal company man who will not open the safe for anyone (not robbers, not dynamite, not his own boss without the proper word), and keeps his post with a proud little speech while the car comes apart around him.",
+      "variants": [
+        "Devoted railroad employee in the express car who refuses to open the safe for the same gang twice",
+        "Strongbox guard on the stagecoach roof who insists on a written receipt from the robbers",
+        "Earnest express agent who swallows the safe's combination rather than hand it over"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Furth",
+        "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid",
+        "https://en.wikipedia.org/wiki/For_a_Few_Dollars_More",
+        "note: one body: the spectacled guard spread in front of the giant safe; confidence is medium because only one anchor is a guard character and the second supports the unopenable safe"
+      ]
+    }
+  }
+}

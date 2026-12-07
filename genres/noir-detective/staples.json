@@ -1,0 +1,1731 @@
+[
+  {
+    "id": "client-walks-in",
+    "name": "The client walks in",
+    "what": "A stranger in a good coat pushes through the frosted-glass door of the shabby office with a job, a cash retainer and a story that doesn't quite add up, and the detective takes the case anyway.",
+    "cues": [
+      "a silhouette behind a frosted-glass door with the agency's name painted on it",
+      "the detective's feet sliding off the desk",
+      "a fat envelope of cash set on the blotter",
+      "rain dripping from the client's hat brim"
+    ],
+    "jokeHandles": [
+      "in panel 1 the client swears it's 'a tiny one-line change'; in the last panel the office wall is covered with the eleven services that one line touches",
+      "the client asks if the detective can start right away, and he says, dry, that he's been waiting since Tuesday for a ticket with a description",
+      "the secretary lays the client's story next to the original issue, and they don't match",
+      "the retainer turns out to be paid in story points"
+    ],
+    "topics": [
+      "feature request*",
+      "customer request*",
+      "user story",
+      "user stories",
+      "ticket*",
+      "requirement*",
+      "spec",
+      "specification*",
+      "new feature*",
+      "kickoff",
+      "scoping",
+      "proposal*"
+    ],
+    "series": [
+      "The Maltese Falcon (1941)",
+      "The Big Sleep (1946)",
+      "Chinatown (1974)",
+      "Who Framed Roger Rabbit (1988)",
+      "Blacksad"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Femme_Fatale",
+      "https://allthetropes.org/wiki/Hardboiled_Detective",
+      "https://en.wikipedia.org/wiki/Chinatown_(1974_film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ]
+  },
+  {
+    "id": "rain-narration",
+    "name": "The narration over the rain",
+    "what": "The detective's world-weary voice-over rolls across a rain-lashed city, describing the weather, his mood and the case in one long gloomy simile.",
+    "cues": [
+      "caption boxes stacked over a rain-slick street",
+      "rain streaming down the office window",
+      "a neon sign reflected in a puddle",
+      "the detective's silhouette at the window, hat brim low"
+    ],
+    "jokeHandles": [
+      "in panel 1 the narration says the rain will wash nothing clean; in the last panel the sun is out and the narrator is still describing rain, like docs that still describe last year's API",
+      "the narrator spends three captions on the weather, and his partner says, dry, that the README was supposed to explain how to install it",
+      "every caption is longer than the panel it sits in, like a commit message with more prose than code",
+      "the narration describes the bug in such moody metaphors that nobody can tell which file it's in"
+    ],
+    "topics": [
+      "readme*",
+      "docs",
+      "documentation",
+      "comment*",
+      "docstring*",
+      "changelog*",
+      "release notes",
+      "explain*",
+      "narrat*",
+      "description",
+      "verbose",
+      "wording"
+    ],
+    "series": [
+      "Double Indemnity (1944)",
+      "Farewell, My Lovely (1975)",
+      "Sin City",
+      "Max Payne"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Weather_Report_Narration",
+      "https://allthetropes.org/wiki/Private_Eye_Monologue",
+      "https://allthetropes.org/wiki/Empathic_Environment"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "stakeout",
+    "name": "The stakeout",
+    "what": "Two detectives sit all night in a parked car across from the suspect's building, drinking cold coffee and eating soggy sandwiches, waiting for one light to come on.",
+    "cues": [
+      "two detectives slumped low in a parked sedan at night",
+      "coffee cups and sandwich wrappers piled on the dashboard",
+      "binoculars trained on one lit window",
+      "the dashboard clock creeping toward 4 a.m."
+    ],
+    "jokeHandles": [
+      "in panel 1 the partners settle in to watch the door for a single event; in the last panel they're asleep, and the event fired hours ago and logged itself politely to a channel nobody watches",
+      "after six hours of staring at the window, one detective says, dry, that a webhook would have called them",
+      "they check the window every thirty seconds until the suspect calls the police about the car outside",
+      "the stakeout finally pays off, and it's the cleaning crew running the nightly job"
+    ],
+    "topics": [
+      "poll*",
+      "watch*",
+      "monitor*",
+      "wait*",
+      "timeout*",
+      "long poll*",
+      "heartbeat*",
+      "idle",
+      "observer*",
+      "listener*",
+      "subscribe*",
+      "busy-wait*"
+    ],
+    "series": [
+      "Dragnet",
+      "The Wire",
+      "L.A. Confidential (1997)",
+      "Stakeout (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Stakeout"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ]
+  },
+  {
+    "id": "the-tail",
+    "name": "Tailing the suspect across the city",
+    "what": "The detective follows a suspect on foot and by car across the whole city, ducking behind newspapers and lampposts, never quite sure he isn't the one being followed.",
+    "cues": [
+      "a detective peeking over a newspaper on a street corner",
+      "a suspect glancing back under a streetlamp",
+      "a car with its headlights off rolling behind a taxi",
+      "a dotted route of footprints across a city map"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective starts tailing one request across the city; in the last panel the trail leads straight back into his own office, and the bug was in the service that started the trace",
+      "he hides behind a newspaper with eyeholes cut in it, and the suspect says, dry, that he could just add a request ID",
+      "the tail passes through so many hops the detective has to stop and ask for directions at every proxy",
+      "halfway across town the suspect starts following the detective instead"
+    ],
+    "topics": [
+      "trac*",
+      "tracing",
+      "span*",
+      "follow*",
+      "breadcrumb*",
+      "request id*",
+      "correlation id*",
+      "telemetry",
+      "propagat*",
+      "redirect*",
+      "hop*",
+      "call chain"
+    ],
+    "series": [
+      "Vertigo (1958)",
+      "Chinatown (1974)",
+      "The Third Man (1949)",
+      "L.A. Noire"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vertigo_(film)",
+      "https://en.wikipedia.org/wiki/Chinatown_(1974_film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P04",
+      "P11",
+      "P40"
+    ]
+  },
+  {
+    "id": "informant-shakedown",
+    "name": "Shaking down the informant",
+    "what": "The detective corners a jittery small-time informant in a pool hall or a back alley and leans on him, with cash or a stern look, until he coughs up a name.",
+    "cues": [
+      "a jittery informant in a loud checked suit backed against a brick wall",
+      "a folded banknote held out between two fingers",
+      "a pool table in a dim back room",
+      "the informant glancing both ways before he whispers"
+    ],
+    "jokeHandles": [
+      "in panel 1 the informant swears he knows nothing and asks for a twenty; in the last panel he's handed over the whole schema for another twenty, an API that only returns data on the premium tier",
+      "the informant finally gives up a name, and the detective says, dry, that it's the same name the error message printed an hour ago",
+      "every question costs a fresh bill, like an API metered per call",
+      "the informant only answers in paginated whispers, twenty results at a time"
+    ],
+    "topics": [
+      "api call*",
+      "third-party api",
+      "external api",
+      "rate limit*",
+      "quota*",
+      "paginat*",
+      "fetch*",
+      "scrap*",
+      "upstream api",
+      "webhook*",
+      "metered",
+      "throttl*"
+    ],
+    "series": [
+      "The Wire",
+      "Sin City",
+      "Starsky & Hutch",
+      "L.A. Noire"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Informant",
+      "https://allthetropes.org/wiki/The_Stool_Pigeon"
+    ],
+    "suits": [
+      "P04",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P10"
+    ]
+  },
+  {
+    "id": "double-cross",
+    "name": "The double-cross",
+    "what": "The partner, the client or the dame the detective trusted turns out to have been working for the other side all along, and the deal falls apart at the exchange.",
+    "cues": [
+      "two hands shaking across a table, one set of fingers crossed behind a back",
+      "a briefcase swapped for an identical one under the table",
+      "a smirking accomplice stepping out from behind a pillar",
+      "the detective opening a suitcase full of cut-up newspaper"
+    ],
+    "jokeHandles": [
+      "in panel 1 the partner shakes hands on a stable interface; in the last panel he hands over the new version with every method renamed, a breaking change in a minor release",
+      "the dame confesses she was working for the other side all along, and the detective says, dry, that he read the changelog",
+      "everyone at the exchange double-crosses everyone else, and the only thing left on the table is the original bug",
+      "the trusted dependency switches its license overnight"
+    ],
+    "topics": [
+      "breaking change*",
+      "backward*",
+      "incompatib*",
+      "api change*",
+      "semver",
+      "major version",
+      "deprecat*",
+      "contract*",
+      "dependency update*",
+      "upgrade*",
+      "license change*",
+      "regress*"
+    ],
+    "series": [
+      "The Maltese Falcon (1941)",
+      "Double Indemnity (1944)",
+      "The Lady from Shanghai (1947)",
+      "The Usual Suspects (1995)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Maltese_Falcon",
+      "https://allthetropes.org/wiki/Double_Indemnity",
+      "https://allthetropes.org/wiki/Femme_Fatale"
+    ],
+    "suits": [
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "N03",
+      "N19",
+      "N27",
+      "N15"
+    ]
+  },
+  {
+    "id": "red-herring",
+    "name": "The red herring",
+    "what": "A loud, convincing clue sends the detective charging off in completely the wrong direction, while the real answer sits quietly in plain sight.",
+    "cues": [
+      "a big flashing clue with an arrow pointing one way",
+      "the detective sprinting off after it",
+      "the real culprit waving from the opposite edge of the panel",
+      "an actual red fish on a plate"
+    ],
+    "jokeHandles": [
+      "in panel 1 a scary warning flashes at the top of the logs; in the last panel the detective learns it has printed harmlessly for three years, and the real error was the quiet line underneath",
+      "the team spends a day chasing a misleading stack trace, and the newest engineer says, dry, that the error message had the filename in it",
+      "the red herring is so convincing the detective files a bug report against it",
+      "everyone agrees it's DNS, and for once it isn't"
+    ],
+    "topics": [
+      "misleading",
+      "false positive*",
+      "spurious",
+      "noise",
+      "noisy",
+      "warning*",
+      "log noise",
+      "wrong error",
+      "misdiagnos*",
+      "unrelated",
+      "confusing error*",
+      "symptom*"
+    ],
+    "series": [
+      "Clue (1985)",
+      "Murder on the Orient Express",
+      "Columbo",
+      "Knives Out (2019)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Red_Herring",
+      "https://en.wikiquote.org/wiki/Clue_(film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ]
+  },
+  {
+    "id": "frame-up",
+    "name": "The frame-up",
+    "what": "Someone plants the evidence so neatly that an innocent party, often the detective himself, gets pinned for something he didn't do and has to clear his name.",
+    "cues": [
+      "a giant gilded picture frame drawn around a bewildered suspect",
+      "a gloved hand slipping evidence into a coat pocket",
+      "a wanted poster with the hero's face on it",
+      "the real culprit tiptoeing out of frame"
+    ],
+    "jokeHandles": [
+      "in panel 1 a gloved hand slips one commit into the hero's branch; in the last panel blame points at the hero, until he shows his signed commits and the glove belongs to the auto-formatter",
+      "the hero insists he didn't break the build, and the reviewer says, dry, that git blame disagrees",
+      "the toon was framed by a merge bot that rewrote the author line",
+      "to clear his name he has to bisect forty commits by flashlight"
+    ],
+    "topics": [
+      "blame",
+      "git blame",
+      "wrong author",
+      "misattribut*",
+      "bisect*",
+      "attribution",
+      "author*",
+      "co-author*",
+      "signed commit*",
+      "provenance",
+      "false accus*",
+      "who broke"
+    ],
+    "series": [
+      "Who Framed Roger Rabbit (1988)",
+      "Touch of Evil (1958)",
+      "Sin City",
+      "Law & Order"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Frame-Up",
+      "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+      "https://en.wikipedia.org/wiki/Touch_of_Evil"
+    ],
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "N02",
+      "M12",
+      "M23",
+      "M24"
+    ]
+  },
+  {
+    "id": "locked-room",
+    "name": "The locked-room mystery",
+    "what": "The crime happened in a room bolted from the inside with no way in or out, and the detective has to work out how anyone could have done it.",
+    "cues": [
+      "a heavy door bolted from the inside",
+      "a key still in the lock on the inside",
+      "a detective measuring a tiny window with his fingers",
+      "a ring of baffled inspectors in the hallway"
+    ],
+    "jokeHandles": [
+      "in panel 1 the sandboxed process has no network and no keys; in the last panel the detective finds the one open port, the debug endpoint someone left in 'temporarily'",
+      "the inspector declares the container perfectly sealed, and the detective says, dry, that it's been writing to the host disk the whole time",
+      "the detective cracks it by reading the permissions file, which nobody had opened",
+      "the culprit got in through the air vent nobody documented"
+    ],
+    "topics": [
+      "sandbox*",
+      "isolat*",
+      "permission*",
+      "access denied",
+      "forbidden",
+      "403",
+      "encapsulat*",
+      "private",
+      "scope*",
+      "container*",
+      "unreachable",
+      "jail*"
+    ],
+    "series": [
+      "Sherlock Holmes (The Speckled Band)",
+      "Ellery Queen",
+      "Jonathan Creek",
+      "Detective Conan"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Locked_Room_Mystery"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ]
+  },
+  {
+    "id": "interrogation-lamp",
+    "name": "The interrogation under the lamp",
+    "what": "The suspect sits under a single harsh lamp in a bare room while the detectives circle, ask the same question twenty different ways and wait for the story to crack.",
+    "cues": [
+      "a single hanging lamp over a metal table",
+      "a sweating suspect in a rumpled suit",
+      "a detective leaning on the table with his sleeves rolled up",
+      "a one-way mirror with shadowy watchers behind it"
+    ],
+    "jokeHandles": [
+      "in panel 1 the suspect process insists it exited cleanly; in the last panel, under the debugger's lamp, it admits it swallowed the exception on line 12",
+      "the detective asks the same question twenty ways, and the suspect says, dry, that he could just read the stack trace",
+      "they shine the lamp on the function and it blurts out its life story at every log level at once",
+      "the one-way mirror is a log viewer, and the whole team is watching"
+    ],
+    "topics": [
+      "debug*",
+      "breakpoint*",
+      "inspect*",
+      "introspect*",
+      "repl",
+      "stack trace*",
+      "step through",
+      "debugger",
+      "gdb",
+      "pdb",
+      "probe*",
+      "interrogat*"
+    ],
+    "series": [
+      "L.A. Noire",
+      "The Usual Suspects (1995)",
+      "True Detective",
+      "Dragnet"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Perp_Sweating",
+      "https://en.wikipedia.org/wiki/L.A._Noire"
+    ],
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21",
+      "N02",
+      "M12",
+      "M23"
+    ]
+  },
+  {
+    "id": "good-cop-bad-cop",
+    "name": "Good cop, bad cop",
+    "what": "One detective rages, slams the table and threatens; then his partner slides over a coffee and a sympathetic smile, and the suspect tells the nice one everything.",
+    "cues": [
+      "one detective pounding the table and shouting",
+      "his partner offering a paper cup of coffee",
+      "a suspect looking from one to the other",
+      "INTERROGATION stenciled on the door glass"
+    ],
+    "jokeHandles": [
+      "in panel 1 the strict reviewer leaves forty angry comments; in the last panel the friendly reviewer gets the fix merged with one gentle question, and the two of them high-five in the hallway",
+      "the bad cop threatens to block the merge, and the good cop says, dry, that he'll approve it if they just add one test",
+      "they swap roles mid-review and both forget which one they are",
+      "the linter plays bad cop at full volume while the formatter quietly fixes everything"
+    ],
+    "topics": [
+      "code review*",
+      "reviewer*",
+      "nit*",
+      "request changes",
+      "approv*",
+      "strict*",
+      "lenient",
+      "lint*",
+      "pedantic",
+      "feedback",
+      "two reviewers",
+      "blocking comment*"
+    ],
+    "series": [
+      "L.A. Confidential (1997)",
+      "The Wire",
+      "Law & Order"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Good_Cop,_Bad_Cop"
+    ],
+    "suits": [
+      "N01",
+      "M11",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "M09",
+      "N22"
+    ]
+  },
+  {
+    "id": "evidence-board",
+    "name": "The evidence board",
+    "what": "Photos, maps, clippings and receipts are pinned to a wall and joined with red string until the pattern, or the detective's sanity, finally gives.",
+    "cues": [
+      "a corkboard crammed with photos and clippings",
+      "red string zigzagging between pins",
+      "a detective with sleeves rolled up adding one more pin",
+      "coffee cups piled on the floor beneath it"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective pins up a single failing test; in the last panel red string runs from it to every service in the company and ends at one expired certificate in the middle",
+      "the detective unveils his wall of red string, and his partner says, dry, that the dependency-graph tool draws this automatically",
+      "the board gets so tangled they need a second board just for the string",
+      "the culprit is the one photo with no string attached"
+    ],
+    "topics": [
+      "diagram*",
+      "dependency graph",
+      "architecture",
+      "graph*",
+      "visuali*",
+      "correlat*",
+      "call graph",
+      "flowchart*",
+      "mind map",
+      "dependency map",
+      "topology",
+      "big picture"
+    ],
+    "series": [
+      "It's Always Sunny in Philadelphia",
+      "The Wire",
+      "True Detective"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/String_Theory",
+      "https://knowyourmeme.com/memes/pepe-silvia"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P04",
+      "P01"
+    ]
+  },
+  {
+    "id": "drawing-room-reveal",
+    "name": "The drawing-room reveal",
+    "what": "The detective gathers every suspect in the drawing room, walks through the case one clue at a time, and names the culprit only at the very end.",
+    "cues": [
+      "suspects seated in armchairs around a grand drawing room",
+      "the detective pacing before a crackling fireplace",
+      "a butler at the door with a tray",
+      "every face turning toward one person"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective notices one odd timestamp on a pinned-up log; in the last panel, after an hour of summing up, he points at the cron job that wrote it",
+      "the detective gathers everyone for the postmortem reveal, and the newest engineer says, dry, that it was in the first message of the incident channel",
+      "the summation runs so long the suspects order dinner",
+      "the culprit confesses the moment the detective says the word 'timestamps'"
+    ],
+    "topics": [
+      "postmortem*",
+      "post-mortem*",
+      "root cause analysis",
+      "rca",
+      "incident report*",
+      "retrospective*",
+      "write-up",
+      "summary",
+      "findings",
+      "conclusion*",
+      "walkthrough",
+      "explanation"
+    ],
+    "series": [
+      "Hercule Poirot",
+      "The Thin Man (1934)",
+      "Knives Out (2019)",
+      "Clue (1985)",
+      "Detective Conan"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Summation",
+      "https://en.wikipedia.org/wiki/The_Thin_Man_(film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ]
+  },
+  {
+    "id": "fall-guy",
+    "name": "The fall guy",
+    "what": "The real culprit sets up some hapless sap to take the blame, and the detective has to prove the patsy is only a decoy.",
+    "cues": [
+      "a hapless man in a cheap suit holding a bag he's never seen before",
+      "a big arrow sign pointing at him",
+      "the real crook tipping his hat in the background",
+      "a police wagon waiting at the curb"
+    ],
+    "jokeHandles": [
+      "in panel 1 everyone blames the flaky test; in the last panel the detective shows the test was just the fall guy, set up by a race condition in the code it was testing",
+      "the patsy protests he's only a mock object, and the detective says, dry, that's exactly why he looked so convincing",
+      "the fall guy turns out to be a stub that returns true no matter what you ask it",
+      "the crook leaves a forged confession signed by the linter"
+    ],
+    "topics": [
+      "scapegoat*",
+      "mock*",
+      "stub*",
+      "test double*",
+      "fake*",
+      "dummy",
+      "placeholder*",
+      "decoy",
+      "shim*",
+      "wrapper*",
+      "proxy object*",
+      "patsy"
+    ],
+    "series": [
+      "The Maltese Falcon (1941)",
+      "Double Indemnity (1944)",
+      "The Usual Suspects (1995)",
+      "Who Framed Roger Rabbit (1988)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fall_Guy"
+    ],
+    "suits": [
+      "P04",
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "M09",
+      "N22",
+      "P21"
+    ]
+  },
+  {
+    "id": "broken-alibi",
+    "name": "The alibi that doesn't hold",
+    "what": "The suspect has a perfect alibi, a ticket stub, a witness, a timestamp, until the detective finds the one detail that proves it can't be true.",
+    "cues": [
+      "a suspect waving a ticket stub",
+      "a detective holding the stub up beside a wall clock",
+      "a calendar with one date circled in red",
+      "a witness looking nervously away"
+    ],
+    "jokeHandles": [
+      "in panel 1 the suspect proudly shows a green test run as his alibi; in the last panel the detective points out the test was skipped and never ran at all",
+      "the suspect says CI passed, and the detective says, dry, that CI passes beautifully when there are zero tests",
+      "the alibi's timestamp turns out to be in a different time zone",
+      "the witness who vouches for him is a mock that agrees with everything"
+    ],
+    "topics": [
+      "passing test*",
+      "green build",
+      "false pass*",
+      "skipped test*",
+      "test skip",
+      "never ran",
+      "coverage",
+      "vacuous*",
+      "ci passed",
+      "always pass*",
+      "timestamp*",
+      "timezone*"
+    ],
+    "series": [
+      "Columbo",
+      "Murder on the Orient Express",
+      "Strangers on a Train (1951)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alibi",
+      "https://allthetropes.org/wiki/Reverse_Whodunnit",
+      "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express"
+    ],
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01"
+    ]
+  },
+  {
+    "id": "dying-clue",
+    "name": "The cryptic last clue",
+    "what": "The missing person's last act before vanishing was a cryptic message, a scrawled letter, half a word, an odd arrangement of objects, and the whole case turns on decoding it.",
+    "cues": [
+      "a half-finished word scrawled on a notepad",
+      "a toppled chess piece pointing at one bookshelf",
+      "a detective squinting at a single scribbled letter",
+      "a magnifying glass hovering over the scrawl"
+    ],
+    "jokeHandles": [
+      "in panel 1 the crashed process leaves one cryptic word in the log; in the last panel the detective realizes it was never a clue, just a log message truncated at eight characters",
+      "the process's last words are 'segmentation fault', and the detective says, dry, that it could have been a little more specific",
+      "the team spends a day decoding the final message, which turns out to be the default error string",
+      "the server's last act was writing the culprit's commit hash into the core dump"
+    ],
+    "topics": [
+      "last log*",
+      "crash log*",
+      "error message*",
+      "panic*",
+      "segfault*",
+      "core dump*",
+      "exit code*",
+      "fatal*",
+      "abort*",
+      "truncat*",
+      "last words",
+      "crash*"
+    ],
+    "series": [
+      "Citizen Kane (1941)",
+      "Ellery Queen",
+      "Detective Conan",
+      "Sherlock Holmes"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Dying_Clue",
+      "https://en.wikipedia.org/wiki/Citizen_Kane"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ]
+  },
+  {
+    "id": "crooked-commissioner",
+    "name": "The crooked commissioner",
+    "what": "The man at the top of the police department is on the crime boss's payroll, burying evidence, reassigning honest cops and calling it procedure.",
+    "cues": [
+      "a commissioner in a gold-braided cap pocketing an envelope",
+      "the crime boss's shadow on the frosted glass of the next room",
+      "a case file stamped CLOSED dropped in a wastebasket",
+      "an honest detective glaring from the doorway"
+    ],
+    "jokeHandles": [
+      "in panel 1 the commissioner promises every change goes through review; in the last panel he force-pushes straight to main with an admin override and calls it procedure",
+      "the commissioner closes the bug as 'won't fix', and the detective says, dry, that it's the commissioner's bug",
+      "the commissioner disables the failing check rather than fix what it caught",
+      "every honest cop who opens the ticket gets reassigned to documentation"
+    ],
+    "topics": [
+      "admin*",
+      "sudo",
+      "root access",
+      "privilege*",
+      "bypass*",
+      "override*",
+      "force push*",
+      "superuser",
+      "escalat*",
+      "skip review",
+      "no-verify",
+      "branch protection"
+    ],
+    "series": [
+      "L.A. Confidential (1997)",
+      "Touch of Evil (1958)",
+      "Sin City",
+      "Serpico (1973)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Dirty_Cop",
+      "https://en.wikipedia.org/wiki/L.A._Confidential_(film)",
+      "https://en.wikipedia.org/wiki/Touch_of_Evil"
+    ],
+    "suits": [
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "N03",
+      "N19",
+      "N27",
+      "N15"
+    ]
+  },
+  {
+    "id": "jazz-club-night",
+    "name": "The long night at the jazz club",
+    "what": "The case drifts into a hazy, blue-lit waterfront jazz club where the singer knows more than she sings, the bartender hears everything, and nobody goes home before dawn.",
+    "cues": [
+      "a singer in a satin gown at a vintage microphone",
+      "a jazz trio under a single spotlight",
+      "a bartender polishing a glass and listening",
+      "the detective at a corner table nursing a drink"
+    ],
+    "jokeHandles": [
+      "in panel 1 the singer hums a melody with one wrong note in it; in the last panel the detective realizes that note is the off-by-one in the overnight batch job",
+      "the detective asks the bartender when the job runs, and he says, dry, that it runs at 3 a.m. every night, and so does the trouble",
+      "the band plays until the nightly build finishes, which is never",
+      "the club's 2 a.m. set is the maintenance window, and the whole band is on call"
+    ],
+    "topics": [
+      "late night",
+      "overnight",
+      "nightly",
+      "cron*",
+      "batch job*",
+      "night build*",
+      "after hours",
+      "on-call",
+      "pager*",
+      "3am",
+      "midnight",
+      "maintenance window"
+    ],
+    "series": [
+      "Peter Gunn",
+      "Who Framed Roger Rabbit (1988)",
+      "Gilda (1946)",
+      "Grim Fandango"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Gunn",
+      "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+      "https://en.wikipedia.org/wiki/Put_the_Blame_on_Mame",
+      "https://en.wikipedia.org/wiki/Grim_Fandango"
+    ],
+    "suits": [
+      "P09",
+      "P10",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "bigger-case",
+    "name": "The case that was about something else all along",
+    "what": "A simple job, a cheating spouse or a small blackmail note, keeps unravelling until it's about stolen water, a land grab or the people who really run the town.",
+    "cues": [
+      "a detective holding one small photograph",
+      "a giant city map behind him bristling with pins",
+      "a water main gushing into a dry riverbed",
+      "a powerful old man smiling behind an enormous desk"
+    ],
+    "jokeHandles": [
+      "in panel 1 the ticket says 'fix a typo in the footer'; in the last panel the detective is rewriting the entire auth system, and the typo is still there",
+      "the client asks how a typo became a database migration, and the detective says, dry, that everything is connected to the user table",
+      "each small clue opens a bigger door, until the last door opens onto the original, untouched typo",
+      "the detective exposes the whole conspiracy, and the client only wanted the photo back"
+    ],
+    "topics": [
+      "scope creep",
+      "rewrite*",
+      "refactor*",
+      "yak shav*",
+      "rabbit hole",
+      "turned out",
+      "larger change",
+      "follow-up*",
+      "while i was here",
+      "drive-by",
+      "unexpected*",
+      "snowball*"
+    ],
+    "series": [
+      "Chinatown (1974)",
+      "The Big Sleep (1946)",
+      "L.A. Confidential (1997)",
+      "Brick (2005)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chinatown_(1974_film)",
+      "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N03",
+      "N19",
+      "N27",
+      "N15"
+    ]
+  },
+  {
+    "id": "everyone-wants-the-statuette",
+    "name": "Everyone wants the statuette",
+    "what": "Every crook in town is chasing the same small object, a statuette, a key or a box, and nobody can agree what it's worth or even what it is.",
+    "cues": [
+      "a black bird statuette wrapped in newspaper",
+      "four crooks grabbing at the same parcel",
+      "the detective holding it just out of reach",
+      "a luggage claim ticket for the parcel"
+    ],
+    "jokeHandles": [
+      "in panel 1 every team is fighting over one secret API key; in the last panel the detective reveals it was rotated last week and none of them noticed",
+      "the crooks demand to know what's in the box, and the detective says, dry, that it's the build artifact everyone forgot to version",
+      "they finally pry the parcel open and find a 404 page",
+      "the statuette changes hands every panel, like a lock nobody ever releases"
+    ],
+    "topics": [
+      "secret*",
+      "credential*",
+      "api key*",
+      "token*",
+      "artifact*",
+      "binary",
+      "blob*",
+      "golden file*",
+      "release artifact*",
+      "lock*",
+      "mutex*",
+      "ownership"
+    ],
+    "series": [
+      "The Maltese Falcon (1941)",
+      "Kiss Me Deadly (1955)",
+      "The Big Lebowski (1998)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/MacGuffin",
+      "https://en.wikipedia.org/wiki/Kiss_Me_Deadly"
+    ],
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ]
+  },
+  {
+    "id": "police-lineup",
+    "name": "The police lineup",
+    "what": "A row of suspects stands against a height chart under harsh lights while a nervous witness behind the glass tries to pick the right one.",
+    "cues": [
+      "five suspects against a wall marked with height lines",
+      "numbered cards held at chest height",
+      "a nervous witness behind one-way glass",
+      "a detective murmuring 'take your time'"
+    ],
+    "jokeHandles": [
+      "in panel 1 five near-identical config files line up for the witness; in the last panel she picks number three, and all five turn out to be the same file with different whitespace",
+      "the witness says they all look alike, and the detective says, dry, that's because they were all copy-pasted",
+      "the suspects keep stepping forward out of order, like an unstable sort",
+      "the witness picks the benchmark winner, which is the only one with caching switched on"
+    ],
+    "topics": [
+      "compar*",
+      "diff*",
+      "candidate*",
+      "select*",
+      "choose*",
+      "a b",
+      "benchmark*",
+      "ranking",
+      "sort*",
+      "shortlist",
+      "side by side",
+      "duplicate*"
+    ],
+    "series": [
+      "The Usual Suspects (1995)",
+      "The Wire",
+      "Law & Order"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Police_Lineup",
+      "https://en.wikipedia.org/wiki/The_Usual_Suspects"
+    ],
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "N01",
+      "M11",
+      "P04"
+    ]
+  },
+  {
+    "id": "tossed-office",
+    "name": "The office has been tossed",
+    "what": "The detective comes back to find his office turned upside down, drawers dumped and files everywhere, by someone hunting for a thing he doesn't know he has.",
+    "cues": [
+      "an office with every drawer yanked out",
+      "papers still drifting through the air",
+      "an overturned filing cabinet",
+      "the detective in the doorway with his hat still on"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective's tidy repo has one neat folder per module; in the last panel, after the big reorganization, every file has moved, and the thing they were hunting is still in the one file nobody touched",
+      "his partner surveys the wreckage and says, dry, that it looks like the last refactor",
+      "the intruder tidied up after himself and left a style guide on the desk",
+      "the detective finds the clue by grepping the wreckage"
+    ],
+    "topics": [
+      "reorganiz*",
+      "restructur*",
+      "moved files",
+      "file layout",
+      "directory structure",
+      "folder*",
+      "cleanup",
+      "clean up",
+      "rename*",
+      "relocat*",
+      "mess*",
+      "clutter*"
+    ],
+    "series": [
+      "The Big Sleep (1946)",
+      "Chinatown (1974)",
+      "The Long Goodbye (1973)",
+      "Who Framed Roger Rabbit (1988)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Ransacked_Room"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01"
+    ]
+  },
+  {
+    "id": "badge-on-the-desk",
+    "name": "Badge and gun on my desk",
+    "what": "The furious captain takes the maverick detective off the case and demands his badge, which of course doesn't stop him working the case anyway.",
+    "cues": [
+      "a red-faced captain jabbing a finger at his desk",
+      "a badge slapped down on the blotter",
+      "the detective strolling out the door unbothered",
+      "a huge 'You're off the case!' speech bubble"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain revokes the detective's merge rights; in the last panel the detective has solved the case anyway with read-only access and a very good grep",
+      "the captain tells him he's off the case, and the detective says, dry, that his access token expires in thirty days anyway",
+      "the captain hands the badge back in the last panel with a feature flag taped to it",
+      "the badge turns out to be a session cookie that nobody ever invalidated"
+    ],
+    "topics": [
+      "revok*",
+      "permission*",
+      "access removed",
+      "offboard*",
+      "deactivat*",
+      "disable*",
+      "suspend*",
+      "kill switch",
+      "feature flag*",
+      "token revok*",
+      "rotate*",
+      "logout"
+    ],
+    "series": [
+      "Dirty Harry (1971)",
+      "Dragnet",
+      "Dick Tracy",
+      "L.A. Confidential (1997)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Turn_in_Your_Badge"
+    ],
+    "suits": [
+      "N01",
+      "M11",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "M01",
+      "M02"
+    ]
+  },
+  {
+    "id": "spinning-headline",
+    "name": "The spinning headline",
+    "what": "Newspaper front pages spin toward the camera one after another, each headline screaming the latest twist in the case.",
+    "cues": [
+      "a newspaper spinning toward the viewer",
+      "a giant headline in bold block letters",
+      "a newsboy shouting 'Extra! Extra!'",
+      "a printing press roaring in the background"
+    ],
+    "jokeHandles": [
+      "in panel 1 the headline screams 'NEW FEATURE LAUNCHES'; in the last panel the spinning headline reads 'FEATURE ROLLED BACK' in the very same giant type",
+      "the newsboy shouts that the release is out, and the editor says, dry, that the changelog was written after the fact",
+      "the headlines spin so fast the version numbers blur together",
+      "page six has the real story: a one-line fix nobody announced"
+    ],
+    "topics": [
+      "release*",
+      "announce*",
+      "changelog",
+      "release notes",
+      "version bump",
+      "launch*",
+      "publish*",
+      "blog post",
+      "press release",
+      "headline",
+      "news",
+      "newsletter"
+    ],
+    "series": [
+      "Citizen Kane (1941)",
+      "The Naked City (1948)",
+      "L.A. Confidential (1997)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Spinning_Paper",
+      "https://en.wikipedia.org/wiki/Citizen_Kane"
+    ],
+    "suits": [
+      "M10",
+      "N03",
+      "N19",
+      "N27",
+      "N15"
+    ]
+  },
+  {
+    "id": "matchbook-clue",
+    "name": "The matchbook from the nightclub",
+    "what": "A matchbook found at the scene, printed with the name of a nightclub, tells the detective exactly where to go next.",
+    "cues": [
+      "a matchbook with a nightclub's name in curly script",
+      "a detective's fingers turning it over",
+      "the matching neon sign glowing across town",
+      "an address scribbled inside the cover"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective finds a stray header on the failing request; in the last panel he walks into the one service that sets that header and finds the bug sitting at the bar",
+      "the suspect claims he's never been near that server, and the detective says, dry, that his user agent says otherwise",
+      "every matchbook in the case comes from the same staging environment",
+      "the address written inside the cover is localhost"
+    ],
+    "topics": [
+      "header*",
+      "user agent",
+      "hostname*",
+      "metadata",
+      "env var*",
+      "environment variable*",
+      "config*",
+      "tag*",
+      "label*",
+      "hint*",
+      "origin",
+      "referer"
+    ],
+    "series": [
+      "Film noir",
+      "Sin City",
+      "Max Payne",
+      "The Untouchables"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Going_by_the_Matchbook"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P10",
+      "P09"
+    ]
+  },
+  {
+    "id": "anonymous-tip",
+    "name": "The anonymous tip from a phone booth",
+    "what": "A muffled voice calling from a phone booth in the rain tips the detective off to a warehouse at midnight, then hangs up before he can ask who's calling.",
+    "cues": [
+      "a figure in a phone booth with rain streaming down the glass",
+      "a hand cupped over the receiver",
+      "the detective's desk phone ringing at midnight",
+      "a dangling receiver buzzing with a dial tone"
+    ],
+    "jokeHandles": [
+      "in panel 1 an anonymous report says 'check the login page'; in the last panel the detective finds the hole, and the tipster turns out to be the security scanner that has been filing it for months",
+      "the voice whispers that there's a bug in the warehouse, and the detective says, dry, that there's always a bug in the warehouse",
+      "the tip arrives with a perfect reproduction case, and the detective distrusts it for being too helpful",
+      "the tipster hangs up right before reading out the stack trace"
+    ],
+    "topics": [
+      "bug report*",
+      "security report*",
+      "vulnerabilit*",
+      "disclosure",
+      "cve*",
+      "reported by",
+      "user report*",
+      "anonymous",
+      "tip-off",
+      "heads-up",
+      "found by",
+      "responsible disclosure"
+    ],
+    "series": [
+      "All the President's Men (1976)",
+      "JFK (1991)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mysterious_Informant"
+    ],
+    "suits": [
+      "P04",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "starts-at-the-end",
+    "name": "The story starts at the end",
+    "what": "The film opens on the disaster, a sedan nose-down in a swimming pool or a confession at midnight, and then rewinds to show exactly how everyone got there.",
+    "cues": [
+      "an opening panel of total disaster",
+      "a caption reading 'Six months earlier...'",
+      "the same characters looking cheerful and clueless",
+      "a calendar flipping backward"
+    ],
+    "jokeHandles": [
+      "in panel 1 production is on fire and the narrator says 'let me back up'; in the last panel the rewind lands on the innocent-looking commit that started it, titled 'small cleanup'",
+      "the narrator offers to explain how they got here, and his partner says, dry, that the git log already does",
+      "the flashback has its own flashback, like a revert of a revert",
+      "the story rewinds so far it reaches the original design doc, which predicted all of it"
+    ],
+    "topics": [
+      "history",
+      "rewind*",
+      "replay*",
+      "revert*",
+      "timeline*",
+      "chronolog*",
+      "git log",
+      "reflog",
+      "rebase*",
+      "squash*",
+      "backport*",
+      "regression window"
+    ],
+    "series": [
+      "Sunset Boulevard (1950)",
+      "Double Indemnity (1944)",
+      "D.O.A. (1950)",
+      "Chinatown (1974)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/How_We_Got_Here",
+      "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21",
+      "M10"
+    ]
+  },
+  {
+    "id": "the-second-ledger",
+    "name": "The crime boss's second set of books",
+    "what": "The racketeer can't be touched for anything big, so the case comes down to a nervous bookkeeper and the secret ledger that proves he never paid his taxes.",
+    "cues": [
+      "a nervous bookkeeper clutching a leather ledger",
+      "columns of figures that don't add up",
+      "a crime boss in a pinstripe suit frowning across the room",
+      "agents in trench coats guarding a courthouse door"
+    ],
+    "jokeHandles": [
+      "in panel 1 the dashboard says revenue is up; in the last panel the bookkeeper opens the second ledger, the raw billing table, and the numbers were double-counted all along",
+      "the crime boss asks what they could possibly charge him with, and the accountant says, dry, that the invoices don't reconcile",
+      "the whole case hinges on one rounding error in column F",
+      "the ledger is kept in a spreadsheet nobody is allowed to sort"
+    ],
+    "topics": [
+      "billing*",
+      "invoice*",
+      "ledger*",
+      "audit*",
+      "reconcil*",
+      "double-count*",
+      "transaction*",
+      "balance*",
+      "payment*",
+      "financial*",
+      "discrepanc*",
+      "rounding"
+    ],
+    "series": [
+      "The Untouchables (1987)",
+      "L.A. Confidential (1997)",
+      "The Wire"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Untouchables_(film)"
+    ],
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "P04",
+      "P01"
+    ]
+  },
+  {
+    "id": "insurance-scam",
+    "name": "The accident that wasn't",
+    "what": "An insurance man and a client cook up a staged 'accident' to collect a double payout, and a sharp claims investigator smells it from across the office.",
+    "cues": [
+      "an insurance policy with its double-payout clause circled in red",
+      "a claims investigator frowning at a stack of forms",
+      "a staged-accident diagram covered in little arrows",
+      "two conspirators meeting in a grocery-store aisle"
+    ],
+    "jokeHandles": [
+      "in panel 1 the metrics show a perfect accident-free month; in the last panel the investigator finds the alerting rule was quietly disabled the day before",
+      "the conspirators swear the payload was valid, and the investigator says, dry, that the checksum disagrees",
+      "the forged claim passes every validation except the one that checks the date",
+      "the staged accident is so perfect the investigator's gut files a bug report"
+    ],
+    "topics": [
+      "fraud*",
+      "spoof*",
+      "forg*",
+      "tamper*",
+      "signature*",
+      "verif*",
+      "checksum*",
+      "integrity",
+      "validat*",
+      "fake data",
+      "injection*",
+      "sanitiz*"
+    ],
+    "series": [
+      "Double Indemnity (1944)",
+      "The Postman Always Rings Twice (1946)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Double_Indemnity",
+      "https://en.wikiquote.org/wiki/Double_Indemnity"
+    ],
+    "suits": [
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "chalk-outline",
+    "name": "The chalk outline",
+    "what": "At the crime scene, all that's left is a chalk outline on the floor around the spot where the stolen thing used to be, sometimes in a shape that makes no sense at all.",
+    "cues": [
+      "a chalk outline of a missing statuette on a hardwood floor",
+      "numbered evidence markers scattered around it",
+      "a detective crouched beside it, hat in hand",
+      "a uniformed cop holding back the crowd"
+    ],
+    "jokeHandles": [
+      "in panel 1 the detective finds the chalk outline of a deleted function; in the last panel he finds three more callers still pointing at the empty outline",
+      "the outline is drawn in a baffling shape, and the coroner says, dry, that's just how the old schema looked",
+      "the chalk outline has a big safe-shaped dent on top of it, like an object that was freed twice",
+      "every outline in the codebase is labeled 'TODO: remove'"
+    ],
+    "topics": [
+      "delete*",
+      "remov*",
+      "deleted",
+      "tombstone*",
+      "orphan*",
+      "dangling*",
+      "dead code",
+      "unused",
+      "missing file*",
+      "null pointer*",
+      "use-after-free",
+      "leftover*"
+    ],
+    "series": [
+      "Who Framed Roger Rabbit (1988)",
+      "The Naked Gun",
+      "The Pink Panther (2006)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Chalk_Outline"
+    ],
+    "suits": [
+      "N01",
+      "M11",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "surveillance-van",
+    "name": "The van with the headphones",
+    "what": "Two cops crammed into the back of a nondescript van wear big headphones and listen to everything the suspect says, waiting for the one sentence that cracks the case.",
+    "cues": [
+      "two cops in the back of a van wearing huge headphones",
+      "a reel-to-reel tape recorder turning",
+      "a florist's name painted on the van's side",
+      "coils of cable running out to a telephone pole"
+    ],
+    "jokeHandles": [
+      "in panel 1 the cops tap the line between two services; in the last panel the one sentence they've waited for comes through, and it's a request with the auth header in plain text",
+      "after nine hours of headphones, one cop says, dry, that the suspect has said 'ping' four thousand times",
+      "the van is parked so close to the wall they can't get out, like a middleware nobody can remove",
+      "the tap captures everything except the packet they needed"
+    ],
+    "topics": [
+      "intercept*",
+      "middleware",
+      "proxy*",
+      "sniff*",
+      "packet*",
+      "capture*",
+      "wireshark",
+      "man-in-the-middle",
+      "hook*",
+      "tap*",
+      "network log*",
+      "eavesdrop*"
+    ],
+    "series": [
+      "The Wire",
+      "The Naked Gun 2½",
+      "The Conversation (1974)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Spies_in_a_Van"
+    ],
+    "suits": [
+      "N01",
+      "M11",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "P04"
+    ]
+  },
+  {
+    "id": "coroner-report",
+    "name": "The coroner's report says otherwise",
+    "what": "The coroner pulls back the sheet, checks the chart and announces that the official story is wrong: it didn't happen the way everyone assumed.",
+    "cues": [
+      "a coroner in a white coat holding up a clipboard",
+      "a sheet pulled back from a dented safe on a tiled examination table",
+      "a detective leaning in, hat in hand",
+      "a report stamped 'AMENDED'"
+    ],
+    "jokeHandles": [
+      "in panel 1 everyone agrees the server died of old age; in the last panel the coroner's report shows a memory leak that started the day of the last deploy",
+      "the detective asks for the cause of death, and the coroner says, dry, that it was out of memory, as usual",
+      "the prosecutor slides over an updated autopsy report with exactly one detail changed",
+      "the coroner's report is a heap dump, and nobody else can read it"
+    ],
+    "topics": [
+      "post-mortem",
+      "postmortem",
+      "autopsy",
+      "cause",
+      "heap dump*",
+      "memory leak*",
+      "oom",
+      "out of memory",
+      "crash report*",
+      "profil*",
+      "analy*",
+      "diagnos*"
+    ],
+    "series": [
+      "Quincy, M.E.",
+      "Phoenix Wright: Ace Attorney",
+      "CSI: Crime Scene Investigation"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quincy,_M.E.",
+      "https://knowyourmeme.com/memes/updated-autopsy-report"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ]
+  },
+  {
+    "id": "howcatchem",
+    "name": "We saw who did it in the first scene",
+    "what": "The episode opens by showing the culprit commit the perfect crime, so the fun is watching the rumpled detective work out how and pry the story apart.",
+    "cues": [
+      "an opening panel of the culprit smugly finishing the deed",
+      "a rumpled detective arriving later, apologetic",
+      "the culprit's confident smile slipping one panel at a time",
+      "a single overlooked detail circled in red"
+    ],
+    "jokeHandles": [
+      "in panel 1 a failing test reproduces the bug exactly; in the last panel the fix turns it green, and the detective tips his hat to the test that told them the ending first",
+      "the culprit asks how the detective knew from the start, and he says, dry, that there was a failing test with the culprit's name on it",
+      "everybody watching knows who did it, and the detective takes the whole episode to agree",
+      "the detective solves it by asking just one more question about the expected output"
+    ],
+    "topics": [
+      "failing test*",
+      "regression test*",
+      "reproduc*",
+      "repro",
+      "test-first",
+      "tdd",
+      "red-green",
+      "expected failure",
+      "xfail",
+      "known issue*",
+      "known bug*",
+      "test case*"
+    ],
+    "series": [
+      "Columbo",
+      "Poker Face (2023)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Reverse_Whodunnit",
+      "https://allthetropes.org/wiki/Columbo"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21",
+      "N01"
+    ]
+  },
+  {
+    "id": "midnight-train",
+    "name": "The midnight train out of town",
+    "what": "The suspect makes a run for the last train out of the city, and the chase ends on the platform as the train starts to roll.",
+    "cues": [
+      "a steam train pulling away from a foggy platform",
+      "a suspect leaping for the last carriage door",
+      "the detective sprinting down the platform clutching his hat",
+      "a station clock reading 11:59"
+    ],
+    "jokeHandles": [
+      "in panel 1 the release train's departure board reads 'BRANCH CUT 23:59'; in the last panel the suspect fix leaps aboard just as the doors close, and the detective realizes the fix is still on the platform",
+      "the suspect makes the train with seconds to spare, and the conductor says, dry, that it's the code freeze, not a train",
+      "a freight train cuts the chase in half, like a merge window closing",
+      "the detective catches the train only to find it's the staging train"
+    ],
+    "topics": [
+      "release train",
+      "code freeze",
+      "freeze",
+      "branch cut",
+      "release branch",
+      "deadline*",
+      "cutoff",
+      "cut-off",
+      "last call",
+      "cutover*",
+      "ship*",
+      "deploy window"
+    ],
+    "series": [
+      "Dick Tracy",
+      "Dick Tracy (1990)",
+      "Max Payne"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Train_Escape"
+    ],
+    "suits": [
+      "P11",
+      "P40",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N03",
+      "N19"
+    ]
+  },
+  {
+    "id": "the-mole",
+    "name": "The mole inside the precinct",
+    "what": "Someone inside the department has been leaking every raid to the crime boss, and the detective has to find out which friendly face it is.",
+    "cues": [
+      "a squad room full of cops, one glancing sideways",
+      "a phone cord stretched into a supply closet",
+      "a crime boss reading a police memo over breakfast",
+      "the detective watching his colleagues over his coffee cup"
+    ],
+    "jokeHandles": [
+      "in panel 1 secrets keep turning up in the logs and everyone suspects the new hire; in the last panel the mole is the debug logger that prints every request body",
+      "the captain asks who's leaking, and the detective says, dry, that the error page has been printing the config for a month",
+      "the mole is a third-party analytics script nobody remembers adding",
+      "every time the team plans a raid, the crime boss's dashboard updates first"
+    ],
+    "topics": [
+      "leak*",
+      "secret*",
+      "exposed",
+      "logged secret*",
+      "credential leak*",
+      "pii",
+      "privacy",
+      "exfiltrat*",
+      "data leak*",
+      "insider",
+      "telemetry",
+      "redact*"
+    ],
+    "series": [
+      "The Departed (2006)",
+      "L.A. Confidential (1997)",
+      "Sin City",
+      "Dick Tracy"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Mole",
+      "https://en.wikipedia.org/wiki/L.A._Confidential_(film)"
+    ],
+    "suits": [
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "N01",
+      "M11",
+      "P04"
+    ]
+  }
+]

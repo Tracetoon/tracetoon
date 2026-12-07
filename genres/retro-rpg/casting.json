@@ -1,0 +1,238 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} mascot or familiar on the page; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "monster_cap",
+      "count": {
+        "ids_in": "monster_ids"
+      },
+      "message": "This preset prefers at most {cap} monsters on the page; found {count}.",
+      "coverage": "monster_count"
+    },
+    {
+      "rule": "vehicle_cap",
+      "count": {
+        "ids_in": "vehicle_ids"
+      },
+      "message": "This preset prefers at most {cap} vehicle or mount on the page; found {count}.",
+      "coverage": "vehicle_count"
+    }
+  ],
+  "preset_weights": {
+    "overworld_party": 2,
+    "random_battle": 2,
+    "dungeon_chest": 2,
+    "town_shop_inn": 2,
+    "boss_arena": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Draw everyone as a game character readable as a sprite-style silhouette: a big head, a big weapon, a cape, a pointed hat. Signature monsters, mascots and vehicles nod to their design family with one or two signature cues from their presentation, in invented colours; never one game’s exact character, monster, name or palette, and never a series logo, insignia, crest or emblem."
+    },
+    {
+      "note": "Nobody gets hurt: battles are turn-based, with damage numbers popping up over heads, a defeated monster poofing into coins and a sparkle, and a knocked-out hero lying flat with swirly eyes until a potion stands them up. No blood, no deaths, no injuries."
+    },
+    {
+      "note": "Monsters, mascots, robots, shopkeepers and villagers have their own goals (a slime that wants to see the world, a shopkeeper saving for a bigger shop, a boss who wants an audience) and are never punchlines for what they are."
+    },
+    {
+      "note": "The genre furniture is physical in this world: a big command menu box, a text box along the bottom, a treasure chest on a pedestal, a glowing save point, a price sign above the shop door. Letter the PR’s words large on these props, never on small screens."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fighters up front: give each a different beat (the shield, the jump, the punch, the steal) instead of the same sword swing."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A young hero needs an adult nearby, on the page or one panel away (a veteran knight, a professor, an innkeeper, a parent on the phone); romance never touches children or teens."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "damage"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several damage dealers: give one the spell, one the weapon and one the trick (a steal, a summon, a borrowed monster move) so their turns differ."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "monster"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast monster has its own goal and its own move (a wobble, a swell, a sprint, a bite of the hand that opens it); when it is beaten it poofs into coins and a sparkle and may ask to join the party."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mascot"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast mascot needs its partner on the page; it cheers, warns, haggles and keeps the save file, and is never squeezed, thrown or hurt."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "vehicle"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast vehicle or mount is drawn at true scale beside the party (the airship over the town, the riding bird taller than its rider) and someone on the page steers, rides or repairs it."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M01",
+            "M21",
+            "M30"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two sword heroes on one page: give one the sword and the other the plan, so the finishing blow has a set-up and a payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M02",
+            "M03",
+            "M14",
+            "M28"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two mages on one page: keep their hats and colours clearly different (pointed straw hat, plumed cavalier hat, white hood, domino mask) and give each a different spell beat."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "trainer_needs_monster",
+      "main": "M06",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P02",
+          "P18"
+        ]
+      },
+      "message": "The trainer’s story is the partner monster: cast P01, P02 or P18 beside M06."
+    },
+    {
+      "rule": "summoner_needs_summon",
+      "main": "M19",
+      "supporter": {
+        "ids_any": [
+          "P35"
+        ]
+      },
+      "message": "The summoner’s payoff is the beast she calls: cast the summoned beast P35 beside M19."
+    },
+    {
+      "rule": "captain_needs_airship",
+      "main": "M27",
+      "supporter": {
+        "ids_any": [
+          "P22",
+          "P24"
+        ]
+      },
+      "message": "The gambler captain bets the ship: cast the airship P22 or its engineer P24 beside M27."
+    },
+    {
+      "rule": "talker_needs_monster",
+      "main": "M12",
+      "supporter": {
+        "functions_any": [
+          "monster"
+        ]
+      },
+      "message": "The kid who talks monsters down needs a monster on the page: cast a companion or contact with the monster function."
+    },
+    {
+      "rule": "lord_needs_unit",
+      "main": "M07",
+      "supporter": {
+        "ids_any": [
+          "P05",
+          "P06",
+          "P14",
+          "P15",
+          "P16",
+          "P39"
+        ]
+      },
+      "message": "A tactics lord needs a unit to command: cast P05, P06, P14, P15, P16 or P39 beside M07."
+    },
+    {
+      "rule": "princess_needs_pursuer",
+      "main": "M22",
+      "supporter": {
+        "ids_any": [
+          "P05",
+          "P11",
+          "P31"
+        ]
+      },
+      "message": "The runaway princess is being chased home: cast the veteran P05, the priest P11 or the palace knight P31 beside M22."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "eightbit": "retro-eightbit",
+    "sixteenbit": "retro-sixteenbit"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}
