@@ -1,0 +1,164 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} critter, toy or tumbleweed sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "animal_cap",
+      "count": {
+        "ids_in": "animal_ids"
+      },
+      "message": "This preset prefers at most {cap} animal characters on the page (horses, mules, vultures and critters); found {count}.",
+      "coverage": "animal_count"
+    }
+  ],
+  "preset_weights": {
+    "saloon": 2,
+    "high_noon_street": 2,
+    "train_robbery": 2,
+    "stagecoach_run": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Showdowns stay comic: guns are never aimed at people on the page. A duel is a stare-down with hands hovering over holsters, a quick-draw that shoots a hat off a fence post or a tin can off a rail, a cork pistol, a lasso, a slap or a bluff; nobody gets hurt, nobody is shot and nobody falls down dead. Brawls end with hats squashed, chairs in pieces and everyone standing."
+    },
+    {
+      "note": "No stereotypes: no Native American stereotypes or stock 'Indian' characters (no war parties, feathered headdresses, tomahawks, face paint or broken English), no Mexican-bandit caricatures (no sombrero-and-bandolier villains), and no blackface-era gags, including a face blackened with soot after an explosion. Any archetype can be cast as a person of any ethnicity; any Indigenous character is a specific, competent person with their own goals, drawn without headdress clichés. Stagecoaches and trains are chased by outlaw gangs, posses and weather, never by stock raiders."
+    },
+    {
+      "note": "Romance stays off: no kisses, no courting subplots, no dance-hall costumes; saloon owners, singers and schoolteachers are characters with jobs and goals, and outfits stay practical."
+    },
+    {
+      "note": "No smoking on the page: a stalk of straw, a toothpick or an unlit cigarillo at most. The saloon serves coffee, sarsaparilla and milk as readily as whiskey, and nobody is shown drunk beyond a has-been's quick sobering-up gag."
+    },
+    {
+      "note": "Signature non-person designs are cast like characters: the wise horse, the mule, the vulture, the tumbleweed, the steam locomotive, the toy cowboys and their horse, and the desert critters each nod to their design family with one or two cues in invented colours, never one work's exact horse, toy, locomotive or cartoon. Ordinary horses stay ordinary horses unless the wise horse is cast."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M15"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A critter-town lead puts the whole cast in a town of desert critters: draw every other cast member as an upright desert animal of an invented species in that role's outfit, with the role's silhouette tells unchanged."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M06",
+            "P09",
+            "P10",
+            "N08"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Living toys are toy-sized: they move and talk only while no person is looking, and they freeze mid-pose the moment someone glances their way. Draw human characters as giants beside them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fast guns on the page: give each a different beat (the hat shot, the lasso, the slap, the bluff, the stare) instead of the same quick-draw."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A child or teen needs an adult on the page (a marshal, a parent figure, a hired hand); romance never touches them, and they never hold a gun on anyone."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M03",
+            "M10",
+            "M11",
+            "M16",
+            "M17",
+            "P15",
+            "P16",
+            "N10"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two legendary fast guns in one story: give one the stare-down and the other the punchline, so the draw has a set-up and a payoff."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "toy_sheriff_posse",
+      "main": "M06",
+      "supporter": {
+        "ids_any": [
+          "P09",
+          "P10"
+        ]
+      },
+      "message": "The toy sheriff's story is his toy posse: cast the toy horse (P10) or the toy cowgirl (P09) beside M06."
+    },
+    {
+      "rule": "critter_town_deputy",
+      "main": "M15",
+      "supporter": {
+        "ids_any": [
+          "P19"
+        ]
+      },
+      "message": "The bluffing critter sheriff needs a critter at his side to keep the town of critters on the page: cast the jittery critter deputy (P19) beside M15."
+    },
+    {
+      "rule": "teen_needs_adult",
+      "main": "M14",
+      "supporter": {
+        "ages_any": [
+          "adult"
+        ]
+      },
+      "message": "The stubborn teen needs an adult companion on the page; the washed-up hired gun (P15) she hired is the best fit."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "classic": "western-classic",
+    "spaghetti": "western-spaghetti"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

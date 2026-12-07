@@ -287,6 +287,37 @@ export const STYLES: Style[] = [
     lettering:
       'lively hand lettering in rounded balloons, onomatopoeia drawn into the scene',
   },
+  // Wild West's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'western-classic',
+    name: 'Classic western comic',
+    family: 'american',
+    prompt:
+      'classic western comic book page, bold clean brush inks, rugged figures with realistic anatomy and squinting weathered faces, no caricature, flat four-color process coloring in dusty ochre, sky blue, red rock and sage green, visible halftone dots in skies, wide desert vistas with mesas and cacti in clear line behind the figures, wooden frontier towns with big lettered signs, dramatic stances and galloping horses',
+    palettes: ['full-color'],
+    moods: ['showdown', 'adventure', 'retro', 'frontier', 'wild-west'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, rope-bordered narration boxes, words in the scene lettered large on saloon signs, wanted posters and telegraph forms, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed desert-sky color field with a distant mesa line, kept sharp',
+      detailed: 'Detailed frontier town background in clean ink and flat printed color',
+    },
+  },
+  {
+    id: 'western-spaghetti',
+    name: 'Spaghetti western comic',
+    family: 'american',
+    prompt:
+      'spaghetti western comic page, sun-blasted high-contrast inks with deep black shadows under hat brims, extreme close-ups of squinting eyes cut against small figures on vast empty desert, gritty textured linework, a hot palette of burnt orange, bleached yellow and dusty brown, wide panoramic panels, dust devils and heat shimmer drawn as rippling lines, long tense stare-downs',
+    palettes: ['full-color', 'limited'],
+    moods: ['showdown', 'tense', 'deadpan', 'frontier', 'wild-west'],
+    lettering:
+      'sparse hand-lettered dialogue in tight white balloons, sun-bleached caption boxes, words in the scene lettered large on wanted posters, coffins and saloon signs, a few huge outlined sound effects',
+    backgrounds: {
+      soft: 'Background reduced to an empty sun-bleached desert and sky, kept sharp',
+      detailed: 'Detailed dusty town background in gritty textured ink',
+    },
+  },
   {
     id: 'sunday-strip',
     name: 'Sunday funnies',
