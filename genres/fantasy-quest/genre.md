@@ -1,8 +1,8 @@
 ---
 id: fantasy-quest
 name: Fantasy quest
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 # Absorbs the one-file dungeon-crawl genre: old pins and comics naming it count as this genre.
 replaces:
   - dungeon-crawl

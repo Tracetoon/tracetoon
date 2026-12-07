@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `fantasy-quest`: Fantasy quest
+
+- **Setting:** Western fantasy adventure's worlds: a tavern where the party meets, a torchlit dungeon, a dragon's lair on its hoard, a wizard's tower, a road and a campfire, a castle court, the tabletop where it's all imagined, drawn as a fantasy comic
+- **Archetypes:** wizards, knights, rogues, bards, dungeon masters, dragons and mimics from the archetype guide
+- **Props that carry the PR's words:** quest scroll; spellbook page held open; carved gate runes drawn big; tavern notice board; map with an X; a huge twenty-sided die
+- **Joke hooks:** the prophecy was a config flag; the spell works only when spelled exactly; the dragon hoards cache entries; the mimic chest is a test double; the natural 1 on the deploy roll; the loot split argument is a merge conflict; the side quest eats the main quest; the dungeon master's twist is the one changed line
+- **Styles that suit it:** `fantasy-classic`, `fantasy-modern`
+- **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `fantasy-classic`, modern `fantasy-modern`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -131,10 +141,6 @@ that genre's data files with its own manifest and any files it adds.
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `fantasy-quest` (Fantasy quest): Western fantasy adventure's worlds: a tavern where the party meets, a torchlit dungeon, a dragon's lair on its hoard, a wizard's tower, a road and a campfire, a castle court, the tabletop where it's all imagined, drawn as a fantasy comic; a generated cast from 102 archetypes; styles `fantasy-classic`, `fantasy-modern`.
 
 Classic one-file genres awaiting conversion:
 
