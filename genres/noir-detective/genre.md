@@ -1,8 +1,8 @@
 ---
 id: noir-detective
 name: Noir detective
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: hard-boiled noir's city at night: the private eye's office behind a frosted-glass door, a rain-soaked street under a streetlamp, a blue-lit jazz club, an interrogation room, the waterfront, a mansion drawing room, drawn as a noir comic
 audience: a long-time fan of noir films, hard-boiled books and detective games
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
