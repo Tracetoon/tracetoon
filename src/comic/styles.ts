@@ -170,6 +170,52 @@ export const STYLES: Style[] = [
       detailed: 'Detailed desk and room in thinner line that stays quieter than the characters',
     },
   },
+  // Developer humor's style mix also draws three developer-comic looks (genre.md styleMix).
+  {
+    id: 'dev-stick-figure',
+    name: 'Stick-figure dev strip',
+    family: 'webcomic',
+    prompt:
+      'minimal stick-figure webcomic page, plain white panels with thin black borders, characters drawn as stick figures with round circle heads, single black lines for arms and legs and dot eyes, each figure set apart by one bold accessory drawn large: a beard, a tie, a headset, a hood, a coffee mug, a few props drawn as plain line objects (a laptop, a server rack, a whiteboard), lots of empty white space, deadpan timing with a quiet beat before the punchline',
+    palettes: ['bw-accent'],
+    moods: ['deadpan', 'dry humor', 'gag', 'developer-humor'],
+    lettering:
+      'neat hand-lettered text near each speaker with a short tail line, plain white balloons with thin borders, a short hand-lettered title above the strip',
+    backgrounds: {
+      soft: 'Plain white background behind the figures, kept sharp',
+      detailed: 'A few plain line objects behind the figures, the rest left white',
+    },
+  },
+  {
+    id: 'dev-office-strip',
+    name: 'Office newspaper strip',
+    family: 'newspaper',
+    prompt:
+      'classic newspaper office comic strip, clean even black ink lines, deadpan exaggerated cartoon characters with oversized heads, small bodies, odd hairstyles and half-lidded stares, flat pale colors on a white ground, cubicle walls, meeting tables, whiteboards and desk monitors drawn plainly behind them, stiff poses and minimal expressions that sell the dry punchline in the last panel',
+    palettes: ['full-color', 'limited'],
+    moods: ['deadpan', 'satire', 'dry humor', 'developer-humor'],
+    lettering:
+      'hand-lettered all-caps dialogue in simple white balloons, the last panel line kept the shortest, words on whiteboards and memos lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a plain cubicle wall in one flat pale color, kept sharp',
+      detailed: 'Plain office furniture in thin even line that stays quieter than the characters',
+    },
+  },
+  {
+    id: 'dev-flat-vector',
+    name: 'Flat vector dev comic',
+    family: 'webcomic',
+    prompt:
+      'flat vector developer webcomic page, clean geometric shapes with no outlines, flat pastel colors with soft single-tone shadows, simple expressive faces with dot eyes and big mouths, rounded friendly characters, glowing laptop and monitor screens as bright color blocks, tidy minimal offices and server rooms, generous white margins between panels',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'dry humor', 'developer-humor'],
+    lettering:
+      'clean rounded lettering in white balloons, short punchy lines, a bold caption box for the title, words on screens and sticky notes lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat pastel color field, kept sharp',
+      detailed: 'Minimal flat office shapes behind the characters, quieter than the figures',
+    },
+  },
   {
     id: 'editorial-cartoon',
     name: 'Editorial cartoon',

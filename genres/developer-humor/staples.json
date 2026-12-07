@@ -13,7 +13,7 @@
       "the author boasts the change is only one line; last panel, that one line has collected forty comments and a design document",
       "the reviewer leaves thirty careful comments and the author replies, dry, 'done' to every one of them, having changed nothing",
       "every reviewer asks for the opposite of the reviewer before, until the code is back exactly where it started",
-      "the one comment that matters, a real bug, is buried under twenty notes about spacing"
+      "the only comment that matters is a single dry 'Interesting choice.' buried under twenty notes about spacing, and it is the real bug"
     ],
     "topics": [
       "review*",
@@ -40,10 +40,10 @@
       "https://thenextweb.com/news/valid-measurement-code-quality"
     ],
     "suits": [
+      "M34",
       "M08",
       "P24",
       "M01",
-      "M02",
       "M16",
       "M28",
       "N22",
@@ -63,7 +63,7 @@
     "jokeHandles": [
       "the scrum master flips a little sand timer and promises it'll be quick; last panel, the timer has been flipped nine times and someone has brought chairs",
       "after forty minutes of debate the quietest developer gives her update, dry: 'no blockers'",
-      "the tangent is about whether to add a config flag, and the flag gets its own sub-standup",
+      "the scrum master asks for 'just the headline', and the graybeard's entire update is, flatly, 'Still on fire. Different fire.'",
       "everyone agrees to 'take it offline', then keeps talking about it standing in the same spot"
     ],
     "topics": [
@@ -91,14 +91,14 @@
       "https://www.paulgraham.com/makersschedule.html"
     ],
     "suits": [
+      "M33",
+      "N33",
       "M21",
       "M11",
+      "M35",
       "M12",
       "N02",
-      "N05",
-      "M01",
-      "M16",
-      "M28"
+      "N05"
     ]
   },
   {
@@ -114,7 +114,7 @@
     "jokeHandles": [
       "the on-call engineer sets three alarms to be sure she'll wake for any page; last panel, the page fires, and it's an alert about the alarm-clock service",
       "after an hour of frantic debugging the alert turns out to be a disk at 81 percent, and the engineer says, dry, 'thank you for this vital information'",
-      "the alert threshold is set to one, so every single request pages someone",
+      "the alert reads 'CRITICAL: all systems normal', and the on-call engineer types back, deadpan, 'Glad we could all get up for that.'",
       "the runbook for the alert says only 'ask whoever wrote this alert', and that's her"
     ],
     "topics": [
@@ -142,14 +142,14 @@
       "https://knowyourmeme.com/memes/this-is-fine"
     ],
     "suits": [
+      "P43",
+      "P44",
       "M03",
       "M19",
       "M10",
       "M30",
       "M06",
-      "N23",
-      "P02",
-      "P08"
+      "N23"
     ]
   },
   {
@@ -165,7 +165,7 @@
     "jokeHandles": [
       "the developer insists it's a one-line change and heads for the door; last panel, it's Saturday and the whole team is back at their desks in weekend clothes",
       "the deploy goes perfectly and the release manager says, dry, that this is somehow worse, because now nobody trusts it",
-      "the team puts a padlock on the deploy button that only opens on Mondays, and someone finds the spare key",
+      "the sales VP asks for one tiny change at 4:55 on Friday, and the graybeard says, without looking up, 'Sure, ship it. I have always wanted to see what Saturday looks like from the war room.'",
       "the change was behind a feature flag all along, so they switch it off from the beach"
     ],
     "topics": [
@@ -192,14 +192,14 @@
       "https://en.wikipedia.org/wiki/Freeze_(software_engineering)"
     ],
     "suits": [
+      "M33",
+      "N30",
       "P02",
       "M12",
+      "M35",
       "N02",
       "M01",
-      "M16",
-      "M28",
-      "N22",
-      "M03"
+      "M16"
     ]
   },
   {
@@ -215,7 +215,7 @@
     "jokeHandles": [
       "both developers promise the other's change is the tiny one; last panel, the conflict is 'resolved' by keeping both versions, one above the other, forever",
       "after an hour of careful three-way merging the tech lead points out, dry, that both branches were deleting the file",
-      "the conflict goes to whoever pushes first, so it becomes a footrace to the keyboard",
+      "the merge tool cheerfully reports 'only 412 conflicts', and the developer thanks it, flatly, for the 'only'",
       "the conflict markers get committed by accident and the build server reads them out loud"
     ],
     "topics": [
@@ -249,7 +249,7 @@
       "M26",
       "P06",
       "M08",
-      "P24"
+      "M34"
     ]
   },
   {
@@ -266,7 +266,7 @@
       "the senior developer says 'two weeks' with total confidence; last panel, the same developer, now grey-bearded, is still saying 'two weeks'",
       "the manager asks if it could be done by Friday and the developer asks, dry, which Friday, and in which year",
       "the estimate is padded, then the padding is padded, then someone removes all of it to look good",
-      "the task is estimated in story points, which are carefully converted into days, which everyone carefully denies"
+      "the executive pastes in a chatbot's answer that says ten minutes, and the senior developer replies, dry, 'Great. Then the chatbot can carry the pager too.'"
     ],
     "topics": [
       "estimat*",
@@ -293,14 +293,14 @@
       "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule"
     ],
     "suits": [
+      "N32",
+      "M35",
       "M12",
       "N02",
       "N05",
       "M01",
       "M16",
-      "M28",
-      "N22",
-      "M21"
+      "M28"
     ]
   },
   {
@@ -317,7 +317,7 @@
       "a sign on the old machine says 'do not touch'; last panel, the new hire has touched it and every light in the building blinks off",
       "the team presents a bold migration plan and the veteran engineer asks, dry, if they'd like to hear about the last four",
       "the only documentation is a yellowed sticky note reading 'it's fine, leave it'",
-      "the system is rebooted for the first time in years and plays a startup chime nobody has ever heard"
+      "the graybeard contractor taps the old machine once, it boots, and the invoice reads in full: 'tap, one dollar; knowing where, everything else'"
     ],
     "topics": [
       "legacy",
@@ -344,14 +344,14 @@
       "https://en.wikipedia.org/wiki/COBOL"
     ],
     "suits": [
+      "N29",
+      "M33",
       "M19",
       "M01",
       "M17",
       "M18",
       "M03",
-      "M10",
-      "M02",
-      "M16"
+      "M10"
     ]
   },
   {
@@ -367,7 +367,7 @@
     "jokeHandles": [
       "the developer scoffs that a toy can't possibly help; last panel, the bug is fixed and the developer is pinning a tiny medal on the duck",
       "the developer explains the whole problem to a senior colleague, finds the bug mid-sentence, and the colleague says, dry, that she was the duck",
-      "the duck gets so many questions that it starts an on-call rota",
+      "a teammate answers the developer's question with nothing but a search link, so the developer explains it to the duck instead, which at least has the decency to just listen",
       "the duck is replaced with an AI assistant that answers every question at once, and nobody finds the bug any more"
     ],
     "topics": [
@@ -394,6 +394,7 @@
       "https://blog.codinghorror.com/rubber-duck-problem-solving/"
     ],
     "suits": [
+      "P45",
       "P01",
       "P24",
       "M01",
@@ -416,7 +417,7 @@
     "jokeHandles": [
       "the commander starts the incident clock and promises a fix in five minutes; last panel, the clock reads three hours and the fix was renewing one expired certificate",
       "twelve engineers offer twelve theories until the intern asks, dry, whether anyone checked it's plugged in",
-      "the war room's own projector is knocked out by the same outage",
+      "the on-call buddy narrates every failed restart like a penalty shoot-out, and the graybeard ends the match with one sentence: 'It's the certificate.'",
       "so many people join the incident call to help that there are more people on the call than users affected"
     ],
     "topics": [
@@ -444,13 +445,14 @@
       "https://en.wikipedia.org/wiki/War_room"
     ],
     "suits": [
+      "P43",
+      "M33",
+      "N37",
       "M03",
       "M19",
       "M10",
       "M30",
-      "M12",
-      "N02",
-      "P18"
+      "M35"
     ]
   },
   {
@@ -467,7 +469,7 @@
       "the presenter boasts it's been tested a hundred times; last panel, the screen behind her shows a crash dialog the size of a billboard",
       "the demo crashes and the CTO says, dry, 'and that is why it isn't shipping yet'",
       "the demo only works when nobody is watching, so the team asks the audience to close their eyes",
-      "the presenter switches to the backup laptop, which is in the middle of an update"
+      "the sales VP has already lit the candles on the launch cake, and the presenter says, deadpan, 'Good news: the error message is on brand.'"
     ],
     "topics": [
       "demo*",
@@ -494,14 +496,14 @@
       "https://en.wikipedia.org/wiki/Cybertruck"
     ],
     "suits": [
+      "N30",
+      "N31",
       "M12",
+      "M35",
       "N02",
       "N05",
       "M04",
-      "M05",
-      "M07",
-      "M24",
-      "M01"
+      "M05"
     ]
   },
   {
@@ -517,7 +519,7 @@
     "jokeHandles": [
       "the bot promises it's just a patch-version bump; last panel, the change touches four hundred files and a new language version",
       "after a week of untangling, the developer reports, dry, that the original library didn't need updating after all",
-      "every dependency is pinned exactly, so the project is frozen in a year nobody remembers",
+      "the update bot titles its four-hundred-file change 'minor bump', and the maintainer comments, dry, 'Minor for whom?'",
       "the tiny package holding everything up turns out to be kept alive by one volunteer who would like to retire"
     ],
     "topics": [
@@ -567,7 +569,7 @@
     "jokeHandles": [
       "the developer swears his change couldn't break anything; last panel, the build board shows his name in red letters ten feet tall",
       "the build is fixed after a heroic all-night effort, and the tech lead notes, dry, that the test only needed today's date",
-      "the build fails only on the build server, so the team considers shipping the build server",
+      "someone posts a cheerful 'ship it' squirrel under the red build, and the deadpan QA lead replies with a photo of the red build, framed",
       "someone 'fixes' the red build by marking the failing test as skipped, and the board turns a suspicious green"
     ],
     "topics": [
@@ -594,14 +596,14 @@
       "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html"
     ],
     "suits": [
+      "P41",
       "P05",
       "P02",
       "N23",
       "P08",
       "P04",
       "P33",
-      "P36",
-      "M01"
+      "P36"
     ]
   },
   {
@@ -618,7 +620,7 @@
       "the colleague promises it'll take one minute; last panel, it's dark outside and the developer's house of cards is rubble",
       "a chat message says only 'hi' and the developer replies, dry, 'hi', and then they both wait an hour",
       "the quick question turns out to be 'is now a good time for a quick question?'",
-      "the developer hangs up a do-not-disturb sign, and three people come over to ask what the sign means"
+      "the developer hangs a do-not-disturb sign, and three people come over to ask, one at a time, whether the sign is a joke"
     ],
     "topics": [
       "interrupt*",
@@ -649,9 +651,9 @@
       "M28",
       "N22",
       "M12",
+      "M35",
       "N02",
-      "N05",
-      "M02"
+      "N05"
     ]
   },
   {
@@ -668,7 +670,7 @@
       "the team swears they'll sleep at midnight; last panel, it's sunrise, the demo works, and nobody remembers how",
       "they build an entire platform overnight and a judge asks, dry, what it actually does",
       "the winning project is a hardcoded demo where every input returns the same impressive answer",
-      "they finish an hour early, so they add one more feature and break everything"
+      "a recruiter tours the hall at 3 a.m. offering 'an exciting opportunity', and the team asks, deadpan, whether it comes with sleep"
     ],
     "topics": [
       "prototype*",
@@ -694,14 +696,14 @@
       "https://en.wikipedia.org/wiki/Silicon_Valley_%28TV_series%29"
     ],
     "suits": [
+      "N38",
       "M01",
       "M16",
       "M28",
       "N22",
       "M04",
       "M05",
-      "M07",
-      "M24"
+      "M07"
     ]
   },
   {
@@ -745,13 +747,14 @@
       "https://aws.amazon.com/message/41926/"
     ],
     "suits": [
+      "P43",
       "M03",
       "M10",
       "M19",
       "M30",
+      "M35",
       "M12",
-      "N02",
-      "P19"
+      "N02"
     ]
   },
   {
@@ -768,7 +771,7 @@
       "the developer swears it runs fine on her laptop; last panel, the team has shipped the laptop itself, bolted into the server rack",
       "after a day of digging, the build engineer says, dry, that the difference is her laptop has the test data and production doesn't",
       "the team packs the whole machine into a shipping container, and the container doesn't run on anyone else's machine either",
-      "the fix is one environment variable set years ago and never written down"
+      "the QA lead files it, flatly, as 'works on your machine; fails on everyone else's' and suggests the release notes list her laptop as a system requirement"
     ],
     "topics": [
       "environment*",
@@ -794,14 +797,14 @@
       "https://dev.to/ben/2-unit-tests-0-integration-tests-3h68"
     ],
     "suits": [
+      "P41",
       "M01",
       "M16",
       "M28",
       "N22",
       "P02",
       "P05",
-      "N23",
-      "P08"
+      "N23"
     ]
   },
   {
@@ -848,10 +851,10 @@
       "P33",
       "P36",
       "M22",
+      "P41",
       "P05",
       "M01",
-      "M16",
-      "M28"
+      "M16"
     ]
   },
   {
@@ -867,7 +870,7 @@
     "jokeHandles": [
       "the onboarding guide promises setup takes an hour; last panel, the new hire has a grey beard by the time the build finally runs",
       "the new hire spots the guide is wrong and fixes it, and the manager says, dry, 'congratulations, you own the guide now'",
-      "the only working setup instructions live in the head of a developer who is on vacation",
+      "the new hire asks where the setup guide is, three teammates reply with the same search link, and none of them has ever read it",
       "the new hire's first commit fixes a typo in the setup guide, which breaks the setup"
     ],
     "topics": [
@@ -894,14 +897,14 @@
       "https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/"
     ],
     "suits": [
+      "P45",
       "M02",
       "P18",
       "M01",
       "M16",
       "M28",
       "N22",
-      "M12",
-      "N02"
+      "M35"
     ]
   },
   {
@@ -917,7 +920,7 @@
     "jokeHandles": [
       "the release manager promises the rollback plan has been tested; last panel, rolling back brings back the very bug the release was fixing",
       "after the rollback the on-call engineer notes, dry, that the problem was in the old version too",
-      "the database can't go backwards, so the team rolls the code back and forth until the two agree",
+      "the release manager swears the rollback plan is fully tested, and the graybeard asks, without looking up, 'In which direction?'",
       "the rollback button turns out to be the deploy button with a sticky note on it"
     ],
     "topics": [
@@ -944,14 +947,14 @@
       "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/"
     ],
     "suits": [
+      "M33",
       "P02",
       "M12",
+      "M35",
       "N02",
       "M03",
       "M19",
-      "M10",
-      "M30",
-      "P19"
+      "M10"
     ]
   },
   {
@@ -1017,7 +1020,7 @@
     "jokeHandles": [
       "the product manager promises it's 'just a button'; last panel, the button has its own settings page, onboarding tour and quarterly roadmap",
       "the stakeholder asks for one more small thing and the designer asks, dry, whether the button should also make coffee",
-      "every review adds a feature and removes a week",
+      "the sales VP has already sold the button's settings page to three customers, and the designer asks, dry, whether the customers would also like it to exist",
       "the original button is cut from the release to make room for everything else"
     ],
     "topics": [
@@ -1045,14 +1048,14 @@
       "https://www.youtube.com/watch?v=BKorP55Aqvg"
     ],
     "suits": [
+      "N30",
+      "M35",
       "M12",
       "N02",
       "N05",
       "P17",
       "M01",
-      "M16",
-      "M28",
-      "N22"
+      "M16"
     ]
   },
   {
@@ -1068,7 +1071,7 @@
     "jokeHandles": [
       "the tech lead promises they'll pick a name in five minutes; last panel, the variable ships named 'temp2'",
       "after a long vote the reviewer notes, dry, that the winning name is the one in the original code",
-      "every rename forces a rename of everything that calls it, until the whole codebase has new names",
+      "the team finally agrees on a name after a week of votes, and the marketing lead announces at the keynote that the product is now called something else",
       "the team settles it by asking the AI assistant, which suggests a word nobody has ever seen"
     ],
     "topics": [
@@ -1096,14 +1099,14 @@
       "https://www.explainxkcd.com/wiki/index.php/927:_Standards"
     ],
     "suits": [
+      "N31",
       "M08",
+      "M34",
       "P24",
       "M01",
-      "M02",
       "M16",
       "M28",
-      "N22",
-      "M26"
+      "N22"
     ]
   },
   {
@@ -1120,7 +1123,7 @@
       "the tech lead labels the hack 'temporary, fix next sprint'; last panel, a museum guide is pointing at the same hack in a glass case",
       "the team finally gets its cleanup sprint and the product manager asks, dry, if they could squeeze in one tiny feature",
       "the TODO comments start leaving TODO comments for each other",
-      "the cleanup refactor itself needs a cleanup"
+      "every planning meeting ends with the same promise, 'we'll fix it in the next sprint', and the tally of next sprints on the wall now needs a second wall"
     ],
     "topics": [
       "cleanup",
@@ -1146,14 +1149,14 @@
       "https://en.wikipedia.org/wiki/Lava_flow_%28programming%29"
     ],
     "suits": [
+      "M35",
       "M26",
       "P06",
       "M12",
       "N02",
       "N05",
       "M01",
-      "M16",
-      "M28"
+      "M16"
     ]
   },
   {
@@ -1169,7 +1172,7 @@
     "jokeHandles": [
       "the architect promises the rewrite will be done by summer; last panel, it's done, and the first bug report is the same one the old system had",
       "two years into the rewrite, the veteran engineer asks, dry, who's been running payroll on the old system in the meantime",
-      "the rewrite needs a compatibility layer to make it behave exactly like the old system",
+      "the rewrite needs a compatibility layer that makes it behave exactly like the old system, and the reviewer comments, dry, 'So: the old system, with extra steps.'",
       "halfway through, a shiny new framework comes out and the team starts rewriting the rewrite"
     ],
     "topics": [
@@ -1196,14 +1199,14 @@
       "https://en.wikipedia.org/wiki/Not_invented_here"
     ],
     "suits": [
+      "N29",
+      "M34",
       "M26",
       "P06",
       "M01",
       "M03",
       "M10",
-      "M19",
-      "M12",
-      "N02"
+      "M19"
     ]
   },
   {
@@ -1297,13 +1300,14 @@
       "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
     ],
     "suits": [
+      "P42",
       "P19",
       "M06",
+      "M33",
       "P15",
       "M03",
       "M19",
-      "M10",
-      "M30"
+      "M10"
     ]
   },
   {
@@ -1347,14 +1351,14 @@
       "https://www.theregister.com/2025/08/13/claude_codes_copious_coddling_confounds/"
     ],
     "suits": [
+      "N32",
       "M01",
       "M16",
       "M28",
       "N22",
       "M08",
-      "P24",
-      "M02",
-      "M22"
+      "M34",
+      "P24"
     ]
   },
   {
@@ -1371,7 +1375,7 @@
       "the maintainer asks for steps to reproduce; last panel, the thread has two thousand '+1's and still no steps to reproduce",
       "a user demands to know when it'll be fixed and the maintainer replies, dry, that pull requests are welcome",
       "the maintainer adds reaction buttons to stop the '+1' comments, and people comment '+1' on the reaction buttons",
-      "someone finally posts a fix, which links to a fork with the same bug"
+      "a moderator closes the two-thousand-comment thread as a duplicate of a thread that links back to it"
     ],
     "topics": [
       "issue*",
@@ -1398,14 +1402,14 @@
       "https://www.theregister.com/2020/10/01/digitalocean_hacktoberfest_pull_request_spam/"
     ],
     "suits": [
+      "N39",
       "M20",
       "M28",
       "N14",
       "N16",
       "P38",
       "N17",
-      "P31",
-      "M26"
+      "P31"
     ]
   },
   {
@@ -1448,14 +1452,14 @@
       "https://www.techinterview.org/post/3233474751/invert-binary-tree-max-howell-google-rejection/"
     ],
     "suits": [
+      "N38",
       "M02",
+      "M35",
       "M12",
       "N02",
       "M01",
       "M16",
-      "M28",
-      "N22",
-      "M20"
+      "M28"
     ]
   },
   {
@@ -1472,7 +1476,7 @@
       "the founder hopes for at least a hundred visitors; last panel, a million arrive and the site shows a hand-drawn 'sorry' page",
       "the site melts and the engineer reports, dry, that the load test was run with three users",
       "the team adds a waiting-room page, and the waiting-room page goes down",
-      "the autoscaler scales up flawlessly and hands the founder a bill the size of a door"
+      "the autoscaler scales up flawlessly, and the finance controller arrives with giant scissors and a bill the size of a door, asking, very calmly, what 'scale' means"
     ],
     "topics": [
       "scal*",
@@ -1499,14 +1503,14 @@
       "https://knowyourmeme.com/memes/fail-whale"
     ],
     "suits": [
+      "N36",
       "M04",
       "M05",
       "M07",
       "M24",
       "M03",
       "M10",
-      "M19",
-      "M30"
+      "M19"
     ]
   },
   {
@@ -1650,14 +1654,14 @@
       "https://www.explainxkcd.com/wiki/index.php/979:_Wisdom_of_the_Ancients"
     ],
     "suits": [
+      "P45",
       "M02",
       "M20",
       "M28",
       "N14",
       "N16",
       "M01",
-      "M16",
-      "N22"
+      "M16"
     ]
   },
   {
@@ -1673,7 +1677,7 @@
     "jokeHandles": [
       "the release manager declares nothing gets past the freeze; last panel, the ice block is full of little doors and every team has a key",
       "a developer pleads that his change is only one line and the release manager asks, dry, which of the forty one-line changes he means",
-      "the freeze holds perfectly, and the release ships with the bug everyone was too scared to fix",
+      "the freeze holds perfectly until legal stops the release over the word 'instant' in the notes, and the only change allowed through the ice is deleting one word",
       "the dependency bot ignores the freeze sign and merges updates all week"
     ],
     "topics": [
@@ -1700,14 +1704,14 @@
       "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
     ],
     "suits": [
+      "N34",
       "P02",
       "M12",
+      "M35",
       "N02",
       "M01",
       "M16",
-      "M28",
-      "N22",
-      "P13"
+      "M28"
     ]
   },
   {
@@ -1750,14 +1754,14 @@
       "https://en.wikipedia.org/wiki/Somebody_else%27s_problem"
     ],
     "suits": [
+      "N35",
+      "M35",
       "M12",
       "N02",
       "M03",
       "M19",
       "M10",
-      "M30",
-      "P18",
-      "M22"
+      "M30"
     ]
   }
 ]

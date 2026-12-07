@@ -806,6 +806,83 @@
         "note: one body (trench coat, hunting cap, giant magnifying glass, corkboard); the hunting cap is the one nod to the classic detective"
       ]
     },
+    "M33": {
+      "base": "human",
+      "presentation": "An adult with a long grey beard reaching the chest, round glasses, a checked flannel shirt with rolled sleeves and wide red suspenders, sitting in a dark server room lit green by a wall of terminal screens full of scrolling text. A chunky mechanical keyboard rests on the knees, one hand typing, the other holding a huge chipped coffee mug, the face calm and unimpressed.",
+      "notOnPage": [
+        "round-headed stick figures (one webcomic's style)",
+        "a wizard's robe, a pointed hat and a staff",
+        "a hooded hacker in a dark hoodie and a mask (the black-hat hacker's look)",
+        "a frail, confused elder being mocked",
+        "all-black clothes, crossed arms and a ring of keys (the deadpan sysadmin's look)",
+        "any real operating system's logo and mascot"
+      ],
+      "look": "Design recipe: long grey beard, round glasses, flannel shirt and wide red suspenders, mechanical keyboard on the knees, huge chipped mug, a dark server room lit green by terminal screens.",
+      "core": "The graybeard sysadmin has kept the servers alive since the days of the mainframe, works in a dark server room lit only by terminal glow, and answers every panicked question with one sarcastic sentence that turns out to be exactly right.",
+      "variants": [
+        "Bearded night-shift admin who has rebooted the same mainframe every leap year for thirty years",
+        "Silver-braided network wizard who answers every ticket with one line and a page number in the manual",
+        "Suspendered storage admin who keeps the only backup that has ever restored in a biscuit tin"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/705:_Devotion_to_Duty",
+        "https://www.explainxkcd.com/wiki/index.php/378:_Real_Programmers",
+        "https://tubefilter.com/2008/07/08/new-series-the-website-is-down-is-brilliant/",
+        "http://www.catb.org/jargon/html/W/wizard.html",
+        "note: one body (graybeard in flannel and red suspenders with keyboard and mug in terminal glow); the M06 sysadmin's black clothes and key ring are listed in notOnPage so the two never blur"
+      ]
+    },
+    "M34": {
+      "base": "human",
+      "presentation": "An adult senior engineer leaning far back in a desk chair with both feet up on the desk, a rumpled green flannel overshirt over a faded grey T-shirt, reading glasses pushed up onto the head and one eyebrow raised high, giving a slow clap with big motion lines toward a wall screen that shows a pull request covered in comment bubbles.",
+      "notOnPage": [
+        "round-headed stick figures (one webcomic's style)",
+        "a goatee, long dark hair and a pentagram pendant together (one sitcom engineer's exact look)",
+        "an arm-length red pen carried like a sword (the nitpicking reviewer's look)",
+        "a sneering, bullying face aimed at a person",
+        "any real code-hosting site's logo"
+      ],
+      "look": "Design recipe: feet up on the desk, green flannel overshirt over a grey T-shirt, glasses pushed up, one eyebrow raised, a slow clap with motion lines at a pull request full of comment bubbles.",
+      "core": "The senior engineer reviews every pull request with withering, perfectly polite sarcasm ('Bold choice.' 'I see tests are optional now.') and is, infuriatingly, right in every single comment.",
+      "variants": [
+        "Night-owl reviewer who leaves one devastating comment at 2 a.m. and approves at nine",
+        "Open-source veteran whose 'looks good, I guess' is the highest praise the project has ever given",
+        "Staff engineer who reviews entirely in rhetorical questions that each contain the fix"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.explainxkcd.com/wiki/index.php/1695:_Code_Quality_2",
+        "https://www.explainxkcd.com/wiki/index.php/1833:_Code_Quality_3",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/The_Daily_WTF",
+        "note: one body (feet-up reviewer giving a slow clap); the nitpicking reviewer's red pen and the sitcom engineer's goatee and pendant are listed in notOnPage"
+      ]
+    },
+    "M35": {
+      "base": "human",
+      "presentation": "An adult engineering manager in a grey zip hoodie with a neat red-and-navy striped necktie knotted over it, standing in an open doorway between a glass-walled boardroom on one side and a room of developers at their screens on the other, holding a walkie-talkie to each ear with a patient, very dry expression.",
+      "notOnPage": [
+        "a woman in a pencil skirt and blazer with a neat bob (one sitcom IT manager's exact look)",
+        "a nervous man in a short-sleeved shirt and tie pleading for his job (one film's liaison)",
+        "a split costume, half suit and half hoodie",
+        "a frantic, crying face"
+      ],
+      "look": "Design recipe: grey zip hoodie with a striped necktie over it, a walkie-talkie at each ear, standing in a doorway between a glass boardroom and the developers' room.",
+      "core": "The engineering manager stands in the doorway between the business side and the developers, translating 'we promised it Friday' into 'it ships Friday' and 'that is physically impossible' into 'we see some risk', and is sarcastic in both languages.",
+      "variants": [
+        "Relationship manager who knows very little about computers and still gets both sides to sign off",
+        "Engineer liaison who carries the specs from the customers to the engineers so nobody else has to talk to anyone",
+        "Former developer turned manager who answers every 'quick question' from upstairs with a pull request"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters",
+        "https://www.hollywoodreporter.com/movies/movie-news/office-space-turns-25-cast-anniversary-interviews-1235829958/",
+        "https://en.wikipedia.org/wiki/Tree_swing_cartoon",
+        "note: one body (tie over hoodie, two walkie-talkies, doorway); the sitcom manager's and the film liaison's looks are listed in notOnPage"
+      ]
+    },
     "P01": {
       "base": "personified object",
       "presentation": "A classic yellow rubber bath duck blown up to the size of a desk monitor, sitting on the desk beside the keyboard and facing the developer: glossy yellow body, bright orange beak kept shut, two calm painted black eyes behind big round black-rimmed glasses, and a ruff of yellow sticky notes stuck around its neck.",
@@ -2423,6 +2500,389 @@
         "https://en.wikipedia.org/wiki/Moneyball_(film)",
         "https://en.wikipedia.org/wiki/2012_JPMorgan_Chase_trading_loss",
         "note: one body (green-eyeshade analyst with a spreadsheet laptop and a paper-tape calculator); the film analyst's look is listed in notOnPage"
+      ]
+    },
+    "P41": {
+      "base": "human",
+      "presentation": "An adult QA lead in a white lab coat over a black T-shirt, safety goggles pushed up on the forehead and a completely flat, expressionless face, holding up at eye level a big glass specimen jar with a cartoon bug inside it and a handwritten label on the lid.",
+      "notOnPage": [
+        "a padded crash helmet and a big rubber mallet (the gleeful QA tester's look)",
+        "a real insect squashed",
+        "a mad scientist's cackle and wild hair",
+        "any real testing tool's logo"
+      ],
+      "look": "Design recipe: white lab coat over a black T-shirt, goggles pushed up, expressionless face, a big specimen jar with a cartoon bug held up at eye level.",
+      "core": "The QA lead files every bug in the same flat voice ('Steps to reproduce: open the app. Expected: it works. Actual: it does not.') and has never been surprised by anything a build has ever done.",
+      "variants": [
+        "Monotone game tester who has replayed the same level nine hundred times and reports each new bug like the weather",
+        "Release gatekeeper whose entire sign-off is the single word 'acceptable'",
+        "Accessibility tester who reads every broken screen aloud in a perfectly level voice"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://www.red-gate.com/simple-talk/?p=94250",
+        "https://en.wikipedia.org/wiki/Bugzilla",
+        "note: one body (lab-coated QA lead with a bug jar); the gleeful tester's helmet and mallet are listed in notOnPage so the two never blur"
+      ]
+    },
+    "P42": {
+      "base": "personified object",
+      "presentation": "A grey pop-up window panel the size of a fridge door, standing on two stubby legs, with a blue title bar across the top and a square close button in its top corner. Its face is a big yellow warning triangle with two dot eyes and a flat, unimpressed mouth, its two hands are big rectangular push buttons that both read OK, and a long strip of paper error text unrolls from its bottom edge to the floor.",
+      "notOnPage": [
+        "a blue full-screen crash page with white text (one operating system's exact error screen)",
+        "a black screen with a flashing red-bordered box (one home computer's exact error)",
+        "a paperclip with eyes and eyebrows (one office helper's exact look)",
+        "any real operating system's window style and logo",
+        "a human body"
+      ],
+      "look": "Design recipe: fridge-door-sized grey pop-up window on stubby legs, blue title bar, close button, yellow warning-triangle face, two OK buttons for hands, a paper strip of error text.",
+      "core": "The error dialog is a pop-up window on legs that steps in front of every developer at the worst moment with a message that is technically true and deeply unhelpful ('Something went wrong.' 'An error occurred while displaying the previous error.'), and offers two buttons that both say OK.",
+      "variants": [
+        "Pop-up window that reports 'Something went wrong' and will not say what",
+        "Startup screen that flashes a cryptic number and waits for a reboot like a fortune teller",
+        "Build-log dialog whose four hundred red lines end with the one line that matters"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F",
+        "https://en.wikipedia.org/wiki/Guru_Meditation",
+        "https://en.wikipedia.org/wiki/Office_Assistant",
+        "note: one body (pop-up window panel with a triangle face and two OK buttons); the crash screens and the paperclip helper are listed in notOnPage"
+      ]
+    },
+    "P43": {
+      "base": "human",
+      "presentation": "An adult engineer in a loud orange-and-brown checked sport coat over a grey hoodie, holding a retro silver hand microphone up to the mouth like a sports announcer, mid-shout with wide excited eyes, the other hand drawing big circles and arrows with a fat marker on a wall dashboard of red graphs.",
+      "notOnPage": [
+        "two announcers in ties at a sports broadcast desk (one film's commentators)",
+        "a stadium crowd",
+        "a headset with a boom microphone and a clipboard (the incident commander's look)",
+        "any real streaming site's logo"
+      ],
+      "look": "Design recipe: loud checked sport coat over a hoodie, retro hand microphone at the mouth, a fat marker drawing circles and arrows on red graphs.",
+      "core": "The on-call buddy narrates every outage like the final of a big tournament ('And the database goes DOWN! Can the replica make the save? Ooh, it cannot!'), drawing circles and arrows on the red dashboard, and somehow keeps everyone calm enough to fix it.",
+      "variants": [
+        "Incident narrator who streams the recovery live and draws more viewers than the product has users",
+        "Colour commentator who adds wildly irrelevant trivia while the database restores",
+        "Calm play-by-play voice who calls every retry like a penalty kick"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/",
+        "https://en.wikipedia.org/wiki/Best_in_Show_(film)",
+        "https://en.wikipedia.org/wiki/DodgeBall:_A_True_Underdog_Story",
+        "note: one body (sport-coated commentator with a hand microphone and telestrator arrows); the incident commander's headset is listed in notOnPage"
+      ]
+    },
+    "P44": {
+      "base": "personified object",
+      "presentation": "A tall free-standing status board on four metal legs like a stadium scoreboard, its front a column of big round green lamps, each with a white check mark, under a top panel with two cartoon eyes and a wide painted smile. A locked box on its side holds one red lamp, and a thick plume of grey smoke rises from a server-room door behind it.",
+      "notOnPage": [
+        "a dog in a hat drinking coffee at a table in a burning room (one webcomic's exact scene)",
+        "any real cloud provider's logo and status page",
+        "flames engulfing anyone",
+        "a human body"
+      ],
+      "look": "Design recipe: tall scoreboard-like status board on metal legs, a column of big green lamps with check marks, cartoon eyes and a painted smile, a locked box with one red lamp, smoke behind.",
+      "core": "The status page is a tall, cheerful status board that reports every service as fully operational in big green lamps, even while smoke pours out of the server room behind it.",
+      "variants": [
+        "Wall status board that stays green because it is hosted on the service that is down",
+        "Project dashboard that is green on the outside and red all the way through",
+        "Uptime counter whose 'days since last incident' sign has never reached two"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://aws.amazon.com/message/41926/",
+        "https://learn.microsoft.com/en-us/archive/blogs/anitag/theres-no-room-for-watermelons",
+        "https://knowyourmeme.com/memes/this-is-fine",
+        "note: one body (scoreboard-like status board with green lamps); the webcomic's burning-room dog is listed in notOnPage"
+      ]
+    },
+    "P45": {
+      "base": "human",
+      "presentation": "An adult developer in a bright orange beanie and a navy zip hoodie, smiling with total innocence, holding up over their head a giant placard shaped like a search bar: a long white rounded bar with a big blue magnifying-glass icon at its right end.",
+      "notOnPage": [
+        "any real search engine's logo, colours and name",
+        "a protest crowd",
+        "a sneering, mocking face",
+        "a computer screen in place of the placard"
+      ],
+      "look": "Design recipe: orange beanie and navy hoodie, innocent smile, a giant search-bar placard held overhead.",
+      "core": "The teammate answers every question, however small, with a cheerful link that types the question into a search box for you, slowly, letter by letter, and the first result is always the answer.",
+      "variants": [
+        "Forum veteran who replies to every question with a link to the manual and a winking smiley",
+        "Chat-channel helper whose answers are all screenshots of the first search result",
+        "Mentor who answers questions with questions until the junior finds the answer alone"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RTFM",
+        "https://www.nbcnews.com/id/wbna29288673",
+        "note: one body (beanie-wearing teammate with a search-bar placard); no search engine's branding"
+      ]
+    },
+    "N29": {
+      "base": "human",
+      "presentation": "An adult with a long grey beard, a brown tweed jacket with elbow patches over a cream fisherman's sweater, a scuffed hard-shell briefcase in one hand and a stick of white chalk held up in the other, beside a big chalked X on the side of a tall server rack, with a long itemised invoice taped below the X and a calm, satisfied smile.",
+      "notOnPage": [
+        "a wizard's robe and a pointed hat",
+        "a frail, confused elder being mocked",
+        "a top hat and an early-1900s suit (one historical engineer's look)",
+        "flannel, red suspenders and a mechanical keyboard (the graybeard sysadmin's look)",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: long grey beard, tweed jacket over a fisherman's sweater, hard-shell briefcase, white chalk beside a big X on a server rack, an itemised invoice taped below.",
+      "core": "Called back for one day when the old system will not start, the graybeard contractor walks straight to the right rack, chalks an X, taps it once with a screwdriver, and leaves an itemised invoice: one dollar for the tap, the rest for knowing where.",
+      "variants": [
+        "Retired mainframe programmer called back for the old language who fixes payroll before lunch",
+        "Consulting network wizard whose toolbox holds exactly one screwdriver",
+        "Original architect of the legacy system who returns once a year and laughs at the new diagrams"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Proteus_Steinmetz",
+        "https://en.wikipedia.org/wiki/COBOL",
+        "https://en.wikipedia.org/wiki/The_Story_of_Mel",
+        "note: one body (tweed graybeard with chalk and invoice); the graybeard sysadmin's flannel and suspenders are listed in notOnPage so the two never blur"
+      ]
+    },
+    "N30": {
+      "base": "human",
+      "presentation": "An adult sales VP in a sharp double-breasted royal-blue suit with a white pocket square, grinning hugely, carrying in both hands a big rectangular sheet cake iced with a cartoon rocket and a launch date, five tall lit candles burning on top.",
+      "notOnPage": [
+        "a shiny navy suit, a loud orange tie and a brass hand bell (the sales rep's look)",
+        "a salesman shouting at tech support over the phone about his desktop icons (one web series' exact scene)",
+        "a sneering villain face",
+        "any real company's logo on the cake"
+      ],
+      "look": "Design recipe: royal-blue double-breasted suit with a white pocket square, huge grin, a sheet cake with a rocket, a launch date and lit candles carried in both hands.",
+      "core": "The sales VP closed the deal, announced the date and ordered the launch cake, all before engineering heard the feature's name, and now carries the cake through the team room with the candles already lit.",
+      "variants": [
+        "Quarter-end sales VP who rings the deal gong every time a feature that does not exist is sold",
+        "Enterprise account chief who demos the slide deck as if it were the product",
+        "Sales director who brings the customer to meet the team the day before the feature is started"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://laughingsquid.com/the-website-is-down-sales-guy-vs-web-dude/",
+        "https://tubefilter.com/2008/07/08/new-series-the-website-is-down-is-brilliant/",
+        "https://workchronicles.substack.com/p/comic-engineer-on-a-sales-call",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "note: one body (royal-blue VP with a lit launch cake); the N19 sales rep's tie and bell are listed in notOnPage so the two never blur"
+      ]
+    },
+    "N31": {
+      "base": "human",
+      "presentation": "An adult marketing lead in a lilac suit with a bright patterned silk scarf, striding forward with a confident smile, holding out an oversized label maker the size of a toaster that spits a long ribbon of label tape, and carrying under the other arm a big product box covered in crossed-out names with a fresh label slapped on top.",
+      "notOnPage": [
+        "a black turtleneck, jeans and round glasses on a keynote stage (one tech founder's exact look)",
+        "a rat in a tie (one strip's marketing VP)",
+        "any real company's logo and product name",
+        "a sneering face"
+      ],
+      "look": "Design recipe: lilac suit and patterned silk scarf, an oversized label maker spitting label tape, a product box covered in crossed-out names under one arm.",
+      "core": "The marketing lead renames the product at every launch (a cloud, then a platform, then a hub, then an AI), so the code still calls it by its first name, the docs by its third and the customers by its fifth.",
+      "variants": [
+        "Brand director who announces the product's fifth new name at the keynote while the old one is still on the login page",
+        "Growth marketer who renames every button to a verb with an exclamation mark",
+        "Product marketer who adds 'AI' to the name of every feature, including the logout button"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://marketoonist.com/?p=162",
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Rebranding",
+        "note: one body (lilac-suited marketer with a giant label maker); the keynote founder's turtleneck is listed in notOnPage"
+      ]
+    },
+    "N32": {
+      "base": "human",
+      "presentation": "An adult executive in a crisp light-grey suit and an open-collared white shirt, beaming with total confidence, holding up a phone as big as a serving tray whose screen shows one huge chat bubble reading 10 MIN, and pointing at it with the other hand.",
+      "notOnPage": [
+        "a rolled-up airport magazine and a slide of interlocking triangles (the buzzword executive's look)",
+        "any real AI product's logo, name and chat window",
+        "a robot standing in for the executive",
+        "a dim, foolish expression"
+      ],
+      "look": "Design recipe: light-grey suit, open collar, a serving-tray-sized phone showing one chat bubble reading 10 MIN, pointing at it with confidence.",
+      "core": "The executive asked a chatbot how long the migration should take, it said ten minutes, and now that answer is the deadline, the plan and the reason the team does not need more people.",
+      "variants": [
+        "Chief officer who replaces the planning meeting with a pasted chatbot transcript",
+        "Founder who asks the chatbot to write the code, then asks the team why it does not compile",
+        "Director who announces that every team must now run every idea past the AI first"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://boredpanda.com/manager-fails-replacing-workers-with-ai",
+        "https://aiweekly.co/node/4679",
+        "https://workchronicles.substack.com/p/comic-cant-we-just-use-ai",
+        "note: one body (light-grey executive with a giant phone); the N01 buzzword executive's magazine and triangles are listed in notOnPage"
+      ]
+    },
+    "N33": {
+      "base": "human",
+      "presentation": "An adult strategy consultant in a slim olive-green suit, smiling with polished confidence, pointing a long telescopic pointer at a flip chart of two big overlapping circles with a gold star drawn where they overlap.",
+      "notOnPage": [
+        "a small white dog in round glasses (one strip's consultant)",
+        "two identical consultants in pale grey suits sharing one clipboard (the twin consultants' look)",
+        "a cartoon devil",
+        "any real consulting firm's logo"
+      ],
+      "look": "Design recipe: slim olive-green suit, a long telescopic pointer, a flip chart of two overlapping circles with a gold star in the overlap.",
+      "core": "The strategy consultant speaks only in corporate jargon ('let's leverage our learnings to unlock synergies across the value stream'), bills by the slide, and leaves behind a diagram of two overlapping circles that everyone must now align to.",
+      "variants": [
+        "Transformation consultant who rebrands the bug backlog as 'a portfolio of opportunities'",
+        "Agile coach who adds four new ceremonies to reduce the number of meetings",
+        "Innovation strategist who runs a two-day workshop to name the workshop"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buzzword_bingo",
+        "https://en.wikipedia.org/wiki/Mandatory_Fun",
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "note: one body (olive-suited consultant at a Venn flip chart); the twin consultants and the strip's dog are listed in notOnPage"
+      ]
+    },
+    "N34": {
+      "base": "human",
+      "presentation": "An adult in-house counsel in a sharp black suit and crisp white shirt, reading glasses on a chain, calmly holding up a big brass balance scale: one pan holds a single heavy block with one word painted on it, the other holds a whole cardboard box marked RELEASE, and the pan with the word sinks lower.",
+      "notOnPage": [
+        "a judge's robe and a gavel",
+        "a pinstripe suit, a giant yellow highlighter and a stack of license files (the company lawyer's look)",
+        "a sneering villain face",
+        "any real law firm's logo"
+      ],
+      "look": "Design recipe: sharp black suit, reading glasses on a chain, a big brass balance scale where a one-word block outweighs a box marked RELEASE.",
+      "core": "The release is built, tested and approved, and the in-house counsel stops it over one word in the release notes ('unlimited', 'instant', 'secure'), because that one word is a promise the company would have to keep.",
+      "variants": [
+        "Counsel who blocks the launch because the button says 'guaranteed'",
+        "Privacy lawyer who finds the one tracking pixel in the whole release",
+        "Contracts attorney who asks, in writing, what exactly 'real time' means"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikipedia.org/wiki/Puffery",
+        "note: one body (black-suited counsel with a balance scale); the N24 company lawyer's highlighter and license files are listed in notOnPage"
+      ]
+    },
+    "N35": {
+      "base": "human",
+      "presentation": "An adult vice president in a pale blue suit, beaming, firing a confetti popper that showers bright confetti with one hand and pushing a moving dolly with the other, stacked high with cardboard boxes, each labelled with a team name crossed out and a new team name written above it.",
+      "notOnPage": [
+        "people being fired, crying and carrying their belongings out",
+        "a sinister executive handing out pink slips",
+        "a whiteboard of boxes and arrows (the architecture astronaut's look)",
+        "any real company's logo"
+      ],
+      "look": "Design recipe: pale blue suit, a confetti popper firing, a moving dolly stacked with boxes whose team names are crossed out and rewritten.",
+      "core": "Every quarter the reorg announcer shares exciting news: every team has a new name, a new manager and a new mission, the code still belongs to the old teams, and nobody knows who owns the bug.",
+      "variants": [
+        "Vice president who announces the third reorg of the year with a team-building scavenger hunt",
+        "Director who merges two teams and splits them again before anyone has moved desks",
+        "Chief of staff who renames every team after a planet, so nobody remembers which planet owns the database"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conway%27s_law",
+        "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters",
+        "https://en.wikiquote.org/wiki/Office_Space",
+        "note: one body (pale-blue VP with confetti and a dolly of relabelled boxes); layoffs and pink slips are listed in notOnPage"
+      ]
+    },
+    "N36": {
+      "base": "human",
+      "presentation": "An adult finance controller in a deep green three-button suit and rimless glasses, holding open a pair of giant gold scissors the size of garden shears over a long printed bill that unrolls across the floor, with one enormous total circled in red ink.",
+      "notOnPage": [
+        "a troll with a huge mouth (one strip's accountants)",
+        "a green eyeshade visor and a desk calculator trailing paper tape (the finance analyst's look)",
+        "anyone being cut",
+        "any real cloud provider's logo"
+      ],
+      "look": "Design recipe: deep green three-button suit, rimless glasses, giant gold scissors over a long printed bill on the floor with one total circled in red.",
+      "core": "The finance controller has seen the cloud bill, wants it cut forty percent by Friday, and carries a pair of giant scissors and a printout of every server the company rents to prove it.",
+      "variants": [
+        "Cost controller who finds a forgotten test cluster that has been running for three years",
+        "Procurement chief who needs three quotes before approving a replacement keyboard",
+        "Budget director who asks why a free trial sent a seventy-two-thousand-dollar invoice overnight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dilbert_characters",
+        "https://en.wikipedia.org/wiki/Mythic_Quest",
+        "https://www.theregister.com/2020/12/10/google_cloud_over_run/",
+        "note: one body (green-suited controller with giant scissors and a printed bill); the N28 analyst's visor and calculator are listed in notOnPage"
+      ]
+    },
+    "N37": {
+      "base": "human",
+      "presentation": "An adult enterprise customer in a sharp burgundy suit, stern and unimpressed, holding the red handset of an old corded hotline phone to one ear with its curly cord stretching off the panel, and a big printed screenshot with one fat red circle on it in the other hand.",
+      "notOnPage": [
+        "a magenta blazer, oversized sunglasses and a bursting 'pop' gesture (the client who wants it to pop)",
+        "shouting with spit flying",
+        "any real company's logo",
+        "a wall of executives' faces on a giant screen"
+      ],
+      "look": "Design recipe: burgundy suit, stern face, the red handset of a corded hotline phone at one ear, a printed screenshot with one fat red circle.",
+      "core": "The enterprise customer has escalated the bug to everyone's boss's boss, joins every call holding a red hotline phone and a screenshot, and is completely right that it is broken and completely wrong about why.",
+      "variants": [
+        "Customer whose 'critical outage' screenshot turns out to be their own browser zoomed to four hundred percent",
+        "Procurement buyer who reads the uptime clause aloud on every call, down to the decimal point",
+        "Account executive who joins the incident call to ask for a status update every two minutes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://clientsfromhell.net/",
+        "https://theoatmeal.com/comics/design_hell",
+        "https://en.wikipedia.org/wiki/Tree_swing_cartoon",
+        "note: one body (burgundy-suited customer with a red hotline phone); the N06 client's blazer and pop gesture are listed in notOnPage"
+      ]
+    },
+    "N38": {
+      "base": "human",
+      "presentation": "An adult recruiter in a bright cobalt suit with a phone headset, smiling warmly, standing at the top of a staircase and holding up a job posting printed on a scroll so long it unrolls all the way down the stairs.",
+      "notOnPage": [
+        "any real job site's logo",
+        "a shark costume",
+        "a sneering face",
+        "a long queue of candidates"
+      ],
+      "look": "Design recipe: bright cobalt suit, phone headset, warm smile, a job-posting scroll unrolling down a whole staircase.",
+      "core": "The recruiter has a job posting that demands ten years of experience in a framework released three years ago, a doctorate, a rock-star attitude and an entry-level salary, and is genuinely excited to share this opportunity.",
+      "variants": [
+        "Headhunter who messages the open-source maintainer about a role maintaining their own project",
+        "Hiring coordinator whose 'quick five-round process' includes a take-home the size of a startup",
+        "Talent partner who asks for twenty years of cloud experience for a junior role"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://programmerhumor.io/memes/entry-level",
+        "https://www.python.org/pipermail/tutor/2022-April/119722.html",
+        "note: one body (cobalt-suited recruiter with a staircase-long scroll)"
+      ]
+    },
+    "N39": {
+      "base": "human",
+      "presentation": "An adult forum moderator in a grey cardigan with a lanyard, calm and unblinking, standing at the edge of a little stage and pulling a question card off it with a long brass-tipped vaudeville hook, the other hand pointing at a sign with a big arrow reading ALREADY ANSWERED.",
+      "notOnPage": [
+        "any real Q&A site's logo and orange colours",
+        "a theatre audience",
+        "anyone being pulled by the hook",
+        "a sneering face"
+      ],
+      "look": "Design recipe: grey cardigan and lanyard, calm face, a brass-tipped vaudeville hook pulling a question card off a little stage, an ALREADY ANSWERED sign with a big arrow.",
+      "core": "The Q&A site moderator closes your carefully written question within a minute as a duplicate of one from years ago that asks something else entirely and has no accepted answer.",
+      "variants": [
+        "Forum veteran who answers every question with 'what have you tried?'",
+        "Mailing-list elder who replies only to correct the subject line",
+        "Wiki editor who tags every new page as needing a citation"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stack_Overflow",
+        "https://stackoverflow.blog/2013/06/25/the-war-of-the-closes/",
+        "note: one body (cardigan moderator with a vaudeville hook); no Q&A site's branding"
       ]
     }
   }

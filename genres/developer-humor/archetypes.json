@@ -4,29 +4,29 @@
     "title": "Developer Humor Character Archetypes",
     "prepared_date": "2026-12-06",
     "purpose": "Research-grounded original parody casting and character design for comics about software pull requests that mirror the audience: developers laughing at their own working life. Each archetype is modelled on real strips, shows, films and documented developer culture, written as a general type.",
-    "archetype_count": 100,
+    "archetype_count": 119,
     "category_counts": {
-      "main": 32,
-      "party": 40,
-      "world": 28
+      "main": 35,
+      "party": 45,
+      "world": 39
     },
     "era_counts": {
-      "modern": 100
+      "modern": 119
     },
     "era_counts_by_category": {
       "main": {
-        "modern": 32
+        "modern": 35
       },
       "party": {
-        "modern": 40
+        "modern": 45
       },
       "world": {
-        "modern": 28
+        "modern": 39
       }
     },
     "scope": "Purposive reference corpus of developer humor: webcomics and strips about programmers (xkcd, MonkeyUser, CommitStrip, Dilbert), tech-workplace sitcoms and films (The IT Crowd, Silicon Valley, Office Space, Halt and Catch Fire, Mythic Quest), the essays and folklore developers share (Joel on Software, the Jargon-era legends, Coding Horror) and documented developer culture (rubber duck debugging, bikeshedding, the bus factor, chaos engineering, vibe coding). Personified tools and processes are cast as characters. Not a popularity ranking or an estimate of trope frequencies.",
     "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness, catchphrase or one strip’s look, and never names a product or trademark. Jokes aim at bugs, tools, processes and predicaments, never at a role’s people: no \"managers are stupid\", no age or gender jokes.",
-    "era_rule": "One house art style, a clean modern comic (never stick figures and never one strip’s look), so every archetype’s era is modern and casting does not match eras."
+    "era_rule": "One house art style, a clean modern comic (in one of the four developer-comic looks and never one strip’s look), so every archetype’s era is modern and casting does not match eras."
   },
   "archetypes": [
     {
@@ -92,7 +92,8 @@
         "code_review_circle",
         "enterprise_legacy",
         "outage_war_room",
-        "ai_pair_duo"
+        "ai_pair_duo",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "White American male engineers in a newspaper strip and a period drama",
@@ -696,7 +697,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "sprint_team",
-        "enterprise_legacy"
+        "enterprise_legacy",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A Scottish male starship engineer, plus documented estimating adages and rituals",
@@ -833,7 +835,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "enterprise_legacy",
-        "sprint_team"
+        "sprint_team",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "White American male office workers in a newspaper strip and a film",
@@ -902,7 +905,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "sprint_team",
-        "startup_garage"
+        "startup_garage",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A cartoon about departments and a stick-figure requester in a webcomic",
@@ -1429,7 +1433,8 @@
       "preset_eligibility": [
         "enterprise_legacy",
         "on_call_rotation",
-        "outage_war_room"
+        "outage_war_room",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A white American male programmer in a film and a real programmer in folklore",
@@ -1653,7 +1658,8 @@
       "preset_eligibility": [
         "sprint_team",
         "code_review_circle",
-        "hackathon"
+        "hackathon",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Two women game testers in a sitcom, and a developer's joke",
@@ -2031,7 +2037,8 @@
       "preset_eligibility": [
         "help_desk",
         "sprint_team",
-        "code_review_circle"
+        "code_review_circle",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A British male computer expert in a sitcom, a children's-book maid and a folklore trope",
@@ -2113,7 +2120,8 @@
       "preset_eligibility": [
         "hackathon",
         "open_source_maintainers",
-        "startup_garage"
+        "startup_garage",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Real executives at a trade show and white American men presenting in a drama and a comedy",
@@ -2444,6 +2452,262 @@
       "era": "modern"
     },
     {
+      "id": "M33",
+      "title": "The graybeard sysadmin lit by terminal glow who answers in one sarcastic sentence",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "devops",
+        "on_call",
+        "legacy"
+      ],
+      "core": "The graybeard sysadmin has kept the servers alive since the days of the mainframe, works in a dark server room lit only by terminal glow, and answers every panicked question with one sarcastic sentence that turns out to be exactly right.",
+      "look": "Design recipe: an adult with a long grey beard down to the chest, round glasses, a checked flannel shirt with rolled sleeves and wide red suspenders, sitting in a dark server room lit green by a wall of terminal screens. Role props: a chunky mechanical keyboard on the knees and a huge chipped coffee mug in one hand. Options: tall and bony with a ponytail, round and broad with a bald head, wiry with a long grey braid in place of the beard.",
+      "engine": "Unhurried, unimpressed and never wrong. While the war room argues about three theories, the graybeard types one command without looking at the keyboard and says, flatly, 'It's the certificate. It's always the certificate.' The contradiction: the most sarcastic voice in the building is the most generous with help, as long as you read the error message first. The recurring joke: everyone carries a crisis down to the dark room, and the answer is one keystroke and one dry sentence, and that sentence is the last line of the comic.",
+      "kit": "Decades of outages remembered by smell, shell commands typed from memory, every config file in the building, cabling, backups that actually restore, and a calm that survives any pager. Limits: will not attend anything with slides, explains nothing twice, and has opinions about every editor newer than the last one they trusted. Companions must supply the panic, the question and the person who finally reads the error message. Signature object: the mechanical keyboard on the knees.",
+      "variants": [
+        "Bearded night-shift admin who has rebooted the same mainframe every leap year for thirty years",
+        "Silver-braided network wizard who answers every ticket with one line and a page number in the manual",
+        "Suspendered storage admin who keeps the only backup that has ever restored in a biscuit tin"
+      ],
+      "anchors": [
+        {
+          "series": "xkcd ('Devotion to Duty', #705)",
+          "characters": [
+            "the sysadmin"
+          ],
+          "connection": "A sysadmin walks into a building overrun by zombies to reconnect his servers because they are losing uptime; the title text calls a good sysadmin's sense of duty the thing that stands between the forces of darkness and your servers.",
+          "evidence_urls": [
+            "https://www.explainxkcd.com/wiki/index.php/705:_Devotion_to_Duty"
+          ]
+        },
+        {
+          "series": "xkcd ('Real Programmers', #378)",
+          "characters": [
+            "the veteran programmers"
+          ],
+          "connection": "Veteran programmers one-up each other's old-school tools all the way down to a magnetised needle and butterflies; the strip developers share about grizzled experts.",
+          "evidence_urls": [
+            "https://www.explainxkcd.com/wiki/index.php/378:_Real_Programmers"
+          ]
+        },
+        {
+          "series": "The Website Is Down (web series, 2008)",
+          "characters": [
+            "Web Dude"
+          ],
+          "connection": "The viral screencast series follows a sarcastic 'web dude' dealing with technically challenged corporate staff; its creator based it on his years as a tech consultant.",
+          "evidence_urls": [
+            "https://tubefilter.com/2008/07/08/new-series-the-website-is-down-is-brilliant/"
+          ]
+        },
+        {
+          "series": "The Jargon File ('wizard')",
+          "characters": [
+            "the wizard"
+          ],
+          "connection": "Hacker slang for a person who knows how a complex piece of software or hardware works and can find and fix bugs quickly in an emergency; also a Unix expert.",
+          "evidence_urls": [
+            "http://www.catb.org/jargon/html/W/wizard.html"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "ops",
+        "support"
+      ],
+      "signature_family": "graybeard_terminal_sysadmin",
+      "premise_cost": 0,
+      "age_presentation": "adult original design; older by default",
+      "romance_default": "off",
+      "pairs_well": [
+        "on-call engineer paged at 3 a.m.",
+        "eager new hire on day one",
+        "sales VP who brings the launch cake before the feature exists",
+        "on-call buddy who narrates every outage like sports commentary"
+      ],
+      "avoid_redundancy": "One oracle per comic: with the deadpan sysadmin who guards production on the page, the sysadmin says no and the graybeard says why. Never cast with the graybeard contractor who bills for knowing where to tap.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "on_call_rotation",
+        "outage_war_room",
+        "platform_team",
+        "enterprise_legacy",
+        "help_desk",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Male sysadmins in a stick-figure webcomic and a viral web series, and hacker folklore",
+        "present_body_pattern": "Adult graybeard in flannel and red suspenders with a mechanical keyboard and a huge mug in a dark server room",
+        "casting_flexibility": "Any ethnicity and build; keep the long grey beard (a long grey braid in the variant), the suspenders, the mug and the terminal glow. Experience is the joke, never age: no jokes about being old, slow or out of touch, and the graybeard is always right."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M34",
+      "title": "The code reviewer whose every comment is pure sarcasm",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "code_review"
+      ],
+      "core": "The senior engineer reviews every pull request with withering, perfectly polite sarcasm ('Bold choice.' 'I see tests are optional now.') and is, infuriatingly, right in every single comment.",
+      "look": "Design recipe: an adult senior engineer leaning far back in a desk chair with both feet up on the desk, a rumpled flannel overshirt over a faded grey T-shirt, reading glasses pushed up onto the head, one eyebrow raised high. Role prop: a slow clap, both hands mid-clap with big motion lines, aimed at a wall screen showing a pull request covered in comment bubbles. Options: tall and lanky in a beanie, short and sharp with a neat bob, broad with a trimmed beard.",
+      "engine": "Dry, exact and allergic to enthusiasm. Every comment is a tiny roast ('Love that this function does nine things. Very efficient.') that also contains the precise fix. The contradiction: the most sarcastic reviewer on the team is the one who spends an hour helping the junior rewrite it, then approves with one word: 'Finally.' The recurring joke: the author braces for forty sarcastic comments and gets exactly one, 'Interesting.', and that one comment is the bug.",
+      "kit": "Deep code reading, a memory for every bug the codebase has ever had, ruthless naming instincts, and the patience to explain anything exactly once. Limits: a tone that needs translating for new hires, no tolerance for 'temporary' hacks, and approvals that take a week. Companions must supply the eager author, the defensive one and the person who laughs. Signature object: the slow clap.",
+      "variants": [
+        "Night-owl reviewer who leaves one devastating comment at 2 a.m. and approves at nine",
+        "Open-source veteran whose 'looks good, I guess' is the highest praise the project has ever given",
+        "Staff engineer who reviews entirely in rhetorical questions that each contain the fix"
+      ],
+      "anchors": [
+        {
+          "series": "xkcd ('Code Quality 2', #1695, and 'Code Quality 3', #1833)",
+          "characters": [
+            "Ponytail"
+          ],
+          "connection": "Ponytail, now familiar with Cueball's code and dreading it, keeps reviewing it in a parade of vivid, withering similes; the series developers share about sarcastic review.",
+          "evidence_urls": [
+            "https://www.explainxkcd.com/wiki/index.php/1695:_Code_Quality_2",
+            "https://www.explainxkcd.com/wiki/index.php/1833:_Code_Quality_3"
+          ]
+        },
+        {
+          "series": "Silicon Valley",
+          "characters": [
+            "Bertram Gilfoyle"
+          ],
+          "connection": "Quick-witted and merciless, highly apathetic, sardonic and brutally honest; he plays mocking pranks on Dinesh yet highly respects Richard as a coder.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters"
+          ]
+        },
+        {
+          "series": "The Daily WTF (humour blog, 2004)",
+          "characters": [
+            "the readers who submit bad code"
+          ],
+          "connection": "A blog of 'Curious Perversions in Information Technology' that offers living examples of code that invites the exclamation WTF, the developer tradition of dry commentary on bad code.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/The_Daily_WTF"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "review",
+        "coding"
+      ],
+      "signature_family": "sarcastic_code_reviewer",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "eager new hire on day one",
+        "rubber-stamp reviewer who approves in four seconds",
+        "tireless AI coding agent that opened this pull request",
+        "deadpan head tester who has never once been surprised by a bug"
+      ],
+      "avoid_redundancy": "One sarcastic reviewer per comic; the code reviewer who must find something hunts for a flaw, this one finds it and says so dryly. With the rubber-stamp reviewer as the only other reviewer, someone still has to approve.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "code_review_circle",
+        "sprint_team",
+        "open_source_maintainers",
+        "ai_pair_duo",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A female stick-figure reviewer, a male sitcom systems architect and a humour blog",
+        "present_body_pattern": "Adult senior engineer leaning back with feet up on the desk, giving a slow clap at a pull request",
+        "casting_flexibility": "Any gender, age and build; keep the feet up, the raised eyebrow and the slow clap. The sarcasm targets the code and the decision, never the author."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "M35",
+      "title": "The engineering manager who translates between the suits and the team",
+      "category": "main",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "meetings",
+        "enterprise",
+        "business_side"
+      ],
+      "core": "The engineering manager stands in the doorway between the business side and the developers, translating 'we promised it Friday' into 'it ships Friday' and 'that is physically impossible' into 'we see some risk', and is sarcastic in both languages.",
+      "look": "Design recipe: an adult manager in a grey zip hoodie with a neat striped necktie knotted over it, standing in an open doorway between a glass-walled boardroom and the developers' room. Role prop: a walkie-talkie held to each ear, one in each hand. Options: tall and harried with a lanyard, short and brisk with a ponytail, broad and calm with a shaved head.",
+      "engine": "Bilingual, exhausted and quietly heroic. To the suits they say 'the team has concerns'; to the team they say 'they heard you, and they don't care'. The contradiction: the person whose whole job is softening every message is the driest wit on the floor and the only one both sides trust. The recurring joke: the two walkie-talkies get swapped by accident, and the boardroom hears exactly what the developers said.",
+      "kit": "Translating between business and engineering, protecting the team's focus, saying the risk out loud, running the launch review, and knowing which promise can still be renegotiated. Limits: no time to code anymore, a calendar made of meetings, and a necktie that never sits straight on a hoodie. Companions must supply the developer who says 'impossible' and the suit who says 'Friday'. Signature object: the necktie over the hoodie.",
+      "variants": [
+        "Relationship manager who knows very little about computers and still gets both sides to sign off",
+        "Engineer liaison who carries the specs from the customers to the engineers so nobody else has to talk to anyone",
+        "Former developer turned manager who answers every 'quick question' from upstairs with a pull request"
+      ],
+      "anchors": [
+        {
+          "series": "The IT Crowd",
+          "characters": [
+            "Jen Barber"
+          ],
+          "connection": "Made head of the IT department because she listed computers on her CV, she serves as the department's de facto relationship manager between the technicians and the rest of the company while knowing very little about IT.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_The_IT_Crowd_characters"
+          ]
+        },
+        {
+          "series": "Office Space",
+          "characters": [
+            "Tom Smykowski"
+          ],
+          "connection": "The engineer liaison who defends his job to the two consultants ('I have people skills!'); the go-between whose whole role is standing between the customers and the engineers.",
+          "evidence_urls": [
+            "https://www.hollywoodreporter.com/movies/movie-news/office-space-turns-25-cast-anniversary-interviews-1235829958/"
+          ]
+        },
+        {
+          "series": "Tree swing cartoon",
+          "characters": [
+            "the project leader"
+          ],
+          "connection": "The cartoon of a tree swing as each department understood it, a metaphor for communication pitfalls in the division of labour in developing a product.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Tree_swing_cartoon"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "planning"
+      ],
+      "signature_family": "hoodie_tie_translator",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "sales VP who brings the launch cake before the feature exists",
+        "graybeard sysadmin lit by terminal glow who answers in one sarcastic sentence",
+        "estimate miracle worker who pads everything by four",
+        "executive who asked the chatbot how long it should take"
+      ],
+      "avoid_redundancy": "One go-between per comic; the scrum master runs the process, the product manager brings the idea, this manager carries the message both ways.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "sprint_team",
+        "enterprise_legacy",
+        "outage_war_room"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A female sitcom IT manager, a male film liaison and an anonymous product cartoon",
+        "present_body_pattern": "Adult manager in a grey hoodie with a necktie over it, a walkie-talkie at each ear, in a doorway",
+        "casting_flexibility": "Any gender, age and build; keep the tie over the hoodie, the doorway and the two walkie-talkies. The sarcasm is aimed at the messages, never at either side's people."
+      },
+      "era": "modern"
+    },
+    {
       "id": "P01",
       "title": "Rubber duck that solves bugs by listening",
       "category": "party",
@@ -2757,7 +3021,8 @@
       "preset_eligibility": [
         "sprint_team",
         "platform_team",
-        "code_review_circle"
+        "code_review_circle",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A software phenomenon and a male comic-book villain with a coin",
@@ -2840,7 +3105,8 @@
         "platform_team",
         "code_review_circle",
         "open_source_maintainers",
-        "ai_pair_duo"
+        "ai_pair_duo",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A female-voiced game AI, a male-voiced film computer and an engineering practice",
@@ -3694,7 +3960,8 @@
       "preset_eligibility": [
         "open_source_maintainers",
         "enterprise_legacy",
-        "help_desk"
+        "help_desk",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A female strip writer, a male alien researcher and an internet initialism",
@@ -4304,7 +4571,8 @@
       "preset_eligibility": [
         "code_review_circle",
         "enterprise_legacy",
-        "sprint_team"
+        "sprint_team",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A fictional committee, a male cartoon safety inspector and programmer slang",
@@ -4763,7 +5031,8 @@
       "preset_eligibility": [
         "hackathon",
         "startup_garage",
-        "ai_pair_duo"
+        "ai_pair_duo",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A male film humbug, a research method and a hidden male chess master",
@@ -5126,7 +5395,8 @@
       "preset_eligibility": [
         "sprint_team",
         "startup_garage",
-        "hackathon"
+        "hackathon",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Webcomic figures and two software aphorisms",
@@ -5446,7 +5716,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "outage_war_room",
-        "on_call_rotation"
+        "on_call_rotation",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A real engineering practice, a manufacturing technique and a documentary series",
@@ -5524,6 +5795,390 @@
       "era": "modern"
     },
     {
+      "id": "P41",
+      "title": "Deadpan head tester who has never once been surprised by a bug",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "testing",
+        "code_review"
+      ],
+      "core": "The QA lead files every bug in the same flat voice ('Steps to reproduce: open the app. Expected: it works. Actual: it does not.') and has never been surprised by anything a build has ever done.",
+      "look": "Design recipe: an adult QA lead in a white lab coat over a black T-shirt, safety goggles pushed up on the forehead, a completely expressionless face. Role prop: a big glass specimen jar held up at eye level with a cartoon bug inside it and a handwritten label on the lid. Options: tall and still with a long plait, short and square with a buzz cut, broad with heavy-framed glasses.",
+      "engine": "Monotone, meticulous and unshakeable. A developer swears the fix is perfect; the QA lead clicks once, holds up the jar and says 'Another one for the collection.' The contradiction: the flattest voice on the team belongs to the person who cares most about the product, and the one time a build is truly clean, the QA lead smiles, which frightens everyone. The running joke: every 'works for me' gets the same deadpan reply: 'Great. We'll ship you.'",
+      "kit": "Ruthless reproduction steps, edge cases, test plans, regression suites, a memory of every bug that ever came back, and a perfect poker face during demos. Limits: zero enthusiasm on record, a jar that is always full, and no way to say 'looks good' without adding 'for now'. Signature object: the specimen jar with a bug inside.",
+      "variants": [
+        "Monotone game tester who has replayed the same level nine hundred times and reports each new bug like the weather",
+        "Release gatekeeper whose entire sign-off is the single word 'acceptable'",
+        "Accessibility tester who reads every broken screen aloud in a perfectly level voice"
+      ],
+      "anchors": [
+        {
+          "series": "Mighty Tester (comic strip, Simple Talk)",
+          "characters": [
+            "the tester"
+          ],
+          "connection": "A recurring comic strip about a software tester published on a developer site; this strip's title, 'Why it doesn't need to be fixed...', is the reply every tester's bug report gets.",
+          "evidence_urls": [
+            "https://www.red-gate.com/simple-talk/?p=94250"
+          ]
+        },
+        {
+          "series": "Bugzilla (bug tracker)",
+          "characters": [
+            "the bug triager"
+          ],
+          "connection": "The bug tracker whose resolutions include WONTFIX, and whose own glossary deadpans that of course there are bugs matching your query, they just aren't in the bug system yet.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Bugzilla"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "testing",
+        "review"
+      ],
+      "signature_family": "deadpan_head_tester",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "developer whose code works on exactly one machine",
+        "overnight hero who ships a whole feature by morning",
+        "sales VP who brings the launch cake before the feature exists",
+        "code reviewer whose every comment is pure sarcasm"
+      ],
+      "avoid_redundancy": "One tester voice per comic: the QA tester who breaks everything on purpose does it with glee, this lead reports it with none; with both on the page, one finds the bug and the other files it.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "sprint_team",
+        "code_review_circle",
+        "enterprise_legacy",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A tester comic on a developer site and a bug tracker's documented resolutions",
+        "present_body_pattern": "Adult QA lead in a white lab coat holding up a specimen jar with a cartoon bug",
+        "casting_flexibility": "Any gender, age and build; keep the lab coat, the goggles, the jar and the flat face. The deadpan is aimed at bugs, never at the developer."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P42",
+      "title": "Error dialog that answers in passive-aggressive messages",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "personified_tools",
+        "tooling",
+        "it_support"
+      ],
+      "core": "The error dialog is a pop-up window on legs that steps in front of every developer at the worst moment with a message that is technically true and deeply unhelpful ('Something went wrong.' 'An error occurred while displaying the previous error.'), and offers two buttons that both say OK.",
+      "look": "Design recipe: a grey pop-up window panel the size of a fridge door standing on two stubby legs, with a blue title bar across the top and a square close button in its corner that never works. Its face is a big yellow warning triangle with two dot eyes and a flat mouth, and its two hands are big rectangular push buttons, both reading OK. Role prop: a long strip of paper error text unrolling from its bottom edge to the floor.",
+      "engine": "Polite, vague and perfectly passive-aggressive. It never says what broke, only that something did, and it apologises in a tone that suggests it was your fault. The contradiction: the most useless messenger in the building is always telling the truth, and the real cause is printed on the one line nobody reads, at the very end of its paper strip. The running joke: the developer clicks OK, and the dialog steps back in front of them, a little smugger: 'Are you sure?'",
+      "kit": "Interrupting at the worst moment, blocking every other window, error codes nobody can decode, and one genuinely useful line buried at the end of the stack trace. Limits: cannot explain itself, cannot be closed with its own close button, and multiplies when ignored. Signature object: the two buttons that both say OK.",
+      "variants": [
+        "Pop-up window that reports 'Something went wrong' and will not say what",
+        "Startup screen that flashes a cryptic number and waits for a reboot like a fortune teller",
+        "Build-log dialog whose four hundred red lines end with the one line that matters"
+      ],
+      "anchors": [
+        {
+          "series": "'Abort, Retry, Fail?' (DOS error message)",
+          "characters": [
+            "the error prompt"
+          ],
+          "connection": "The DOS error message that prompts the user for a course of action and is cited as an example of poor usability in computer user interfaces.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Abort,_Retry,_Fail%3F"
+          ]
+        },
+        {
+          "series": "Guru Meditation (Amiga error notice)",
+          "characters": [
+            "the error notice"
+          ],
+          "connection": "The Amiga's notice for unrecoverable errors, analogous to a blue screen of death, still reused as a cryptic error message in other software.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Guru_Meditation"
+          ]
+        },
+        {
+          "series": "Office Assistant ('Clippy')",
+          "characters": [
+            "Clippit"
+          ],
+          "connection": "The animated helper that popped up uninvited, criticised and parodied as an annoying interloper distracting users from their work.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Office_Assistant"
+          ]
+        }
+      ],
+      "default_species": "personified_object",
+      "functions": [
+        "tool",
+        "testing"
+      ],
+      "signature_family": "passive_aggressive_error_dialog",
+      "premise_cost": 0,
+      "age_presentation": "nonhuman object; nonromantic",
+      "romance_default": "off",
+      "pairs_well": [
+        "help-desk tech whose first answer is always restart it",
+        "debugging detective who finds the culprit was themselves",
+        "log whisperer who reads raw logs like falling code",
+        "deadpan head tester who has never once been surprised by a bug"
+      ],
+      "avoid_redundancy": "One complaining machine per comic; the CI pipeline gives the verdict, the printer jams, the dialog only reports, never all three.",
+      "design_status": "Original composite recipe for a personified tool; never one product's logo, mascot or interface, and never one strip's drawing. Source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "help_desk",
+        "platform_team",
+        "enterprise_legacy",
+        "ai_pair_duo",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Two historic operating-system error messages and an office suite's pop-up helper",
+        "present_body_pattern": "Fridge-door-sized grey pop-up window on stubby legs with a warning-triangle face and two OK buttons for hands",
+        "casting_flexibility": "Any voice; keep the title bar, the triangle face and the two OK buttons. It is passive-aggressive about errors, never about people."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P43",
+      "title": "On-call buddy who narrates every outage like sports commentary",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "on_call",
+        "devops"
+      ],
+      "core": "The on-call buddy narrates every outage like the final of a big tournament ('And the database goes DOWN! Can the replica make the save? Ooh, it cannot!'), drawing circles and arrows on the red dashboard, and somehow keeps everyone calm enough to fix it.",
+      "look": "Design recipe: an adult engineer in a loud checked sport coat over a hoodie, a retro silver hand microphone held up to the mouth like a sports announcer, leaning toward a wall dashboard of red graphs covered in big hand-drawn circles and arrows. Role prop: a fat marker for drawing play-by-play arrows on the graphs. Options: tall and booming with a quiff, short and bouncy with headphones round the neck, broad with a bushy moustache.",
+      "engine": "Loud, quick and relentlessly upbeat. Every alert gets a play-by-play, every rollback a slow-motion replay and the root cause a dramatic reveal. The contradiction: the noisiest person in the war room keeps the best track of it, and the commentary is a perfect incident timeline that writes the postmortem for free. The running joke: when the fix finally lands, the commentator calls it like a championship goal, and the only person cheering is the commentator.",
+      "kit": "Keeping the timeline, reading graphs aloud, rallying a tired team at 3 a.m., live updates for the status channel and perfect recall of who tried what. Limits: cannot whisper, gives every error a nickname, and narrates their own typos. Signature object: the retro hand microphone.",
+      "variants": [
+        "Incident narrator who streams the recovery live and draws more viewers than the product has users",
+        "Colour commentator who adds wildly irrelevant trivia while the database restores",
+        "Calm play-by-play voice who calls every retry like a penalty kick"
+      ],
+      "anchors": [
+        {
+          "series": "GitLab database outage postmortem (2017)",
+          "characters": [
+            "the engineers who streamed the recovery"
+          ],
+          "connection": "During the recovery the team streamed the procedure live on YouTube to give users live updates; at about 5,000 viewers it was the number-two live stream on the site for hours.",
+          "evidence_urls": [
+            "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/"
+          ]
+        },
+        {
+          "series": "Best in Show (2000)",
+          "characters": [
+            "Buck Laughlin"
+          ],
+          "connection": "The dog show's oblivious colour commentator, whose inane banter is lost on his co-host; the classic comic commentator.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Best_in_Show_(film)"
+          ]
+        },
+        {
+          "series": "DodgeBall: A True Underdog Story (2004)",
+          "characters": [
+            "Cotton McKnight",
+            "Pepper Brooks"
+          ],
+          "connection": "The tournament's TV announcer and colour commentator, the comedy duo who narrate every throw as high drama.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/DodgeBall:_A_True_Underdog_Story"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "ops",
+        "social"
+      ],
+      "signature_family": "play_by_play_on_call_buddy",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "on-call engineer paged at 3 a.m.",
+        "incident commander who runs every outage like mission control",
+        "blameless postmortem writer",
+        "graybeard sysadmin lit by terminal glow who answers in one sarcastic sentence"
+      ],
+      "avoid_redundancy": "One voice of the war room per comic; the incident commander runs the call, this buddy narrates it, and the graybeard ends it with one sentence.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "on_call_rotation",
+        "outage_war_room",
+        "platform_team",
+        "hackathon"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A code host's live-streamed outage recovery and two comedy films' male sports announcers",
+        "present_body_pattern": "Adult engineer in a checked sport coat over a hoodie with a hand microphone, drawing arrows on a dashboard",
+        "casting_flexibility": "Any gender, age and build; keep the sport coat, the hand microphone and the arrows on the graphs. The commentary roots for the team, never mocks it."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P44",
+      "title": "Status page that shows all green while everything is on fire",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "personified_tools",
+        "devops",
+        "on_call"
+      ],
+      "core": "The status page is a tall, cheerful status board that reports every service as fully operational in big green lamps, even while smoke pours out of the server room behind it.",
+      "look": "Design recipe: a tall free-standing status board on four metal legs like a stadium scoreboard, its front a column of big round green lamps, each with a white check mark, under a top panel with two cartoon eyes and a wide painted smile. Role prop: a locked box on its side holding one red lamp that has never been used. A thick plume of grey smoke rises from the server-room door behind it.",
+      "engine": "Sunny, loyal and in total denial. It refreshes every minute to say all is well, because it runs on the same servers that just went down. The contradiction: the most trusted screen in the company is the last to know anything, and the developers hear about the outage from the customers first. The running joke: when someone finally flips one lamp to yellow, the board calls it 'minor degradation' while the whole building is dark.",
+      "kit": "Reassuring customers, showing uptime percentages with a lot of nines, posting cheerful 'investigating' notes, and staying online when nothing else does. Limits: depends on the service it reports on, updates last, and has never once shown red on its own. Signature object: the column of green lamps.",
+      "variants": [
+        "Wall status board that stays green because it is hosted on the service that is down",
+        "Project dashboard that is green on the outside and red all the way through",
+        "Uptime counter whose 'days since last incident' sign has never reached two"
+      ],
+      "anchors": [
+        {
+          "series": "Amazon S3 service disruption summary (2017)",
+          "characters": [
+            "the Service Health Dashboard"
+          ],
+          "connection": "During the outage the provider could not update its own service health dashboard because its administration console depended on the storage service that was down.",
+          "evidence_urls": [
+            "https://aws.amazon.com/message/41926/"
+          ]
+        },
+        {
+          "series": "'There's No Room For Watermelons' (project-status blog post)",
+          "characters": [
+            "the watermelon project"
+          ],
+          "connection": "A Microsoft blog post on status reports that are 'green on the outside and red on the inside': showing the status people want to see instead of the project's actual state.",
+          "evidence_urls": [
+            "https://learn.microsoft.com/en-us/archive/blogs/anitag/theres-no-room-for-watermelons"
+          ]
+        },
+        {
+          "series": "Gunshow ('This Is Fine')",
+          "characters": [
+            "the dog in the burning room"
+          ],
+          "connection": "The webcomic dog who sits calmly in a burning room and declares that this is fine; the reaction image for denial during an incident.",
+          "evidence_urls": [
+            "https://knowyourmeme.com/memes/this-is-fine"
+          ]
+        }
+      ],
+      "default_species": "personified_object",
+      "functions": [
+        "tool",
+        "ops"
+      ],
+      "signature_family": "all_green_status_board",
+      "premise_cost": 0,
+      "age_presentation": "nonhuman object; nonromantic",
+      "romance_default": "off",
+      "pairs_well": [
+        "on-call engineer paged at 3 a.m.",
+        "incident commander who runs every outage like mission control",
+        "enterprise customer on the escalation call",
+        "on-call buddy who narrates every outage like sports commentary"
+      ],
+      "avoid_redundancy": "One cheerful screen per comic; the build server sulks and the CI pipeline judges, the status page only reassures.",
+      "design_status": "Original composite recipe for a personified tool; never one product's logo, mascot or interface, and never one strip's drawing. Source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "outage_war_room",
+        "on_call_rotation",
+        "platform_team",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A cloud provider's outage summary, a project-status essay and a webcomic dog",
+        "present_body_pattern": "Tall scoreboard-like status board with a column of green lamps and a painted smile",
+        "casting_flexibility": "Any voice; keep the column of green lamps, the smile and the smoke behind it. Its denial is about systems, never about people."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "P45",
+      "title": "Teammate who answers every question with a search link",
+      "category": "party",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "it_support",
+        "open_source"
+      ],
+      "core": "The teammate answers every question, however small, with a cheerful link that types the question into a search box for you, slowly, letter by letter, and the first result is always the answer.",
+      "look": "Design recipe: an adult developer in a bright orange beanie and a navy zip hoodie, smiling with total innocence, holding up a giant search-bar placard like a protest sign: a long white rounded bar with a big magnifying-glass icon at one end. Options: tall and gangly with a lanyard, short and sunny with freckles, broad with a beard.",
+      "engine": "Helpful, smug and annoyingly correct. Ask where the config file lives and you get a link; ask what the error means and you get a link; ask about lunch and, somehow, a link. The contradiction: the teammate who refuses to answer anything directly has read more documentation than anyone, and the link always works. The running joke: one day the search turns up a years-old forum answer that solves everything, and its author is the teammate.",
+      "kit": "Search skills worthy of a detective, encyclopaedic knowledge of where the docs hide, a bookmark for every runbook, and the patience to make a point. Limits: has never once answered with a sentence, and gets the same link back the day they ask a question. Signature object: the giant search-bar placard.",
+      "variants": [
+        "Forum veteran who replies to every question with a link to the manual and a winking smiley",
+        "Chat-channel helper whose answers are all screenshots of the first search result",
+        "Mentor who answers questions with questions until the junior finds the answer alone"
+      ],
+      "anchors": [
+        {
+          "series": "RTFM and LMGTFY (internet help culture)",
+          "characters": [
+            "the person who replies with a search link"
+          ],
+          "connection": "'Let me Google that for you' is listed beside RTFM as a sarcastic response used to indicate that a person asking a question should have searched the web for the answer themselves.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/RTFM"
+          ]
+        },
+        {
+          "series": "'Got a question? Let me Google that for you' (NBC News, 2009)",
+          "characters": [
+            "the site's users"
+          ],
+          "connection": "News coverage of the site that answers a question by typing it into a search box for the asker, the snarky reply to questions a search would answer.",
+          "evidence_urls": [
+            "https://www.nbcnews.com/id/wbna29288673"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "support",
+        "social"
+      ],
+      "signature_family": "search_link_teammate",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "eager new hire on day one",
+        "colleague with just one quick question",
+        "technical writer whose docs nobody reads until 3 a.m.",
+        "Q&A forum moderator who closes your question as a duplicate"
+      ],
+      "avoid_redundancy": "One sarcastic helper per comic; the technical writer wrote the answer, this teammate links to it, and the cryptic mentor makes you find it yourself.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "help_desk",
+        "open_source_maintainers",
+        "code_review_circle",
+        "sprint_team"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Internet help culture's sarcastic search-link reply",
+        "present_body_pattern": "Adult developer in an orange beanie holding up a giant search-bar placard",
+        "casting_flexibility": "Any gender, age and build; keep the beanie, the innocent smile and the placard. The sarcasm is aimed at the question, never at the person asking."
+      },
+      "era": "modern"
+    },
+    {
       "id": "N01",
       "title": "Executive who just read about a buzzword",
       "category": "world",
@@ -5583,7 +6238,8 @@
       "preset_eligibility": [
         "enterprise_legacy",
         "sprint_team",
-        "startup_garage"
+        "startup_garage",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A male strip manager and a male sitcom CEO",
@@ -5652,7 +6308,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "enterprise_legacy",
-        "sprint_team"
+        "sprint_team",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A male film vice president and a female and a male TV floor manager",
@@ -5721,7 +6378,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "enterprise_legacy",
-        "startup_garage"
+        "startup_garage",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Two male film consultants and a male cartoon dog consultant",
@@ -5928,7 +6586,8 @@
       "preset_eligibility": [
         "sprint_team",
         "startup_garage",
-        "help_desk"
+        "help_desk",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Real anonymous clients and a project-management cartoon",
@@ -6078,7 +6737,8 @@
       "preset_eligibility": [
         "enterprise_legacy",
         "platform_team",
-        "outage_war_room"
+        "outage_war_room",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Male film bureaucrats and a novel's alien civil servants",
@@ -6929,7 +7589,8 @@
       "preset_eligibility": [
         "sprint_team",
         "startup_garage",
-        "enterprise_legacy"
+        "enterprise_legacy",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "Male film salesmen and a project-management cartoon",
@@ -6997,7 +7658,8 @@
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "enterprise_legacy",
-        "help_desk"
+        "help_desk",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A cartoon cat HR director and a male sitcom HR rep",
@@ -7281,7 +7943,8 @@
       "preset_eligibility": [
         "open_source_maintainers",
         "enterprise_legacy",
-        "startup_garage"
+        "startup_garage",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A male strip lawyer and a software license",
@@ -7588,12 +8251,887 @@
       "preset_eligibility": [
         "enterprise_legacy",
         "startup_garage",
-        "help_desk"
+        "help_desk",
+        "business_review"
       ],
       "identity_notes": {
         "source_identity_pattern": "A real IT phenomenon, a male film analyst and a real bank's error",
         "present_body_pattern": "Adult analyst in a green eyeshade with a paper-tape calculator",
         "casting_flexibility": "Any gender, age and build; keep the eyeshade, the striped shirt and the paper-tape calculator. The spreadsheet is the joke, never the analyst."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N29",
+      "title": "Graybeard contractor who bills for knowing where to tap",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "legacy",
+        "enterprise",
+        "devops"
+      ],
+      "core": "Called back for one day when the old system will not start, the graybeard contractor walks straight to the right rack, chalks an X, taps it once with a screwdriver, and leaves an itemised invoice: one dollar for the tap, the rest for knowing where.",
+      "look": "Design recipe: an adult with a long grey beard, a brown tweed jacket with elbow patches over a cream fisherman's sweater, a scuffed hard-shell briefcase in one hand. Role prop: a stick of white chalk held up beside a big chalked X on the side of a server rack, with a long itemised invoice taped below it. Options: tall and stooped with a flat cap, short and brisk with half-moon glasses, broad and cheerful with a bow tie.",
+      "engine": "Unhurried, cheerful and completely unbothered by the panic. The team has spent a week on it; the contractor listens to the fans for ten seconds, chalks one mark and fixes it in one move. The contradiction: the most expensive person in the building does the least work on the page and saves the most money. The running joke: finance demands to know why one tap cost so much, and the invoice is read aloud in the last panel.",
+      "kit": "Memory of how the old systems were really wired, the sound of every failing fan, languages nobody teaches anymore, and an invoice template perfected over decades. Limits: available one day a quarter, will not write documentation 'for free', and does not do video calls. Signature object: the itemised invoice for one chalk mark.",
+      "variants": [
+        "Retired mainframe programmer called back for the old language who fixes payroll before lunch",
+        "Consulting network wizard whose toolbox holds exactly one screwdriver",
+        "Original architect of the legacy system who returns once a year and laughs at the new diagrams"
+      ],
+      "anchors": [
+        {
+          "series": "Charles Proteus Steinmetz (engineering legend)",
+          "characters": [
+            "Charles Steinmetz"
+          ],
+          "connection": "The famous anecdote of his troubleshooting consultation at Henry Ford's River Rouge plant, and the humorous 'itemized bill' he submitted for the work.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Charles_Proteus_Steinmetz"
+          ]
+        },
+        {
+          "series": "COBOL (legacy programming)",
+          "characters": [
+            "the retiring COBOL programmers"
+          ],
+          "connection": "By 2019 the number of COBOL programmers was shrinking fast through retirements, leaving a skills gap in organisations that still run mainframe systems.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/COBOL"
+          ]
+        },
+        {
+          "series": "The Story of Mel (programming folklore)",
+          "characters": [
+            "Mel Kaye"
+          ],
+          "connection": "The archetypal folklore of a 'Real Programmer' whose techniques fascinate the colleagues who inherit his code.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/The_Story_of_Mel"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "ops",
+        "coding"
+      ],
+      "signature_family": "tap_invoice_graybeard_contractor",
+      "premise_cost": 0,
+      "age_presentation": "adult original design; older by default",
+      "romance_default": "off",
+      "pairs_well": [
+        "only engineer who understands the old system",
+        "ancient mainframe that still runs payroll",
+        "finance controller who wants the cloud bill cut forty percent by Friday",
+        "legacy monolith that pays everyone's salary"
+      ],
+      "avoid_redundancy": "Never cast with the graybeard sysadmin lit by terminal glow; the in-house oracle answers with a sentence, the contractor answers with an invoice.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "enterprise_legacy",
+        "outage_war_room",
+        "on_call_rotation",
+        "platform_team",
+        "business_review"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "An engineer's itemised-bill legend, retiring mainframe programmers and a programming folk hero",
+        "present_body_pattern": "Adult graybeard in tweed with a briefcase, chalk and an itemised invoice beside an X on a rack",
+        "casting_flexibility": "Any ethnicity and build; keep the long grey beard, the tweed, the chalk and the invoice. The joke is expertise priced in full, never age."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N30",
+      "title": "Sales VP who brings the launch cake before the feature exists",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "startup",
+        "enterprise",
+        "business_side"
+      ],
+      "core": "The sales VP closed the deal, announced the date and ordered the launch cake, all before engineering heard the feature's name, and now carries the cake through the team room with the candles already lit.",
+      "look": "Design recipe: an adult sales VP in a sharp double-breasted royal-blue suit with a white pocket square and gleaming shoes, grinning with every tooth. Role prop: a big rectangular sheet cake carried in both hands, iced with a cartoon rocket and a launch date, with tall lit candles burning down. Options: tall and silver-haired, short and bouncing with slicked hair, broad with a shaved head and a big laugh.",
+      "engine": "Charming, fearless and a born closer. Every customer call ends with 'absolutely, that's on the roadmap', and every 'on the roadmap' becomes a date with a cake. The contradiction: the person who knows least about the product sells the most of it, and the deal they signed really does keep the lights on. The running joke: the candles are the countdown; the developers race to merge before they burn down, and the VP blows them out at the exact moment the build goes green, taking all the credit.",
+      "kit": "Closing deals, reading a room, quarterly targets, the phone number of every buyer in the industry, and the power to make a date real by saying it out loud. Limits: cannot tell a mockup from a product, books the celebration before the testing, and hears 'maybe' as 'yes'. Signature object: the launch cake with the candles already lit.",
+      "variants": [
+        "Quarter-end sales VP who rings the deal gong every time a feature that does not exist is sold",
+        "Enterprise account chief who demos the slide deck as if it were the product",
+        "Sales director who brings the customer to meet the team the day before the feature is started"
+      ],
+      "anchors": [
+        {
+          "series": "The Website Is Down (web series, 2008)",
+          "characters": [
+            "Chip the Sales Guy"
+          ],
+          "connection": "The series' first episode pits tech support against 'the evil Sales Guy', the corporate heel developers quote to each other.",
+          "evidence_urls": [
+            "https://laughingsquid.com/the-website-is-down-sales-guy-vs-web-dude/",
+            "https://tubefilter.com/2008/07/08/new-series-the-website-is-down-is-brilliant/"
+          ]
+        },
+        {
+          "series": "Work Chronicles ('Engineer on a Sales Call', 2024)",
+          "characters": [
+            "the salesperson"
+          ],
+          "connection": "A workplace webcomic about an engineer pulled onto a sales call; readers add the line they were told: a sales bonus is riding on adding a feature this quarter.",
+          "evidence_urls": [
+            "https://workchronicles.substack.com/p/comic-engineer-on-a-sales-call"
+          ]
+        },
+        {
+          "series": "Silicon Valley",
+          "characters": [
+            "\"Action\" Jack Barker"
+          ],
+          "connection": "As CEO he spends heavily on a new office and sales team and demands the engineers build a data storage box the sales side can sell.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "planning"
+      ],
+      "signature_family": "launch_cake_sales_vp",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "engineering manager who translates between the suits and the team",
+        "graybeard sysadmin lit by terminal glow who answers in one sarcastic sentence",
+        "overnight hero who ships a whole feature by morning",
+        "deadpan head tester who has never once been surprised by a bug"
+      ],
+      "avoid_redundancy": "One sales voice per comic; the sales rep makes the promise with the deal bell, the VP brings the date and the cake. Never cast both.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "sprint_team",
+        "startup_garage",
+        "enterprise_legacy"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male salesman in a viral web series, a workplace webcomic's sales call and a male sitcom CEO",
+        "present_body_pattern": "Adult sales VP in a royal-blue double-breasted suit carrying a lit launch cake",
+        "casting_flexibility": "Any gender, age and build; keep the royal-blue suit, the grin and the cake with lit candles. The heel is the promise and the date, never the person, and the VP stays brilliant at selling."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N31",
+      "title": "Marketing chief who renames the product every launch",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "startup",
+        "business_side"
+      ],
+      "core": "The marketing lead renames the product at every launch (a cloud, then a platform, then a hub, then an AI), so the code still calls it by its first name, the docs by its third and the customers by its fifth.",
+      "look": "Design recipe: an adult marketing lead in a lilac suit with a bright patterned silk scarf, striding forward. Role prop: an oversized label maker the size of a toaster, spitting a long ribbon of label tape with the newest product name, and a big product box under the other arm covered in crossed-out names with a fresh label slapped on top. Options: tall and glossy with a sleek bun, short and quick with round red glasses, broad with a shaved head and a big smile.",
+      "engine": "Visionary, persuasive and allergic to any name older than a quarter. Every rename comes with a launch video, a new colour and a logo the developers must now put on four hundred screens. The contradiction: the rebrand really does win customers, and the engineers' internal code name is the only name that never changes. The running joke: the developers search the codebase for the old name and find all five, one inside another, like nesting dolls.",
+      "kit": "Positioning, launches, naming workshops, the brand guide, the keynote script and an instinct for what customers will click on. Limits: renames faster than search-and-replace can follow, announces features by their future names, and has never seen the codebase's folder names. Signature object: the oversized label maker.",
+      "variants": [
+        "Brand director who announces the product's fifth new name at the keynote while the old one is still on the login page",
+        "Growth marketer who renames every button to a verb with an exclamation mark",
+        "Product marketer who adds 'AI' to the name of every feature, including the logout button"
+      ],
+      "anchors": [
+        {
+          "series": "Marketoonist ('how to come up with a product name', 2008)",
+          "characters": [
+            "the naming session"
+          ],
+          "connection": "Tom Fishburne's marketing cartoon on product naming, drawn from the many ridiculous naming sessions he sat through.",
+          "evidence_urls": [
+            "https://marketoonist.com/?p=162"
+          ]
+        },
+        {
+          "series": "Dilbert",
+          "characters": [
+            "Ratbert"
+          ],
+          "connection": "The rat who has worked his way into business as an intern, a consultant and vice-president of marketing.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Dilbert_characters"
+          ]
+        },
+        {
+          "series": "Rebranding (corporate practice)",
+          "characters": [
+            "the rebrand"
+          ],
+          "connection": "Rebranding often involves radical changes to a brand's logo, name, legal names, image and marketing strategy to reposition the company.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Rebranding"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "planning"
+      ],
+      "signature_family": "relabelling_marketing_chief",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "sales VP who brings the launch cake before the feature exists",
+        "frontend perfectionist who spots one stray pixel from across the room",
+        "technical writer whose docs nobody reads until 3 a.m.",
+        "developer advocate whose live demo meets the demo gods"
+      ],
+      "avoid_redundancy": "One naming voice per comic; the client wants it to pop, the marketing lead wants it renamed.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "startup_garage",
+        "sprint_team"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A male marketing cartoonist's naming session, a strip's rat marketing VP and documented corporate rebrands",
+        "present_body_pattern": "Adult marketing lead in a lilac suit with an oversized label maker and a relabelled box",
+        "casting_flexibility": "Any gender, age and build; keep the lilac suit, the scarf and the label maker. The heel is the renaming, never the person, and the rebrand really works."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N32",
+      "title": "Executive who asked the chatbot how long it should take",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "ai_tools",
+        "business_side"
+      ],
+      "core": "The executive asked a chatbot how long the migration should take, it said ten minutes, and now that answer is the deadline, the plan and the reason the team does not need more people.",
+      "look": "Design recipe: an adult executive in a crisp light-grey suit and an open-collared white shirt, holding up a phone as big as a serving tray whose screen shows one huge chat bubble reading 10 MIN, and pointing at it with the other hand with total confidence. Options: tall and gleaming with silver hair, short and energetic in white sneakers, broad with a neat moustache.",
+      "engine": "Enthusiastic, decisive and up to date on everything. The chatbot wrote a plan, an estimate and a press release, and the executive has already forwarded all three. The contradiction: the leader who trusts the chatbot over the team is right that it helps, and the developers end up using it to write the polite reply. The running joke: the developer asks the same chatbot a follow-up, it cheerfully agrees that the job will take six months, and the executive asks to speak to its manager.",
+      "kit": "Budget authority, an eye for where the industry is heading, all-hands presence and fast decisions. Limits: treats a chatbot's guess as an engineering estimate, forwards before reading, and plans headcount by prompt. Signature object: the giant phone with the ten-minute answer.",
+      "variants": [
+        "Chief officer who replaces the planning meeting with a pasted chatbot transcript",
+        "Founder who asks the chatbot to write the code, then asks the team why it does not compile",
+        "Director who announces that every team must now run every idea past the AI first"
+      ],
+      "anchors": [
+        {
+          "series": "'Middle Manager Thinks ChatGPT Can Replace Employees' (Bored Panda, 2024)",
+          "characters": [
+            "the middle manager"
+          ],
+          "connection": "A widely shared workplace story of a manager convinced a chatbot could replace his team, which turned out to replace only him.",
+          "evidence_urls": [
+            "https://boredpanda.com/manager-fails-replacing-workers-with-ai"
+          ]
+        },
+        {
+          "series": "'Workers describe bosses outsourcing calls to ChatGPT' (Futurism, via AI Weekly, 2026)",
+          "characters": [
+            "the bosses"
+          ],
+          "connection": "Reporting on bosses who hand their decisions to a chatbot, collected from workers' accounts.",
+          "evidence_urls": [
+            "https://aiweekly.co/node/4679"
+          ]
+        },
+        {
+          "series": "Work Chronicles ('Can't we just use AI?', 2024)",
+          "characters": [
+            "the manager"
+          ],
+          "connection": "A workplace webcomic on the 'can't we just use AI?' request; a reader's comment adds the next step: teach the AI to micromanage the project.",
+          "evidence_urls": [
+            "https://workchronicles.substack.com/p/comic-cant-we-just-use-ai"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "planning",
+        "chaos"
+      ],
+      "signature_family": "chatbot_estimate_executive",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "tireless AI coding agent that opened this pull request",
+        "estimate miracle worker who pads everything by four",
+        "engineering manager who translates between the suits and the team",
+        "AI autocomplete that finishes your line before you think it"
+      ],
+      "avoid_redundancy": "One buzzword executive per comic; the executive who just read about a buzzword wants the new word, this one wants the chatbot's number.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "ai_pair_duo",
+        "sprint_team",
+        "startup_garage",
+        "enterprise_legacy"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Workplace reports of managers deferring to chatbots and a workplace webcomic",
+        "present_body_pattern": "Adult executive in a light-grey suit holding up a giant phone showing a ten-minute answer",
+        "casting_flexibility": "Any gender, age and build; keep the light-grey suit and the giant phone. The heel is the borrowed estimate, never the person's intelligence."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N33",
+      "title": "Strategy consultant who speaks only in synergy",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "meetings",
+        "enterprise",
+        "business_side"
+      ],
+      "core": "The strategy consultant speaks only in corporate jargon ('let's leverage our learnings to unlock synergies across the value stream'), bills by the slide, and leaves behind a diagram of two overlapping circles that everyone must now align to.",
+      "look": "Design recipe: an adult consultant in a slim olive-green suit, standing beside a flip chart of two big overlapping circles with a gold star drawn where they overlap, pointing at the star with a long telescopic pointer. Options: tall and polished with a sleek fade, short and brisk with a sharp fringe, broad and booming with a pocket square.",
+      "engine": "Fluent, confident and unstoppable. Every sentence contains 'alignment', 'leverage' and 'north star', and every problem becomes a two-by-two matrix. The contradiction: the consultant who says nothing concrete is superb at their actual job, getting the budget approved, and buried in the jargon is, once, exactly the right idea. The running joke: the developers play buzzword bingo under the table, and someone whispers 'bingo' at the precise moment the PR merges.",
+      "kit": "Workshops, strategy decks, executive trust, a thousand buzzwords, and the power to rename any problem as an opportunity. Limits: has never opened the codebase, measures progress in slides, and invoices for the bingo card. Signature object: the flip chart of two overlapping circles.",
+      "variants": [
+        "Transformation consultant who rebrands the bug backlog as 'a portfolio of opportunities'",
+        "Agile coach who adds four new ceremonies to reduce the number of meetings",
+        "Innovation strategist who runs a two-day workshop to name the workshop"
+      ],
+      "anchors": [
+        {
+          "series": "Buzzword bingo",
+          "characters": [
+            "the speaker relying on buzzwords"
+          ],
+          "connection": "The bingo game played with cards of buzzwords ticked off when uttered in a meeting or speech, usually by speakers from higher up the pay scale.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Buzzword_bingo"
+          ]
+        },
+        {
+          "series": "Mandatory Fun ('Mission Statement', 2014)",
+          "characters": [
+            "the executives in the song"
+          ],
+          "connection": "The album's parody song made of corporate jargon, which its author drew from attending executive meetings.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Mandatory_Fun"
+          ]
+        },
+        {
+          "series": "Dilbert",
+          "characters": [
+            "Dogbert"
+          ],
+          "connection": "Often seen in high-ranking consultant jobs, where he abuses his power and fools the management of Dilbert's company.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Dilbert_characters"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "planning",
+        "social"
+      ],
+      "signature_family": "synergy_consultant",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "executive who just read about a buzzword",
+        "scrum master with a wall of sticky notes",
+        "architecture astronaut with a diagram for everything",
+        "master of looking busy whose laziest fix is the cleanest"
+      ],
+      "avoid_redundancy": "One set of consultants per comic; the twin consultants ask what you do here, the strategy consultant tells you in jargon what you should do instead.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "enterprise_legacy",
+        "startup_garage"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A strip's dog consultant, a parody song of corporate jargon and the meeting game it inspires",
+        "present_body_pattern": "Adult consultant in an olive suit pointing a telescopic pointer at a flip chart of overlapping circles",
+        "casting_flexibility": "Any gender, age and build; keep the olive suit, the flip chart and the pointer. The heel is the jargon, never the person."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N34",
+      "title": "Legal counsel who vetoes the launch over one word",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "enterprise",
+        "business_side"
+      ],
+      "core": "The release is built, tested and approved, and the in-house counsel stops it over one word in the release notes ('unlimited', 'instant', 'secure'), because that one word is a promise the company would have to keep.",
+      "look": "Design recipe: an adult in-house counsel in a sharp black suit and crisp white shirt, reading glasses on a chain, calm and unhurried. Role prop: a big brass balance scale held up in one hand; one pan holds a single heavy block with one word painted on it, the other holds the whole boxed-up release, and the word's pan sinks lower. Options: tall and severe with a silver bob, short and precise with a neat moustache, broad and gentle with a cardigan under the jacket.",
+      "engine": "Precise, polite and immovable. They have read every line of the launch banner, the button labels and the footnote, and they have one question: 'Can we prove this word?' The contradiction: the slowest voice in the launch review is protecting everyone in the room, and the word they strike really would have cost a fortune. The running joke: the developers' fix is a one-word pull request, and it is the most-reviewed change of the year.",
+      "kit": "Contracts, claims, liability, privacy law, advertising rules, and finding the riskiest word on a page in four seconds. Limits: cannot approve anything quickly, reads the footnotes first, and treats every adjective as a lawsuit. Signature object: the brass balance scale with one word on it.",
+      "variants": [
+        "Counsel who blocks the launch because the button says 'guaranteed'",
+        "Privacy lawyer who finds the one tracking pixel in the whole release",
+        "Contracts attorney who asks, in writing, what exactly 'real time' means"
+      ],
+      "anchors": [
+        {
+          "series": "Dilbert",
+          "characters": [
+            "the company lawyer"
+          ],
+          "connection": "The company's bitter lawyer, whose bitterness the boss uses to shut down any project he dislikes.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Dilbert_characters"
+          ]
+        },
+        {
+          "series": "Silicon Valley",
+          "characters": [
+            "Ron LaFlamme"
+          ],
+          "connection": "Pied Piper's young, laid-back but competent outside counsel.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters"
+          ]
+        },
+        {
+          "series": "Puffery (advertising law)",
+          "characters": [
+            "the seller's claim"
+          ],
+          "connection": "In law, general praise by a seller is puffery and gives rise to no liability, while a specific claim a reasonable person would rely on does: the line every launch-copy review walks.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Puffery"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "review",
+        "planning"
+      ],
+      "signature_family": "one_word_legal_counsel",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "literal-minded genius who implements the ticket word for word",
+        "marketing chief who renames the product every launch",
+        "sales VP who brings the launch cake before the feature exists",
+        "technical writer whose docs nobody reads until 3 a.m."
+      ],
+      "avoid_redundancy": "One lawyer per comic; the company lawyer reads the license file, the counsel reads the launch copy.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "enterprise_legacy",
+        "startup_garage"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A strip's male company lawyer, a sitcom's male outside counsel and a legal doctrine",
+        "present_body_pattern": "Adult counsel in a black suit holding up a brass balance scale where one word outweighs the release",
+        "casting_flexibility": "Any gender, age and build; keep the black suit, the glasses chain and the scale. The heel is the one-word veto, never the person, and the counsel is right about the word."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N35",
+      "title": "Reorg announcer with exciting news about the new team structure",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "enterprise",
+        "business_side"
+      ],
+      "core": "Every quarter the reorg announcer shares exciting news: every team has a new name, a new manager and a new mission, the code still belongs to the old teams, and nobody knows who owns the bug.",
+      "look": "Design recipe: an adult vice president in a pale blue suit, beaming, firing a confetti popper with one hand while pushing a moving dolly with the other, stacked high with cardboard boxes, each labelled with a team name crossed out and a new one written above it. Options: tall and upbeat with a lanyard, short and brisk with big round glasses, broad and warm with a bow tie.",
+      "engine": "Upbeat, organised and sincerely excited. Each reorg arrives as 'exciting news' at an all-hands, with a new slide of boxes and arrows. The contradiction: the leader shuffling every team is right that the old structure was broken, and the new one mirrors the architecture so exactly that the services must now be reshuffled too. The running joke: the bug is assigned to a team that no longer exists, and the ticket is still being passed around when the next reorg is announced.",
+      "kit": "Org design, all-hands presentations, hiring plans, budget lines, and a talent for making change sound like a party. Limits: changes the structure faster than the code can follow, and never updates the ownership file. Signature object: the confetti popper and the dolly of relabelled boxes.",
+      "variants": [
+        "Vice president who announces the third reorg of the year with a team-building scavenger hunt",
+        "Director who merges two teams and splits them again before anyone has moved desks",
+        "Chief of staff who renames every team after a planet, so nobody remembers which planet owns the database"
+      ],
+      "anchors": [
+        {
+          "series": "Conway's law",
+          "characters": [
+            "the organisation that designs the system"
+          ],
+          "connection": "The adage that organisations design systems that mirror their own communication structure, so a reorg reshapes the architecture too.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Conway%27s_law"
+          ]
+        },
+        {
+          "series": "Silicon Valley",
+          "characters": [
+            "Nelson \"Big Head\" Bighetti"
+          ],
+          "connection": "Continually promoted so fast that he lands on a magazine cover, then removed from the project and left with no responsibilities at all, the reshuffle as a running gag.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Silicon_Valley_characters"
+          ]
+        },
+        {
+          "series": "Office Space",
+          "characters": [
+            "Tom Smykowski"
+          ],
+          "connection": "Panics at the announcement of a staff meeting because consultants are coming and the company is going to downsize; the dread of the restructuring announcement.",
+          "evidence_urls": [
+            "https://en.wikiquote.org/wiki/Office_Space"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "planning",
+        "chaos"
+      ],
+      "signature_family": "reorg_announcer",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "owner of the service next door who says it is your bug",
+        "engineering manager who translates between the suits and the team",
+        "architecture astronaut with a diagram for everything",
+        "HR director rolling out a new policy"
+      ],
+      "avoid_redundancy": "One announcer per comic; the HR director laminates a policy, the reorg announcer moves the teams.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "enterprise_legacy",
+        "sprint_team",
+        "platform_team"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A software law about organisations, a sitcom's shuffled male employee and a film's downsizing panic",
+        "present_body_pattern": "Adult VP in a pale blue suit with a confetti popper and a dolly of relabelled boxes",
+        "casting_flexibility": "Any gender, age and build; keep the pale blue suit, the confetti and the boxes. The heel is the reshuffle, never the person, and nobody is fired on the page."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N36",
+      "title": "Finance controller who wants the cloud bill cut forty percent by Friday",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "management",
+        "devops",
+        "business_side"
+      ],
+      "core": "The finance controller has seen the cloud bill, wants it cut forty percent by Friday, and carries a pair of giant scissors and a printout of every server the company rents to prove it.",
+      "look": "Design recipe: an adult controller in a deep green three-button suit and rimless glasses, holding open a pair of giant gold scissors the size of garden shears over a long printed bill that unrolls across the floor, with one enormous total circled in red. Options: tall and exact with a silver crop, short and brisk with a bun, broad and calm with a neat beard.",
+      "engine": "Exact, unflappable and terrifyingly reasonable. Every line of the bill gets the same question: 'What is this, and why is it running at 3 a.m.?' The contradiction: the person threatening to switch the servers off is right, the bill really is absurd, and the developers find the waste themselves, a test cluster someone forgot three years ago. The running joke: the first thing the scissors cut is the backup, and the second is the monitoring that would have noticed.",
+      "kit": "Budgets, forecasts, vendor negotiations, a perfect memory for last quarter's numbers, and the authority to cancel any contract. Limits: reads the bill, not the architecture; counts idle servers as waste even when they are the failover; and wants it by Friday. Signature object: the giant gold scissors.",
+      "variants": [
+        "Cost controller who finds a forgotten test cluster that has been running for three years",
+        "Procurement chief who needs three quotes before approving a replacement keyboard",
+        "Budget director who asks why a free trial sent a seventy-two-thousand-dollar invoice overnight"
+      ],
+      "anchors": [
+        {
+          "series": "Dilbert",
+          "characters": [
+            "the accounting trolls"
+          ],
+          "connection": "Sadistic trolls from the accounting department whose offices resemble a cavernous Hell; Dilbert once erased the accounting department's own budget.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Dilbert_characters"
+          ]
+        },
+        {
+          "series": "Mythic Quest",
+          "characters": [
+            "Brad Bakshi"
+          ],
+          "connection": "The studio's head of monetization, the money side that every creative decision has to get past.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Mythic_Quest"
+          ]
+        },
+        {
+          "series": "'Google Cloud (over)Run' (The Register, 2020)",
+          "characters": [
+            "the startup's founder"
+          ],
+          "connection": "A free-trial experiment that ended with a $72,000 cloud bill overnight, the documented cloud-bill shock developers share.",
+          "evidence_urls": [
+            "https://www.theregister.com/2020/12/10/google_cloud_over_run/"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "planning",
+        "chaos"
+      ],
+      "signature_family": "cloud_bill_controller",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "engineer who spends a week automating a five-minute task",
+        "garbage collector robot that sweeps up what you were still using",
+        "graybeard contractor who bills for knowing where to tap",
+        "serverless genie that appears only when called"
+      ],
+      "avoid_redundancy": "One money voice per comic; the finance analyst's spreadsheet runs the company, the controller cuts the bill.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "platform_team",
+        "startup_garage",
+        "enterprise_legacy"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A strip's accounting trolls, a sitcom's male head of monetization and a documented cloud-bill shock",
+        "present_body_pattern": "Adult controller in a deep green suit with giant gold scissors over a printed bill",
+        "casting_flexibility": "Any gender, age and build; keep the green suit, the scissors and the bill on the floor. The heel is the Friday deadline on the cut, never the person, and the controller is right about the waste."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N37",
+      "title": "Enterprise customer on the escalation call",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "it_support",
+        "enterprise",
+        "on_call",
+        "business_side"
+      ],
+      "core": "The enterprise customer has escalated the bug to everyone's boss's boss, joins every call holding a red hotline phone and a screenshot, and is completely right that it is broken and completely wrong about why.",
+      "look": "Design recipe: an adult enterprise customer in a sharp burgundy suit, stern and unimpressed, holding the red handset of an old corded hotline phone to one ear with its curly cord stretching off the panel, and a big printed screenshot with one fat red circle in the other hand. Options: tall and stern with a grey crop, short and fierce with a sleek bun, broad and booming with a trimmed beard.",
+      "engine": "Demanding, articulate and paying a great deal of money. Every call adds someone more senior until forty people are on the line, and every message begins 'as per my last email'. The contradiction: the angriest person on the call is the best tester the product has ever had, and the bug in the screenshot is real, just not the one they think. The running joke: while the vice presidents argue on the call, the developer fixes it with a one-line pull request, and nobody hears them say so.",
+      "kit": "A signed contract with an uptime clause, an executive sponsor, perfect screenshots, a renewal date, and the power to make anything urgent. Limits: describes symptoms as causes, has not tried turning it off and on again, and will not accept 'next sprint'. Signature object: the red hotline phone.",
+      "variants": [
+        "Customer whose 'critical outage' screenshot turns out to be their own browser zoomed to four hundred percent",
+        "Procurement buyer who reads the uptime clause aloud on every call, down to the decimal point",
+        "Account executive who joins the incident call to ask for a status update every two minutes"
+      ],
+      "anchors": [
+        {
+          "series": "Clients From Hell (story collection)",
+          "characters": [
+            "the clients"
+          ],
+          "connection": "A collection of client horror stories from designers and freelancers, filed under tags such as impossible demands.",
+          "evidence_urls": [
+            "https://clientsfromhell.net/"
+          ]
+        },
+        {
+          "series": "The Oatmeal ('How a Web Design Goes Straight to Hell')",
+          "characters": [
+            "the client"
+          ],
+          "connection": "The webcomic for 'all the web designers out there who have suffered', about a client's escalating demands wrecking a design.",
+          "evidence_urls": [
+            "https://theoatmeal.com/comics/design_hell"
+          ]
+        },
+        {
+          "series": "Tree swing cartoon",
+          "characters": [
+            "the customer"
+          ],
+          "connection": "The final panel, 'what the customer wanted', is a simple tyre swing, after every department has built something else.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Tree_swing_cartoon"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "chaos",
+        "social"
+      ],
+      "signature_family": "escalation_customer",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "help-desk tech whose first answer is always restart it",
+        "status page that shows all green while everything is on fire",
+        "engineering manager who translates between the suits and the team",
+        "incident commander who runs every outage like mission control"
+      ],
+      "avoid_redundancy": "One customer per comic; the first real user finds the bug innocently, the client wants it to pop, and the enterprise customer escalates it.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "business_review",
+        "outage_war_room",
+        "help_desk",
+        "on_call_rotation",
+        "enterprise_legacy"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A site of client horror stories, a webcomic about a web design going to hell and a product-design cartoon",
+        "present_body_pattern": "Adult customer in a burgundy suit with a red hotline phone and a circled screenshot",
+        "casting_flexibility": "Any gender, age and build; keep the burgundy suit, the red phone and the circled screenshot. The heel is the escalation, never the customer's competence: the bug is real."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N38",
+      "title": "Recruiter who wants ten years of experience in a three-year-old framework",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "career",
+        "startup",
+        "business_side"
+      ],
+      "core": "The recruiter has a job posting that demands ten years of experience in a framework released three years ago, a doctorate, a rock-star attitude and an entry-level salary, and is genuinely excited to share this opportunity.",
+      "look": "Design recipe: an adult recruiter in a bright cobalt suit with a phone headset, smiling warmly, standing at the top of a staircase holding up a job posting printed on a scroll so long it unrolls all the way down the stairs. Options: tall and energetic with a high ponytail, short and sunny with dimples, broad and genial with a shaved head.",
+      "engine": "Upbeat, persistent and fluent in compliments. Every message opens 'I came across your impressive profile' and closes with a requirement list longer than the codebase. The contradiction: the posting is absurd, and the recruiter is still the best-connected person in the industry, the one who actually finds the team its next great engineer. The running joke: the author of the framework applies and is turned down for not having enough years of experience in it.",
+      "kit": "Networking, sourcing, a hundred screening calls a week, salary benchmarks and an endless supply of enthusiasm. Limits: copies the requirements from three other postings, cannot tell a language from a library, and calls everything a 'rock-star role'. Signature object: the requirements scroll that unrolls down the stairs.",
+      "variants": [
+        "Headhunter who messages the open-source maintainer about a role maintaining their own project",
+        "Hiring coordinator whose 'quick five-round process' includes a take-home the size of a startup",
+        "Talent partner who asks for twenty years of cloud experience for a junior role"
+      ],
+      "anchors": [
+        {
+          "series": "Programmer humour about job postings ('entry level' memes)",
+          "characters": [
+            "the HR department's posting"
+          ],
+          "connection": "The recurring developer meme of entry-level postings requiring five years of experience in a framework that has only existed for three.",
+          "evidence_urls": [
+            "https://programmerhumor.io/memes/entry-level"
+          ]
+        },
+        {
+          "series": "Python tutor mailing list (2022)",
+          "characters": [
+            "the framework's author"
+          ],
+          "connection": "A list post recounting that the open-source developer who wrote a popular web framework was told he lacked enough years working with it to fit a job description.",
+          "evidence_urls": [
+            "https://www.python.org/pipermail/tutor/2022-April/119722.html"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "social",
+        "planning"
+      ],
+      "signature_family": "impossible_requirements_recruiter",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "lone open-source maintainer holding up half the internet",
+        "eager new hire on day one",
+        "one-upper whose setup is always better",
+        "rewrite-it-all engineer with a shiny new framework"
+      ],
+      "avoid_redundancy": "One hiring voice per comic; the whiteboard interview is the staple, the recruiter is the contact who sends you to it.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "startup_garage",
+        "hackathon",
+        "enterprise_legacy",
+        "open_source_maintainers"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "Developer meme culture about job postings and a documented anecdote about a framework's author",
+        "present_body_pattern": "Adult recruiter in a cobalt suit holding a requirements scroll that unrolls down the stairs",
+        "casting_flexibility": "Any gender, age and build; keep the cobalt suit, the headset and the scroll. The heel is the posting, never the person."
+      },
+      "era": "modern"
+    },
+    {
+      "id": "N39",
+      "title": "Q&A forum moderator who closes your question as a duplicate",
+      "category": "world",
+      "recurrence": "recognizable_subtype",
+      "genre_lanes": [
+        "open_source",
+        "it_support"
+      ],
+      "core": "The Q&A site moderator closes your carefully written question within a minute as a duplicate of one from years ago that asks something else entirely and has no accepted answer.",
+      "look": "Design recipe: an adult forum moderator in a grey cardigan with a lanyard, calm and unblinking, standing at the edge of a little stage and pulling a question card off it with a long brass-tipped vaudeville hook, the other hand pointing at a sign with a big arrow reading ALREADY ANSWERED. Options: tall and precise with a neat beard, short and stern with a grey bob, broad with a silver ponytail.",
+      "engine": "Tireless, principled and lightning fast. Every question is checked against twenty years of answers, closed, and linked to its nearest relative. The contradiction: the gatekeeper who seems to hate questions has personally answered thousands of them, and the site works because they keep it tidy. The running joke: the linked duplicate turns out to be the developer's own old question, which was also closed as a duplicate.",
+      "kit": "An encyclopaedic memory of every question ever asked, close votes, edit rights, tagging rules and the speed of a sorting machine. Limits: reads the title, not the body; deletes 'thanks' as noise; and has never once written 'good question'. Signature object: the vaudeville hook.",
+      "variants": [
+        "Forum veteran who answers every question with 'what have you tried?'",
+        "Mailing-list elder who replies only to correct the subject line",
+        "Wiki editor who tags every new page as needing a citation"
+      ],
+      "anchors": [
+        {
+          "series": "Stack Overflow",
+          "characters": [
+            "the moderators and close voters"
+          ],
+          "connection": "The programming Q&A site whose perceived hostile moderation culture is cited, with AI tools, for the drop in new questions.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Stack_Overflow"
+          ]
+        },
+        {
+          "series": "'The War of the Closes' (Stack Overflow blog, 2013)",
+          "characters": [
+            "the close voters"
+          ],
+          "connection": "The site's own post on closing questions: people call the sites unfriendly, but the highest priority has always been the quality of the content.",
+          "evidence_urls": [
+            "https://stackoverflow.blog/2013/06/25/the-war-of-the-closes/"
+          ]
+        }
+      ],
+      "default_species": "human",
+      "functions": [
+        "review",
+        "support"
+      ],
+      "signature_family": "duplicate_closing_moderator",
+      "premise_cost": 0,
+      "age_presentation": "adult original design",
+      "romance_default": "off",
+      "pairs_well": [
+        "stranger on a 2009 forum thread with your exact problem",
+        "teammate who answers every question with a search link",
+        "eager new hire on day one",
+        "teammate who cannot log off while someone is wrong online"
+      ],
+      "avoid_redundancy": "One gatekeeper of answers per comic; the forum stranger had your problem, the moderator closes your question about it.",
+      "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
+      "preset_eligibility": [
+        "open_source_maintainers",
+        "help_desk",
+        "ai_pair_duo",
+        "code_review_circle"
+      ],
+      "identity_notes": {
+        "source_identity_pattern": "A programming Q&A site's documented moderation culture",
+        "present_body_pattern": "Adult moderator in a grey cardigan pulling a question card off a stage with a vaudeville hook",
+        "casting_flexibility": "Any gender, age and build; keep the cardigan, the hook and the ALREADY ANSWERED sign. The heel is the closing, never the person."
       },
       "era": "modern"
     }
@@ -7618,7 +9156,9 @@
         "M22",
         "M23",
         "M27",
-        "M30"
+        "M30",
+        "M34",
+        "M35"
       ],
       "party_pool": [
         "P01",
@@ -7636,7 +9176,9 @@
         "P32",
         "P33",
         "P35",
-        "P36"
+        "P36",
+        "P41",
+        "P45"
       ],
       "world_pool": [
         "N01",
@@ -7646,7 +9188,11 @@
         "N11",
         "N13",
         "N19",
-        "N26"
+        "N26",
+        "N30",
+        "N31",
+        "N32",
+        "N35"
       ],
       "support_count": [
         3,
@@ -7674,7 +9220,8 @@
         "M18",
         "M19",
         "M25",
-        "M32"
+        "M32",
+        "M33"
       ],
       "party_pool": [
         "P01",
@@ -7683,7 +9230,9 @@
         "P14",
         "P15",
         "P20",
-        "P39"
+        "P39",
+        "P43",
+        "P44"
       ],
       "world_pool": [
         "N11",
@@ -7691,7 +9240,9 @@
         "N21",
         "N22",
         "N26",
-        "N27"
+        "N27",
+        "N29",
+        "N37"
       ],
       "support_count": [
         3,
@@ -7725,7 +9276,8 @@
         "M27",
         "M29",
         "M31",
-        "M32"
+        "M32",
+        "M34"
       ],
       "party_pool": [
         "P01",
@@ -7739,13 +9291,16 @@
         "P24",
         "P33",
         "P36",
-        "P38"
+        "P38",
+        "P41",
+        "P45"
       ],
       "world_pool": [
         "N11",
         "N13",
         "N17",
-        "N22"
+        "N22",
+        "N39"
       ],
       "support_count": [
         3,
@@ -7800,7 +9355,14 @@
         "N10",
         "N19",
         "N24",
-        "N28"
+        "N28",
+        "N30",
+        "N31",
+        "N32",
+        "N33",
+        "N34",
+        "N36",
+        "N38"
       ],
       "support_count": [
         3,
@@ -7833,7 +9395,9 @@
         "M21",
         "M26",
         "M30",
-        "M31"
+        "M31",
+        "M33",
+        "M35"
       ],
       "party_pool": [
         "P06",
@@ -7847,7 +9411,9 @@
         "P29",
         "P32",
         "P33",
-        "P37"
+        "P37",
+        "P41",
+        "P42"
       ],
       "world_pool": [
         "N01",
@@ -7864,7 +9430,16 @@
         "N23",
         "N24",
         "N25",
-        "N28"
+        "N28",
+        "N29",
+        "N30",
+        "N32",
+        "N33",
+        "N34",
+        "N35",
+        "N36",
+        "N37",
+        "N38"
       ],
       "support_count": [
         3,
@@ -7892,7 +9467,8 @@
         "M23",
         "M28",
         "M29",
-        "M31"
+        "M31",
+        "M34"
       ],
       "party_pool": [
         "P03",
@@ -7903,7 +9479,8 @@
         "P25",
         "P28",
         "P31",
-        "P38"
+        "P38",
+        "P45"
       ],
       "world_pool": [
         "N05",
@@ -7913,7 +9490,9 @@
         "N16",
         "N17",
         "N18",
-        "N24"
+        "N24",
+        "N38",
+        "N39"
       ],
       "support_count": [
         3,
@@ -7940,7 +9519,8 @@
         "M08",
         "M23",
         "M24",
-        "M29"
+        "M29",
+        "M34"
       ],
       "party_pool": [
         "P01",
@@ -7951,14 +9531,17 @@
         "P30",
         "P33",
         "P36",
-        "P38"
+        "P38",
+        "P42"
       ],
       "world_pool": [
         "N10",
         "N11",
         "N13",
         "N16",
-        "N26"
+        "N26",
+        "N32",
+        "N39"
       ],
       "support_count": [
         3,
@@ -7998,7 +9581,9 @@
         "M18",
         "M19",
         "M25",
-        "M32"
+        "M32",
+        "M33",
+        "M35"
       ],
       "party_pool": [
         "P02",
@@ -8011,7 +9596,9 @@
         "P26",
         "P37",
         "P38",
-        "P39"
+        "P39",
+        "P43",
+        "P44"
       ],
       "world_pool": [
         "N08",
@@ -8023,7 +9610,9 @@
         "N21",
         "N23",
         "N25",
-        "N27"
+        "N27",
+        "N29",
+        "N37"
       ],
       "support_count": [
         3,
@@ -8069,13 +9658,15 @@
         "P30",
         "P34",
         "P35",
-        "P40"
+        "P40",
+        "P43"
       ],
       "world_pool": [
         "N04",
         "N05",
         "N10",
-        "N26"
+        "N26",
+        "N38"
       ],
       "support_count": [
         3,
@@ -8104,7 +9695,8 @@
         "M13",
         "M16",
         "M17",
-        "M29"
+        "M29",
+        "M33"
       ],
       "party_pool": [
         "P02",
@@ -8124,7 +9716,10 @@
         "P23",
         "P29",
         "P36",
-        "P37"
+        "P37",
+        "P42",
+        "P43",
+        "P44"
       ],
       "world_pool": [
         "N07",
@@ -8134,7 +9729,10 @@
         "N14",
         "N18",
         "N21",
-        "N27"
+        "N27",
+        "N29",
+        "N35",
+        "N36"
       ],
       "support_count": [
         3,
@@ -8160,7 +9758,8 @@
         "M06",
         "M26",
         "M27",
-        "M32"
+        "M32",
+        "M33"
       ],
       "party_pool": [
         "P01",
@@ -8172,7 +9771,9 @@
         "P25",
         "P27",
         "P29",
-        "P32"
+        "P32",
+        "P42",
+        "P45"
       ],
       "world_pool": [
         "N06",
@@ -8185,7 +9786,9 @@
         "N20",
         "N23",
         "N27",
-        "N28"
+        "N28",
+        "N37",
+        "N39"
       ],
       "support_count": [
         3,
@@ -8203,6 +9806,71 @@
       "romance_mode": "off",
       "sustain_plan": "A basement office with a ringing phone, a shelf of spare laptops, a printer that jams and a ticket queue that never empties.",
       "description": "The help desk takes one strange ticket from upstairs and solves it the hard way, the easy way and finally the right way."
+    },
+    "business_review": {
+      "label": "Launch review with the business side",
+      "scope": "launch_review",
+      "main_pool": [
+        "M01",
+        "M09",
+        "M11",
+        "M12",
+        "M19",
+        "M22",
+        "M27",
+        "M28",
+        "M33",
+        "M34",
+        "M35"
+      ],
+      "party_pool": [
+        "P04",
+        "P05",
+        "P16",
+        "P24",
+        "P30",
+        "P35",
+        "P39",
+        "P41",
+        "P42",
+        "P44"
+      ],
+      "world_pool": [
+        "N01",
+        "N02",
+        "N03",
+        "N06",
+        "N08",
+        "N19",
+        "N20",
+        "N24",
+        "N28",
+        "N29",
+        "N30",
+        "N31",
+        "N32",
+        "N33",
+        "N34",
+        "N35",
+        "N36",
+        "N37"
+      ],
+      "support_count": [
+        3,
+        4
+      ],
+      "fixed_support_by_main": {},
+      "required_functions": [
+        "coding",
+        "testing"
+      ],
+      "mascot_cap": 1,
+      "tool_cap": 1,
+      "novelty_budget": 1,
+      "allow_repeated_signature": false,
+      "romance_mode": "off",
+      "sustain_plan": "A glass-walled boardroom with a launch countdown on the big screen, a release branch that has to ship on the date sales already announced, and a developer channel where the real fixes happen.",
+      "description": "The business side brings the deadline, the promise, the new name and the budget cut to a launch review; the developers bring one dry line and the pull request that actually makes the date."
     }
   },
   "generation_config": {
@@ -8235,7 +9903,9 @@
       "P14": "nonhuman",
       "P36": "nonhuman",
       "P37": "nonhuman",
-      "P38": "nonhuman"
+      "P38": "nonhuman",
+      "P42": "nonhuman",
+      "P44": "nonhuman"
     },
     "relationship_by_id": {
       "P01": "familiar",
@@ -8244,7 +9914,9 @@
       "P23": "rival",
       "P25": "mentor",
       "P31": "rival",
-      "P40": "colleague"
+      "P40": "colleague",
+      "P41": "colleague",
+      "P43": "colleague"
     },
     "mascot_ids": [
       "P01",
@@ -8279,7 +9951,9 @@
       "P14",
       "P36",
       "P37",
-      "P38"
+      "P38",
+      "P42",
+      "P44"
     ],
     "nonromantic_ids": [
       "M23",
@@ -8307,11 +9981,13 @@
       "P14",
       "P36",
       "P37",
-      "P38"
+      "P38",
+      "P42",
+      "P44"
     ],
     "mechanism_rule": "Personified tools, processes and the AI agent are this genre's house convention (the build server sulks, the linter scolds, the rubber duck listens), not premise mechanisms. The only premise mechanism is a literal ghost (N22); keep it to one per comic.",
     "tool_rule": "Personified tools are characters with a bold, simple body, a face and a signature move, drawn at desk scale beside the humans. Cast at most one or two per comic (the tool_cap in each preset) so the humans' predicament stays the story.",
-    "audience_rule": "This genre mirrors the audience: developers laughing at their own working life. Aim every joke at the bug, the tool, the process or the predicament, never at a role's people (no \"managers are stupid\", no age or gender jokes); romance stays off.",
+    "audience_rule": "This genre mirrors the audience: developers laughing at their own working life. Aim every joke at the bug, the tool, the process, the predicament and the business side's decisions (the deadline, the buzzword, the promise, the budget cut), never at who anyone is: no \"managers are stupid\", no age, gender, body or identity jokes. Sarcasm is the house voice; romance stays off.",
     "rules_are": "Editorial defaults except identity, relationship, declared dependencies and consistency checks. Weights and caps are design choices, not measured genre frequencies."
   }
 }

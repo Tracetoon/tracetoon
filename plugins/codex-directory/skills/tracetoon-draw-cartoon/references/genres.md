@@ -134,7 +134,7 @@ genres`
 
 Packages still being benchmarked:
 
-- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon; a generated cast from 100 archetypes; styles `developer-strip`.
+- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon; a generated cast from 119 archetypes; styles `developer-strip`, `dev-office-strip`, `dev-flat-vector`, `dev-stick-figure`.
 
 Classic one-file genres awaiting conversion:
 

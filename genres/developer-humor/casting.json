@@ -25,14 +25,18 @@
     "code_review_circle": 2,
     "on_call_rotation": 2,
     "outage_war_room": 2,
-    "ai_pair_duo": 2
+    "ai_pair_duo": 2,
+    "business_review": 2
   },
   "editorial_notes": [
     {
       "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
     },
     {
-      "note": "Aim the joke at the bug, the tool, the process or the predicament, never at a role's people: no \"managers are stupid\", no age or gender jokes. Everyone on the page is good at their job; the contradiction is the joke."
+      "note": "Aim the joke at the bug, the tool, the process, the predicament and the business side's decisions, never at who anyone is: no \"managers are stupid\", no age, gender, body or identity jokes. Everyone on the page is good at their job; the contradiction is the joke."
+    },
+    {
+      "note": "The suits may be the heel for their decisions (the deadline, the buzzword, the promise, the new name, the budget cut), never for who they are. They stay competent at their own game, and the developers win with one dry line and the PR's fix. Sarcasm is the default voice: deadpan, specific and kind underneath."
     },
     {
       "note": "Personified tools are characters: draw each as its bold described body with a simple face, at desk scale beside the humans, and give it one signature move (the build server sulks, the linter raises its stop paddle, the duck just listens)."
@@ -68,7 +72,9 @@
             "P14",
             "P36",
             "P37",
-            "P38"
+            "P38",
+            "P42",
+            "P44"
           ]
         },
         "atLeast": 2
@@ -94,6 +100,14 @@
         ]
       },
       "note": "Outages stay funny: nothing real is lost, nobody is blamed, and the root cause is small and visible (a typo, an expired certificate, a forgotten flag)."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "business_review"
+        ]
+      },
+      "note": "In the launch review, plant the business side's decision in the first panel (the date on the cake, the new name on the label, the cut on the bill, the word on the scale) and let the PR's fix pay it off in the last; the suit gets the setup, a developer gets the last, driest word."
     }
   ],
   "on_page": {
@@ -133,7 +147,9 @@
           "P14",
           "P36",
           "P37",
-          "P38"
+          "P38",
+          "P42",
+          "P44"
         ]
       },
       "message": "The AI agent's joke lands in review: cast a human companion with the review function who reads its pull request."
@@ -183,7 +199,9 @@
           "P14",
           "P36",
           "P37",
-          "P38"
+          "P38",
+          "P42",
+          "P44"
         ]
       },
       "message": "The literal-minded genius needs someone who wrote the ticket: cast a companion with the coding, support or social function to be taken literally."
