@@ -1,8 +1,8 @@
 ---
 id: post-apocalyptic
 name: Wasteland
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 # Less source material than the others: about half as many turns once several genres rotate.
 weight: 0.5
 setting: the wasteland after the fall, played as adventure comedy: a convoy on a broken highway, a scrap fort, a vault door opening, a trading post, a ruined mall, an oasis, drawn as a wasteland comic
