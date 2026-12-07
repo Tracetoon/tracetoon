@@ -372,9 +372,12 @@ describe('genre first, rotated', () => {
     const ids = (r: string[], seed = 'a') => freshGenres(r, seed).map((g) => g.id);
     expect(ids([])).toEqual(ids([]));
     expect(new Set(ids([]))).toEqual(new Set(GENRES.filter((g) => g.status === 'ready').map((g) => g.id)));
-    expect(ids(['space-opera', 'anime-fantasy', 'anime-scifi'])).toEqual(['anime-scifi', 'anime-fantasy', 'space-opera']);
-    expect(ids(['anime-fantasy', 'space-opera', 'anime-scifi'])).toEqual(['anime-scifi', 'space-opera', 'anime-fantasy']);
-    expect(genreOptions(['space-opera', 'anime-scifi'], { seed: 'x' }).map((g) => g.id)).toEqual(['anime-fantasy']);
+    // Turn order over a fixed catalog, so it holds however many genres are ready.
+    const shipped = GENRES.filter((g) => ['space-opera', 'anime-fantasy', 'anime-scifi'].includes(g.id));
+    const turns = (r: string[]) => freshGenres(r, 'a', shipped).map((g) => g.id);
+    expect(turns(['space-opera', 'anime-fantasy', 'anime-scifi'])).toEqual(['anime-scifi', 'anime-fantasy', 'space-opera']);
+    expect(turns(['anime-fantasy', 'space-opera', 'anime-scifi'])).toEqual(['anime-scifi', 'space-opera', 'anime-fantasy']);
+    expect(genreOptions(['space-opera', 'anime-scifi'], { seed: 'x', catalog: shipped }).map((g) => g.id)).toEqual(['anime-fantasy']);
     expect(genreOptions([], { pinned: 'noir-detective' })[0]!.name).toBe('Noir detective');
     expect(genreOptions([], { pinned: 'cozy bakery' })[0]!.id).toBe('cozy bakery');
     for (const g of GENRES)

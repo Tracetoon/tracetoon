@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -126,15 +126,21 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (modern `space-modern`, classic `space-classic`) in `assignedStyle`.
 
+## `wild-west`: Wild West
+
+- **Setting:** the frontier's worlds: a dusty main street at high noon, the saloon, the sheriff's jail, a train roof, a stagecoach on a canyon road, a cattle drive campfire, a gold mine, drawn as a western comic
+- **Archetypes:** sheriffs, outlaws, gamblers, prospectors, telegraph operators and horses from the guide
+- **Props that carry the PR's words:** wanted poster; saloon sign; telegraph message; sheriff's star drawn big; swinging saloon doors; a lasso coil
+- **Joke hooks:** a showdown with a flaky test at high noon; this town is not big enough for two configs; the outlaw is a hidden dependency; the telegraph message is a webhook; the wanted poster is the bug report; the new sheriff in town is the linter; the quick-draw contest is a race condition; riding into the sunset is the merge
+- **Styles that suit it:** `western-classic`, `western-spaghetti`
+- **Cast:** generated from an archetype guide of 60 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `western-classic`, spaghetti `western-spaghetti`) in `assignedStyle`.
+
 ## Genres not taking turns yet
 
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `wild-west` (Wild West): the frontier's worlds: a dusty main street at high noon, the saloon, the sheriff's jail, a train roof, a stagecoach on a canyon road, a cattle drive campfire, a gold mine, drawn as a western comic; a generated cast from 60 archetypes; styles `western-classic`, `western-spaghetti`.
 
 Classic one-file genres awaiting conversion:
 

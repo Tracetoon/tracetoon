@@ -1,8 +1,8 @@
 ---
 id: wild-west
 name: Wild West
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 # Less source material than the others: about half as many turns once several genres rotate.
 weight: 0.5
 setting: the frontier's worlds: a dusty main street at high noon, the saloon, the sheriff's jail, a train roof, a stagecoach on a canyon road, a cattle drive campfire, a gold mine, drawn as a western comic
