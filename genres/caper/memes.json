@@ -1,0 +1,2550 @@
+[
+  {
+    "id": "ca-001",
+    "name": "Shaken, not stirred",
+    "allusion": "A suave agent in a dinner jacket orders his martini at the casino bar with one exacting instruction, shaken, not stirred, and the bartender obeys to the letter ('Squashed, not rebased').",
+    "cues": [
+      "Tuxedoed agent leaning on a casino bar",
+      "Bartender rattling a silver cocktail shaker",
+      "A martini glass with an olive on a pick"
+    ],
+    "series": "James Bond film series (Dr. No, Goldfinger)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Shaken,_not_stirred"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N12",
+      "N18",
+      "N25"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "ca-002",
+    "name": "The surname-first introduction",
+    "allusion": "At a high-stakes card table a cool agent looks up from his hand and introduces himself surname first, then full name, as if nobody could ever forget it ('Merge. Fast-Forward Merge.').",
+    "cues": [
+      "Agent in a dinner jacket looking up from a baccarat table",
+      "A beat of silence before the full name",
+      "Rival players frozen mid-bet"
+    ],
+    "series": "Dr. No",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/AFI's_100_Years...100_Movie_Quotes"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N12",
+      "N18",
+      "N16"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "ca-003",
+    "name": "No, I expect you to die",
+    "allusion": "Strapped to a golden table as an industrial laser slowly cuts toward him, the agent asks whether the villain expects him to talk; the villain purrs that he expects him to die ('No, I expect you to fail CI').",
+    "cues": [
+      "Agent strapped spread-eagle to a metal table",
+      "A red laser beam inching up the table",
+      "Villain smiling calmly beside a control lever"
+    ],
+    "series": "Goldfinger",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Goldfinger_(film)"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "M02",
+      "M33",
+      "P32",
+      "M04"
+    ],
+    "priority": 98
+  },
+  {
+    "id": "ca-004",
+    "name": "The gun-barrel walk-on",
+    "allusion": "The famous opening: seen through a spiralling barrel, the hero strolls across the frame, spins to face the viewer, and red paint drips down from the top of the screen ('...and the build log floods red').",
+    "cues": [
+      "A white dot opening into a spiralling circle",
+      "A tuxedoed figure turning sharply to face the viewer",
+      "Red paint dripping down from the top of the frame"
+    ],
+    "series": "James Bond film series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/james-bond-gun-barrel-parodies"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P35"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ca-005",
+    "name": "The villain's white cat",
+    "allusion": "The mastermind's face stays hidden; all we see is a ringed hand slowly stroking a fluffy white cat on his lap while he hands down orders to his trembling underlings ('Deploy it... on a Friday').",
+    "cues": [
+      "High-backed chair turned away from the viewer",
+      "Ringed hand stroking a fluffy white cat",
+      "Nervous henchmen lined up at a long table"
+    ],
+    "series": "From Russia with Love / You Only Live Twice",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "N10",
+      "N15"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ca-006",
+    "name": "The hollowed-out volcano lair",
+    "allusion": "The crater lake on a sleepy island volcano slides open like a pair of doors to reveal a vast secret base inside, with a rocket launch pad, a monorail and hundreds of busy henchmen ('Our staging environment').",
+    "cues": [
+      "A crater lake splitting open like sliding doors",
+      "A rocket on a launch pad deep inside the mountain",
+      "Henchmen in matching jumpsuits on steel catwalks"
+    ],
+    "series": "You Only Live Twice",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "N10",
+      "N15"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-007",
+    "name": "Pay attention",
+    "allusion": "The weary gadget master walks the agent through his latest devices and keeps snapping at him to pay attention, while the agent idly fiddles with everything on the bench ('Pay attention: this one is the rollback').",
+    "cues": [
+      "Gray-haired gadget master in a lab coat wagging a finger",
+      "Agent picking up a gadget he was told not to touch",
+      "Workbench covered in disguised devices"
+    ],
+    "series": "James Bond film series",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Q_(James_Bond)"
+    },
+    "suits": [
+      "P01",
+      "P30",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N16"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-008",
+    "name": "The button under the gear-stick cap",
+    "allusion": "The gadget master shows off a sports car's extras: the top of the gear stick flips open on a single red button that fires the passenger seat out through the roof. You're joking? He never jokes about his work ('It's a hard reset').",
+    "cues": [
+      "Gear stick with its top flipped open",
+      "A single red button inside",
+      "A passenger seat rocketing up through a roof hatch"
+    ],
+    "series": "Goldfinger",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+    },
+    "suits": [
+      "P01",
+      "P30",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M28",
+      "P12"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-009",
+    "name": "The killer bowler hat",
+    "allusion": "A huge, silent henchman takes off his bowler hat and flings it like a discus; the steel-rimmed brim slices clean through a marble statue's neck ('One throw, and the whole module's gone').",
+    "cues": [
+      "Huge silent henchman in a black bowler hat",
+      "The hat spinning flat through the air",
+      "A marble statue's head toppling off"
+    ],
+    "series": "Goldfinger",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Oddjob"
+    },
+    "suits": [
+      "N02",
+      "N28",
+      "P34",
+      "M16",
+      "M25",
+      "N01",
+      "N09"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ca-010",
+    "name": "Steel teeth on the cable car",
+    "allusion": "A towering henchman with a mouthful of steel teeth stops a mountain cable car by simply biting through its cable, then grins ('Who keeps chewing through the pipeline?').",
+    "cues": [
+      "Giant henchman grinning with gleaming metal teeth",
+      "Teeth clamped on a thick steel cable, sparks flying",
+      "A cable car swinging over a misty drop"
+    ],
+    "series": "Moonraker / The Spy Who Loved Me",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Jaws_(James_Bond)"
+    },
+    "suits": [
+      "N02",
+      "N28",
+      "P34",
+      "P04",
+      "P38"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-011",
+    "name": "The tuxedo under the wetsuit",
+    "allusion": "Mission done, the agent climbs out of the harbour, unzips his black wetsuit and steps out in a perfectly pressed white dinner jacket, then strolls into the party as if he'd been there all night ('The hotfix was already in prod').",
+    "cues": [
+      "Agent peeling off a black drysuit on a dock",
+      "Crisp white dinner jacket and bow tie underneath",
+      "A party glowing behind him as he pins on a flower"
+    ],
+    "series": "Goldfinger",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P35"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-012",
+    "name": "The sports car that becomes a submarine",
+    "allusion": "Chased onto a pier, the agent drives his sleek wedge-shaped sports car straight off the end; underwater the wheels fold away, fins pop out, and it cruises off as a submarine, later rolling up onto a crowded beach ('It was behind a feature flag all along').",
+    "cues": [
+      "Wedge-shaped sports car plunging off a pier",
+      "Wheels tucking up as fins and propellers appear",
+      "Sunbathers gaping as it rolls out of the surf"
+    ],
+    "series": "The Spy Who Loved Me",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M28",
+      "P12",
+      "P23",
+      "P01"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ca-013",
+    "name": "The tuxedo walk into the casino",
+    "allusion": "The agent strides into a glittering casino in a flawless tuxedo, every head turning, and sits down at the high-stakes table as if he owns the place ('Walked straight into prod like he owned it').",
+    "cues": [
+      "Tuxedoed figure framed in a grand casino doorway",
+      "Chandeliers and roulette wheels behind him",
+      "Croupier sliding a stack of chips across the felt"
+    ],
+    "series": "James Bond film series",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Tuxedo_and_Martini"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N12",
+      "N18",
+      "N16"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-014",
+    "name": "The tailor shop with a secret door",
+    "allusion": "An ordinary little tailor's shop: the agent steps into the fitting booth and turns a coat hook while the tailor works his steam press, and the booth's back wall slides away onto a gleaming spy headquarters ('Production is behind the fitting room').",
+    "cues": [
+      "Narrow tailor shop with bolts of cloth",
+      "Tailor working the handle of a steam press with a knowing look",
+      "Fitting-room wall sliding open on a steel corridor"
+    ],
+    "series": "The Man from U.N.C.L.E.",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E."
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-015",
+    "name": "Bowler hat and umbrella",
+    "allusion": "The perfectly mannered gentleman agent never seems to need a weapon: he fences, parries and even picks locks with his tightly furled umbrella, and his bowler hat never falls off ('Resolved with impeccable manners').",
+    "cues": [
+      "Gentleman in a three-piece suit and bowler hat",
+      "A tightly rolled black umbrella held like a sword",
+      "A vintage sports car waiting at the curb"
+    ],
+    "series": "The Avengers (1960s TV series)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/John_Steed"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M32",
+      "P20"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-016",
+    "name": "I am not a number",
+    "allusion": "A kidnapped agent in a cheerful seaside village refuses the number pinned to his lapel and shouts that he is a free man, while the smiling villagers stroll past unbothered ('I am not a ticket number!').",
+    "cues": [
+      "Man in a dark blazer shouting on a pastel village square",
+      "A big round numbered badge on every lapel",
+      "Villagers in striped capes and boaters strolling past"
+    ],
+    "series": "The Prisoner",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Prisoner"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-017",
+    "name": "Missed it by that much",
+    "allusion": "The bumbling agent's plan falls short by a hair, and he holds up his finger and thumb a tiny gap apart: he missed it by that much ('Coverage: 79.9 percent').",
+    "cues": [
+      "Agent in a trench coat pinching a tiny gap between finger and thumb",
+      "The target just out of reach behind him",
+      "His chief burying his face in his hands"
+    ],
+    "series": "Get Smart",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Get_Smart"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ca-018",
+    "name": "Would you believe...?",
+    "allusion": "Cornered by the villains, the agent bluffs about a huge force surrounding the building, and as each claim is doubted he shrinks it, until it's one scout with a slingshot ('Would you believe... two passing tests?').",
+    "cues": [
+      "Agent raising one finger mid-bluff",
+      "Skeptical villains with folded arms",
+      "A row of speech balloons, each claim smaller than the last"
+    ],
+    "series": "Get Smart",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Get_Smart"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M16",
+      "M25",
+      "N01",
+      "N02"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-019",
+    "name": "The shoe phone",
+    "allusion": "In the middle of a tense moment the agent's shoe rings; he pulls it off and talks into the sole while everyone stares ('Please hold, it's the on-call shoe').",
+    "cues": [
+      "Agent hopping on one foot with a shoe held to his ear",
+      "A ringing bell drawn above the shoe",
+      "Onlookers staring in disbelief"
+    ],
+    "series": "Get Smart",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Shoe_phone"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P01",
+      "P30",
+      "P09"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ca-020",
+    "name": "The Cone of Silence",
+    "allusion": "For top-secret talks the agent insists on lowering two clear plastic domes over himself and the chief, so neither can hear the other while everyone outside hears every word ('This review is now private').",
+    "cues": [
+      "Two clear bubble domes lowered over two men in high-backed chairs",
+      "Both shouting and cupping their ears",
+      "A visitor outside the domes hearing everything"
+    ],
+    "series": "Get Smart",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Get_Smart"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ca-021",
+    "name": "The corridor of doors",
+    "allusion": "The agent strides down a long secret corridor as door after door slides, swings and clangs open before him, ending in a phone booth that drops him through the floor ('Twelve approval gates to reach main').",
+    "cues": [
+      "Agent striding through a tunnel of opening doors",
+      "Doors sliding sideways, up, down and swinging",
+      "A phone booth waiting at the very end"
+    ],
+    "series": "Get Smart",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Get_Smart"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M32",
+      "P20"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-022",
+    "name": "This message will self-destruct",
+    "allusion": "The agent's secret briefing plays from a little tape recorder, ends by announcing it will self-destruct in five seconds, and dutifully goes up in a puff of smoke ('This branch will be deleted in five seconds').",
+    "cues": [
+      "A small reel-to-reel tape player in a hidden stash",
+      "A puff of white smoke rising from it",
+      "The agent calmly walking away"
+    ],
+    "series": "Mission: Impossible (1966 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "ca-023",
+    "name": "Should you choose to accept it",
+    "allusion": "The recorded voice lays out an impossible mission, should he choose to accept it, and adds that if he is caught the agency will deny ever knowing him ('...the maintainers will disavow any knowledge of this PR').",
+    "cues": [
+      "Agent listening to a recorder beside a stack of photos",
+      "A glossy photo of the target",
+      "A grim nod of acceptance"
+    ],
+    "series": "Mission: Impossible (1966 TV series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    },
+    "suits": [
+      "N03",
+      "M02",
+      "M33",
+      "P32",
+      "M04"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-024",
+    "name": "The dossier shuffle",
+    "allusion": "In his apartment the team leader flips through a leather folder of agent photos and tosses the chosen faces onto the table, picking the same specialists every single time ('Assigning reviewers: the same four people').",
+    "cues": [
+      "Leader in a leather armchair flipping a photo dossier",
+      "Glossy headshots fanned across a coffee table",
+      "Rejected photos dropped face down"
+    ],
+    "series": "Mission: Impossible (1966 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N03",
+      "N14"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "ca-025",
+    "name": "The rubber-mask reveal",
+    "allusion": "The villain we've been watching all along grabs his own face and peels it off in one pull: it was our agent in a perfect latex mask the whole time ('It was the staging server all along').",
+    "cues": [
+      "A hand tearing a lifelike face off in one pull",
+      "The real grinning face underneath",
+      "Henchmen gaping in horror"
+    ],
+    "series": "Mission: Impossible",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Latex_Perfection"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M31",
+      "M10",
+      "N20",
+      "P06"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ca-026",
+    "name": "Black spy, white spy",
+    "allusion": "Two identical spies with long pointed beak faces, one all black and one all white, trade elaborate booby traps forever, and every scheme backfires on its own inventor ('Your hotfix broke my hotfix').",
+    "cues": [
+      "Two beak-faced spies in wide-brimmed hats, one black and one white",
+      "A lit bomb hidden behind a door",
+      "One spy gleefully rubbing his hands"
+    ],
+    "series": "Spy vs. Spy (Mad)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M32",
+      "P20"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-027",
+    "name": "Crocodile stepping-stones",
+    "allusion": "Stranded on a tiny island in a pond full of crocodiles, the agent waits for them to line up, then hops across their backs like stepping-stones to the shore ('Deploying across three failing services, one hop at a time').",
+    "cues": [
+      "Agent in a dark suit mid-hop on a crocodile's back",
+      "A neat row of crocodile heads breaking the water",
+      "Henchmen gaping from the far bank"
+    ],
+    "series": "Live and Let Die",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Live_and_Let_Die_(film)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N02",
+      "N28",
+      "P34"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-028",
+    "name": "The ambush at home",
+    "allusion": "The inspector orders his loyal manservant to attack him at random to keep him sharp, so every time he walks through his own front door a karate ambush erupts, and stops politely when the phone rings ('Chaos testing, on yourself').",
+    "cues": [
+      "Manservant leaping out of a fridge mid-kick",
+      "Inspector in a trench coat dropping into a wobbly karate stance",
+      "A ringing phone freezing the whole fight"
+    ],
+    "series": "The Pink Panther film series",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Cato_Fong"
+    },
+    "suits": [
+      "N08",
+      "N19",
+      "M07",
+      "M26",
+      "N23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-029",
+    "name": "Tiptoeing to the saxophone theme",
+    "allusion": "A lanky cartoon cat tiptoes across the frame in huge exaggerated sneaking steps, in time with a slinky saxophone melody ('Sneaking a commit past CI').",
+    "cues": [
+      "A lanky cartoon cat tiptoeing on long exaggerated steps",
+      "Musical notes curling from an off-panel saxophone",
+      "A diamond glinting in a display case"
+    ],
+    "series": "The Pink Panther (1963 titles and cartoons)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Pink_Panther_Theme"
+    },
+    "suits": [
+      "M31",
+      "P05",
+      "P27",
+      "M27",
+      "P06",
+      "P28",
+      "P29",
+      "P31"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ca-030",
+    "name": "Only supposed to blow the doors off",
+    "allusion": "The crew's explosives man rigs a practice van and the whole vehicle blows to bits; the boss stands in the drifting smoke and reminds him he was only supposed to blow the doors off ('You were only supposed to delete the stale branches').",
+    "cues": [
+      "Boss in a sharp suit standing in drifting smoke",
+      "Scraps of a van raining down",
+      "Sheepish explosives man holding the plunger"
+    ],
+    "series": "The Italian Job (1969)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "M19"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ca-031",
+    "name": "The bus on the cliff edge",
+    "allusion": "The getaway coach skids to a stop hanging over a mountain drop, the crew at one end and the gold sliding toward the other; the boss inches forward and says hang on, he's got a great idea ('Hang on, I've got a great idea for the migration').",
+    "cues": [
+      "A coach see-sawing over a cliff edge",
+      "Gold bars piled at the far end",
+      "Crew frozen at the back, one man inching forward"
+    ],
+    "series": "The Italian Job (1969)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M28",
+      "P12",
+      "P23",
+      "P16"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-032",
+    "name": "The traffic jam made from one swapped tape",
+    "allusion": "The crew sneaks into the city's traffic control centre and swaps one computer tape reel, and every traffic light in town goes wrong at once, gridlocking the city so only their little cars can slip through ('One config change took down every intersection').",
+    "cues": [
+      "Tech whiz swapping a reel on a giant tape computer",
+      "Every traffic light showing red and green at once",
+      "Cars jammed in all directions on a city square"
+    ],
+    "series": "The Italian Job (1969)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Italian_Job"
+    },
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M06",
+      "M17",
+      "M18"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-033",
+    "name": "The fake betting parlor",
+    "allusion": "To fleece one rich mark, the con men build an entire fake betting parlor staffed by hired extras pretending to be gamblers, bookies and cashiers ('A full mock of the payments service, just for one test').",
+    "cues": [
+      "Smoky betting room with a chalkboard of race odds",
+      "Every 'customer' secretly winking at the viewer",
+      "A wealthy mark placing a huge bet"
+    ],
+    "series": "The Sting",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Sting"
+    },
+    "suits": [
+      "M31",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P24",
+      "N30"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-034",
+    "name": "The forged airline pilot",
+    "allusion": "A teenage con man in a crisp pilot's uniform strolls through the airport with a smiling cabin crew, cashing forged checks everywhere he goes, a rumpled investigator always one step behind ('Signed commits, forged').",
+    "cues": [
+      "Young man in a pilot's cap and uniform striding through an airport",
+      "A fan of forged checks in his hand",
+      "Investigator in a rumpled raincoat one step behind"
+    ],
+    "series": "Catch Me If You Can",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can"
+    },
+    "suits": [
+      "M31",
+      "N08",
+      "N19",
+      "M27",
+      "P14",
+      "P15"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-035",
+    "name": "Yeah, baby!",
+    "allusion": "A swinging sixties agent in crushed velvet and a frilly cravat strikes a groovy pose and celebrates with a toothy 'Yeah, baby, yeah!' ('Green build, baby, yeah!').",
+    "cues": [
+      "Agent in a crushed-velvet suit with a lace cravat",
+      "Thick-rimmed glasses and a toothy grin",
+      "Both hands pointing at the viewer"
+    ],
+    "series": "Austin Powers: International Man of Mystery",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M21",
+      "P02",
+      "P03",
+      "P17",
+      "P36",
+      "N04",
+      "N26"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-036",
+    "name": "One million dollars",
+    "allusion": "The bald villain, freshly thawed out of the sixties, demands a ransom of one million dollars with his pinky pressed to the corner of his mouth, and the room falls awkwardly silent ('We demand... one million story points').",
+    "cues": [
+      "Bald villain in a high-collared tunic pressing his pinky to his lip",
+      "Henchmen exchanging awkward glances",
+      "A world map on the lair wall"
+    ],
+    "series": "Austin Powers: International Man of Mystery",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "N09"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ca-037",
+    "name": "Sharks with laser beams",
+    "allusion": "The villain's one simple request was sharks with laser beams attached to their heads; his henchman can only offer grumpy sea bass, and he is not amused ('I asked for a load balancer and got a cron job').",
+    "cues": [
+      "Villain glaring into a shark tank",
+      "Fish wearing clunky head-mounted lasers",
+      "Henchman shrugging apologetically"
+    ],
+    "series": "Austin Powers: International Man of Mystery",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "P11"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ca-038",
+    "name": "Why not just shoot him now?",
+    "allusion": "The villain places the captured agent in an easily escapable, overly elaborate deathtrap and leaves; his exasperated son asks why they don't just finish it now, and is shushed ('Why not just merge it now?').",
+    "cues": [
+      "Agent dangling over a slowly lowering contraption",
+      "Villain walking away with his nose in the air",
+      "Exasperated teen pointing at the obvious shortcut"
+    ],
+    "series": "Austin Powers: International Man of Mystery",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "M02",
+      "M33"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-039",
+    "name": "The henchman asked three times",
+    "allusion": "The captured henchman swears he'll never talk; the agent asks who sent him, then asks again, and on the third time the henchman blurts out his boss's name and the whole plan ('Who approved this? Who approved this? ...The intern did!').",
+    "cues": [
+      "Agent leaning over a defiant henchman",
+      "Three identical speech balloons in a row",
+      "The henchman suddenly spilling everything with a relieved face"
+    ],
+    "series": "Austin Powers: The Spy Who Shagged Me",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Austin_Powers:_The_Spy_Who_Shagged_Me"
+    },
+    "suits": [
+      "N02",
+      "N28",
+      "P34",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M16"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-040",
+    "name": "The forty-point turn",
+    "allusion": "The agent tries to turn a little cart around in a narrow corridor and gets wedged, inching back and forth dozens of times while the clock ticks ('Rebasing in a tight corridor').",
+    "cues": [
+      "Tiny cart jammed sideways in a narrow hallway",
+      "Agent cranking the wheel, sweating",
+      "Bumper tapping one wall, then the other"
+    ],
+    "series": "Austin Powers film series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/austin-powers-turn"
+    },
+    "suits": [
+      "M28",
+      "P12",
+      "P23",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N07"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ca-041",
+    "name": "The villain's air quotes",
+    "allusion": "The villain describes his secret weapon with smug air quotes around a perfectly ordinary word, as if it were sinister ('Our \"fix\" is ready for review').",
+    "cues": [
+      "Bald villain making air quotes with both hands",
+      "Henchmen nodding solemnly",
+      "A plain-looking device on a pedestal"
+    ],
+    "series": "Austin Powers film series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dr-evil-air-quotes"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "P11"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-042",
+    "name": "Danger zone",
+    "allusion": "The swaggering agent keeps announcing that they are entering the danger zone, to the visible exhaustion of every colleague in earshot ('Pushing to main... danger zone!').",
+    "cues": [
+      "Agent in a black turtleneck pointing dramatically ahead",
+      "Partner rolling her eyes",
+      "A cheesy synth soundwave in the background"
+    ],
+    "series": "Archer",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Kenny_Loggins"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M21",
+      "P02",
+      "P03",
+      "P17",
+      "P36",
+      "N04",
+      "N26"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-044",
+    "name": "Do you want ants?",
+    "allusion": "An agent leaves a mess behind and is scolded with a rhetorical question: do you want ants? Because that is how you get ants ('Do you want tech debt? Because that's how you get tech debt').",
+    "cues": [
+      "Agent pointing at a trail of crumbs",
+      "A single ant marching toward it",
+      "Colleague with hands on hips"
+    ],
+    "series": "Archer",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/do-you-want-ants"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03",
+      "M09",
+      "N31"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ca-045",
+    "name": "The tactical turtleneck",
+    "allusion": "The agent insists he didn't invent the turtleneck, but he was the first to see its potential as a tactical garment: the tactleneck ('The tactical config file: the tactfig').",
+    "cues": [
+      "Agent posing proudly in a snug black turtleneck",
+      "Shoulder straps buckled over it",
+      "Colleague unimpressed with arms folded"
+    ],
+    "series": "Archer",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Archer_(season_1)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P01",
+      "P30",
+      "P09",
+      "P33",
+      "P39"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ca-046",
+    "name": "The briefing explodes in the chief's face",
+    "allusion": "The chief hands the trench-coated cyborg detective a mission paper that self-destructs after reading, but the detective always hands it back, so it blows up in the chief's face ('The secret got rotated... onto the reviewer').",
+    "cues": [
+      "Chief in a clumsy disguise, face blackened by smoke",
+      "A crumpled paper exploding in a puff",
+      "Detective in a trench coat and hat strolling off cheerfully"
+    ],
+    "series": "Inspector Gadget",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Gadget"
+    },
+    "suits": [
+      "N03",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M09",
+      "N31"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-047",
+    "name": "Go-go, wrong gadget",
+    "allusion": "The cyborg detective shouts 'go-go' plus the name of the gadget he needs, and his hat pops open with the completely wrong one, a mallet, a propeller, an umbrella, at the worst possible moment ('Go-go hotfix! ...That's the rollback').",
+    "cues": [
+      "Detective's hat flipping open",
+      "The wrong gadget springing out on an extending arm",
+      "Villain's goons ducking aside"
+    ],
+    "series": "Inspector Gadget",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Gadget"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P01",
+      "P30",
+      "P09",
+      "P33",
+      "P39"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-048",
+    "name": "Next time!",
+    "allusion": "The villain is never seen, only a metal-gloved fist slamming down on his console beside a startled cat, as he vows to get the hero next time ('Next time, linter! Next time!').",
+    "cues": [
+      "High-backed chair with only a metal gauntlet visible",
+      "A startled cat leaping off the armrest",
+      "A big screen showing the hero's escape"
+    ],
+    "series": "Inspector Gadget",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Inspector_Gadget"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "P11",
+      "N09",
+      "N10"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-049",
+    "name": "The alarm that cried wolf",
+    "allusion": "Hidden in the museum after closing, the thief sets off the alarm again and again with a toy boomerang until the exasperated guards decide the system is faulty and switch it off ('Flaky test? Just disable it').",
+    "cues": [
+      "Toy boomerang curving through an alarm beam",
+      "Guards stomping in for the fifth time",
+      "A guard yanking the alarm's plug from the wall"
+    ],
+    "series": "How to Steal a Million",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/How_to_Steal_a_Million"
+    },
+    "suits": [
+      "P05",
+      "P27",
+      "N06",
+      "N29",
+      "M15",
+      "P07",
+      "P22",
+      "N05",
+      "N22",
+      "N24"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-050",
+    "name": "The matching jumpsuit henchmen",
+    "allusion": "The villain's endless supply of henchmen come in identical bright jumpsuits and matching helmets, running in neat formation and falling over in neat formation ('Two hundred identical pods').",
+    "cues": [
+      "Rows of henchmen in identical bright jumpsuits",
+      "Matching helmets and big numbered chest patches",
+      "All of them tripping over the same cable"
+    ],
+    "series": "You Only Live Twice / Austin Powers",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Mooks"
+    },
+    "suits": [
+      "N02",
+      "N28",
+      "P34",
+      "N06",
+      "N29",
+      "M16",
+      "M25",
+      "N01"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-051",
+    "name": "The villain's poker face, any game",
+    "allusion": "A pale villain stares the agent down across a high-stakes poker table with total deadly calm; fans swap the cards for any game at all, a board game, a children's card game, and the stare never changes ('Raising you three nitpicks').",
+    "cues": [
+      "Pale villain in a black suit across a green felt table",
+      "Towering stacks of chips",
+      "Tuxedoed agent with an unreadable stare"
+    ],
+    "series": "Casino Royale (2006)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/casino-royale-poker-game-parodies"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "M02",
+      "M33",
+      "P32",
+      "M04"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-052",
+    "name": "More damage in my pyjamas",
+    "allusion": "The new gadget master looks barely older than an intern and boasts he can do more damage on his laptop in his pyjamas, before his first cup of tea, than the agent can in a year in the field ('...and I'll have patched it before my first coffee').",
+    "cues": [
+      "Young gadget master in a cardigan with messy hair and a laptop",
+      "A mug of tea steaming beside him",
+      "Veteran agent eyeing him skeptically on a gallery bench"
+    ],
+    "series": "Skyfall",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Skyfall"
+    },
+    "suits": [
+      "P01",
+      "P30",
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M33",
+      "P32",
+      "P21"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ca-053",
+    "name": "The tank through the city",
+    "allusion": "The agent commandeers a tank and chases the villain through narrow city streets, ploughing through walls and a statue, then pauses mid-chase to straighten his tie ('It's just a small refactor').",
+    "cues": [
+      "Tank smashing through a brick wall",
+      "Agent in a suit popping out of the hatch, adjusting his tie",
+      "A toppling statue and scattered market stalls"
+    ],
+    "series": "GoldenEye",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/GoldenEye"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M28",
+      "P12",
+      "P23",
+      "P10"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-054",
+    "name": "The cable drop into the white vault",
+    "allusion": "Lowered on wires from a ceiling vent into an all-white vault where any sound, heat or touch on the floor trips the alarm, the agent hangs an inch above the floor as one bead of sweat falls ('One stray log line and the alarm goes off').",
+    "cues": [
+      "Black-clad agent hanging horizontal on cables",
+      "A single drop of sweat falling toward a white floor",
+      "Partner straining on the rope in the vent above"
+    ],
+    "series": "Mission: Impossible (1996)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "M22",
+      "P21"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "ca-055",
+    "name": "The agent who runs everywhere",
+    "allusion": "The lead agent runs: across rooftops, down streets, through airports, always in the same perfect sprinting form, arms chopping like blades ('CI is slow? Run').",
+    "cues": [
+      "Agent sprinting with arms pumping like blades",
+      "Motion lines and a flapping jacket",
+      "Startled pedestrians jumping aside"
+    ],
+    "series": "Mission: Impossible film series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tom-cruise-running"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M21",
+      "P02",
+      "P03",
+      "P17",
+      "P36",
+      "N04",
+      "N13",
+      "N26"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-056",
+    "name": "Humming the theme while sneaking",
+    "allusion": "Anyone sneaking anywhere, past a sleeping guard dog, toward the last slice of cake, hums the famous jittery spy theme under their breath ('Dun dun, dun dun... merging to main').",
+    "cues": [
+      "Someone tiptoeing with exaggerated stealth",
+      "Musical notes drifting from their lips",
+      "A lit fuse sparking along the bottom of the panel"
+    ],
+    "series": "Mission: Impossible",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/mission-impossible-theme-song"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "M22",
+      "P21"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-057",
+    "name": "The sticky glove that stops sticking",
+    "allusion": "Climbing the outside of the world's tallest tower with suction gloves, the agent watches one glove's light flicker from blue to red as it stops gripping, a hundred floors up ('The token expired halfway up').",
+    "cues": [
+      "Agent clinging to a glass skyscraper above the clouds",
+      "One glove glowing red and peeling off",
+      "Teammate's face pressed to a window, horrified"
+    ],
+    "series": "Mission: Impossible – Ghost Protocol",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_–_Ghost_Protocol"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "M01",
+      "M05",
+      "M20",
+      "N13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-058",
+    "name": "Clinging to the plane at takeoff",
+    "allusion": "The agent leaps onto the side of a cargo plane as it takes off and clings to the door, shouting at his tech whiz to open it ('Open the door! ...Which door?').",
+    "cues": [
+      "Agent flattened against the side of a climbing cargo plane",
+      "Tie and jacket whipping in the wind",
+      "Tech whiz typing frantically in a car on the runway"
+    ],
+    "series": "Mission: Impossible – Rogue Nation",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mission:_Impossible_–_Rogue_Nation"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "M01",
+      "M05",
+      "M20",
+      "N13"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-059",
+    "name": "Putting the crew together",
+    "allusion": "The mastermind tours the city recruiting one specialist at a time, a card sharp, an acrobat, an explosives man, a pickpocket, each introduced with a freeze-frame and a nickname ('The release crew: one of each').",
+    "cues": [
+      "A freeze-frame of each recruit with a nickname lettered beside them",
+      "The mastermind in a sharp suit leaning on a doorframe",
+      "Each specialist mid-trick: cards, a backflip, a fuse"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Putting_the_Band_Back_Together"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "P08",
+      "M02"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "ca-060",
+    "name": "Here's the plan",
+    "allusion": "The mastermind narrates the plan step by step while we watch the crew carry out each step; but heist fans know the rule: if we hear the whole plan, it's about to go wrong, and the plan that works is the one nobody explained ('...which is why we never explain the real deploy').",
+    "cues": [
+      "Voice-over captions across the top of each panel",
+      "Crew members hitting their marks in split frames",
+      "A blueprint pinned behind the narration"
+    ],
+    "series": "Ocean's Eleven (2001) / heist films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Unspoken_Plan_Guarantee"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M30",
+      "P15"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ca-061",
+    "name": "The acrobat in the cash cart",
+    "allusion": "A tiny acrobat is wheeled into the vault folded inside a cash trolley, then springs out and flips across the sensor floor to the vault controls ('Smuggled in with the payload').",
+    "cues": [
+      "A small acrobat curled up inside a metal cash trolley",
+      "A dazzling backflip across the vault floor",
+      "Shelves stacked with bricks of cash"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ocean's_Eleven"
+    },
+    "suits": [
+      "M10",
+      "N20",
+      "P06",
+      "P25",
+      "P05",
+      "P27",
+      "P28",
+      "P29",
+      "P31"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-062",
+    "name": "The pinch",
+    "allusion": "The crew's tech whiz fires a stolen device that blacks out the entire city for a few seconds, just long enough to slip into the vault ('A thirty-second maintenance window for the whole city').",
+    "cues": [
+      "A big humming ring-shaped device in the back of a van",
+      "A glittering skyline going dark block by block",
+      "Crew silhouettes moving in the blackout"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ocean's_Eleven"
+    },
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M12",
+      "M23",
+      "P13",
+      "P19"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-063",
+    "name": "Watching the fountains",
+    "allusion": "After the job, the crew stands in a silent row at the rail of a casino's dancing fountains, then one by one drifts away without a word ('Merged. Nobody say anything').",
+    "cues": [
+      "Crew lined up at a stone balustrade at night",
+      "Jets of water dancing under colored lights",
+      "Each one walking off in a different direction"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Fountains_of_Bellagio"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M31",
+      "P05",
+      "P27",
+      "M19"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-064",
+    "name": "The vault on the monitor was a set",
+    "allusion": "The casino owner watches the robbery live on his security screens, only to realise the vault he's watching is a replica built on a soundstage, and the real one was emptied a while ago ('The dashboard was showing the staging data').",
+    "cues": [
+      "Casino owner glaring at a bank of security monitors",
+      "A replica vault set with lights and a camera crane",
+      "A logo on the replica floor that is just slightly wrong"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ocean's_Eleven"
+    },
+    "suits": [
+      "N12",
+      "N18",
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M24"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-065",
+    "name": "The con-name shopping list",
+    "allusion": "Asked what the job will take, the grifter rattles off a list of cons by nickname, as if ordering from a menu, and the mastermind nods knowingly ('We need a rebase, two cherry-picks and a revert').",
+    "cues": [
+      "Grifter counting off cons on his fingers",
+      "Mastermind nodding slowly",
+      "A napkin sketch of the plan"
+    ],
+    "series": "Ocean's Eleven (2001)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Ocean's_Eleven_(2001_film)"
+    },
+    "suits": [
+      "M31",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P15",
+      "P26"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ca-066",
+    "name": "Laser-grid limbo",
+    "allusion": "A thief bends, twists and limbos through a room crisscrossed with red laser beams, revealed by a puff of powder, one hair from tripping the alarm ('Threading one change through forty required checks').",
+    "cues": [
+      "A thief contorted mid-limbo under red beams",
+      "A puff of powder making the beams glow",
+      "A prize glowing on a pedestal beyond"
+    ],
+    "series": "Entrapment / Ocean's Twelve",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Laser_Hallway"
+    },
+    "suits": [
+      "P05",
+      "P27",
+      "N06",
+      "N29",
+      "M15",
+      "P07",
+      "P22",
+      "P28",
+      "P29",
+      "P31",
+      "P40",
+      "N05",
+      "N22",
+      "N24"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "ca-067",
+    "name": "The vent crawl",
+    "allusion": "Anyone who needs to get anywhere in a secure building climbs into the air duct, which is somehow big enough to crawl through and leads exactly where they need to go, give or take one loud clang ('Routing around the firewall').",
+    "cues": [
+      "Agent elbow-crawling through a shiny metal duct",
+      "A vent grille being lifted from inside",
+      "Guards below hearing a hollow clang"
+    ],
+    "series": "Mission: Impossible (1996) / heist films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Air_Vent_Passageway"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P05",
+      "P27"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "ca-068",
+    "name": "Manners maketh man",
+    "allusion": "A gentleman agent in a bespoke suit calmly locks the pub door, announces that manners maketh man, and then teaches a rowdy gang exactly what that means with his umbrella ('Code style maketh codebase').",
+    "cues": [
+      "Gentleman in a double-breasted suit and glasses locking a pub door",
+      "A tightly furled umbrella in his hand",
+      "A rowdy gang suddenly looking less sure"
+    ],
+    "series": "Kingsman: The Secret Service",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Kingsman:_The_Secret_Service"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M08",
+      "N11",
+      "N21",
+      "N25"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ca-069",
+    "name": "Red jumpsuits and painter masks",
+    "allusion": "The crew storms the mint in identical red jumpsuits and grinning masks of a famous mustachioed painter, so nobody can tell who is who ('Everyone commits as the bot').",
+    "cues": [
+      "Robbers in red coveralls",
+      "Pale masks with an upturned curly mustache",
+      "The mastermind's chalkboard plan behind them"
+    ],
+    "series": "Money Heist",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Money_Heist"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "M19"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ca-070",
+    "name": "The partisan song singalong",
+    "allusion": "In the middle of the heist the whole crew sings an old partisan anthem together, clapping in time, as if the plan cannot possibly fail now ('Goodbye, legacy code, goodbye!').",
+    "cues": [
+      "Crew in red jumpsuits singing arm in arm",
+      "Hands clapping overhead",
+      "Printing presses roaring behind them"
+    ],
+    "series": "Money Heist",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/o-bella-ciao"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M31",
+      "M30",
+      "P26"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-071",
+    "name": "City codenames",
+    "allusion": "Each robber takes the name of a world city so nobody knows anyone's real name, and the radio chatter sounds like an airport departure board ('Calling Prod-West, this is Prod-East').",
+    "cues": [
+      "Radio headsets on robbers in red",
+      "A chalkboard with city names in a column",
+      "The mastermind tapping one name"
+    ],
+    "series": "Money Heist",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Money_Heist"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M29",
+      "M30",
+      "P16",
+      "P24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-072",
+    "name": "Let's go steal ourselves a...",
+    "allusion": "The crew's leader sums up every impossible job with the same breezy call to action: let's go steal ourselves a whatever-it-is ('Let's go steal ourselves a passing build').",
+    "cues": [
+      "Leader in a rumpled suit shrugging on his jacket",
+      "Crew rising from the briefing table in unison",
+      "A huge screen with the target's photo behind them"
+    ],
+    "series": "Leverage",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Leverage_(season_1)"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M11",
+      "M14",
+      "P18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-073",
+    "name": "Age of the geek, baby",
+    "allusion": "The crew's hacker celebrates every successful break-in with the same victory cry: it's the age of the geek, baby ('Age of the pipeline, baby').",
+    "cues": [
+      "Hacker leaning back with arms raised beside a stack of laptops",
+      "A big bottle of orange soda on the table",
+      "The crew's muscle rolling his eyes"
+    ],
+    "series": "Leverage",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Leverage_(season_1)"
+    },
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M12",
+      "M23",
+      "M24",
+      "P13",
+      "P19"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "ca-074",
+    "name": "Too many secrets",
+    "allusion": "The stolen black box's codename turns out to be a scrambled anagram of 'too many secrets', which the crew discovers by shuffling letter tiles on a table ('A branch name that unscrambles to \"do not merge\"').",
+    "cues": [
+      "Letter tiles being rearranged on a table",
+      "A plain black box with a single cable",
+      "The whole crew leaning in at once"
+    ],
+    "series": "Sneakers (1992)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sneakers_(1992_film)"
+    },
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M12",
+      "M23",
+      "M24",
+      "P13",
+      "P19"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-075",
+    "name": "The getaway driver's soundtrack",
+    "allusion": "The getaway driver waits outside the bank lip-syncing and drumming on the wheel to the song in his earbuds, then times the whole chase to the beat ('Deploy pipeline timed to the playlist').",
+    "cues": [
+      "Young driver in sunglasses and earbuds drumming on the steering wheel",
+      "Robbers bursting out of a bank behind him",
+      "Musical notes streaming out of the car window"
+    ],
+    "series": "Baby Driver",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Baby_Driver"
+    },
+    "suits": [
+      "M28",
+      "P12",
+      "P23",
+      "P04",
+      "P10",
+      "P16",
+      "P33",
+      "P39"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-076",
+    "name": "The wrong masks",
+    "allusion": "The robbers were told to buy horror-movie slasher masks, but one comes back with grinning masks of a comedy movie spy instead, and the crew argues about it mid-robbery ('You were supposed to mock the auth service, not the cat service').",
+    "cues": [
+      "Robbers pulling on goofy grinning rubber masks",
+      "One robber holding up the wrong mask, furious",
+      "The driver waiting, unbothered"
+    ],
+    "series": "Baby Driver",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Baby_Driver"
+    },
+    "suits": [
+      "M28",
+      "P12",
+      "P23",
+      "P05",
+      "P27",
+      "N02",
+      "N28",
+      "P34",
+      "N07"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ca-077",
+    "name": "We need to go deeper",
+    "allusion": "A dream inside a dream inside a dream: the crew decides the only way to succeed is to go one level deeper, and then deeper again ('We need to go deeper into the stack trace').",
+    "cues": [
+      "Panels nested inside panels inside panels",
+      "Crew in suits asleep in a row of chairs",
+      "A countdown timer slowing at every level"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/we-need-to-go-deeper"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P08",
+      "M02",
+      "M13"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "ca-078",
+    "name": "The foghorn blast",
+    "allusion": "Every dramatic reveal is announced by a deafening brass foghorn blast, the sound every trailer copied for a decade ('BWAAAM: merge conflict').",
+    "cues": [
+      "A giant sound-effect blast filling half the panel",
+      "Everyone's hair blown straight back",
+      "A city bending in the background"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Inception"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M11",
+      "M14",
+      "P18",
+      "P25"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-079",
+    "name": "The spinning top",
+    "allusion": "The dream thief spins a little metal top to check whether he's awake; the final shot cuts away while it's still spinning, and fans have argued ever since about whether it falls ('Did the test actually pass?').",
+    "cues": [
+      "A small metal spinning top whirling on a table",
+      "The thief walking away without looking back",
+      "A slight wobble just as the panel cuts to black"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Inception"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M11",
+      "M14",
+      "P18",
+      "P25"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "ca-080",
+    "name": "The folding city",
+    "allusion": "The dream architect bends a whole city street upward until the far half hangs overhead like a ceiling, cars and all ('Just flipping the dependency graph').",
+    "cues": [
+      "A city street curling up and over the viewer",
+      "Cars driving upside down overhead",
+      "Architect and mentor strolling calmly on"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Inception"
+    },
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M06",
+      "M17",
+      "M18"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "ca-081",
+    "name": "The rotating hallway fight",
+    "allusion": "A sharp-suited operative battles guards in a hotel corridor that slowly rotates, the fight rolling across the walls and ceiling ('The load balancer flipped mid-request').",
+    "cues": [
+      "Hotel corridor tilted on its side",
+      "Operative in a suit running along the wall",
+      "Guards tumbling across the ceiling"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Inception"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N06",
+      "N29",
+      "N02",
+      "N28"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-082",
+    "name": "Dream a little bigger, darling",
+    "allusion": "When the crew's tool looks too small for the job, the smirking forger says you mustn't be afraid to dream a little bigger, darling, and produces something enormous ('A one-line fix? Dream a little bigger, darling').",
+    "cues": [
+      "Smirking forger in a sharp suit",
+      "Teammate holding up a tiny tool",
+      "The forger hoisting a comically huge one"
+    ],
+    "series": "Inception",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-mustnt-be-afraid-to-dream-a-little-bigger-darling"
+    },
+    "suits": [
+      "M31",
+      "M03",
+      "M07",
+      "M26",
+      "M29",
+      "P14",
+      "P37",
+      "N23"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-083",
+    "name": "The closer you look, the less you see",
+    "allusion": "The stage magician tells the crowd that the closer you look, the less you see, and the whole audience chants it back while the real trick happens in plain sight ('The closer you review, the less you see').",
+    "cues": [
+      "Magician on a spotlit stage pointing at the crowd",
+      "Audience leaning forward and squinting",
+      "A playing card vanishing from his fingers"
+    ],
+    "series": "Now You See Me",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Now_You_See_Me"
+    },
+    "suits": [
+      "M31",
+      "M03",
+      "M07",
+      "M26",
+      "M27",
+      "P14",
+      "P37",
+      "P40"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-084",
+    "name": "Money rain over the audience",
+    "allusion": "The magicians rob a vault on another continent during their stage show, and the stolen cash rains down over the cheering audience ('...and the refunds rain down on every customer').",
+    "cues": [
+      "Banknotes fluttering down over a theater crowd",
+      "Four magicians bowing on stage",
+      "A vault door shown on a giant screen"
+    ],
+    "series": "Now You See Me",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Now_You_See_Me_(film)"
+    },
+    "suits": [
+      "M31",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M10",
+      "P26",
+      "N14",
+      "N30"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-085",
+    "name": "The four-step plan",
+    "allusion": "The villain presents his plan on an easel in four pages; on page three it goes wrong, and on page four he stares at page three in disbelief ('Step 3: CI fails. Step 4: ...CI fails?').",
+    "cues": [
+      "Lanky bald villain in a long scarf at an easel",
+      "Four big pages flipped one by one",
+      "A double take at the last page"
+    ],
+    "series": "Despicable Me",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/grus-plan"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M25",
+      "N01",
+      "N02"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "ca-086",
+    "name": "The helpers who speak only gibberish",
+    "allusion": "The villain's army of small round helpers in goggles and overalls cheerfully wreck every plan, babble in their own language and get distracted by bananas ('Bananaaa! ...Merged!').",
+    "cues": [
+      "Small round helpers in goggles and overalls",
+      "One of them hugging a banana",
+      "A half-built machine sparking behind them"
+    ],
+    "series": "Despicable Me",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/minions"
+    },
+    "suits": [
+      "N02",
+      "N28",
+      "P34",
+      "P04",
+      "P38",
+      "N15"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "ca-087",
+    "name": "It's so fluffy!",
+    "allusion": "A little girl wins a giant plush unicorn at the fair and shouts that it's so fluffy she can't stand it, shaking it with both fists ('It's so green!').",
+    "cues": [
+      "Small girl hugging a huge plush unicorn",
+      "Fists shaking with joy",
+      "A grumpy villain-dad holding the prize ticket"
+    ],
+    "series": "Despicable Me",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-so-fluffy"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "M06",
+      "M17",
+      "M18",
+      "N17",
+      "N27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-088",
+    "name": "Stealing the moon",
+    "allusion": "The villain's grand scheme is to shrink the moon with a shrink ray and pocket it, to outdo a rival who merely stole a pyramid ('Shrinking the monolith').",
+    "cues": [
+      "Villain holding a tiny glowing moon like a ball",
+      "A bulky ray gun with a dish on the end",
+      "A rival smugly posing beside a stolen pyramid"
+    ],
+    "series": "Despicable Me",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Despicable_Me"
+    },
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "M06",
+      "M17",
+      "M18",
+      "N17",
+      "N27"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-089",
+    "name": "Where in the world?",
+    "allusion": "A mysterious thief in a long coat and wide-brimmed hat steals something impossible, and the detectives chase her clue by clue across the globe, asking where in the world she has gone ('Where in the world is the missing env var?').",
+    "cues": [
+      "Tall silhouette in a long flaring coat and wide-brimmed hat",
+      "A spinning globe with a dotted route",
+      "A gumshoe with a magnifying glass reading a clue"
+    ],
+    "series": "Where in the World Is Carmen Sandiego?",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Carmen_Sandiego_(character)"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08",
+      "N19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "ca-090",
+    "name": "Get the warrant first",
+    "allusion": "The detective tracks the thief across six countries and finally catches up, but without a warrant for the right suspect the arrest fails and the thief strolls off ('You can't merge without the approval').",
+    "cues": [
+      "Detective grabbing at a disappearing coat tail",
+      "A warrant with the wrong name crossed out",
+      "The thief tipping her hat on the way out"
+    ],
+    "series": "Where in the World Is Carmen Sandiego? (1985 video game)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_(1985_video_game)"
+    },
+    "suits": [
+      "N08",
+      "N19",
+      "M03",
+      "M29",
+      "P24",
+      "P37",
+      "P38",
+      "P40",
+      "N23",
+      "N30"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "ca-091",
+    "name": "The landmark stolen whole",
+    "allusion": "The master thief doesn't steal jewels; she steals the whole landmark, a famous tower, a giant statue, an entire canal, overnight ('Someone stole the whole monorepo').",
+    "cues": [
+      "A city skyline with a landmark-shaped hole",
+      "Huge tow cables trailing off into the night",
+      "Tourists staring at an empty plinth"
+    ],
+    "series": "Carmen Sandiego / Despicable Me",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Monumental_Theft"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M25",
+      "N01",
+      "N02",
+      "N17",
+      "N27"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-092",
+    "name": "The army of bowler hats",
+    "allusion": "Cornered in a museum, the thief vanishes into a crowd of identical men in bowler hats and overcoats, all carrying the same briefcase, crisscrossing the gallery ('Which of these forty identical PRs is mine?').",
+    "cues": [
+      "Dozens of men in bowler hats and dark overcoats",
+      "Identical briefcases swinging",
+      "An investigator spinning around, lost"
+    ],
+    "series": "The Thomas Crown Affair (1999)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08",
+      "N19",
+      "N06",
+      "N29",
+      "M15",
+      "N05",
+      "N20",
+      "N22",
+      "N24"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-093",
+    "name": "The painting under the painting",
+    "allusion": "The stolen masterpiece was back on the museum wall the whole time, hidden under a cheap cover painting that washes away when the thief sets off the sprinklers ('The fix was hiding under the formatting change').",
+    "cues": [
+      "Sprinklers raining down in a gallery",
+      "Paint running off a canvas in streaks",
+      "The masterpiece emerging underneath"
+    ],
+    "series": "The Thomas Crown Affair (1999)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08",
+      "N19"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "ca-094",
+    "name": "The vault on a tow rope",
+    "allusion": "Instead of cracking the safe, the crew rips the whole vault out of the wall and drags it through the city streets behind two muscle cars ('Couldn't patch it, so we took the whole service').",
+    "cues": [
+      "A huge steel vault scraping along a street",
+      "Two muscle cars straining on steel cables",
+      "Sparks and parked cars flying aside"
+    ],
+    "series": "Fast Five",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Fast_Five"
+    },
+    "suits": [
+      "M28",
+      "P12",
+      "P23",
+      "P05",
+      "P27",
+      "P07",
+      "P10",
+      "P22",
+      "N07"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "ca-095",
+    "name": "Chasing the wrong hearse",
+    "allusion": "The bumbling agent tails the thieves' hearse, loses it, follows a different one, and bursts into a stranger's funeral to announce he has cracked the case ('Investigating the wrong service').",
+    "cues": [
+      "Agent striding up a chapel aisle with total confidence",
+      "Mourners turning in shock",
+      "Two identical black hearses outside"
+    ],
+    "series": "Johnny English",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Johnny_English"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M08",
+      "N11",
+      "N21",
+      "N25"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "ca-096",
+    "name": "The boasting agent's impossible résumé",
+    "allusion": "A swaggering agent lists everything he has survived, an arm torn off and reattached with the same arm, a car driven off a freeway onto a train while on fire, and nobody believes a word ('I've rebased a monorepo on a Friday').",
+    "cues": [
+      "Tough agent jabbing his own chest",
+      "An unimpressed analyst raising one eyebrow",
+      "Thought bubbles of each absurd stunt"
+    ],
+    "series": "Spy (2015)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Spy_(2015_film)"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M08",
+      "P35",
+      "N11",
+      "N21"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "ca-097",
+    "name": "...I'm in.",
+    "allusion": "Each recruit hears the first line of the heist pitch, breaks into a slow grin and says 'I'm in' before the plan is even finished ('Rewrite the whole thing in a weekend? ...I'm in').",
+    "cues": [
+      "A recruit slowly breaking into a grin",
+      "A pitch board with a single line on it",
+      "A row of recruits all saying it at once"
+    ],
+    "series": "Rick and Morty ('One Crew over the Crewcoo's Morty')",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-son-of-a-bitch-im-in"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "P08",
+      "M02"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "ca-098",
+    "name": "Red wire or blue wire?",
+    "allusion": "The countdown is at ten seconds and the agent must cut one wire, red or blue, with no idea which; he picks one, squeezes his eyes shut, and the timer stops ('Revert, or roll forward?').",
+    "cues": [
+      "Pliers hovering between a red and a blue wire",
+      "A big countdown display reading 0:03",
+      "Sweat flying off the agent's brow"
+    ],
+    "series": "James Bond and spy films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Wire_Dilemma"
+    },
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "M01",
+      "M05",
+      "M20",
+      "M22"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-099",
+    "name": "One last job",
+    "allusion": "The retired thief swears he's done, grumbles that he's too old for this, then agrees to one last job, the biggest ever; everyone watching knows what happens on the last job ('One last hotfix before the freeze').",
+    "cues": [
+      "Gray-haired thief in a cardigan opening a dusty tool case",
+      "An old crew photo pinned to the wall",
+      "A young mastermind holding out the job folder"
+    ],
+    "series": "Inception / The Italian Job / heist films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/One_Last_Job"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "M28",
+      "P12"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "ca-100",
+    "name": "The big board of string and photos",
+    "allusion": "The mastermind's briefing happens at a wall of photos, blueprints and red string, every face pinned and labelled, and someone always asks what the string is for ('The architecture diagram').",
+    "cues": [
+      "A wall covered in photos connected by red string",
+      "The mastermind pointing with a telescoping pointer",
+      "Crew sitting backward on chairs"
+    ],
+    "series": "Ocean's Eleven / Mission: Impossible / heist films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Big_Board"
+    },
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N03",
+      "M09",
+      "N14",
+      "N31"
+    ],
+    "priority": 90
+  }
+]

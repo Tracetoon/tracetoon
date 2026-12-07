@@ -1,0 +1,2497 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "robot": {
+      "bodyNote": "exactly the machine body described, with no skin, no fur and no face unless described"
+    },
+    "creature": {
+      "bodyNote": "the animal described at its real shape and size, with only the clothing, props and posture described",
+      "flagSpeciesWords": false
+    },
+    "vehicle": {
+      "bodyNote": "exactly the vehicle described, drawn as a real car at true scale beside the people, with no face, no eyes and no mouth unless described",
+      "flagSpeciesWords": false
+    }
+  },
+  "speciesWords": [
+    "lizard*",
+    "reptilian",
+    "insectoid",
+    "avian",
+    "birdman",
+    "fishman",
+    "amphibian",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "beastman",
+    "beastmen",
+    "anthro",
+    "anthropomorphic",
+    "furry",
+    "cyborg",
+    "android",
+    "mutant",
+    "elf",
+    "elven"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "An athletic adult agent in an immaculate black dinner jacket, black bow tie and white shirt, one eyebrow raised, straightening the bow tie with one hand and holding a slim black attache case in the other. Behind him a doorway is blown open with a curl of smoke, but his suit is spotless.",
+      "notOnPage": [
+        "a pistol held up beside the face or aimed at anyone",
+        "a silver gadget sports car with a revolving number plate (one film's exact car)",
+        "a gun-barrel circle framing the figure (one franchise's exact title motif)",
+        "a martini glass as the main prop in an action panel",
+        "romantic poses or a companion draped on his arm"
+      ],
+      "look": "Design recipe: dinner jacket, bow tie being straightened, slim attache case, smoke behind and not a crease in the suit.",
+      "core": "The agency's top field agent arrives in evening dress, wins at the card table, escapes the villain's trap with this mission's one gadget and walks out of the fireball adjusting his cuffs.",
+      "variants": [
+        "Dark-haired classic agent who orders his drink to exact specifications while the lair counts down",
+        "Rugged rookie in a white dinner jacket who wrecks the gadget car before it leaves the garage",
+        "Silver-haired veteran who insists on evening dress even for the underwater mission"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)",
+        "https://en.wikipedia.org/wiki/James_Bond_(literary_character)",
+        "https://en.wikipedia.org/wiki/Napoleon_Solo",
+        "note: one body: the classic dark-haired agent in a black dinner jacket; the gadget lives in the case, never a pistol"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A wiry adult agent in a narrow-lapel grey suit and thin tie, hair combed flat, a smug half-smile, hopping on one foot while holding his own shoe up to his ear like a telephone receiver. His partner stands behind him with her arms folded.",
+      "notOnPage": [
+        "a phone booth that is an elevator entrance to headquarters (one show's exact opening)",
+        "a glass dome lowered over two men at a desk with the word for silence written on it",
+        "a red sports car with the agent's number on the plate",
+        "a pistol held up or aimed at anyone"
+      ],
+      "look": "Design recipe: grey suit, thin tie, smug face, shoe held to the ear as a phone, hopping on one foot.",
+      "core": "A supremely confident government agent misreads every clue and fumbles every gadget, yet the villain's plan collapses around him anyway, and he takes the credit with a straight face.",
+      "variants": [
+        "Overconfident agent whose every telephone is hidden somewhere sillier than the last",
+        "Pompous agent abroad who insults his hosts and stumbles straight into the secret base",
+        "Veteran of a fading agency who still swears by gadgets ten years out of date"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/OSS_117:_Cairo,_Nest_of_Spies",
+        "note: one body: the grey-suited agent with the shoe phone; the privacy-dome gag stays in the text, never the drawn dome over a desk"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A lean, elegant adult thief with silver temples and a pencil moustache in a close-fitting black turtleneck, black trousers and soft black shoes, a black domino mask pushed up on his forehead and a coil of rope over one shoulder, holding up a large white calling card between two white-gloved fingers on a moonlit rooftop.",
+      "notOnPage": [
+        "a red jacket with a narrow tie and sideburns (one manga thief's exact look)",
+        "a pink cartoon panther anywhere in the panel",
+        "a skin-tight catsuit",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: black turtleneck and trousers, mask pushed up on the forehead, rope coil, white glove holding up a big calling card, rooftop and moon.",
+      "core": "A charming aristocrat by day and the most wanted jewel thief on the coast by night lifts the famous gem from a locked room and leaves only a white-gloved calling card behind.",
+      "variants": [
+        "Silver-haired aristocrat who plans one last diamond theft between polo matches",
+        "Retired rooftop thief forced to catch an impostor using his own old methods",
+        "Grandson of a legendary gentleman thief who insists on inheriting the calling card too"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Pink_Panther_(1963_film)",
+        "https://en.wikipedia.org/wiki/To_Catch_a_Thief",
+        "https://en.wikipedia.org/wiki/Ars%C3%A8ne_Lupin_III",
+        "note: one body: the silver-templed thief in black on a rooftop; the calling card is drawn big and blank or with an invented emblem"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A tall adult gentleman agent in a dark three-piece suit with a red carnation, a black bowler hat tilted just so and a long, tightly furled black umbrella held out like a fencing sword, standing in the rain while his umbrella stays closed.",
+      "notOnPage": [
+        "a green vintage open-top racing car with a long bonnet (one show's exact car)",
+        "a tailor's shop front with a gold name across the window",
+        "a woman partner in a black leather catsuit beside him",
+        "a pistol or a gun hidden in the umbrella fired at a person"
+      ],
+      "look": "Design recipe: three-piece suit, bowler hat, carnation, furled umbrella held like a sword, standing in the rain with it closed.",
+      "core": "An impeccably polite English gentleman agent solves the week's eccentric conspiracy with his voice never raised, his hat never lost and his umbrella never once opened in the rain.",
+      "variants": [
+        "Unflappable gentleman agent who arrives with his athletic partner in a vintage open-top car",
+        "Mentor in a bespoke suit who teaches a street-smart recruit that manners make the agent",
+        "Retired gentleman agent who still takes the umbrella to the shops, just in case"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Avengers_(TV_series)",
+        "https://en.wikipedia.org/wiki/John_Steed",
+        "https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service",
+        "https://en.wikipedia.org/wiki/Kingsman_(franchise)",
+        "note: one body: the classic gentleman in the bowler; the umbrella tricks are drawn as hooks, shields and cameras, never firing at people"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "An athletic adult woman agent in a practical belted trouser suit in a bold mod colour and flat ankle boots, short swept-back auburn bob, caught mid-judo throw with a henchman in a jumpsuit flying over her hip. Leather driving gloves on her hands; a low open-top sports car waits behind her.",
+      "notOnPage": [
+        "a black leather catsuit (one character's exact costume)",
+        "a white open-top sports car of one specific make with a matching outfit",
+        "revealing or impractical clothing",
+        "the henchman shown hurt: he lands in a hedge or a pile of cushions"
+      ],
+      "look": "Design recipe: mod trouser suit, flat boots, short bob, mid-throw with a henchman flying over her hip, driving gloves, sports car behind.",
+      "core": "A brilliant amateur scientist and martial artist who does this for the fun of it: she flips the henchmen, drives the open-top sports car and rescues her partner, usually before he has noticed he needs rescuing.",
+      "variants": [
+        "Scientist and martial artist who joins her gentleman partner purely for the thrill of it",
+        "Former head of a criminal network who now takes freelance jobs for the service",
+        "Young field agent in a bold print jacket whose partner is the decoy for once"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Emma_Peel",
+        "https://en.wikipedia.org/wiki/Modesty_Blaise",
+        "https://en.wikipedia.org/wiki/The_Girl_from_U.N.C.L.E.",
+        "note: one body: the mod scientist in a trouser suit; practical clothes only, never a catsuit"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A wiry adult mastermind in a sharp slim-cut navy suit and narrow black tie with thick-rimmed glasses and a cocky grin, tapping a pointer stick on a giant blueprint of a city crossroads pinned to a board, a rolled spare blueprint under his other arm.",
+      "notOnPage": [
+        "three small cars in red, white and blue in one shot (one film's exact cars)",
+        "a coach teetering over a cliff edge (one film's exact ending)",
+        "a crowd of gang members in matching suits filling the panel"
+      ],
+      "look": "Design recipe: slim suit, narrow tie, thick-rimmed glasses, cocky grin, pointer on a giant blueprint, rolled blueprint under the arm.",
+      "core": "Fresh out of prison with a plan in his jacket pocket, a cocky mastermind talks a crime boss into backing him, recruits a crew of eccentric specialists and rehearses the job down to the last traffic light.",
+      "variants": [
+        "Cocky ex-con who plans a gold-bullion snatch around a city-wide traffic jam",
+        "War veteran with a crew of old army comrades who hits five casinos on one New Year's Eve",
+        "Gloomy perfectionist thief who has to steal the same jewel four times over"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Italian_Job",
+        "https://en.wikipedia.org/wiki/Ocean%27s_11",
+        "https://en.wikipedia.org/wiki/The_Hot_Rock_(film)",
+        "note: one body: the cocky ex-con in a slim suit at the blueprint board"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "An elegant adult woman in a short cream tailored coat, a black headscarf, oversized black sunglasses and white gloves, a huge handbag on her arm with a rolled museum floor plan sticking out, peering round a pillar in a grand museum hall.",
+      "notOnPage": [
+        "a white sleeveless black-tie dress with long gloves and a tiara (one star's exact iconic outfit)",
+        "a marble statue of a goddess on a plinth being carried off (one film's exact target)",
+        "a professional cat burglar's black outfit on her: she is the amateur"
+      ],
+      "look": "Design recipe: short tailored coat, headscarf, huge sunglasses, white gloves, enormous handbag with a floor plan poking out.",
+      "core": "A well-connected amateur with expensive taste and no criminal record hires a real burglar to steal a priceless object (sometimes her own family's fake), then insists on coming along to supervise.",
+      "variants": [
+        "Heiress who hires a burglar to steal her forger father's fake statue before the experts test it",
+        "Jewel thief with a taste for an emerald dagger who recruits a crew of talented amateurs",
+        "Society son who bankrolls a museum job and insists on a disguise he made himself"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+        "https://en.wikipedia.org/wiki/Topkapi_(film)",
+        "note: one body: the heiress in coat, scarf and sunglasses; the cleaner-smock disguise is a later beat, not her default look"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "A fit adult ex-agent in a plain dark navy blazer over a black sweater, glaring defiantly, holding a big white round placard with a large number on it at arm's length as if it smelled. Behind him: a row of pastel seaside cottages and a huge white balloon bouncing along the beach.",
+      "notOnPage": [
+        "the number six on the placard (use an invented number)",
+        "a penny-farthing bicycle emblem or striped capes and straw boaters on villagers (one show's exact village insignia)",
+        "a classic green open-top sports car (one show's exact car)",
+        "a navy blazer with white piped edges over a black sweater (one show's exact costume)"
+      ],
+      "look": "Design recipe: plain navy blazer, black sweater, defiant glare, big numbered placard held at arm's length, pastel village and a bouncing white balloon behind.",
+      "core": "A former agent who resigned wakes up in a picturesque seaside village where everyone is known by a number, the staff are relentlessly cheerful and every escape plan is quietly expected.",
+      "variants": [
+        "Resigned agent who plans a new escape every week from a pastel seaside village",
+        "Engineer who wakes in a desert version of the same village with no memory of how he got there",
+        "Retired officer who turns the village's cheerful brass band into a resistance cell"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Number_Six_(The_Prisoner)",
+        "https://en.wikipedia.org/wiki/The_Prisoner",
+        "https://en.wikipedia.org/wiki/The_Prisoner_(2009_miniseries)",
+        "note: one body: the ex-agent in the piped blazer; the balloon is a background cue only"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A lean adult agent in thick black horn-rimmed glasses, a plain dark raincoat over a narrow grey suit and knitted tie, a grocery bag with a long loaf of bread in one hand and a battered surveillance camera patched with tape tucked under the other arm, looking unimpressed.",
+      "notOnPage": [
+        "a blue-lit brainwashing room with spinning patterns (one film's exact scene)",
+        "a pistol in hand",
+        "a bowler hat or a tuxedo: he is the plain working agent"
+      ],
+      "look": "Design recipe: thick horn-rimmed glasses, dark raincoat, knitted tie, grocery bag with bread, tape-patched surveillance camera, unimpressed face.",
+      "core": "An insubordinate, sharp-eyed sergeant turned spy cracks a brainwashing plot while fighting a far worse enemy: his own agency's penny-pinching spymaster, rationed gadgets and superiors who veto every plan he brings to the briefing room.",
+      "variants": [
+        "Insolent sergeant drafted into a spy unit who disobeys every order and is right every time",
+        "Operations director who fights his own government harder than the enemy to get one mission approved",
+        "Junior analyst whose shopping-bag surveillance kit cracks the case the big-budget team missed"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Palmer",
+        "https://en.wikipedia.org/wiki/The_Ipcress_File_(film)",
+        "https://en.wikipedia.org/wiki/The_Sandbaggers",
+        "note: one body: the bespectacled sergeant-agent with groceries and forms"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A dapper adult con man in a three-piece brown pinstripe suit, a snap-brim fedora and a carnation, fanning a full deck of oversized playing cards in one hand with a sly grin, in a smoky betting parlour with a big chalk board of horse odds behind him.",
+      "notOnPage": [
+        "a merry-go-round or carousel behind him (one film's exact hideout)",
+        "two leads touching their noses at each other (one film's exact signal)",
+        "a pistol anywhere in the panel"
+      ],
+      "look": "Design recipe: pinstripe three-piece suit, fedora, carnation, fanned deck of cards, a betting-odds chalkboard behind.",
+      "core": "A legendary grifter comes out of semi-retirement to take down one ruthless mark, building an entire fake betting parlour staffed by con men just to sell him one bad tip.",
+      "variants": [
+        "Washed-up master grifter who stages one last big con with a hot-headed apprentice",
+        "Drifting con man who finds that his nine-year-old travelling companion is the better swindler",
+        "Country trickster with a rigged game in every small town and a new title on every card"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Sting",
+        "https://en.wikipedia.org/wiki/Paper_Moon_(film)",
+        "https://en.wikipedia.org/wiki/The_Flim-Flam_Man",
+        "note: one body: the veteran grifter in pinstripes with the fanned cards"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A calm, silver-haired adult team leader in a sharp grey suit and dark tie, holding a small reel-to-reel tape recorder that is fizzing out a puff of grey smoke, and fanning a hand of black-and-white dossier photographs in his other hand like playing cards.",
+      "notOnPage": [
+        "a lit fuse running across the panel (one show's exact title sequence)",
+        "a black van with a red stripe (one show's exact van)",
+        "a cigar actually being smoked in a lit close-up"
+      ],
+      "look": "Design recipe: silver hair, grey suit, smoking tape recorder in one hand, fan of dossier photographs in the other.",
+      "core": "The leader of an elite impossible-missions team gets the assignment from a message that destroys itself, picks the specialists from a folder of photographs and runs a plan so precise that the only crisis is the one second nobody could plan.",
+      "variants": [
+        "Silver-haired leader who gets each mission on a tape that destroys itself in a puff of smoke",
+        "Cigar-chewing ex-soldier who builds armoured vehicles out of junk and grins whenever a plan comes off",
+        "New team leader who keeps picking the same four photographs because they are the only ones who answer"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+        "https://en.wikipedia.org/wiki/List_of_Mission:_Impossible_(TV_series)_characters",
+        "https://en.wikipedia.org/wiki/List_of_The_A-Team_characters",
+        "https://en.wikipedia.org/wiki/The_A-Team",
+        "note: one body: the silver-haired leader with the tape and the photos; the cigar is an unlit prop in variants only"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A lanky adult superspy in an emerald-green crushed-velvet suit with a frilly white jabot and shaggy mod hair, a wide grin, both arms up mid-dance, frost still dusting his shoulders and big icicles hanging from his jacket hem.",
+      "notOnPage": [
+        "a royal-blue velvet suit with a lace cravat (one parody spy's exact costume)",
+        "a car with a flag painted across its roof (one parody film's exact car)",
+        "crooked or stained teeth as the joke",
+        "women in bikinis or go-go cages as decoration",
+        "thick black-rimmed glasses with a crushed-velvet suit, frilly jabot and a camera on a strap together (one parody spy's exact look)"
+      ],
+      "look": "Design recipe: loud velvet suit in an invented colour, frilly jabot, mod hair, mid-dance, frost and icicles still on the suit.",
+      "core": "A flamboyant swinging-sixties superspy, frozen at the height of his fame and thawed out decades later, still saves the world with dance moves, groovy slang and total confidence in a style nobody else remembers.",
+      "variants": [
+        "Velvet-suited superspy thawed out decades later who tries to pay for everything in old coins",
+        "Crooner-spy who sings through every briefing and naps through the plan",
+        "Op-art agent who has herself frozen on purpose to wait out a frozen villain"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Austin_Powers:_International_Man_of_Mystery",
+        "https://en.wikipedia.org/wiki/Austin_Powers_(character)",
+        "https://en.wikipedia.org/wiki/Matt_Helm",
+        "https://en.wikipedia.org/wiki/The_Silencers_(film)",
+        "note: one body: the lanky velvet-suited spy in emerald; never the parody's royal blue, never a teeth joke"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "A tall, lean adult agent with a knowing smile in a tailored tan suit with an open collar, holding up toward the viewer a chunky brass gadget the size of a hand torch with a dozen fold-out tools fanned open around it like a giant pocket knife.",
+      "notOnPage": [
+        "a cigarette lighter at palm size as the gadget: the tool fan is drawn big",
+        "a crowd of women attendants around him",
+        "a bronze-skinned muscle man in a torn shirt as the default (variant only)"
+      ],
+      "look": "Design recipe: open-collar tan suit, knowing smile, big fanned multi-tool gadget held up to the viewer.",
+      "core": "The world's most overqualified agent (champion athlete, speaker of dozens of languages, ballet dancer, scientist) is called in only when the regular agents fail, and he makes saving the world look like a hobby.",
+      "variants": [
+        "Polymath agent who must be coaxed out of retirement by a boss he openly pities",
+        "Bronze-tanned scientist-adventurer who leads five specialists and out-specialises each of them",
+        "Gadget genius who builds her own multi-tool and lectures on every attachment"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Our_Man_Flint",
+        "https://en.wikipedia.org/wiki/Derek_Flint",
+        "https://en.wikipedia.org/wiki/Doc_Savage:_The_Man_of_Bronze",
+        "note: one body: the smug suit-wearing polymath; the gadget is drawn torch-sized so it reads"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A small older woman in a flowered hat, a sensible tweed coat and sturdy lace-up shoes, reading glasses on a chain, clutching a big brown handbag in front of her with both hands and smiling innocently at a border guard, a rolled map poking out of the handbag.",
+      "notOnPage": [
+        "a frail or confused old lady as the joke: she is sharp and in charge",
+        "a walking frame or wheelchair as the punchline",
+        "a pistol in her handbag"
+      ],
+      "look": "Design recipe: flowered hat, tweed coat, sturdy shoes, glasses on a chain, big handbag with a map poking out, innocent smile.",
+      "core": "A bored retiree with a cardigan, a handbag and nothing left to lose volunteers for the spy agency and turns out to be better at it than the professionals.",
+      "variants": [
+        "Widow who walks into the spy agency to volunteer and is sent on a 'simple' courier job abroad",
+        "Three pensioners who plan a bank robbery after their pensions are cancelled",
+        "Retired teacher who runs a heist to the timing of her bridge club's tea break"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Emily_Pollifax",
+        "https://en.wikipedia.org/wiki/Going_in_Style_(1979_film)",
+        "https://en.wikipedia.org/wiki/Going_in_Style_(2017_film)",
+        "note: one body: the widow volunteer spy; the pensioner gang is a variant"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A wiry adult police inspector in a belted tan trench coat, a narrow-brimmed brown hat and a clean-shaven, self-satisfied face, holding a huge magnifying glass to his own eye so the eye looms giant in the lens, tipping backwards over a toppling chair.",
+      "notOnPage": [
+        "a grey trench coat and hat with arms stretching out on springs and a propeller from the hat together (one cartoon inspector's exact look)",
+        "a pink cartoon panther",
+        "a heavy fake accent written phonetically in his balloon",
+        "a thin pencil moustache with the tan trench coat and narrow-brimmed hat together (one film inspector's exact look)"
+      ],
+      "look": "Design recipe: belted trench coat, narrow-brimmed hat, clean-shaven smug face, giant magnifying glass to the eye, mid-pratfall.",
+      "core": "A supremely self-assured police inspector demolishes every room he investigates, misreads every clue and accuses everyone in the wrong order, yet always ends up standing next to the culprit when the thief's plan collapses.",
+      "variants": [
+        "Trench-coated inspector chasing a gentleman jewel thief who keeps handing him the evidence",
+        "Inspector whose hat sprouts the wrong spring-loaded tool every time he calls for one",
+        "Master of disguise on the force who is recognised instantly in every single costume"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inspector_Clouseau",
+        "https://en.wikipedia.org/wiki/The_Pink_Panther_(1963_film)",
+        "https://en.wikipedia.org/wiki/Inspector_Gadget",
+        "note: one body: the trench-coated inspector with the magnifier; the spring-loaded hat is a variant and never combined with stretching arms"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A bald adult mastermind in a dark plum double-breasted suit with a silk ascot, seated in a big padded grey swivel chair turned toward the viewer, stroking a fluffy white long-haired cat in his lap with one hand, the other hand resting beside a huge red button on the armrest. Behind him a giant wall map glows with flashing lights.",
+      "notOnPage": [
+        "a pinky finger raised to the corner of the mouth (one parody villain's exact gesture)",
+        "a scar running over one eye (one film villain's exact face)",
+        "an octopus emblem on the wall or ring (one franchise's exact villain organisation symbol)",
+        "a hairless cat (one parody's exact pet): the cat is fluffy and white",
+        "a grey high-collared tunic buttoned to the throat on a bald man with a white cat (one film villain's exact costume)"
+      ],
+      "look": "Design recipe: bald, plum double-breasted suit and silk ascot, padded swivel chair, fluffy white cat, big red button, flashing world map behind.",
+      "core": "The head of a worldwide criminal organisation strokes a white cat in a swivel chair, demands a ransom that would have been impressive decades ago and explains his doomsday scheme to anyone tied to the nearest table.",
+      "variants": [
+        "Shaved-headed mastermind thawed out decades later who still demands the old-fashioned ransom",
+        "Shadowy chief whose face is never seen, only gloved hands on a console and a startled cat",
+        "Mastermind in a plum double-breasted suit who runs a criminal empire like a family firm and argues with his teenage heir"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Evil",
+        "https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld",
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)",
+        "https://en.wikipedia.org/wiki/Dr._Claw",
+        "note: one body: the bald tunic-wearing mastermind with the fluffy white cat"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A composed adult mastermind in a slim charcoal suit and open-collar white shirt, no tie, a few days' stubble and a calm half-smile, hands in pockets, standing in front of a big board covered in photographs, red string and a vault blueprint.",
+      "notOnPage": [
+        "a casino front with a famous fountain show or a real casino name",
+        "a crew of eleven lined up in the panel: draw two or three",
+        "a gala staircase with a real fashion magazine logo"
+      ],
+      "look": "Design recipe: slim charcoal suit, open collar, stubble, calm half-smile, hands in pockets, planning board of photos and red string behind.",
+      "core": "Out of prison and immaculately dressed, a calm mastermind assembles a crew of the best, plans a casino job with a plan inside the plan, and when it seems to fall apart reveals that the collapse was the plan.",
+      "variants": [
+        "Freshly paroled charmer who robs three casino vaults at once to settle a personal score",
+        "His equally calm sister who plans a necklace heist at a celebrity gala from her prison cell",
+        "Former insurance investigator who now leads a crew of thieves against the people he used to protect"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/Ocean%27s_8",
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "note: one body: the calm charcoal-suited mastermind at the planning board"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A lanky, shy adult planner in a rumpled brown corduroy blazer over a sweater vest, thin wire-rimmed glasses pushed up his nose, a scruffy dark beard, pressing an old-fashioned telephone receiver on a long coiled cord to his ear in a dim hangar, a chalkboard of diagrams behind him.",
+      "notOnPage": [
+        "red jumpsuits with grinning moustached masks (one series' exact robber costume)",
+        "a crew member drawn in a bright red jumpsuit beside him",
+        "the robbers' code-named cities written on the chalkboard"
+      ],
+      "look": "Design recipe: corduroy blazer, sweater vest, wire glasses, scruffy beard, corded phone to the ear, chalkboard of diagrams, dim hangar.",
+      "core": "A shy, bespectacled genius who has planned the perfect robbery for years runs it from a hideout over a phone line, while a crew in identical jumpsuits and masks inside the vault improvises everything he told them not to.",
+      "variants": [
+        "Shy academic who planned a mint robbery for years and runs it by phone from a hangar",
+        "Calm mastermind in painter's coveralls who robs a bank while hiding among the hostages",
+        "Nervous planner who leaves her hideout for a coffee and ends up chatting with the detective in charge"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Money_Heist",
+        "https://en.wikipedia.org/wiki/Inside_Man",
+        "note: one body: the shy planner on the phone in the hangar; any jumpsuit crew he talks to wears an invented colour and plain masks"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "An easy-going middle-aged adult in a worn brown leather jacket over a grey sweater, jeans and white sneakers, holding a big clipboard and an open box of doughnuts, strolling through an open bank vault door with a friendly wave, a rolled security report poking out of his back pocket.",
+      "notOnPage": [
+        "a hooded hacker in a dark room full of green code (that is the cyberpunk genre)",
+        "a black box device with a scrolling anagram on its display (one film's exact MacGuffin)",
+        "a pistol or a menacing pose"
+      ],
+      "look": "Design recipe: worn leather jacket, sweater, jeans, sneakers, clipboard and doughnut box, waving his way through an open vault door.",
+      "core": "The leader of a small crew of professional break-in artists is paid to rob banks, casinos and museums to prove their security does not work, and the hardest part of every job is convincing the client afterwards.",
+      "variants": [
+        "Easy-going crew leader whose team of reformed crooks tests bank security for a fee",
+        "Woman tester who gets into any building with a ladder, a vest and a confident wave",
+        "Cautious tester whose client secretly hires a second team to test the first"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+        "https://en.wikipedia.org/wiki/Tiger_team",
+        "note: one body: the easy-going tester with doughnuts and a clipboard"
+      ]
+    },
+    "M20": {
+      "base": "human",
+      "presentation": "A compact, athletic adult agent in a black fitted tactical shirt and trousers, black climbing gloves and an earpiece, hanging one-handed from a rope against the glass side of a tall tower, a rubber face mask half peeled away in his free hand.",
+      "notOnPage": [
+        "a man lowered on wires toward a white floor in a white vault room (one film's exact scene)",
+        "a lit fuse burning across the panel (one franchise's exact title motif)",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: black tactical clothes, climbing gloves, earpiece, hanging one-handed from a rope on a glass tower, half-peeled rubber mask.",
+      "core": "An elite field agent dangles from skyscrapers, clings to aircraft at take-off and sprints across rooftops, and refuses every safer option his team offers.",
+      "variants": [
+        "Elite agent disavowed by his own agency who clears his name one stunt at a time",
+        "Extreme-sports rebel recruited because nobody else is reckless enough",
+        "Veteran agent whose doctor has banned stunts, so he does them in secret"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ethan_Hunt",
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+        "https://en.wikipedia.org/wiki/XXX_(2002_film)",
+        "note: one body: the black-clad daredevil on a rope; never the white-vault wire drop"
+      ]
+    },
+    "M21": {
+      "base": "human",
+      "presentation": "A square-jawed adult agent with slicked dark hair and a smug grin in a fitted black turtleneck with a black shoulder harness of pouches and clips drawn as a gadget harness, holding up a glossy framed photograph of himself.",
+      "notOnPage": [
+        "a sharp-edged flat cartoon style with thick outlines (one animated show's exact look)",
+        "a holstered pistol on the harness: the harness holds gadgets only",
+        "a drink spilled or drunkenness as the main joke"
+      ],
+      "look": "Design recipe: black turtleneck, pouch harness, slicked hair, smug grin, glossy photo of himself held up.",
+      "core": "The agency's most famous field agent is also its biggest liar: every mission he describes had more enemies, more explosions and more of his own heroics than any file records, and he is genuinely excellent in the field anyway.",
+      "variants": [
+        "Turtlenecked superspy whose own mother runs the agency and reminds him of it daily",
+        "Tough-guy agent who quits in protest when the earpiece analyst gets his mission, then follows her anyway",
+        "Pretty-boy veteran who dictates his own heroics into a recorder for his memoirs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Archer_characters",
+        "https://en.wikipedia.org/wiki/Sterling_Archer",
+        "https://en.wikipedia.org/wiki/Spy_(2015_film)",
+        "note: one body: the turtlenecked braggart; the harness carries gadgets, never a gun"
+      ]
+    },
+    "M22": {
+      "base": "human",
+      "presentation": "A cheerful adult woman analyst with a headset around her neck, wearing a frumpy cover outfit (a lilac kitten-print sweatshirt, a short helmet-like brown wig and a bum bag) over obvious confidence, holding a chunky laptop under one arm and giving a thumbs up.",
+      "notOnPage": [
+        "a body-shape or weight joke: the comedy is the cover outfit, never her body",
+        "an electronics store polo shirt with a real store logo",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: headset round the neck, frumpy cover outfit (kitten sweatshirt, helmet wig, bum bag), chunky laptop, thumbs up.",
+      "core": "The analyst who guided the star agent through his earpiece from the agency's big-screen briefing room for years is finally sent into the field herself, under the dowdiest cover identity the agency could invent, and turns out to be better at it than any of them.",
+      "variants": [
+        "Basement analyst sent abroad under a frumpy cover after every known agent is compromised",
+        "Computer-repair technician who opens one wrong email and becomes the agency's most valuable asset",
+        "Clumsy junior agent left as the last one standing who insists on the full spy wardrobe"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spy_(2015_film)",
+        "https://en.wikipedia.org/wiki/Chuck_(TV_series)",
+        "https://en.wikipedia.org/wiki/Johnny_English",
+        "note: one body: the analyst in the frumpy cover; the cover is the joke, never her body"
+      ]
+    },
+    "M23": {
+      "base": "human",
+      "presentation": "A young adult recruit in a navy bespoke double-breasted suit a size too big and a cheeky grin, a grey tracksuit hood poking out of the collar and bright white sneakers under the trouser hems, a long furled umbrella held awkwardly the wrong way up.",
+      "notOnPage": [
+        "a tailor's shop front with a gold name on the window",
+        "a pug dog at his feet (one film's exact pet)",
+        "a gun hidden in the umbrella fired at people",
+        "thick black-rimmed glasses with a navy double-breasted suit and a furled umbrella together (one film's exact agent look)"
+      ],
+      "look": "Design recipe: too-big navy bespoke suit, cheeky grin, hoodie peeking out, white sneakers, umbrella held the wrong way up.",
+      "core": "A sharp kid from a rough estate is recruited into a gentleman spy agency that operates out of a tailor's shop, and has to learn table manners, umbrella fencing and which fork to use while saving the world.",
+      "variants": [
+        "Estate kid recruited by a gentleman agent into a secret service run from a tailor's shop",
+        "Stated teen orphan pushed into missions by his late uncle's agency, with an adult handler always on the page",
+        "Ex-gymnast recruit who backflips over the etiquette exam"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service",
+        "https://en.wikipedia.org/wiki/Kingsman_(franchise)",
+        "https://en.wikipedia.org/wiki/Alex_Rider_(character)",
+        "note: one body: the young adult recruit; teen version only when the cast states it, with an adult handler on the page"
+      ]
+    },
+    "M24": {
+      "base": "human",
+      "presentation": "A girl of about twelve and a boy of about nine in matching kid-sized black tactical vests over school clothes, big sneakers and goggles pushed up on their foreheads; the girl studies a map, the boy wobbles under a jetpack far too big for him. A grown-up uncle peers in from the edge of the panel.",
+      "notOnPage": [
+        "robots shaped like giant thumbs (one film's exact henchmen)",
+        "a TV-show castle with mutated cartoon creatures (one film's exact villain lair)",
+        "kids holding real weapons: their gadgets are goggles, gum and jetpacks"
+      ],
+      "look": "Design recipe: two kids in black tactical vests over school clothes, goggles up, oversized jetpack and backpacks, an adult at the panel edge.",
+      "core": "Two kids discover that their boring parents were the world's top spies when the parents are captured, and have to use gadgets meant for grown-ups to rescue them from a villain's castle.",
+      "variants": [
+        "Sister and brother who learn their parents are spies on the day the parents vanish",
+        "Teen orphan sent on missions by a spy agency that keeps calling it 'work experience'",
+        "Fifteen-year-old undercover agent who can out-fight the villain's guards but can't talk to classmates"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spy_Kids_(film)",
+        "https://en.wikipedia.org/wiki/Alex_Rider_(character)",
+        "https://en.wikipedia.org/wiki/Agent_Cody_Banks",
+        "note: one body set: the sister and brother pair with an adult nearby"
+      ]
+    },
+    "M25": {
+      "base": "human",
+      "presentation": "A top-heavy, skinny-legged adult supervillain in a long dark buttoned coat with a high turned-up collar and a tall shock of spiky dark hair, holding up a chunky gadget with a big glowing dish aimed at a tall tower on the horizon, while a small child tugs at his coat tail from below.",
+      "notOnPage": [
+        "a bald head with a long pointed nose, black coat and grey striped scarf together (one animated villain's exact design)",
+        "small yellow capsule-shaped henchmen in blue overalls and goggles (one franchise's exact henchmen)",
+        "a hunched scientist in a white lab coat under a big company sign with the word evil in it (one cartoon villain's exact set-up)",
+        "the ray aimed at a person",
+        "a long grey-and-black striped scarf on a top-heavy villain in a dark coat (one animated villain's exact outfit)"
+      ],
+      "look": "Design recipe: top-heavy, skinny legs, long dark coat with turned-up collar, spiky hair, glowing dish gadget aimed at a landmark, a kid tugging the coat tail.",
+      "core": "A gadget-mad supervillain with a lair under his suburban house plots to shrink a famous landmark and pocket it, and every scheme is derailed by family life: a ballet recital, a teenager's sulk, a family dinner.",
+      "variants": [
+        "Suburban supervillain with a lair under his house whose kids keep borrowing his shrink ray for a school project",
+        "Evil scientist with a grudge for every childhood slight and a teenage daughter who is tired of it",
+        "Reformed supervillain dad recruited by an anti-villain agency who keeps forgetting which side he is on"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Despicable_Me",
+        "https://en.wikipedia.org/wiki/Gru_(Despicable_Me)",
+        "https://en.wikipedia.org/wiki/Dr._Heinz_Doofenshmirtz",
+        "note: one body: the scarf-and-coat suburban villain with spiky hair; the famous bald, long-nosed design is excluded"
+      ]
+    },
+    "M26": {
+      "base": "human",
+      "presentation": "A tall, poised adult thief in an ankle-length belted trench coat and a wide-brimmed fedora pulled low, both in mustard yellow, black gloves and a confident half-smile, mid-leap between two rooftops with the coat flaring behind her and a rolled painting in one gloved hand.",
+      "notOnPage": [
+        "a red trench coat with a matching red wide-brimmed fedora (one character's exact costume)",
+        "a red coat paired with a red hat in any shade",
+        "a magnifying-glass badge of a detective agency"
+      ],
+      "look": "Design recipe: ankle-length trench coat and wide-brimmed hat in one bold invented colour (mustard), gloves, rooftop leap, rolled painting.",
+      "core": "An elusive master thief lifts landmarks, crown jewels and museum treasures on every continent, leaving a trail of clues, and an international agency of detectives is always one city behind.",
+      "variants": [
+        "Globe-trotting thief who steals whole landmarks and dares a detective agency to follow the clues",
+        "Master of disguise inspired by a gentleman thief's novels, out to clear his father's name",
+        "Orphan raised at a school for thieves who now steals back from her old teachers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carmen_Sandiego_(character)",
+        "https://en.wikipedia.org/wiki/Carmen_Sandiego_(TV_series)",
+        "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+        "note: one body: the mustard-coated thief; the coat and hat are never red"
+      ]
+    },
+    "M27": {
+      "base": "human",
+      "presentation": "A handsome young adult forger in a slim grey vintage suit and a narrow-brimmed fedora, a disarming smile, holding up two identical cheques side by side toward the viewer, one in each hand.",
+      "notOnPage": [
+        "an airline pilot's uniform with a real airline's wings or logo",
+        "an electronic ankle tag as a tiny tell",
+        "a real painting by a famous artist reproduced exactly"
+      ],
+      "look": "Design recipe: slim grey vintage suit, narrow fedora, disarming smile, two identical documents held up side by side.",
+      "core": "A brilliant forger and con artist is let out of prison to help federal agents catch other white-collar criminals, and has to solve every case without quite going straight.",
+      "variants": [
+        "Forger released into a federal agent's custody who helps catch the criminals he used to work beside",
+        "Runaway impostor (an adult in this design) who passed as a pilot, a doctor and a lawyer and forged millions in cheques",
+        "Art forger who paints a perfect copy of a masterpiece overnight and then has to prove it is fake"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Collar_(TV_series)",
+        "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can",
+        "note: one body: the charming forger in the vintage suit with twin documents"
+      ]
+    },
+    "M28": {
+      "base": "human",
+      "presentation": "A lean young adult getaway driver in dark sunglasses, a fitted black jacket and brown leather driving gloves, white earbud wires dangling, one hand on the steering wheel of a plain silver saloon and one finger poised on an old pocket music player, nodding to the beat.",
+      "notOnPage": [
+        "a white satin jacket with a big embroidered scorpion on the back (one film's exact jacket)",
+        "a black luxury saloon with a real maker's badge",
+        "a pistol in hand",
+        "a bright red saloon as the getaway car (one film's exact getaway car)"
+      ],
+      "look": "Design recipe: sunglasses, fitted jacket, driving gloves, earbud wires, one hand on the wheel, one on a pocket music player.",
+      "core": "The best getaway driver in the city waits outside the bank with earbuds in, cues the perfect song and drives the escape in time to the music, and the plan collapses if the track skips.",
+      "variants": [
+        "Young getaway driver who drives every chase to a carefully chosen song",
+        "Professional courier-driver who lives by three strict rules and breaks all of them by the end",
+        "Quiet film stunt driver by day who moonlights as a getaway driver by night"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baby_Driver",
+        "https://en.wikipedia.org/wiki/The_Transporter",
+        "https://en.wikipedia.org/wiki/Drive_(2011_film)",
+        "note: one body: the earbud driver at the wheel of a plain red saloon"
+      ]
+    },
+    "M29": {
+      "base": "human",
+      "presentation": "A slight, sharp adult stage magician in a slim black suit, waistcoat and skinny tie, under a bright spotlight on a theatre stage, a long arc of playing cards spraying from one hand into the other, banknotes fluttering down from above onto the audience.",
+      "notOnPage": [
+        "four magicians in a row with the same card symbol on each (one film's exact troupe)",
+        "a real bank's name or logo on the fluttering money",
+        "an orange tree growing from a pot on stage (one film's exact trick)"
+      ],
+      "look": "Design recipe: slim black suit, waistcoat, skinny tie, spotlight, arc of cards between the hands, money fluttering onto the audience.",
+      "core": "A cocky stage magician and his troupe announce, live in front of a sold-out theatre, that they will rob a bank vault on the other side of the world, and a minute later the money rains down on the audience.",
+      "variants": [
+        "Cocky illusionist whose troupe robs a bank vault live during a show",
+        "Turn-of-the-century stage illusionist who stages an impossible death to outwit a crown prince",
+        "Escape artist who breaks into the vault the same way she breaks out of the water tank"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Now_You_See_Me_(film)",
+        "https://en.wikipedia.org/wiki/The_Illusionist_(2006_film)",
+        "note: one body: the card-spraying magician on stage"
+      ]
+    },
+    "M30": {
+      "base": "human",
+      "presentation": "A broad, rumpled adult in a faded blue work shirt, jeans, work boots and a trucker cap, holding up a sheet of lined notebook paper covered in a big handwritten numbered list, standing in a home kitchen with a fridge behind him.",
+      "notOnPage": [
+        "a stock-car track with a real racing series' name or sponsor logos",
+        "a prosthetic arm as a joke on any character",
+        "a cookie shop with a real brand name"
+      ],
+      "look": "Design recipe: faded work shirt, jeans, boots, trucker cap, handwritten numbered list held up, home kitchen and fridge behind.",
+      "core": "A laid-off small-town handyman plans to rob the cash vault under the big race with his family and a jailed explosives expert, and writes the whole plan as a numbered list of rules taped to the fridge.",
+      "variants": [
+        "Laid-off handyman who plans a race-day robbery with his family and a jailed explosives expert",
+        "Ex-con dishwasher who tunnels from a cookie shop to a bank while the cookies make a fortune",
+        "Small-town hairdresser who drives the getaway in a borrowed sports car and edits the rules list"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan_Lucky",
+        "https://en.wikipedia.org/wiki/Small_Time_Crooks",
+        "note: one body: the small-town handyman with his rules list"
+      ]
+    },
+    "M31": {
+      "base": "human",
+      "presentation": "A striking adult woman grifter in a glamorous emerald evening gown and a dramatic feathered hat, holding up a spare blonde wig in one hand like a mask, standing in front of a rolling rack of costumes (a nurse's cap, a tweed jacket, a chauffeur's coat).",
+      "notOnPage": [
+        "a rack labelled with a TV series' name",
+        "a stage performance with a laughing audience as her success: on stage she is bad",
+        "revealing clothes as the con"
+      ],
+      "look": "Design recipe: glamorous gown and feathered hat, spare wig held up like a mask, rolling rack of costumes behind.",
+      "core": "A brilliant grifter can switch from duchess to oil heiress to nervous accountant in a single breath to take down a crooked mark, but put her on an actual stage and she is the worst actress in town.",
+      "variants": [
+        "Gifted grifter who can con anyone but is an appalling stage actress",
+        "Smooth long-con inside man who plans every detail of a con on a big wall of notes",
+        "Glamorous grifter who plays every con as a new character with a new accent"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "https://en.wikipedia.org/wiki/Hustle_(TV_series)",
+        "https://en.wikipedia.org/wiki/List_of_Hustle_characters",
+        "note: one body: the grifter in the gown with the spare wig and costume rack"
+      ]
+    },
+    "M32": {
+      "base": "human",
+      "presentation": "An athletic adult woman agent in a sleek dark navy evening dress worn over flat black ankle boots, a bright electric-blue bobbed wig half pulled off to show her own dark hair underneath, holding a compact mirror up toward the viewer in a chandeliered ballroom.",
+      "notOnPage": [
+        "a bright red bobbed wig with a black leather outfit (one series' exact episode look)",
+        "a slit dress or revealing outfit: the dress is practical and worn over boots",
+        "a pistol in a thigh holster"
+      ],
+      "look": "Design recipe: dark evening dress over flat boots, bright wig half pulled off, compact mirror held up, chandeliered ballroom.",
+      "core": "A top field agent works for two (sometimes three) agencies at once, each believing she is theirs, and switches wigs, accents and loyalties so often that her hardest job is remembering who she is lying to tonight.",
+      "variants": [
+        "Graduate student and field agent who learns her agency is the enemy and starts spying back for the other side",
+        "Deep-cover agent who rescues the hero, reports to the villain and then reports on the villain",
+        "Double agent who wears a different coloured wig for each employer and once forgets which is which"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alias_(TV_series)",
+        "https://en.wikipedia.org/wiki/Sydney_Bristow",
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Rogue_Nation",
+        "note: one body: the blue-wigged double agent in the ballroom"
+      ]
+    },
+    "M33": {
+      "base": "human",
+      "presentation": "A fit, square-jawed adult agent in a black tuxedo with a beige knitted cardigan pulled on over it in a hurry, carrying a dull grey briefcase with sales brochures and a grappling line poking out of the corner, glancing over his shoulder as if late for dinner, a suburban front door behind him.",
+      "notOnPage": [
+        "a tango with a woman on a ballroom floor (one film's exact scene)",
+        "a horse ridden through a hotel lobby as the drawn beat (text only)",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: tuxedo under a hastily pulled-on beige cardigan, dull briefcase with a grappling line poking out, suburban front door.",
+      "core": "To his spouse and kids he is a mild-mannered computer salesman always away on business trips; in fact he is a top counter-terrorism agent dancing at a villain's party, and the two lives are about to meet at the dinner table.",
+      "variants": [
+        "Agent whose family thinks he sells computers until his spouse walks into a mission",
+        "Married agents from rival agencies who each think the other is a dull travelling salesman",
+        "Retired spy parents running a sleepy garden centre until both are called back to the field"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/True_Lies",
+        "https://en.wikipedia.org/wiki/Spy_Kids_(film)",
+        "https://en.wikipedia.org/wiki/Mr._%26_Mrs._Smith_(2005_film)",
+        "note: one body: the tuxedo-under-cardigan dad with the dull briefcase"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "An older adult inventor in a long grey workshop coat over a tweed waistcoat, spectacles pushed up on the forehead, standing at a cluttered gadget lab bench and holding up a black briefcase whose side panel has sprung open on a big coiled spring. Behind him a canvas test dummy wears a soot-black scorch and a blast shield stands askew beside a shelf of scorched, tagged gadget wrecks.",
+      "notOnPage": [
+        "a white-moustached elderly man in a brown suit and tie at a lab bench (one film series' exact quartermaster)",
+        "an umbrella with a rifle barrel in its tip (one show's exact gadget)",
+        "a pistol held up as the gadget",
+        "a lab assistant hurt by a prototype: the dummy takes the blast"
+      ],
+      "look": "Design recipe: grey workshop coat, tweed waistcoat, spectacles pushed up, sprung briefcase held up at the lab bench, scorched test dummy and a shelf of tagged wrecks behind.",
+      "core": "The agency's gadget-maker demonstrates this mission's prototypes in a basement test range, begs the agent to pay attention and to bring the kit back in one piece, and gets back a smoking handle with an apology note.",
+      "variants": [
+        "Silver-haired gentleman inventor who demonstrates a shoe telephone with total seriousness",
+        "Exasperated workshop chief whose test dummies are flattened by every prototype he unveils",
+        "Frontier-era tinkerer who builds clockwork gadgets into a private railway carriage"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Q_(James_Bond)",
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/The_Wild_Wild_West",
+        "note: one body: the older inventor in a grey workshop coat with a sprung briefcase; no firing gadgets"
+      ]
+    },
+    "P02": {
+      "base": "human",
+      "presentation": "An adult agent in a belted camel trench coat over a black polo-neck and slacks, flat boots, dark hair in a neat bob, holding a big open street map in one hand and a hand-held radio with a long aerial in the other, pointing firmly to the left. Behind her, her grey-suited partner strides confidently off to the right.",
+      "notOnPage": [
+        "a tall woman in a white polo-neck sweater dress and black boots (one animated show's exact agent)",
+        "a long-haired woman in a mod mini dress beside a man holding a shoe to his ear (one show's exact pair)",
+        "a romantic pose with the partner",
+        "a pistol held up beside the face"
+      ],
+      "look": "Design recipe: camel trench coat, black polo-neck, flat boots, neat bob, open street map and long-aerial radio, pointing the right way while the partner walks the wrong way.",
+      "core": "The agency's most capable field agent is partnered with a famous bungler: she quietly cracks the case, catches the villain and writes the report, then watches him take the bow.",
+      "variants": [
+        "Poised partner who solves the case while the bungler takes the bow",
+        "Deadly, competent agent who is furious at being ranked the agency's number two",
+        "Brisk partner who keeps a thawed-out swinging spy pointed at the right villain"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Agent_99",
+        "https://en.wikipedia.org/wiki/List_of_Archer_characters",
+        "https://en.wikipedia.org/wiki/List_of_Austin_Powers_characters",
+        "note: one body: the trench-coated partner with map and radio; the white sweater dress and the mod mini dress are left out"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "A lean adult agent with close-cropped dark hair in a black turtleneck and slim black trousers, a tan canvas gadget harness strapped across the chest holding a coiled grappling line and a field radio, arms folded, face completely deadpan, a thick stack of foreign newspapers wedged under one arm.",
+      "notOnPage": [
+        "a blond mop-top haircut with a black turtleneck (one show's exact agent)",
+        "a shoulder holster with a pistol",
+        "a pocket-sized badge as the only tell"
+      ],
+      "look": "Design recipe: black turtleneck, slim trousers, tan gadget harness with grappling line and radio, arms folded, deadpan face, stack of foreign newspapers.",
+      "core": "The partner agent from the other side of the Iron Curtain speaks nine languages, never raises his voice and translates the villain's wildest threats word for word in a perfect monotone.",
+      "variants": [
+        "Deadpan foreign agent in a black turtleneck who translates the villain's threats in a monotone",
+        "Scholarly partner who speaks a dozen languages and uses them to talk the team out of trouble",
+        "Cool partner on a tennis-coach cover who quotes poetry in the original while picking a lock"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Illya_Kuryakin",
+        "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E.",
+        "https://en.wikipedia.org/wiki/I_Spy_(1965_TV_series)",
+        "note: one body: the close-cropped agent in a black turtleneck and gadget harness; the blond mop-top is left out"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "An adult performer in a doorman's maroon braided uniform and peaked cap, peeling a stern grey-moustached rubber face up from the chin with one hand to show a cheerful grinning face beneath. Beside him an open make-up case with three spare rubber faces on hooks and a wig on a stand.",
+      "notOnPage": [
+        "a machine printing a face mask in seconds (one film series' exact gadget)",
+        "a peeled mask revealing a real famous person",
+        "torn skin, gore, a melting face"
+      ],
+      "look": "Design recipe: maroon doorman's uniform, rubber face peeled up from the chin, grinning face beneath, open make-up case with spare faces and a wig stand.",
+      "core": "The team's quick-change artist becomes the doorman, the duchess and the chief of police in one evening, and at the reveal peels a rubber face up from the chin to show the grin underneath.",
+      "variants": [
+        "Stage actor turned agent who peels off a rubber face at every reveal and bows",
+        "Frontier gadgeteer who goes undercover as a different old prospector every week",
+        "Dream-job forger who impersonates anyone in the room and teases the planner about it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mission:_Impossible_(TV_series)_characters",
+        "https://en.wikipedia.org/wiki/The_Wild_Wild_West",
+        "https://en.wikipedia.org/wiki/Inception",
+        "note: one body: the performer in a doorman's uniform mid-reveal"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "An older adult safecracker in a black roll-neck and a grey flat cap, kneeling at a big round steel safe door with a doctor's stethoscope pressed to the dial, eyes closed and one finger raised for silence. A red velvet tool roll lies unrolled on the floor beside him, showing a neat row of picks, drills and a hand-cranked brace.",
+      "notOnPage": [
+        "an umbrella poked through a hole in the ceiling to catch falling plaster (one film's exact break-in)",
+        "a bundle of dynamite on the safe (that is the demolitions man's job)",
+        "a pistol beside the tools"
+      ],
+      "look": "Design recipe: black roll-neck, flat cap, stethoscope on the dial, eyes closed, finger raised, red velvet tool roll on the floor.",
+      "core": "The old-school safecracker demands total silence, presses a doctor's stethoscope to the steel and talks the dial open like an old friend, then lectures the crew on the craft all the way home.",
+      "variants": [
+        "Courtly veteran who listens to tumblers with a doctor's stethoscope and hums to the dial",
+        "Genteel safecracker on parole who will not touch a lock but lends the tools and a lecture",
+        "Master safecracker who teaches the craft to the crew's next generation"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rififi",
+        "https://en.wikipedia.org/wiki/Big_Deal_on_Madonna_Street",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the flat-capped safecracker with stethoscope and tool roll"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A gangly, beaming adult in a khaki boiler suit and a brown padded leather crash helmet with round goggles pushed up, cradling an armful of bright red cardboard charge tubes wired to a big alarm clock. Behind him a vault doorway has been blasted three times wider than its door, with soot and paper confetti drifting down.",
+      "notOnPage": [
+        "a whole van blown apart beside the gold-bullion lorry (one film's exact test blast)",
+        "a prisoner-of-war camp with guard towers and wartime uniforms (one show's exact setting)",
+        "anyone hurt by a blast: faces are soot-black and hair stands up"
+      ],
+      "look": "Design recipe: khaki boiler suit, leather crash helmet with goggles up, armful of red charge tubes wired to an alarm clock, oversized blast hole behind.",
+      "core": "The crew's sweet-natured explosives man always adds a little extra to be safe, so every door comes off along with the wall, the ceiling and the neighbour's window boxes.",
+      "variants": [
+        "Eager explosives sergeant in a prison camp who builds a charge for every escape plan",
+        "Crew blaster whose test charge takes off the whole van instead of the doors",
+        "Jumpy explosives expert in a hapless gang who always brings too much"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hogan%27s_Heroes_characters",
+        "https://en.wikipedia.org/wiki/The_Italian_Job",
+        "https://en.wikipedia.org/wiki/The_Hot_Rock_(film)",
+        "note: one body: the beaming blaster in a crash helmet with too many charges"
+      ]
+    },
+    "P07": {
+      "base": "human",
+      "presentation": "A huge, broad-shouldered adult in a navy boiler suit with rolled sleeves and a grey knitted watch cap, carrying a big round-doored steel safe strapped to his back with leather harness straps, tiptoeing, while one big hand carefully cradles a small potted plant so it does not spill.",
+      "notOnPage": [
+        "a circus strongman's leopard-print leotard with a handlebar moustache",
+        "a person lifted overhead to be thrown",
+        "a safe dropped on anyone"
+      ],
+      "look": "Design recipe: huge frame, navy boiler suit, knitted watch cap, steel safe strapped on the back, tiptoeing, potted plant cradled in one hand.",
+      "core": "The crew's muscle can lift a safe, a car and a vault door, but speaks in a whisper, apologises to furniture and carries the guard's chair outside with the guard still asleep in it.",
+      "variants": [
+        "Silent strongman who lifts the getaway car out of a ditch and apologises to it",
+        "Gentle giant hired as the crew's muscle who would rather carry the guard's shopping",
+        "Weightlifter agent who lifts the vault door off its hinges and sets it down softly"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mission:_Impossible_(TV_series)_characters",
+        "https://en.wikipedia.org/wiki/Topkapi_(film)",
+        "note: one body: the gentle giant in a boiler suit carrying the safe"
+      ]
+    },
+    "P08": {
+      "base": "human",
+      "presentation": "An adult engineer in a short-sleeved white shirt and narrow black tie with big padded headphones, hunched in the cramped back of a parked van in front of a wall of reel-to-reel tape machines with big spinning spools, a soldering iron in one hand and a finger raised for quiet.",
+      "notOnPage": [
+        "a translucent plastic raincoat over a grey suit (one film's exact surveillance man)",
+        "a saxophone in the van (one film's exact detail)",
+        "a pistol on the console"
+      ],
+      "look": "Design recipe: white short-sleeved shirt, narrow tie, padded headphones, back of a van, wall of spinning reel-to-reel machines, soldering iron, finger raised.",
+      "core": "The crew's electronics genius lives in the back of a parked van behind a wall of spinning reel-to-reel tape machines, hears every word in the building and trusts nobody's telephone, least of all his own.",
+      "variants": [
+        "Cool electronics engineer who rigs the whole building and never leaves the van",
+        "Paranoid surveillance expert who records everyone and trusts no telephone",
+        "Splicing wizard who edits the villain's voice into a confession"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mission:_Impossible_(TV_series)_characters",
+        "https://en.wikipedia.org/wiki/The_Conversation",
+        "note: one body: the headphoned engineer in the van; the plastic raincoat is left out"
+      ]
+    },
+    "P09": {
+      "base": "vehicle",
+      "presentation": "A low, long-bonneted two-door 1960s grand tourer in racing green with wire wheels and a chrome grille, drawn at true car scale with the agent at the wheel. The roof panel above the passenger side has flipped open and the passenger seat is launching straight up on a big coiled spring, carrying a startled henchman who clutches his hat. No maker's badge; the number plate is blank.",
+      "notOnPage": [
+        "a silver grand tourer with a revolving number plate and guns behind the headlights (one film's exact car)",
+        "a white wedge-shaped sports car with fins and propellers (one film's exact submarine car)",
+        "a blue-grey cartoon car with eyes in its windscreen (one animated film's exact spy car)",
+        "guns of any kind on the car",
+        "a real maker's badge"
+      ],
+      "look": "Design recipe: racing-green long-bonneted grand tourer at true scale, driver at the wheel, roof panel open, passenger seat launching on a coiled spring with a startled henchman.",
+      "core": "The agency's sleek grand tourer is really a rolling gadget kit: every switch on the walnut dashboard hides one trick, and the ejector seat is the button everyone wants to press.",
+      "variants": [
+        "Sixties grand tourer whose gear-stick knob hides the one button nobody should press",
+        "Wedge-shaped seventies sports car that drives off the pier and keeps going as a submarine",
+        "Cartoon spy car with headlight eyes who briefs the hero himself and fires grappling hooks from his wheel arches"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)",
+        "https://en.wikipedia.org/wiki/Lotus_Esprit",
+        "https://en.wikipedia.org/wiki/Cars_2",
+        "note: one body: the racing-green sixties grand tourer; nods used: the ejector seat and the gear-stick button; the revolving plate, the guns and the original silver are left out"
+      ]
+    },
+    "P10": {
+      "base": "vehicle",
+      "presentation": "Three small, boxy two-door minicars in mustard yellow, mint green and tangerine, each with a flat-capped driver gripping the wheel, bouncing nose-down in single file along a long flight of stone steps beside a pavement cafe, their boots sagging low under the weight of gold bars.",
+      "notOnPage": [
+        "three small cars painted red, white and blue together (one film's exact trio)",
+        "a coach hanging over a cliff edge with the gold sliding to the back (one film's exact ending)",
+        "a real maker's badge on the bonnets",
+        "faces on the cars",
+        "three small cars racing through a shopping arcade, across a rooftop test track and out through a big drain pipe (one film's exact chase)"
+      ],
+      "look": "Design recipe: three boxy minicars in mustard, mint and tangerine, drivers at the wheel, single file down stone steps, boots sagging with gold.",
+      "core": "Three small boxy getaway cars, each with a driver, escape a city-wide traffic jam the only way that is left: in single file down a long flight of city steps, past a startled pavement cafe.",
+      "variants": [
+        "Trio of boxy sixties minicars that escapes the gridlock down a long flight of city steps",
+        "Modern minicars modified to carry gold bars through a subway tunnel",
+        "Cartoon minicar triplets with headlight eyes who finish each other's turns"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Italian_Job",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the mustard, mint and tangerine trio on the steps; nods used: the stair descent and the sagging boots; the red, white and blue scheme is left out"
+      ]
+    },
+    "P11": {
+      "base": "creature",
+      "presentation": "A big, long-haired white cat with a plumed tail and a flat, unimpressed face, at real cat size and drawn large in the foreground, curled smugly on the padded seat of a grey swivel chair and wearing a broad teal velvet collar, while the villain stands beside the chair unable to sit down.",
+      "notOnPage": [
+        "a hairless cat (one parody's exact cat)",
+        "a white cat stroked by a faceless villain's ringed hand as the whole shot (one film series' exact opening)",
+        "the cat thrown, soaked, hurt, used as a weapon",
+        "a cat with a human face"
+      ],
+      "look": "Design recipe: big fluffy white cat, plumed tail, flat smug face, teal velvet collar, occupying the swivel chair while the villain stands.",
+      "core": "The villain's enormous fluffy white cat is the most feared lap animal in the world, and it loves whoever happens to be sitting in the big swivel chair.",
+      "variants": [
+        "Fluffy white cat who switches loyalty to whoever sits in the big chair",
+        "Lair cat who sleeps through every scheme and wakes only when the boss thumps the console",
+        "Pampered lair cat with its own miniature swivel chair and a monogrammed cushion"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld",
+        "https://en.wikipedia.org/wiki/Dr._Evil",
+        "https://en.wikipedia.org/wiki/Dr._Claw",
+        "note: one body: the fluffy white cat in the swivel chair; the hairless parody cat and the stroking-hand shot are left out"
+      ]
+    },
+    "P12": {
+      "base": "human",
+      "presentation": "A grinning adult driver in a cream cowboy hat, a denim jacket over a white T-shirt, leaning out of the window of a dark-blue muscle car caught mid-jump over a creek, waving the hat at a patrol car behind and holding a curly-corded radio handset up in his other hand.",
+      "notOnPage": [
+        "a black sports car with a big gold bird painted across the bonnet (one film's exact car)",
+        "an orange muscle car with a number on the doors and a flag on the roof (one show's exact car)",
+        "climbing in through the car window with the doors welded shut (one show's exact gag)",
+        "a pistol in the car"
+      ],
+      "look": "Design recipe: cream cowboy hat, denim jacket, leaning out of a dark-blue muscle car mid-jump, waving the hat, curly-corded radio handset.",
+      "core": "A grinning bootlegger driver hauls a load of contraband soda across three counties against the clock and turns every chase into a show for the truckers listening on the radio.",
+      "variants": [
+        "Grinning bootlegger who races a load of contraband soda across three states on a bet",
+        "Pair of country cousins on probation who outrun the county sheriff every week",
+        "Moonshine runner whose car spends more time in the air than on the road"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smokey_and_the_Bandit",
+        "https://en.wikipedia.org/wiki/The_Dukes_of_Hazzard",
+        "note: one body: the cream-hatted driver in a dark-blue muscle car; the gold-bird sports car and the orange flag car are left out"
+      ]
+    },
+    "P13": {
+      "base": "creature",
+      "presentation": "Two upright cartoon animals at real small-animal size, staged in the foreground on a gadget lab bench at the people's eye level so they read large: a sleek grey field mouse in a belted mustard trench coat and black roll-neck, holding up a grappling gun as long as himself, and beside him a plump, trembling guinea pig in an oversized green knitted cardigan clutching a teacup.",
+      "notOnPage": [
+        "a white mouse with an eyepatch in a white jumpsuit with initials on the chest (one cartoon's exact agent)",
+        "a short bespectacled hamster in a blue suit and tie (one cartoon's exact sidekick)",
+        "a purple squirrel in a trench coat and white fedora (one cartoon's exact agent)",
+        "a mole in a red fez (one cartoon's exact sidekick)",
+        "a red pillar box as the headquarters door (one cartoon's exact base)"
+      ],
+      "look": "Design recipe: grey field mouse in a mustard trench coat with an oversized grappling gun, trembling guinea pig in a green cardigan with a teacup, both on a gadget lab bench in the foreground.",
+      "core": "The world's greatest secret agent is a small cartoon animal in a trench coat who takes on giant villains with total confidence, while his nervous sidekick quakes behind him and accidentally saves the day.",
+      "variants": [
+        "Small cartoon superspy in a trench coat who takes his orders from a much bigger chief over a crackling radio",
+        "Coat-wearing animal agent whose coat hides a different gadget every week",
+        "Pocket-sized agent whose timid sidekick saves the mission by panicking at the right moment"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Danger_Mouse_(1981_TV_series)",
+        "https://en.wikipedia.org/wiki/Secret_Squirrel",
+        "note: one body: the grey field mouse agent and guinea-pig sidekick on a desk top; the white eyepatched mouse, the purple squirrel and the pillar box are left out"
+      ]
+    },
+    "P14": {
+      "base": "human",
+      "presentation": "An adult actor in a big-shouldered emerald evening coat and long black opera gloves, swooning backwards onto a red velvet bench with the back of one hand pressed to the forehead and one eye open, peeking at a big wall clock. Three guards in grey uniforms rush toward the bench, away from a glass display case.",
+      "notOnPage": [
+        "a slinky gown and a seduction pose: the decoy is a performer in charge, never decoration",
+        "a nightclub showgirl costume with feathers (one film's exact decoy)",
+        "anyone actually hurt by the faint"
+      ],
+      "look": "Design recipe: emerald big-shouldered evening coat, long opera gloves, theatrical swoon on a velvet bench, one eye open at the clock, guards rushing the wrong way.",
+      "core": "The crew's trained actor stages a swoon, a tantrum, a lost-earring crisis, each at exactly the right second, so every guard in the hall turns away from the display case.",
+      "variants": [
+        "Trained actor who stages a swoon in the gallery so the guards turn their backs on the case",
+        "Look-alike showgirl hired to pose as a tycoon's late wife and keep him distracted",
+        "Fussy dowager decoy who loses an earring under the alarm sensors on purpose"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Mission:_Impossible_(TV_series)_characters",
+        "https://en.wikipedia.org/wiki/Gambit_(1966_film)",
+        "note: one body: the emerald-coated actor mid-swoon; romance and decoration are left out"
+      ]
+    },
+    "P15": {
+      "base": "human",
+      "presentation": "A cheerful, round-faced older forger in a paint-spattered burgundy velvet smoking jacket and a silk cravat, holding up two identical gilt-framed landscape paintings side by side and beaming, while a pompous expert in a grey suit peers between them through a magnifying glass the size of a dinner plate.",
+      "notOnPage": [
+        "a small marble statue of a goddess on a museum plinth (one film's exact forged sculpture)",
+        "a copy of a real famous painting",
+        "a beret and a striped jersey (the cartoon painter cliché)"
+      ],
+      "look": "Design recipe: paint-spattered velvet smoking jacket, cravat, two identical gilt-framed paintings held up, an expert with a plate-sized magnifying glass between them.",
+      "core": "The genial old forger paints masterpieces better than the masters did, and the only thing he cannot bear is that nobody will ever know which ones are his.",
+      "variants": [
+        "Charming collector who forges the masterpieces he sells and dreads the next expert",
+        "Gifted young forger pushed into painting one perfect old master",
+        "Retired restorer who forges the museum's centrepiece better than the original"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+        "https://en.wikipedia.org/wiki/Incognito_(1997_film)",
+        "note: one body: the beaming forger with two identical paintings"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "A rumpled, perspiring middle-aged adult in a creased cream linen suit and a battered straw hat, mopping a shiny brow with a big white handkerchief, at the wheel of a dusty red rented convertible with an overstuffed brown suitcase strapped to the back, eyes darting nervously toward the boot.",
+      "notOnPage": [
+        "a firearm visible in the boot",
+        "a cigarette packet used as a message drop (one film's exact trick, and no smoking props)",
+        "a palace dagger with three big emeralds in the hilt (one film's exact target)"
+      ],
+      "look": "Design recipe: creased cream linen suit, battered straw hat, big white handkerchief, dusty red convertible with a strapped-on suitcase, nervous glance at the boot.",
+      "core": "A sweaty small-time hustler is hired to drive the crew's car across the border, recruited by the police to spy on the crew, and is too nervous to fool anybody, which is exactly why every guard waves him through.",
+      "variants": [
+        "Small-time hustler hired to drive a car across the border who ends up inside the heist",
+        "Sweaty tour guide forced to spy on the crew for the police and trusted by neither",
+        "Bungling small-time burglar in a hapless gang whose mistakes keep saving the plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Topkapi_(film)",
+        "https://en.wikipedia.org/wiki/Big_Deal_on_Madonna_Street",
+        "note: one body: the sweating hustler at the wheel of a dusty convertible"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "A broad, beaming adult in a cream linen suit with a red carnation and a wide-brimmed panama hat, arms spread in welcome on a busy harbour quay, with a crowd of four grown relatives behind him, each holding up something useful: a big boat key, a rolled map, a disguise on a hanger and a basket of figs.",
+      "notOnPage": [
+        "a periscope rising into a rival embassy's meeting room (one film's exact gag)",
+        "a castle where agents train as ninjas (one film's exact setting)",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: cream linen suit, red carnation, panama hat, arms spread on a harbour quay, four relatives each holding up a useful prop.",
+      "core": "The agency's genial station chief in a foreign port knows everyone in the city because everyone is a cousin, a son, a niece, and every problem is solved by one more relative who wants a favour.",
+      "variants": [
+        "Genial station chief in a harbour city whose sons run the agency's errands",
+        "Head of a foreign secret service who greets the agent with his own private train",
+        "Cheerful old ally from a friendly agency who turns up with a boat and a picnic"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)",
+        "https://en.wikipedia.org/wiki/Tiger_Tanaka",
+        "https://en.wikipedia.org/wiki/Felix_Leiter",
+        "note: one body: the beaming station chief on the quay with his relatives"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A slight, balding older vault keeper in a dark waistcoat with black sleeve protectors over his white shirtsleeves and a green eyeshade visor, standing in the open door of the bank vault among stacked gold bars, holding a huge ledger open toward the viewer to show a meticulously drawn floor plan of the bank vault, a big ring of keys hanging at his belt, smiling meekly.",
+      "notOnPage": [
+        "gold melted down into souvenir models of a famous tower (one film's exact scheme)",
+        "a bowler hat and furled umbrella (that is the gentleman agent's look)",
+        "a pistol at the teller's window"
+      ],
+      "look": "Design recipe: green eyeshade visor, black sleeve protectors, dark waistcoat, huge ledger open to a vault floor plan, big ring of keys, meek smile, open vault door and gold bars behind.",
+      "core": "The meek vault keeper nobody has noticed in twenty years has memorised every lock, rota and loophole in the building, and he still asks permission before he takes the gold.",
+      "variants": [
+        "Unambitious vault keeper who has guarded the bullion deliveries for twenty years and finally plans to take one",
+        "Embezzler fresh out of prison who talks his way into a company's computer room",
+        "Prim head cashier who plans the robbery of her own branch to the minute"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Lavender_Hill_Mob",
+        "https://en.wikipedia.org/wiki/Hot_Millions",
+        "note: one body: the meek clerk with eyeshade and ledger"
+      ]
+    },
+    "P19": {
+      "base": "robot",
+      "presentation": "A tall humanoid robot in a belted dark-green trench coat and a grey fedora, its head a polished steel dome with two round amber lamp eyes and a speaker-grille mouth, steel hands at its sides, standing rigidly at attention in front of a brick wall that has a hole punched clean through it in the shape of a hat-and-coat silhouette.",
+      "notOnPage": [
+        "a human-looking man in a suit with a panel open in his chest (one show's exact robot)",
+        "a robot karate-chopping anyone",
+        "glowing red eyes"
+      ],
+      "look": "Design recipe: tall robot, steel dome head with round lamp eyes and grille mouth, belted trench coat, grey fedora, rigid attention, hat-and-coat-shaped hole in the wall behind.",
+      "core": "The agency's robot agent in a trench coat and fedora is perfectly strong, perfectly loyal and perfectly literal, so every order is carried out exactly as worded, with spectacular results.",
+      "variants": [
+        "Enemy-built robot agent who defects and takes every order literally",
+        "Unstoppable robot in a hat and raincoat that homes in on a signal and walks through walls",
+        "Gentle copper robot recruit who keeps asking what the agent's jokes mean"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/The_Cybernauts",
+        "https://en.wikipedia.org/wiki/The_Avengers_(TV_series)",
+        "note: one body: the steel-domed robot in a trench coat and fedora; nod used: the wall hole in its own silhouette; the human-faced robot is left out"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "A flexible adult agent in a dark suit and narrow tie folded impossibly inside a red street mailbox, the hinged front panel flipped open to show his head and shoulders, a resigned expression on his face, one hand passing a sealed white envelope out toward the viewer.",
+      "notOnPage": [
+        "an agent inside a cigarette vending machine (one show's exact hiding place, and no smoking props)",
+        "an acrobat curled in a casino cash cart in a vault (one film's exact move)",
+        "the contact drawn in pain"
+      ],
+      "look": "Design recipe: dark suit, folded inside a red street mailbox with the front panel open, resigned face, sealed envelope held out.",
+      "core": "The agency's most dedicated contact is posted inside the least comfortable object on the street, a mailbox, a laundry cart, a locker, and delivers every message on time while complaining about every posting.",
+      "variants": [
+        "Long-suffering contact posted inside a mailbox who resents every assignment",
+        "Silent acrobat who rides into the vault curled up in the cash cart",
+        "Folded contact who pops out of the room-service trolley with the microfilm"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "note: one body: the contact folded in a red mailbox"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "A slight, eager adult technician in a rumpled olive field jacket over a printed T-shirt, a headset with a boom microphone, a laptop held open across one forearm with a thick cable running from it into a door panel, and a backpack bristling with antennas. Wide eyes and a delighted grin as the door panel lights up green.",
+      "notOnPage": [
+        "a round-faced man in a black tactical vest with a white earpiece cord crouched at a laptop (one film series' exact field technician)",
+        "a hacker hunched over a wall of monitors in a dark room: this tech is out in the field",
+        "neon implants and a glowing cyber visor (another genre's hacker)",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: olive field jacket, printed T-shirt, boom-mic headset, laptop on the forearm cabled into a door panel, antenna backpack, delighted grin.",
+      "core": "The crew's computer and gadget whiz has finally been let out of the van, and is so thrilled to be in the field that he narrates his own heroics into the earpiece while doing the hacking that actually saves the job.",
+      "variants": [
+        "Newly promoted field technician who keeps asking whether this counts as a real mission",
+        "Hacker with a swagger who names every gadget and sulks when the crew forgets to say thank you",
+        "Computer whiz with a grudge who claims someone stole his most famous invention"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Ghost_Protocol",
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "https://allthetropes.org/wiki/Black_and_Nerdy",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the eager tech in an olive field jacket with the forearm laptop"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "A wiry adult burglar in a fitted black climbing jumpsuit with a chunky orange harness hung with carabiners, hanging upside down from a taut cable above a glass display case, arms spread wide, hair tied back, nose almost touching the glass, with a calm, pleased face while red laser beams criss-cross the room below.",
+      "notOnPage": [
+        "a man in black lowered on wires into a white computer vault with a drop of sweat falling toward the floor (one film's exact scene)",
+        "a mute man in a grey bodysuit lowered on a rope through a palace dome onto a dagger case (one film's exact scene)",
+        "a skin-tight catsuit",
+        "a pistol on the harness"
+      ],
+      "look": "Design recipe: black climbing jumpsuit, chunky orange harness, upside down on a taut cable over a glass case, arms spread, calm face, laser beams below.",
+      "core": "The crew's best thief can drop down an elevator shaft, slip a laser grid and crack the case in the dark, but cannot manage small talk at the gala, so she would rather hang upside down from a wire than stand in a room full of people.",
+      "variants": [
+        "Wire-loving thief who would rather hang over the display case than attend the party around it",
+        "Silent acrobat lowered through the palace skylight on a rope, never touching the floor",
+        "Rooftop burglar who would rather climb forty floors than share the lift with strangers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "https://en.wikipedia.org/wiki/Topkapi_(film)",
+        "note: one body: the upside-down burglar in a black jumpsuit and orange harness"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "A broad-grinning adult wheelman in a loud orange-and-teal patterned shirt under a black leather jacket, sunglasses pushed up on his head, one hand on the steering wheel of a boxy grey swap saloon and the other arm flung wide mid-complaint, a chunky walkie-talkie wedged against his shoulder.",
+      "notOnPage": [
+        "a lime-green tuner car with a giant rear wing and neon underglow (one film series' exact street-racing look)",
+        "a bald, muscular driver in a white vest beside a black muscle car (one film series' exact crew boss)",
+        "a pistol in hand",
+        "a real maker's badge on the car"
+      ],
+      "look": "Design recipe: loud orange-and-teal shirt, black leather jacket, sunglasses on the head, one hand on the wheel of a grey saloon, other arm flung wide, walkie-talkie on the shoulder.",
+      "core": "The second wheelman drives the swap car, the decoy run and the long way round, and talks the entire time: about the speed, the plan, the snacks and how nobody listens to him, without ever missing a turn.",
+      "variants": [
+        "Wisecracking old friend who joins the street-racing crew and complains about every job they take",
+        "Handsome wheelman who insists the getaway car be pretty as well as fast",
+        "Fast-talking courier on the swap motorbike who reviews the plan out loud while he rides"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2_Fast_2_Furious",
+        "https://en.wikipedia.org/wiki/Fast_Five",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the motor-mouthed wheelman in a loud shirt at the wheel of a grey swap saloon"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A fresh-faced young adult in a slightly too big grey suit with the sleeves pushed up, smiling hard as he shakes a guest's hand, while his other hand behind his back fans three fat lifted wallets and a key card toward the viewer.",
+      "notOnPage": [
+        "a young man posing as a gaming official with a clip-on badge beside a casino vault (one film's exact cover)",
+        "a lift done during an embrace (one film's exact set-up)",
+        "a hand drawn inside a stranger's clothing in close-up",
+        "a pistol"
+      ],
+      "look": "Design recipe: too-big grey suit, sleeves pushed up, forced smile, handshake, three lifted wallets and a key card fanned behind his back.",
+      "core": "The crew's youngest pickpocket can lift a wallet, a key card and a pen in one handshake, and keeps asking the mastermind for a bigger part in the plan, then freezes when he finally gets one.",
+      "variants": [
+        "Second-generation pickpocket who pitches himself for the lead role at every briefing",
+        "Novice grifter who learns the trade from a veteran crew and proves herself on a crowded street",
+        "Young bellhop who palms the room keys of every guest and wants a cut of the plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/Ocean%27s_Twelve",
+        "https://en.wikipedia.org/wiki/Focus_(2015_film)",
+        "note: one body: the young pickpocket in a too-big grey suit with the handshake lift"
+      ]
+    },
+    "P25": {
+      "base": "human",
+      "presentation": "A lean, relaxed adult in a sharp tan sports jacket over an open-collared patterned shirt, leaning on a big blueprint board covered in large numbered steps, holding a huge overstuffed sandwich in one hand and a marker pen in the other, chewing calmly while tapping step three.",
+      "notOnPage": [
+        "a blond man in a shiny silver suit and open shirt eating at a casino bar (one film's exact partner)",
+        "a man in a waistcoat floating in a weightless hotel corridor (one film's exact scene)",
+        "a pistol",
+        "food spilled on anyone as the joke"
+      ],
+      "look": "Design recipe: tan sports jacket, patterned shirt, leaning on the numbered blueprint board, giant sandwich in one hand, marker in the other, calm chewing.",
+      "core": "The mastermind's second-in-command knows every step of the plan, recruits the crew and fixes the problem before anyone notices, and never once stops eating.",
+      "variants": [
+        "Laid-back partner who recruits the whole crew between bites and is eating in every scene",
+        "Fastidious point man in a waistcoat who researches every detail of the target and packs a tidy lunch",
+        "Right-hand partner who fixes the broken step of the plan while finishing a plate of shrimp"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://allthetropes.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/Inception",
+        "note: one body: the snacking partner in a tan jacket at the blueprint board"
+      ]
+    },
+    "P26": {
+      "base": "human",
+      "presentation": "An elderly adult con man in an immaculate charcoal three-piece suit, a homburg hat, a silver moustache and a red carnation in the buttonhole, standing ramrod straight with a briefcase of bearer bonds, while behind him a woolly cardigan, carpet slippers and a cup of tea wait on an armchair.",
+      "notOnPage": [
+        "a silver-haired gentleman in a dark suit and cravat with a brandy glass in a London bar (one show's exact roper)",
+        "a 1930s bookmaker's back room with a wall board of horse-race results (one film's exact set)",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: charcoal three-piece suit, homburg, silver moustache, carnation, upright with a briefcase, cardigan and slippers waiting on the armchair behind.",
+      "core": "The legendary old roper has retired to feed pigeons and complain about his health, and the crew has to coax him back for one last role; in costume he is magnificent, and he frets about it all the way home.",
+      "variants": [
+        "Retired con man coaxed back to play a foreign high roller who needs a sit-down before every entrance",
+        "Semi-retired gentleman roper who brings in every mark with impeccable manners",
+        "Veteran racetrack swindler who plays the inside man at the phony betting parlour"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/Hustle_(TV_series)",
+        "https://en.wikipedia.org/wiki/The_Sting",
+        "note: one body: the elderly roper in a charcoal suit and homburg with the off-duty cardigan behind"
+      ]
+    },
+    "P27": {
+      "base": "human",
+      "presentation": "A gangly adult safecracker in a rumpled mustard cardigan over a shirt and tie and round glasses, oversized studio headphones wired to a brass amplifier stuck to a round steel safe door with a big suction cup, one ear pressed to the steel, eyes shut and mouth wide open mid-song, big music notes floating up. A canvas satchel of picks lies at his feet.",
+      "notOnPage": [
+        "a giant ornate clockwork safe with a gilded gear mechanism (one film's exact legendary safe)",
+        "a doctor's stethoscope (the sixties safecracker's tell)",
+        "a pistol"
+      ],
+      "look": "Design recipe: mustard cardigan, shirt and tie, round glasses, studio headphones wired to a suction-cup amplifier on a round safe door, singing with eyes shut, music notes.",
+      "core": "The crew's safecracker is a nervous bookworm who knows every legendary vault by its designer's name, and he cracks them by ear while singing grand opera to the tumblers.",
+      "variants": [
+        "Bookish safe enthusiast who sings opera to each legendary vault before he opens it",
+        "Calm daughter of a famous safecracker who opens the vault with a listening kit of her own design",
+        "Shy locksmith who names every lock and apologises to it when he has to drill"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Army_of_Thieves",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the singing safecracker in a mustard cardigan with the headphone listening rig"
+      ]
+    },
+    "P28": {
+      "base": "human",
+      "presentation": "A cocky adult in a bleach-stained grey boiler suit with the sleeves rolled up and yellow safety goggles pushed up on his head, holding up a cereal-box charge wrapped in silver tape with a big kitchen timer on top, a carrier bag of jelly sweets and a bleach jug at his feet; behind him a vault gate hangs open in a puff of soot and candy-pink smoke.",
+      "notOnPage": [
+        "a man with a peroxide-blond crew cut in a prison jumpsuit (one film's exact explosives man)",
+        "a round black cartoon bomb with a fizzing fuse",
+        "anyone hurt by the blast: soot faces only",
+        "a pistol"
+      ],
+      "look": "Design recipe: bleach-stained grey boiler suit, goggles up, cereal-box charge with a kitchen timer held up, bag of sweets, vault gate open in pink smoke behind.",
+      "core": "The crew's explosives expert insists on cooking every charge from whatever is in the vending machine, and it works: the vault gate blows, the crew gets soot on its faces, and he eats the leftover ingredients.",
+      "variants": [
+        "Jailbird chemistry genius who cooks a charge from jelly sweets and household bleach",
+        "Wisecracking explosives man who rigs the charges while arguing with the radio",
+        "Laid-back blast engineer who sizes every charge by ear and is proud he never cracks a window"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan_Lucky",
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+        "note: one body: the cocky blaster in a grey boiler suit with the cereal-box charge"
+      ]
+    },
+    "P29": {
+      "base": "human",
+      "presentation": "An adult robber in a baggy mint-green one-piece jumpsuit and work gloves, a big rubber mask of a grinning, clean-shaven cartoon grandpa with big ears pushed up on top of the head mid-argument, a heavy drill in one hand and a canvas money bag over the shoulder, standing before a round open vault door while two identical mint-jumpsuited masked crew members behind throw up their hands.",
+      "notOnPage": [
+        "red jumpsuits with moustached painter masks (one show's exact heist crew)",
+        "rubber masks of real former presidents (one film's exact robbers)",
+        "guns of any kind",
+        "hostages tied up",
+        "a red-orange jumpsuit with a moustached rubber mask (that show's crew colours)"
+      ],
+      "look": "Design recipe: baggy mint-green jumpsuit, clean-shaven cartoon-grandpa rubber mask pushed up, drill and money bag, round vault door, two identical masked crew behind.",
+      "core": "Inside the vault the masked crew in matching jumpsuits is supposed to be one faceless team, but this one keeps lifting the mask to argue about the plan, the code names, the music and who gets the drill.",
+      "variants": [
+        "Hothead in a mint-green jumpsuit who argues with the absent planner over the walkie-talkie",
+        "Painter-coverall robber who insists everyone in the crew answers to the same first name",
+        "Surfer-crew member in a grinning statesman mask who would rather be at the beach"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Money_Heist",
+        "https://en.wikipedia.org/wiki/Inside_Man",
+        "https://en.wikipedia.org/wiki/Point_Break",
+        "note: one body: the tangerine-jumpsuit robber with the mask pushed up; the red jumpsuit and painter mask are left out"
+      ]
+    },
+    "P30": {
+      "base": "human",
+      "presentation": "A slim young adult in a chunky oatmeal knitted cardigan over a checked shirt, thick black-framed glasses and floppy dark hair, a laptop under one arm and a steaming mug of tea in the other hand, nudging an open plain grey box toward the viewer that holds only a radio and a key card, one eyebrow raised, unimpressed.",
+      "notOnPage": [
+        "a young man with floppy hair in a dark parka on a gallery bench before a painting of an old warship (one film's exact first meeting)",
+        "a bald man in a heavy knitted jumper holding a tablet (one film's exact technical-support operative)",
+        "an exploding pen held up as the gadget",
+        "a pistol in the box"
+      ],
+      "look": "Design recipe: oatmeal cardigan, checked shirt, thick black glasses, laptop and tea, plain grey box holding a radio and a key card, raised eyebrow.",
+      "core": "The agency's new gadget chief is younger than the agent's car, wears a cardigan and thinks exploding pens are a thing of the past: he does more from a laptop before his first cup of tea than the agent does in a week in the field.",
+      "variants": [
+        "Young quartermaster in a cardigan who hands the agent a plain box and a dry remark",
+        "Gruff technical-support operative in a heavy jumper who trains the recruits and guides them by earpiece",
+        "Sardonic gadget designer who keeps one ridiculous retro gadget in a drawer for emergencies"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Q_(James_Bond)",
+        "https://en.wikiquote.org/wiki/Skyfall",
+        "https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service",
+        "note: one body: the young quartermaster in an oatmeal cardigan with the plain box"
+      ]
+    },
+    "P31": {
+      "base": "creature",
+      "presentation": "A medium-sized short-haired dog at true dog scale with a slate-grey coat, a white chest and long floppy ears, sitting upright on a workshop stool beside a sidecar motorbike, a big spanner held in its mouth and one heavy brow raised straight at the viewer, a large unrolled blueprint across its front paws.",
+      "notOnPage": [
+        "a cream clay dog with brown ears and no mouth (one animated series' exact dog)",
+        "a cartoon dog walking upright on two legs in a long coat and fedora (one cartoon's exact disguised dog)",
+        "a speech bubble from the dog",
+        "a human face on the dog"
+      ],
+      "look": "Design recipe: slate-grey dog with a white chest and floppy ears, upright on a stool, spanner in its mouth, blueprint on its paws, one brow raised at the viewer, sidecar beside.",
+      "core": "The household's quiet dog reads the plan, spots the villain, fixes the gadget and drives the sidecar while his human takes the credit; he never says a word, and his eyebrows do all the talking.",
+      "variants": [
+        "Silent household dog who reads the paper, knits, and foils a jewel theft while his inventor sleeps",
+        "Loyal dog in a trench-coat disguise who secretly rescues his clueless inspector from every trap",
+        "Sharp-eared dog who drives the getaway sidecar and never once barks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gromit",
+        "https://en.wikipedia.org/wiki/The_Wrong_Trousers",
+        "https://en.wikipedia.org/wiki/Inspector_Gadget",
+        "note: one body: the slate-grey dog with the spanner and the raised brow; nods used: the silent competence and the spanner; the clay dog's colouring and the two-legged disguise are left out"
+      ]
+    },
+    "P32": {
+      "base": "creature",
+      "presentation": "A real long-bodied dachshund at true scale with a glossy black-and-tan coat, standing on all fours with a deadpan half-lidded stare and wearing a grey brimmed trilby, beside a dog bed whose cushion has flipped up to reveal a hatch and a ladder down into a glowing briefing room.",
+      "notOnPage": [
+        "a teal duck-billed animal in a brown fedora (one cartoon's exact agent)",
+        "a beagle puppy in a spy harness (one film's exact puppy agent)",
+        "a speech bubble from the pet",
+        "a cartoon human face on the animal"
+      ],
+      "look": "Design recipe: black-and-tan dachshund, deadpan stare, grey trilby, dog bed flipped open onto a hatch and ladder to a glowing briefing room.",
+      "core": "The family's sleepy, dim-seeming pet slips away every afternoon through a secret hatch, puts on a hat and foils the neighbourhood villain's scheme, then is back on the rug before the kids notice it was gone.",
+      "variants": [
+        "Sleepy family pet who puts on a hat the moment the kids look away and battles the inventor next door",
+        "Puppy mistaken for a trained operative who has to learn the job from the dogs' secret network",
+        "Agency mascot tortoise who runs surveillance from behind the briefing room's fish tank and naps through every briefing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Perry_the_Platypus",
+        "https://en.wikipedia.org/wiki/Cats_%26_Dogs",
+        "note: one body: the hatted dachshund by the flipped dog-bed hatch; nods used: the hat and the secret hatch; the teal platypus is left out"
+      ]
+    },
+    "P33": {
+      "base": "vehicle",
+      "presentation": "A boxy, dented, rust-spotted panel van in faded teal at true vehicle scale, a peeling made-up carpet fitter's name on its side and a driver at the wheel, its side door slid open on a bank of glowing monitors, a coffee machine and a crew member in headphones on a swivel stool, its back ramp down on the road behind.",
+      "notOnPage": [
+        "a black van with a red stripe, black-and-red turbine wheels and a rooftop spoiler (one show's exact van)",
+        "a long coach teetering over a cliff edge with gold sliding in the back (one film's exact ending)",
+        "a real maker's badge",
+        "guns of any kind in the van",
+        "a face on the van"
+      ],
+      "look": "Design recipe: dented faded-teal panel van at true scale, made-up trade name, driver at the wheel, side door open on monitors and a coffee machine, back ramp down.",
+      "core": "The crew's dented, rust-spotted panel van looks like it delivers carpets, but slide open the side door and it is a rolling command post with monitors, a workbench and a coffee machine, and it never starts on the first try.",
+      "variants": [
+        "Dark panel van with a roof spoiler that a soldier-of-fortune crew drives to every job",
+        "Painters' van parked outside the bank that carries the masked crew's whole plan inside",
+        "Long sixties coach with a ramp at the back that swallows the getaway cars on the mountain road"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_A-Team",
+        "https://allthetropes.org/wiki/Van_in_Black",
+        "https://en.wikipedia.org/wiki/Inside_Man",
+        "https://en.wikipedia.org/wiki/The_Italian_Job",
+        "note: one body: the faded-teal command van; nods used: the open side door on monitors and the swallowing back ramp; the black van with the red stripe is left out"
+      ]
+    },
+    "P34": {
+      "base": "creature",
+      "presentation": "A jostling crowd of eight knee-high, shaggy slate-blue creatures with long floppy ears and stubby arms and legs, all in matching tomato-red boiler suits and big brass-rimmed goggles, stacked into a wobbling tower to reach a huge red button on a console while the rest cheer, the one at the bottom caught mid-sneeze.",
+      "notOnPage": [
+        "yellow capsule-shaped bald creatures in blue dungarees and goggles (one franchise's exact henchmen)",
+        "adult henchmen in matching jumpsuits (the sixties lair technicians' lane)",
+        "a henchman hurt in a fall: the tower collapses onto a beanbag",
+        "weapons of any kind",
+        "a round capsule-shaped body with big goggles and matching overalls (one franchise's exact henchman silhouette)"
+      ],
+      "look": "Design recipe: knee-high shaggy slate-blue creatures with long floppy ears, tomato-red boiler suits, brass goggles, stacked tower reaching a big red button, bottom one sneezing.",
+      "core": "A whole horde of knee-high, goggled henchmen in matching boiler suits adores its villainous boss, cheers every scheme, carries every gadget in a wobbling line and is distracted by absolutely anything shiny.",
+      "variants": [
+        "Knee-high horde in matching boiler suits who cheer every scheme and wreck every test",
+        "Interchangeable lair henchmen in identical uniforms who all answer to the same name",
+        "Goggled lab helpers who build the boss a rocket overnight and leave a party hat on it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Minions_(Despicable_Me)",
+        "https://allthetropes.org/wiki/Mooks",
+        "note: one body: the slate-blue horde in tomato-red boiler suits; nods used: the goggles and the matching suits; the yellow capsule design and blue dungarees are left out"
+      ]
+    },
+    "P35": {
+      "base": "creature",
+      "presentation": "A real crested penguin at true scale, about knee-high, black and white with spiky yellow brow plumes and a flat, unblinking stare, a knitted lime-green tea cosy on its head as a disguise, holding a big glass cutter in one flipper beside a glass museum case with a huge blue gem inside.",
+      "notOnPage": [
+        "a penguin wearing a red rubber glove on its head (one short film's exact villain)",
+        "four penguins of graded heights saluting in a row (one cartoon's exact squad)",
+        "a speech bubble from the penguin",
+        "a pistol held in the flipper"
+      ],
+      "look": "Design recipe: knee-high crested penguin with yellow brow plumes, unblinking stare, knitted lime-green tea cosy on its head, big glass cutter, blue gem in a glass case.",
+      "core": "A silent, utterly expressionless penguin plans the museum job down to the minute, cuts the glass, takes the jewel and slides away on its belly, and nobody ever suspects a penguin.",
+      "variants": [
+        "Silent penguin lodger in an absurd disguise who rewires the inventor's gadget to steal a museum diamond",
+        "Four-penguin commando squad that salutes, plans and belly-slides through every vent",
+        "Crested penguin cat burglar who hides the loot in the aquarium's fish bucket"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Wrong_Trousers",
+        "https://en.wikipedia.org/wiki/Feathers_McGraw",
+        "https://en.wikipedia.org/wiki/The_Penguins_of_Madagascar",
+        "https://en.wikipedia.org/wiki/Penguins_of_Madagascar",
+        "note: one body: the crested penguin in a tea cosy with the glass cutter; nods used: the absurd head disguise and the museum gem; the rubber glove is left out"
+      ]
+    },
+    "P36": {
+      "base": "human",
+      "presentation": "A sharp, athletic adult agent in a long charcoal trench coat over a black tactical turtleneck and utility harness, arms folded and one eyebrow cocked, a slim red-lacquered gadget case tucked under one arm, standing back to back with the hero and pointedly facing the other way.",
+      "notOnPage": [
+        "two agents handcuffed together on one motorbike (one film's exact chase)",
+        "a romantic pose with the hero",
+        "a skin-tight catsuit",
+        "a pistol in hand"
+      ],
+      "look": "Design recipe: charcoal trench coat, black tactical turtleneck, harness, arms folded, red-lacquered gadget case, back to back with the hero.",
+      "core": "The rival agency's best operative is ordered to work with our hero, and the two spend the mission out-gadgeting, out-fighting and out-briefing each other, until the plan only works because each one's gadget covers the other's gap.",
+      "variants": [
+        "Martial-arts operative from a rival service who keeps finishing the fight before the hero arrives",
+        "Rival-bloc agent ordered to team up with the old enemy who critiques his partner's tailoring",
+        "Rival service's top agent with a codename to match the hero's, who swaps gadgets with him in every scene"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies",
+        "https://en.wikipedia.org/wiki/Wai_Lin",
+        "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E._(film)",
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)",
+        "note: one body: the rival agent in a charcoal trench coat with the red gadget case"
+      ]
+    },
+    "P37": {
+      "base": "human",
+      "presentation": "A rumpled, resourceful adult in a battered brown leather jacket over a cardigan, a phone pressed to each ear and a roll of gaffer tape hooked on one finger, standing in a half-built fake bank lobby: a painted vault door on plywood flats with bare wooden struts showing behind, a velvet-rope stanchion with its price tag still dangling and a big brass bank sign.",
+      "notOnPage": [
+        "a 1930s back room dressed as a betting parlour with a chalkboard of race odds (one film's exact set)",
+        "a real bank's logo on the fake set",
+        "a pistol"
+      ],
+      "look": "Design recipe: brown leather jacket over a cardigan, a phone at each ear, gaffer tape, plywood fake bank lobby with struts showing, price tag on the velvet-rope stanchion.",
+      "core": "Need a whole fake bank by morning? The crew's fixer knows a man for the furniture, a cousin for the signage and an actor for the doorman, and builds the whole fake set overnight, complaining about the budget the entire time.",
+      "variants": [
+        "Resourceful old-school fixer who can find anything by morning and complains about the price of all of it",
+        "Crew of extras who staff the phony betting parlour, each one knowing exactly when to cheer",
+        "Theatre props master who builds a fake gallery overnight from flats, paint and borrowed frames"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hustle_(TV_series)",
+        "https://en.wikipedia.org/wiki/The_Sting",
+        "note: one body: the fixer with two phones in the half-built plywood office"
+      ]
+    },
+    "P38": {
+      "base": "human",
+      "presentation": "A poised adult in a striking emerald evening gown with a big statement necklace, a champagne flute in one hand and, held up in the other, a black walkie-talkie lifted from the crew, giving the viewer a sly knowing smile in a pillared museum gala hall.",
+      "notOnPage": [
+        "a film star at a gala having a huge diamond necklace unclasped at her throat (one film's exact heist)",
+        "a hostage in a red jumpsuit holding a money bag (one show's exact turncoat)",
+        "a romantic pose with any crew member",
+        "a pistol"
+      ],
+      "look": "Design recipe: emerald evening gown, statement necklace, champagne flute, lifted walkie-talkie held up, sly smile, museum gala hall.",
+      "core": "The crew's mark, the glamorous target they have to fool, works out the whole con halfway through the job, and instead of calling security she demands a cut and a part in the plan.",
+      "variants": [
+        "Film-star mark who deduces the gala heist and asks to join in exchange for her silence",
+        "Hostage secretary who switches sides inside the vault and picks up a money bag",
+        "Billionaire's guest who joins the con and insists on choosing her own code name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_8",
+        "https://en.wikipedia.org/wiki/Money_Heist",
+        "note: one body: the mark in an emerald gown holding up the crew's walkie-talkie"
+      ]
+    },
+    "P39": {
+      "base": "vehicle",
+      "presentation": "A long, low midnight-blue modern luxury saloon at true car scale with tinted windows and no maker's badge, gliding down the ramp of a multistorey car park with nobody in the driver's seat and the steering wheel turning by itself, while the agent lies across the back seat holding up a big phone whose screen shows a steering wheel and arrow buttons.",
+      "notOnPage": [
+        "a black 1980s sports car with a red light sweeping back and forth across its nose (one show's exact talking car)",
+        "a silver grand tourer turning invisible on a frozen lake (one film's exact car)",
+        "a real maker's badge on the grille",
+        "guns and rockets on the car",
+        "a face on the car"
+      ],
+      "look": "Design recipe: midnight-blue modern saloon at true scale, tinted windows, empty driver's seat with the wheel turning itself, agent in the back seat holding up a phone remote, car-park ramp.",
+      "core": "The agency's sleek modern saloon drives itself while the agent steers it from a phone in the back seat, slips through a car park full of pursuers and parks perfectly, every time but the one that matters.",
+      "variants": [
+        "Dark luxury saloon the agent steers by phone from the back seat through a multistorey car park",
+        "Grand tourer that shimmers almost invisible on the ice and reappears right in front of the villain",
+        "Talking car with a sweeping light on its grille that argues with its driver about every turn"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies",
+        "https://en.wikipedia.org/wiki/Die_Another_Day",
+        "https://en.wikipedia.org/wiki/KITT",
+        "note: one body: the midnight-blue saloon steered by phone; nods used: the phone remote and the empty driver's seat; the cloaking, the red scanner light and real badges are left out"
+      ]
+    },
+    "P40": {
+      "base": "human",
+      "presentation": "A broad-shouldered, scowling adult with long dark hair tied back and stubble, sleeves rolled up, a blue-striped chef's apron over a grey henley, holding up a cast-iron frying pan like a shield while a dart bounces off it with a comic ping, a wooden spoon poking from the apron pocket.",
+      "notOnPage": [
+        "a burly convict in a white kitchen jacket with lettering across his knuckles (one family film's exact prison chef)",
+        "a long-haired man in a leather jacket mid-punch in a warehouse fight (one show's exact hitter)",
+        "a pistol in his hand",
+        "anyone hurt by the pan: henchmen land on cushions"
+      ],
+      "look": "Design recipe: broad and scowling, long hair tied back, blue-striped apron over a grey henley, frying pan up as a shield with a dart bouncing off, wooden spoon in the pocket.",
+      "core": "The crew's muscle never touches a weapon, grumbles at everyone and can end a brawl with a frying pan, and after every job he cooks the crew a perfect dinner and dares anyone to complain.",
+      "variants": [
+        "Ex-soldier hitter who dislikes firearms and fights with whatever is to hand",
+        "Fearsome prison cook who becomes the crew's protector once someone admires his marmalade",
+        "Grizzled bodyguard who holds the vault door and lays out a picnic for the hostages"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "https://en.wikipedia.org/wiki/Paddington_2",
+        "note: one body: the scowling hitter in a striped apron with the frying-pan shield"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "A stout, ruddy adult industrialist in a camel three-piece suit with a gleaming gold waistcoat and a heavy gold watch chain, tapping a long pointer on a big scale model of a bank vault on a table. Beside him the agent sits roped to a chair, rolling his eyes, while a ceiling laser rig burns a slow glowing line across the round steel vault door behind them.",
+      "notOnPage": [
+        "an agent strapped flat to a table under a cutting laser beam (one film's exact scene)",
+        "a stout red-haired man in a yellow golf sweater and cap (one film's exact villain)",
+        "a woman painted entirely gold (one film's exact image)",
+        "a grey high-collared tunic with a white cat in the lap (one film villain's exact design)",
+        "the laser aimed at a person"
+      ],
+      "look": "Design recipe: stout tycoon, camel suit, gold waistcoat and watch chain, pointer on a scale model of the vault, agent roped to a chair rolling his eyes, ceiling laser cutting the vault door.",
+      "core": "A tycoon with a golden obsession captures the agent, ties him to a chair in the vault room and explains every step of his scheme in loving detail while a ceiling laser crawls across the vault door, leaving exactly enough time for the escape.",
+      "variants": [
+        "Bullion-mad tycoon who plans to make the world's gold worthless so that his own triples in value",
+        "Aerospace magnate who builds a private launch pad to start the world over from orbit",
+        "Shipping magnate who wants the whole world to move under the sea and shows the agent the floor plans"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Auric_Goldfinger",
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)",
+        "https://en.wikiquote.org/wiki/Goldfinger_(film)",
+        "https://allthetropes.org/wiki/Evil_Gloating",
+        "https://en.wikipedia.org/wiki/Hugo_Drax",
+        "https://en.wikipedia.org/wiki/Karl_Stromberg",
+        "https://en.wikipedia.org/wiki/The_Spy_Who_Loved_Me_(film)",
+        "note: one body: the gold-waistcoated bullion tycoon with a pointer and a scale model; the laser cuts the vault door, never a person"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A towering, broad-shouldered adult henchman in a dark chauffeur's uniform buttoned too tight, standing up out of a heap of bricks with a bent lamp post draped over his shoulders, calmly dusting off one sleeve and holding up a peaked cap with a gleaming steel brim in the other hand, ready to skim it at a padlock.",
+      "notOnPage": [
+        "a black bowler hat with a steel rim worn with a black suit and white shirt (one film's exact henchman)",
+        "a giant with a mouthful of steel teeth (one film's exact henchman)",
+        "the cap thrown at a person",
+        "a henchman drawn hurt in the rubble: he gets up grumbling"
+      ],
+      "look": "Design recipe: towering giant, tight dark chauffeur's uniform, steel-brimmed peaked cap held up, bent lamp post on his shoulders, dusting off his sleeve.",
+      "core": "The villain's enormous, silent bodyguard carries one trick accessory, throws it with perfect aim at locks and ropes, and walks out of every crash, collapse and fall, dusts off his sleeves and keeps coming.",
+      "variants": [
+        "Silent giant in a chauffeur's uniform whose steel-brimmed cap slices a rope clean through and comes back like a boomerang",
+        "Seven-foot giant with a steel jaw guard who survives every fall and is quietly won over by a kind friend",
+        "Parody bodyguard who knocks out the light switch with a thrown shoe and then has to hop across the room to fetch it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oddjob",
+        "https://en.wikipedia.org/wiki/Jaws_(James_Bond)",
+        "https://en.wikipedia.org/wiki/List_of_Austin_Powers_characters",
+        "note: one body: the giant in a chauffeur's uniform with the steel-brimmed peaked cap; the bowler and the steel teeth are left out"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "An older adult spymaster in a dark three-piece suit, a pipe in one hand, standing in a dim briefing room before a big wall screen showing the mission target, sliding a thick dossier with a red diagonal band across the briefing table toward the viewer, a red telephone beside it. Behind him a padded leather door studded with brass.",
+      "notOnPage": [
+        "a glass dome lowered over two people at the desk (one show's exact gadget)",
+        "a wheelchair-using official in an office inside a double-decker bus (one show's exact spymaster)",
+        "an emblem resembling a real intelligence service",
+        "a pistol on the desk"
+      ],
+      "look": "Design recipe: older spymaster, dark three-piece suit, pipe, big briefing-room screen, red telephone, red-banded dossier slid across the table, padded studded door behind.",
+      "core": "The head of the agency briefs the agent in a dim briefing room behind a padded door, in front of the big screen, lays out an impossible mission in three curt sentences, and pretends not to care whether the agent comes back.",
+      "variants": [
+        "Pipe-smoking ex-admiral who sends the agent off with three curt sentences",
+        "Kindly elderly head of an international agency who briefs both partners at a round table",
+        "Irascible chief who runs the agency from a new hideout every week, a moving bus among them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/M_(James_Bond)",
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/Alexander_Waverly",
+        "https://en.wikipedia.org/wiki/Mother_(The_Avengers)",
+        "https://en.wikipedia.org/wiki/The_Avengers_(TV_series)",
+        "note: one body: the pipe-holding spymaster at the leather desk with the padded door; the moving office stays a variant"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "A poised adult secretary in a powder-blue twinset and pencil skirt with a big lacquered sixties hairdo and cat-eye glasses, standing guard beside a padded leather door studded with brass, holding up a mission folder and a plane ticket toward the viewer with a knowing look, a hat stand beside her.",
+      "notOnPage": [
+        "romantic poses, flirting and a kiss on the cheek",
+        "a hat tossed from across the room onto the hat stand by the agent (one film series' exact running gag)",
+        "a tall silent blonde in a mini-dress standing beside a wheelchair (one show's exact assistant)",
+        "a pistol in the desk drawer"
+      ],
+      "look": "Design recipe: powder-blue twinset, pencil skirt, lacquered hairdo, cat-eye glasses, standing guard by the padded door, mission folder and ticket held up.",
+      "core": "The spymaster's unflappable secretary has typed up the mission, booked the flight and packed the right gadget before the agent walks in, and stays one dry remark ahead of him all day.",
+      "variants": [
+        "Dry gatekeeper secretary who has the ticket booked before the briefing starts",
+        "Silent towering assistant who never says a word and handles intruders herself",
+        "Former field officer guarding the padded door who corrects the agent's mission plan in red ink"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miss_Moneypenny",
+        "https://en.wikipedia.org/wiki/Mother_(The_Avengers)",
+        "note: one body: the twinset secretary at the typewriter holding up the folder and the ticket"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A tall, rigid adult police chief in a dark double-breasted suit, his left eye squeezed shut in a huge twitch drawn with motion lines, both hands snapping a pencil in half over a heap of broken pencils at his feet beside an empty jewel case at the crime scene, while a scorched message curls on the floor with a wisp of smoke.",
+      "notOnPage": [
+        "a grey-haired chief in a dark suit menacing a portrait of his inspector (one film series' exact gag)",
+        "a short balding chief in a trench coat hiding behind a newspaper (one cartoon's exact police chief)",
+        "a straitjacket, an asylum cell",
+        "any weapon"
+      ],
+      "look": "Design recipe: tall rigid chief, dark double-breasted suit, huge eye twitch with motion lines, pencil snapping in both hands, heap of broken pencils by an empty jewel case, scorched smoking message on the floor.",
+      "core": "A once-brilliant police chief whose career is being ruined by his most catastrophic inspector develops an eye twitch, then a full-body tremor, every time that inspector solves a case by accident and takes the credit.",
+      "variants": [
+        "Chief inspector whose eye twitches every time his bungling officer's name is mentioned",
+        "Moody police chief whose self-destructing mission briefs always go off in his own face",
+        "Rigid head of detectives who keeps a jar of snapped pencils, one for every case his bungler solved"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Pink_Panther_Strikes_Again",
+        "https://en.wikipedia.org/wiki/Inspector_Gadget",
+        "note: one body: the rigid chief in a dark suit with the twitch and the snapped pencils"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A portly, round-faced adult night guard in a too-tight grey uniform tunic and peaked cap, a big ring of keys at his belt, standing with his eyes squeezed shut and one hand clapped over them, a chocolate bar held up in the other hand, while behind him a crew member tiptoes past wheeling a crate on a trolley.",
+      "notOnPage": [
+        "a stout sergeant in a grey-green wartime army uniform and field cap (one show's exact guard)",
+        "any wartime insignia",
+        "a rifle on his shoulder",
+        "the guard knocked out: he is awake and choosing not to see"
+      ],
+      "look": "Design recipe: portly guard, too-tight grey tunic, peaked cap, key ring, eyes shut with a hand over them, chocolate bar held up, crew tiptoeing past.",
+      "core": "The portly night guard sees the crew tunnel past, hears the drill and knows exactly what is happening, and announces, loudly and with his eyes shut, that he sees nothing, because the crew brought chocolate.",
+      "variants": [
+        "Portly camp sergeant who sees nothing as long as the pastries keep coming",
+        "Museum night guard who switches the alarm off because it keeps going off for no reason",
+        "Bank guard who dozes on his stool and dreams through the whole break-in"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hogan%27s_Heroes_characters",
+        "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+        "note: one body: the portly night guard in a grey tunic with his hand over his eyes"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "A stout, red-faced adult sheriff in a tan uniform shirt and a wide-brimmed campaign hat, leaning out of the window of a dented two-tone patrol car with a roof light, shaking his fist and bellowing, as the car's passenger door falls off behind him on a dusty dirt road.",
+      "notOnPage": [
+        "a black-and-gold sports car with a golden bird on the bonnet (one film's exact getaway car)",
+        "an orange car with a flag on the roof and a big number on the doors (one show's exact car)",
+        "a basset hound riding in the patrol car (one show's exact sheriff's dog)",
+        "a gun drawn"
+      ],
+      "look": "Design recipe: stout red-faced sheriff, tan shirt, campaign hat, dented two-tone patrol car, fist shaking from the window, a door falling off.",
+      "core": "A bellowing small-town sheriff in a patrol car chases the getaway driver across county lines, through barns and over washed-out bridges, refusing to accept that the car is faster, the driver smarter and his jurisdiction ended two counties ago.",
+      "variants": [
+        "Red-faced county sheriff who chases a bootlegger's car across three state lines with his hapless son beside him",
+        "Giggling small-town sheriff who loves a hot pursuit and ends every chase in the creek",
+        "Retired sheriff who still drives the old patrol car and still swears he will catch them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smokey_and_the_Bandit",
+        "https://en.wikipedia.org/wiki/Rosco_P._Coltrane",
+        "https://en.wikipedia.org/wiki/The_Dukes_of_Hazzard",
+        "note: one body: the red-faced sheriff in a campaign hat leaning out of a dented patrol car"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "A poised adult insurance investigator in a belted grey coat with a short dark bob and reading glasses pushed up into her hair, a slim briefcase of claim files at her feet, seated at a chessboard in a gallery and moving a black knight with a calm smile, while across the board a gentleman thief in a dinner jacket frowns at the position.",
+      "notOnPage": [
+        "a chess game played as a romantic seduction (one film's exact scene)",
+        "a blonde in chic sixties couture with a big floppy hat (one film's exact investigator)",
+        "a kiss across the board",
+        "a gun on the table"
+      ],
+      "look": "Design recipe: poised investigator, belted grey coat, short dark bob, claim-file briefcase, moving a knight at a chessboard, frowning gentleman thief opposite.",
+      "core": "The insurance company's sharpest investigator knows exactly who stole the painting, cannot prove it, and accepts the gentleman thief's invitation to a game of chess, where both of them play for a confession.",
+      "variants": [
+        "Chic insurance investigator who invites the gentleman thief to chess to read his face",
+        "Gallery security consultant who poses as a burglar to test the owner's alarms",
+        "Elderly claims adjuster who has followed the same thief for thirty years and keeps a scrapbook of his jobs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1968_film)",
+        "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+        "note: one body: the bobbed investigator in a grey coat at the chessboard"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A heavy-set, sleek adult high roller in a white dinner jacket and black bow tie, seated at a green baize casino table behind a tall stack of chips, rattling a pair of big oversized dice in one fist with a smug smile, while on the balcony above him an accomplice peers at the agent's cards through opera glasses.",
+      "notOnPage": [
+        "a black eyepatch on a man in a white dinner jacket aboard a yacht (one film's exact villain)",
+        "a scarred eye weeping blood (one film's exact villain)",
+        "a woman painted gold",
+        "a gun on the table"
+      ],
+      "look": "Design recipe: sleek high roller, white dinner jacket, green baize table, tall chip stack, big dice rattled in one fist, accomplice with opera glasses on the balcony.",
+      "core": "The villain holds court at the casino's top table in a dinner jacket, wins every hand with a spotter on the balcony and loaded dice in his pocket, and cannot bear to lose even when the agent beats him fair and square.",
+      "variants": [
+        "Silver-haired yachtsman who wins at the baccarat table with a spotter on the balcony",
+        "Pale banker who gambles his organisation's money at the card table and must win it back by dawn",
+        "Exiled prince who plays backgammon with loaded dice and cannot believe the agent rolled double sixes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thunderball_(film)",
+        "https://en.wikipedia.org/wiki/Emilio_Largo",
+        "https://en.wikipedia.org/wiki/Le_Chiffre",
+        "https://en.wikipedia.org/wiki/Octopussy",
+        "https://en.wikipedia.org/wiki/Goldfinger_(film)",
+        "note: one body: the white-jacketed high roller with the oversized dice; no eyepatch"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A short, square-built adult second-in-command in a severe slate-grey high-collared tunic with brass buttons and a ruler-straight black bob, a clipboard under one arm, standing on one foot with the other sturdy lace-up shoe raised toward the viewer, its toe cap sprung open on a big coil spring with a red rubber plunger on the end. She scowls.",
+      "notOnPage": [
+        "a blade springing out of the toe of a shoe (one film's exact weapon)",
+        "a woman in a dark military uniform with her hair in a tight bun shouting orders (one parody's exact lieutenant)",
+        "a maid's uniform disguise (one film's exact finale)",
+        "a dagger, a gun, anything poisoned"
+      ],
+      "look": "Design recipe: short square-built officer, slate-grey high-collared tunic, ruler-straight black bob, clipboard, one shoe raised with its toe cap sprung open on a coil and plunger.",
+      "core": "The organisation's iron-willed colonel of operations runs the training camp, barks orders at the henchmen and settles every argument with one trick shoe whose toe cap springs out on a coil.",
+      "variants": [
+        "Stony colonel whose spring-loaded shoe pins the agent's coat tail to the floor",
+        "Barking parody lieutenant who shouts every order twice and salutes the boss even after he leaves the room",
+        "Training-camp commandant who times the henchmen with a big stopwatch and quietly cheats on her own record"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rosa_Klebb",
+        "https://en.wikipedia.org/wiki/From_Russia_with_Love_(film)",
+        "https://en.wikipedia.org/wiki/List_of_Austin_Powers_characters",
+        "note: one body: the bobbed officer in a slate-grey tunic with the spring-out toe cap; the blade is replaced by a plunger"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "A genial adult overseer in a cream linen summer suit and a straw boater, holding up a china teacup and saucer with a warm smile, while behind him a giant white balloon taller than a man bounces across a garden path between pastel Italianate cottages.",
+      "notOnPage": [
+        "a dark blazer with a long striped scarf, a black umbrella and a round globe chair together (one show's exact overseer)",
+        "a penny-farthing bicycle badge (one show's exact emblem)",
+        "the balloon smothering anyone: it only blocks the path",
+        "bars, cells and guards with weapons: the village is pretty and polite"
+      ],
+      "look": "Design recipe: genial overseer, cream linen suit, straw boater, teacup held up, giant white balloon bouncing on the path behind, pastel cottages.",
+      "core": "The smiling administrator of a picture-perfect seaside village, where everyone is known by a number, offers the newest resident tea, a free newspaper and every comfort, and asks, very politely, for just a little information.",
+      "variants": [
+        "Twinkly village chairman who offers tea and asks only for a little information",
+        "Brisk new overseer, replaced every week, who swears this week's plan will crack the resident",
+        "Soft-spoken showrunner who controls the weather of a too-perfect seaside town from a console in the sky"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Prisoner",
+        "https://en.wikiquote.org/wiki/The_Prisoner",
+        "https://en.wikipedia.org/wiki/Rover_(The_Prisoner)",
+        "https://en.wikipedia.org/wiki/The_Truman_Show",
+        "note: one body: the boater-wearing overseer with a teacup; nod used: the giant bouncing balloon; the scarf, umbrella and globe chair are left out"
+      ]
+    },
+    "N12": {
+      "base": "human",
+      "presentation": "A precise adult treasurer in a grey pinstripe three-piece suit, half-moon reading glasses and a pencil behind one ear, standing in a lair control room and holding up a long adding-machine tape that unspools across the floor to his shoes, frowning at the total. Behind him a big chalkboard lists the costs of a volcano, a monorail and a shark tank.",
+      "notOnPage": [
+        "a man in a dark suit with a black eyepatch and a sly grin (one parody's exact second-in-command)",
+        "a monocled aristocrat in a black uniform beside a dim henchman (one show's exact villain duo)",
+        "a real company's logo on the front company",
+        "a gun"
+      ],
+      "look": "Design recipe: grey pinstripe suit, reading glasses, pencil behind the ear, adding-machine tape unspooling to the floor, chalkboard of lair costs behind.",
+      "core": "The evil organisation's treasurer counts the cost of every doomsday scheme in the lair's control room, argues with the boss over the price of sharks, and keeps the legitimate front company more profitable than any ransom.",
+      "variants": [
+        "Stiff aristocratic vice president of public relations and terror whose hapless henchman keeps embarrassing him",
+        "Smooth chairman of the villain's legitimate front company who points out it already earns billions",
+        "Harried lair bookkeeper who invoices the hero for every door he blows open"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Get_Smart",
+        "https://en.wikipedia.org/wiki/List_of_Austin_Powers_characters",
+        "note: one body: the pinstriped manager with the adding-machine tape"
+      ]
+    },
+    "N13": {
+      "base": "human",
+      "presentation": "A lanky adult rival agent in a wide-brimmed plum fedora pulled low and a plum belted trench coat with the collar up, crouched at a door and balancing a big glue pot over it, while on the other side of the same door the hero in an identical mustard coat and fedora balances his own glue pot. Both grin.",
+      "notOnPage": [
+        "two spies with long beak-shaped faces, one all in white and one all in black (one magazine's exact spies)",
+        "a short man in black with a tall hat and a tall woman in a long black dress (one cartoon's exact spy pair)",
+        "round black bombs with fuses that hurt anyone: traps end in soot, glue and pratfalls",
+        "a gun"
+      ],
+      "look": "Design recipe: lanky rival agent, plum fedora pulled low, plum belted trench coat, glue pot over the door, the hero's identical mustard outfit on the other side.",
+      "core": "The enemy agency's agent is the hero's exact opposite number, with the same hat, the same briefcase and the same plans, and every booby trap one of them sets for the other is answered in kind, so the score stays even until the last panel.",
+      "variants": [
+        "Rival agent in reverse colours who answers every booby trap with an identical one",
+        "Pair of bumbling enemy spies in long dark coats who disguise themselves badly and fall into their own traps",
+        "Rival from the enemy embassy who copies the hero's gadgets, always one model behind"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spy_vs._Spy",
+        "https://en.wikipedia.org/wiki/Boris_Badenov_and_Natasha_Fatale",
+        "note: one body: the plum-coated mirror rival with a glue-pot trap"
+      ]
+    },
+    "N14": {
+      "base": "human",
+      "presentation": "A stout, unsmiling adult crime boss in a heavy grey pinstripe double-breasted suit, a homburg hat and spats, seated at a card table in a wood-panelled private train carriage, clutching a fanned hand of cards and glaring over them, a thick black ledger open at his elbow and a brick-like bodyguard standing behind him with his arms folded.",
+      "notOnPage": [
+        "a 1930s banker-gangster with a limp walking the club car of a streamlined train (one film's exact villain)",
+        "a car pushed over a cliff by mobsters (one film's exact scene)",
+        "guns in anyone's hands",
+        "a real crime family's name"
+      ],
+      "look": "Design recipe: stout unsmiling crime boss, grey pinstripe double-breasted suit, homburg, spats, fanned cards, black ledger, bodyguard with folded arms, train carriage.",
+      "core": "A humourless crime boss who cheats at cards and never forgets a slight becomes the crew's mark, and his pride, more than his greed, is the lever that makes him bet everything on a fake.",
+      "variants": [
+        "Humourless banker-gangster who cheats at poker on his private train and swears revenge on whoever out-cheats him",
+        "Mountain crime boss who blocks the crew's road with a lorry because foreign thieves on his turf are an insult",
+        "Racecourse kingpin who bets his whole fortune to win back one public embarrassment"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Sting",
+        "https://en.wikipedia.org/wiki/The_Italian_Job",
+        "note: one body: the homburg-wearing crime boss at the card table on his private train"
+      ]
+    },
+    "N15": {
+      "base": "creature",
+      "presentation": "A real-shaped grey shark, longer than a person, with a pale belly, swimming in a big glass-walled tank and wearing a chunky copper-and-teal laser rig strapped to its head on a harness. A bright red beam from the rig cuts a glowing line across the round steel vault door beside the tank while the shark glances proudly toward an off-panel boss.",
+      "notOnPage": [
+        "a grey shark with a black laser on its head beside a bald villain and a hairless cat (one parody's exact lair)",
+        "a sliding floor that drops someone into the tank (one film's exact trap)",
+        "the laser aimed at a person",
+        "a shark biting anyone, jaws over a victim"
+      ],
+      "look": "Design recipe: real-shaped grey shark in a glass tank, chunky copper-and-teal head laser on a harness, red beam cutting the vault door, proud glance toward the boss.",
+      "core": "The villain's prize shark circles the lair's glass tank with a chunky laser rig strapped to its head, longing to prove itself to the boss, and its beam keeps melting the wrong thing.",
+      "variants": [
+        "Great grey shark in a round tank whose head-mounted laser always melts the wrong thing",
+        "Grumpy substitute fish fitted with the laser because the sharks were held up at customs",
+        "Pair of tank sharks whose lasers point in opposite directions and who argue over which is the boss's favourite"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery",
+        "https://en.wikipedia.org/wiki/Dr._Evil",
+        "https://en.wikipedia.org/wiki/Thunderball_(film)",
+        "https://en.wikipedia.org/wiki/Karl_Stromberg",
+        "note: one body: the grey tank shark with a copper-and-teal laser rig; nod used: the head-mounted laser; the parody's exact set-up and the trapdoor are left out"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A crew of four adult lair technicians in matching orange jumpsuits with big white stencilled numbers on their backs and white cloth caps, seated in a row at blinking consoles with huge levers under a giant countdown clock, one of them pressing an enormous red button with both hands while the others watch politely.",
+      "notOnPage": [
+        "an octopus emblem on any uniform (one film franchise's exact villain organisation symbol)",
+        "knee-high capsule-shaped henchmen in overalls and goggles (one franchise's exact henchmen)",
+        "a technician hurt in a blast: they duck behind the consoles",
+        "guns slung on the crew"
+      ],
+      "look": "Design recipe: row of orange-jumpsuited technicians, big stencilled numbers on their backs, white caps, blinking consoles, huge levers, giant countdown clock, one pressing the big red button with both hands.",
+      "core": "The villain's uniformed lair staff sit in rows at the blinking consoles of the hollow volcano, press the big buttons on command and run the countdown with total professionalism, right up until somebody asks what the self-destruct switch does.",
+      "variants": [
+        "Orange-jumpsuited volcano crew who run the countdown and stop for tea on schedule",
+        "Lair technician who has pressed the same button for twenty years and finally asks what it does",
+        "Shift supervisor with a clipboard who files a complaint about the boss's self-destruct switch"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)",
+        "https://allthetropes.org/wiki/Elaborate_Underground_Base",
+        "https://allthetropes.org/wiki/Mooks",
+        "note: one body: the orange-jumpsuited crew of four at the consoles"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A lanky adult tech billionaire in a bright tangerine oversized hoodie, baggy grey trousers, spotless white high-top trainers and a flat-brimmed cap worn backwards, holding up a glossy black device toward the viewer on a keynote stage. Behind him a giant screen shows the same device beside a big red countdown, and he is half turned away, covering his eyes with his free hand as a scuffle breaks out at the edge of the stage.",
+      "notOnPage": [
+        "a man in a sideways cap beside a bodyguard on curved running-blade legs (one film's exact villain and henchwoman)",
+        "a grey-haired man in a black collarless suit before a wall of news screens (one film's exact media mogul)",
+        "a real phone maker's logo on the device",
+        "a gun in anyone's hand"
+      ],
+      "look": "Design recipe: tangerine oversized hoodie, backwards flat-brimmed cap, white high-tops, glossy device held up on a keynote stage, red countdown screen behind, free hand over his eyes.",
+      "core": "A tech billionaire in a backwards cap unveils his doomsday plan on a keynote stage as a free gadget for the whole world, then covers his eyes and hides behind his bodyguard the moment anyone throws a punch nearby.",
+      "variants": [
+        "Hoodie-wearing tech billionaire who gives everyone a free phone card with a sinister update",
+        "Media mogul who writes tomorrow's headline first and then arranges the crisis to match it",
+        "Wellness-app founder whose doomsday plan has a free trial and a cancellation page nobody can find"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service",
+        "https://en.wikipedia.org/wiki/Tomorrow_Never_Dies",
+        "note: one body: the hoodie-and-cap founder on a keynote stage; the media mogul and the running-blade bodyguard are left out"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A trim adult casino owner in a charcoal suit with an open collar and no tie, slicked-back silver hair, arms folded, standing in a dark control room before a towering grid of glowing security monitors with a phone headset clipped over one ear. Every monitor shows the same calm, untouched vault, while through the doorway behind him two crew members wheel away a cash cart.",
+      "notOnPage": [
+        "a stern dark-haired man in a black suit and black shirt beside a hotel fountain (one film's exact casino owner)",
+        "a brash older man in a white suit opening a gold-trimmed tower (one film's exact casino mogul)",
+        "a real casino's name, fountain show and skyline landmark",
+        "casino guards with drawn guns"
+      ],
+      "look": "Design recipe: charcoal open-collar suit, silver slicked hair, folded arms, headset, towering monitor wall all showing the calm vault, crew wheeling a cash cart behind him.",
+      "core": "The owner of the city's grandest casino runs it from a towering wall of security monitors, knows every card counter by name, and is so sure his vault is unbeatable that he watches the robbery live and calls it a glitch.",
+      "variants": [
+        "Cold casino owner who watches the vault feed while the crew loops the footage",
+        "Flashy resort mogul who opens a new tower with a computer that reads every gambler's pulse",
+        "Ruthless owner who bars the hero from every table in town and keeps a file on his friends"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+        "https://en.wikipedia.org/wiki/Ocean%27s_Thirteen",
+        "note: one body: the charcoal-suited owner at the monitor wall; the white-suited resort showman is left out"
+      ]
+    },
+    "N19": {
+      "base": "human",
+      "presentation": "A sharp adult insurance investigator in a long camel trench coat over a slim dark suit, a leather document case under one arm, crouched beside an empty museum pedestal and holding a big folding magnifier over a folded thank-you card left on top. A numbered yellow evidence marker stands on the floor beside the pedestal.",
+      "notOnPage": [
+        "a woman in a sleek evening gown arm in arm with a billionaire at a museum (one film's exact investigator and thief)",
+        "a woman in a black leotard threading through a red laser grid (one film's exact investigator scene)",
+        "romantic poses with the thief",
+        "handcuffs on anyone"
+      ],
+      "look": "Design recipe: camel trench coat, slim dark suit, document case, crouched at an empty pedestal with a folding magnifier over a thank-you card, yellow evidence marker.",
+      "core": "The insurance company's best investigator turns up at every crime scene with a folding magnifier and a knowing smile, reconstructs the crew's whole plan correctly, and arrives exactly one step after they have gone.",
+      "variants": [
+        "Former colleague of the crew's leader who now chases them for the insurance company",
+        "Poised investigator who sketches every suspect and always arrives one exit too late",
+        "Claims assessor who tracks a stolen painting across three countries by its policy number"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+        "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)",
+        "https://en.wikipedia.org/wiki/Entrapment_(film)",
+        "note: one body: the camel-coated investigator at the empty pedestal; the romance plots of two anchors are left out"
+      ]
+    },
+    "N20": {
+      "base": "human",
+      "presentation": "A solid adult federal agent in a sensible grey suit, a loosened tie and a wool overcoat, holding open a badge wallet in one hand and a chunky handheld tracking receiver with a stubby antenna in the other, its screen showing a big blinking dot. A thick case file is wedged under his arm, one eyebrow is raised, and a paper bag with a pastry has been balanced on top of the file.",
+      "notOnPage": [
+        "a bespectacled sixties agent in a grey raincoat and hat clutching a heavy briefcase (one film's exact agent)",
+        "a real federal agency's initials on a jacket, cap and badge",
+        "a gun drawn",
+        "handcuffs on the informant"
+      ],
+      "look": "Design recipe: grey suit, loosened tie, wool overcoat, badge wallet open, tracking receiver with a blinking dot, case file with a pastry bag on top.",
+      "core": "A by-the-book federal agent supervises a charming convict who works off his sentence on the agent's cases, checks the tracking anklet's signal twice a day, and keeps getting talked into the convict's schemes anyway.",
+      "variants": [
+        "Family-man federal agent whose convict consultant already knows his favourite restaurant",
+        "Weary fraud specialist who chases a young impostor across the country and then hires him",
+        "Brisk supervisor who keeps a forger on a two-mile radius and checks the map every five minutes"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Collar_(TV_series)",
+        "https://en.wikipedia.org/wiki/Neal_Caffrey",
+        "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can",
+        "note: one body: the grey-suited agent with the tracking receiver; the sixties raincoat agent is left out"
+      ]
+    },
+    "N21": {
+      "base": "human",
+      "presentation": "A capable adult police negotiator in shirtsleeves rolled to the elbow, a loosened tie and a navy police windbreaker slung over the shoulders, pressing an old corded phone to one ear with its long curly cord looping across a folding field table covered in a bank floor plan and an open pizza box. Behind her stand patrol cars with flashing lights and a stone bank front with a hand-lettered sign in its window reading MORE PIZZA.",
+      "notOnPage": [
+        "an inspector in a dark leather jacket inside a white command tent facing robbers in red jumpsuits and painted masks (one show's exact siege)",
+        "a sweating sergeant in a short-sleeved white shirt waving his arms at a chanting crowd (one film's exact siege scene)",
+        "a line of officers with guns raised at the bank doors",
+        "hostages tied up"
+      ],
+      "look": "Design recipe: rolled shirtsleeves, loosened tie, navy windbreaker over the shoulders, corded phone with a long curly cord, field table with a floor plan and pizza box, patrol cars and a bank window sign.",
+      "core": "The police negotiator runs the siege from a folding table behind the barricades with an old corded phone, and spends every call trying to work out why the robbers keep ordering pizza instead of making demands.",
+      "variants": [
+        "Unflappable inspector who runs the siege from a command tent and slowly realises the robbers planned for her",
+        "Dapper detective on his biggest case who is sure the robbers want something other than money",
+        "Sweating veteran sergeant who negotiates through a megaphone while the crowd cheers the robbers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Money_Heist",
+        "https://en.wikipedia.org/wiki/Inside_Man",
+        "https://en.wikipedia.org/wiki/Dog_Day_Afternoon",
+        "note: one body: the shirtsleeved negotiator at the barricade table; the romance in one anchor is left out"
+      ]
+    },
+    "N22": {
+      "base": "human",
+      "presentation": "A stocky, square-jawed adult inspector in a long belted dark-green raincoat with the collar turned up and a grey flat cap jammed low, mid-sprint across a rooftop with the coat flying behind him, a leather satchel bursting with arrest warrants bouncing at his hip and a pair of oversized handcuffs swinging from one fist. A picture postcard is tucked into the band of his cap.",
+      "notOnPage": [
+        "a tan trench coat with a brown hat over a brown suit and a thick-browed square face (one anime's exact inspector)",
+        "a blue-blazered agent chasing a woman in a long red coat and a red wide-brimmed hat (one cartoon's exact pursuer and thief)",
+        "a gun drawn during the chase",
+        "a real international police agency's emblem"
+      ],
+      "look": "Design recipe: dark-green belted raincoat, collar up, grey flat cap, satchel of warrants, oversized handcuffs swinging, mid-sprint on a rooftop, postcard tucked in the cap.",
+      "core": "An international police inspector has made catching one master thief his life's work, chases the thief across every border with a satchel of warrants, and is the only person on earth who truly admires the thief's craft.",
+      "variants": [
+        "Stocky international inspector who has chased the same gentleman thief around the world for decades",
+        "Young detective who tracks the thief by reading the old novels the thief admires",
+        "Dashing inspector recruited by a secret detective agency after the thief embarrasses him one time too many"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lupin_the_Third",
+        "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+        "https://en.wikipedia.org/wiki/Carmen_Sandiego_(TV_series)",
+        "note: one body: the green-raincoat inspector; the anime anchor's tan trench coat and brown hat are deliberately avoided"
+      ]
+    },
+    "N23": {
+      "base": "human",
+      "presentation": "A lithe adult thief in a fitted black roll-neck, slim black trousers and soft black slippers, a cream silk scarf at the throat, balanced on one leg in a dancer's stretch beside a marble pedestal, holding up a jewelled golden egg in one black-gloved hand. A chalkboard behind him shows two names with rows of tally marks.",
+      "notOnPage": [
+        "a lithe man in a black bodysuit dancing between red laser beams in a villa hallway (one film's exact scene)",
+        "a woman in fitted black leaving a carved bishop chess piece as a calling card (one film's exact rival thief)",
+        "a real jeweller's name on the egg",
+        "romance with any crew member"
+      ],
+      "look": "Design recipe: black roll-neck, black slippers, cream silk scarf, one-legged dancer's stretch at a pedestal, jewelled egg in a gloved hand, tally-mark chalkboard behind.",
+      "core": "A gentleman thief with a lakeside villa, a bruised ego and nothing to prove except that he is the best challenges the crew to steal the same priceless jewelled egg, and bets their whole debt on the result.",
+      "variants": [
+        "Baron-thief who challenges the crew to steal a jewelled egg to settle their debt",
+        "Rival thief who beats the crew to the prize and leaves one of them holding the empty case",
+        "Retired master thief who returns from his villa because a newspaper called the crew the best"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean%27s_Twelve",
+        "https://en.wikipedia.org/wiki/Red_Notice_(film)",
+        "note: one body: the black-clad baron-thief with the jewelled egg; the laser-dance scene and the bishop calling card are left out"
+      ]
+    },
+    "N24": {
+      "base": "human",
+      "presentation": "A round, earnest adult security officer in a pale-blue short-sleeved uniform shirt with a big shoulder patch, a too-big peaked cap and a utility belt crammed with a torch, a radio and a whistle, gliding upright on a two-wheeled stand-up scooter with a little orange flag on a pole. He holds up one hand in a stop gesture toward a jumpsuited figure fleeing with a sack.",
+      "notOnPage": [
+        "a moustached guard in a white shirt and navy tie on a stand-up scooter in a shopping mall at Christmas (one film's exact mall cop)",
+        "a real scooter maker's logo",
+        "a pistol on the belt",
+        "a joke about the guard's weight"
+      ],
+      "look": "Design recipe: pale-blue security shirt, big shoulder patch, too-big peaked cap, crammed utility belt, two-wheeled stand-up scooter with an orange flag, hand raised in a stop gesture.",
+      "core": "The shopping centre's most dedicated security officer patrols on a two-wheeled stand-up scooter, treats every shift like a police academy exam, and is the only one still inside when the heist begins.",
+      "variants": [
+        "Earnest mall cop who becomes the only hope when a gang takes over the centre on the busiest shopping day",
+        "Puffed-up head of mall security who is sure the police detective is stealing his case",
+        "Museum night guard on an electric cart who knows every alarm and trusts none of the visitors"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paul_Blart:_Mall_Cop",
+        "https://en.wikipedia.org/wiki/Observe_and_Report",
+        "note: one body: the pale-blue mall cop on a two-wheeled scooter; the anchor's white shirt and tie are left out"
+      ]
+    },
+    "N25": {
+      "base": "human",
+      "presentation": "A portly adult bank director in a double-breasted pinstriped suit with a silk pocket square and a heavy gold watch chain, red-faced and puffed up mid-speech, one finger raised heroically and the other arm clutching a fat ring of vault keys to his chest. Behind him a round steel vault door stands open and a crew member in a jumpsuit is quietly walking past with a sack.",
+      "notOnPage": [
+        "a balding man in a white shirt and loosened tie among robbers in red jumpsuits (one show's exact hostage director)",
+        "an elderly silver-haired chairman beside a fixer in a cream suit (one film's exact pair)",
+        "hostages tied up, gagged and threatened",
+        "a gun pointed at him"
+      ],
+      "look": "Design recipe: portly, pinstriped double-breasted suit, gold watch chain, red-faced speech pose with a raised finger, ring of vault keys, open vault door and a crew member walking past.",
+      "core": "The pompous director of the bank is locked in with the crew when the heist begins, and spends the whole job drafting heroic escape plans that never get past the first corridor.",
+      "variants": [
+        "Mint director stuck inside with the robbers who keeps planning an uprising among the staff",
+        "Elderly founder of the bank who panics about one safe deposit box far more than the vault",
+        "Branch manager who negotiates with the crew for a bigger share of the credit"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Money_Heist",
+        "https://en.wikipedia.org/wiki/Inside_Man",
+        "note: one body: the pinstriped would-be hero with the vault keys; the hostage menace of both anchors is left out"
+      ]
+    },
+    "N26": {
+      "base": "human",
+      "presentation": "An imperious older adult agency director in a sharp tailored plum skirt suit with big padded shoulders, a string of pearls and a silver bouffant, standing at the head of a long briefing-room table and pointing a cocktail glass like a baton at a big wall screen showing a mission map, one eyebrow arched at the agents seated below her.",
+      "notOnPage": [
+        "a short-haired silver woman in a dark trouser suit behind a desk in a grey government office (one film series' exact spy chief)",
+        "a woman with a dark bob in a sixties skirt suit at a desk under an agency acronym sign (one cartoon's exact agency head)",
+        "a swaying, slurring drunk pose: the glass is a prop",
+        "a real agency's initials on the screen"
+      ],
+      "look": "Design recipe: plum padded-shoulder skirt suit, pearls, silver bouffant, head of the briefing-room table, cocktail glass pointed like a baton at a mission map.",
+      "core": "The head of the agency briefs her agents with a cocktail glass in one hand and an insult ready in the other, treats every mission as a line in her budget, and is right about the mission every single time.",
+      "variants": [
+        "Vain agency head who schemes to save money on every mission and blames her agents for the results",
+        "Silver-haired chief who calls her star agent a relic of the old war and then sends him in anyway",
+        "Brash deputy director who gives the earpiece analyst a frumpy cover and a field promotion in the same week"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Archer_characters",
+        "https://en.wikiquote.org/wiki/GoldenEye",
+        "https://en.wikipedia.org/wiki/Spy_(2015_film)",
+        "note: one body: the plum-suited boardroom director with the cocktail-glass pointer"
+      ]
+    },
+    "N27": {
+      "base": "human",
+      "presentation": "A lanky young adult villain in a shiny lime-green zip-up tracksuit, thick black-framed glasses and spiky gelled hair, standing in the doorway of a high-tech lair and holding up a chunky homemade gadget with a fat purple barrel and a glowing tip aimed at a vault door, smirking while a phone buzzes in his other hand.",
+      "notOnPage": [
+        "a bowl-cut young man in an orange tracksuit and glasses (one film's exact junior villain)",
+        "a sulky teenager in dark clothes beside a bald villain in a grey suit (one parody's exact villain's son)",
+        "the gadget aimed at a person",
+        "a real sportswear logo on the tracksuit"
+      ],
+      "look": "Design recipe: lime-green shiny tracksuit, thick black glasses, spiky gelled hair, chunky purple homemade gadget with a glowing tip aimed at a vault door, buzzing phone.",
+      "core": "A young upstart villain in a shiny zip-up tracksuit steals something enormous just to be taken seriously, runs his lair from a gaming chair, and still has to ask his parent for the money.",
+      "variants": [
+        "Upstart villain in a tracksuit who steals a famous monument to show up the older villain",
+        "Resentful villain's son who keeps asking why the hero is not simply locked in a cupboard",
+        "Gamer-villain who runs his heist with a drone and quits when he starts losing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Despicable_Me",
+        "https://en.wikipedia.org/wiki/List_of_Austin_Powers_characters",
+        "note: one body: the lime-tracksuited upstart; the orange tracksuit with bowl cut is excluded"
+      ]
+    },
+    "N28": {
+      "base": "robot",
+      "presentation": "A boxy, barrel-chested robot about twice a person's height, painted pistachio green and cream, with riveted steel plates, stubby piston legs, big shovel-scoop hands and a round dome head with two glowing headlamp eyes and a lit grille mouth. A fold-out tray in its chest holds a teapot and two cups, and it is bending down to offer one to the startled agent it was sent to capture.",
+      "notOnPage": [
+        "a giant robot businessman in a suit and tie with a square head (one cartoon's exact robot)",
+        "robots whose heads, arms and legs are giant thumbs (one film's exact henchmen)",
+        "weapons built into the robot's arms",
+        "a human face on the robot"
+      ],
+      "look": "Design recipe: pistachio-and-cream boxy robot twice a person's height, dome head with headlamp eyes, shovel-scoop hands, chest tray with a teapot offered to the agent.",
+      "core": "The villain's giant clanking robot henchman was built to crush the hero, but what it really wants is to help: carry the shopping, water the plants and hear somebody say thank you.",
+      "variants": [
+        "Giant robot henchman built to crush the hero who would rather share a cup of tea with him",
+        "Squad of identical clumsy robot guards who trip over each other to open the door for visitors",
+        "Retired robot henchman who now keeps house for the villain and still offers everyone refreshments"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Phineas_and_Ferb_characters",
+        "https://en.wikipedia.org/wiki/Spy_Kids_(film)",
+        "note: one body: the pistachio boxy robot with the tea tray; nods used: the villain-built giant robot and the refreshment tray; the suit-and-tie businessman robot and the thumb robots are left out"
+      ]
+    },
+    "N29": {
+      "base": "creature",
+      "presentation": "A big, broad-chested slate-grey mastiff guard dog at real dog size, wearing a heavy studded collar with a saucer-sized brass name tag and a black security vest with a reflective stripe, sitting bolt upright beside a round steel vault door. Its ears are up and its head has swung toward a dog biscuit held out at the edge of the panel, and one front paw is already raised to shake.",
+      "notOnPage": [
+        "a golden retriever with a gadget collar that speaks (one film's exact dog)",
+        "a brown great dane with black spots and a diamond tag (one cartoon's exact dog)",
+        "a dog hurt, kicked and drugged",
+        "a dog standing on two legs in clothes"
+      ],
+      "look": "Design recipe: slate-grey mastiff at real size, studded collar with a saucer-sized brass tag, black security vest, sitting by a vault door, ears up at a held-out biscuit, paw raised.",
+      "core": "The vault's fearsome guard dog has been trained to stop any intruder, and it would, unless the intruder brought a treat, in which case it shows them the way.",
+      "variants": [
+        "Fearsome mastiff guard who walks the crew to the vault for a single biscuit",
+        "Pack of tracking dogs whose newest member joins the heroes for a scratch behind the ears",
+        "Lair guard dog that switches to the hero's side the moment the villain forgets its dinner"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Up_(2009_film)",
+        "https://en.wikipedia.org/wiki/Scooby-Doo",
+        "https://allthetropes.org/wiki/Food_as_Bribe",
+        "note: one body: the slate-grey mastiff in a security vest; nods used: the treat switch and the distracted guard; the retriever with the speaking collar and the great dane are left out"
+      ]
+    },
+    "N30": {
+      "base": "human",
+      "presentation": "A tanned, silver-templed adult billionaire in a navy blazer with big gold buttons over an open-necked white shirt, loafers on his feet, lounging on a white sofa in a glass-walled penthouse and raising a crystal tumbler. Behind him hangs a towering gilt-framed portrait of himself, swung half open on hinges to show an open steel wall safe that is completely empty.",
+      "notOnPage": [
+        "a red vintage sports car parked inside a penthouse living room (one film's exact hidden treasure)",
+        "a grey-bearded art dealer in a dark suit on a museum gala staircase (one film's exact mark)",
+        "a real luxury brand's logo",
+        "a gun anywhere in the penthouse"
+      ],
+      "look": "Design recipe: navy gold-buttoned blazer, open white collar, white sofa, glass-walled penthouse, crystal tumbler, gilt self-portrait swung open on an empty wall safe.",
+      "core": "A smug billionaire who swindled everyone in the building lives in the penthouse above them, keeps his fortune hidden in plain sight, and has no idea the doorman, the caterer and his new art adviser are all on the crew.",
+      "variants": [
+        "Penthouse tycoon who hid his fortune where nobody would think to look, in plain sight",
+        "Slick art dealer whose old betrayal is the reason the crew exists",
+        "Young heir who keeps his passwords in a safe behind a portrait of himself"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tower_Heist",
+        "https://en.wikipedia.org/wiki/Ocean%27s_8",
+        "note: one body: the blazer-wearing penthouse tycoon with the self-portrait safe; the anchor's gold-painted car is left out"
+      ]
+    },
+    "N31": {
+      "base": "human",
+      "presentation": "A lean, hawkish adult agency director in a dark three-piece suit, rimless glasses and a sharp grey crew cut, standing with arms folded in a glass-walled operations room before a big wall of agent photographs, one photo circled in thick red marker. A fat dossier stamped with a big red mole silhouette is tucked under his arm.",
+      "notOnPage": [
+        "a man questioning an agent across a restaurant table beside a giant aquarium (one film's exact scene)",
+        "a red-haired woman in a dark suit at a bank of monitors (one film's exact counter-intelligence chief)",
+        "a real agency's seal on the wall",
+        "a gun drawn on the hero"
+      ],
+      "look": "Design recipe: dark three-piece suit, rimless glasses, grey crew cut, folded arms, photo wall with one face circled in red, dossier stamped with a red mole silhouette.",
+      "core": "The agency's director is certain the hero is the mole, sends a team to bring him in, takes every success as fresh proof of guilt, and announces afterwards that suspecting him was the plan all along.",
+      "variants": [
+        "Agency director who is sure the hero betrayed the team and hunts him across a city",
+        "Counter-intelligence chief who chases the rogue agent and slowly realises he was framed",
+        "Political director who shuts down the agency and then reopens it claiming it was his plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+        "https://en.wikipedia.org/wiki/The_Bourne_Supremacy_(film)",
+        "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Rogue_Nation",
+        "note: one body: the hawkish crew-cut director at the photo wall"
+      ]
+    }
+  }
+}
