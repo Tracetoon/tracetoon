@@ -18,6 +18,12 @@ import f2_3 from '../../../genres/anime-scifi/staples.json' with { type: 'json' 
 import f2_4 from '../../../genres/anime-scifi/memes.json' with { type: 'json' };
 import f2_5 from '../../../genres/anime-scifi/presentation.json' with { type: 'json' };
 import m3 from '../../../genres/anime-shounen/genre.md' with { type: 'text' };
+import f3_0 from '../../../genres/anime-shounen/archetypes.json' with { type: 'json' };
+import f3_1 from '../../../genres/anime-shounen/casting.json' with { type: 'json' };
+import f3_2 from '../../../genres/anime-shounen/settings.json' with { type: 'json' };
+import f3_3 from '../../../genres/anime-shounen/staples.json' with { type: 'json' };
+import f3_4 from '../../../genres/anime-shounen/memes.json' with { type: 'json' };
+import f3_5 from '../../../genres/anime-shounen/presentation.json' with { type: 'json' };
 import m4 from '../../../genres/caper/genre.md' with { type: 'text' };
 import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
 import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
@@ -53,7 +59,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-fantasy', manifest: m0, files: { 'archetypes.json': f0_0, 'casting.json': f0_1, 'settings.json': f0_2, 'staples.json': f0_3, 'memes.json': f0_4, 'presentation.json': f0_5, 'scenes.json': f0_6, 'scene-premises.json': f0_7 } },
   { dir: 'anime-magical-girls', manifest: m1, files: {  } },
   { dir: 'anime-scifi', manifest: m2, files: { 'archetypes.json': f2_0, 'casting.json': f2_1, 'settings.json': f2_2, 'staples.json': f2_3, 'memes.json': f2_4, 'presentation.json': f2_5 } },
-  { dir: 'anime-shounen', manifest: m3, files: {  } },
+  { dir: 'anime-shounen', manifest: m3, files: { 'archetypes.json': f3_0, 'casting.json': f3_1, 'settings.json': f3_2, 'staples.json': f3_3, 'memes.json': f3_4, 'presentation.json': f3_5 } },
   { dir: 'caper', manifest: m4, files: {  } },
   { dir: 'cyberpunk', manifest: m5, files: {  } },
   { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },

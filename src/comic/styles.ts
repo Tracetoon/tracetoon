@@ -130,6 +130,38 @@ export const STYLES: Style[] = [
     lettering:
       'manga balloons with bold lettering, huge hand-drawn sound effects integrated into the art',
   },
+  // Anime shounen's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'shounen-classic',
+    name: 'Classic shounen anime',
+    family: 'manga',
+    prompt:
+      'late 1990s and 2000s shonen anime drawn as a color comic page, bold tapered black brush-pen outlines, flat cel colors with one hard shadow tone and sharp highlights, screentone dots in shadows and skies, spiky gravity-defying hair and big angular silhouettes, determined eyes and huge shouting mouths, comic reactions with sweat drops and anger marks, heavy speed lines, impact frames and bursting energy auras in bold flat color, simple backgrounds that drop away during action',
+    palettes: ['full-color'],
+    moods: ['battle', 'rivalry', 'comeback', 'training', 'anime', 'anime-shounen'],
+    lettering:
+      'manga-style balloons with bold lettering, jagged burst balloons for battle cries, attack names lettered huge across the panel, hand-drawn sound effects integrated into the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat color field with screentone dots, kept sharp',
+      'speed-lines': 'Heavy hand-drawn speed lines behind the characters, the figures kept sharp',
+    },
+  },
+  {
+    id: 'shounen-modern',
+    name: 'Modern shounen anime',
+    family: 'manga',
+    prompt:
+      'modern digital shonen anime drawn as a comic page, crisp clean line art with heavier outer contours, two-tone cel shading with sharp rim light, saturated colors, glowing energy effects in vivid hues wrapping attacks, weapons and auras, dynamic foreshortened action poses with bold motion smears, big expressive faces that snap to simple comic reactions for jokes, detailed but quieter sets behind the figures, figures standing out sharply in every panel',
+    palettes: ['full-color'],
+    moods: ['battle', 'rivalry', 'comeback', 'epic', 'anime', 'anime-shounen'],
+    lettering:
+      'clean anime-style balloons with thin borders, jagged burst balloons for battle cries, attack names lettered huge with a glow, outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters in the attack\'s glow color, the figures kept sharp',
+    },
+  },
   {
     id: 'manga-ink',
     name: 'Seinen manga',
