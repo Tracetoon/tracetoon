@@ -1,0 +1,1490 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "ghost": {
+      "bodyNote": "a see-through human figure glowing a pale sea-green, drawn semi-transparent so the background shows through it, the legs fading into mist, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "skeleton": {
+      "bodyNote": "clean, comic ivory skeletons with softly glowing eye sockets, wearing only the clothes described, never gory and never more than three",
+      "flagSpeciesWords": false
+    },
+    "dual": {
+      "bodyNote": "in the form described, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "merfolk": {
+      "bodyNote": "a human head, arms and torso joined at the waist to a long, scaled fish tail, drawn bold and clearly, with only the traits described",
+      "flagSpeciesWords": false
+    },
+    "creature": {
+      "bodyNote": "the animal described at its real shape and size, plainly that species, with only the clothing, props and posture described",
+      "flagSpeciesWords": false
+    },
+    "monster": {
+      "bodyNote": "the giant sea creature described, at the enormous scale described beside the ship, comic rather than frightening, with no gore",
+      "flagSpeciesWords": false
+    },
+    "ship": {
+      "bodyNote": "exactly the sailing ship described, drawn as a real wooden ship at true scale beside the people, with no face, no eyes and no mouth unless described",
+      "flagSpeciesWords": false
+    },
+    "object": {
+      "bodyNote": "exactly the object described, at its true size; a face, eyes and a moving jaw appear only where described",
+      "flagSpeciesWords": false
+    }
+  },
+  "speciesWords": [
+    "fishman",
+    "fishmen",
+    "sharkman",
+    "merman",
+    "mermen",
+    "merfolk",
+    "tentacled",
+    "tentacle-faced",
+    "cephalopod",
+    "lizard*",
+    "reptilian",
+    "amphibian",
+    "anthro",
+    "anthropomorphic",
+    "furry",
+    "catman",
+    "catgirl",
+    "dogman",
+    "wolfman",
+    "werewolf",
+    "beastman",
+    "beastmen",
+    "zombie*",
+    "undead",
+    "skeletal",
+    "ghoul*",
+    "elf",
+    "elven",
+    "goblin*",
+    "orc"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "A lean, athletic adult pirate captain with a huge white grin and curly dark hair, caught mid-leap on a rope swinging across the deck. A loose white shirt with billowing sleeves open at the collar, a wide striped sash at the waist, soft knee-high boots and no hat. A cutlass held high in the free hand.",
+      "notOnPage": [
+        "an all-crimson shirt, sash and headscarf together (one film captain’s exact colours)",
+        "a sword aimed at anyone’s body",
+        "a bare chest",
+        "an eye patch as the only pirate tell",
+        "a love interest on his arm"
+      ],
+      "look": "Design recipe: grinning acrobat captain mid-leap on a rope, billowing white shirt, striped sash, knee boots, cutlass held high.",
+      "core": "A grinning pirate captain who never takes the stairs while there is a rope to swing on, rides a dagger down the mainsail to open every fight and wins each boarding by arriving from above.",
+      "variants": [
+        "Curly-haired showman captain who slides down the mainsail on a dagger to open every fight",
+        "Barrel-chested acrobat who never stops grinning and turns each boarding into a circus act with a silent partner",
+        "Woman captain in a long sash who swings from mast to mast faster than her crew can climb"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Crimson_Pirate",
+        "https://en.wikipedia.org/wiki/The_Black_Pirate",
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "note: one body: the curly-haired showman in a white shirt and striped sash; the woman captain stays in variants"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A tall adult sea captain with a neat dark beard and an easy smile, in a long dark-blue sea coat with wide turned-back cuffs over a clean white shirt, a leather sword belt across the chest and polished boots. One hand holds up a big folded royal letter with a fat red wax seal, like a shield; the other rests on the sword hilt.",
+      "notOnPage": [
+        "a full navy uniform with epaulettes (he is a privateer, not an admiral)",
+        "a crown, a royal coat of arms or a real nation’s flag on the letter",
+        "a pistol aimed at anyone",
+        "an Elizabethan ruff, a thin black moustache and a plumed hat together (one film star’s exact look)"
+      ],
+      "look": "Design recipe: bearded privateer in a long blue sea coat and sword belt, holding up a big folded letter with a red wax seal.",
+      "core": "A gentleman pirate who keeps getting pardoned, commissioned and made respectable by the crown, and who treats the big wax-sealed royal letter in his coat as permission for whatever he was going to do anyway.",
+      "variants": [
+        "Privateer captain with a queen's licence who may raid only the enemy's treasure fleet",
+        "Reformed buccaneer made harbour governor and told to catch his old friends",
+        "Wrongly convicted physician turned pirate who is pardoned and handed a navy commission in the final act"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Sea_Hawk_(1940_film)",
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "https://en.wikipedia.org/wiki/The_Black_Swan_(film)",
+        "note: one body: the bearded privateer in blue; the seal is a plain blob of red wax with no real arms"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A young teen cabin boy with a mop of sandy hair, in a too-big striped shirt and sea trousers rolled at the cuffs and ankles, barefoot. He crouches half inside a big wooden apple barrel on deck, eyes and an apple showing over the rim, a folded treasure map clutched to his chest.",
+      "notOnPage": [
+        "an adult body",
+        "a pistol in the kid’s hand, a sword fight involving the kid",
+        "a sci-fi jacket, a solar surfboard and space-age gear (a space-pirate retelling)",
+        "a romantic scene"
+      ],
+      "look": "Design recipe: barefoot teen in oversized sea clothes peering over the rim of an apple barrel, treasure map clutched to the chest.",
+      "core": "The youngest hand aboard signs on for a treasure hunt, hides in an apple barrel at the wrong moment and becomes the one person who knows what everyone else is planning.",
+      "variants": [
+        "Innkeeper's son who finds the map in an old sailor's sea chest",
+        "Curly-haired cabin girl who befriends the pirate cook and then has to pick the crew's side",
+        "Kid aboard a ship of comic misfits who turns out to be the most sensible sailor on deck"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "https://en.wikipedia.org/wiki/Jim_Hawkins_(character)",
+        "https://en.wikipedia.org/wiki/Treasure_Island_(1950_film)",
+        "note: one body: the sandy-haired cabin boy in the barrel, always drawn young beside an adult"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A tall, broad, big-faced adult ship’s cook with a wide welcoming smile and a ruddy, clean-shaven face. His left leg is a carved wooden peg from the knee down, drawn as sturdy turned wood, and a heavy wooden crutch is tucked under his left arm. A stained cook’s apron over a faded blue sea coat, a ladle in his belt beside a cutlass, and a bright green parrot on his shoulder.",
+      "notOnPage": [
+        "a stump, a wound, bandages (the peg leg is gear, drawn as carved wood)",
+        "a mechanical arm and a glowing robot eye (a space-pirate retelling)",
+        "a tricorn, an eye patch and a scowl with grizzled stubble together (one film actor’s exact look)",
+        "a pistol aimed at anyone"
+      ],
+      "look": "Design recipe: big smiling cook with a carved wooden peg leg and a crutch, apron over a blue sea coat, ladle and cutlass in the belt, green parrot on the shoulder.",
+      "core": "The ship’s cook is the friendliest man aboard, with a story for every child and a parrot on his shoulder, and he is also quietly running the other half of the crew.",
+      "variants": [
+        "Big-faced sea cook who wins the cabin boy's trust with stories about his parrot",
+        "Lean young ship’s cook who talks his way up to quartermaster before anyone notices",
+        "Booming cook in a grand coat who sings his way through the betrayal and still bakes the pies"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "https://en.wikipedia.org/wiki/Long_John_Silver",
+        "https://en.wikipedia.org/wiki/Treasure_Island_(1950_film)",
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "note: one body: the clean-shaven ruddy cook; peg leg and crutch drawn as carved wood"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "A tall, thin, theatrical adult pirate captain with a long nose, a thin waxed moustache and long powdered-grey ringlets. A long plum frock coat with enormous turned-back gold cuffs, a frothy lace cravat and a wide plum hat with one tall white feather. One hand is a big, gleaming iron hook, drawn large and held up at chest height; a slim rapier hangs at his hip.",
+      "notOnPage": [
+        "a long red frock coat, black curly hair and a red-plumed hat together (one animated villain’s exact look)",
+        "a stump, a wound, blood",
+        "a cigar, a cigar holder, smoke",
+        "an eye patch",
+        "a sword pointed at a child"
+      ],
+      "look": "Design recipe: thin theatrical captain in a plum frock coat with huge gold cuffs and a lace cravat, wide hat with one white feather, big gleaming iron hook held up at chest height.",
+      "core": "A vain, elegant pirate captain with a huge hook for a hand fusses over his manners, his hair and his revenge on a flying boy, and loses all dignity the moment he hears a clock tick.",
+      "variants": [
+        "Lanky aristocrat captain who insists on good manners while plotting revenge on a flying boy",
+        "Ageing captain who smashes every clock on the island and still jumps at a dripping tap",
+        "Plump, preening captain whose hook is polished like a mirror so he can admire his moustache"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Hook",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+        "https://en.wikipedia.org/wiki/Hook_(film)",
+        "note: one body: the plum-coated captain with grey ringlets; the red coat and black curls are listed in notOnPage so the recipe stays a class"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A short, round adult pirate captain with a huge bushy ginger beard, an enormous black tricorn sitting down on his ears and a long plum captain’s coat with too many brass buttons straining over his middle. He peeks out of a big wooden crate with the lid half open and a handle on the inside, holding up a spyglass to check whether it is safe yet; an undrawn sword hangs at his belt.",
+      "notOnPage": [
+        "flat paper cut-out animation (one TV series’ exact style)",
+        "a real character’s name lettered on the crate",
+        "a sword drawn in anger",
+        "an eye patch as the only pirate tell"
+      ],
+      "look": "Design recipe: short round captain with a huge ginger beard and an oversized tricorn, peeking out of a hiding crate with a handle on the inside, spyglass raised.",
+      "core": "A pompous pirate captain who boasts of being the bravest buccaneer on the seas, hides the instant trouble appears, and still ends every adventure a hero thanks to his cabin kid and dumb luck.",
+      "variants": [
+        "Pompous captain who boasts of being the bravest buccaneer and can neither cook nor sail",
+        "Kindly uncle-captain of a leaky ship who spends every danger inside a box labelled with his own name",
+        "Nervous stage actor who is mistaken for a pirate and has to bluff his way through a whole voyage"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "https://en.wikipedia.org/wiki/Beany_and_Cecil",
+        "https://en.wikipedia.org/wiki/The_Princess_and_the_Pirate",
+        "note: one body: the ginger-bearded windbag in plum; the crate is unlabelled so no character’s name appears"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "A confident adult woman pirate captain with wild flame-red hair tied back under a wide-brimmed black hat, in a fitted long dark-green coat over a practical cream shirt, a broad sash with a sword belt, wide dark trousers and tall boots. She raises a cutlass in salute, her other hand on the hilt of a dagger at her belt.",
+      "notOnPage": [
+        "a corset, a bare midriff, a low neckline",
+        "a flouncy ball gown at sea",
+        "a love interest on her arm",
+        "a sword aimed at anyone’s body"
+      ],
+      "look": "Design recipe: red-haired woman captain under a wide black hat, long green coat, sash and sword belt, wide trousers and boots, cutlass raised in salute.",
+      "core": "The only woman among the coast captains commands her own ship, out-fences anyone who doubts her at the captains’ council and holds the deciding vote before anyone notices she has been counting.",
+      "variants": [
+        "Fiery captain who learned the trade from a feared bearded mentor and then outsailed him",
+        "The only woman on a pirate council who wins a duel to settle a newcomer's fate",
+        "Pirate's daughter who inherits her father's ship and one third of a treasure map"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anne_of_the_Indies",
+        "https://en.wikipedia.org/wiki/Against_All_Flags",
+        "https://en.wikipedia.org/wiki/Cutthroat_Island",
+        "note: one body: the flame-haired captain in green; the outfit stays practical"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "A lean, serious adult navy captain with a long face tinged slightly green, in a dark navy-blue officer’s coat with gold buttons and epaulettes, white breeches, black boots and a black bicorne hat worn side to side. One hand grips the ship’s rail above a wooden bucket at his feet; the other points a long brass spyglass decisively at the horizon.",
+      "notOnPage": [
+        "vomit on the deck (the bucket says it all)",
+        "a pirate hat, a skull emblem",
+        "a real nation’s naval flag drawn exactly",
+        "a cocky grin (he is shy)"
+      ],
+      "look": "Design recipe: lean navy captain in a blue coat and side-to-side bicorne, green-faced, one hand gripping the rail over a bucket, the other pointing a brass spyglass.",
+      "core": "The navy’s most brilliant young captain gets seasick every single time the ship leaves harbour, and out-thinks every pirate and enemy frigate while gripping the rail.",
+      "variants": [
+        "Seasick young midshipman who becomes the navy's sharpest frigate captain",
+        "Hearty, music-loving captain who repairs his frigate at sea rather than turn back for port",
+        "Silent captain who wins a duel of wits with a bigger warship by slipping into a fog bank"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Horatio_Hornblower",
+        "https://en.wikipedia.org/wiki/Captain_Horatio_Hornblower",
+        "https://en.wikipedia.org/wiki/Jack_Aubrey",
+        "https://en.wikipedia.org/wiki/Master_and_Commander:_The_Far_Side_of_the_World",
+        "note: one body: the green-faced captain; the seasickness shows only as colour and the bucket"
+      ]
+    },
+    "M09": {
+      "base": "ghost",
+      "presentation": "The ghost of a big, swaggering adult pirate captain with a huge grey beard, drawn semi-transparent and glowing pale sea-green so the inn wall shows through him. A long old-fashioned captain’s coat with big cuffs, a wide hat, and a glowing cutlass waved for emphasis; his legs fade into mist below the knee. He floats behind one startled living person, grinning.",
+      "notOnPage": [
+        "smoking fuses in the beard (that is the dreaded-legend captain)",
+        "a skull face, rotting flesh, chains",
+        "solid, opaque colours (he must read as see-through)",
+        "a romantic pose with the living person"
+      ],
+      "look": "Design recipe: see-through glowing ghost captain with a huge grey beard, long coat and wide hat, legs fading into mist, waving a glowing cutlass behind a startled friend.",
+      "core": "The ghost of a notorious pirate captain is bound to an old seaside inn until he does one good deed, and only one living person can see him, which turns every helpful idea he has into trouble for them.",
+      "variants": [
+        "Boisterous bearded ghost captain who must save the old inn from its debts to break his curse",
+        "Stern ghost of a sea captain who haunts a seaside cottage and dictates his memoirs to the new tenant",
+        "Jolly ghost pirate who coaches the losing team from the sidelines where only the coach can see him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blackbeard's_Ghost",
+        "https://en.wikipedia.org/wiki/The_Ghost_and_Mrs._Muir",
+        "note: one body: the grey-bearded roaring ghost; the stiff sea captain with whiskers stays in variants"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A lean adult rogue captain with a loose, swaying stance, caught mid-gesture with one hand raised as if making a point. A battered brown leather tricorn, long dark hair with beads and small trinkets braided in, a thin pencil moustache, a sun-faded blue-grey long coat over a loose white shirt, a wide sash and too many belts. In his other hand an odd brass compass with the lid open.",
+      "notOnPage": [
+        "a red bandana under a brown tricorn with beaded dreadlocks, dark eyeliner and a braided goatee together (one film rogue’s exact look)",
+        "a pistol aimed at anyone",
+        "a rum bottle as the main prop",
+        "gold teeth as the only tell"
+      ],
+      "look": "Design recipe: swaying rogue captain mid-gesture, battered tricorn, trinkets braided into long hair, faded blue-grey coat and many belts, odd brass compass open in one hand.",
+      "core": "A swaying rogue captain who would rather talk than fight, wins by bargaining, misdirection and running away at the right moment, and spends most of his career trying to get his own ship back.",
+      "variants": [
+        "Swaying rogue captain who talks his way off the gallows and into a worse plan",
+        "Charming pirate thief with a loyal dog who tries to steal a priceless book and ends up saving a city",
+        "Washed-up rogue legend whose luck has run out and whose ship is shrunk inside a bottle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Sparrow",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Men_Tell_No_Tales",
+        "https://en.wikipedia.org/wiki/Sinbad:_Legend_of_the_Seven_Seas",
+        "note: one body: the pencil-moustached rogue in blue-grey; the bandana, eyeliner and goatee combination is listed in notOnPage"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A tall, skinny young adult man, all elbows and knees, with brown hair tied back in a loose ponytail, in a puffy-sleeved cream shirt, a long mustard-yellow coat with enormous pockets, dark trousers and boots. He holds a thin sword awkwardly in one hand, and a rubber chicken with a pulley in the middle pokes out of one pocket.",
+      "notOnPage": [
+        "a blond ponytail with a white shirt and a blue coat together (one game hero’s exact look)",
+        "pixel-art style",
+        "a beard on the rookie",
+        "a sword aimed at anyone’s body"
+      ],
+      "look": "Design recipe: gangly young pirate with a loose brown ponytail, puffy shirt, mustard coat with huge pockets, awkward sword, rubber chicken poking out.",
+      "core": "A gangly, earnest young would-be pirate sets out to pass the three trials of piracy, wins sword fights with comebacks instead of swordplay and solves every problem with a ridiculous item from his very deep pockets.",
+      "variants": [
+        "Gangly rookie who must beat the sword master, dig up buried treasure and steal an idol to be called a pirate",
+        "Older would-be legend who narrates his adventures while hanging from a rope over a pit",
+        "Comeback champion who trains with a master of insults before facing the island’s sword master"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Guybrush_Threepwood",
+        "https://en.wikipedia.org/wiki/Monkey_Island",
+        "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck's_Revenge",
+        "note: one body: the beardless rookie in mustard; the blond, white and blue combination is listed in notOnPage"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A slight, tidy, middle-aged gentleman with a hopeful smile, a neat moustache and immaculate swept-back hair, in a pale lavender silk dressing gown over a waistcoat and breeches, a frothy jabot at the throat and buckled shoes. He stands on a pitching deck holding a tall stack of books under one arm and a teacup and saucer in the other hand; a sword hangs upside down from his belt.",
+      "notOnPage": [
+        "a romantic embrace with another pirate",
+        "a pistol",
+        "a fearsome scowl (he is gentle)",
+        "one TV actor’s exact face"
+      ],
+      "look": "Design recipe: tidy gentleman pirate in a lavender silk dressing gown and jabot, stack of books under one arm, teacup in the other, sword hanging upside down.",
+      "core": "A wealthy landowner with no sailing experience buys a ship, hires a crew and becomes a pirate, bringing his books, his wardrobe and his very gentle manners to a trade that wants none of them.",
+      "variants": [
+        "Wealthy landowner who buys a ship, pays his crew wages and calls himself a gentleman of fortune",
+        "Retired gentleman who sails off with a cabin full of books and a crew that votes to mutiny by the second week",
+        "Gentle captain whose childhood bully turns up commanding the navy ship he just tried to rob"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stede_Bonnet",
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "note: one body: the moustached gent in lavender"
+      ]
+    },
+    "M13": {
+      "base": "dual",
+      "presentation": "A craggy, grinning adult pirate captain with a wild grey-streaked beard, a big brown hat and a long weather-stained coat, a heavy cutlass at his hip. A shaft of moonlight falls across his left side, and that half of him is drawn as a clean, comic ivory skeleton in the same hat and coat; the shadowed right half is the man. He holds up a bitten green apple, and a gold medallion hangs on a chain at his chest.",
+      "notOnPage": [
+        "rotting flesh, gore, maggots",
+        "a huge ostrich-plumed hat, a grey beard and a pet monkey on the shoulder together (one film villain’s exact look)",
+        "a sword through anyone",
+        "a full skeleton in daylight"
+      ],
+      "look": "Design recipe: grey-bearded captain drawn half man, half comic skeleton where moonlight falls, big hat, long coat, bitten green apple, gold medallion.",
+      "core": "A sardonic pirate captain and his crew stole cursed gold and now feel nothing at all, not even the taste of an apple, and every moonbeam shows them as walking skeletons until the last coin is returned.",
+      "variants": [
+        "Sardonic captain who mutinied for a cursed treasure and now cannot taste an apple",
+        "Cursed crew who look human in the shade and turn to skeletons the moment they step into the moonlight",
+        "Cursed captain who has returned every stolen coin but one and spends the whole voyage hunting the last coin"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "https://en.wikipedia.org/wiki/Hector_Barbossa",
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "note: one body: the grey-bearded captain split by moonlight"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A poised adult woman governor with dark hair pinned up, in a long emerald brocade coat over a practical white shirt, wide dark trousers and tall boots, a silk sash across one shoulder. She stands with one boot up on a balcony rail, a long gleaming cutlass in one gloved hand and a rolled sea chart in the other.",
+      "notOnPage": [
+        "long red hair with a big diamond earring and a blue headscarf together (one game governor’s exact look)",
+        "a corset gown and a fainting pose",
+        "a wedding dress",
+        "a love interest"
+      ],
+      "look": "Design recipe: dark-haired woman governor in an emerald brocade coat and silk sash, trousers and boots, cutlass in a gloved hand, one boot on a balcony rail.",
+      "core": "The island’s governor wears lace, grants the pardons and hosts the ball, and is also a better sword, sailor and schemer than any pirate who comes to rescue her.",
+      "variants": [
+        "Island governor whose own escape plan is ruined by the hero who barges in to rescue her",
+        "Governor's daughter fascinated by pirates since childhood who ends up elected pirate king",
+        "Governor who runs the pirate port by day and wins its sword contests in a mask by night"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elaine_Marley",
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Elizabeth_Swann",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "note: one body: the dark-haired governor in emerald"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A sun-browned, stubbled adult pirate in a blue-grey hooded sea coat with the hood down, a red bandana knotted at the neck, fingerless gloves, a coil of rope and a grappling hook on one hip and a shovel slung across the back. Curling voyage scrolls and folded maps stick out of every pocket, and he holds a fistful more.",
+      "notOnPage": [
+        "a white hooded robe with a red sash and a hidden wrist blade (one game assassin’s exact look)",
+        "a modern holster, handgun and jeans (one modern treasure hunter’s exact look)",
+        "a gun aimed at anyone"
+      ],
+      "look": "Design recipe: stubbled freelance pirate in a blue-grey hooded sea coat, rope and grappling hook on the hip, shovel on the back, scrolls and maps bursting from every pocket.",
+      "core": "A freelance pirate captain who takes every voyage on the trading post’s notice board (a treasure map, a cargo run, a bounty on skeletons) and never quite finishes one before starting the next.",
+      "variants": [
+        "Privateer turned pirate who chases a fortune across every island in the sea",
+        "Crew of four who take a treasure map, a cargo run and a skeleton bounty on the same night",
+        "Retired treasure hunter coaxed back for one last legendary pirate hoard"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "https://en.wikipedia.org/wiki/Assassin's_Creed_IV:_Black_Flag",
+        "https://en.wikipedia.org/wiki/Uncharted_4:_A_Thief's_End",
+        "note: one body: the stubbled privateer turned pirate"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A skinny kid of about eleven in a homemade pirate outfit: a folded paper tricorn, a striped shirt down to the knees belted with rope, scuffed shoes and a wooden toy cutlass tucked in the belt. The kid holds up a big folded treasure map in both hands at the mouth of a lantern-lit cave tunnel that opens onto the bow of a hidden pirate ship.",
+      "notOnPage": [
+        "a real sword, a pistol, dynamite in a child’s hand",
+        "a modern hoodie and sneakers",
+        "a frightening skeleton",
+        "an adult body"
+      ],
+      "look": "Design recipe: kid in a paper tricorn and knee-length striped shirt with a toy cutlass, holding up a big treasure map at a cave mouth that opens onto a hidden ship.",
+      "core": "A kid who believes every pirate legend word for word finds an old treasure map in the attic and leads a gang of friends through booby-trapped caves to a pirate’s lost ship.",
+      "variants": [
+        "Kid who finds a pirate's map in the attic and leads friends through booby traps to the hidden ship",
+        "Kid captain of a pretend pirate crew who races a grown-up pirate captain to every treasure",
+        "Kid in a paper hat who insists on being called captain, and is right about the riddle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Goonies",
+        "https://en.wikipedia.org/wiki/Jake_and_the_Never_Land_Pirates",
+        "note: one body: the paper-hatted kid, always with an adult on the page"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A towering adult pirate captain with an enormous black beard twisted into braids tied with red ribbons, a long black coat and a wide black hat; thin trails of grey smoke rise from slow-burning fuses tucked under the hat brim. A huge cutlass is strapped across his back, undrawn. He stands with his arms folded, looking bored.",
+      "notOnPage": [
+        "flames on his face, burns, a beard on fire (the fuses only smoke)",
+        "a brace of pistols aimed at anyone",
+        "a black leather biker outfit (one TV version’s exact look)",
+        "a mask on this body (the masked heir is a variant)"
+      ],
+      "look": "Design recipe: towering captain with a huge braided black beard tied with ribbons, long black coat, wide hat trailing smoke from fuses under the brim, arms folded, bored.",
+      "core": "The most feared pirate on the seas almost never has to fight, because the reputation does it for him, and he is secretly very tired of being his own legend.",
+      "variants": [
+        "Feared bearded captain who tucks lit fuses under his hat so no crew dares fight him",
+        "Legendary pirate bored of a reputation that has made everything too easy, who would rather learn to paint",
+        "Masked heir to a dreaded pirate name that is really a title handed down from captain to captain"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blackbeard",
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+        "note: one body: the bearded legend with the smoking hat; the masked heir stays in variants"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A broad, beaming adult pirate captain with a magnificent glossy black beard that reaches his belt, a tall tricorn with a big gold buckle and a long bottle-green coat with brass buttons, swinging a cutlass high with more enthusiasm than skill. A huge round grey flightless bird with a big hooked beak sits on his shoulder.",
+      "notOnPage": [
+        "clay stop-motion figures with wide grinning mouths (one studio’s exact style)",
+        "a bright tropical parrot in place of the round flightless bird",
+        "a sword aimed at anyone"
+      ],
+      "look": "Design recipe: beaming captain with a belt-length glossy black beard, buckled tricorn, bottle-green coat, cutlass swung high, round flightless bird on the shoulder.",
+      "core": "A big-hearted, bushy-bearded pirate captain wants to win the pirate prize more than any treasure, although his crew of amateurs has never successfully robbed anyone.",
+      "variants": [
+        "Bushy-bearded captain who enters the year’s pirate contest with a crew of amateurs and a dodo he thinks is a parrot",
+        "Rookie captain grinding through every trading company to earn the title of legend",
+        "Captain who raids a scientist's ship and discovers the real treasure is the bird on his own shoulder"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Pirates!_In_an_Adventure_with_Scientists!",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the black-bearded captain in green"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "A short, round adult bosun with rosy cheeks, a bulbous nose and big round spectacles drawn large, in a moss-green knitted cap, a grey-and-white striped shirt under an open brown waistcoat and rolled trousers. He sits on a barrel darning a sock with a big needle, a tea tray balanced on his knee.",
+      "notOnPage": [
+        "a red stocking cap, a blue-and-white striped shirt and round spectacles together (one animated bosun’s exact look)",
+        "a menacing scowl",
+        "a weapon in his hand",
+        "a joke about his size"
+      ],
+      "look": "Design recipe: short round bespectacled bosun in a green knit cap and grey-striped shirt, darning a sock on a barrel, tea tray on his knee.",
+      "core": "A round, genial bosun who worships his captain, fetches his hat and his tea, does the crew’s mending, and is far too kind-hearted to frighten the prisoners, who adore him.",
+      "variants": [
+        "Round bespectacled bosun who darns the captive children’s clothes and believes they are terrified of him",
+        "Bosun who talks his furious captain down from every tantrum with a cup of tea",
+        "Grey-whiskered bosun who cares more about the loot than about the captain's revenge"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mr._Smee",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+        "https://en.wikipedia.org/wiki/Hook_(film)",
+        "note: one body: the green-capped bosun; the red cap and blue stripes are listed in notOnPage"
+      ]
+    },
+    "P02": {
+      "base": "creature",
+      "presentation": "A big emerald-green parrot with a scarlet head and long green-and-blue tail feathers, drawn at true size perched on a pirate’s shoulder, its beak wide open mid-squawk beside a small speech balloon, one claw holding a small brass key.",
+      "notOnPage": [
+        "a parrot drawn bigger than a person’s head",
+        "a parrot caged as a joke",
+        "plucked feathers, an injured bird",
+        "a dodo in this body (the flightless bird is a variant)"
+      ],
+      "look": "Design recipe: true-size emerald parrot with a scarlet head on a shoulder, beak open mid-squawk, small brass key in one claw.",
+      "core": "A bright, sharp-beaked parrot rides the captain’s shoulder, repeats the one phrase nobody wanted repeated at the worst possible moment, and knows far more than it lets on.",
+      "variants": [
+        "Old green parrot that screeches sea slang and has outlived three captains",
+        "Parrot that speaks for its silent pirate, translating his thoughts with great freedom",
+        "Round flightless bird the crew believe is a parrot, which turns out to be the rarest treasure aboard"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Long_John_Silver",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/The_Pirates!_In_an_Adventure_with_Scientists!",
+        "https://en.wikipedia.org/wiki/Jake_and_the_Never_Land_Pirates",
+        "note: one body: the emerald parrot with a scarlet head"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "A wiry adult castaway burnt brown by the sun, with a wild matted grey beard down to his chest and haystack hair under a hat woven from palm leaves, in ragged clothes patched with sailcloth and goatskin, barefoot. He peeks out from behind a palm trunk holding a lantern and a battered shovel, the mouth of a cave behind him glinting with piled gold coins.",
+      "notOnPage": [
+        "a starving, filthy look played for laughs",
+        "cannibals, spears, skulls on poles",
+        "a pig queen in a gown ruling wild boars (one puppet film’s exact version)",
+        "a modern volleyball companion"
+      ],
+      "look": "Design recipe: sun-browned castaway with a wild grey beard and palm-leaf hat in sailcloth patches, peeking from behind a palm with a lantern and shovel, gold glinting in a cave behind.",
+      "core": "A former pirate marooned on the treasure island for years has gone a little strange, talks to himself and craves one oddly specific food, and has already dug up the treasure and moved it to his cave.",
+      "variants": [
+        "Marooned old pirate who has already moved the treasure to his cave and only wants a taste of home cooking",
+        "Eccentric hermit who has lived alone on the island so long that he settles the quarrels of its other residents",
+        "Castaway who has turned a wrecked hull into a cosy hut and charges visitors a toll in news from home"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ben_Gunn_(Treasure_Island)",
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "note: one body: the grey-bearded hermit"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A bright-eyed young teen with a freckled face and a mop of red hair, in a too-big blue-and-white striped jersey with the sleeves pushed up, rolled trousers and bare feet, a small tricorn pushed back on the head. Both hands grip a ship’s wheel taller than the kid, and a frying pan is tucked under one arm.",
+      "notOnPage": [
+        "an adult body",
+        "a sword fight involving the kid",
+        "flat paper cut-out animation (one TV series’ exact style)",
+        "a propeller beanie (one cartoon boy’s exact hat)"
+      ],
+      "look": "Design recipe: freckled red-haired teen in a too-big striped jersey, small tricorn pushed back, hands on a wheel taller than them, frying pan under one arm.",
+      "core": "The youngest member of the crew is the only one who can actually cook, steer and read a chart, and quietly keeps the ship and its blustering captain afloat.",
+      "variants": [
+        "Cabin boy who is the only one aboard able to cook and sail, and saves the boastful captain every time",
+        "Ship’s kid who steers through the storm while the whole adult crew argues about the map",
+        "Captain's young nephew aboard a leaky ship who calls a giant sea-serpent friend when things go wrong"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "https://en.wikipedia.org/wiki/Beany_and_Cecil",
+        "note: one body: the freckled cabin kid"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "A compact, wiry adult acrobat with a shaved head and a huge expressive grin, in a sleeveless red-and-cream striped top, a knotted blue sash, loose knee breeches and bare feet. Caught mid-handspring, upside down on one hand on the deck rail, the other hand miming the plan with three raised fingers; a short knife is tucked in the sash.",
+      "notOnPage": [
+        "a gag over the mouth, any sign of injury",
+        "a joke about not speaking",
+        "an outfit matching the captain’s all-crimson colours (one film duo’s exact look)",
+        "a knife aimed at anyone"
+      ],
+      "look": "Design recipe: shaved-head grinning acrobat in a striped sleeveless top and sash, mid-handspring on one hand, miming with the other.",
+      "core": "The captain’s silent right hand never says a word, explains the whole plan in mime and wins every scuffle with a backflip off the rail.",
+      "variants": [
+        "Silent acrobat lieutenant who flips from the rigging into every brawl beside the captain",
+        "Wordless pirate whose parrot does all the talking, with great creative freedom",
+        "Quiet tumbler who mimes the escape plan so well that the guards start guessing too"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Crimson_Pirate",
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "note: one body: the bald tumbler; the silence shows only through mime"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A sturdy, bearded adult father in rolled shirtsleeves, a battered straw hat and a leather tool belt, a coil of rope over one shoulder and a wooden mallet in one hand. Behind him rises a huge treehouse in a giant tree, with a turning water wheel, rope bridges and a lookout platform, and a heavy log hangs from a rope above the beach, ready to swing.",
+      "notOnPage": [
+        "traps that injure anyone (logs knock hats off, nets scoop people up)",
+        "a gun aimed at anyone",
+        "a wild animal attacking a person",
+        "modern camping gear"
+      ],
+      "look": "Design recipe: bearded castaway dad in rolled sleeves, straw hat and tool belt, mallet in hand, huge treehouse with a water wheel behind, a log on a rope above the beach.",
+      "core": "A shipwrecked family’s father salvages the wreck, builds a treehouse with a water wheel and, when pirates come, turns the whole island into a fortress of booby traps.",
+      "variants": [
+        "Shipwrecked father who builds a giant treehouse and fortifies a clifftop with traps against a pirate raid",
+        "Lone castaway who salvages the wreck before it sinks and builds a home with only a dog and a cat for company",
+        "Castaway who flies a fake quarantine flag on the wreck so the pirates turn tail"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Swiss_Family_Robinson_(1960_film)",
+        "https://en.wikipedia.org/wiki/Robinson_Crusoe_(1954_film)",
+        "note: one body: the bearded engineer father"
+      ]
+    },
+    "P07": {
+      "base": "human",
+      "presentation": "A slim, quick boy of about twelve with tousled auburn hair, in a short tunic of russet autumn leaves and a soft brown cap with one long feather, barefoot, hovering in mid-air above a ship’s mast with his fists on his hips and his mouth wide open in a crow. A small dagger hangs at his belt.",
+      "notOnPage": [
+        "a green tunic, a green cap and a red feather together (one animated boy’s exact look)",
+        "a dagger aimed at anyone",
+        "fairy wings on the boy",
+        "an adult body"
+      ],
+      "look": "Design recipe: twelve-year-old boy in a russet leaf tunic and feathered cap, barefoot, hovering above the mast with fists on hips, crowing.",
+      "core": "A boy who never grows up flies rings around a pirate ship, crows from the top of the mast and treats every duel with the grown-up villain as the best game in the world.",
+      "variants": [
+        "Boy who never grows up and duels the hook-handed captain for fun",
+        "Flying girl who leads a band of lost children in raids on the pirate ship's pantry",
+        "Forgetful flying boy who has to be reminded which side he is on in the middle of a duel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peter_Pan_(character)",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+        "note: one body: the auburn-haired boy in russet leaves"
+      ]
+    },
+    "P08": {
+      "base": "human",
+      "presentation": "A small, wiry, very old pirate with a long white beard, a faded red stocking cap, a frayed striped shirt and a blue sash, standing on one leg and a carved wooden peg leg drawn big and clear. He raises one finger as he pronounces a proverb while seawater swirls up around the peg leg, a battered book of sayings tucked under his arm.",
+      "notOnPage": [
+        "a stump, a wound (the peg leg is gear, drawn as carved wood)",
+        "a big-nosed French comic-album style (one comic’s exact look)",
+        "tiny unreadable text as the only tell"
+      ],
+      "look": "Design recipe: tiny old pirate with a long white beard, stocking cap and sash on a big carved peg leg, one finger raised mid-proverb as water rises around him.",
+      "core": "The oldest pirate aboard stumps about on a carved wooden leg and has an ancient proverb in a dead language for every disaster, including the one sinking the ship right now.",
+      "variants": [
+        "Peg-legged old pirate who quotes classical proverbs while his crew scuttle their own ship",
+        "Ancient sea dog who greets every storm with a saying from his grandmother's grandmother",
+        "Old salt whose proverbs are always right and always delivered half a minute too late"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Asterix_characters",
+        "https://en.wikipedia.org/wiki/Long_John_Silver",
+        "note: one body: the white-bearded old salt"
+      ]
+    },
+    "P09": {
+      "base": "human",
+      "presentation": "A round, absent-minded adult with wild grey hair and brass goggles pushed up on his forehead, in a long scorched brown coat over a sailor’s striped shirt, a tool satchel on one hip and a long brass match-stick in hand. He stands beside a polished bronze cannon fitted with gears, a crank and a tiny brass hot-air balloon on top, a curl of smoke rising from its muzzle.",
+      "notOnPage": [
+        "a cannon pointed at people",
+        "explosions with hurt figures",
+        "a many-barrelled gun aimed at a crowd",
+        "machine parts built into his body"
+      ],
+      "look": "Design recipe: wild-haired scholar-gunner with goggles up and a scorched coat beside a geared bronze cannon topped with a tiny brass balloon, smoke curling from the muzzle.",
+      "core": "The ship’s eccentric scholar-gunner builds contraptions a century ahead of their time (a hot-air balloon, a paddle submarine, a many-barrelled cannon), and every one goes off at the wrong moment.",
+      "variants": [
+        "Scholarly gunner who teaches island rebels to build a balloon, a submarine and a many-barrelled gun",
+        "Old master gunner who names every cannon and talks to them like pets",
+        "Young engineer whose battle rockets keep turning into the best fireworks the port has ever seen"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Crimson_Pirate",
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "note: one body: the grey-haired professor gunner"
+      ]
+    },
+    "P10": {
+      "base": "ship",
+      "presentation": "A two-masted wooden schooner at true ship scale, with patched cream sails, a weathered faded-blue hull, a row of small gun ports and a carved sea-bird figurehead on the bow. A ship’s bell hangs by the wheel, a dinghy tows behind, a bailing bucket swings off the stern and a fresh plank patch is nailed over the hull.",
+      "notOnPage": [
+        "a face, eyes, a mouth on the hull",
+        "a spaceship with solar sails (a space-pirate retelling)",
+        "a pig figurehead on a black hull together (one cartoon ship’s exact look)",
+        "a ship drawn smaller than the crew aboard"
+      ],
+      "look": "Design recipe: two-masted schooner at true scale, patched cream sails, faded-blue hull, sea-bird figurehead, bailing bucket off the stern, plank patch on the hull.",
+      "core": "A sturdy, slightly leaky treasure schooner with a mind of its own, which every faction aboard keeps seizing, cutting loose and stealing back, and which somehow always brings everyone home.",
+      "variants": [
+        "Chartered treasure schooner seized by mutineers and quietly cut loose by the cabin kid",
+        "Fat little pirate ship with a pig on the bow that has never won a battle and has never sunk",
+        "A captain's leaky ship that carries the crew from one strange port to the next, bailing all the way"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "https://en.wikipedia.org/wiki/Beany_and_Cecil",
+        "note: one body: the faded-blue schooner"
+      ]
+    },
+    "P11": {
+      "base": "human",
+      "presentation": "A lanky adult navigator perched in the barrel-shaped crow’s nest at the top of the mainmast, in a grey knitted cap and a long red scarf blowing sideways, a brass sextant held to one eye and a rolled chart under one arm. A long spyglass pokes over the rim of the crow’s nest.",
+      "notOnPage": [
+        "a talking crow in this body (the crow navigator is a variant)",
+        "a modern telescope on a tripod",
+        "the navigator at the wheel instead of up the mast"
+      ],
+      "look": "Design recipe: lanky navigator in the crow’s nest at the masthead, grey knit cap, red scarf blowing sideways, brass sextant held to one eye.",
+      "core": "The ship’s navigator lives up the mainmast with a sextant and a spyglass, plots the course by the stars and shouts down corrections nobody on deck wants to hear.",
+      "variants": [
+        "Young navigator who escapes with the captain's crew and plots the course to freedom",
+        "Crow who serves as the ship's navigator and never leaves the crow's nest",
+        "Lookout who can spot a sail at twenty miles and misses the rival ship right alongside"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "https://en.wikipedia.org/wiki/Beany_and_Cecil",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the human navigator; the crow navigator stays in variants"
+      ]
+    },
+    "P12": {
+      "base": "human",
+      "presentation": "An upright, lean, clean-shaven adult sea captain with a long disapproving face and iron-grey hair tied in a short queue, in a neatly buttoned dark-blue sea coat, a plain black tricorn and polished boots. One hand is clasped behind his back and the other raises one finger in warning, frowning, beside the ship’s rules nailed to the mast.",
+      "notOnPage": [
+        "a frog in a captain’s hat (one puppet film’s exact casting)",
+        "a skull emblem on his hat",
+        "a cheerful grin"
+      ],
+      "look": "Design recipe: upright clean-shaven captain with an iron-grey queue, buttoned blue coat and plain tricorn, raising one finger in warning beside the rules nailed to the mast.",
+      "core": "A strict, honest captain hired to sail the treasure expedition dislikes the crew, the secrecy, the backer and the whole idea, and turns out to be the one person who keeps everyone alive.",
+      "variants": [
+        "Strict hired captain who finds fault with everything and is right about the mutiny",
+        "Stern captain who will have no favourites aboard and leads the loyal crew's retreat to a stockade",
+        "Kindly but harried captain of a misfit crew who keeps the voyage on course through stubbornness and song"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Smollett",
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "note: one body: the clean-shaven grey-haired captain"
+      ]
+    },
+    "P13": {
+      "base": "human",
+      "presentation": "A stocky, weathered adult first mate with bushy white mutton-chop sideburns and a ruddy nose, in a battered brown knit cap, a leather waistcoat over a stained cream shirt and a tin mug hanging on a cord. A seagull perches on one shoulder, and he holds a lucky horseshoe up against the wind.",
+      "notOnPage": [
+        "a staggering drunk pose",
+        "a crewmate treated as bad luck for who they are",
+        "a seagull drawn bigger than his head"
+      ],
+      "look": "Design recipe: stocky first mate with white mutton-chops, brown knit cap and leather waistcoat, a seagull on his shoulder, lucky horseshoe held up to the wind.",
+      "core": "The grizzled first mate has sailed with the captain longest, reads an omen in every gull, wave and sneeze, and is the first to volunteer for every rescue anyway.",
+      "variants": [
+        "Superstitious old first mate who is the captain's oldest friend and the first to volunteer for every rescue",
+        "Grizzled mate who takes advice from seagulls and passes it on as orders",
+        "First mate who reads the weather in tea leaves and is right about the storm for the wrong reasons"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "note: one body: the white-whiskered mate"
+      ]
+    },
+    "P14": {
+      "base": "creature",
+      "presentation": "A small brown-and-cream capuchin monkey at true size, in a tiny red waistcoat and a little black tricorn, perched on a barrel with its tail curled around a rope. It holds a big gold coin high in both paws, grinning.",
+      "notOnPage": [
+        "a monkey drawn as big as a child",
+        "a skeletal undead monkey in this body (the cursed monkey is a variant)",
+        "the monkey hurt, caged, kicked",
+        "a monkey smoking"
+      ],
+      "look": "Design recipe: true-size capuchin in a red waistcoat and tiny tricorn on a barrel, tail around a rope, gold coin held high.",
+      "core": "A small, quick monkey in a tiny pirate coat steals the one thing the crew needs most (the key, the coin, the map) and hands it back only when it is funniest.",
+      "variants": [
+        "Cursed capuchin that belongs to the moonlight captain and keeps the last cursed coin out of reach",
+        "A scientist's well-dressed chimp who tries to kidnap the crew's prize bird",
+        "Ship’s monkey traded away to a sea witch as payment, who keeps turning up again"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/The_Pirates!_In_an_Adventure_with_Scientists!",
+        "note: one body: the capuchin in red"
+      ]
+    },
+    "P15": {
+      "base": "object",
+      "presentation": "A single life-size, polished ivory skull with no body, its eye sockets glowing bright green and its jaw wide open mid-speech, held aloft in a pirate’s hand. A tiny black tricorn is perched on top of it, and two crossed cutlasses hang on the wall behind.",
+      "notOnPage": [
+        "flesh, blood, gore",
+        "a full skeleton",
+        "a skull-and-crossbones flag in place of the talking skull",
+        "red demon eyes and horns"
+      ],
+      "look": "Design recipe: a lone ivory skull with a faint green eye glow and a tiny tricorn, jaw open mid-speech, held up in a hand, crossed cutlasses behind.",
+      "core": "A talking skull with a bad attitude and a big vocabulary gives the crew confident, dramatic and almost always useless advice, and now and then the one clue that matters.",
+      "variants": [
+        "Demonic talking skull who vows to conquer the world from the bottom of a sack",
+        "Skull above a sea-cave archway that warns every passing boat to turn back",
+        "Old captain's skull on a lantern hook who gives directions to the treasure, every one of them wrong"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Curse_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Return_to_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(attraction)",
+        "note: one body: the skull in a tiny tricorn"
+      ]
+    },
+    "P16": {
+      "base": "ship",
+      "presentation": "A long, low, three-masted pirate ship at true scale with tattered black sails full of holes, a deep charcoal hull with weathered gold trim, lanterns glowing along the stern gallery and a carved leaping-dolphin figurehead on the bow, racing across a moonlit sea.",
+      "notOnPage": [
+        "a carved woman figurehead with outstretched arms on a black hull under black sails (one film ship’s exact look)",
+        "a face on the hull",
+        "a skull-and-crossbones flag copied from one film",
+        "a ship drawn smaller than the crew"
+      ],
+      "look": "Design recipe: long low three-master at true scale, tattered black sails, charcoal hull with gold trim, leaping-dolphin figurehead, moonlit sea.",
+      "core": "A fast, sleek pirate ship with tattered black sails that can outrun anything on the sea, and spends most of her career being stolen, mutinied away, sunk, raised and shrunk into a bottle.",
+      "variants": [
+        "Black-sailed ship that outruns every navy frigate and keeps being taken by mutineers",
+        "A feared bearded captain's flagship that takes prize after prize and ends up run aground",
+        "Legendary ship shrunk into a bottle by a rival captain and kept on a shelf with dozens of others"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Pearl_(Pirates_of_the_Caribbean)",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_On_Stranger_Tides",
+        "https://en.wikipedia.org/wiki/Queen_Anne's_Revenge",
+        "https://en.wikipedia.org/wiki/Blackbeard",
+        "note: one body: the charcoal-hulled ship under black sails"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "A lean, sharp-eyed adult quartermaster with big round spectacles on a cord, in a tidy dark coat with rolled sleeves and a heavy money pouch at the belt, weighing gold coins on a set of brass scales. Behind them a big sheet of ship’s articles is nailed to the mast, covered in large crosses and crew marks.",
+      "notOnPage": [
+        "a writing table with ink and quills as the setting",
+        "tiny unreadable text as the only tell (the articles are one big sheet with large marks)",
+        "a pistol aimed at anyone"
+      ],
+      "look": "Design recipe: sharp-eyed quartermaster in big spectacles weighing coins on brass scales, money pouch at the belt, a big sheet of articles nailed to the mast behind.",
+      "core": "The crew’s elected quartermaster keeps the signed articles nailed to the mast, divides every coin to the last copper, and is the one person aboard the captain cannot overrule.",
+      "variants": [
+        "Old quartermaster who holds the real power aboard because the crew elected him",
+        "Bookish crewman made quartermaster because he is the only one who can count the shares",
+        "Quartermaster who reads the articles aloud at the mutiny vote and finds the one line that saves the captain"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirate_code",
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "note: one body: the bespectacled quartermaster"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A lean, fierce adult woman pirate with her red hair tied up in a knotted green bandana, in a long weathered brown jacket, loose long trousers tucked into boots and a wide belt with a cutlass. She is mid-leap from one ship’s rail across the gap to another hull, one boot pushing off the rail, cutlass held high and a coil of grappling line over one shoulder.",
+      "notOnPage": [
+        "a corset, a bare midriff, a low neckline",
+        "a sword aimed at anyone’s body",
+        "a love interest",
+        "a pistol held up beside the face"
+      ],
+      "look": "Design recipe: red-haired woman fighter in a knotted green bandana, long brown jacket and trousers, mid-leap from rail to rail, cutlass high.",
+      "core": "The crew’s fiercest fighter ties her hair in a bandana, wears a man’s jacket and long trousers, and is first over the rail in every boarding and the last to stop when the others give up.",
+      "variants": [
+        "Bandana-wrapped pirate who sails with the most famous captain of her day and outfights his whole crew",
+        "Fighter who passed as a man in an army before joining a pirate crew",
+        "Quiet crewmate with a wide hat who says little and boards first, every time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anne_Bonny",
+        "https://en.wikipedia.org/wiki/Mary_Read",
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "note: one body: the red-haired fighter"
+      ]
+    },
+    "P19": {
+      "base": "human",
+      "presentation": "A lean, intense adult man with long dark hair tied back and a thin moustache, in a leather smith’s apron over a loose white shirt with the sleeves rolled and soot on his forearms. He stands in a perfect fencing stance with a rapier in one hand while the other hand balances a second sword upright on one fingertip, a rack of gleaming swords he made himself behind him.",
+      "notOnPage": [
+        "a six-fingered glove (one film villain’s exact detail)",
+        "a duelling scar on each cheek (one film fencer’s exact face)",
+        "a sword through anyone"
+      ],
+      "look": "Design recipe: intense fencer-smith with tied-back dark hair in a leather apron and sooty forearms, rapier in a perfect stance, a second sword balanced on a fingertip, a rack of swords behind.",
+      "core": "A swordsmith’s apprentice has practised fencing for years for one particular duel, forges the best blades in the port and cannot resist correcting everyone else’s footwork.",
+      "variants": [
+        "Blacksmith's apprentice who practises fencing three hours a day and ends up crewing a pirate ship",
+        "Swordsmith's son who trained for years to find one man and duel him",
+        "Master fencer who fights with the wrong hand for fun and switches only when it gets interesting"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "https://en.wikipedia.org/wiki/Will_Turner",
+        "https://en.wikipedia.org/wiki/Inigo_Montoya",
+        "note: one body: the moustached fencer-smith"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "An enormous adult man, head and shoulders above everyone, with a broad friendly face, a shaggy brown mane and huge careful hands, in a sleeveless tunic, a wide belt, rolled trousers and bare feet. He holds a whole rowboat over his head with two small crew members sitting in it, smiling gently.",
+      "notOnPage": [
+        "a facial deformity drawn as the joke",
+        "a fearsome monster face",
+        "a club raised to hit someone",
+        "a superhero T-shirt (one film’s exact costume)"
+      ],
+      "look": "Design recipe: enormous gentle giant with a shaggy mane in a sleeveless tunic, holding a rowboat with two crew in it over his head, smiling.",
+      "core": "The biggest, strongest member of the crew is also the gentlest, and solves problems by simply picking them up: the boulder, the cannon, the stuck door, the captain.",
+      "variants": [
+        "Gentle giant hired as muscle by a scheming boss who switches to the heroes’ side",
+        "Huge, lonely giant kept locked away by crooks who befriends the youngest kid and helps the gang escape",
+        "Giant who speaks only in rhymes and lifts the ship off a sandbar by himself"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+        "https://en.wikipedia.org/wiki/The_Goonies",
+        "note: one body: the shaggy-maned giant, never a deformity"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "A burly adult ship’s cook with a shaved head and a magnificent curled moustache, in a stained white apron over a red-and-white striped shirt, a roll of bandage tucked behind one ear and a huge meat cleaver raised in one hand. Beside him stands a giant steaming iron cauldron with a ladle the size of an oar.",
+      "notOnPage": [
+        "blood on the cleaver, injuries",
+        "a cleaver swung at anyone",
+        "a tall chef’s toque (he is a ship’s cook)"
+      ],
+      "look": "Design recipe: burly shaved-head cook with a curled moustache, striped shirt and apron, bandage behind one ear, cleaver raised beside a giant steaming cauldron.",
+      "core": "The ship’s cook doubles as the ship’s medic, waves the same huge cleaver for both jobs and believes a bowl of fish soup cures seasickness, bumps, bad moods and mutiny.",
+      "variants": [
+        "Cleaver-wielding cook who is also the ship's medic and treats every ailment with soup",
+        "Galley cook who trades recipes for news in every port",
+        "Cook who challenges anyone who insults the stew to a duel with ladles"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "note: one body: the moustached cook"
+      ]
+    },
+    "P22": {
+      "base": "merfolk",
+      "presentation": "A mermaid with a human head, arms and torso joined at the waist to a long, powerful fish tail of sea-green and silver scales, drawn in the water beside a ship’s bow with her head, arms and tail fin above the waves. Long dark hair streams with seaweed, and she wears a fitted top of woven kelp and shells. One arm points the way through a line of jagged rocks, and her tail fin curls up behind her.",
+      "notOnPage": [
+        "a shell bikini, nudity, a seductive pose",
+        "long red hair, a green tail and a purple shell top together (one animated princess’s exact look)",
+        "fangs, a monstrous face",
+        "a mermaid trapped as a prize"
+      ],
+      "look": "Design recipe: mermaid with a sea-green and silver tail beside the bow, kelp-and-shell top, seaweed in long dark hair, pointing through the rocks, tail fin curling.",
+      "core": "A wary mermaid who knows every reef, current and sunken wreck agrees to guide the ship through the shallows on her own terms, and has her own reasons for wanting the crew to succeed.",
+      "variants": [
+        "Mermaid freed from a glass tank who repays the crew by guiding them to a legendary fountain",
+        "Lagoon mermaid who splashes strangers and only helps sailors who make her laugh",
+        "Old merman pilot who guides ships through the reef in exchange for news from the land"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_On_Stranger_Tides",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(character)",
+        "note: one body: the dark-haired mermaid with a sea-green tail; the outfit stays practical"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "A lanky, cheerful adult deckhand with a mop of brown curls, a battered blue sea cap, a striped jersey under an open coat and a squeezebox accordion strapped to the chest. His mouth is wide open mid-song, one foot up on the capstan, big musical notes floating up into the rigging.",
+      "notOnPage": [
+        "a phone, a video screen",
+        "a long block of lyrics (keep the lyric short enough to letter)",
+        "a drunk pose"
+      ],
+      "look": "Design recipe: curly-haired deckhand in a blue sea cap and striped jersey with a squeezebox, singing with mouth wide open, foot on the capstan, notes floating into the rigging.",
+      "core": "The deckhand with the loudest voice turns every chore, crisis and crewmate into a sea shanty, and the whole crew pulls together the moment the chorus starts.",
+      "variants": [
+        "Crewmate who sings ballads of the crew's misadventures, often before they have finished",
+        "Deckhand whose shanty spreads to every port the ship visits until the whole sea knows the chorus",
+        "Fiddler whose tune sets the rowing pace and wins every tavern music duel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "https://en.wikipedia.org/wiki/Wellerman",
+        "https://en.wikipedia.org/wiki/Assassin's_Creed_IV:_Black_Flag",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the curly-haired squeezebox singer"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A slim, preening adult dandy with a waxed moustache, in a bright calico coat patterned with red and yellow flowers, a ruffled white shirt, striped trousers, polished boots and a jaunty hat with a cockade. He holds up a big black flag he has just painted, a grinning skull wearing a tiny hat above an hourglass, the paint still wet, a paintbrush in his other hand.",
+      "notOnPage": [
+        "a skull above two crossed cutlasses copied as the flag (one historical flag’s exact design)",
+        "a real nation’s flag",
+        "a romantic pose",
+        "a sword aimed at anyone"
+      ],
+      "look": "Design recipe: moustached dandy in a flowered calico coat and cockaded hat, holding up a freshly painted black flag with a skull in a tiny hat, paintbrush in hand.",
+      "core": "The best-dressed pirate on the seas cares more about how the crew’s flag looks than about anything it flies over, and keeps redesigning it in the middle of a chase.",
+      "variants": [
+        "Dandy in a flowered coat whose nickname is better remembered than his raids, and whose flag outlived them both",
+        "Quartermaster who designs the crew's flag and argues over the size of the skull",
+        "Pirate who changes the ship’s flag so often that his own crew stop recognising it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calico_Jack",
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "https://en.wikipedia.org/wiki/Jolly_Roger",
+        "note: one body: the moustached dandy; the flag is a new design, never the historical crossed-swords flag"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "A stocky, red-faced adult navy captain with a jutting chin and a permanent scowl, in a dark navy coat buttoned to the throat, a black bicorne pulled low, white stockings and buckled shoes. He stands bolt upright in a small open rowboat holding a brass sextant to his eye, a rolled chart under his arm, while a big ship sails away behind him.",
+      "notOnPage": [
+        "a whip, a flogging",
+        "a pirate skull emblem",
+        "one actor’s exact heavy-jowled face",
+        "a real nation’s naval flag drawn exactly"
+      ],
+      "look": "Design recipe: red-faced scowling navy captain in a buttoned coat and low bicorne, standing upright in a rowboat with a sextant raised, the ship sailing away behind.",
+      "core": "A tyrannical navy captain drives his crew so hard that they set him adrift in a rowboat, and he out-navigates them all the way home and reaches port before the mutineers do.",
+      "variants": [
+        "Tyrant captain of a breadfruit ship whose crew sets him adrift, and who sails the open boat to safety anyway",
+        "Red-faced captain who counts the coconuts and accuses his officers of stealing one",
+        "Navy captain so strict that the crew's mutiny vote is unanimous, the ship's cat included"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty_(1935_film)",
+        "https://en.wikipedia.org/wiki/William_Bligh",
+        "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty_(1962_film)",
+        "note: one body: the stocky red-faced captain"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A stout, beaming, red-cheeked adult gentleman in a towering white powdered wig, a lavish gold-embroidered blue coat, a lace jabot and riding boots, a fat purse in one hand. He leans into a stranger’s ear with his other hand cupped to his mouth, a treasure map sticking plainly out of his coat pocket.",
+      "notOnPage": [
+        "a bear in a wig (one puppet film’s exact casting)",
+        "a pistol",
+        "a sneering villain face (he is a cheerful fool)"
+      ],
+      "look": "Design recipe: stout beaming squire in a powdered wig and embroidered coat, whispering behind a cupped hand, treasure map sticking out of his pocket.",
+      "core": "The wealthy gentleman who pays for the treasure voyage cannot keep the secret for five minutes, so every pirate in port knows the destination before the ship has left the quay.",
+      "variants": [
+        "Squire who funds the expedition and tells the whole port where the treasure is",
+        "Rich backer who hires the friendliest crew in town, every one of them a pirate",
+        "Jolly backer who brings an imaginary friend along and tells him every secret, loudly"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Squire_Trelawney",
+        "note: one body: the stout squire"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "A stooped, gaunt adult figure in a long, ragged, grey-green hooded sea cloak that hides most of the face, leaning on a long gnarled staff on a coastal road at dusk. One bony hand holds up a round paper disc with a huge black spot on it, drawn big.",
+      "notOnPage": [
+        "a black boil on a palm (one film’s exact version of the spot)",
+        "milky blind eyes as the menace",
+        "a knife",
+        "a skull face under the hood"
+      ],
+      "look": "Design recipe: stooped figure in a ragged grey-green hooded cloak leaning on a staff, holding up a paper disc with a huge black spot.",
+      "core": "A hooded old pirate comes up the road at dusk to press a paper disc with a big black spot into someone’s hand: the crew’s verdict that the captain is finished.",
+      "variants": [
+        "Hooded old pirate who brings the black spot to a retired captain at a seaside inn",
+        "Messenger whose black spot marks a sailor for the sea monster to hunt",
+        "Crew spokesman who hands the captain the spot at the mutiny vote, then has to explain what is written on the back"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Treasure_Island",
+        "https://en.wikipedia.org/wiki/Black_Spot_(Treasure_Island)",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man's_Chest",
+        "note: one body: the hooded old sea dog; blindness is never part of the menace"
+      ]
+    },
+    "N04": {
+      "base": "creature",
+      "presentation": "A huge, smiling olive-green crocodile at true size, longer than a rowboat, with a big toothy grin, heavy-lidded happy eyes and a round belly, swimming beside a ship with only its eyes and snout above the water. Big lettered TICK TOCK sound effects float up from its belly.",
+      "notOnPage": [
+        "blood, a severed hand, anyone being bitten",
+        "an alarm clock drawn outside the crocodile",
+        "a rubbery cartoon crocodile standing upright (one animated film’s exact look)"
+      ],
+      "look": "Design recipe: huge smiling olive-green crocodile at true size beside the ship, eyes and snout above water, TICK TOCK lettered rising from its belly.",
+      "core": "An enormous crocodile has decided one particular pirate captain would make a lovely snack, follows his ship everywhere, and ticks loudly from the alarm clock it swallowed long ago.",
+      "variants": [
+        "Grinning crocodile that swallowed an alarm clock and follows one captain from lagoon to lagoon",
+        "Crocodile whose clock has finally stopped, so the crew must listen for the silence",
+        "Stuffed crocodile in a pirate town square that topples off its plinth at exactly the right moment"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Hook",
+        "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+        "https://en.wikipedia.org/wiki/Hook_(film)",
+        "note: one body: the olive-green crocodile in the water"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A burly adult pirate captain with a huge red beard, a battered tricorn and a scruffy blue captain’s coat, standing on the very top of his sinking ship’s mast with the sea lapping at his boots, still holding his sword up with dignity. Only the masthead, a tattered flag and the captain show above the waterline, with two crewmen bobbing on barrels nearby.",
+      "notOnPage": [
+        "drowning, panic, anyone going under",
+        "a big-nosed French comic-album style (one comic’s exact look)",
+        "a racial caricature of any crew member (a dated design in one comic’s crew)"
+      ],
+      "look": "Design recipe: red-bearded rival captain standing on top of his sinking mast with sword raised, sea at his boots, crew bobbing on barrels.",
+      "core": "A blustering rival pirate captain loses his ship every single time he meets the heroes, and is so used to it that his crew now scuttle the ship themselves to save time.",
+      "variants": [
+        "Rival pirate captain whose crew sink their own ship rather than face the heroes again",
+        "Fearsome rival with a huge black beard whose every scheme is foiled by a cabin boy",
+        "Rival whose ship sinks so often that he keeps a spare one in the hold"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Asterix_characters",
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "note: one body: the red-bearded rival"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A tall, lean adult duelist with a pointed black beard, slicked-back hair and a cold smile, in an elegant black-and-silver doublet, a short black cape over one shoulder and polished boots. He lunges with a long rapier on a curving stone staircase, his shadow thrown huge on the wall behind him.",
+      "notOnPage": [
+        "a sword through anyone, blood",
+        "one actor’s exact hawk-nosed face",
+        "an eye patch"
+      ],
+      "look": "Design recipe: lean pointed-beard duelist in a black-and-silver doublet and short cape, lunging with a rapier on a curving staircase, huge shadow on the wall.",
+      "core": "A sneering, silk-clad rival who is every bit as good with a sword as the hero betrays everyone and always ends up fighting him down a staircase, along a beach and across a balcony.",
+      "variants": [
+        "Treacherous buccaneer partner who duels the hero on the beach over a ransom",
+        "Courtier and secret enemy spy who fights the hero down the palace stairs",
+        "Rival pirate captain who refuses to reform and keeps raiding while everyone else takes the pardon"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "https://en.wikipedia.org/wiki/The_Sea_Hawk_(1940_film)",
+        "https://en.wikipedia.org/wiki/The_Black_Swan_(film)",
+        "note: one body: the black-bearded duelist"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "A portly, flustered adult governor in an enormous towering white powdered wig that tilts to one side, a gold-embroidered pale-blue coat, a wide silk sash and silk stockings. He sits with one bandaged, gouty foot propped on a velvet cushion, a dropped spyglass at his feet.",
+      "notOnPage": [
+        "a real monarch’s crown and arms",
+        "a nation’s flag drawn exactly",
+        "a cruel tyrant face (he is fretful)"
+      ],
+      "look": "Design recipe: portly governor in a towering tilting powdered wig, embroidered pale-blue coat and silk sash, bandaged foot on a cushion, dropped spyglass.",
+      "core": "The colony’s governor in a towering powdered wig is gouty, nervous and entirely unable to keep the pirates out of his harbour, and blames the navy, the weather and his wig for every raid.",
+      "variants": [
+        "Gouty governor who cannot contain the pirate menace and is replaced by a sterner one",
+        "Mild, fretful royal governor whose strong-willed daughter runs rings around him",
+        "Island governor in a vine-covered mansion who is always the last to hear about the treasure"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "note: one body: the portly governor"
+      ]
+    },
+    "N08": {
+      "base": "monster",
+      "presentation": "A vast, smooth green sea serpent at true scale, its coils looping in and out of the waves and wrapped around a sailing ship’s hull, its big round friendly head raised above the mainmast. It has floppy fins, enormous worried eyes and puffed cheeks, with one fin pressed over its mouth, pale green with seasickness.",
+      "notOnPage": [
+        "a serpent crushing the ship, splintered wood",
+        "fangs, a dragon’s head",
+        "a sock-puppet serpent head (one TV show’s exact look)"
+      ],
+      "look": "Design recipe: vast green sea serpent with coils looped round the hull, friendly round head above the mast, one fin over its mouth, seasick.",
+      "core": "A gigantic sea serpent rises beside the ship, wraps its coils around the hull and terrifies the crew, then goes pale green with seasickness and turns out to be the friendliest creature at sea.",
+      "variants": [
+        "Huge, loyal sea serpent who comes when a kid calls and gets seasick in a storm",
+        "Sea serpent that coils round a ship and nearly sinks it until the crew push its coil off the stern",
+        "Serpent conjured from a sailor’s own fears that vanishes when the crew stops being afraid"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beany_and_Cecil",
+        "https://en.wikipedia.org/wiki/Time_for_Beany",
+        "https://en.wikipedia.org/wiki/Sea_serpent",
+        "https://en.wikipedia.org/wiki/The_Voyage_of_the_Dawn_Treader",
+        "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia:_The_Voyage_of_the_Dawn_Treader",
+        "note: one body: the green seasick serpent"
+      ]
+    },
+    "N09": {
+      "base": "ship",
+      "presentation": "A towering three-masted man-of-war at true scale under full white sails, with a tall hull striped black and ochre, three rows of open gun ports with cannon muzzles, a carved lion figurehead and a grand stern gallery of windows. A long navy pennant streams from the masthead as it fires a broadside of white smoke, and the cannonballs throw up white splashes in the sea around a small pirate ship ahead.",
+      "notOnPage": [
+        "cannonballs hitting people",
+        "a real nation’s ensign drawn exactly",
+        "a face on the hull",
+        "the warship drawn smaller than the pirate ship"
+      ],
+      "look": "Design recipe: towering three-decked man-of-war at true scale, black-and-ochre hull with three rows of gun ports, lion figurehead, broadside smoke and splashes around a small pirate ship.",
+      "core": "The navy’s great warship looms over every pirate chase with three decks of gun ports bristling with cannons, and is far too big and proud to turn quickly.",
+      "variants": [
+        "Enemy man-of-war that attacks the colony's harbour and is seized by escaped prisoners",
+        "Navy frigate that refuses to turn back and repairs itself at sea while hunting a bigger privateer",
+        "Flagship of the governor's fleet that leads the pursuit and runs aground on the sandbar the pirates sailed over"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Blood_(1935_film)",
+        "https://en.wikipedia.org/wiki/Captain_Horatio_Hornblower",
+        "https://en.wikipedia.org/wiki/Master_and_Commander:_The_Far_Side_of_the_World",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "note: one body: the black-and-ochre three-decker"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A tall, lean adult navy commodore with a long serious face, in a crisp dark-blue coat with gold epaulettes and buttons, a white powdered wig with a neat queue, a black bicorne, white breeches, polished boots and a dress sword. He stands ramrod-straight on a dock with a telescope extended towards the stern of a pirate ship disappearing into the distance.",
+      "notOnPage": [
+        "a ragged, drunken state in this body (the disgraced commodore is a variant)",
+        "a real nation’s flag drawn exactly",
+        "one actor’s exact face"
+      ],
+      "look": "Design recipe: ramrod-straight commodore in a crisp blue coat with epaulettes, white wig and bicorne, telescope extended at a pirate ship disappearing over the horizon.",
+      "core": "A stiff, upright navy commodore with an immaculate wig and impeccable manners chases the same pirate captain across every sea, and always arrives a moment after they sail away.",
+      "variants": [
+        "Newly promoted commodore who almost catches the rogue captain on the day of his promotion ceremony",
+        "Disgraced commodore who loses his ship, his wig and his dignity, then turns up in a pirate tavern",
+        "Navy captain who bullied the gentleman pirate in childhood and cannot believe he has turned pirate"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "note: one body: the crisp commodore"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "A striking adult woman sea witch with long locks threaded with beads and shells, in a layered patchwork dress and a fringed shawl hung with charms, standing in the doorway of a candle-lit shack on stilts draped with bottles, jars and dried seaweed. A bubbling iron pot sits in front of her, and a scatter of crab claws lies across a small table.",
+      "notOnPage": [
+        "blackened teeth with dark lips and heavy dreadlocks together (one film mystic’s exact look)",
+        "a caricature of a real religion",
+        "skulls, blood, animal sacrifice",
+        "glowing evil red eyes"
+      ],
+      "look": "Design recipe: woman sea witch with beaded, shell-threaded locks and a patchwork dress in a candle-lit stilt-shack doorway, bubbling iron pot, crab claws thrown on a table.",
+      "core": "In a candle-lit shack up a misty bayou, a sea witch reads fortunes in thrown crab claws, sells charms and trades a prophecy for a strange price, and she always knows a little more than she says.",
+      "variants": [
+        "Bayou mystic who takes a crewman's monkey as payment and turns out to be the sea itself in disguise",
+        "Charm-seller in a shop of hanging trinkets who sends the hapless hero on every quest he needs",
+        "Sea witch who makes a cloth doll of the villain and charges the hero three strange errands for it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tia_Dalma",
+        "https://en.wikipedia.org/wiki/List_of_Pirates_of_the_Caribbean_characters",
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck's_Revenge",
+        "https://en.wikipedia.org/wiki/Monkey_Island",
+        "note: one body: the bayou sea witch, drawn with dignity and never as a caricature"
+      ]
+    },
+    "N12": {
+      "base": "dual",
+      "presentation": "A huge, broad-shouldered undead pirate captain shown in his ghost form: semi-transparent and glowing a cold sea-blue, with an enormous beard that moves on its own, a long captain’s coat and a big tricorn. He towers over the hero with a furious grin and a glowing cutlass raised.",
+      "notOnPage": [
+        "a glowing green ghost captain with a huge dark beard in a blue coat (one game villain’s exact look)",
+        "rotting flesh, gore, maggots",
+        "more than one undead form in the same picture",
+        "a sword through anyone"
+      ],
+      "look": "Design recipe: towering undead pirate captain in ghost form, see-through sea-blue glow, huge self-moving beard, long coat and tricorn, furious grin, glowing cutlass.",
+      "core": "A towering undead pirate captain is destroyed at the end of every adventure and returns in the next in a new and worse form (a ghost, then a zombie, then a fire demon), still obsessed with the same rival.",
+      "variants": [
+        "Ghost pirate captain who kidnaps the island governor and is undone by a fizzy drink",
+        "Zombie pirate who comes back from the dead with his old first mate’s help and swears revenge",
+        "Ghostly sea captain freed from a cursed stretch of sea who hunts every pirate afloat"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monkey_Island",
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Men_Tell_No_Tales",
+        "note: one body: the sea-blue ghost form; the zombie and fire forms stay in the archetype look for later comics"
+      ]
+    },
+    "N13": {
+      "base": "skeleton",
+      "presentation": "Three comic pirate skeletons of clean ivory bones with softly glowing eye sockets, in tattered pirate rags: one in a red bandana, one in a battered tricorn, one in a striped sash with a wooden peg leg. One drinks from a bottle that pours straight out through its ribcage, one is fitting its own skull back on, and the third holds up a rusty cutlass, all grinning around an open treasure chest.",
+      "notOnPage": [
+        "gore, rotting flesh, worms",
+        "more than three skeletons",
+        "a frightening horror tone",
+        "a skeleton at the wheel in a storm copied from one ride’s exact scene"
+      ],
+      "look": "Design recipe: three grinning comic pirate skeletons in rags around a treasure chest, one drinking through its ribcage, one fitting its skull back on, one with a rusty cutlass.",
+      "core": "A crew of cheerful pirate skeletons guards a cursed treasure, keeps up its old routines (cards, swabbing the deck, grog that runs straight through the ribs) and reassembles itself every time it is knocked apart.",
+      "variants": [
+        "Skeleton pirates in a sea cave still playing chess and drinking grog around their cursed hoard",
+        "Waves of skeletons that burst from the sand of a fort under a skull-shaped cloud",
+        "Cursed crew who only show as skeletons when they step into the moonlight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(attraction)",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the three-skeleton treasure guard"
+      ]
+    },
+    "N14": {
+      "base": "ship",
+      "presentation": "A tall old three-masted ship at true scale, semi-transparent and glowing pale green, with sails shredded into ribbons, a hull crusted with barnacles and seaweed, and lanterns burning with green flame. The full moon shows straight through its hull, and fog curls off its deck.",
+      "notOnPage": [
+        "a crew of tentacle-faced sailors under a captain with a tentacle beard (one film’s exact crew)",
+        "skulls and gore on the deck",
+        "a face on the hull"
+      ],
+      "look": "Design recipe: translucent glowing green ghost ship at true scale, shredded ribbon sails, barnacled hull, green-flame lanterns, moon seen through the hull, fog.",
+      "core": "A glowing ghost ship that can never make port drifts out of the fog at night, hails passing ships with letters for people long dead, and is a portent of doom to every sailor except the ones who answer politely.",
+      "variants": [
+        "Legendary phantom ship that can never make port and asks passing crews to carry messages to the long dead",
+        "Drowned ship whose sea-encrusted crew serve a cursed captain for a hundred years",
+        "Ghostly ferry that carries defeated pirates until they can return to their own ship"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flying_Dutchman",
+        "https://en.wikipedia.org/wiki/Davy_Jones_(Pirates_of_the_Caribbean)",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "https://en.wikipedia.org/wiki/Captain_Pugwash",
+        "note: one body: the green glowing phantom ship"
+      ]
+    },
+    "N15": {
+      "base": "monster",
+      "presentation": "A colossal deep-red and purple octopus-like sea monster at its true enormous scale, so only parts of it fit on the page: huge suckered tentacles rise out of dark, inky water around a small sailing ship, curling over the rail and around the mainmast, and one giant yellow eye watches from the waves.",
+      "notOnPage": [
+        "a round maw ringed with rows of fangs (one film monster’s exact mouth)",
+        "sailors grabbed, squeezed, eaten",
+        "a scaled four-armed titan with a fish tail (one film’s exact monster)",
+        "gore"
+      ],
+      "look": "Design recipe: colossal red-purple kraken with only its tentacles and one giant eye showing, tentacles curling round the mainmast of a tiny ship in inky water.",
+      "core": "An island-sized sea monster with enormous tentacles rises from inky water whenever someone foolish says its name, wraps a ship in its arms and has to be talked down, bribed and out-thought rather than fought.",
+      "variants": [
+        "Monster of the deep that a cursed captain summons to drag his debtors' ships under",
+        "Kraken that rises from inky water to wrap a crew's galleon until cannon fire into the water drives it off",
+        "Sea monster so big that sailors land on its back, thinking it is an island"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kraken",
+        "https://en.wikipedia.org/wiki/Kraken_in_popular_culture",
+        "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man's_Chest",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the red-purple kraken"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A sharp, commanding adult woman with dark hair scraped back, in a fitted dark waistcoat over a loose white shirt with rolled sleeves, wide trousers tucked into boots and a ring of heavy iron keys on her belt. She leans on a long wooden bar with a stack of gold coins under one hand and brass scales at her elbow, the tavern’s lantern-lit sign behind her.",
+      "notOnPage": [
+        "a revealing barmaid costume",
+        "a romantic pose",
+        "a pistol aimed at anyone"
+      ],
+      "look": "Design recipe: commanding woman tavern boss in a dark waistcoat and rolled sleeves, ring of keys at her belt, leaning on the bar with gold coins and brass scales.",
+      "core": "The boss of the pirate port runs the busiest tavern on the island, buys any loot with no questions asked and knows every captain’s debts, which is why every captain is very polite to her.",
+      "variants": [
+        "Chief fence of a pirate island who buys every prize and supplies every crew",
+        "Flamboyant tavern owner of a pirate republic who has a grudge against half the captains drinking there",
+        "Tavern keeper at the end of the world who serves only crews who have earned a legendary title"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Black_Sails_characters",
+        "https://en.wikipedia.org/wiki/Our_Flag_Means_Death",
+        "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+        "note: one body: the dark-haired tavern boss"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A lanky adult dealer in a loud orange-and-teal striped jacket and a wide-brimmed straw hat, with a huge toothy grin and both arms flung wide. Behind him stands a row of battered ships with price flags and bunting strung between their masts, and a big painted sign.",
+      "notOnPage": [
+        "a checked sports jacket with arms waving nonstop in pixel-art style (one game salesman’s exact look)",
+        "a modern car dealership",
+        "coffins in the lot"
+      ],
+      "look": "Design recipe: lanky grinning dealer in a loud orange-and-teal striped jacket and straw hat, arms flung wide before a row of battered ships with price flags.",
+      "core": "A loud, fast-talking dealer at the harbour sells used ships, every one of them a bargain, slightly haunted and missing something, and will sell you a lifeboat when the ship sinks.",
+      "variants": [
+        "Arm-waving dealer who sells the rookie pirate a leaky ship with a lifetime guarantee",
+        "The same dealer on a new island, now selling used lifeboats with the same patter",
+        "Dealer who throws in a talking figurehead that will not stop giving sales advice"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck's_Revenge",
+        "https://en.wikipedia.org/wiki/Return_to_Monkey_Island",
+        "note: one body: the striped-jacket dealer"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A slight, fussy adult mapmaker with a big round monocle drawn large over one eye, ink-stained fingers and a quill tucked behind each ear, in a brown cardigan over a waistcoat. He holds up a huge treasure map made of four torn pieces fitted together like a puzzle, a bold red X in the middle, and peers at it through a magnifying glass, globes and rolled charts piled behind him.",
+      "notOnPage": [
+        "a joke about his height",
+        "a tiny map that cannot be read at page size",
+        "a modern magnifying lamp"
+      ],
+      "look": "Design recipe: fussy monocled mapmaker with inky fingers and quills behind his ears, holding up a big four-piece treasure map with a red X, magnifying glass in hand, globes behind.",
+      "core": "A precise, nervous mapmaker in a cluttered harbour shop draws the finest charts at sea, sells treasure maps in pieces and swears the X is right this time.",
+      "variants": [
+        "Monocled mapmaker who fits four map pieces together and is promptly kidnapped by the villain",
+        "Chartmaker whose shop the enemy visits to learn where the hero is sailing",
+        "Mapmaker hired to translate the one third of a map that nobody else can read"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monkey_Island_2:_LeChuck's_Revenge",
+        "https://en.wikipedia.org/wiki/The_Sea_Hawk_(1940_film)",
+        "https://en.wikipedia.org/wiki/Cutthroat_Island",
+        "note: one body: the monocled mapmaker"
+      ]
+    }
+  }
+}

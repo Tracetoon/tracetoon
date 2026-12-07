@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 12 below. The
-3 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 13 below. The
+2 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -187,6 +187,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 102 archetypes in 11 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (classic `noir-classic`, neo `noir-neo`) in `assignedStyle`.
 
+## `pirates`: High-seas pirates
+
+- **Setting:** the high seas' worlds: a pirate ship's deck in a storm, the captain's cabin, the crow's nest, a treasure island beach, a port tavern, a navy fort, a ghost ship in fog, drawn as a pirate adventure comic
+- **Archetypes:** captains, crews, navy officers, parrots and legendary ships from the archetype guide
+- **Props that carry the PR's words:** treasure map with an X; wanted poster; ship's log held open; message in a bottle; treasure chest; the black flag
+- **Joke hooks:** the treasure is a merged PR; the map leads to the wrong branch; mutiny over a renamed file; the pirate code is more guidelines than a lint rule; the parrot repeats the secret in the logs; the black spot is a failing check; the ghost ship is a zombie process; walking the plank is a rollback
+- **Styles that suit it:** `pirates-golden`, `pirates-modern`
+- **Cast:** generated from an archetype guide of 60 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (golden `pirates-golden`, modern `pirates-modern`) in `assignedStyle`.
+
 ## `retro-rpg`: Retro video game
 
 - **Setting:** an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic
@@ -224,6 +234,5 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
-- `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.

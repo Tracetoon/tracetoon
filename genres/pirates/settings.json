@@ -1,0 +1,346 @@
+{
+  "settings": [
+    {
+      "id": "deck",
+      "label": "a pirate ship's deck",
+      "examples": [
+        "the main deck with cannons lined up along the rails",
+        "the ship's wheel on the raised quarterdeck",
+        "coiled ropes and barrels under billowing sails",
+        "a gangplank run out to the dock"
+      ],
+      "words": [
+        "deck",
+        "main deck",
+        "quarterdeck",
+        "poop deck",
+        "ship s wheel",
+        "tiller",
+        "ship s rail",
+        "mainmast",
+        "rigging",
+        "gangplank",
+        "forecastle",
+        "aboard"
+      ]
+    },
+    {
+      "id": "captainscabin",
+      "label": "the captain's cabin",
+      "examples": [
+        "a stern window of diamond panes looking out on the wake",
+        "a big chart table pinned with maps and a brass compass",
+        "a swinging lantern over the ship's log and a quill",
+        "a sea chest and a plumed hat on a peg"
+      ],
+      "words": [
+        "captain s cabin",
+        "great cabin",
+        "cabin",
+        "captain s quarters",
+        "stern window*",
+        "chart table",
+        "captain s log",
+        "ship s log",
+        "logbook",
+        "quill",
+        "sea chest",
+        "sea chart*"
+      ]
+    },
+    {
+      "id": "crowsnest",
+      "label": "the crow's nest",
+      "examples": [
+        "a barrel-shaped lookout perch at the top of the mainmast",
+        "a spyglass trained on the horizon",
+        "the deck tiny far below",
+        "a pennant snapping in the wind overhead"
+      ],
+      "words": [
+        "crow s nest",
+        "crows nest",
+        "lookout",
+        "masthead",
+        "top of the mast",
+        "topmast",
+        "yardarm",
+        "spyglass",
+        "telescope",
+        "horizon",
+        "land ho",
+        "sail ho"
+      ]
+    },
+    {
+      "id": "islandbeach",
+      "label": "a treasure island beach",
+      "examples": [
+        "a crescent of white sand with a lone palm tree",
+        "a rowboat pulled up on the shore",
+        "an X scratched in the sand beside a shovel",
+        "the pirate ship anchored out in the turquoise bay"
+      ],
+      "words": [
+        "beach",
+        "island",
+        "shore*",
+        "sandy",
+        "palm tree*",
+        "lagoon",
+        "bay",
+        "desert island",
+        "castaway",
+        "rowboat",
+        "landing party",
+        "sandbar"
+      ]
+    },
+    {
+      "id": "skulljungle",
+      "label": "a jungle trail under a skull-shaped rock",
+      "examples": [
+        "a giant rock weathered into a grinning skull",
+        "vines and ferns crowding a narrow trail",
+        "a rope bridge sagging across a ravine",
+        "monkeys watching from the canopy"
+      ],
+      "words": [
+        "jungle",
+        "skull rock",
+        "rainforest",
+        "vine*",
+        "jungle trail",
+        "rope bridge",
+        "ravine",
+        "canopy",
+        "undergrowth",
+        "jungle pool",
+        "ruins",
+        "idol*"
+      ]
+    },
+    {
+      "id": "porttavern",
+      "label": "a rowdy port tavern",
+      "examples": [
+        "long plank tables crowded with sailors and fiddlers",
+        "a tavern keeper behind a counter built from barrels",
+        "a hanging sign with a skull and an anchor",
+        "a captain signing on recruits at a corner table"
+      ],
+      "words": [
+        "tavern",
+        "inn",
+        "tavern sign",
+        "seaport",
+        "harbour",
+        "harbor",
+        "dockside",
+        "wharf",
+        "pier",
+        "quay",
+        "waterfront",
+        "seaside town"
+      ]
+    },
+    {
+      "id": "navyfort",
+      "label": "a navy fort over the harbour",
+      "examples": [
+        "stone ramparts lined with black cannons",
+        "redcoat marines drilling on the parade ground",
+        "the commodore's flag snapping over the gate",
+        "a dungeon cell with a barred window onto the sea"
+      ],
+      "words": [
+        "fort",
+        "fortress",
+        "ramparts",
+        "battlements",
+        "parapet",
+        "garrison",
+        "barracks",
+        "parade ground",
+        "navy",
+        "redcoat*",
+        "jail*",
+        "dungeon"
+      ]
+    },
+    {
+      "id": "ballroom",
+      "label": "the governor's mansion ballroom",
+      "examples": [
+        "crystal chandeliers over a polished dance floor",
+        "an orchestra playing up on a balcony",
+        "tall windows looking out over the harbour",
+        "the governor in a powdered wig greeting guests"
+      ],
+      "words": [
+        "governor*",
+        "mansion",
+        "ballroom",
+        "ball",
+        "gala",
+        "chandelier*",
+        "dance floor",
+        "banquet",
+        "manor",
+        "estate",
+        "garden party",
+        "powdered wig*"
+      ]
+    },
+    {
+      "id": "ghostship",
+      "label": "a ghost ship in the fog",
+      "examples": [
+        "a rotting hull with shredded sails gliding out of thick fog",
+        "green lanterns glowing along the rails",
+        "a skeleton at the wheel",
+        "barnacled cannons and cobwebbed rigging"
+      ],
+      "words": [
+        "ghost ship",
+        "ghostly",
+        "phantom",
+        "haunted",
+        "fog",
+        "mist",
+        "skeleton crew",
+        "cursed",
+        "spectral",
+        "undead",
+        "shipwreck*",
+        "wreckage"
+      ]
+    },
+    {
+      "id": "seacave",
+      "label": "a sea cave with the treasure hoard",
+      "examples": [
+        "mountains of gold coins under a shaft of light",
+        "an open chest overflowing with jewels",
+        "a dark channel where a rowboat slips in at low tide",
+        "dripping stalactites over glittering wet rock"
+      ],
+      "words": [
+        "sea cave",
+        "cavern*",
+        "grotto",
+        "hoard",
+        "treasure*",
+        "gold",
+        "chest",
+        "doubloon*",
+        "loot",
+        "booty",
+        "smugglers tunnel",
+        "stalactite*"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "cube farm",
+      "open-plan",
+      "open plan",
+      "open office",
+      "hot desk*",
+      "standing desk*",
+      "conference room",
+      "meeting room",
+      "boardroom",
+      "break room",
+      "breakroom",
+      "copy room",
+      "printer room",
+      "mail room",
+      "mailroom",
+      "server room",
+      "data center",
+      "call center",
+      "help desk",
+      "front desk",
+      "reception desk",
+      "hr department",
+      "hr office",
+      "human resources",
+      "corporate office*",
+      "head office",
+      "corporate campus",
+      "office park",
+      "business park",
+      "coworking",
+      "co-working",
+      "workstation*",
+      "water cooler",
+      "watercooler",
+      "records room",
+      "filing room"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time sheet*",
+      "clock in",
+      "clocking in",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "meeting minutes",
+      "stand-up meeting*",
+      "standup meeting*",
+      "status meeting*",
+      "sync meeting*",
+      "all-hands",
+      "all hands meeting",
+      "team building",
+      "team-building",
+      "performance review*",
+      "annual review*",
+      "hr complaint*",
+      "spreadsheet*",
+      "slide deck*",
+      "pivot table*",
+      "quarterly report*",
+      "expense report*",
+      "tps report*",
+      "reply all",
+      "reply-all",
+      "out of office",
+      "org chart",
+      "middle manager*",
+      "middle management",
+      "synergy",
+      "kpi*",
+      "okr*",
+      "circle back",
+      "action item*",
+      "calendar invite*",
+      "one-on-one",
+      "dress code",
+      "casual friday",
+      "office politics",
+      "sticky note*",
+      "clerk*",
+      "receptionist*",
+      "pencil pusher*",
+      "overtime pay",
+      "unpaid overtime",
+      "mandatory fun"
+    ]
+  }
+}
