@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 4 below. The
-11 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 12 below. The
+3 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -107,6 +107,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 106 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style mix:** `anime-fantasy` 1; each comic's style is assigned in `assignedStyle`.
 
+## `anime-magical-girls`: Magical girl anime
+
+- **Setting:** magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, a witch's shop, the mascot's secret hideout, an idol stage, drawn as magical girl anime
+- **Archetypes:** magical girls, mascots, mentors, rivals and monsters from the archetype guide
+- **Props that carry the PR's words:** transformation brooch held up big; wand taller than its owner; team pose banner; school locker; the mascot's contract scroll; sparkle burst
+- **Joke hooks:** the transformation sequence takes longer than the fix; the mascot's contract hides one clause; the team pose before the deploy; the monster of the week is a flaky test; the purification beam is a rollback; the disguise nobody sees through is a renamed variable; the card captured is the missing config; the friendship power merges the branches
+- **Styles that suit it:** `magical-girl-classic`, `magical-girl-modern`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `magical-girl-classic`, modern `magical-girl-modern`) in `assignedStyle`.
+
 ## `anime-scifi`: Anime sci-fi
 
 - **Setting:** anime science fiction's worlds: space battleship bridges, mech hangars and cockpits, colony cylinders, bounty-hunter boats, pilot academies and city battlefields, drawn as anime
@@ -117,15 +127,75 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
-## `pirates`: High-seas pirates
+## `anime-shounen`: Shounen anime
 
-- **Setting:** the high seas' worlds: a pirate ship's deck in a storm, the captain's cabin, the crow's nest, a treasure island beach, a port tavern, a navy fort, a ghost ship in fog, drawn as a pirate adventure comic
-- **Archetypes:** captains, crews, navy officers, parrots and legendary ships from the archetype guide
-- **Props that carry the PR's words:** treasure map with an X; wanted poster; ship's log held open; message in a bottle; treasure chest; the black flag
-- **Joke hooks:** the treasure is a merged PR; the map leads to the wrong branch; mutiny over a renamed file; the pirate code is more guidelines than a lint rule; the parrot repeats the secret in the logs; the black spot is a failing check; the ghost ship is a zombie process; walking the plank is a rollback
-- **Styles that suit it:** `pirates-golden`, `pirates-modern`
-- **Cast:** generated from an archetype guide of 60 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
-- **Style:** assigned by the lead's era (golden `pirates-golden`, modern `pirates-modern`) in `assignedStyle`.
+- **Setting:** battle and adventure shounen's worlds: a training ground, a tournament arena, a pirate crew's ship, a ninja village gate, a spirit swordsmen's battlefield, a hero academy yard, a sports court, drawn as shounen anime
+- **Archetypes:** shounen heroes, rivals, mentors, crews and spirits from the archetype guide
+- **Props that carry the PR's words:** giant training scroll; tournament bracket board; wanted poster pasted on a wall; attack-name banner across the panel; ramen stand sign; dojo signboard
+- **Joke hooks:** a whole training arc to fix one test; the power reading goes off the scale on a one-line diff; shouting the attack name before the deploy; the rival turns out to be the linter; the friendship speech that turns the fight is a code review; a flashback in the middle of the fight explains the bug; the tournament bracket is the test matrix; the sealed beast is a config flag
+- **Styles that suit it:** `shounen-classic`, `shounen-modern`
+- **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `shounen-classic`, modern `shounen-modern`) in `assignedStyle`.
+
+## `caper`: Spy and heist caper
+
+- **Setting:** spy-fi and heist capers' worlds: a crew hideout with the blueprint board, a bank vault, a casino floor, a museum gala, a villain's volcano lair, a gadget lab, a getaway chase, drawn as a caper comic
+- **Archetypes:** masterminds, safecrackers, agents, quartermasters, villains and getaway cars from the guide
+- **Props that carry the PR's words:** vault blueprint on a big board; laser-grid panel; safe dial drawn huge; dossier stamped TOP SECRET; gadget tag on a briefcase; self-destruct countdown
+- **Joke hooks:** the elaborate plan versus the door that was unlocked; the briefing on the big board is the diff; the gadget does exactly one thing and it's the right one; the laser grid is a test matrix; the villain explains the whole diff before the trap; the decoy briefcase is a test double; the disarm switch is a feature flag; the getaway is a rollback
+- **Styles that suit it:** `caper-sixties`, `caper-modern`
+- **Cast:** generated from an archetype guide of 104 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (sixties `caper-sixties`, modern `caper-modern`) in `assignedStyle`.
+
+## `cyberpunk`: Cyberpunk
+
+- **Setting:** cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic
+- **Archetypes:** netrunners, street samurai, fixers, androids, rogue AIs and drones from the archetype guide
+- **Props that carry the PR's words:** giant neon shop sign; jacked-in deck with cables; holo billboard; ICE wall drawn as a glowing grid; fixer's job board; corporate tower logo shape
+- **Joke hooks:** the firewall is one sleepy guard; the heroic hack is a typo fix; the implant needs a reboot; the ICE wall is a rate limit; the memory implant serves yesterday's cache; the decoy android is a test double; the trace countdown is a CI timeout; the rogue AI only wanted its tests to pass
+- **Styles that suit it:** `cyberpunk-retro`, `cyberpunk-anime`, `cyberpunk-modern`
+- **Cast:** generated from an archetype guide of 101 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (retro `cyberpunk-retro`, anime `cyberpunk-anime`, modern `cyberpunk-modern`) in `assignedStyle`.
+
+## `developer-humor`: Developer humor
+
+- **Setting:** a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon
+- **Archetypes:** developers, reviewers, product people and personified tools from the archetype guide
+- **Props that carry the PR's words:** giant sticky note; standup board; big glowing monitor; the launch-day slide deck; pull request page on a wall screen; on-call pager held up; the big deploy button
+- **Joke hooks:** it works on my machine; it was the cache all along; sure, let's deploy on Friday; the sales VP already sold the feature that does not exist; the flaky test passes only when someone watches; the build server has moods; the code review nitpicks a comment and approves the bug; the AI assistant agrees with every correction
+- **Styles that suit it:** `developer-strip`, `dev-office-strip`, `dev-flat-vector`, `dev-stick-figure`
+- **Cast:** generated from an archetype guide of 119 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style mix:** `developer-strip` 3, `dev-office-strip` 3, `dev-flat-vector` 2, `dev-stick-figure` 2; each comic's style is assigned in `assignedStyle`.
+
+## `fantasy-quest`: Fantasy quest
+
+- **Setting:** Western fantasy adventure's worlds: a tavern where the party meets, a torchlit dungeon, a dragon's lair on its hoard, a wizard's tower, a road and a campfire, a castle court, the tabletop where it's all imagined, drawn as a fantasy comic
+- **Archetypes:** wizards, knights, rogues, bards, dungeon masters, dragons and mimics from the archetype guide
+- **Props that carry the PR's words:** quest scroll; spellbook page held open; carved gate runes drawn big; tavern notice board; map with an X; a huge twenty-sided die
+- **Joke hooks:** the prophecy was a config flag; the spell works only when spelled exactly; the dragon hoards cache entries; the mimic chest is a test double; the natural 1 on the deploy roll; the loot split argument is a merge conflict; the side quest eats the main quest; the dungeon master's twist is the one changed line
+- **Styles that suit it:** `fantasy-classic`, `fantasy-modern`
+- **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `fantasy-classic`, modern `fantasy-modern`) in `assignedStyle`.
+
+## `noir-detective`: Noir detective
+
+- **Setting:** hard-boiled noir's city at night: the private eye's office behind a frosted-glass door, a rain-soaked street under a streetlamp, a blue-lit jazz club, an interrogation room, the waterfront, a mansion drawing room, drawn as a noir comic
+- **Archetypes:** private eyes, fatales, informants, cops, crime bosses and animal detectives from the guide
+- **Props that carry the PR's words:** evidence board with red string; case file stamped big; frosted office door lettering; newspaper headline held up; chalk outline of the stolen object; the streetlamp's hard light
+- **Joke hooks:** the culprit was the cache all along; the clue is one character; the witness only speaks in logs; the alibi is a test that never ran; the red herring is a misleading log line; the evidence board's red string is the call graph; the narration explains the whole diff; the case was about something else all along
+- **Styles that suit it:** `noir-classic`, `noir-neo`
+- **Cast:** generated from an archetype guide of 102 archetypes in 11 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `noir-classic`, neo `noir-neo`) in `assignedStyle`.
+
+## `retro-rpg`: Retro video game
+
+- **Setting:** an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic
+- **Archetypes:** party classes, silent heroes, rivals, shopkeepers, final bosses and slimes from the guide
+- **Props that carry the PR's words:** RPG dialogue box; HP bar over a head; level-up banner; save-point crystal; treasure chest; battle menu with a cursor
+- **Joke hooks:** grinding XP is rerunning the tests; the NPC repeats one line forever; the boss has one weak point and it's a config flag; the save point is a commit; the treasure chest that bites is a test double; the continue countdown is a retry; the status effect is a flaky test; the final boss's second form is the same bug after the fix
+- **Styles that suit it:** `retro-eightbit`, `retro-sixteenbit`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (eightbit `retro-eightbit`, sixteenbit `retro-sixteenbit`) in `assignedStyle`.
 
 ## `space-opera`: Space opera
 
@@ -136,6 +206,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (modern `space-modern`, classic `space-classic`) in `assignedStyle`.
 
+## `superhero`: Superhero
+
+- **Setting:** superhero comics' worlds: city rooftops at night, a team headquarters, a cave base, a villain's lair with a deathtrap, a newsstand street, a cosmic void, a school for gifted kids, drawn as a superhero comic
+- **Archetypes:** heroes, sidekicks, villains, civilians and hero machines from the archetype guide
+- **Props that carry the PR's words:** hero signal in the sky; newspaper front page held up; villain blueprint on a big board; deathtrap control lever; team headquarters big screen; giant prop in the trophy room
+- **Joke hooks:** the superpower is reading the error message; the villain explains the whole diff before the trap; the deathtrap has a test that never runs; the quick change happens in a server closet; the hero signal in the sky is a failing build badge; the team-up starts with a fight over a misunderstanding of the API; the evil twin is a forked config; the secret identity is a renamed variable
+- **Styles that suit it:** `superhero-silver`, `superhero-bronze`, `superhero-modern`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (silver `superhero-silver`, bronze `superhero-bronze`, modern `superhero-modern`) in `assignedStyle`.
+
 ## Genres not taking turns yet
 
 Used only when a repo pins one (`config genre`) or lists it in `config
@@ -144,14 +224,6 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
-- `anime-magical-girls` (Magical girl anime): magical girl worlds: a school rooftop, a transformation in ribbons and light, a city at night under a monster attack, the mascot's secret hideout; styles `shojo`, `chibi-anime`, `webtoon`.
-- `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
-- `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
-- `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
-- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session; styles `webcomic`, `sunday-strip`, `yonkoma`.
-- `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
-- `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
+- `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
-- `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
-- `superhero` (Superhero): city rooftops, a secret base, a villain lair; styles `superhero`, `silver-age`, `webcomic`.
 - `wild-west` (Wild West): a dusty frontier town, a saloon, a train robbery; styles `euro-humor`, `silver-age`, `sunday-strip`.

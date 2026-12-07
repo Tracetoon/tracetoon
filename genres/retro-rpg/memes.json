@@ -1,0 +1,2445 @@
+[
+  {
+    "id": "rr-001",
+    "name": "It's dangerous to go alone",
+    "allusion": "In a dark cave lit by two flickering fires, a robed old man holds out a sword to the tiny hero and warns that it is dangerous to go alone ('It's dangerous to merge alone! Take this reviewer.').",
+    "cues": [
+      "Robed old man with a long white beard between two cave fires",
+      "A sword held out on open palms",
+      "Tiny green-capped hero staring up at the gift"
+    ],
+    "series": "The Legend of Zelda (1986)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-dangerous-to-go-alone-take-this"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ],
+    "priority": 98
+  },
+  {
+    "id": "rr-002",
+    "name": "It's a secret to everybody",
+    "allusion": "A grinning pig-faced brute hiding in a secret cave hands the hero a pile of coins for no reason at all and mumbles that it's a secret to everybody ('It's a secret to everybody: the hotfix was never logged').",
+    "cues": [
+      "Pig-faced brute grinning between two cave fires",
+      "A heap of gold coins on the floor",
+      "Hero blinking at the unexpected gift"
+    ],
+    "series": "The Legend of Zelda (1986)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://zeldawiki.wiki/wiki/Moblin"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N07",
+      "M10",
+      "M13",
+      "P17"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-003",
+    "name": "The cryptic hint about the smoke-hating dragon",
+    "allusion": "A cave elder's entire piece of advice is one baffling sentence about a monster that dislikes smoke, which turns out to mean feed it a bomb ('The legacy service dislikes smoke').",
+    "cues": [
+      "Old man in a cave holding up one finger",
+      "A one-line hint in blocky capital letters",
+      "A fat rock-eating dragon with a lit bomb in its mouth"
+    ],
+    "series": "The Legend of Zelda (1986)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://zeldawiki.wiki/wiki/Old_Man"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "rr-004",
+    "name": "Holding the item over your head",
+    "allusion": "Every time the hero finds anything, a key, a heart, a boomerang, the action stops dead while he lifts it high over his head with both hands to a triumphant jingle ('You got the merge permission!').",
+    "cues": [
+      "Hero frozen mid-pose holding a small object high in both hands",
+      "Rays of light around the raised item",
+      "A treasure chest open at his feet"
+    ],
+    "series": "The Legend of Zelda series (1986-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Item_Get"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P23",
+      "M26",
+      "M08",
+      "M11",
+      "M30",
+      "P12"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-005",
+    "name": "The princess is in another castle",
+    "allusion": "The hero fights through a whole fortress, stomps the fire-breathing turtle king, and a tiny mushroom-capped retainer cheerfully thanks him and explains the princess is in another castle ('Thank you! But our fix is in another branch!').",
+    "cues": [
+      "Mushroom-capped little retainer bowing in an empty throne room",
+      "Plumber-like hero slumping in disbelief",
+      "A long row of castles stretching to the horizon"
+    ],
+    "series": "Super Mario Bros. (1985)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/but-our-princess-is-in-another-castle"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N21",
+      "P01",
+      "P02",
+      "P08"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "rr-006",
+    "name": "Up, up, down, down, left, right, left, right, B, A",
+    "allusion": "A player taps a secret sequence of arrows and two buttons on the title screen and suddenly has thirty lives ('Up, up, down, down... and the feature flag turns on').",
+    "cues": [
+      "A rectangular game pad with arrows lighting up in sequence",
+      "A title screen flashing",
+      "A lives counter jumping to 30"
+    ],
+    "series": "Gradius (1986) / Contra (1988)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://en.wikipedia.org/wiki/Konami_Code"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "rr-007",
+    "name": "The roast chicken in the castle wall",
+    "allusion": "A vampire hunter cracks open a brick in a haunted castle with his whip and finds a whole steaming roast chicken inside, which he eats off the floor to heal ('Found a whole working config inside the legacy wall').",
+    "cues": [
+      "Hero with a whip cracking a castle brick",
+      "A plump roast chicken on a plate in the gap",
+      "Health bar refilling"
+    ],
+    "series": "Castlevania (1986)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/wall-chicken"
+    },
+    "suits": [
+      "M05",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M18",
+      "P36"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-009",
+    "name": "The laughing hunting dog",
+    "allusion": "Miss a shot and the hunting dog pops up out of the tall grass and laughs right at you, shoulders shaking ('Missed the deadline again? Hee hee hee').",
+    "cues": [
+      "Brown hunting dog rising from tall grass",
+      "Paws over its mouth, snickering",
+      "An empty sky where a duck just escaped"
+    ],
+    "series": "Duck Hunt (1984)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Duck_Hunt"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N21",
+      "P01",
+      "P02",
+      "P08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-010",
+    "name": "The impossible speeder-bike tunnel",
+    "allusion": "Level three sends two muscle-bound brawlers through a tunnel on speeder bikes where the walls come faster and faster, and nobody anyone knows has ever got past it ('Nobody has ever got past stage three of the pipeline').",
+    "cues": [
+      "Two burly heroes on low speeder bikes",
+      "Stone walls rushing at them in a tunnel",
+      "A huge 'WALL!' warning sign flashing"
+    ],
+    "series": "Battletoads (1991)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Battletoads_(video_game)"
+    },
+    "suits": [
+      "M05",
+      "N27",
+      "P03"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-011",
+    "name": "The box art that looks nothing like the game",
+    "allusion": "The cover painting shows a middle-aged man in a yellow-and-blue suit holding a pistol in a weird sci-fi city, while the game inside stars a cute little blue robot boy ('The README screenshot is from a different product').",
+    "cues": [
+      "A garish cover painting of a stiff grown man with a pistol",
+      "A tiny cheerful robot boy sprite beside it for comparison",
+      "A confused kid holding the box"
+    ],
+    "series": "Mega Man (1987)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N21",
+      "P01",
+      "P02",
+      "P08"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-012",
+    "name": "The cursing hopper",
+    "allusion": "A round orange creature with a long snout hops on a pyramid of cubes, and whenever something hits it a speech balloon full of scrambled punctuation pops out ('@!#?@! the build broke').",
+    "cues": [
+      "Round orange creature with a tube snout on a cube pyramid",
+      "Speech balloon of jumbled punctuation marks",
+      "A bouncing red ball about to hit it"
+    ],
+    "series": "Q*bert (1982)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Q*bert"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P21"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-013",
+    "name": "The invaders speed up as you shoot them",
+    "allusion": "The rows of pixel aliens march faster and faster as fewer remain, because the hardware drew fewer of them, and the designer kept the bug as the game's best feature ('Not a bug: it's the difficulty curve').",
+    "cues": [
+      "Rows of blocky pixel aliens marching down",
+      "Last lone alien zooming sideways",
+      "A tiny cannon firing upward"
+    ],
+    "series": "Space Invaders (1978)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Space_Invaders"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M25"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-014",
+    "name": "The endless water level behind the wall",
+    "allusion": "A hero slips through a brick wall in the right spot and drops into a secret water world that loops forever and can never be finished ('World minus one: the environment nobody can leave').",
+    "cues": [
+      "Hero squeezing through a solid brick wall",
+      "Three warp pipes labelled with a blank number",
+      "An underwater level repeating behind him"
+    ],
+    "series": "Super Mario Bros. (1985)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Minus_World"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "rr-015",
+    "name": "Bouncing the shell on the stairs for infinite lives",
+    "allusion": "A hero pins a turtle shell against a staircase and hops on it again and again while the 1-UP counter climbs forever ('Retry the same test until the counter overflows').",
+    "cues": [
+      "Hero bouncing on a turtle shell against stone steps",
+      "A cascade of '1UP' pop-ups",
+      "Lives counter showing a garbled number"
+    ],
+    "series": "Super Mario Bros. (1985)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Infinite_1-Ups"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N21",
+      "P01",
+      "P02",
+      "P08"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "rr-016",
+    "name": "The sequel that was a different game in disguise",
+    "allusion": "The famous sequel turns out to be another game entirely with the heroes' faces pasted over the original cast, vegetable-throwing and all ('The v2 rewrite is the old project with a new coat of paint').",
+    "cues": [
+      "Four heroes pulling giant turnips out of the ground",
+      "A peeled-back mask showing a different character",
+      "A dream-world door in the background"
+    ],
+    "series": "Super Mario Bros. 2 (1988) / Yume Kojo: Doki Doki Panic (1987)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 75
+  },
+  {
+    "id": "rr-017",
+    "name": "The kill screen",
+    "allusion": "At level 256 the right half of the maze turns into a wall of garbled letters and tiles, because the level counter overflowed, and the game simply cannot be won ('Level 256: integer overflow').",
+    "cues": [
+      "Maze split down the middle",
+      "Right half a jumble of random letters and fruit",
+      "A round yellow chomper stopped at the edge"
+    ],
+    "series": "Pac-Man (1980)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Pac-Man"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "N12",
+      "N20"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-018",
+    "name": "Blowing into the cartridge",
+    "allusion": "The game won't boot, so the kid pulls the cartridge out, blows hard into its contacts, jams it back in, and swears that's what fixed it ('Blew on the CI runner and it passed').",
+    "cues": [
+      "Kid with puffed cheeks blowing into a grey cartridge with a blank label",
+      "A boxy console with its lid open",
+      "A blinking power light"
+    ],
+    "series": "Nintendo Entertainment System (1985)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://www.denofgeek.com/games/nes-cartridge-blowing-air-urban-legend-myth-history/"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N07"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-019",
+    "name": "The cartridges buried in the desert",
+    "allusion": "Truckloads of an unsold game cartridge are dumped into a desert landfill and paved over, and decades later diggers pull them back up for the cameras ('Archived the dead code in the landfill').",
+    "cues": [
+      "Bulldozer pushing piles of game boxes into a pit",
+      "Desert landfill under a hot sun",
+      "A digger holding up one crushed cartridge"
+    ],
+    "series": "Atari video game burial (1983)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Atari_video_game_burial"
+    },
+    "suits": [
+      "N07",
+      "N01",
+      "P17"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-020",
+    "name": "The glitch creature",
+    "allusion": "Talk to the right old man, surf up and down one coast, and a monster made of scrambled pixels appears and multiplies the sixth item in your bag ('A wild undefined appeared!').",
+    "cues": [
+      "A blocky shape made of scrambled pixel squares",
+      "A shoreline with a boat-like sprite",
+      "An item counter overflowing"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/missingno"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N27",
+      "P03"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "rr-021",
+    "name": "I am Error",
+    "allusion": "A villager in a quiet town solemnly introduces himself with the name 'Error', and players spent years thinking the game had crashed ('I am Error. I mean it.').",
+    "cues": [
+      "Bearded villager in a tunic, arms folded",
+      "A dialogue box reading 'I am Error.'",
+      "Hero looking for the crash that isn't there"
+    ],
+    "series": "Zelda II: The Adventure of Link (1987)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-am-error"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "rr-022",
+    "name": "A winner is you",
+    "allusion": "After a whole championship, the victory screen awards the wrestler the single garbled line 'A winner is you' ('Tests passed. A winner is you.').",
+    "cues": [
+      "Wrestler raising a big championship belt",
+      "Blocky end screen with one line of text",
+      "A tiny crowd of pixel fans"
+    ],
+    "series": "Pro Wrestling (1986)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/a-winner-is-you"
+    },
+    "suits": [
+      "M05",
+      "M17",
+      "M18",
+      "M21",
+      "P15",
+      "P16",
+      "P26",
+      "P32",
+      "P34",
+      "P36"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "rr-023",
+    "name": "What a horrible night to have a curse",
+    "allusion": "Every time the sun sets, the screen stops for a grim announcement that it is a horrible night to have a curse, and the town fills with zombies ('What a horrible night to have a merge conflict').",
+    "cues": [
+      "A village street turning dark blue",
+      "Text box with the doomy announcement",
+      "Zombies shuffling out of doorways"
+    ],
+    "series": "Castlevania II: Simon's Quest (1987)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/what-a-horrible-night-to-have-a-curse"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-024",
+    "name": "The graveyard duck",
+    "allusion": "A villager advises the hero to get a silk bag from the graveyard duck, and players searched every graveyard for a duck that never existed ('Get the API key from the graveyard duck').",
+    "cues": [
+      "Hooded villager pointing toward a graveyard",
+      "Hero peering behind tombstones",
+      "A question mark where a duck should be"
+    ],
+    "series": "Castlevania II: Simon's Quest (1987)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://legendsoflocalization.com/?p=553"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "rr-025",
+    "name": "I feel asleep!",
+    "allusion": "A sentry announces, in a speech balloon, that he feel asleep, and promptly nods off so the sneaking hero can stroll past ('I feel asleep!! said the monitoring service').",
+    "cues": [
+      "Guard in a cap slumped against a crate",
+      "Speech balloon with 'I feel asleep!!'",
+      "Hero tiptoeing past behind him"
+    ],
+    "series": "Metal Gear (1987)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)"
+    },
+    "suits": [
+      "M05",
+      "M16",
+      "M20",
+      "P05",
+      "P25",
+      "P27",
+      "P39",
+      "N25"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-026",
+    "name": "I will knock you all down",
+    "allusion": "The first boss, a horned knight in a temple, bellows that he will knock them all down, then is defeated in two turns ('I, the legacy test suite, will knock you all down!').",
+    "cues": [
+      "Horned dark knight raising a huge sword",
+      "Four tiny heroes in a row",
+      "Speech balloon in big angry letters"
+    ],
+    "series": "Final Fantasy (1987)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Final_Fantasy_(video_game)"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M05",
+      "N27",
+      "P03",
+      "N11"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-027",
+    "name": "Thee and thou and verily",
+    "allusion": "Every king, innkeeper and shopkeeper speaks in mock-medieval thee-and-thou, including the guy who sells herbs ('Thy pull request hath been merged').",
+    "cues": [
+      "Crowned king on a throne addressing the hero",
+      "Dialogue box full of 'thee' and 'thy'",
+      "A herb merchant bowing in the background"
+    ],
+    "series": "Dragon Warrior (1989)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)"
+    },
+    "suits": [
+      "N01",
+      "N08",
+      "N07",
+      "P21",
+      "N09",
+      "N10",
+      "N22",
+      "N23"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "rr-028",
+    "name": "But thou must!",
+    "allusion": "The princess asks the hero to carry her home; answer 'no' and she says 'But thou must!' and asks again, forever, until he says yes ('Do you accept the new terms? But thou must!').",
+    "cues": [
+      "Princess in a long gown with hands clasped",
+      "A YES/NO box with the hand cursor on NO",
+      "The same question box appearing again"
+    ],
+    "series": "Dragon Warrior (1989)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/But_Thou_Must"
+    },
+    "suits": [
+      "N01",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-029",
+    "name": "The king's starting allowance",
+    "allusion": "The king tasks the hero with saving the entire realm from the dragon lord and funds the expedition with 120 gold, a torch and a key ('Here's your budget for the rewrite: one torch').",
+    "cues": [
+      "Bearded king on a throne gesturing grandly",
+      "Three small treasure chests opened beside the throne",
+      "Hero holding a single torch"
+    ],
+    "series": "Dragon Warrior (1989)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://dragon-quest.org/wiki/King_Lorik"
+    },
+    "suits": [
+      "N01",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-030",
+    "name": "A slime draws near!",
+    "allusion": "The very first enemy is a smiling blue droplet with a curl on top that bounces up to the hero, harmless and adorable, and the hero is still nervous ('A lint warning draws near!').",
+    "cues": [
+      "Smiling teardrop-shaped blue blob",
+      "Battle menu with FIGHT and RUN",
+      "Hero gripping a stick sword"
+    ],
+    "series": "Dragon Quest (1986)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://dragon-quest.org/wiki/Slime"
+    },
+    "suits": [
+      "P01",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "rr-031",
+    "name": "The shiny slime that always runs away",
+    "allusion": "A gleaming silver blob is worth a fortune in experience, takes one damage per hit, and flees on the very first turn every single time ('The flaky test ran away before we could reproduce it').",
+    "cues": [
+      "Gleaming silver droplet blob with a smirk",
+      "Dust cloud as it flees",
+      "Party with raised weapons hitting air"
+    ],
+    "series": "Dragon Quest series (1986-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Metal_Slime"
+    },
+    "suits": [
+      "P01",
+      "M16",
+      "M09",
+      "M24",
+      "P07",
+      "P10",
+      "P33",
+      "P35",
+      "N12",
+      "N20"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "rr-032",
+    "name": "Half the world if you join me",
+    "allusion": "At the end of the quest the dragon lord offers the hero half the world to switch sides, and saying yes ends the game on the spot ('Join me and I'll give you half the monorepo').",
+    "cues": [
+      "Robed dark lord on a throne extending a hand",
+      "A YES/NO choice box",
+      "Hero hesitating with sword lowered"
+    ],
+    "series": "Dragon Quest (1986)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://dragon-quest.org/wiki/Dragonlord"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M25"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-033",
+    "name": "Your adventure log has vanished",
+    "allusion": "The player boots the game to a sad little jingle and a polite note that their adventure log has been erased, along with forty hours of progress ('We regret to inform you that your local branch has vanished').",
+    "cues": [
+      "Blue menu box with a polite apology",
+      "Player clutching the console in horror",
+      "A spooky little music note floating up"
+    ],
+    "series": "Dragon Quest III (1988)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://wikiwiki.jp/dqdic3rd/%E3%80%90%E3%81%8A%E3%81%8D%E3%81%AE%E3%81%A9%E3%81%8F%E3%81%A7%E3%81%99%E3%81%8C%E3%80%80%E3%81%BC%E3%81%86%E3%81%91%E3%82%93%E3%81%AE%E3%81%97%E3%82%87%E2%97%8B%E3%81%AF%E3%80%80%E3%81%8D%E3%81%88%E3%81%A6%E3%81%97%E3%81%BE%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F%E3%80%91"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-034",
+    "name": "Welcome to the castle town!",
+    "allusion": "The villager by the gate greets the hero with 'Welcome to the castle town!' and says exactly the same thing on every visit for the rest of the game ('Welcome to the repo! Welcome to the repo!').",
+    "cues": [
+      "Villager in a tunic standing by a town gate",
+      "Speech balloon repeating the same greeting",
+      "Hero walking past for the tenth time"
+    ],
+    "series": "Final Fantasy (1987)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Welcome_to_Corneria"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N08",
+      "N07",
+      "M10",
+      "M13",
+      "P17",
+      "N09",
+      "N10",
+      "N22",
+      "N23"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "rr-035",
+    "name": "The victory fanfare",
+    "allusion": "Every battle, however tiny, ends with the party lined up striking victory poses to the same triumphant trumpet fanfare ('Linter warning defeated! Da da da daaa da da daaa').",
+    "cues": [
+      "Four heroes in a row raising weapons",
+      "Music notes bursting overhead",
+      "A tiny defeated enemy fading away"
+    ],
+    "series": "Final Fantasy series (1987-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Music_of_the_Final_Fantasy_series"
+    },
+    "suits": [
+      "M05",
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M16",
+      "P07",
+      "P10",
+      "P32",
+      "P33",
+      "P35",
+      "N13",
+      "N19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "rr-036",
+    "name": "The giant yellow riding bird",
+    "allusion": "Instead of a horse, the hero rides a huge yellow flightless bird that warks, sprints past monsters and runs off the moment you dismount ('Rode the cache straight past the slow path').",
+    "cues": [
+      "Giant yellow flightless bird with a hero on its back",
+      "Dust trail across a grassy overworld",
+      "Monsters left behind in the distance"
+    ],
+    "series": "Final Fantasy II (1988)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Chocobo"
+    },
+    "suits": [
+      "P20",
+      "P13",
+      "P09",
+      "P19"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-037",
+    "name": "The engineer with the same name in every game",
+    "allusion": "Every game in the series has a gruff, goggled engineer with the same one-syllable name, and he always has something to do with the airship ('Every repo has a guy named the same thing who owns the build').",
+    "cues": [
+      "Burly engineer in goggles with a giant wrench",
+      "An airship with propellers behind him",
+      "A name tag that is just a blank stripe"
+    ],
+    "series": "Final Fantasy series (1988-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cid_(Final_Fantasy)"
+    },
+    "suits": [
+      "M27",
+      "P22",
+      "P24",
+      "M29",
+      "P09",
+      "P13",
+      "P20",
+      "P25"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-038",
+    "name": "The party that beats itself up to get stronger",
+    "allusion": "Since stats grow from being hit, the party spends hours whacking each other in battle while the monster waits ('Our code review process: we attack each other until we're stronger').",
+    "cues": [
+      "Four heroes bonking each other on the head",
+      "A bored monster sitting and waiting",
+      "HP numbers floating up"
+    ],
+    "series": "Final Fantasy II (1988)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_II"
+    },
+    "suits": [
+      "M05",
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M17",
+      "P15",
+      "P16",
+      "P26",
+      "P32",
+      "P34"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-039",
+    "name": "Chainsawing the creator",
+    "allusion": "The heroes climb to the top of the tower to face the god who made the world, and the humble chainsaw from the town shop ends the fight in one swing, the god vanishing in a puff of pixels ('The final boss was one rm away').",
+    "cues": [
+      "Tiny hero revving a chainsaw",
+      "Towering god-figure on a throne looking surprised",
+      "A shop price tag still on the chainsaw"
+    ],
+    "series": "The Final Fantasy Legend (1989)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Final_Fantasy_Legend"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-040",
+    "name": "The 99 elixirs you never use",
+    "allusion": "The party finishes the whole game with 99 full-heal elixirs in the bag, because each fight might not have been the right time ('Saving the rollback script for a real emergency').",
+    "cues": [
+      "A bulging bag spilling glowing potion bottles",
+      "Item menu reading 'Elixir x99'",
+      "Credits rolling behind it"
+    ],
+    "series": "Final Fantasy series (1987-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Too_Awesome_to_Use"
+    },
+    "suits": [
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "N07",
+      "M15",
+      "P04",
+      "P29"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-041",
+    "name": "You have died of dysentery",
+    "allusion": "The wagon train is halfway to the coast when the screen flatly announces that a family member has died of dysentery, right after naming everyone after your friends ('You have died of dependency drift').",
+    "cues": [
+      "Covered wagon with oxen on a dusty trail",
+      "Black text screen with one grim line",
+      "A tiny tombstone by the trail"
+    ],
+    "series": "The Oregon Trail (1985)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-have-died-of-dysentery"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N07"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "rr-042",
+    "name": "You can only carry 100 pounds back",
+    "allusion": "The hunter bags a mountain of bison and is told only 100 pounds of meat can be carried back to the wagon ('Exported 2,000 rows; the API returns 100').",
+    "cues": [
+      "Settler with a long rifle beside a huge pile of game",
+      "A tiny wagon in the distance",
+      "A sign reading '100 lbs max'"
+    ],
+    "series": "The Oregon Trail (1985)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1985_video_game)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-043",
+    "name": "Toppling the king who couldn't fall",
+    "allusion": "The ruler of the realm is meant to be untouchable, so players spend ages finding the one trick that knocks him off his throne ('Found the edge case that topples the invincible service').",
+    "cues": [
+      "Bearded king in a red robe on a throne",
+      "Hero tipping a giant rubber duck onto him from a balcony",
+      "Courtiers gasping"
+    ],
+    "series": "Ultima series (1981-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Lord_British_Postulate"
+    },
+    "suits": [
+      "N01",
+      "N08",
+      "N09",
+      "N10",
+      "N22",
+      "N23"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-044",
+    "name": "Farming the friendly ghost",
+    "allusion": "On the very first floor of the dungeon a slow, harmless ghost gives huge experience, so the party fights it over and over for weeks ('Rerunning the same test for XP').",
+    "cues": [
+      "Pale floating ghost in a stone room",
+      "Party of adventurers swinging again and again",
+      "A tally of hundreds of marks on the wall"
+    ],
+    "series": "Wizardry: Proving Grounds of the Mad Overlord (1981)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://timeextension.com/news/2026/06/you-are-the-first-one-to-seek-me-out-tracking-down-the-inspiration-behind-wizardrys-iconic-enemy-murphys-ghost"
+    },
+    "suits": [
+      "M05",
+      "M02",
+      "M03",
+      "M14",
+      "M28",
+      "M15",
+      "P04",
+      "P29"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-045",
+    "name": "The designers thought of everything",
+    "allusion": "A player tries some ridiculous combination of items nobody would ever try, and the game has a special message waiting for exactly that ('Someone already wrote a test for that edge case').",
+    "cues": [
+      "Adventurer doing something absurd with a potion and a pet",
+      "A dungeon drawn in text characters",
+      "A message box with a knowing reply"
+    ],
+    "series": "NetHack (1987)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Dev_Team_Thinks_of_Everything"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M16"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-046",
+    "name": "A wild ___ appeared!",
+    "allusion": "The hero steps into tall grass, the screen flashes, and a monster leaps out with the announcement 'A wild ___ appeared!' ('A wild regression appeared!').",
+    "cues": [
+      "Kid in a cap standing in tall grass",
+      "Screen-flash zigzag",
+      "A battle box announcing the encounter"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/a-wild-x-appears-wild-x-appeared"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N27",
+      "P03"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "rr-047",
+    "name": "It's super effective!",
+    "allusion": "The right move against the right type hits so hard the battle box announces 'It's super effective!' ('Added a cache. It's super effective!').",
+    "cues": [
+      "Two monsters facing off on round battle pads",
+      "A blast of water hitting a fire creature",
+      "HP bar dropping to red"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-super-effective"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "M19"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-048",
+    "name": "The youngster's top-percentage pet",
+    "allusion": "A kid in shorts keeps phoning the hero to brag that his little purple rat is in the top percentage of all rats ('My script is in the top percentage of scripts').",
+    "cues": [
+      "Kid in shorts and a cap holding up a phone",
+      "A small purple rat with big teeth",
+      "Hero ignoring the call"
+    ],
+    "series": "Pokemon Gold and Silver (1999)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/youngster-joey"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N14"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-049",
+    "name": "Smell ya later!",
+    "allusion": "The smug rival with spiky hair beats the hero to every town, shows off, and strolls away with 'Smell ya later!' ('Merged first. Smell ya later!').",
+    "cues": [
+      "Spiky-haired rival with hands in pockets walking off",
+      "Hero clenching fists",
+      "A route sign behind them"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/gary-oak"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N14"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-050",
+    "name": "I like shorts!",
+    "allusion": "A kid on the route challenges the hero to a battle because he likes shorts, which are comfy and easy to wear ('I like shorts! They're comfy and easy to merge!').",
+    "cues": [
+      "Grinning kid in shorts and a backwards cap",
+      "An exclamation mark above his head",
+      "Hero stopped mid-step on a path"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-like-shorts-theyre-comfy-and-easy-to-wear"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N14"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-051",
+    "name": "Consult the fossil",
+    "allusion": "Thousands of players steering one hero at once start treating a useless fossil in the bag as an oracle and consult it before every decision ('Consult the fossil: should we force-push?').",
+    "cues": [
+      "A spiral shell fossil glowing on a stone pedestal",
+      "A hero kneeling before it",
+      "A flood of tiny chat-like arrows"
+    ],
+    "series": "Twitch Plays Pokemon (2014)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/twitch-plays-pokemon"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-052",
+    "name": "The rare monster under the truck",
+    "allusion": "Schoolyard rumor says a legendary monster is hidden under a parked truck by the harbor, and a generation of kids push against it ('The missing feature is definitely under the truck').",
+    "cues": [
+      "A delivery truck parked by a dock",
+      "Kid pushing against its bumper",
+      "A tiny pink silhouette with a question mark"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N15"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-053",
+    "name": "The sleeping giant blocking the road",
+    "allusion": "An enormous dozing creature sprawls across the only route and won't budge until the hero finds a special flute to wake it ('Blocked by one sleeping dependency').",
+    "cues": [
+      "Huge round snoozing creature filling a path",
+      "'Zzz' floating over its belly",
+      "Hero holding a flute"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Snorlax"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P19"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "rr-054",
+    "name": "The fish that only splashes",
+    "allusion": "The trainer sends out a gaping orange fish whose only move is to flop and splash, and nothing happens, every turn ('Ran the migration. But nothing happened!').",
+    "cues": [
+      "Gaping orange fish flopping on the ground",
+      "Battle box reading 'But nothing happened!'",
+      "Opponent's monster yawning"
+    ],
+    "series": "Pokemon Red and Blue (1996)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Magikarp"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "M19",
+      "N25"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "rr-055",
+    "name": "The third gym leader's cow",
+    "allusion": "A cheerful gym leader's pink cow rolls over every monster the hero has and heals itself whenever it feels like it, and when she finally loses she bursts into tears ('The one reviewer who rolls over every PR').",
+    "cues": [
+      "A pink cow curled up mid-roll",
+      "Fallen monsters scattered in its wake",
+      "A pink-haired leader crying with a ribbon medal in hand"
+    ],
+    "series": "Pokemon Gold and Silver (1999)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_generation_II_Pok%C3%A9mon"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N13",
+      "N19"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-056",
+    "name": "All your base are belong to us",
+    "allusion": "A cyborg villain appears on a flagship's main screen and announces in broken English that all your base are belong to us, while the crew learns somebody set up us the bomb ('All your branch are belong to us').",
+    "cues": [
+      "Pale cyborg overlord grinning on a big main screen",
+      "Panicked captain on a starship bridge",
+      "Caption in stiff broken English"
+    ],
+    "series": "Zero Wing (1991, Mega Drive)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/all-your-base-are-belong-to-us"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M27",
+      "P22",
+      "P24"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "rr-057",
+    "name": "You spoony bard!",
+    "allusion": "An old sage with a long white beard spots the lute-playing bard he blames for all his troubles and roars 'You spoony bard!' with his staff raised ('You spoony committer!').",
+    "cues": [
+      "Elderly sage with a staff, face red with fury",
+      "Cowering bard clutching a lute",
+      "Angry shout balloon"
+    ],
+    "series": "Final Fantasy IV (1991)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-spoony-bard"
+    },
+    "suits": [
+      "M02",
+      "M03",
+      "M14",
+      "M28",
+      "N27",
+      "P03"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "rr-058",
+    "name": "Son of a submariner!",
+    "allusion": "A cackling jester-like general whose scheme just got foiled stomps his feet and shrieks 'Son of a submariner!' ('Son of a segfault!').",
+    "cues": [
+      "Jester-like general in bright motley stomping his feet",
+      "Soldiers backing away",
+      "A ruined plan scroll at his feet"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Final_Fantasy_VI"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "N05",
+      "N17",
+      "N18",
+      "N24",
+      "N26",
+      "N28",
+      "N30"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-059",
+    "name": "What is a man? A miserable little pile of secrets",
+    "allusion": "A vampire lord on his throne monologues that a man is a miserable little pile of secrets, flings his wine glass and shouts 'Have at you!' ('What is a repo? A miserable little pile of secrets. Rotate them!').",
+    "cues": [
+      "Caped vampire lord on a high throne",
+      "A wine glass shattering on the floor",
+      "Young hunter with a sword at the foot of the stairs"
+    ],
+    "series": "Castlevania: Symphony of the Night (1997)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://knowyourmeme.com/memes/what-is-a-man"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M05"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "rr-060",
+    "name": "Lamp oil, rope, bombs",
+    "allusion": "In a wobbly cheap cartoon cutscene, a jowly merchant offers lamp oil, rope and bombs to the hero, his as long as he has enough coins ('CPU, RAM, disk? You want it? It's yours, my friend').",
+    "cues": [
+      "Round-faced merchant behind a stall of lamps and rope",
+      "Lips moving out of sync",
+      "A pile of gold coins on the counter"
+    ],
+    "series": "Link: The Faces of Evil (1993, CD-i)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/zelda-cd-i"
+    },
+    "suits": [
+      "N07",
+      "N01",
+      "M10",
+      "M13"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-061",
+    "name": "Close every door in the hotel",
+    "allusion": "The entire game is the plumber hero running up and down a hotel shutting every open door before the villains open them again ('Closing every open issue before somebody reopens it').",
+    "cues": [
+      "Rows of hotel doors on stacked floors",
+      "Hero slamming a door shut",
+      "A turtle-shell minion opening another one behind him"
+    ],
+    "series": "Hotel Mario (1994, CD-i)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://en.wikipedia.org/wiki/Hotel_Mario"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "N12",
+      "N20"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-062",
+    "name": "Suplexing the ghost train",
+    "allusion": "A muscle-bound monk with a single braid grabs a haunted locomotive by its smokestack and suplexes the entire train ('Suplexed the whole monolith').",
+    "cues": [
+      "Bare-armed monk lifting a train engine overhead",
+      "A ghostly locomotive with glowing windows",
+      "Shocked party members"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/sabin-train-suplex"
+    },
+    "suits": [
+      "M17",
+      "M21",
+      "M30",
+      "P14",
+      "P31"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-063",
+    "name": "Treasure hunter, not thief",
+    "allusion": "A bandana-wearing rogue is caught lifting things and insists, furious, that he is a treasure hunter, not a thief ('I'm a code archaeologist, not a copy-paster!').",
+    "cues": [
+      "Rogue in a blue bandana with a sack over his shoulder",
+      "Pointing finger and indignant shout",
+      "Treasure chest open behind him"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Final_Fantasy_VI"
+    },
+    "suits": [
+      "M16",
+      "M08",
+      "M09",
+      "M24",
+      "P07",
+      "P10",
+      "P33",
+      "P35"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-064",
+    "name": "The two-headed coin",
+    "allusion": "Twin princes settle who must take the throne with a coin toss, and the king brother quietly used a coin with heads on both sides so his brother could go free ('The A/B test where both sides were B').",
+    "cues": [
+      "Two brothers in a castle courtyard watching a spinning coin",
+      "Close-up of a coin with the same face on both sides",
+      "A crown waiting on a cushion"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Characters_of_Final_Fantasy_VI"
+    },
+    "suits": [
+      "N01",
+      "M17",
+      "M21",
+      "P14",
+      "P31"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-065",
+    "name": "The pom-pom mascot with a verbal tic",
+    "allusion": "A small white winged creature with a red pom-pom on an antenna runs the shop, saves your game and ends every single sentence with the same squeaky little word ('Build passed... squeak').",
+    "cues": [
+      "Small white creature with bat wings and a red pom-pom on a stalk",
+      "Tiny shop counter",
+      "A speech balloon ending in the same word"
+    ],
+    "series": "Final Fantasy series (1990-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Moogle"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P19",
+      "N25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-066",
+    "name": "The fake legendary sword",
+    "allusion": "A multi-armed swordsman who collects legendary blades proudly draws the most famous sword of all, and it turns out to be a cheap fake that does one damage ('Imported the famous library. It's a typosquat.').",
+    "cues": [
+      "Burly swordsman with extra arms holding a sword high",
+      "A sword with a wobbly cardboard blade",
+      "A tiny '1' damage number"
+    ],
+    "series": "Final Fantasy V (1992)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Characters_of_Final_Fantasy_V"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "M05",
+      "P06"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-067",
+    "name": "A thousand needles",
+    "allusion": "A little green cactus in a running pose sprints around the desert and fires exactly one thousand needles, never more, never less ('Hardcoded to exactly 1000').",
+    "cues": [
+      "Small green cactus figure mid-sprint with arms out",
+      "A spray of needles",
+      "A big '1000' damage number"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://knowyourmeme.com/memes/cactuar"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P18",
+      "P38"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-068",
+    "name": "The opera and the falling weight",
+    "allusion": "The party must sneak a stand-in diva through a grand opera while a purple octopus in the rafters tries to drop a four-ton weight on the stage ('The release ships during the opera').",
+    "cues": [
+      "Singer in a gown on a grand opera stage",
+      "Purple octopus heaving a huge weight in the rafters",
+      "A hero dashing along a catwalk"
+    ],
+    "series": "Final Fantasy VI (1994)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-069",
+    "name": "But... the future refused to change",
+    "allusion": "When the party falls, the planet fades to grey, a giant spiked beast erupts from it, and big letters announce 'But... the future refused to change.' ('But... the build refused to change.').",
+    "cues": [
+      "Grey planet with a huge spiked shell rising from it",
+      "Large solemn caption",
+      "Three fallen heroes in silhouette"
+    ],
+    "series": "Chrono Trigger (1995)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.chronowiki.org/wiki/List_of_Chrono_Trigger_endings"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M25"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "rr-070",
+    "name": "Fuzzy pickles!",
+    "allusion": "A bearded photographer drops out of the sky on a cloud at scenic spots, tells the party to say 'Fuzzy pickles!' and snaps their picture ('Say fuzzy pickles for the release screenshot!').",
+    "cues": [
+      "Bearded photographer on a small cloud with an old box camera",
+      "Kids in caps posing awkwardly",
+      "A camera flash burst"
+    ],
+    "series": "EarthBound (1994)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://nintendowire.com/features/character-column-earthbounds-photographer-shows-memories-can-just-important-journey/"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N15"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-071",
+    "name": "Dad, a voice on the phone",
+    "allusion": "The hero's father is never seen, only phoned from a payphone, and he saves the game and wires money for every battle won ('Called Dad. He saved the session and wired more credits').",
+    "cues": [
+      "Kid in a cap at a roadside payphone",
+      "A cartoon voice balloon from the receiver",
+      "An automatic teller machine glowing nearby"
+    ],
+    "series": "EarthBound (1994)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/EarthBound"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-072",
+    "name": "You cannot grasp the true form of its attack",
+    "allusion": "The final boss is a swirling red void the party cannot hurt, and the battle text says they cannot grasp the true form of its attack, so they pray ('You cannot grasp the true form of the race condition').",
+    "cues": [
+      "Swirling red and black void with a faint face",
+      "Battle text box with the ominous line",
+      "Four kids kneeling in prayer"
+    ],
+    "series": "EarthBound (1994)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/giygas--2"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "P28"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-073",
+    "name": "The game that punishes pirates",
+    "allusion": "Play a copied cartridge and the game floods with enemies, then wipes the save right before the final boss ('License check failed at the last step').",
+    "cues": [
+      "Swarm of enemies crowding a tiny kid hero",
+      "A save screen turning blank",
+      "A sinister little lock icon"
+    ],
+    "series": "EarthBound (1994)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/EarthBound"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "P28",
+      "N11"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-074",
+    "name": "The 108 stars of destiny",
+    "allusion": "The young general's son must recruit 108 warriors to his castle, from knights to cooks to a guy who just runs the elevator ('Gathered all 108 dependencies').",
+    "cues": [
+      "Huge castle hall crowded with recruits",
+      "A tall stone tablet carved with 108 names",
+      "Young commander at the center"
+    ],
+    "series": "Suikoden (1995)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Suikoden_(video_game)"
+    },
+    "suits": [
+      "N01",
+      "M05",
+      "M19",
+      "P06"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-075",
+    "name": "The timed button press",
+    "allusion": "Press the button at the exact moment the hammer lands and the attack does extra damage, so every fight becomes a rhythm game ('Hit merge at exactly the right moment').",
+    "cues": [
+      "Hero mid-swing with a giant hammer",
+      "A big flashing 'Nice!' above him",
+      "A lumpy enemy bracing for impact"
+    ],
+    "series": "Super Mario RPG (1996)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG"
+    },
+    "suits": [
+      "M05",
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P38"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "rr-076",
+    "name": "Saying simple things in four times the words",
+    "allusion": "The silent hero nods while every companion and elder speaks in endless dialogue boxes, explaining simple things at four times the length ('The PR description is longer than the diff').",
+    "cues": [
+      "Silent hero with a sweat drop nodding",
+      "Tower of stacked dialogue boxes",
+      "Old scholar mid-lecture with a finger raised"
+    ],
+    "series": "Golden Sun (2001)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Golden_Sun"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "rr-077",
+    "name": "The same two names every sequel",
+    "allusion": "In every game the hero is a boy with the same name who turns into a dragon, and he always meets a winged girl with the same name ('Every repo has a utils.js and a helpers.js').",
+    "cues": [
+      "Young hero with a dragon shadow looming behind him",
+      "A girl with white feathered wings",
+      "Two name tags that never change"
+    ],
+    "series": "Breath of Fire series (1993-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Breath_of_Fire"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M14",
+      "M28"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "rr-078",
+    "name": "The music says it isn't over",
+    "allusion": "The party beats the final boss, but the regular boss theme was playing, so everyone knows a bigger second form is about to burst out ('Tests green, but the music says it isn't over').",
+    "cues": [
+      "Defeated villain slumped on a throne",
+      "Ominous music notes curling in from the edges",
+      "Party lowering weapons, then freezing"
+    ],
+    "series": "Final Fantasy series (1987-)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Musical_Spoiler"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M05",
+      "N05",
+      "N17",
+      "N18",
+      "N24",
+      "N26",
+      "N28",
+      "N30"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-079",
+    "name": "The ring menu",
+    "allusion": "Pressing the button freezes the battle and spins a ring of item icons around the hero, so the whole fight waits while you pick a candy ('The incident waits while you choose a log level').",
+    "cues": [
+      "A ring of floating item icons around a small hero",
+      "Monsters frozen mid-leap",
+      "One icon glowing at the top"
+    ],
+    "series": "Secret of Mana (1993)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Secret_of_Mana"
+    },
+    "suits": [
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M05",
+      "M15",
+      "P04",
+      "P29"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-080",
+    "name": "Don't hit the chickens",
+    "allusion": "The hero swings at a village chicken one too many times and a furious flock comes swooping out of nowhere and won't stop ('Hit the API one too many times. The rate limiter came').",
+    "cues": [
+      "White chickens dive-bombing from every side",
+      "Hero covering his head",
+      "Feathers flying everywhere"
+    ],
+    "series": "The Legend of Zelda: A Link to the Past (1991)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://zeldawiki.wiki/wiki/Cucco"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P12",
+      "P27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-081",
+    "name": "Hey! Listen!",
+    "allusion": "A glowing fairy companion flits around the hero's head chiming 'Hey! Listen!' every few seconds, usually about something obvious ('Hey! Listen! Your branch is behind main!').",
+    "cues": [
+      "Glowing winged orb buzzing around a hero's head",
+      "Big 'Hey! Listen!' lettering",
+      "Hero wincing"
+    ],
+    "series": "The Legend of Zelda: Ocarina of Time (1998)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hey-listen"
+    },
+    "suits": [
+      "P23",
+      "M26",
+      "M08",
+      "M11",
+      "M24"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "rr-082",
+    "name": "Insult swordfighting",
+    "allusion": "Pirates duel by trading insults and comebacks, and only the right comeback wins the bout ('You code like a dairy farmer!' 'How appropriate. You review like a cow.').",
+    "cues": [
+      "Two pirates crossing cutlasses on a cliff",
+      "Speech balloons with an insult and a comeback",
+      "A parrot watching from a barrel"
+    ],
+    "series": "The Secret of Monkey Island (1990)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "M05",
+      "P06"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-083",
+    "name": "Look behind you, a three-headed monkey!",
+    "allusion": "Cornered, the hapless pirate points over the villain's shoulder and yells 'Look behind you, a three-headed monkey!' and escapes while he looks ('Look behind you, a three-headed incident!').",
+    "cues": [
+      "Gangly pirate pointing dramatically",
+      "Villain turning to look",
+      "A three-headed monkey actually sitting in the background"
+    ],
+    "series": "The Secret of Monkey Island (1990)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    "suits": [
+      "M16",
+      "M06",
+      "M09",
+      "M12",
+      "M23"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-084",
+    "name": "Here comes a new challenger!",
+    "allusion": "Mid-match the screen flashes and the announcer booms 'Here comes a new challenger!' as a second player drops a coin in ('Here comes a new reviewer!').",
+    "cues": [
+      "Arcade screen flashing with big lettering",
+      "A second player sliding a coin into the cabinet",
+      "Two fighters squaring off"
+    ],
+    "series": "Super Street Fighter II (1993)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+    },
+    "suits": [
+      "N27",
+      "P03",
+      "N13",
+      "N19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-085",
+    "name": "Smash the car bonus stage",
+    "allusion": "Between fights a martial artist is given one parked car and a timer and pounds it into scrap for bonus points while the owner wails ('Bonus stage: delete the legacy module').",
+    "cues": [
+      "Martial artist kicking a battered sedan",
+      "A countdown timer",
+      "Car owner clutching his head"
+    ],
+    "series": "Street Fighter II (1991)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Street_Fighter_II"
+    },
+    "suits": [
+      "M05",
+      "M17",
+      "M18",
+      "M20",
+      "P05",
+      "P14",
+      "P15",
+      "P16",
+      "P26",
+      "P31",
+      "P34",
+      "P36",
+      "P39"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-086",
+    "name": "The theme that goes with everything",
+    "allusion": "One soldier's stage music is laid over any clip at all, a cat video, a sad movie scene, a dropped pizza, and it fits every time ('Played the theme over the deploy logs: fits').",
+    "cues": [
+      "Flat-topped soldier in green fatigues striking a pose",
+      "Music notes over a mismatched scene",
+      "Jet fighter parked behind him"
+    ],
+    "series": "Street Fighter II (1991)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/guiles-theme-goes-with-everything"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M22",
+      "M23"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-087",
+    "name": "The drowning countdown",
+    "allusion": "Underwater too long, the blue speedster hears a frantic accelerating jingle as giant numbers count down above his head ('Five... four... the CI timeout music').",
+    "cues": [
+      "Spiky blue speedster underwater gasping",
+      "Huge countdown numbers floating above",
+      "A rising air bubble just out of reach"
+    ],
+    "series": "Sonic the Hedgehog (1991)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://www.thegamer.com/sonic-drowning-music-scariest-gaming/"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P18",
+      "P23",
+      "P38"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-088",
+    "name": "The impatient foot tap",
+    "allusion": "Leave the controller alone for a few seconds and the speedy hero turns to glare at you, tapping his foot ('Waiting on CI like...').",
+    "cues": [
+      "Speedy cartoon hero tapping a sneaker",
+      "Arms folded, glaring out of the screen",
+      "A clock ticking in the corner"
+    ],
+    "series": "Sonic the Hedgehog (1991)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Idle_Animation"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "rr-089",
+    "name": "Blast processing",
+    "allusion": "The console ad promises a mysterious speed technology called blast processing that nobody can explain ('Now with blast processing: we renamed the cache').",
+    "cues": [
+      "A boxy black console with a speed blur",
+      "An ad slogan in exploding letters",
+      "A puzzled engineer with a question mark"
+    ],
+    "series": "Sega Genesis (1989)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+    },
+    "suits": [
+      "N21",
+      "P01",
+      "P02",
+      "P08",
+      "P18",
+      "P21"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-090",
+    "name": "Do a barrel roll!",
+    "allusion": "An old rabbit wingman yells 'Do a barrel roll!' at the pilot over and over, in every situation ('Do a rebase!').",
+    "cues": [
+      "Old rabbit pilot in a cockpit shouting into a mic",
+      "A sleek fighter spinning sideways",
+      "Lasers glancing off"
+    ],
+    "series": "Star Fox 64 (1997)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/do-a-barrel-roll"
+    },
+    "suits": [
+      "M27",
+      "P22",
+      "P24",
+      "N27",
+      "P03",
+      "M29",
+      "P09",
+      "P13",
+      "P20",
+      "P25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-091",
+    "name": "The old ape who hates modern graphics",
+    "allusion": "A crotchety bearded ape in a rocking chair grumbles that games were better in his day, with fewer colours and no fancy music ('Back in my day we deployed by FTP').",
+    "cues": [
+      "Bearded old ape in a rocking chair with a cane",
+      "Grumpy speech balloon",
+      "Pixel art framed on the wall behind him"
+    ],
+    "series": "Donkey Kong Country (1994)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)"
+    },
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "N15"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "rr-092",
+    "name": "The invisible block exactly where you jump",
+    "allusion": "A brutally hard fan-made level hides an invisible block right where the hero has to jump, so he bonks his head and falls into the pit ('Hidden gotcha in the config').",
+    "cues": [
+      "Hero bonking into thin air mid-jump",
+      "A faint outline of an invisible block",
+      "A bottomless pit below"
+    ],
+    "series": "Kaizo Mario World (2007)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/kaizo-mario"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P11",
+      "P30",
+      "P37"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "rr-093",
+    "name": "Warping to the credits with a glitch",
+    "allusion": "Speedrunners line up shells and sprites in exactly the right spots so the game runs their own code and jumps straight to the ending ('Arbitrary code execution: skipped the whole sprint').",
+    "cues": [
+      "Hero standing amid neatly arranged shells and enemies",
+      "Screen tearing into the credits",
+      "A stopwatch frozen at a tiny time"
+    ],
+    "series": "Super Mario World (1990)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P11",
+      "P30",
+      "P37"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "rr-094",
+    "name": "You're gonna have a bad time",
+    "allusion": "A short, grinning skeleton in a hoodie and slippers warns that if you keep going this way, you're gonna have a bad time ('Merge on Friday and you're gonna have a bad time').",
+    "cues": [
+      "Short grinning skeleton in a blue hoodie, hands in pockets",
+      "One eye glowing",
+      "A dark judgment hall"
+    ],
+    "series": "Undertale (2015)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/youre-gonna-have-a-bad-time"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "N27",
+      "P03",
+      "N11"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "rr-095",
+    "name": "Filled with determination",
+    "allusion": "The child hero touches a glowing star save point and feels, as always, filled with determination ('Seeing the green build fills you with determination').",
+    "cues": [
+      "Small glowing yellow star floating in a room",
+      "Child in a striped sweater touching it",
+      "Text box with the familiar line"
+    ],
+    "series": "Undertale (2015)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Undertale"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P11",
+      "P30",
+      "P37"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "rr-096",
+    "name": "Despite everything, it's still you",
+    "allusion": "The hero looks into a mirror in a quiet house and the text says 'Despite everything, it's still you.' ('Despite everything, it's still the same bug.').",
+    "cues": [
+      "Child in a striped sweater facing a tall mirror",
+      "Simple text box below",
+      "Dim, cozy hallway"
+    ],
+    "series": "Undertale (2015)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/despite-everything-its-still-you"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M11",
+      "M29",
+      "M30",
+      "P12"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "rr-097",
+    "name": "The skeleton's boss theme",
+    "allusion": "A pounding chiptune boss theme drops as a grinning skeleton raises one hand, and it ends up remixed over everything ('The deploy pipeline has its own boss theme').",
+    "cues": [
+      "Grinning skeleton with a glowing eye and raised hand",
+      "Rows of giant beam-firing skulls",
+      "Musical notes thundering"
+    ],
+    "series": "Undertale (2015)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/megalovania"
+    },
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "P28",
+      "N05",
+      "N17",
+      "N18",
+      "N24",
+      "N26",
+      "N28",
+      "N30"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "rr-098",
+    "name": "Spare the monster",
+    "allusion": "Instead of fighting, the hero chats, compliments and pets the monsters until they can be spared, and every single fight ends with nobody hurt ('Resolved the conflict without force-pushing').",
+    "cues": [
+      "Battle menu with a glowing 'MERCY' button",
+      "A wobbly jelly monster blushing",
+      "Child hero offering a pat"
+    ],
+    "series": "Undertale (2015)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Undertale"
+    },
+    "suits": [
+      "P01",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "rr-099",
+    "name": "Smashing the checkpoints for gold",
+    "allusion": "A shovel-wielding knight in horned blue armor can smash every checkpoint for treasure, betting he won't die before the boss ('Removed the safety net for a little speed').",
+    "cues": [
+      "Knight in horned blue armor swinging a shovel",
+      "A glowing checkpoint lamp shattering",
+      "Gold coins spilling out"
+    ],
+    "series": "Shovel Knight (2014)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Shovel_Knight"
+    },
+    "suits": [
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M22",
+      "M23"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "rr-100",
+    "name": "Everyone in town can be challenged",
+    "allusion": "Eight travelers walk through town and every single villager can be challenged to a duel, questioned and quietly pickpocketed ('Every function can be called, mocked and stolen').",
+    "cues": [
+      "Dioramic pixel town with tilt-shift blur",
+      "A traveler squaring up to a confused baker",
+      "Another rifling a passer-by's pocket"
+    ],
+    "series": "Octopath Traveler (2018)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Octopath_Traveler"
+    },
+    "suits": [
+      "M16",
+      "M05",
+      "M07",
+      "M20",
+      "M22",
+      "M26",
+      "P05",
+      "P27",
+      "P39"
+    ],
+    "priority": 70
+  }
+]

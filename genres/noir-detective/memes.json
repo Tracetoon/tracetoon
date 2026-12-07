@@ -1,0 +1,2605 @@
+[
+  {
+    "id": "nd-001",
+    "name": "The stuff dreams are made of",
+    "allusion": "At the end of the case the detective hefts the heavy black bird statuette everyone lied and schemed over, and calls it the stuff that dreams are made of ('The stuff that roadmaps are made of').",
+    "cues": [
+      "Trench-coated detective weighing a black bird statuette in one hand",
+      "A uniformed cop asking what it is",
+      "Rain streaking the window behind them"
+    ],
+    "series": "The Maltese Falcon (1941 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Maltese_Falcon_(1941_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11",
+      "M08",
+      "N08"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "nd-002",
+    "name": "The priceless bird is a fake",
+    "allusion": "After years of chasing a jewel-encrusted bird statuette, a beaming collector scrapes at its black enamel with a penknife and finds plain lead underneath ('Six sprints of migration work, and the legacy module was a stub all along').",
+    "cues": [
+      "A collector in a three-piece suit scraping a black statuette with a penknife",
+      "Dull grey metal showing under the chipped paint",
+      "Three crooks leaning in, aghast"
+    ],
+    "series": "The Maltese Falcon (1941 film)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/MacGuffin"
+    },
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "N16",
+      "N26"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-003",
+    "name": "Nobody knows who killed the chauffeur",
+    "allusion": "The plot is so tangled that halfway through filming nobody could say who killed the chauffeur, and when they cabled the author he admitted he didn't know either ('Who wrote this line? Even git blame shrugs').",
+    "cues": [
+      "A dripping black sedan hauled out of the harbor by a crane",
+      "A detective holding a telegram that reads 'NO IDEA'",
+      "A wall chart of suspects with arrows looping back on themselves"
+    ],
+    "series": "The Big Sleep (1946 film)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P11",
+      "P40",
+      "M09",
+      "N22",
+      "N21"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-004",
+    "name": "The simile that tries too hard",
+    "allusion": "The narrator can't describe anything without a wild simile, like a blonde who would make a bishop kick a hole in a stained-glass window ('A stack trace long enough to make a bishop kick a hole in a stained-glass window').",
+    "cues": [
+      "A narration caption crammed with one florid simile",
+      "A stained-glass church window with a boot-shaped hole in it",
+      "The detective deadpan behind his desk"
+    ],
+    "series": "Farewell, My Lovely (Raymond Chandler novel)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Raymond_Chandler"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-005",
+    "name": "When in doubt, a man comes through the door with a gun",
+    "allusion": "The old pulp-writing rule: whenever the plot stalls, have a man come through a door with a gun in his hand ('When in doubt, have a hotfix come through the door').",
+    "cues": [
+      "A frosted-glass office door flung wide open",
+      "A silhouetted stranger in the doorway, his revolver pointed straight up at the ceiling",
+      "Everyone in the room frozen mid-sentence"
+    ],
+    "series": "Raymond Chandler, introduction to The Simple Art of Murder",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Raymond_Chandler"
+    },
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "P04",
+      "M01",
+      "M02",
+      "M03"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-006",
+    "name": "Down these mean streets",
+    "allusion": "The creed of the hard-boiled hero: down these mean streets must go a man who is not himself mean, tarnished maybe, but honorable ('Down these legacy code paths must go a dev who is not herself legacy').",
+    "cues": [
+      "A lone figure in a trench coat walking a rain-slick street",
+      "Neon signs and fire escapes looming over him",
+      "His long shadow stretching ahead under a streetlamp"
+    ],
+    "series": "The Simple Art of Murder (Raymond Chandler essay)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Simple_Art_of_Murder"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-007",
+    "name": "The confession into the dictating machine",
+    "allusion": "Alone in a dark office at night, an insurance man confesses into a dictating machine: he did it for money and for a woman, and he didn't get the money and he didn't get the woman ('I shipped it for the bonus and for the demo. I didn't get the bonus and I didn't get the demo').",
+    "cues": [
+      "A man in a rumpled suit talking into the horn of an old dictating machine",
+      "An empty office at night lit by one desk lamp",
+      "Venetian-blind stripes across the desk"
+    ],
+    "series": "Double Indemnity (1944 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Double_Indemnity"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-008",
+    "name": "The little man in the claims chief's stomach",
+    "allusion": "A veteran claims investigator can't finish his dinner because the little man in his stomach keeps telling him the accident claim is phony ('My little man says this PR is too clean').",
+    "cues": [
+      "A rumpled investigator clutching his stomach and frowning at a file",
+      "A tottering stack of claim forms on his desk",
+      "A colleague rolling his eyes at the doorway"
+    ],
+    "series": "Double Indemnity (1944 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Double_Indemnity"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-009",
+    "name": "Five hundred years of peace made the cuckoo clock",
+    "allusion": "High above a ruined city, a charming racketeer shrugs off his crimes: centuries of turmoil gave the world its masterpieces, while five hundred years of peace produced the cuckoo clock ('Five years of stable releases, and what did that produce? The cuckoo clock').",
+    "cues": [
+      "A smirking man in a long overcoat in a Ferris wheel gondola",
+      "A cuckoo bird popping out of a carved wooden clock",
+      "A bombed-out city skyline far below"
+    ],
+    "series": "The Third Man (1949)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Third_Man"
+    },
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "P04",
+      "M32",
+      "P15",
+      "P26",
+      "P28",
+      "P33",
+      "N28"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "nd-010",
+    "name": "The cat at the shoes in the doorway",
+    "allusion": "In a black doorway a stray cat curls around a stranger's shoes; a window light snaps on and reveals the grinning face of the man everyone believed was dead and buried ('The service we decommissioned last quarter, still answering requests').",
+    "cues": [
+      "A cat curled around a pair of polished shoes in a dark doorway",
+      "A sudden beam of window light on a grinning face",
+      "Wet cobblestones and one long shadow"
+    ],
+    "series": "The Third Man (1949)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Third_Man"
+    },
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "P04",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "nd-011",
+    "name": "The dots from the top of the wheel",
+    "allusion": "From the top of a giant Ferris wheel the racketeer points at the tiny people below and asks whether anyone would really miss one of those little dots ('Would you really page anyone if one of those dots on the dashboard stopped moving?').",
+    "cues": [
+      "Two men in a swaying wooden gondola high on a Ferris wheel",
+      "Tiny dot-like people on the fairground below",
+      "One man pointing down with a gloved finger"
+    ],
+    "series": "The Third Man (1949)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Third_Man"
+    },
+    "suits": [
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "P04",
+      "M32",
+      "P15",
+      "P26",
+      "P28",
+      "P33",
+      "N28"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-012",
+    "name": "The glowing box nobody should open",
+    "allusion": "Everyone is hunting the great whatsit, a small strapped case that is hot to the touch, hums, and blazes with blinding white light the moment anyone lifts the lid ('Do not open the vendored folder').",
+    "cues": [
+      "A leather case leaking white light through its seams",
+      "A hand jerking back from the hot latch",
+      "Faces lit from below in pure white"
+    ],
+    "series": "Kiss Me Deadly (1955)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Kiss_Me_Deadly"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-013",
+    "name": "The narrator floating in the pool",
+    "allusion": "The story opens on police photographers at a mansion swimming pool where the narrator floats face-down, and he calmly begins to explain how he ended up there ('Let me tell you how this PR ended up in the revert queue').",
+    "cues": [
+      "A man in a soaked suit lounging on an inflatable ring in a mansion pool, deadpan",
+      "Press flashbulbs popping at the pool's edge",
+      "A narration caption: 'Let me back up a bit'"
+    ],
+    "series": "Sunset Boulevard (1950)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+    },
+    "suits": [
+      "M10",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-014",
+    "name": "Round up the usual suspects",
+    "allusion": "Having watched the culprit do it in plain view, the police captain shrugs and orders his men to round up the usual suspects ('Revert the usual suspects: the cache, DNS and daylight saving time').",
+    "cues": [
+      "A dapper police captain waving one hand airily",
+      "Gendarmes hauling in a line of familiar faces",
+      "The actual culprit standing right beside him"
+    ],
+    "series": "Casablanca (1942)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Round_up_the_usual_suspects"
+    },
+    "suits": [
+      "N12",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "N01",
+      "M11",
+      "M25"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "nd-015",
+    "name": "Shocked, shocked to find gambling in here",
+    "allusion": "The police chief shuts down the café, announcing he is shocked, shocked to find gambling going on in here, just as the croupier hands him his winnings ('I'm shocked, shocked to find force-pushes on main!' 'Your admin token, sir').",
+    "cues": [
+      "A dapper chief blowing a whistle in a crowded café casino",
+      "A croupier slipping him a fat envelope",
+      "A roulette wheel still spinning"
+    ],
+    "series": "Casablanca (1942)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Casablanca_(film)"
+    },
+    "suits": [
+      "N12",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "P10",
+      "M25",
+      "P03"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-016",
+    "name": "The victim walks in alive",
+    "allusion": "A detective dozes off beneath the portrait of the murdered woman whose case he's obsessed with, and wakes to find her letting herself in with her own key, very much alive ('The deleted branch, restored and wondering why everyone is at its funeral').",
+    "cues": [
+      "A large oil portrait of an elegant woman over a fireplace",
+      "A detective startled awake in an armchair",
+      "The same woman in the doorway shaking out a wet umbrella"
+    ],
+    "series": "Laura (1944)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Laura_(1944_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-017",
+    "name": "Reporting his own murder",
+    "allusion": "A man strides down a long police corridor to the homicide desk to report a murder, and when the sergeant asks whose, he answers: mine ('I'd like to report a regression.' 'Whose?' 'Mine').",
+    "cues": [
+      "A man in a suit walking a long police-station hallway",
+      "A homicide desk with a startled sergeant",
+      "A wall clock ticking down"
+    ],
+    "series": "D.O.A. (1950)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/D.O.A._(1950_film)"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-018",
+    "name": "A cookie full of arsenic",
+    "allusion": "A powerful newspaper columnist sizes up the oily press agent doing his dirty work and says he'd hate to take a bite out of him: he's a cookie full of arsenic ('Looks like a one-line fix. Cookie full of arsenic').",
+    "cues": [
+      "A columnist in horn-rimmed glasses at a nightclub table",
+      "A grinning press agent leaning in far too close",
+      "A plate of cookies with a skull-and-crossbones label"
+    ],
+    "series": "Sweet Smell of Success (1957)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Sweet_Smell_of_Success"
+    },
+    "suits": [
+      "M10",
+      "P04",
+      "P05",
+      "P06",
+      "P35",
+      "N05",
+      "N06",
+      "N23"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-019",
+    "name": "Just the facts",
+    "allusion": "A flat-voiced police sergeant cuts off every rambling witness with a demand for just the facts, a line he famously never actually said ('Just the repro steps, ma'am').",
+    "cues": [
+      "A sergeant in a plain suit holding a small notebook",
+      "A chatty witness mid-ramble with both hands waving",
+      "A badge wallet flipped open"
+    ],
+    "series": "Dragnet",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Dragnet_(franchise)"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-020",
+    "name": "Only the names have been changed",
+    "allusion": "Every case opens with a solemn announcer: the story you are about to hear is true, and only the names have been changed to protect the innocent ('This incident is real. Only the variable names have been changed').",
+    "cues": [
+      "A big title card in stern block letters",
+      "A police badge filling the panel",
+      "Shadows of officers on a precinct wall"
+    ],
+    "series": "Dragnet",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Dragnet_(franchise)"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21",
+      "M10"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-021",
+    "name": "The chalk mark on the back",
+    "allusion": "To tag a suspect in a crowd, a street informer chalks a big letter on his own palm and claps the man on the shoulder, leaving the letter on his coat for everyone to follow ('Labeling the flaky test so the whole team can track it').",
+    "cues": [
+      "A big chalk letter on the back of a dark overcoat",
+      "A palm dusted white with chalk",
+      "Faces in a street crowd turning to stare"
+    ],
+    "series": "M (1931)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/M_(1931_film)"
+    },
+    "suits": [
+      "P04",
+      "M09",
+      "N22",
+      "P21",
+      "N03",
+      "N19",
+      "N27",
+      "N15"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "nd-022",
+    "name": "Talking into your wristwatch",
+    "allusion": "Decades before smartwatches, the square-jawed comic-strip detective barks orders into a two-way radio strapped to his wrist ('Approving the PR from my wrist on the way to the stakeout').",
+    "cues": [
+      "A hawk-nosed detective holding his wrist up to his mouth",
+      "A chunky radio watch with a tiny antenna",
+      "Jagged lightning-bolt lines crackling from the watch"
+    ],
+    "series": "Dick Tracy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Dick_Tracy"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-023",
+    "name": "The title built into the scenery",
+    "allusion": "Every story opens on a splash page where the title itself is part of the city: letters made of tenement walls, torn newspapers or sheets of rain ('Even the commit message is part of the skyline').",
+    "cues": [
+      "Giant title letters made of crumbling brick buildings",
+      "Rain streaks forming more of the lettering",
+      "A tiny fedora-wearing figure in the corner"
+    ],
+    "series": "The Spirit (Will Eisner)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Spirit_(character)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-024",
+    "name": "The butler did it",
+    "allusion": "After a long investigation in a country house, the culprit turns out to be the butler, the one person nobody thought to suspect ('Root cause: the logging library. It's always the quiet one').",
+    "cues": [
+      "A stiff butler holding a silver tray",
+      "Every head in the drawing room turning toward him",
+      "A single raised eyebrow"
+    ],
+    "series": "The Door (Mary Roberts Rinehart, 1930)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Butler_Did_It"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-025",
+    "name": "Elementary, my dear friend",
+    "allusion": "The great detective's most-quoted line, a smug 'elementary' tossed to his loyal friend, never actually appears in the original stories ('Elementary, my dear reviewer. A missing semicolon').",
+    "cues": [
+      "A lean detective in a deerstalker cap",
+      "A mustached companion scribbling notes",
+      "A magnifying glass held up to one eye"
+    ],
+    "series": "Sherlock Holmes (The Return of Sherlock Holmes, 1929)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Elementary,_my_dear_Watson"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "nd-026",
+    "name": "The dog that didn't bark",
+    "allusion": "The decisive clue is something that didn't happen: the watchdog that did nothing in the night-time, because it knew the intruder ('The clue is the alert that didn't fire').",
+    "cues": [
+      "A sleepy dog lying calmly by a stable door",
+      "A detective pointing at the dog in triumph",
+      "A puzzled inspector clutching a notebook"
+    ],
+    "series": "Silver Blaze (Sherlock Holmes story)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Adventure_of_Silver_Blaze"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P36",
+      "M04",
+      "M15",
+      "M09"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-027",
+    "name": "The little grey cells",
+    "allusion": "A fastidious little detective with a magnificent waxed moustache taps his temple and credits his little grey cells ('Order and method, my friend. And a binary search').",
+    "cues": [
+      "A dapper detective tapping his temple",
+      "An enormous upturned waxed moustache",
+      "Spats, a cane and a perfectly brushed hat"
+    ],
+    "series": "Hercule Poirot (Agatha Christie)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hercule_Poirot"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-028",
+    "name": "Everyone on the train did it",
+    "allusion": "Snowbound on a luxury sleeper train, the detective interviews a dozen passengers with airtight alibis for one another, then reveals that every single one of them did it together ('Who broke the build? All twelve commits').",
+    "cues": [
+      "A sleeper-train corridor half-buried in snow",
+      "A dozen passengers standing shoulder to shoulder",
+      "The detective counting them off on his fingers"
+    ],
+    "series": "Murder on the Orient Express (Agatha Christie)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-029",
+    "name": "Everyone gathered in the drawing room",
+    "allusion": "The detective summons every suspect to the drawing room, walks through the whole case step by step, and names the culprit only at the very last moment ('I've gathered you all in this retro because one of you merged without review').",
+    "cues": [
+      "Suspects seated around a grand drawing room",
+      "The detective pacing in front of the fireplace",
+      "A butler hovering by the door"
+    ],
+    "series": "Hercule Poirot / The Thin Man",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Summation"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "nd-030",
+    "name": "The bass riff that follows the detective",
+    "allusion": "A slinky, menacing guitar-and-piano riff plays on loop whenever the cool private eye walks into a waterfront jazz club ('The deploy pipeline's walk-in music').",
+    "cues": [
+      "A slick private eye in a sharp suit strolling into a club",
+      "Big musical notes trailing behind him",
+      "A jazz combo on a tiny stage"
+    ],
+    "series": "Peter Gunn (theme by Henry Mancini)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Peter_Gunn_Theme"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P09",
+      "P10"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-031",
+    "name": "The stairwell that stretches",
+    "allusion": "Looking down a bell-tower stairwell, the detective who is afraid of heights watches the drop stretch away dizzyingly while the frame holds still ('Looking down the dependency tree').",
+    "cues": [
+      "A spiral stairwell seen from above, warping deeper",
+      "A detective's hands gripping a railing",
+      "Swirling spiral graphics around his head"
+    ],
+    "series": "Vertigo (1958)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Dolly_zoom"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-032",
+    "name": "The hall of mirrors showdown",
+    "allusion": "The final showdown happens in a fun-house hall of mirrors, where dozens of reflections of the same people make it impossible to tell which one is real ('Forty copies of the config, and one of them is production').",
+    "cues": [
+      "Dozens of identical reflections of a woman in a mirror maze",
+      "Cracks spidering across mirror panes",
+      "A dazed man in a sailor's coat in the middle"
+    ],
+    "series": "The Lady from Shanghai (1947)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Lady_from_Shanghai"
+    },
+    "suits": [
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-033",
+    "name": "The swap pact on the train",
+    "allusion": "A smooth-talking stranger on a train proposes the perfect plan: each of them handles the other's dirty work, so neither one has a motive ('You approve my PR, I approve yours. No motive').",
+    "cues": [
+      "Two strangers leaning in across a train's club-car table",
+      "An engraved fountain pen left behind on the seat",
+      "Fields rushing past the window"
+    ],
+    "series": "Strangers on a Train (1951)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Strangers_on_a_Train_(film)"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "P04",
+      "N07"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-034",
+    "name": "Eight million stories in the naked city",
+    "allusion": "The narrator signs off over the city skyline: there are eight million stories in the naked city, and this has been one of them ('There are eight million tickets in the backlog. This has been one of them').",
+    "cues": [
+      "A sweeping city skyline at dawn",
+      "Yesterday's newspapers swept into a gutter",
+      "A tired detective walking away, small in the frame"
+    ],
+    "series": "The Naked City (1948)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Naked_City"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M10",
+      "P11",
+      "P40",
+      "P08",
+      "N11",
+      "N13",
+      "N14"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-035",
+    "name": "In the library with the candlestick",
+    "allusion": "Every case gets solved the board-game way: a suspect, a room and a weapon, like the colonel in the library with the candlestick ('The cron job, in the database, with the migration').",
+    "cues": [
+      "A grand library with a brass candlestick on the rug",
+      "A pompous colonel in a mustard-colored jacket",
+      "Six suspect cards fanned out on a table"
+    ],
+    "series": "Cluedo (Clue board game, 1949)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Cluedo"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "N18"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-036",
+    "name": "The old lady who solved it over tea",
+    "allusion": "While the inspectors argue, a sweet elderly lady knitting in the corner quietly solves the murder by comparing it to something that once happened in her village ('Reminds me of the outage of '09, dear').",
+    "cues": [
+      "An elderly lady knitting in a floral armchair",
+      "A teacup and a plate of biscuits at her elbow",
+      "Baffled inspectors arguing in the background"
+    ],
+    "series": "Miss Marple (Agatha Christie)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Miss_Marple"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-037",
+    "name": "The secretary who runs the agency",
+    "allusion": "The private eye's sharp secretary answers the phones, chases the unpaid bills, digs up the leads and is always one step ahead of her boss ('The release manager who actually knows where everything is').",
+    "cues": [
+      "A secretary at a typewriter in the outer office",
+      "A frosted-glass door with the agency's name painted on",
+      "The detective sheepishly hanging up his hat"
+    ],
+    "series": "The Maltese Falcon / Kiss Me Deadly",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Girl_Friday"
+    },
+    "suits": [
+      "P01",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P07",
+      "P18"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-038",
+    "name": "The duck who dreams he's the comic-strip detective",
+    "allusion": "A cartoon duck dozes off over his favorite comic and dreams he's the square-jawed strip detective, facing a lineup of absurdly shaped villains ('The junior dev who fell asleep reading the incident runbook').",
+    "cues": [
+      "A cartoon duck in an oversized fedora and trench coat",
+      "A lineup of grotesque cartoon crooks",
+      "A comic book lying open on the barn floor"
+    ],
+    "series": "The Great Piggy Bank Robbery (1946 Looney Tunes)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Piggy_Bank_Robbery"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P38",
+      "N30"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "nd-039",
+    "name": "Follow that car!",
+    "allusion": "The hero leaps into the nearest taxi, points at the getaway car and yells 'follow that car!', and the chase is on, unless the cab drives off without him ('Follow that request ID!').",
+    "cues": [
+      "A detective diving into the back of a yellow cab",
+      "A cabbie gripping the wheel with a grin",
+      "Taillights of a getaway car vanishing around a corner"
+    ],
+    "series": "The Great Piggy Bank Robbery / classic chase films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Follow_That_Car!"
+    },
+    "suits": [
+      "P11",
+      "P40",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P08",
+      "N13",
+      "N14"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-040",
+    "name": "The last word was a sled",
+    "allusion": "A tycoon's last whispered word sends a reporter interviewing everyone about what it meant, and the answer is a child's wooden sled tossed into a furnace in the final shot ('The cryptic last log line turned out to be a test fixture').",
+    "cues": [
+      "A snow globe rolling from an open hand",
+      "A reporter with a notepad interviewing people in shadow",
+      "A child's wooden sled going into a roaring furnace"
+    ],
+    "series": "Citizen Kane (1941)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Citizen_Kane"
+    },
+    "suits": [
+      "M10",
+      "M09",
+      "N22",
+      "P21",
+      "P05",
+      "P06",
+      "P35",
+      "N05",
+      "N06",
+      "N23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-041",
+    "name": "Venetian-blind shadows on everything",
+    "allusion": "Slatted shadows from venetian blinds stripe the detective, the desk, the client and the wall, so every scene looks like it's behind bars ('Even the code review is lit through blinds').",
+    "cues": [
+      "Hard diagonal stripes of shadow across a face",
+      "Light slicing through window blinds",
+      "A ceiling fan turning slowly overhead"
+    ],
+    "series": "Film noir (The Maltese Falcon, Double Indemnity)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Film_noir"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "N16"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-042",
+    "name": "The bottle in the bottom drawer",
+    "allusion": "Every private eye keeps a bottle in the bottom desk drawer, and wakes up at his desk in the morning with his hat over his face ('The emergency rollback script in the bottom drawer').",
+    "cues": [
+      "A detective asleep at his desk with a fedora over his face",
+      "A half-open bottom drawer holding a bottle and two glasses",
+      "Morning light through dusty blinds"
+    ],
+    "series": "Hard-boiled detective fiction (The Big Sleep, The Maltese Falcon)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Hardboiled_Detective"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P10"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-043",
+    "name": "The narration that explains everything",
+    "allusion": "The world-weary detective narrates every moment in voice-over, including what we can plainly see for ourselves ('I opened the pull request. It was a pull request. It was open').",
+    "cues": [
+      "Caption boxes stacked down the side of every panel",
+      "A detective doing something mundane, like pouring coffee",
+      "Rain running down the window"
+    ],
+    "series": "Hard-boiled detective fiction (Farewell, My Lovely; Max Payne)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Private_Eye_Monologue"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P12",
+      "P20",
+      "P23"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "nd-044",
+    "name": "She walked into my office",
+    "allusion": "The case always starts the same way: a stranger in black walks into the shabby office with a job, a story that doesn't add up, and trouble written all over her ('She walked into my repo with a feature request and a story that didn't add up').",
+    "cues": [
+      "A silhouette in a wide-brimmed hat behind frosted glass",
+      "The door swinging open on a stranger in black",
+      "The detective's feet sliding off the desk"
+    ],
+    "series": "Film noir (The Maltese Falcon, Murder, My Sweet)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Femme_Fatale"
+    },
+    "suits": [
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N16"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "nd-045",
+    "name": "Put the blame on her, boys",
+    "allusion": "A nightclub singer croons that one woman caused the great city fire, the blizzard and the earthquake: whatever went wrong, just put the blame on her ('Put the blame on DNS, boys').",
+    "cues": [
+      "A singer in a long satin gown at an old microphone",
+      "A hushed nightclub audience at little round tables",
+      "Tiny pictures of a fire, a blizzard and an earthquake drifting among the music notes"
+    ],
+    "series": "Gilda (1946)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Put_the_Blame_on_Mame"
+    },
+    "suits": [
+      "N12",
+      "P09",
+      "P10",
+      "P08",
+      "N11"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-046",
+    "name": "The challenge to the reader",
+    "allusion": "Just before the solution, the detective halts the story, turns to the reader and announces that you now hold every clue you need to solve it yourself ('You now have every log line you need. Find the bug before you turn the page').",
+    "cues": [
+      "A detective leaning out of the panel to point at the reader",
+      "A full page of clues laid out like an evidence table",
+      "A big caption: 'Can you solve it?'"
+    ],
+    "series": "Ellery Queen",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Ellery_Queen"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M10"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-047",
+    "name": "The witness breaks down on the stand",
+    "allusion": "Every courtroom case ends the same way: one sharp question and someone on the witness stand or in the gallery leaps up and confesses ('Fine! I pushed the config change at 4:58 on a Friday!').",
+    "cues": [
+      "A witness leaping up in the witness box",
+      "A calm attorney with one hand raised mid-question",
+      "A gasping courtroom gallery"
+    ],
+    "series": "Perry Mason (1957 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01"
+    ],
+    "priority": 81
+  },
+  {
+    "id": "nd-048",
+    "name": "It was a dark and stormy night",
+    "allusion": "The most overwrought opening line in fiction, a dark and stormy night, typed at the top of every would-be novel by someone who never gets past the first sentence ('It was a dark and stormy night. The pipeline was red').",
+    "cues": [
+      "A typewriter with a single line typed on the page",
+      "Lightning flashing through a rain-lashed window",
+      "A crumpled pile of discarded first pages"
+    ],
+    "series": "Paul Clifford (Bulwer-Lytton) / Peanuts",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/It_was_a_dark_and_stormy_night"
+    },
+    "suits": [
+      "M10",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-049",
+    "name": "Just one more thing",
+    "allusion": "A rumpled homicide lieutenant in a creased raincoat thanks the suspect, shuffles to the door, then turns back with just one more thing, and it's always the question that sinks them ('Oh, one more thing: why does the migration drop the users table?').",
+    "cues": [
+      "A rumpled detective in a creased raincoat turning back at a door",
+      "One finger raised, a dog-eared notebook in the other hand",
+      "The suspect's smile freezing"
+    ],
+    "series": "Columbo",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Columbo"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "nd-050",
+    "name": "My wife says...",
+    "allusion": "The lieutenant constantly quotes his never-seen wife, her opinions, her relatives and her hobbies, but she never once appears ('My wife says your test coverage is very impressive, sir').",
+    "cues": [
+      "A detective chatting and gesturing at an empty space beside him",
+      "A thought bubble holding a question-mark silhouette",
+      "The suspect glancing around for the missing wife"
+    ],
+    "series": "Columbo",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Columbo"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-051",
+    "name": "Forget it, it's that part of town",
+    "allusion": "When the case collapses into corruption nobody can touch, the detective's partner steers him away: forget it, it's that part of town, and nothing ever changes there ('Forget it. It's the legacy monolith').",
+    "cues": [
+      "A stunned detective being steered away by two colleagues",
+      "A crowd and car headlights in a night street",
+      "A distant siren wailing"
+    ],
+    "series": "Chinatown (1974)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Chinatown_(film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "N17"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "nd-052",
+    "name": "The name for the one who got away",
+    "allusion": "A by-the-book young detective gives a made-up name to the faceless criminal who always escapes justice, and keeps it as his private code word ('Every postmortem has one: the culprit we never find, so we gave him a name').",
+    "cues": [
+      "A clean-cut detective in round glasses whispering to his partner",
+      "A blank-faced figure on a wanted poster",
+      "A crooked captain overhearing from the doorway"
+    ],
+    "series": "L.A. Confidential (1997)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/L.A._Confidential_(film)"
+    },
+    "suits": [
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "N01",
+      "M11",
+      "M01",
+      "M02",
+      "N17"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-053",
+    "name": "Off the record and very hush-hush",
+    "allusion": "A sleazy scandal-sheet publisher promises every story is off the record, on the quiet and very hush-hush, right before printing it on the front page ('Off the record and very hush-hush: the release date').",
+    "cues": [
+      "A grinning tabloid publisher clutching a press camera",
+      "A flashbulb popping in a stunned starlet's face",
+      "A scandal magazine cover with a giant headline"
+    ],
+    "series": "L.A. Confidential (1997)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/L.A._Confidential_(film)"
+    },
+    "suits": [
+      "M10",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "P04",
+      "M25",
+      "P03",
+      "N17"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-054",
+    "name": "The one thing in color",
+    "allusion": "The whole city is stark black and white except for one splash of color, a red dress or a pair of red shoes, so you always know where to look ('A grey diff with exactly one red line in it').",
+    "cues": [
+      "A high-contrast black-and-white rainy street",
+      "One woman's dress in vivid red",
+      "Rain drawn as white slashes against black"
+    ],
+    "series": "Sin City (2005)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sin_City_(film)"
+    },
+    "suits": [
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N04",
+      "N20"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-055",
+    "name": "High-school hard-boiled",
+    "allusion": "A teenage loner investigates a case at a sunny suburban high school where everyone talks in rapid-fire hard-boiled slang nobody else can follow ('Throw me the stack trace and keep your trap shut, the vice principal's got eyes').",
+    "cues": [
+      "A teen in glasses and a hoodie grilling a kid by the lockers",
+      "A vice principal's office with a trophy case",
+      "Speech bubbles full of baffling slang"
+    ],
+    "series": "Brick (2005)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Brick_(film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P04",
+      "N03",
+      "N19",
+      "N27",
+      "P26"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "nd-056",
+    "name": "Every suspect's species fits the part",
+    "allusion": "In a city of animal people everybody's species matches their role: the private eye is a cat, the cops are dogs, the muscle are rhinos and the informant is a weasel ('The code owner is an owl, naturally').",
+    "cues": [
+      "A cat detective in a trench coat",
+      "A bulldog police commissioner",
+      "A weasel informant in a cheap suit"
+    ],
+    "series": "Blacksad",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Blacksad"
+    },
+    "suits": [
+      "P34",
+      "P36",
+      "M04",
+      "M05",
+      "M15",
+      "P04",
+      "N01",
+      "M11",
+      "P37"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-057",
+    "name": "Not bad, just drawn that way",
+    "allusion": "A glamorous toon nightclub singer answers every accusation with a purr: she isn't bad, she's just drawn that way ('I'm not bad code, I'm just generated that way').",
+    "cues": [
+      "A glamorous toon singer leaning on a grand piano",
+      "A grizzled human detective staring at her deadpan",
+      "A spotlight cutting through the dark club"
+    ],
+    "series": "Who Framed Roger Rabbit (1988)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Who_Framed_Roger_Rabbit"
+    },
+    "suits": [
+      "P09",
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "M08",
+      "N08",
+      "N09",
+      "P30",
+      "N11"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "nd-058",
+    "name": "Only when it's funny",
+    "allusion": "Handcuffed to a toon for the whole chase, the human detective realizes the toon could slip his hand out of the cuff at any time, and the toon explains: not at any time, only when it's funny ('The bug only reproduces when it's funny').",
+    "cues": [
+      "A cartoon rabbit sliding his hand free of a handcuff",
+      "A grizzled detective's jaw dropping",
+      "A hacksaw lying unused on the workbench"
+    ],
+    "series": "Who Framed Roger Rabbit (1988)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Who_Framed_Roger_Rabbit"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P30",
+      "P39"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "nd-059",
+    "name": "Shave and a haircut",
+    "allusion": "A villain taps out the first five beats of 'shave and a haircut' on the wall, knowing no toon alive can resist bursting out of hiding to finish it ('Two bits! And that's how the retry handler gave itself away').",
+    "cues": [
+      "A gloved hand knocking on a plaster wall",
+      "A toon exploding out of a hiding place mid-shout",
+      "Knock-knock sound effects marching across the panel"
+    ],
+    "series": "Who Framed Roger Rabbit (1988)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Shave_and_a_Haircut"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "P14",
+      "P38",
+      "N30"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-060",
+    "name": "The incriminating patty-cake photos",
+    "allusion": "The private eye's scandalous surveillance photos, the ones that break his client's heart, show two people playing patty-cake ('The incriminating diff is a whitespace change').",
+    "cues": [
+      "A detective spreading glossy photos across a desk",
+      "Photos of two figures playing patty-cake",
+      "A heartbroken client sobbing into a handkerchief"
+    ],
+    "series": "Who Framed Roger Rabbit (1988)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "P14",
+      "P38",
+      "N30"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-061",
+    "name": "The travel agent of the dead",
+    "allusion": "In a land of the dead built like a 1940s noir city, a skeleton in a sharp suit sells travel packages to new arrivals: the virtuous ride an express train, everyone else walks for four years ('Premium tier gets the express; free tier walks').",
+    "cues": [
+      "A grinning skeleton in a pinstripe suit behind a travel desk",
+      "Marigold petals drifting past an art-deco office",
+      "A ticket machine and a rack of brochures"
+    ],
+    "series": "Grim Fandango",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Grim_Fandango"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01",
+      "P11",
+      "P40",
+      "P25",
+      "N13",
+      "N21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-062",
+    "name": "The metaphor that tries way too hard",
+    "allusion": "A grim cop narrates his night in metaphors stacked three deep, where every gunshot is an exclamation mark and fear gives men wings ('The merge conflict was the full stop at the end of a run-on sentence called my week').",
+    "cues": [
+      "A grimacing detective in a leather jacket in falling snow",
+      "Comic-panel caption boxes stacked like bricks",
+      "A dark city street under heavy snow"
+    ],
+    "series": "Max Payne",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Max_Payne"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N02",
+      "M12",
+      "M23",
+      "M24",
+      "P03"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-063",
+    "name": "I was in a graphic novel",
+    "allusion": "In a fever dream the hero realizes his whole life is drawn in comic panels with speech balloons, and calls it the most horrible thing he could think of ('I was in a pull-request comic. Funny as hell').",
+    "cues": [
+      "A detective staring in horror at the panel border around him",
+      "His own speech balloon floating over his head",
+      "Panel gutters drawn big and visible"
+    ],
+    "series": "Max Payne",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Max_Payne"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P12",
+      "P20",
+      "P23"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "nd-064",
+    "name": "Press X to doubt",
+    "allusion": "During interrogations the detective gets only three choices, and picking doubt turns a calm question into an unhinged accusation at a perfectly innocent witness ('Press X to doubt the green CI run').",
+    "cues": [
+      "A detective in a 1940s suit and hat lunging over a table",
+      "A bewildered witness leaning way back",
+      "A giant on-screen button prompt reading 'DOUBT'"
+    ],
+    "series": "L.A. Noire",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/la-noire-doubt-press-x-to-doubt"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-065",
+    "name": "The voices in the detective's head",
+    "allusion": "Every one of the detective's skills is a separate voice in his head, logic, empathy, raw instinct and pure appetite, all arguing over what he should say next ('Your Logic says roll back. Your Instinct says ship it. Your Appetite wants lunch').",
+    "cues": [
+      "A disheveled detective in flared trousers and a loud tie",
+      "A swarm of colored speech bubbles around his head",
+      "A grey seaside town in morning light"
+    ],
+    "series": "Disco Elysium",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Disco_Elysium"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P12",
+      "P20",
+      "P23"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-066",
+    "name": "Waking up with no memory and no badge",
+    "allusion": "A detective wakes up in a trashed hostel room with a crushing hangover and no memory of his own name, and a calm partner waits downstairs to remind him they have a case ('Day one on the codebase: no memory, no access badge, one very patient pairing partner').",
+    "cues": [
+      "A rumpled detective sprawled on a wrecked hostel floor",
+      "A cracked window and a single missing shoe",
+      "A composed partner checking a notebook in the doorway"
+    ],
+    "series": "Disco Elysium",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Disco_Elysium"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-067",
+    "name": "The skill check to sit in a chair",
+    "allusion": "A failed dice roll while sitting down in one extremely uncomfortable chair can, famously, end the whole game ('A failed lint check on a comment typo takes down the entire pipeline').",
+    "cues": [
+      "A detective lowering himself into a hideous wooden chair",
+      "A dice-roll result box reading 'FAILED'",
+      "A smug union boss watching from behind a desk"
+    ],
+    "series": "Disco Elysium",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/disco-elysium-evrarts-chair"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N03",
+      "N19",
+      "N27",
+      "N15",
+      "M32",
+      "P15",
+      "P33",
+      "N28"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "nd-068",
+    "name": "Objection!",
+    "allusion": "A spiky-haired defense attorney slams the desk, thrusts one finger across the courtroom and shouts the objection that blows the case wide open ('Objection! That test is mocked!').",
+    "cues": [
+      "An attorney pointing dramatically across a courtroom",
+      "A giant jagged speech bubble with an exclamation mark",
+      "A sweating witness gripping the stand"
+    ],
+    "series": "Phoenix Wright: Ace Attorney",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/objection"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "nd-069",
+    "name": "The updated autopsy report",
+    "allusion": "Just as the defense builds its whole case on the autopsy report, the prosecutor slides over an updated autopsy report with one crucial detail changed ('Here's the updated spec, with one tiny change').",
+    "cues": [
+      "A smug prosecutor in a cravat sliding a folder across a bench",
+      "The defense attorney's face falling",
+      "A coroner's report stamped 'UPDATED'"
+    ],
+    "series": "Phoenix Wright: Ace Attorney",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/updated-autopsy-report"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "N18"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-070",
+    "name": "The wall of red string",
+    "allusion": "A wild-eyed coworker drags you to a corkboard plastered with papers, photos and red string and explains, with escalating panic, the conspiracy he has uncovered ('...and every one of these alerts points back to the same cron job!').",
+    "cues": [
+      "A corkboard crammed with papers and tangled red string",
+      "A frantic man jabbing at it with a marker",
+      "A coworker standing very, very still"
+    ],
+    "series": "It's Always Sunny in Philadelphia",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/pepe-silvia"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01",
+      "P04",
+      "P25"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "nd-071",
+    "name": "The story built from the bulletin board",
+    "allusion": "A rambling small-time witness spins an elaborate tale for the detective, who realizes too late that every name in it came off his cluttered bulletin board; outside, the witness's limp straightens into a stride ('The convincing root-cause analysis, sourced entirely from the error message on screen').",
+    "cues": [
+      "A cluttered corkboard covered in flyers and notices",
+      "A coffee mug turned over to show the maker's mark",
+      "A man walking away, his limp straightening out"
+    ],
+    "series": "The Usual Suspects (1995)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Usual_Suspects"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "N01",
+      "M11",
+      "N03",
+      "N19",
+      "N27",
+      "N14"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "nd-072",
+    "name": "Snapshots instead of memory",
+    "allusion": "A man who can't form new memories investigates with instant-camera snapshots scribbled with notes like 'don't trust him', and rebuilds the whole case from them every few minutes ('The stateless service, re-reading its own logs on every request').",
+    "cues": [
+      "A fan of instant-camera photos with handwritten captions",
+      "A man in a motel room pinning them to a wall map",
+      "A pen hovering over a caption that says 'DON'T BELIEVE'"
+    ],
+    "series": "Memento (2000)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Memento_(film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P04",
+      "M09",
+      "N22",
+      "P21",
+      "N07"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-073",
+    "name": "That's just, like, your opinion, man",
+    "allusion": "A shaggy slacker in a bathrobe, dragged into a kidnapping plot he can't follow, waves off every argument with: that's just, like, your opinion, man ('The style guide? That's just, like, your opinion, man').",
+    "cues": [
+      "A shaggy man in a bathrobe holding a milky cocktail",
+      "A bowling lane stretching behind him",
+      "An exasperated man in a suit"
+    ],
+    "series": "The Big Lebowski (1998)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/thats-just-like-your-opinion-man"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P10"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-074",
+    "name": "Dictating to the unseen assistant",
+    "allusion": "A cheerful federal agent narrates every detail of his day, the time, the weather, the coffee, the pie, into a pocket tape recorder addressed to an assistant nobody ever sees ('Note, 7:30 a.m.: the logs are lying again. Also, this is a fine cup of coffee').",
+    "cues": [
+      "A neat agent in a dark suit talking into a pocket tape recorder",
+      "Tall pine trees and a lonely roadside sign",
+      "A slice of cherry pie and a steaming cup of coffee"
+    ],
+    "series": "Twin Peaks",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Twin_Peaks"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P01",
+      "P07",
+      "P18",
+      "P25"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-075",
+    "name": "The witness only speaks in logs",
+    "allusion": "A quiet woman in a small town carries a log everywhere, and the cryptic testimony she gives the investigators comes, she insists, from the log ('The witness only speaks in logs').",
+    "cues": [
+      "A woman in thick glasses cradling a small log like a baby",
+      "Investigators leaning in to listen to the log",
+      "A pine forest outside a diner window"
+    ],
+    "series": "Twin Peaks",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Log_Lady"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "P04",
+      "P28",
+      "P30",
+      "N07",
+      "N21"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-076",
+    "name": "The town with too many murders",
+    "allusion": "A cozy seaside village where a mystery-writing widow solves a new murder every single week, giving the sleepy village a crime rate that would top the national statistics ('Statistically, the one thing present at every incident is the new monitoring dashboard').",
+    "cues": [
+      "A cheerful older woman at a typewriter by a lighthouse",
+      "A village welcome sign with a long tally of chalk marks",
+      "Locals glancing nervously as she arrives"
+    ],
+    "series": "Murder, She Wrote",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Murder,_She_Wrote"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "M10",
+      "P05",
+      "P06",
+      "P35",
+      "N05",
+      "N06",
+      "N23"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-077",
+    "name": "Let's see who this really is",
+    "allusion": "The gang yanks the mask off the spooky monster to reveal a cranky local businessman, who growls that he'd have gotten away with it if it weren't for those meddling kids ('Let's see who this really is... the retry loop!').",
+    "cues": [
+      "A teen pulling a rubber monster mask off a grumpy old man",
+      "A big cowardly dog peeking from behind a lanky teen",
+      "A police officer waiting with handcuffs"
+    ],
+    "series": "Scooby-Doo, Where Are You!",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/lets-see-who-this-really-is"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "P36",
+      "M04",
+      "M05",
+      "N03",
+      "M27",
+      "P39"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "nd-078",
+    "name": "Doors down a long hallway",
+    "allusion": "A chase down a corridor lined with doors: everyone ducks into one door and pops out of another, swapping places and chasing each other in circles ('Load balancing, explained').",
+    "cues": [
+      "A long hotel corridor lined with identical doors",
+      "A monster leaving one door as the gang slips into another",
+      "A dog and a teen popping out of the wrong door"
+    ],
+    "series": "Scooby-Doo, Where Are You!",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/scooby-doo-doors"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "P36",
+      "M04",
+      "M05",
+      "M27",
+      "M29",
+      "P39"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-079",
+    "name": "Let's split up, gang",
+    "allusion": "In the spooky mansion the leader always suggests splitting up, which reliably sends the two most frightened members down the creepiest corridor ('Let's split up the monorepo, gang').",
+    "cues": [
+      "A cobwebbed mansion hall forking three ways",
+      "A frightened duo pointing at each other",
+      "Flashlight beams wobbling in the dark"
+    ],
+    "series": "Scooby-Doo, Where Are You!",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Let%27s_Split_Up,_Gang!"
+    },
+    "suits": [
+      "M15",
+      "M30",
+      "M31",
+      "N29",
+      "P36",
+      "M04",
+      "M05",
+      "M27",
+      "M28",
+      "M29"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-080",
+    "name": "It was all a red herring",
+    "allusion": "A frantic butler races through the mansion re-enacting the whole night, revealing that every clue everyone chased was just a red herring, with three different endings depending on which one you believe ('All three root causes are true, depending on which dashboard you open').",
+    "cues": [
+      "A butler sprinting through a mansion hall acting out the crime",
+      "Guests in color-coded outfits chasing after him",
+      "Three alternate endings stacked as panels"
+    ],
+    "series": "Clue (1985)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Clue_(film)"
+    },
+    "suits": [
+      "M09",
+      "N22",
+      "P21",
+      "N18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-081",
+    "name": "Move along, nothing to see here",
+    "allusion": "A deadpan police lieutenant stands in front of an exploding fireworks factory, calmly telling the crowd to move along because there's nothing to see here ('Nothing to see here, folks. CI is just warming up').",
+    "cues": [
+      "A cop in a suit waving a crowd away",
+      "Fireworks bursting in every direction behind him",
+      "Onlookers with jaws on the floor"
+    ],
+    "series": "The Naked Gun (1988)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Nothing_to_See_Here"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "nd-082",
+    "name": "The detective spliced into old movies",
+    "allusion": "A modern detective is edited into clips of real 1940s noir films, trading lines with old stars who were never on set with him ('Monkey-patching the new feature into the legacy code').",
+    "cues": [
+      "A detective in a black-and-white frame beside old-movie stars",
+      "A strip of film with a visible splice",
+      "A telephone receiver handed across the cut"
+    ],
+    "series": "Dead Men Don't Wear Plaid (1982)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Dead_Men_Don%27t_Wear_Plaid"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "N04",
+      "N20",
+      "N26"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "nd-083",
+    "name": "The kid who narrates homework as a case",
+    "allusion": "A small boy pulls on a fedora and narrates his math homework as a hard-boiled case, full of world-weary lines about the suspicious lady downstairs who keeps calling him for dinner ('The case of the missing semicolon. I'm a professional snoop').",
+    "cues": [
+      "A small boy in an oversized trench coat and fedora at a desk",
+      "A math worksheet under a desk lamp",
+      "A narration caption in a typewriter font"
+    ],
+    "series": "Calvin and Hobbes (Tracer Bullet)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M07",
+      "M13",
+      "M17",
+      "M20",
+      "M21",
+      "P13",
+      "P16",
+      "P19",
+      "P27",
+      "P31"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-084",
+    "name": "The cat that won't eat the other brand",
+    "allusion": "At three in the morning the private eye drives across the city because his cat refuses every food but one brand, then tries to fool it with the wrong can ('Sorry, the dependency only accepts version 3.2.1').",
+    "cues": [
+      "A shaggy-haired detective with a can opener",
+      "A cat turning its nose up at a bowl",
+      "An all-night grocery store under fluorescent lights"
+    ],
+    "series": "The Long Goodbye (1973)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Long_Goodbye_(film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M07",
+      "M13",
+      "M17",
+      "M20",
+      "M21",
+      "P13",
+      "P16",
+      "P19",
+      "P27",
+      "P31"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "nd-085",
+    "name": "The answering machine opener",
+    "allusion": "Every episode opens with a new message on the private eye's answering machine from bill collectors, cranks and old clients wanting favors ('Beep. This is the build server. You owe me three re-runs').",
+    "cues": [
+      "A chunky answering machine with a blinking red light",
+      "A trailer office parked by the beach",
+      "A tired detective listening with a coffee mug"
+    ],
+    "series": "The Rockford Files",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Rockford_Files"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "P04",
+      "P01",
+      "P07",
+      "P18"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "nd-086",
+    "name": "The dog-and-rabbit freelance police",
+    "allusion": "A calm, wordy six-foot dog in a suit and fedora and his small, hyperactive, unhinged rabbit-like partner work as freelance police and solve every case with maximum chaos ('One reads the docs, the other force-pushes').",
+    "cues": [
+      "A tall dog in a suit and fedora",
+      "A small rabbit-like sidekick grinning manically",
+      "A battered police car with a bent siren"
+    ],
+    "series": "Sam & Max",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Sam_%26_Max"
+    },
+    "suits": [
+      "P34",
+      "P36",
+      "M04",
+      "M05",
+      "M15",
+      "M01",
+      "M02",
+      "M03",
+      "M28",
+      "P37"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "nd-087",
+    "name": "The answer is in the back of the book",
+    "allusion": "Every case ends with the boy detective spotting the liar's slip, and the explanation is printed on a page in the back of the book ('See appendix for the root cause').",
+    "cues": [
+      "A boy with glasses and a notebook in a garage office",
+      "A hand-painted sign offering detective work for a quarter a day",
+      "An upside-down answer page"
+    ],
+    "series": "Encyclopedia Brown",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Encyclopedia_Brown"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "nd-088",
+    "name": "The donut with a hole in its hole",
+    "allusion": "A courtly Southern detective explains that the case is a donut with a hole in its center, and then that the hole has a donut in it ('A null check, inside a null check').",
+    "cues": [
+      "A detective in a three-piece suit holding up a donut",
+      "A donut hole sitting inside the donut's hole",
+      "Family members around a long dining table"
+    ],
+    "series": "Knives Out (2019)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Knives_Out"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21",
+      "M14"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "nd-089",
+    "name": "DUN DUN",
+    "allusion": "Every scene change in the procedural is punctuated by an echoing two-note clang, and now every slightly dramatic moment gets one ('Build failed on main. DUN DUN').",
+    "cues": [
+      "A big lettered sound effect: 'DUN DUN'",
+      "A scene card with a time and place in typewriter font",
+      "Detectives turning dramatically toward the reader"
+    ],
+    "series": "Law & Order",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dun-dun"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M10",
+      "M19",
+      "M22",
+      "M26",
+      "P17",
+      "P22",
+      "P24",
+      "P32",
+      "N24",
+      "N25"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "nd-090",
+    "name": "Zoom and enhance",
+    "allusion": "A detective tells the tech to zoom in on a blurry security still and enhance, again and again, until a reflection in a doorknob reveals the culprit's face ('Enhance the log. Enhance. Enhance').",
+    "cues": [
+      "A grainy blown-up image on a monitor",
+      "A tech hammering a keyboard",
+      "A detective pointing at the screen"
+    ],
+    "series": "CSI: Crime Scene Investigation",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/zoom-and-enhance"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M06",
+      "M16",
+      "M18",
+      "P02",
+      "P29"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "nd-091",
+    "name": "Puts on sunglasses",
+    "allusion": "A crime-lab lieutenant delivers a grim one-liner pun while slowly putting on his sunglasses, and a rock scream crashes in over the cut ('Looks like the cache... has been invalidated. YEEEAAAH').",
+    "cues": [
+      "A red-haired lieutenant in profile sliding on sunglasses",
+      "A bright tropical crime scene",
+      "A giant scream sound effect"
+    ],
+    "series": "CSI: Miami",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/puts-on-sunglasses-yeeeeaaahhh"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M06",
+      "M16",
+      "M18",
+      "P02",
+      "P29"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "nd-092",
+    "name": "Does your dog bite?",
+    "allusion": "A bumbling inspector asks a hotel clerk whether his dog bites, hears 'no', reaches down to pet it and gets snapped at, and the clerk points out that it isn't his dog ('Does this function throw?' 'No.' ... 'That is not my function').",
+    "cues": [
+      "A mustached inspector in a trench coat bending to pet a little dog",
+      "A hotel clerk at the desk, utterly unbothered",
+      "The dog clamped onto the inspector's glove"
+    ],
+    "series": "The Pink Panther Strikes Again (1976)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/The_Pink_Panther_Strikes_Again"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21",
+      "M14"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "nd-093",
+    "name": "Let's be careful out there",
+    "allusion": "Every morning the desk sergeant ends roll call with the same gentle warning to the squad: let's be careful out there ('Let's be careful out there. It's a Friday deploy').",
+    "cues": [
+      "A grey-haired sergeant at a lectern in a crowded roll-call room",
+      "Cops in rows holding coffee cups",
+      "A clipboard of the day's assignments"
+    ],
+    "series": "Hill Street Blues",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hill_Street_Blues"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M06",
+      "M16",
+      "M18",
+      "M19",
+      "M22",
+      "M26",
+      "P02",
+      "P17",
+      "P22",
+      "P24",
+      "P29",
+      "P32",
+      "N24",
+      "N25"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "nd-094",
+    "name": "All the pieces matter",
+    "allusion": "A quiet veteran detective who builds tiny dollhouse furniture at his desk tells the impatient squad that in this case all the pieces matter ('Every log line matters. All the pieces').",
+    "cues": [
+      "A detective in reading glasses carving tiny furniture at his desk",
+      "A wall of surveillance photos behind him",
+      "A miniature chair held up to the light"
+    ],
+    "series": "The Wire",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Wire"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "nd-095",
+    "name": "Time is a flat circle",
+    "allusion": "A haggard detective in an interrogation room twists beer cans into little men and explains that time is a flat circle: everything we do, we'll do over and over again ('Time is a flat circle. We will re-fix this bug every spring').",
+    "cues": [
+      "A long-haired detective slouched at an interrogation table",
+      "Little figurines made from crushed beer cans",
+      "A swamp and a refinery outside the window"
+    ],
+    "series": "True Detective (season 1)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/True_Detective"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M09",
+      "N22",
+      "P21",
+      "M14"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "nd-096",
+    "name": "The hidden pineapple",
+    "allusion": "Every episode of the fake-psychic detective comedy hides a pineapple somewhere in the scene, and fans hunt for it frame by frame ('There's a pineapple hidden in every PR').",
+    "cues": [
+      "A fast-talking detective pressing fingers to his temple mid-'vision'",
+      "His long-suffering best friend rolling his eyes",
+      "A pineapple tucked into the background"
+    ],
+    "series": "Psych",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Psych"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "M11"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "nd-097",
+    "name": "This is a true story (it isn't)",
+    "allusion": "The film opens with a solemn card insisting it's a true story with only the names changed, when in fact none of it ever happened ('This benchmark reflects real production traffic').",
+    "cues": [
+      "A stark white-on-black title card",
+      "A snowy highway across a frozen plain",
+      "A cheerful police chief in a fur-flapped hat"
+    ],
+    "series": "Fargo (1996)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Fargo_(1996_film)"
+    },
+    "suits": [
+      "N01",
+      "M11",
+      "M09",
+      "N22",
+      "P21",
+      "M19",
+      "M22",
+      "M26",
+      "P17",
+      "P22",
+      "P24",
+      "P32",
+      "N24",
+      "N25"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "nd-098",
+    "name": "The noir episode",
+    "allusion": "Sooner or later every long-running show does an episode where the whole cast is suddenly in black and white, in trench coats and gowns, narrating in hard-boiled voice-over ('This sprint's retro, in black and white').",
+    "cues": [
+      "Familiar characters suddenly in fedoras and gowns in monochrome",
+      "A narration caption box in typewriter font",
+      "A swanky nightclub set"
+    ],
+    "series": "Moonlighting / Star Trek: The Next Generation / Castle",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Noir_Episode"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "N08",
+      "N09",
+      "N10",
+      "N04",
+      "N20",
+      "N26"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "nd-099",
+    "name": "The brooding noir dog",
+    "allusion": "A dog stares out a rain-streaked window in black and white, captioned with a brooding detective monologue about the mailman ('The squirrel came back. They always come back').",
+    "cues": [
+      "A dog gazing out a window in black and white",
+      "Rain trickling down the glass",
+      "Monologue caption boxes"
+    ],
+    "series": "Noir Dog (Reddit image macro)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/noir-dog"
+    },
+    "suits": [
+      "P14",
+      "P37",
+      "P36",
+      "M04",
+      "M05",
+      "M15",
+      "M28",
+      "M29",
+      "P34"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "nd-100",
+    "name": "A coat, a hat and a gun",
+    "allusion": "The weary private eye sums up his assets: he needs a drink, life insurance, a vacation and a house in the country, and what he has is a coat, a hat and a gun ('What I have is a laptop, a VPN and a pager').",
+    "cues": [
+      "A tired detective in a rumpled trench coat on a cheap hotel bed",
+      "A fedora hanging on the bedpost",
+      "A neon sign blinking through the window"
+    ],
+    "series": "Farewell, My Lovely (1975 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Farewell,_My_Lovely_(1975_film)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M07",
+      "M13",
+      "M17",
+      "M20",
+      "M21",
+      "P13",
+      "P16",
+      "P19",
+      "P27",
+      "P31"
+    ],
+    "priority": 80
+  }
+]

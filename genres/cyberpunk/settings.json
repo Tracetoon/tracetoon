@@ -1,0 +1,380 @@
+{
+  "settings": [
+    {
+      "id": "neonstreet",
+      "label": "a rain-slick neon street",
+      "examples": [
+        "a crowded street under stacked neon signs in the pouring rain",
+        "umbrellas glowing with light-up handles along a flooded sidewalk",
+        "a steaming street grate beside a parked flying patrol car",
+        "a giant video billboard reflected in a wide puddle"
+      ],
+      "words": [
+        "street*",
+        "alley*",
+        "sidewalk*",
+        "crosswalk*",
+        "neon",
+        "rain*",
+        "puddle*",
+        "downtown",
+        "boulevard",
+        "avenue",
+        "street corner*",
+        "intersection*"
+      ]
+    },
+    {
+      "id": "nightmarket",
+      "label": "a neon night market",
+      "examples": [
+        "a tangle of glowing stalls under a canopy of cables",
+        "a noodle bar counter with steam rising under paper lanterns",
+        "a gadget stall piled with second-hand implants and chips",
+        "a fortune-teller robot in a booth between two food carts"
+      ],
+      "words": [
+        "market*",
+        "bazaar",
+        "stall*",
+        "vendor*",
+        "noodle*",
+        "food cart*",
+        "street food",
+        "hawker*",
+        "flea market",
+        "swap meet",
+        "trade*",
+        "haggl*"
+      ]
+    },
+    {
+      "id": "netrunnerden",
+      "label": "a netrunner den full of cables",
+      "examples": [
+        "a cramped flat where cables hang from the ceiling like vines",
+        "a reclining chair wired to a glowing cyberdeck",
+        "a wall of mismatched old monitors flickering with code",
+        "a mini fridge, an ice bath and a sleeping cat on a server case"
+      ],
+      "words": [
+        "den",
+        "lair",
+        "hideaway",
+        "cyberdeck*",
+        "deck",
+        "rig",
+        "home lab",
+        "homelab",
+        "battlestation*",
+        "cable*",
+        "terminal*",
+        "basement"
+      ]
+    },
+    {
+      "id": "penthouse",
+      "label": "a corporate tower penthouse",
+      "examples": [
+        "a glass-walled penthouse high above the city's lights",
+        "a founder's black stone throne under a hologram of the company logo",
+        "a private landing pad with a sleek flying car",
+        "a showroom where a new security robot is unveiled"
+      ],
+      "words": [
+        "penthouse",
+        "tower",
+        "skyscraper*",
+        "top floor",
+        "executive suite",
+        "ceo",
+        "headquarters",
+        "hq",
+        "sky tower",
+        "showroom",
+        "landing pad",
+        "corporate"
+      ]
+    },
+    {
+      "id": "servervault",
+      "label": "a corporate server vault",
+      "examples": [
+        "endless rows of humming server racks behind a vault door",
+        "a frosty cooling chamber with blue status lights",
+        "a laser grid guarding one glass data core",
+        "a round vault door with a keypad and a retinal scanner"
+      ],
+      "words": [
+        "vault*",
+        "server rack*",
+        "server room",
+        "data center",
+        "datacenter",
+        "rack*",
+        "mainframe*",
+        "data core",
+        "cooling",
+        "storage",
+        "cluster*",
+        "database*"
+      ]
+    },
+    {
+      "id": "ripperclinic",
+      "label": "a back-alley implant clinic",
+      "examples": [
+        "a surgical chair under one harsh lamp in a tiled back room",
+        "a wall of spare chrome arms, legs and eyes on hooks",
+        "a surgeon in magnifying goggles soldering a hand",
+        "a beaded curtain leading out to a noisy street"
+      ],
+      "words": [
+        "clinic*",
+        "surgery",
+        "surgeon*",
+        "implant*",
+        "chrome",
+        "cyberware",
+        "prosthetic*",
+        "operating table",
+        "ripperdoc*",
+        "lab",
+        "medbay",
+        "infirmary"
+      ]
+    },
+    {
+      "id": "fixerbar",
+      "label": "a fixer's bar",
+      "examples": [
+        "a red-lit back booth where jobs change hands",
+        "a long bar with a robot bartender polishing glasses",
+        "a wall of photos and drinks named after legendary mercs",
+        "a jukebox and a pool table under a flickering sign"
+      ],
+      "words": [
+        "bar",
+        "bars",
+        "pub",
+        "tavern",
+        "saloon",
+        "booth",
+        "bartender*",
+        "drink*",
+        "dive bar",
+        "watering hole",
+        "happy hour",
+        "jukebox"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "label": "a rooftop with flying cars",
+      "examples": [
+        "a rain-lashed rooftop under a giant neon sign",
+        "flying cars streaming past between the towers",
+        "a water tower and humming air vents at the roof's edge",
+        "a searchlight from a patrol car sweeping the roof"
+      ],
+      "words": [
+        "rooftop*",
+        "roof",
+        "roofs",
+        "ledge",
+        "skyline",
+        "flying car*",
+        "hovercar*",
+        "skyway",
+        "helipad",
+        "antenna*",
+        "satellite dish*",
+        "water tower"
+      ]
+    },
+    {
+      "id": "club",
+      "label": "an underground club",
+      "examples": [
+        "a packed dance floor under laser beams and strobe lights",
+        "a DJ booth built from old arcade machines",
+        "a band with glowing instruments on a cramped stage",
+        "a bouncer with a chrome jaw checking IDs at the door"
+      ],
+      "words": [
+        "club*",
+        "nightclub*",
+        "rave*",
+        "dance floor",
+        "dj",
+        "concert*",
+        "gig",
+        "gigs",
+        "karaoke",
+        "band",
+        "music",
+        "afterparty"
+      ]
+    },
+    {
+      "id": "cybergrid",
+      "label": "the cyberspace grid",
+      "examples": [
+        "an endless glowing grid stretching to a black horizon",
+        "towering data skyscrapers made of light",
+        "a wall of crystalline security code blocking the way",
+        "avatars flying between floating cubes of data"
+      ],
+      "words": [
+        "cyberspace",
+        "grid",
+        "virtual*",
+        "vr",
+        "simulation*",
+        "sim",
+        "metaverse",
+        "avatar*",
+        "data stream*",
+        "the net",
+        "online",
+        "digital world"
+      ]
+    },
+    {
+      "id": "precinct",
+      "label": "a police armory and patrol street",
+      "examples": [
+        "a racked wall of riot shields, helmets and heavy pistols",
+        "armored patrol bikes lined up under bright floodlights",
+        "a patrol street with a holographic police cordon",
+        "a heavy security robot charging in its bay"
+      ],
+      "words": [
+        "police",
+        "precinct",
+        "station house",
+        "armory",
+        "armoury",
+        "patrol*",
+        "cops",
+        "badge*",
+        "cordon",
+        "checkpoint*",
+        "riot*",
+        "squad car*"
+      ]
+    },
+    {
+      "id": "factory",
+      "label": "an abandoned factory hideout",
+      "examples": [
+        "a rusting factory floor with a crew's camp in the middle",
+        "a broken assembly line of half-built robots",
+        "a getaway van parked beside a stack of old crates",
+        "rain falling through a hole in the corrugated roof"
+      ],
+      "words": [
+        "factory",
+        "factories",
+        "warehouse*",
+        "hideout*",
+        "safehouse*",
+        "safe house*",
+        "abandoned",
+        "assembly line*",
+        "plant",
+        "foundry",
+        "garage*",
+        "depot*"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "personnel office",
+      "admin office",
+      "registry",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "briefing room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "open plan",
+      "coworking",
+      "cubicle farm",
+      "water cooler",
+      "copy room",
+      "mail room",
+      "mailroom",
+      "call center",
+      "hr office",
+      "payroll",
+      "accounting department",
+      "printer room",
+      "supply closet",
+      "office park",
+      "corporate campus"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "all hands",
+      "stand-up meeting*",
+      "standup meeting*",
+      "team building",
+      "office politics",
+      "org chart",
+      "spreadsheet*",
+      "sticky note*",
+      "tps report*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "meeting minutes",
+      "calendar invite*",
+      "mandatory fun",
+      "casual friday",
+      "employee of the month",
+      "printer jam*"
+    ]
+  }
+}

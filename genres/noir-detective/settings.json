@@ -1,0 +1,376 @@
+{
+  "settings": [
+    {
+      "id": "agencyoffice",
+      "label": "a private eye's office at night",
+      "examples": [
+        "a frosted-glass door with the agency's name painted on it, backward from inside",
+        "a desk lamp pooling light on a cluttered blotter and a black telephone",
+        "venetian blinds striping the wall with shadow",
+        "a coat rack holding a damp trench coat and a fedora"
+      ],
+      "words": [
+        "detective agency",
+        "private eye",
+        "private investigator",
+        "gumshoe",
+        "shamus",
+        "frosted glass",
+        "frosted-glass door",
+        "venetian blind*",
+        "desk lamp",
+        "case file*",
+        "agency door",
+        "retainer"
+      ]
+    },
+    {
+      "id": "rainstreet",
+      "label": "a rain-soaked street under a streetlamp",
+      "examples": [
+        "a lone streetlamp haloed in falling rain",
+        "neon signs reflected in black puddles",
+        "a fire escape dripping over the mouth of an alley",
+        "a figure in a trench coat waiting under a shop awning"
+      ],
+      "words": [
+        "street",
+        "streets",
+        "streetlamp*",
+        "streetlight*",
+        "lamppost*",
+        "rain",
+        "rainy",
+        "puddle*",
+        "neon",
+        "sidewalk*",
+        "fire escape*",
+        "downtown"
+      ]
+    },
+    {
+      "id": "jazzclub",
+      "label": "a hazy, blue-lit jazz club",
+      "examples": [
+        "a singer in a satin gown at a vintage microphone",
+        "a jazz trio on a cramped stage under one spotlight",
+        "little round tables lit by candle lamps",
+        "a bartender polishing glasses behind a long bar"
+      ],
+      "words": [
+        "jazz club",
+        "jazz",
+        "nightclub*",
+        "night club",
+        "lounge",
+        "speakeasy",
+        "barroom",
+        "barstool*",
+        "bandstand",
+        "piano",
+        "saxophone*",
+        "torch song*"
+      ]
+    },
+    {
+      "id": "interrogation",
+      "label": "a police interrogation room",
+      "examples": [
+        "a single bare lamp hanging over a metal table",
+        "a one-way mirror reflecting the empty chairs",
+        "a paper cup of cold coffee beside an open notepad",
+        "a heavy door with a small wired-glass window"
+      ],
+      "words": [
+        "interrogation*",
+        "interview room",
+        "one-way mirror",
+        "two-way mirror",
+        "precinct",
+        "police station",
+        "station house",
+        "holding cell*",
+        "squad room",
+        "booking desk",
+        "lockup",
+        "observation room"
+      ]
+    },
+    {
+      "id": "warehouse",
+      "label": "a waterfront warehouse at night",
+      "examples": [
+        "stacked crates stenciled with shipping marks",
+        "a single caged bulb swinging from a chain",
+        "a forklift parked in deep shadow",
+        "moonlight falling through a broken skylight"
+      ],
+      "words": [
+        "warehouse*",
+        "shipping crate*",
+        "loading dock*",
+        "shipment*",
+        "depot",
+        "freight",
+        "forklift*",
+        "pallet*",
+        "stockroom",
+        "storage unit*",
+        "skylight",
+        "abandoned factory"
+      ]
+    },
+    {
+      "id": "drawingroom",
+      "label": "a mansion drawing room",
+      "examples": [
+        "suspects seated in velvet armchairs",
+        "a crackling marble fireplace with a portrait above it",
+        "a grandfather clock ticking in the corner",
+        "a butler at the door holding a silver tray"
+      ],
+      "words": [
+        "drawing room",
+        "parlor",
+        "parlour",
+        "mansion",
+        "manor",
+        "estate",
+        "country house",
+        "study",
+        "fireplace",
+        "butler*",
+        "ballroom",
+        "grandfather clock"
+      ]
+    },
+    {
+      "id": "pressroom",
+      "label": "a newspaper pressroom",
+      "examples": [
+        "giant presses spitting out tomorrow's front page",
+        "reporters in shirtsleeves hammering typewriters",
+        "bundles of papers tied with twine on the loading dock",
+        "an editor in a green eyeshade shouting 'Stop the presses!'"
+      ],
+      "words": [
+        "newsroom",
+        "pressroom",
+        "press room",
+        "printing press*",
+        "newspaper*",
+        "front page",
+        "headline*",
+        "city editor",
+        "news reporter*",
+        "typewriter*",
+        "stop the presses",
+        "city desk"
+      ]
+    },
+    {
+      "id": "nighttrain",
+      "label": "a sleeper train at night",
+      "examples": [
+        "a narrow corridor of compartments swaying in the dark",
+        "a dining car with white tablecloths and rattling silverware",
+        "a conductor checking tickets by lamplight",
+        "snow streaking past the windows"
+      ],
+      "words": [
+        "night train",
+        "sleeper train",
+        "sleeper car*",
+        "dining car",
+        "train compartment*",
+        "railway",
+        "railroad",
+        "conductor*",
+        "train station",
+        "railway station",
+        "locomotive*",
+        "carriage*"
+      ]
+    },
+    {
+      "id": "dockfog",
+      "label": "a foggy dockside pier",
+      "examples": [
+        "fog rolling off black water around the pilings",
+        "a freighter's hull looming over the end of the pier",
+        "a foghorn moaning somewhere out of sight",
+        "coils of rope and a lone bollard under a dock lamp"
+      ],
+      "words": [
+        "docks",
+        "dockside",
+        "pier*",
+        "wharf",
+        "harbor",
+        "harbour",
+        "waterfront",
+        "fog",
+        "foggy",
+        "foghorn*",
+        "freighter*",
+        "pilings"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "label": "a city rooftop with a water tower",
+      "examples": [
+        "a wooden water tower on stilts against the skyline",
+        "the back of a buzzing neon sign at the roof's edge",
+        "laundry lines and chimney pots",
+        "a fire-escape ladder rising over the parapet"
+      ],
+      "words": [
+        "rooftop*",
+        "roof",
+        "roofs",
+        "water tower*",
+        "skyline",
+        "parapet",
+        "chimney*",
+        "ledge",
+        "penthouse",
+        "billboard*",
+        "antenna*",
+        "top floor"
+      ]
+    },
+    {
+      "id": "diner",
+      "label": "an all-night diner",
+      "examples": [
+        "a long counter with chrome stools and a steaming coffee urn",
+        "a waitress topping up coffee at 3 a.m.",
+        "an 'OPEN 24 HOURS' sign glowing in the window",
+        "a booth by the rain-streaked window with two cups and a slice of pie"
+      ],
+      "words": [
+        "diner*",
+        "coffee shop",
+        "lunch counter",
+        "counter stool*",
+        "booth*",
+        "coffee",
+        "pie",
+        "short-order",
+        "greasy spoon",
+        "all-night",
+        "24 hours",
+        "milkshake*"
+      ]
+    },
+    {
+      "id": "toonalley",
+      "label": "a toon town back alley",
+      "examples": [
+        "rubbery buildings that bend and breathe",
+        "a manhole cover hopping by itself",
+        "a tunnel painted on a brick wall that only a toon can run through",
+        "an anvil dangling from a fraying rope overhead"
+      ],
+      "words": [
+        "toon*",
+        "cartoon*",
+        "animated cartoon*",
+        "rubber hose",
+        "anvil*",
+        "back alley",
+        "alley",
+        "alleyway*",
+        "slapstick",
+        "squash and stretch",
+        "painted tunnel",
+        "ink and paint"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "cubicle*",
+      "cube farm",
+      "open-plan",
+      "open plan",
+      "open office",
+      "open-office",
+      "hot desk*",
+      "standing desk*",
+      "conference room",
+      "meeting room",
+      "boardroom",
+      "break room",
+      "breakroom",
+      "copy room",
+      "printer room",
+      "mail room",
+      "mailroom",
+      "server room",
+      "data center",
+      "call center",
+      "help desk",
+      "it department",
+      "hr department",
+      "hr office",
+      "human resources",
+      "corporate office*",
+      "head office",
+      "corporate campus",
+      "office park",
+      "business park",
+      "coworking",
+      "co-working",
+      "workstation*",
+      "water cooler",
+      "watercooler"
+    ],
+    "jokes": [
+      "timesheet*",
+      "time sheet*",
+      "clock in",
+      "clocking in",
+      "meeting minutes",
+      "stand-up meeting*",
+      "standup meeting*",
+      "status meeting*",
+      "sync meeting*",
+      "all-hands",
+      "all hands meeting",
+      "team building",
+      "team-building",
+      "performance review*",
+      "annual review*",
+      "human resources",
+      "hr department",
+      "hr complaint*",
+      "spreadsheet*",
+      "slide deck*",
+      "pivot table*",
+      "quarterly report*",
+      "expense report*",
+      "tps report*",
+      "reply all",
+      "reply-all",
+      "out of office",
+      "org chart",
+      "middle manager*",
+      "middle management",
+      "synergy",
+      "kpi*",
+      "okr*",
+      "circle back",
+      "action item*",
+      "calendar invite*",
+      "one-on-one",
+      "dress code",
+      "casual friday",
+      "office politics",
+      "sticky note*",
+      "corporate jargon",
+      "mandatory fun"
+    ]
+  }
+}
