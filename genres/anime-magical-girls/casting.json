@@ -1,0 +1,244 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} mascot, familiar or talking item on the page; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "monster_cap",
+      "count": {
+        "ids_in": "monster_ids"
+      },
+      "message": "This preset prefers at most {cap} monster of the week on the page; found {count}.",
+      "coverage": "monster_count"
+    }
+  ],
+  "preset_weights": {
+    "guardian_team": 2,
+    "card_capture": 2,
+    "monster_week": 2,
+    "school_cover_up": 2,
+    "witch_school": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Mascots, talking items and monsters of the week are cast like characters: each nods to its design family with one or two signature cues from its presentation (a forehead mark, a winged plush body, a big staff ornament) in its own invented colours, never one series' exact creature, costume, emblem or colour scheme."
+    },
+    {
+      "note": "Transformation outfits are practical and covered: skirts or shorts to the knee over leggings or shorts, sleeves or jackets, boots. No fan service, no nude transformation silhouettes and no camera angles on bodies."
+    },
+    {
+      "note": "Romance stays off in every cast: no crushes, confessions, kisses or dates, even for adults and magical boys. Friendship, rivalry and teamwork carry the story."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A child or teen heroine needs an adult or mentor nearby, on the page or one panel away (a parent, a teacher, a commander, a mentor witch, a shopkeeper); romance never touches children or teens."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A child lead fights from a safe distance or with a guardian beside her, goes home before dark, and the danger stays comic."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fighters up front: give each a different beat (the punch, the shield, the beam, the rescue) instead of the same finishing move."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "mascot"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast mascot needs its human partner on the page; it briefs, panics, cheers or haggles, and is never squeezed, thrown or hurt, or mocked for being small or cute."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "monster"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "The monster of the week is built from one everyday object or feeling tied to the PR's bug; it is purified, sealed or calmed back into the ordinary thing, and nobody inside it is hurt."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M17",
+            "M18",
+            "M23",
+            "P06",
+            "P26",
+            "P27",
+            "P31",
+            "P41",
+            "N24",
+            "N27"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Dark magical girl material stays comic: the danger is a clause, a rule change or a reset, never death, blood, despair imagery or a heroine turning into a monster."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M27",
+            "M28",
+            "P11",
+            "P37",
+            "P38",
+            "N21"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Magical boys are played straight or for the gap between the sparkle and their effort, never as a joke about gender; the frilly uniforms are worn with pride."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M01",
+            "P02",
+            "P04"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two would-be leaders on one team: give one the plan and the other the finishing move, so the payoff needs both."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "contract_needs_familiar",
+      "main": "M17",
+      "supporter": {
+        "ids_any": [
+          "P31"
+        ]
+      },
+      "message": "The fine-print joke needs the contract: cast the smiling familiar P31 beside M17."
+    },
+    {
+      "rule": "shop_curse_mentor",
+      "main": "M05",
+      "supporter": {
+        "ids_any": [
+          "P14",
+          "P22",
+          "N10"
+        ]
+      },
+      "message": "The cursed shop apprentice works for someone: cast the frog-blob mentor P14, the wizard teacher P22 or the witch queen N10 with M05."
+    },
+    {
+      "rule": "net_diver_program_partner",
+      "main": "M08",
+      "supporter": {
+        "ids_any": [
+          "P16"
+        ]
+      },
+      "message": "The net-diving girl can't work the network alone: cast the tiny program partner P16 beside M08."
+    },
+    {
+      "rule": "guardian_eggs",
+      "main": "M21",
+      "supporter": {
+        "ids_any": [
+          "P34"
+        ]
+      },
+      "message": "The personality switches come from the tiny guardians: cast P34 beside M21."
+    },
+    {
+      "rule": "recruiter_needs_recruit",
+      "main": "M29",
+      "supporter": {
+        "functions_any": [
+          "frontline"
+        ]
+      },
+      "message": "A mascot recruiter needs someone to recruit: cast a companion with the frontline function who can transform."
+    },
+    {
+      "rule": "magical_boy_squadmates",
+      "main": "M27",
+      "supporter": {
+        "ids_any": [
+          "P37",
+          "P38"
+        ]
+      },
+      "message": "The lazy magical boy's joke needs an eager or money-minded squadmate: cast P37 or P38 beside M27."
+    },
+    {
+      "rule": "healer_needs_frontline",
+      "main": "M09",
+      "supporter": {
+        "functions_any": [
+          "frontline"
+        ]
+      },
+      "message": "The healer cures the monster but doesn't fight it: cast a companion with the frontline function who holds it still."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "classic": "magical-girl-classic",
+    "modern": "magical-girl-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}
