@@ -40,6 +40,12 @@ import f6_3 from '../../../genres/developer-humor/staples.json' with { type: 'js
 import f6_4 from '../../../genres/developer-humor/memes.json' with { type: 'json' };
 import f6_5 from '../../../genres/developer-humor/presentation.json' with { type: 'json' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
+import f7_0 from '../../../genres/fantasy-quest/archetypes.json' with { type: 'json' };
+import f7_1 from '../../../genres/fantasy-quest/casting.json' with { type: 'json' };
+import f7_2 from '../../../genres/fantasy-quest/settings.json' with { type: 'json' };
+import f7_3 from '../../../genres/fantasy-quest/staples.json' with { type: 'json' };
+import f7_4 from '../../../genres/fantasy-quest/memes.json' with { type: 'json' };
+import f7_5 from '../../../genres/fantasy-quest/presentation.json' with { type: 'json' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
@@ -69,7 +75,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'caper', manifest: m4, files: {  } },
   { dir: 'cyberpunk', manifest: m5, files: {  } },
   { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },
-  { dir: 'fantasy-quest', manifest: m7, files: {  } },
+  { dir: 'fantasy-quest', manifest: m7, files: { 'archetypes.json': f7_0, 'casting.json': f7_1, 'settings.json': f7_2, 'staples.json': f7_3, 'memes.json': f7_4, 'presentation.json': f7_5 } },
   { dir: 'noir-detective', manifest: m8, files: {  } },
   { dir: 'pirates', manifest: m9, files: {  } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },

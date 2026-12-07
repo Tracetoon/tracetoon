@@ -484,6 +484,38 @@ export const STYLES: Style[] = [
     lettering:
       'classic comic lettering in balloons, parchment caption boxes, carved-rune signs in the scene',
   },
+  // Fantasy quest's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'fantasy-classic',
+    name: 'Classic fantasy comic',
+    family: 'american',
+    prompt:
+      '1970s and 1980s fantasy adventure comic book page, bold brush inks with heavy feathering and big spotted blacks, heroic figures with realistic anatomy and weathered expressive faces, no caricature, flat four-color process coloring in earthy greens, golds, crimson and deep blue, visible halftone dots in light tints, torchlit dungeons, craggy castles and twisted forests in loose inked line, monsters drawn big and scaly, dramatic heroic poses and flaring torchlight',
+    palettes: ['full-color'],
+    moods: ['quest', 'fantasy', 'dungeon', 'retro', 'fantasy-quest'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, parchment-colored narration boxes, words in the scene carved large on gates, signposts and tavern boards, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed background in loose brush ink and flat printed color',
+    },
+  },
+  {
+    id: 'fantasy-modern',
+    name: 'Modern fantasy comic',
+    family: 'american',
+    prompt:
+      'modern fantasy comic book art, clean confident black ink outlines with heavier outer contours, expressive characters with clear acting and lively comic timing, realistic proportions, no caricature, rich digital coloring with two-tone cel shading, warm torchlight and glowing magic in vivid hues, detailed but quieter castles, forests and taverns behind the figures, dynamic action poses with spell bursts and sweeping sword arcs, monsters with big readable shapes',
+    palettes: ['full-color'],
+    moods: ['quest', 'fantasy', 'dungeon', 'epic', 'fantasy-quest'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, parchment caption boxes, words in the scene carved large on gates, signposts and tavern boards, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters in the spell\'s glow color, the figures kept sharp',
+    },
+  },
   {
     id: 'anime-fantasy',
     name: 'Fantasy anime',
