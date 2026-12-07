@@ -1,0 +1,1704 @@
+[
+  {
+    "id": "transformation-sequence",
+    "name": "The transformation sequence",
+    "what": "The heroine raises her transformation item, shouts the magic phrase and spins through ribbons, sparkles and light until she lands in her battle outfit and strikes a pose.",
+    "cues": [
+      "a jewelled brooch or wand held high, bursting with light",
+      "ribbons spiralling around a spinning silhouette",
+      "sparkles and stars filling the whole background",
+      "the final pose with the outfit complete"
+    ],
+    "jokeHandles": [
+      "the heroine plants the brooch on her desk in panel 1 and promises a quick change; last panel, she finally lands in full uniform and the migration progress bar behind her has only reached 3%",
+      "she finishes a dazzling forty-second transformation and her teammate notes, dry, that the monster left during the second spin",
+      "the transformation keeps restarting from the top because one ribbon fails to load",
+      "she transforms into last season's outfit because the new one is still in review"
+    ],
+    "topics": [
+      "transform*",
+      "migrat*",
+      "convert*",
+      "overhaul*",
+      "bootstrap*",
+      "init*",
+      "setup",
+      "scaffold*",
+      "codemod*",
+      "rewrite*",
+      "makeover",
+      "port*"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Cardcaptor Sakura",
+      "Pretty Cure",
+      "Magical Girl Lyrical Nanoha",
+      "Tokyo Mew Mew"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Transformation_Sequence",
+      "https://allthetropes.org/wiki/Transformation_Trinket",
+      "https://allthetropes.org/wiki/Stock_Footage"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "villain-waits",
+    "name": "The villain waits for the transformation",
+    "what": "The monster has the heroine cornered, then stands politely through her entire long transformation and team pose before it finally attacks.",
+    "cues": [
+      "a heroine mid-transformation in a column of light",
+      "a monster checking an enormous wristwatch",
+      "a tapping foot and a speech balloon full of dots",
+      "a city clock tower showing the minutes passing"
+    ],
+    "jokeHandles": [
+      "the monster sets an hourglass on the ground in panel 1; last panel, the transformation ends just as the last grain drops and the request times out",
+      "the heroine finally finishes her pose and the monster remarks, dry, that it has answered three emails while waiting",
+      "the monster brings a folding chair and a snack for the second half of the sequence",
+      "the team adds a loading spinner so the villain knows they're still transforming"
+    ],
+    "topics": [
+      "timeout*",
+      "wait*",
+      "blocking",
+      "await",
+      "latency",
+      "spinner",
+      "loading",
+      "cold start*",
+      "slow start*",
+      "poll*",
+      "debounc*",
+      "sleep"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Transformation_Is_a_Free_Action",
+      "https://allthetropes.org/wiki/Transformation_Sequence"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ]
+  },
+  {
+    "id": "team-roll-call",
+    "name": "The roll call and group pose",
+    "what": "After transforming, each heroine steps forward in turn, calls out her name and colour with her own pose, and the team locks into one group tableau with a burst of light.",
+    "cues": [
+      "heroines posing one after another in a row",
+      "each name lettered in a coloured burst behind her",
+      "a giant sparkle explosion behind the group",
+      "the monster patiently watching from the side"
+    ],
+    "jokeHandles": [
+      "the leader plants a roster clipboard in panel 1 that lists four names; last panel, the group pose has five heroines, because the new teammate was never added to the owners file",
+      "the team finishes a perfect roll call and the mascot notes, dry, that the monster was the only one who learned all the names",
+      "two heroines call out the same colour and stop to argue mid-pose",
+      "the roll call gets so long the team adds a table of contents"
+    ],
+    "topics": [
+      "team*",
+      "roster",
+      "owners",
+      "codeowners",
+      "contributors",
+      "maintainers",
+      "members",
+      "reviewers",
+      "roll call",
+      "enumerat*",
+      "register*",
+      "list of"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure",
+      "Tokyo Mew Mew",
+      "Yes! PreCure 5"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Transformation_Name_Announcement",
+      "https://allthetropes.org/wiki/Super_Sentai_Stance",
+      "https://allthetropes.org/wiki/Color-Coded_Characters"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "punishment-speech",
+    "name": "The punishment speech",
+    "what": "Before fighting, the heroine strikes a pose, lists the villain's crimes, announces her title and vows to punish them in the name of something celestial.",
+    "cues": [
+      "a heroine pointing straight at the villain",
+      "a giant moon or star glowing behind her",
+      "the villain sweating through the speech",
+      "a wind blowing her ribbons dramatically"
+    ],
+    "jokeHandles": [
+      "the heroine unrolls a long scroll of the villain's crimes in panel 1; last panel, the final item on the scroll is the PR's exact failing line, and she punishes it in its name",
+      "she delivers a stirring speech about justice and the villain asks, dry, whether this is going in the changelog",
+      "the speech is so long that the linter flags it for line length",
+      "she points at the wrong villain and has to start over"
+    ],
+    "topics": [
+      "error message*",
+      "warning*",
+      "lint*",
+      "enforce*",
+      "policy",
+      "violation*",
+      "reject*",
+      "validat*",
+      "guard*",
+      "strict*",
+      "assert*",
+      "rule*"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure",
+      "Tokyo Mew Mew"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/In_the_Name_of_the_Moon",
+      "https://en.wikiquote.org/wiki/Sailor_Moon"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ]
+  },
+  {
+    "id": "finishing-attack",
+    "name": "The finishing attack",
+    "what": "The heroine calls out the full name of her signature finishing attack, charges it with a spin of her wand or staff, and fires a dazzling blast that ends the fight.",
+    "cues": [
+      "a wand or staff charging a huge glowing sphere",
+      "the attack name lettered across the panel",
+      "a beam of hearts, stars or light streaking out",
+      "the monster bursting into sparkles"
+    ],
+    "jokeHandles": [
+      "the heroine charges the finisher in panel 1 while a teammate still holds the cleanup checklist; last panel, the monster is gone and the only thing left is the one item nobody ticked",
+      "she shouts a twelve-word attack name and the monster asks, dry, whether the short flag also works",
+      "the finisher fires only after she types the attack name with the right capitalisation",
+      "the attack works perfectly in rehearsal and leaves a single stubborn sparkle on the real monster"
+    ],
+    "topics": [
+      "final*",
+      "finish*",
+      "complet*",
+      "cleanup",
+      "teardown",
+      "shutdown",
+      "terminat*",
+      "close*",
+      "wrap up",
+      "dispose*",
+      "release resources",
+      "done"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Magical Girl Lyrical Nanoha",
+      "Pretty Cure",
+      "HeartCatch PreCure!"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Finishing_Move",
+      "https://allthetropes.org/wiki/Calling_Your_Attacks",
+      "https://allthetropes.org/wiki/Combination_Attack"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ]
+  },
+  {
+    "id": "mascot-contract",
+    "name": "The mascot's contract",
+    "what": "A small, adorable mascot offers the girl one wish and magical powers if she just signs a contract, and the important details are somewhere in the fine print.",
+    "cues": [
+      "a tiny mascot holding out a glowing scroll",
+      "a contract with absurdly small print running off the page",
+      "a girl's hand hovering over the signature line",
+      "a magnifying glass lying unused nearby"
+    ],
+    "jokeHandles": [
+      "the mascot rolls out the contract in panel 1 with one clause folded under; last panel, the folded clause is unfolded and it is the PR's breaking change",
+      "the girl asks what the catch is and the mascot answers, dry, that it's in section forty-two, which she has also agreed to",
+      "she signs, and a second, longer contract pops out for the dependencies",
+      "the mascot insists the terms are standard while the scroll keeps unrolling down the street"
+    ],
+    "topics": [
+      "terms",
+      "licen*",
+      "agreement*",
+      "contract*",
+      "consent",
+      "opt-in",
+      "opt in",
+      "eula",
+      "tos",
+      "permission*",
+      "fine print",
+      "sign-up"
+    ],
+    "series": [
+      "Puella Magi Madoka Magica",
+      "Magical Girl Raising Project",
+      "Sailor Moon"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/kyubey",
+      "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica",
+      "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project",
+      "https://allthetropes.org/wiki/Mentor_Mascot"
+    ],
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M01",
+      "P02",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "monster-of-the-week",
+    "name": "The monster of the week",
+    "what": "The villains turn one ordinary object into a giant monster with a face (a vending machine, a camera, a vacuum cleaner) and the heroines have until the credits to beat it.",
+    "cues": [
+      "an everyday object grown huge with angry eyes and arms",
+      "a street of toppled bins and scattered papers",
+      "the heroines lined up facing it",
+      "a villain cackling from a rooftop"
+    ],
+    "jokeHandles": [
+      "a vending machine eats a coin in panel 1; last panel, the defeated monster turns back into that vending machine and finally drops the snack, because the bug was one off-by-one in the coin slot",
+      "the heroines beat a giant toaster monster and the clever teammate notes, dry, that it was only ever burning the toast because the timer flag was wrong",
+      "the monster is made of the exact object the PR touched, labelled in big letters",
+      "every week's monster is the same bug in a different costume"
+    ],
+    "topics": [
+      "bug",
+      "bugfix",
+      "bug fix",
+      "regression*",
+      "issue*",
+      "incident*",
+      "defect*",
+      "crash*",
+      "hotfix*",
+      "patch*",
+      "fix*",
+      "glitch*"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure",
+      "Tokyo Mew Mew"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Monster_of_the_Week",
+      "https://allthetropes.org/wiki/Monster_of_the_Aesop",
+      "https://en.wikipedia.org/wiki/Dark_Kingdom"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "secret-identity-close-call",
+    "name": "The secret identity close call",
+    "what": "The heroine's friends or family nearly discover she is the masked warrior, and she covers with a terrible excuse that somehow always works.",
+    "cues": [
+      "a girl hiding a glowing brooch behind her back",
+      "a suspicious friend leaning in close",
+      "a mascot frozen like a stuffed toy on a shelf",
+      "a wanted-style newspaper photo of the warrior"
+    ],
+    "jokeHandles": [
+      "the heroine leaves her brooch on the kitchen table in panel 1; last panel, her little brother is wearing it while she hides behind the fridge, because the secret was in the repo all along",
+      "her friend points out the warrior has the same face, voice and hair, and the heroine answers, dry, that lots of people do",
+      "the mascot pretends to be a plush toy and gets put through the washing machine",
+      "she claims the transformation glow was a phone screen with brightness turned up"
+    ],
+    "topics": [
+      "secret*",
+      "credential*",
+      "token*",
+      "api key*",
+      "unmask*",
+      "exposed",
+      "redact*",
+      "mask*",
+      "hidden",
+      "private",
+      "env var*",
+      "obfuscat*"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Smile PreCure!",
+      "Tokyo Mew Mew",
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Clark_Kenting",
+      "https://allthetropes.org/wiki/Muggle_Best_Friend",
+      "https://allthetropes.org/wiki/Secret_Identity"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M04",
+      "M17"
+    ]
+  },
+  {
+    "id": "new-teammate-debut",
+    "name": "The new teammate's debut",
+    "what": "Mid-season, a new magical girl arrives in a burst of light to save the team, with her own colour, entrance music and attitude, and then has to fit in.",
+    "cues": [
+      "a new heroine landing in a fresh colour",
+      "the team turning to stare, mouths open",
+      "a new silhouette added to the group pose",
+      "a mascot frantically updating the team photo"
+    ],
+    "jokeHandles": [
+      "the team photo on the wall has an empty frame in panel 1; last panel, the newcomer's picture finally goes in it, right after she fixes the bug nobody else could reach",
+      "the newcomer saves the day in one move and the leader asks, dry, whether she also does onboarding",
+      "the new teammate's entrance is so dramatic that it breaks the old group pose",
+      "everyone has to learn her attack name before the next fight"
+    ],
+    "topics": [
+      "new contributor*",
+      "onboard*",
+      "new hire",
+      "first-time contributor*",
+      "introduc*",
+      "new module*",
+      "new package*",
+      "new service*",
+      "plugin*",
+      "extension*",
+      "debut",
+      "welcome"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Codename: Sailor V",
+      "Magical Girl Lyrical Nanoha"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Sixth_Ranger",
+      "https://en.wikipedia.org/wiki/Codename:_Sailor_V",
+      "https://en.wikipedia.org/wiki/Sailor_Venus"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "dark-magical-girl-rival",
+    "name": "The dark magical girl rival",
+    "what": "A rival magical girl in dark colours keeps beating the heroine to every target, warns her coldly to give up, and slowly turns out to have her own good reason.",
+    "cues": [
+      "a girl in black on a lamp post at night",
+      "the heroine looking up, startled",
+      "a prize item already in the rival's hand",
+      "two staffs crossing in a shower of sparks"
+    ],
+    "jokeHandles": [
+      "the rival snatches the prize jewel in panel 1; last panel, she hands it back, because her branch was fixing the same bug and the two halves only work merged",
+      "the heroine demands to know who she is and the rival answers, dry, that she was assigned this ticket first",
+      "every time the heroine arrives, the rival is already there with a finished solution",
+      "the rival and the heroine land the same fix at the same second"
+    ],
+    "topics": [
+      "fork*",
+      "competing",
+      "competitor*",
+      "alternative*",
+      "duplicate*",
+      "rival*",
+      "conflict*",
+      "race condition*",
+      "contention",
+      "override*",
+      "shadow*",
+      "parallel"
+    ],
+    "series": [
+      "Puella Magi Madoka Magica",
+      "Magical Girl Lyrical Nanoha",
+      "Sailor Moon",
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Dark_Magical_Girl",
+      "https://en.wikipedia.org/wiki/Homura_Akemi",
+      "https://knowyourmeme.com/memes/subcultures/lyrical-nanoha"
+    ],
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M01",
+      "P02"
+    ]
+  },
+  {
+    "id": "power-up-item",
+    "name": "The mid-season power-up item",
+    "what": "Halfway through the season, the heroine receives a shiny new wand, brooch or gadget that gives her a frillier outfit and a stronger attack, and the old item is never seen again.",
+    "cues": [
+      "a glittering new item descending in a beam of light",
+      "a frillier outfit with extra wings and ribbons",
+      "the old wand tossed in a drawer",
+      "a mascot reading the instruction booklet"
+    ],
+    "jokeHandles": [
+      "the mascot slides a gift box under the table in panel 1; last panel, it opens to reveal the new item, and it's simply the dependency at the next major version",
+      "the heroine marvels at her new staff and the rival points out, dry, that it's the old one with a bigger gem",
+      "the new item needs the old item to be charged first",
+      "the power-up arrives the same day the old attack stops working"
+    ],
+    "topics": [
+      "upgrade*",
+      "bump*",
+      "version bump",
+      "dependency update*",
+      "dependabot",
+      "major version",
+      "v2",
+      "v3",
+      "new version",
+      "renovate",
+      "update dep*",
+      "semver"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mid-Season_Upgrade",
+      "https://allthetropes.org/wiki/Merchandise-Driven",
+      "https://allthetropes.org/wiki/So_Last_Season",
+      "https://allthetropes.org/wiki/Frilly_Upgrade"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ]
+  },
+  {
+    "id": "school-festival-episode",
+    "name": "The school festival episode",
+    "what": "The class runs a café or puts on a play for the school festival, everyone has a job, and a monster attacks right in the middle of the show.",
+    "cues": [
+      "a classroom turned into a decorated café",
+      "a stage with cardboard scenery and a curtain",
+      "banners and paper lanterns in the hallway",
+      "a monster crashing through the backdrop"
+    ],
+    "jokeHandles": [
+      "the class hangs a banner in panel 1 with one letter missing; last panel, the monster is beaten and lands exactly in the gap, finishing the word the release notes needed",
+      "the play is saved at the last second and the teacher remarks, dry, that the monster got the best reviews",
+      "the heroine has to transform and get back on stage before her line",
+      "the café's order system breaks and the clever teammate fixes it with chalk"
+    ],
+    "topics": [
+      "demo*",
+      "showcase",
+      "launch event",
+      "release party",
+      "hackathon",
+      "conference",
+      "presentation*",
+      "booth",
+      "festival",
+      "open house",
+      "expo",
+      "event page*"
+    ],
+    "series": [
+      "Sailor Moon R",
+      "Cardcaptor Sakura",
+      "Tokyo Mew Mew",
+      "Shugo Chara!"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/School_Festival",
+      "https://en.wikiquote.org/wiki/Sailor_Moon",
+      "https://en.wikiquote.org/wiki/Cardcaptor_Sakura"
+    ],
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M01",
+      "P02",
+      "M09",
+      "M14"
+    ]
+  },
+  {
+    "id": "mentor-warning",
+    "name": "The mentor's warning",
+    "what": "The mascot or mentor warns the heroine never to reveal her identity, never to use magic for herself, or never to touch a forbidden item, and the warning comes true by the end of the episode.",
+    "cues": [
+      "a small animal mentor wagging a finger",
+      "a forbidden box or book with a lock",
+      "the heroine nodding a little too quickly",
+      "a ticking clock on the wall"
+    ],
+    "jokeHandles": [
+      "the mentor taps a big red DO NOT TOUCH sign in panel 1; last panel, the sign has been touched, and it was the config flag the PR flips",
+      "the mentor warns her to read the rules and the heroine answers, dry, that she skipped to the end like everyone else",
+      "the warning comes with a twelve-page appendix nobody opens",
+      "the mentor's warning was right, but it was posted in a channel no one reads"
+    ],
+    "topics": [
+      "warn*",
+      "caution",
+      "deprecation notice*",
+      "lint warning*",
+      "heads up",
+      "reminder*",
+      "advisory",
+      "security advisory",
+      "do not",
+      "danger*",
+      "careful",
+      "forbidden"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Ojamajo Doremi",
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mentor_Mascot",
+      "https://en.wikipedia.org/wiki/Luna_(Sailor_Moon)",
+      "https://en.wikipedia.org/wiki/Ojamajo_Doremi"
+    ],
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ]
+  },
+  {
+    "id": "late-for-school",
+    "name": "Late for school with toast",
+    "what": "The heroine oversleeps, sprints out of the house with a slice of toast in her mouth and tears through town toward the school gate as the bell rings.",
+    "cues": [
+      "a girl running with toast clamped in her mouth",
+      "a school gate sliding shut",
+      "a clock tower striking the hour",
+      "a street corner with a collision about to happen"
+    ],
+    "jokeHandles": [
+      "the heroine sets three alarms in panel 1, all in the wrong time zone; last panel, she arrives perfectly on time for a class that ended yesterday",
+      "she skids into the classroom out of breath and the teacher notes, dry, that it's a holiday",
+      "she saves a cat, a bus and the city on the way and is still only two minutes late",
+      "the toast survives the whole run without a crumb missing"
+    ],
+    "topics": [
+      "late",
+      "deadline*",
+      "overdue",
+      "rush*",
+      "hurry",
+      "last minute",
+      "cron",
+      "schedul*",
+      "timezone*",
+      "time zone*",
+      "alarm*",
+      "missed"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Cardcaptor Sakura",
+      "Tokyo Mew Mew"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Late_for_School",
+      "https://allthetropes.org/wiki/Wake_Up,_Go_to_School,_Save_the_World",
+      "https://allthetropes.org/wiki/Cardcaptor_Sakura"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ]
+  },
+  {
+    "id": "masked-ally-rescue",
+    "name": "The mysterious masked ally",
+    "what": "Just as the heroine is cornered, a mysterious masked figure appears on a rooftop, throws something to stop the monster, offers encouraging words and vanishes before anyone can ask who they are.",
+    "cues": [
+      "a caped silhouette on a rooftop against the moon",
+      "a single rose or card stuck in the ground",
+      "the heroine looking up, star-eyed",
+      "the monster frozen mid-swing"
+    ],
+    "jokeHandles": [
+      "a rose sits in a vase in the heroine's classroom in panel 1; last panel, the same rose pins the monster's fallback switch to the ground, and the masked ally is already gone",
+      "the masked ally delivers an inspiring speech and the heroine replies, dry, that she had already fixed it",
+      "the ally only ever appears once the heroine has tried everything else",
+      "nobody knows who the ally is, though he wears the same tie as the substitute teacher"
+    ],
+    "topics": [
+      "fallback*",
+      "backup*",
+      "failover",
+      "rescue*",
+      "standby",
+      "safety net",
+      "last resort",
+      "circuit breaker*",
+      "graceful degrad*",
+      "bailout",
+      "anonymous",
+      "mystery"
+    ],
+    "series": [
+      "Sailor Moon"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/my-job-here-is-done-but-you-didnt-do-anything",
+      "https://allthetropes.org/wiki/Mysterious_Protector",
+      "https://en.wikipedia.org/wiki/Tuxedo_Mask"
+    ],
+    "suits": [
+      "P11",
+      "N13",
+      "M01",
+      "P02"
+    ]
+  },
+  {
+    "id": "power-of-friendship-finisher",
+    "name": "The power of friendship finisher",
+    "what": "When the villain seems unbeatable, the team joins hands, and their friendship itself becomes a rainbow attack strong enough to win.",
+    "cues": [
+      "the heroines joining hands in a ring",
+      "a rainbow beam rising from their hands",
+      "hearts and light swirling around them",
+      "the villain shielding its eyes"
+    ],
+    "jokeHandles": [
+      "each heroine holds one piece of a broken charm in panel 1; last panel, they join hands, the pieces click together and the merged charm finally passes the check",
+      "the team joins hands for the big finale and the villain asks, dry, whether they need four approvals for everything",
+      "the finisher fails until the quiet teammate's hand is added to the ring",
+      "they hold hands so long the build times out"
+    ],
+    "topics": [
+      "merge*",
+      "combin*",
+      "integrat*",
+      "collaborat*",
+      "pair*",
+      "mob programming",
+      "team effort",
+      "together",
+      "consensus",
+      "quorum",
+      "approvals",
+      "co-author*"
+    ],
+    "series": [
+      "Pretty Cure",
+      "Sailor Moon",
+      "Magical Girl Lyrical Nanoha",
+      "Tokyo Mew Mew"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Power_of_Friendship",
+      "https://allthetropes.org/wiki/Combination_Attack",
+      "https://allthetropes.org/wiki/Defeat_Means_Friendship"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "card-capture",
+    "name": "Sealing the runaway card",
+    "what": "A runaway magic card or jewel causes a strange incident around town, and the heroine tracks it down and seals it back into a card with a swing of her staff.",
+    "cues": [
+      "a glowing card fluttering away over rooftops",
+      "a strange phenomenon (indoor rain, a maze) filling a street",
+      "the heroine swinging a staff in a magic circle",
+      "the incident folding back into a flat card"
+    ],
+    "jokeHandles": [
+      "a single blank card sits in the heroine's pocket in panel 1; last panel, the runaway storm folds itself neatly into it, labelled with the exception the PR now catches",
+      "she seals the runaway card and her mascot remarks, dry, that there are only fifty-one left",
+      "the card escapes again because the seal was set to warn instead of block",
+      "the heroine catches the card and it turns out to be the wrong one"
+    ],
+    "topics": [
+      "catch*",
+      "exception*",
+      "try catch",
+      "captur*",
+      "collect*",
+      "error handling",
+      "unhandled",
+      "uncaught",
+      "trap*",
+      "contain*",
+      "isolat*",
+      "seal*"
+    ],
+    "series": [
+      "Cardcaptor Sakura",
+      "Magical Girl Lyrical Nanoha"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gotta_Catch_Them_All",
+      "https://en.wikipedia.org/wiki/Sakura_Kinomoto",
+      "https://en.wikipedia.org/wiki/Cardcaptor_Sakura"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M06",
+      "M07"
+    ]
+  },
+  {
+    "id": "villain-energy-shop",
+    "name": "The too-good-to-be-true shop",
+    "what": "The villains open a glittering new shop, gym or salon with an irresistible free offer, and the customers come out exhausted because it secretly drains their energy.",
+    "cues": [
+      "a glittering shop front with a GRAND OPENING banner",
+      "a queue of dazed, exhausted customers",
+      "a hidden jar filling with glowing energy",
+      "a smiling shopkeeper with a villain's shadow"
+    ],
+    "jokeHandles": [
+      "a FREE sign hangs in the shop window in panel 1; last panel, the heroines flip it over and the back reads 'drains battery', exactly the memory leak the PR fixes",
+      "the clever teammate checks the shop's offer and notes, dry, that nothing is free except the bugs",
+      "the heroines go undercover as customers and nearly fall asleep in the queue",
+      "the shop's loyalty card is the villain's whole plan"
+    ],
+    "topics": [
+      "memory leak*",
+      "drain*",
+      "battery",
+      "cpu usage",
+      "resource*",
+      "leak*",
+      "malware",
+      "tracker*",
+      "telemetry",
+      "free tier",
+      "spyware",
+      "consumption"
+    ],
+    "series": [
+      "Sailor Moon"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dark_Kingdom",
+      "https://allthetropes.org/wiki/Monster_of_the_Week"
+    ],
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "P01",
+      "P02"
+    ]
+  },
+  {
+    "id": "purification-finisher",
+    "name": "Healing the monster back",
+    "what": "The heroine's finisher doesn't destroy the monster: a wave of sparkles and light washes over it and turns it back into the ordinary person or object it was.",
+    "cues": [
+      "a wand pouring out a wave of sparkles",
+      "a monster dissolving into a dazed ordinary person",
+      "the restored object lying gently on the ground",
+      "hearts drifting up into the sky"
+    ],
+    "jokeHandles": [
+      "the monster grew out of an ordinary umbrella in panel 1; last panel, the healing wave turns it back into that umbrella, folded neatly, because the fix was a revert, not a rewrite",
+      "the heroine heals the monster into a confused office worker who asks, dry, whether he still has to finish his report",
+      "the healing spell only works on the version before the bad change",
+      "the heroine heals the monster so thoroughly that it now passes every lint rule"
+    ],
+    "topics": [
+      "revert*",
+      "rollback",
+      "roll back",
+      "restor*",
+      "undo",
+      "reset*",
+      "sanitiz*",
+      "clean*",
+      "heal*",
+      "recover*",
+      "back to normal",
+      "purif*"
+    ],
+    "series": [
+      "Sailor Moon",
+      "HeartCatch PreCure!"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sailor_Moon_(TV_series)",
+      "https://en.wikipedia.org/wiki/Sailor_Moon_(character)",
+      "https://ja.wikipedia.org/wiki/%E6%9D%A5%E6%B5%B7%E3%81%88%E3%82%8A%E3%81%8B"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ]
+  },
+  {
+    "id": "witch-exam",
+    "name": "The witch apprentice exam",
+    "what": "The apprentice witches sit a graded exam, moving up a level only if every spell works in front of a stern examiner from the witch world.",
+    "cues": [
+      "a stern examiner witch with a clipboard",
+      "apprentice witches lined up with their wands",
+      "a spell going wrong in a puff of smoke",
+      "a level badge waiting on a velvet cushion"
+    ],
+    "jokeHandles": [
+      "the examiner sets down a checklist of five spells in panel 1; last panel, four spells sparkle and the fifth is the exact flaky test from the PR, finally passing",
+      "the apprentice's spell turns the examiner's desk into a cake, and the examiner notes, dry, that it still counts as a fail",
+      "the exam can only be retaken once the whole class passes",
+      "the apprentice studies all night for the wrong spell"
+    ],
+    "topics": [
+      "test*",
+      "exam*",
+      "certif*",
+      "qualif*",
+      "check*",
+      "ci",
+      "gate*",
+      "assessment*",
+      "grade*",
+      "pass*",
+      "score*",
+      "level*"
+    ],
+    "series": [
+      "Ojamajo Doremi",
+      "Witchy PreCure!"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ojamajo_Doremi",
+      "https://en.wikipedia.org/wiki/Witchy_Pretty_Cure!",
+      "https://allthetropes.org/wiki/Cute_Witch"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "P01"
+    ]
+  },
+  {
+    "id": "idol-double-life",
+    "name": "The secret idol double life",
+    "what": "A young girl magically becomes a glamorous teen idol and has to juggle sold-out concerts with homework, while nobody suspects the two are the same person.",
+    "cues": [
+      "a small girl and her idol self in the same mirror",
+      "a concert stage with spotlights and fans",
+      "a school bag left behind the stage door",
+      "a magic wand hidden in a microphone stand"
+    ],
+    "jokeHandles": [
+      "the girl leaves her school bag backstage in panel 1; last panel, the idol takes a bow holding it, because staging and production were the same build all along",
+      "the idol finishes a perfect concert and her mascot notes, dry, that her maths homework is still due",
+      "she has to change back mid-encore when the magic times out",
+      "her manager wants a second concert the same night as parents' evening"
+    ],
+    "topics": [
+      "staging",
+      "prod*",
+      "environment*",
+      "alias*",
+      "dual*",
+      "mirror*",
+      "replica*",
+      "persona*",
+      "canary",
+      "stage",
+      "preview*",
+      "deploy target*"
+    ],
+    "series": [
+      "Creamy Mami, the Magic Angel",
+      "Magical Princess Minky Momo",
+      "Fancy Lala",
+      "Mermaid Melody Pichi Pichi Pitch"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Magic_Idol_Singer",
+      "https://allthetropes.org/wiki/Older_Alter_Ego",
+      "https://en.wikipedia.org/wiki/Creamy_Mami,_the_Magic_Angel"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P25",
+      "M16"
+    ]
+  },
+  {
+    "id": "mascot-true-form",
+    "name": "The mascot's true form",
+    "what": "The plush-sized mascot who eats sweets and naps on the bookshelf reveals its true form, a towering winged beast, when its power is finally unsealed.",
+    "cues": [
+      "a small winged mascot clutching a pudding cup",
+      "its enormous true-form shadow on the wall",
+      "a glow bursting from it",
+      "the heroine staring upward"
+    ],
+    "jokeHandles": [
+      "the mascot is napping inside a tiny shoebox in panel 1; last panel, its true form bursts out and the shoebox is labelled 'bundle size', exactly what the PR shrinks",
+      "the mascot reveals its majestic true form and the heroine asks, dry, if it can still fit in her school bag",
+      "the true form lasts only until it gets hungry",
+      "the giant beast still insists on being carried"
+    ],
+    "topics": [
+      "minif*",
+      "compress*",
+      "unpack*",
+      "expand*",
+      "decompress*",
+      "lazy load*",
+      "lightweight",
+      "bloat*",
+      "bundle size",
+      "tiny",
+      "footprint",
+      "size"
+    ],
+    "series": [
+      "Cardcaptor Sakura",
+      "Sailor Moon"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Sleep_Mode_Size",
+      "https://en.wikipedia.org/wiki/List_of_Cardcaptor_Sakura_characters"
+    ],
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ]
+  },
+  {
+    "id": "dark-twist-episode",
+    "name": "The dark twist episode",
+    "what": "A bright, cheerful magical girl story suddenly reveals a hidden cost or terrible truth behind the magic, and nothing is quite the same afterwards.",
+    "cues": [
+      "a sunny title card with hearts and stars",
+      "the same card torn to reveal darkness behind it",
+      "a mascot whose smile hasn't changed at all",
+      "the heroines stunned in a dim alley"
+    ],
+    "jokeHandles": [
+      "the mascot's cheerful brochure lies on the table in panel 1; last panel, the heroine flips it over and the back lists the side effect the PR finally documents",
+      "the heroines learn the awful truth and the mascot replies, dry, that it was in the terms all along",
+      "the twist turns out to be one undefined default nobody checked",
+      "the cheerful theme song keeps playing over the reveal"
+    ],
+    "topics": [
+      "breaking change*",
+      "surprise*",
+      "unexpected",
+      "gotcha*",
+      "edge case*",
+      "plot twist",
+      "undefined behavio*",
+      "side effect*",
+      "footgun*",
+      "caveat*",
+      "turns out",
+      "hidden cost*"
+    ],
+    "series": [
+      "Puella Magi Madoka Magica",
+      "Yuki Yuna Is a Hero",
+      "Magical Girl Raising Project"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica",
+      "https://knowyourmeme.com/memes/kyubey",
+      "https://en.wikipedia.org/wiki/Yuki_Yuna_Is_a_Hero",
+      "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project"
+    ],
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M01",
+      "P02",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "befriending-duel",
+    "name": "Befriending by battle",
+    "what": "The heroine turns every rival into a friend the same way: a huge, honest duel ending in an enormous beam, after which they finally sit down and talk.",
+    "cues": [
+      "a girl firing a huge pink beam from a staff",
+      "a dazed opponent in the smoke, now smiling",
+      "two staffs crossed in mid-air",
+      "the two sitting together on a bench afterwards"
+    ],
+    "jokeHandles": [
+      "the rival rejects the heroine's offer of friendship in panel 1; last panel, after one enormous beam, the rival is sitting beside her approving the PR",
+      "the heroine offers to talk it out and the rival replies, dry, that she's seen how her talks end",
+      "the duel ends the moment the heroine asks for the rival's actual requirements",
+      "every review comment arrives as a pink beam"
+    ],
+    "topics": [
+      "code review*",
+      "review*",
+      "nitpick*",
+      "feedback",
+      "argument*",
+      "debate*",
+      "dispute*",
+      "resolv*",
+      "persuad*",
+      "convinc*",
+      "rfc",
+      "bikeshed*"
+    ],
+    "series": [
+      "Magical Girl Lyrical Nanoha",
+      "Sailor Moon"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Defeat_Means_Friendship",
+      "https://knowyourmeme.com/memes/subcultures/lyrical-nanoha",
+      "https://allthetropes.org/wiki/Finishing_Move"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ]
+  },
+  {
+    "id": "crossover-movie",
+    "name": "Every team in one movie",
+    "what": "Every past team of heroines returns for one giant crossover movie, crammed into a group pose so big it barely fits the screen.",
+    "cues": [
+      "dozens of heroines crammed into one group pose",
+      "several mascots stacked on top of each other",
+      "a giant villain looming over them all",
+      "a theatre marquee with a very long title"
+    ],
+    "jokeHandles": [
+      "one empty spot is left in the group pose in panel 1; last panel, the last team arrives from another repo and fills it, the moment the monorepo merge goes green",
+      "every heroine ever arrives for the finale and the villain notes, dry, that it should have asked for a smaller team",
+      "the roll call alone takes the whole first act",
+      "two teams from different years argue over whose attack is cooler"
+    ],
+    "topics": [
+      "monorepo",
+      "cross-team",
+      "cross team",
+      "crossover",
+      "all teams",
+      "org-wide",
+      "company-wide",
+      "multi-repo",
+      "umbrella",
+      "aggregat*",
+      "federat*",
+      "everyone"
+    ],
+    "series": [
+      "Pretty Cure All Stars",
+      "Hug! Pretty Cure Futari wa Pretty Cure: All Stars Memories",
+      "Pretty Cure Miracle Universe"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pretty_Cure_All_Stars",
+      "https://en.wikipedia.org/wiki/Hug!_Pretty_Cure_Futari_wa_Pretty_Cure:_All_Stars_Memories",
+      "https://knowyourmeme.com/memes/subcultures/pretty-cure"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ]
+  },
+  {
+    "id": "audience-cheer",
+    "name": "The audience cheers her back",
+    "what": "At the climax the heroines are knocked down, and the audience waves glowing lights and shouts encouragement until the heroines rise again at full power.",
+    "cues": [
+      "a dark cinema full of tiny glowing lights",
+      "a heroine rising up, glowing brighter",
+      "a child waving a light stick",
+      "the villain shielding its eyes from the glow"
+    ],
+    "jokeHandles": [
+      "a kid in the front row clutches an unlit light stick in panel 1; last panel, it lights up as the final approval arrives and the heroine rises",
+      "the heroine asks the audience to cheer and the villain remarks, dry, that this is a lot of reviewers for one PR",
+      "the lights only switch on once the whole row agrees",
+      "the heroine waits for exactly one more cheer before she can merge"
+    ],
+    "topics": [
+      "approv*",
+      "upvote*",
+      "vote*",
+      "kudos",
+      "support*",
+      "sponsor*",
+      "star*",
+      "reaction*",
+      "community",
+      "lgtm",
+      "plus one",
+      "cheer*"
+    ],
+    "series": [
+      "Pretty Cure All Stars",
+      "Pretty Cure Miracle Universe",
+      "Yes! PreCure 5"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Pretty_Cure_films",
+      "https://en.wikipedia.org/wiki/Pretty_Cure_Miracle_Universe",
+      "https://allthetropes.org/wiki/Clap_Your_Hands_If_You_Believe"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ]
+  },
+  {
+    "id": "battle-song",
+    "name": "Singing through the battle",
+    "what": "The heroines' power only works while they sing, so every fight is a full-volume song with each punch or spell landing on the beat.",
+    "cues": [
+      "a heroine singing into a headset mid-punch",
+      "musical notes flying with every hit",
+      "a monster staggering to the rhythm",
+      "stage-like lights over the battlefield"
+    ],
+    "jokeHandles": [
+      "the heroine taps a metronome in panel 1; last panel, it is still ticking as the monster falls, because the heartbeat signal was what kept the connection alive",
+      "the heroine belts out a power ballad mid-fight and her commander asks, dry, whether there's an instrumental version for the quiet hours",
+      "the song skips a beat and the armour flickers",
+      "the team argues over who gets the chorus"
+    ],
+    "topics": [
+      "audio",
+      "sound*",
+      "music",
+      "playback",
+      "stream*",
+      "rhythm",
+      "sync*",
+      "tempo",
+      "beat*",
+      "heartbeat*",
+      "keepalive",
+      "keep-alive"
+    ],
+    "series": [
+      "Symphogear",
+      "Mermaid Melody Pichi Pichi Pitch",
+      "Creamy Mami, the Magic Angel"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Symphogear",
+      "https://en.wikipedia.org/wiki/Mermaid_Melody_Pichi_Pichi_Pitch",
+      "https://allthetropes.org/wiki/Magic_Idol_Singer"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ]
+  },
+  {
+    "id": "duel-arena-climb",
+    "name": "The climb to the duelling arena",
+    "what": "Before every duel the heroine climbs an endless spiral staircase to a strange arena in the sky while a dramatic choir chants, and only then can the fight begin.",
+    "cues": [
+      "a spiral staircase winding up into the clouds",
+      "a lone heroine climbing with a sword at her side",
+      "a floating arena under a strange castle",
+      "giant musical notes from an unseen choir"
+    ],
+    "jokeHandles": [
+      "the heroine counts the first step of the staircase in panel 1; last panel, she reaches the top on step 214 and the duel is a single click on the deploy button",
+      "the heroine finally reaches the arena and her rival notes, dry, that there was a lift",
+      "the choir has to start over when she trips on step 90",
+      "each landing on the staircase is another required check"
+    ],
+    "topics": [
+      "pipeline*",
+      "stage*",
+      "step*",
+      "long build*",
+      "ci pipeline",
+      "workflow*",
+      "escalat*",
+      "approval chain",
+      "gauntlet",
+      "levels",
+      "promot*",
+      "release train"
+    ],
+    "series": [
+      "Revolutionary Girl Utena"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Revolutionary_Girl_Utena",
+      "https://allthetropes.org/wiki/Revolutionary_Girl_Utena"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ]
+  },
+  {
+    "id": "phantom-thief-calling-card",
+    "name": "The phantom thief's calling card",
+    "what": "A magical phantom thief sends a calling card announcing exactly what she'll take and when, then slips past every guard right on schedule.",
+    "cues": [
+      "a card pinned to a door with a ribbon",
+      "a caped thief leaping across rooftops",
+      "police spotlights sweeping a museum",
+      "an empty display case with a card inside"
+    ],
+    "jokeHandles": [
+      "the thief's calling card is taped to the museum door in panel 1, announcing Friday at eight; last panel, the clock strikes eight and the deprecated API is gone, exactly as announced",
+      "the guards ask how she got in and the thief answers, dry, that it was in the changelog",
+      "everyone ignores the calling card until the item disappears",
+      "the thief sends a second card apologising for the first one's typo"
+    ],
+    "topics": [
+      "deprecat*",
+      "notice",
+      "announce*",
+      "scheduled removal",
+      "sunset*",
+      "eol",
+      "end of life",
+      "remov*",
+      "delet*",
+      "drop support",
+      "warning period",
+      "changelog"
+    ],
+    "series": [
+      "Saint Tail",
+      "Phantom Thief Jeanne"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saint_Tail",
+      "https://allthetropes.org/wiki/Gentleman_Thief",
+      "https://allthetropes.org/wiki/Magical_Girl"
+    ],
+    "suits": [
+      "P11",
+      "N13",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ]
+  },
+  {
+    "id": "costume-making-friend",
+    "name": "The friend who makes every costume",
+    "what": "The heroine's best friend designs and sews a brand-new battle costume for every single mission and films every fight, delighted by every frill.",
+    "cues": [
+      "a beaming friend holding up a new costume on a hanger",
+      "a camcorder pointed at the battle",
+      "a rack of dozens of past costumes",
+      "a sewing machine buried in ribbons"
+    ],
+    "jokeHandles": [
+      "the friend unveils a costume with one sleeve unfinished in panel 1; last panel, the heroine wins the fight wearing it, and the unfinished sleeve is the dark-mode toggle the PR adds",
+      "the heroine asks for something plain and practical and her friend replies, dry, that plain is not in the design system",
+      "the costume has more variants than the component library",
+      "the friend's footage becomes the regression test"
+    ],
+    "topics": [
+      "theme*",
+      "styl*",
+      "css",
+      "skin*",
+      "ui",
+      "design system",
+      "redesign*",
+      "visual*",
+      "dark mode",
+      "design token*",
+      "layout",
+      "costume*"
+    ],
+    "series": [
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Cardcaptor_Sakura_characters",
+      "https://allthetropes.org/wiki/Muggle_Best_Friend",
+      "https://allthetropes.org/wiki/Cardcaptor_Sakura"
+    ],
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M01",
+      "P02"
+    ]
+  },
+  {
+    "id": "time-loop-retry",
+    "name": "Reliving the same month",
+    "what": "A heroine secretly resets time and relives the same weeks over and over, trying a different approach each loop to save the one person she can't lose.",
+    "cues": [
+      "a girl holding up a round shield with a clock face",
+      "ghostly copies of the same scene stacked behind her",
+      "a calendar flipping back to day one",
+      "tally marks scratched on a wall"
+    ],
+    "jokeHandles": [
+      "the heroine scratches a single tally mark on the wall in panel 1; last panel, the wall is covered in marks and the test finally passes on the run after she pins one timestamp",
+      "she explains she has lived this month ninety times and her friend replies, dry, that she should have added logging on the first one",
+      "each loop she changes one thing and breaks something else",
+      "the loop only ends once the flaky test is deleted"
+    ],
+    "topics": [
+      "retr*",
+      "rerun*",
+      "re-run",
+      "loop*",
+      "replay*",
+      "flaky",
+      "idempot*",
+      "repeat*",
+      "reproduc*",
+      "repro",
+      "backoff",
+      "rewind*"
+    ],
+    "series": [
+      "Puella Magi Madoka Magica"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Homura_Akemi",
+      "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica"
+    ],
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P11",
+      "N13"
+    ]
+  },
+  {
+    "id": "magical-baby",
+    "name": "The magical baby to raise",
+    "what": "Because the apprentices witnessed a magical baby's birth, witch law makes them responsible for raising her, so every adventure now comes with bottles, naps and check-ups.",
+    "cues": [
+      "three little witches hovering over a cradle",
+      "a baby with a tiny crown, floating",
+      "a stack of nappies and bottles",
+      "a stern nurse witch with a clipboard"
+    ],
+    "jokeHandles": [
+      "the apprentices sign the babysitting rota in panel 1 with one slot empty; last panel, the baby is asleep in the arms of whoever took that slot, which is the maintainer the PR adds",
+      "the baby floats away mid-check-up and the nurse witch notes, dry, that this counts as an unhandled case",
+      "the baby only stops crying when someone hums the old theme",
+      "every new spell the baby learns breaks an old one"
+    ],
+    "topics": [
+      "legacy",
+      "maintain*",
+      "maintenance",
+      "babysit*",
+      "on-call",
+      "on call",
+      "ownership",
+      "inherit*",
+      "adopt*",
+      "orphan*",
+      "unmaintained",
+      "handover"
+    ],
+    "series": [
+      "Ojamajo Doremi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ojamajo_Doremi",
+      "https://allthetropes.org/wiki/Cute_Witch"
+    ],
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P01"
+    ]
+  },
+  {
+    "id": "final-judgment",
+    "name": "The guardian's final judgment",
+    "what": "Once every magic card is caught, a silent guardian descends to judge whether the new owner is worthy, and everything she's won depends on that one test.",
+    "cues": [
+      "a tall winged guardian floating over a tower",
+      "the heroine gripping her staff, nervous",
+      "a ring of captured cards glowing around her",
+      "a giant moon behind the guardian"
+    ],
+    "jokeHandles": [
+      "the guardian holds up a single unsealed card in panel 1; last panel, the heroine passes the judgment, and the card was the one required review the PR was waiting on",
+      "the guardian asks if she is ready and the heroine replies, dry, that she has been ready since the first CI run",
+      "the judgment can only begin after every card has been checked in",
+      "the guardian's verdict is one word, and it is 'approved'"
+    ],
+    "topics": [
+      "final review",
+      "sign-off",
+      "release review",
+      "go no-go",
+      "approval gate",
+      "required review*",
+      "security review*",
+      "audit*",
+      "launch review",
+      "judg*",
+      "verdict",
+      "blocking review"
+    ],
+    "series": [
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Cardcaptor_Sakura_characters",
+      "https://en.wikipedia.org/wiki/Sakura_Kinomoto"
+    ],
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02"
+    ]
+  },
+  {
+    "id": "cafe-cover-job",
+    "name": "The café that hides the headquarters",
+    "what": "The heroines secretly work in a pastel café or bakery whose back room is their headquarters, so the monster alarm always goes off during the lunch rush.",
+    "cues": [
+      "a pastel café front with a heart-shaped sign",
+      "waitresses balancing trays as an alarm flashes",
+      "a hidden door behind the counter",
+      "a queue of customers waiting for cake"
+    ],
+    "jokeHandles": [
+      "a single order ticket is spiked by the register in panel 1; last panel, the heroines return from the battle and serve exactly that order, because the queue never dropped a request",
+      "the heroines rush back from saving the city and the manager notes, dry, that table four still wants its strawberry shortcake",
+      "the café menu is the API, and the kitchen is the backend",
+      "the alarm and the oven timer sound exactly the same"
+    ],
+    "topics": [
+      "frontend",
+      "backend",
+      "facade",
+      "proxy",
+      "wrapper*",
+      "storefront",
+      "shop*",
+      "cafe",
+      "caf",
+      "bakery",
+      "orders",
+      "queue*"
+    ],
+    "series": [
+      "Tokyo Mew Mew",
+      "PreCure Splash Star",
+      "Kirakira Pretty Cure a la Mode",
+      "Ojamajo Doremi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_characters",
+      "https://en.wikipedia.org/wiki/PreCure_Splash_Star",
+      "https://en.wikipedia.org/wiki/Kirakira_Pretty_Cure_a_la_Mode",
+      "https://en.wikipedia.org/wiki/Ojamajo_Doremi"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "P25",
+      "M16"
+    ]
+  },
+  {
+    "id": "missing-transformation-item",
+    "name": "The missing transformation item",
+    "what": "The monster attacks and the heroine reaches for her brooch, compact or phone, only to find it isn't where she left it, so she can't transform until it turns up.",
+    "cues": [
+      "a girl patting her empty pockets in panic",
+      "a monster looming over her",
+      "a mascot rummaging through a school bag",
+      "the brooch glinting somewhere unexpected"
+    ],
+    "jokeHandles": [
+      "the brooch is left beside the bathroom sink in panel 1; last panel, the mascot flies it in at the last second, because the secret was never added to the CI environment",
+      "she finally finds the brooch and her teammate notes, dry, that it was on the checklist",
+      "the backup item works but transforms her into a different teammate",
+      "the item turns up in the lost-and-found with a request for a second form of ID"
+    ],
+    "topics": [
+      "missing",
+      "not found",
+      "404",
+      "lost",
+      "misplaced",
+      "missing config*",
+      "missing key*",
+      "config missing",
+      "undefined",
+      "null",
+      "nil",
+      "absent"
+    ],
+    "series": [
+      "Sailor Moon",
+      "Pretty Cure",
+      "Yes! PreCure 5",
+      "Cardcaptor Sakura"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Transformation_Trinket",
+      "https://allthetropes.org/wiki/Transformation_Sequence"
+    ],
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ]
+  }
+]

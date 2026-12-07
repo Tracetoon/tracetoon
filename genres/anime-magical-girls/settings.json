@@ -1,0 +1,383 @@
+{
+  "settings": [
+    {
+      "id": "rooftop",
+      "label": "a school rooftop",
+      "examples": [
+        "a chain-link fence around the roof at lunchtime",
+        "the water tank where the team holds its meetings",
+        "a stairwell door banging open in the wind",
+        "the city skyline beyond the railing at dusk"
+      ],
+      "words": [
+        "rooftop*",
+        "roof",
+        "school roof",
+        "water tank",
+        "railing",
+        "chain-link",
+        "stairwell",
+        "lunch break",
+        "lunchtime",
+        "bento",
+        "skyline",
+        "top floor"
+      ]
+    },
+    {
+      "id": "citynight",
+      "label": "a city at night under monster attack",
+      "examples": [
+        "a giant monster stomping between neon-lit towers",
+        "a lamp post where a masked ally strikes a pose",
+        "a crosswalk scattered with dropped shopping bags",
+        "a full moon hanging huge over the skyline"
+      ],
+      "words": [
+        "city",
+        "downtown",
+        "street*",
+        "night",
+        "nighttime",
+        "neon",
+        "skyscraper*",
+        "avenue",
+        "crosswalk",
+        "intersection",
+        "alley*",
+        "late night"
+      ]
+    },
+    {
+      "id": "mascothideout",
+      "label": "the mascot's secret hideout",
+      "examples": [
+        "a tiny cushion-filled room behind a sliding bookshelf",
+        "a glowing crystal ball on a low round table",
+        "a city map pinned with monster sightings",
+        "a pile of sweet wrappers in the mascot's corner"
+      ],
+      "words": [
+        "hideout",
+        "secret base",
+        "secret room",
+        "headquarters",
+        "hq",
+        "base",
+        "bookshelf",
+        "crystal ball",
+        "map room",
+        "command center",
+        "den",
+        "clubhouse"
+      ]
+    },
+    {
+      "id": "shrine",
+      "label": "a hilltop shrine",
+      "examples": [
+        "long stone steps climbing under red gates",
+        "a sacred fire crackling in a brazier",
+        "paper charms fluttering on a rope",
+        "crows perched along the shrine roof"
+      ],
+      "words": [
+        "shrine",
+        "temple",
+        "torii",
+        "stone steps",
+        "sacred fire",
+        "charm*",
+        "talisman*",
+        "amulet*",
+        "priest*",
+        "prayer*",
+        "offering*",
+        "fortune*"
+      ]
+    },
+    {
+      "id": "arcade",
+      "label": "a game arcade with a hidden base",
+      "examples": [
+        "rows of blinking game cabinets",
+        "one cabinet sliding aside to reveal a staircase",
+        "a control room under the arcade with a big screen",
+        "a claw machine full of plush mascots"
+      ],
+      "words": [
+        "arcade",
+        "game center",
+        "game centre",
+        "game cabinet*",
+        "claw machine",
+        "high score*",
+        "joystick*",
+        "pinball",
+        "video game*",
+        "coin-op",
+        "leaderboard*",
+        "player one"
+      ]
+    },
+    {
+      "id": "witchcourtyard",
+      "label": "a witch-school courtyard",
+      "examples": [
+        "students on brooms circling a stone tower",
+        "a fountain with a statue of a famous witch",
+        "a notice board of exam results",
+        "a cauldron bubbling under a cloister arch"
+      ],
+      "words": [
+        "witch school",
+        "magic school",
+        "academy",
+        "courtyard",
+        "cloister*",
+        "broom*",
+        "cauldron*",
+        "potion*",
+        "spellbook*",
+        "wand*",
+        "dormitor*",
+        "apprentice*"
+      ]
+    },
+    {
+      "id": "concertstage",
+      "label": "an idol concert stage",
+      "examples": [
+        "spotlights sweeping over a sea of glow sticks",
+        "a heart-shaped stage with a long runway",
+        "a backstage mirror ringed with bulbs",
+        "a giant screen showing the idol mid-song"
+      ],
+      "words": [
+        "concert*",
+        "stage",
+        "backstage",
+        "spotlight*",
+        "idol*",
+        "live show",
+        "microphone*",
+        "mic",
+        "glow stick*",
+        "encore",
+        "setlist",
+        "dressing room"
+      ]
+    },
+    {
+      "id": "crystalpalace",
+      "label": "a crystal palace throne room",
+      "examples": [
+        "a throne carved from glowing crystal",
+        "tall pillars of clear crystal catching the light",
+        "a giant crystal orb floating above the dais",
+        "a long royal cape trailing down the steps"
+      ],
+      "words": [
+        "palace",
+        "crystal*",
+        "throne*",
+        "throne room",
+        "castle",
+        "kingdom",
+        "queen*",
+        "princess*",
+        "royal*",
+        "court",
+        "dais",
+        "ballroom"
+      ]
+    },
+    {
+      "id": "parksunset",
+      "label": "a park at sunset",
+      "examples": [
+        "a bench under blossom trees glowing orange",
+        "a fountain catching the last light",
+        "swings creaking in an empty playground",
+        "a mascot napping on the grass"
+      ],
+      "words": [
+        "park",
+        "sunset",
+        "dusk",
+        "evening",
+        "bench*",
+        "fountain",
+        "playground",
+        "swing*",
+        "cherry blossom*",
+        "picnic*",
+        "pond",
+        "golden hour"
+      ]
+    },
+    {
+      "id": "trainstation",
+      "label": "a train station",
+      "examples": [
+        "a crowded platform as a train pulls in",
+        "ticket gates beeping as commuters stream through",
+        "a departure board flipping to DELAYED",
+        "a lost-and-found window with a forgotten brooch"
+      ],
+      "words": [
+        "station",
+        "train*",
+        "platform*",
+        "railway",
+        "subway",
+        "metro",
+        "ticket gate*",
+        "commut*",
+        "departure board",
+        "timetable*",
+        "rush hour",
+        "lost and found"
+      ]
+    },
+    {
+      "id": "bakerycover",
+      "label": "a bakery-front cover job",
+      "examples": [
+        "a pastel counter piled with cakes and bread",
+        "waitresses balancing trays as an alarm light flashes",
+        "a hidden door behind the ovens",
+        "a queue of customers out the door"
+      ],
+      "words": [
+        "bakery",
+        "bakeries",
+        "cafe",
+        "caf",
+        "cake*",
+        "pastry",
+        "pastries",
+        "bread",
+        "oven*",
+        "patisserie",
+        "sweets shop",
+        "part-time job"
+      ]
+    },
+    {
+      "id": "dreamworld",
+      "label": "a dream world",
+      "examples": [
+        "candy-coloured clouds and floating islands",
+        "a giant clock with drooping hands",
+        "staircases leading nowhere among the stars",
+        "a lone door standing in an endless meadow"
+      ],
+      "words": [
+        "dream*",
+        "nightmare*",
+        "sleep*",
+        "illusion*",
+        "imaginary",
+        "floating island*",
+        "clouds",
+        "surreal",
+        "labyrinth*",
+        "maze*",
+        "daydream*",
+        "wonderland"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "student council room",
+      "faculty room",
+      "staff room",
+      "teachers' lounge",
+      "guidance office",
+      "principal's office",
+      "school office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "talent agency",
+      "agency office",
+      "magic bureau",
+      "administration bureau",
+      "witch registry",
+      "registry",
+      "registration office",
+      "control room",
+      "console*",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "permission slip*",
+      "hall pass*",
+      "detention slip*",
+      "report card*",
+      "club budget*",
+      "club application*",
+      "attendance sheet*",
+      "witch licen*",
+      "licence renewal*",
+      "license renewal*",
+      "mission report*",
+      "incident report*",
+      "expense report*",
+      "quarterly report*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "org chart",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office"
+    ]
+  }
+}

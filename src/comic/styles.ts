@@ -182,6 +182,38 @@ export const STYLES: Style[] = [
     moods: ['dramatic feelings', 'romance parody', 'wholesome', 'devotion'],
     lettering: 'elegant manga lettering, floating inner-monologue text, sparkly emphasis',
   },
+  // Magical girl anime's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'magical-girl-classic',
+    name: 'Classic magical girl anime',
+    family: 'manga',
+    prompt:
+      '1990s magical girl anime drawn as a color comic page, clean soft black ink outlines, flat cel colors in candy pastels with one shadow tone, big sparkling eyes with layered highlights, long flowing hair in bold sweeping shapes, sparkles, stars, ribbons and flower bursts framing transformation and attack poses, airbrushed glows only around magic, pastel backgrounds with big dots and soft color bands behind close-ups, comic reactions with sweat drops and puffed cheeks',
+    palettes: ['full-color'],
+    moods: ['transformation', 'friendship', 'wholesome', 'showdown', 'anime', 'anime-magical-girls'],
+    lettering:
+      'rounded manga-style balloons with thin borders, sparkly emphasis on shouted spell names, attack names lettered huge in ribbon shapes, hand-drawn sound effects in the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a pastel color field with big dots and sparkles, kept sharp',
+      'speed-lines': 'Radiating sparkle lines behind the characters in pastel colors, the figures kept sharp',
+    },
+  },
+  {
+    id: 'magical-girl-modern',
+    name: 'Modern magical girl anime',
+    family: 'manga',
+    prompt:
+      'modern digital magical girl anime drawn as a comic page, clean thin line art, bright saturated colors with two-tone cel shading and glossy highlights, glowing magic circles and ribbons of light in vivid colors, bold readable costume silhouettes with big bows, skirts and boots, large expressive eyes and clear acting, dynamic transformation and battle poses, figures standing out sharply from quieter detailed sets, comic reactions that snap to simple faces',
+    palettes: ['full-color'],
+    moods: ['transformation', 'friendship', 'epic', 'showdown', 'anime', 'anime-magical-girls'],
+    lettering:
+      'clean anime-style balloons with thin borders, glowing lettering on spell names, attack names lettered huge with a sparkle, outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Radiating light lines behind the characters in the magic\'s color, the figures kept sharp',
+    },
+  },
   {
     id: 'chibi-anime',
     name: 'Chibi manga comedy',
