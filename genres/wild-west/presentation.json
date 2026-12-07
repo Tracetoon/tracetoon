@@ -91,13 +91,14 @@
         "an all-black outfit with a flat Spanish hat, a cape, a rapier and a letter emblem, all together (one swordsman's exact look)",
         "a gun aimed at a person",
         "a full face mask hiding the mouth",
-        "a stock 'Indian' sidekick in a headband and feather"
+        "a stock 'Indian' sidekick in a headband and feather",
+        "a letter carved or slashed as a signature mark"
       ],
       "look": "Design recipe: athletic rider in a black eye mask, broad flat-brimmed charcoal hat and short charcoal cape, on a rearing dapple-grey horse; dusty-green riding shirt, pale neckerchief, holstered twin revolvers; a calling card spinning in the air.",
       "core": "A masked rider appears out of nowhere whenever a town is in trouble, rights the wrong with dazzling riding and trick shots that only ever hit hats, ropes and lanterns, and gallops away before anyone can thank him, ask his name and pay him.",
       "variants": [
         "Former lawman in a black eye mask who rides a rearing horse and leaves a gleaming calling card behind",
-        "Foppish nobleman by day, masked swordsman by night, who carves his initial into the villain's fence post",
+        "Foppish nobleman by day, masked swordsman by night, who leaves a carved wooden calling card on the villain's fence post",
         "Quiet rancher's son who becomes a masked rider to drive out the land-grabber who wronged his family"
       ],
       "confidence": "high",
