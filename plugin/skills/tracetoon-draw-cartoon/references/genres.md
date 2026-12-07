@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 8 below. The
-7 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 9 below. The
+6 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -137,6 +137,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (classic `shounen-classic`, modern `shounen-modern`) in `assignedStyle`.
 
+## `cyberpunk`: Cyberpunk
+
+- **Setting:** cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic
+- **Archetypes:** netrunners, street samurai, fixers, androids, rogue AIs and drones from the archetype guide
+- **Props that carry the PR's words:** giant neon shop sign; jacked-in deck with cables; holo billboard; ICE wall drawn as a glowing grid; fixer's job board; corporate tower logo shape
+- **Joke hooks:** the firewall is one sleepy guard; the heroic hack is a typo fix; the implant needs a reboot; the ICE wall is a rate limit; the memory implant serves yesterday's cache; the decoy android is a test double; the trace countdown is a CI timeout; the rogue AI only wanted its tests to pass
+- **Styles that suit it:** `cyberpunk-retro`, `cyberpunk-anime`, `cyberpunk-modern`
+- **Cast:** generated from an archetype guide of 101 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (retro `cyberpunk-retro`, anime `cyberpunk-anime`, modern `cyberpunk-modern`) in `assignedStyle`.
+
 ## `developer-humor`: Developer humor
 
 - **Setting:** a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon
@@ -185,7 +195,6 @@ genres`
 Classic one-file genres awaiting conversion:
 
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
-- `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
