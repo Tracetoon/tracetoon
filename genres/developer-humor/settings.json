@@ -1,0 +1,292 @@
+{
+  "settings": [
+    {
+      "id": "openplan",
+      "label": "an open-plan software office",
+      "examples": [
+        "rows of desks with dual screens and tangled cables",
+        "a developer in giant headphones amid the bustle",
+        "a whiteboard wall covered in sticky notes and boxes-and-arrows",
+        "a ping-pong table nobody has time to use"
+      ],
+      "words": [
+        "office",
+        "open plan",
+        "open-plan",
+        "desk*",
+        "cubicle*",
+        "workstation*",
+        "headphones",
+        "whiteboard",
+        "coworker*",
+        "colleague*",
+        "team area",
+        "bullpen"
+      ]
+    },
+    {
+      "id": "standup",
+      "label": "the standup corner by the sprint board",
+      "examples": [
+        "a team standing in a half circle in front of a board of sticky notes",
+        "big columns marked 'TO DO', 'DOING' and 'DONE'",
+        "a scrum master holding up a sand timer",
+        "one sticky note stuck in 'DOING' for weeks, curling at the edges"
+      ],
+      "words": [
+        "standup",
+        "stand-up",
+        "scrum",
+        "sprint*",
+        "kanban",
+        "sticky note*",
+        "backlog",
+        "story point*",
+        "retro*",
+        "daily",
+        "blocker*",
+        "velocity"
+      ]
+    },
+    {
+      "id": "warroom",
+      "label": "an incident war room",
+      "examples": [
+        "a wall of big screens full of red graphs",
+        "an incident commander in a headset at the head of the table",
+        "laptops open around a table littered with pizza boxes",
+        "a giant downtime counter ticking up"
+      ],
+      "words": [
+        "incident*",
+        "outage*",
+        "war room",
+        "sev1",
+        "sev2",
+        "downtime",
+        "mitigat*",
+        "postmortem",
+        "post-mortem",
+        "status page",
+        "failover",
+        "degraded"
+      ]
+    },
+    {
+      "id": "homeoffice",
+      "label": "a home office at 3 a.m.",
+      "examples": [
+        "a laptop glowing in a dark bedroom corner",
+        "a phone buzzing itself across the nightstand",
+        "a mug of cold coffee beside a sleeping cat",
+        "a window showing the moon over a silent street"
+      ],
+      "words": [
+        "3am",
+        "3 a m",
+        "midnight",
+        "night*",
+        "after hours",
+        "on-call",
+        "oncall",
+        "pager*",
+        "page*",
+        "work from home",
+        "wfh",
+        "pajama*"
+      ]
+    },
+    {
+      "id": "conference",
+      "label": "a conference room meeting",
+      "examples": [
+        "a long table ringed with laptops and glazed faces",
+        "a projector screen stuck on a 'connecting...' slide",
+        "a whiteboard of crossed-out estimates",
+        "a speakerphone in the middle of the table"
+      ],
+      "words": [
+        "meeting*",
+        "conference room",
+        "boardroom",
+        "projector",
+        "slide*",
+        "presentation*",
+        "agenda",
+        "planning",
+        "estimat*",
+        "roadmap",
+        "stakeholder*",
+        "kickoff"
+      ]
+    },
+    {
+      "id": "serverroom",
+      "label": "a server room",
+      "examples": [
+        "rows of blinking server racks behind a glass door",
+        "a tangle of cables spilling out of a rack",
+        "an engineer in a hoodie with a laptop on a crash cart",
+        "cold blue light and a roaring air conditioner"
+      ],
+      "words": [
+        "server*",
+        "rack*",
+        "data center",
+        "datacenter",
+        "hardware",
+        "cable*",
+        "machine room",
+        "on-prem",
+        "bare metal",
+        "cluster*",
+        "hosting",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "coffeenook",
+      "label": "the office coffee machine nook",
+      "examples": [
+        "a gleaming espresso machine with a hand-lettered 'OUT OF ORDER' sign",
+        "two developers whispering over mugs",
+        "a fridge covered in passive-aggressive notes",
+        "a 'quick question' ambush by the sugar bowl"
+      ],
+      "words": [
+        "coffee",
+        "kitchen",
+        "break room",
+        "breakroom",
+        "espresso",
+        "mug*",
+        "water cooler",
+        "watercooler",
+        "snack*",
+        "lunch",
+        "caffeine",
+        "pantry"
+      ]
+    },
+    {
+      "id": "garage",
+      "label": "a startup garage",
+      "examples": [
+        "a folding table of laptops beside a parked bicycle",
+        "a whiteboard leaning on a lawnmower",
+        "extension cords snaking across a concrete floor",
+        "a hand-painted company banner over the roller door"
+      ],
+      "words": [
+        "startup",
+        "garage",
+        "founder*",
+        "mvp",
+        "seed",
+        "bootstrap*",
+        "side project",
+        "pitch*",
+        "investor*",
+        "first version",
+        "v0",
+        "initial commit"
+      ]
+    },
+    {
+      "id": "videogrid",
+      "label": "a video call grid",
+      "examples": [
+        "a grid of faces in little boxes, one frozen mid-blink",
+        "one square talking away while muted",
+        "a screen share showing the wrong tab",
+        "a cat strolling across someone's keyboard"
+      ],
+      "words": [
+        "video call*",
+        "call*",
+        "zoom*",
+        "mute*",
+        "unmute*",
+        "screen shar*",
+        "camera*",
+        "webcam*",
+        "huddle*",
+        "remote",
+        "distributed team",
+        "async"
+      ]
+    },
+    {
+      "id": "hackathon",
+      "label": "a hackathon hall",
+      "examples": [
+        "long tables of laptops glowing in a dark hall",
+        "towers of pizza boxes and drink cans",
+        "a countdown clock projected on the wall",
+        "a developer asleep in a beanbag"
+      ],
+      "words": [
+        "hackathon",
+        "hack day",
+        "hack week",
+        "all-nighter",
+        "overnight",
+        "demo day",
+        "prototype*",
+        "proof of concept",
+        "poc",
+        "spike",
+        "experiment*",
+        "pizza"
+      ]
+    },
+    {
+      "id": "ciwall",
+      "label": "the CI dashboard wall",
+      "examples": [
+        "a giant wall screen of build tiles, one glowing red",
+        "a traffic light mounted above the team",
+        "a queue of blocked changes on a big board",
+        "a developer sheepishly backing away from the red tile"
+      ],
+      "words": [
+        "ci",
+        "cicd",
+        "build*",
+        "pipeline*",
+        "workflow*",
+        "runner*",
+        "failing check*",
+        "status check*",
+        "red build",
+        "green build",
+        "flaky",
+        "nightly"
+      ]
+    },
+    {
+      "id": "townsquare",
+      "label": "an open source project's town square",
+      "examples": [
+        "a cobbled square with a giant notice board of numbered issues",
+        "a crowd waving '+1' placards",
+        "a lone maintainer on a soapbox with a megaphone",
+        "a market stall handing out 'good first issue' cards to newcomers"
+      ],
+      "words": [
+        "issue*",
+        "open source",
+        "open-source",
+        "maintainer*",
+        "contributor*",
+        "community",
+        "fork*",
+        "upstream",
+        "triage",
+        "good first issue",
+        "license*",
+        "discussion*"
+      ]
+    }
+  ]
+}

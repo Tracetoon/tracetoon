@@ -1,0 +1,300 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} familiar or small creature sidekick on the page; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "creature_cap",
+      "count": {
+        "ids_in": "creature_ids"
+      },
+      "message": "This preset prefers at most {cap} monsters or magical creatures on the page; found {count}.",
+      "coverage": "creature_count"
+    }
+  ],
+  "preset_weights": {
+    "tavern_party": 2,
+    "dungeon_crawl": 2,
+    "dragon_lair": 2,
+    "road_campfire": 2,
+    "tabletop_session": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Comic combat is welcome and nobody gets hurt: swords clang off shields, fireballs leave soot and singed eyebrows, monsters are knocked flat with stars round their heads, skeletons fall apart and click back together. No blood, wounds, deaths or severed anything, even where the anchor work is grim."
+    },
+    {
+      "note": "Monsters are characters with their own goals: the dragon wants its nap, the mimic wants to be appreciated, the orc wants his lunch break, the boss monster wants the party to read the sign on the door. They are outwitted, calmed, befriended or bargained with, never slaughtered, and never a punchline for what they are."
+    },
+    {
+      "note": "Signature monsters and magical beings nod to their design family with one or two cues from their presentation (a chest with a tongue, a see-through cube, a floating eye on stalks, an owl's face on a bear cub) in their own invented colours; never one property's exact monster, name or stat block."
+    },
+    {
+      "note": "The fantasy folk (dwarves, elves, halflings, gnomes, orcs, goblins, trolls, kobolds) are people with jobs, skills and opinions; the joke is never their height, looks or kind."
+    },
+    {
+      "note": "Armour and outfits stay practical for everyone: full armour, tunics, robes and cloaks. No chainmail bikinis, bare-chested loincloths or fan-service angles."
+    },
+    {
+      "note": "Romance stays off in every cast: no crushes, kisses, rescue romances or weddings; friendship, rivalry and loyalty carry the story."
+    },
+    {
+      "note": "Nod to the tabletop, never the video-game menu: no health bars, experience pop-ups, inventory grids or dialogue boxes, even for the open-world hero; dice, character sheets, quest scrolls and maps carry that joke instead."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A child or teen needs an adult on the page or one panel away (a mentor wizard, a guardian, a teacher, a parent figure); romance never touches them, and the danger stays comic."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fighters up front: give each a different beat (the shield wall, the charge, the arrow, the shout) instead of the same sword swing."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "creature"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast creature is drawn at its true scale beside the heroes (a pocket dragon on a shoulder, an owl-faced bear cub at knee height, a hoard dragon filling the cavern) and has a goal of its own in the story."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M25",
+            "M26"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "The tabletop frame: draw the imagined game as the main scene and the real table (dice, the folding screen, character sheets, snacks) as an inset or border; players appear as their characters, never as a crowd of real people, and the dice decide the big moment."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M01",
+            "M09",
+            "M10",
+            "M13",
+            "P04",
+            "P25",
+            "N11"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two or more wizards: give each a different magic and a different flaw (the cryptic timing, the running away, the runaway spell, the sneer, the misfire, the long speech) so their beats don't overlap."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "N06",
+            "P19",
+            "P36",
+            "P37"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two dragons: make them clearly different in size, colour and kind (hoard, partner, pocket, poet) and give them opposite goals."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M13",
+            "M18",
+            "M28",
+            "P22",
+            "P28",
+            "P32",
+            "N13",
+            "N24"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Material from grim sources stays comic: the hunter's contract, the warlock's fine print, the lich's boredom and the Reaper's schedule are jokes about work, never gore, despair or death on the page."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M16",
+            "M20"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two leaders: give one the plan and the other the improvisation, so the payoff needs both."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "rider_needs_dragon",
+      "main": "M23",
+      "supporter": {
+        "ids_any": [
+          "P36"
+        ]
+      },
+      "message": "The rider's story is the bond with the dragon: cast the dragon partner P36 beside M23."
+    },
+    {
+      "rule": "kid_needs_animal_friend",
+      "main": "M29",
+      "supporter": {
+        "ids_any": [
+          "P33",
+          "P38",
+          "P18",
+          "P17",
+          "P39"
+        ]
+      },
+      "message": "The fearless kid needs the animal best friend who handles the real danger: cast P33, P38, P18, P17 or P39 beside M29."
+    },
+    {
+      "rule": "dungeon_master_needs_players",
+      "main": "M25",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P04",
+          "P05",
+          "P06",
+          "P12",
+          "P13",
+          "P14",
+          "P17",
+          "P21",
+          "P22",
+          "P23",
+          "P24",
+          "P25",
+          "P28",
+          "P29",
+          "P31",
+          "P33"
+        ]
+      },
+      "message": "A dungeon master needs a player at the table: cast a companion from the tabletop party (drawn as their character) beside M25."
+    },
+    {
+      "rule": "rules_lawyer_needs_a_ruling",
+      "main": "M26",
+      "supporter": {
+        "ids_any": [
+          "N27",
+          "N24",
+          "N26",
+          "N02",
+          "P12",
+          "P13",
+          "P14"
+        ]
+      },
+      "message": "The rules lawyer needs something to object to: cast a monster or villain who waits for the ruling (N27, N24, N26, N02, P12, P13 or P14) with M26."
+    },
+    {
+      "rule": "dark_lord_needs_minions",
+      "main": "M27",
+      "supporter": {
+        "ids_any": [
+          "N04",
+          "N10",
+          "N25",
+          "N26"
+        ]
+      },
+      "message": "The aspiring dark lord's joke is managing the staff: cast a minion (N04, N10, N25 or N26) with M27."
+    },
+    {
+      "rule": "frail_mage_needs_muscle",
+      "main": "M13",
+      "supporter": {
+        "ids_any": [
+          "P02",
+          "P21",
+          "P01"
+        ]
+      },
+      "message": "The frail mage's joke needs someone big and kind to carry him: cast P02, P21 or P01 beside M13."
+    },
+    {
+      "rule": "straight_man_needs_chaos",
+      "main": "M16",
+      "supporter": {
+        "ids_any": [
+          "P31",
+          "P05",
+          "P21",
+          "P25",
+          "P04",
+          "P12"
+        ]
+      },
+      "message": "The sensible leader needs someone to herd: cast a chaotic companion (P31, P05, P21, P25, P04 or P12) beside M16."
+    },
+    {
+      "rule": "planner_needs_crew",
+      "main": "M20",
+      "supporter": {
+        "functions_any": [
+          "frontline",
+          "damage"
+        ]
+      },
+      "message": "The con artist can't fight: cast a companion with the frontline or damage function who does the step he can't."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "classic": "fantasy-classic",
+    "modern": "fantasy-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

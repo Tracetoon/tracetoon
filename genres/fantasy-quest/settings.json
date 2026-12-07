@@ -1,0 +1,386 @@
+{
+  "settings": [
+    {
+      "id": "tavern",
+      "label": "a tavern common room",
+      "examples": [
+        "a crackling hearth with a stew pot hanging over it",
+        "long wooden tables crowded with tankards and adventurers",
+        "an innkeeper polishing a mug behind a scarred bar",
+        "a notice board stuck full of job posters by the door"
+      ],
+      "words": [
+        "tavern*",
+        "inn",
+        "inns",
+        "innkeeper*",
+        "alehouse",
+        "common room",
+        "tankard*",
+        "barkeep*",
+        "hearth",
+        "notice board",
+        "bar stool*",
+        "ale"
+      ]
+    },
+    {
+      "id": "dungeon",
+      "label": "a torchlit dungeon corridor",
+      "examples": [
+        "a long stone corridor lit by sputtering wall torches",
+        "a heavy iron-banded door with a rusty lock",
+        "a suspicious flagstone and dart holes in the walls",
+        "a treasure chest sitting alone at the end of the passage"
+      ],
+      "words": [
+        "dungeon*",
+        "corridor*",
+        "crypt",
+        "crypts",
+        "catacomb*",
+        "torchlit",
+        "flagstone*",
+        "trap door*",
+        "trapdoor*",
+        "portcullis",
+        "underground",
+        "secret passage*"
+      ]
+    },
+    {
+      "id": "lair",
+      "label": "a dragon's lair on a mountain of gold",
+      "examples": [
+        "a huge dragon curled asleep on a mountain of coins",
+        "crowns, goblets and jewelled swords half-buried in the hoard",
+        "a cavern ceiling lost in smoke and shadow",
+        "a tiny adventurer peeking from behind a pillar"
+      ],
+      "words": [
+        "lair",
+        "dragon*",
+        "hoard*",
+        "treasure pile*",
+        "gold coins",
+        "cavern*",
+        "mountain hall*",
+        "wyrm*",
+        "sleeping dragon",
+        "pile of gold",
+        "jewel*",
+        "riches"
+      ]
+    },
+    {
+      "id": "tower",
+      "label": "a wizard's tower study",
+      "examples": [
+        "shelves of spellbooks and bubbling glass flasks",
+        "a telescope poking out of a round window at the stars",
+        "a stuffed owl, a skull and a crystal ball on the desk",
+        "a spiral staircase winding up out of the room"
+      ],
+      "words": [
+        "wizard s tower",
+        "tower study",
+        "wizard s study",
+        "spellbook*",
+        "grimoire*",
+        "alchemy",
+        "alchemist*",
+        "laboratory",
+        "crystal ball",
+        "observatory",
+        "potion*",
+        "magic scroll*"
+      ]
+    },
+    {
+      "id": "throne",
+      "label": "a castle throne room",
+      "examples": [
+        "a tall carved throne at the top of red-carpeted steps",
+        "banners hanging between stone pillars",
+        "courtiers and knights lined up along the walls",
+        "a jester juggling beside the throne"
+      ],
+      "words": [
+        "throne*",
+        "castle",
+        "king",
+        "queen",
+        "royal court",
+        "courtier*",
+        "banquet hall",
+        "great hall",
+        "royal banner*",
+        "jester*",
+        "audience chamber",
+        "crown*"
+      ]
+    },
+    {
+      "id": "forestroad",
+      "label": "an enchanted forest road",
+      "examples": [
+        "a winding dirt road under huge twisted trees",
+        "glowing mushrooms and will-o'-the-wisps in the undergrowth",
+        "a signpost pointing in three directions at once",
+        "a talking owl watching from a branch"
+      ],
+      "words": [
+        "forest*",
+        "woods",
+        "woodland*",
+        "enchanted",
+        "road",
+        "forest path*",
+        "forest trail*",
+        "glade",
+        "forest clearing",
+        "signpost*",
+        "mushroom*",
+        "will-o -the-wisp*"
+      ]
+    },
+    {
+      "id": "campfire",
+      "label": "a campfire under the stars",
+      "examples": [
+        "adventurers on bedrolls around a crackling fire",
+        "a pot of stew bubbling over the coals",
+        "a sentry leaning on a spear at the edge of the firelight",
+        "glowing eyes in the dark beyond the trees"
+      ],
+      "words": [
+        "campfire*",
+        "camp",
+        "camping",
+        "bedroll*",
+        "fireside",
+        "night watch",
+        "starry",
+        "starlit",
+        "embers",
+        "tent",
+        "tents",
+        "wilderness"
+      ]
+    },
+    {
+      "id": "mountainpass",
+      "label": "a stone bridge on a mountain pass",
+      "examples": [
+        "a narrow stone bridge over a bottomless chasm",
+        "snow-capped peaks and swirling clouds all around",
+        "a lone guardian blocking the far end",
+        "a rope bridge swaying on the next ridge"
+      ],
+      "words": [
+        "mountain pass",
+        "mountain*",
+        "stone bridge*",
+        "chasm",
+        "gorge",
+        "cliff*",
+        "ravine",
+        "mountain peak*",
+        "summit",
+        "snowy",
+        "rope bridge*",
+        "abyss"
+      ]
+    },
+    {
+      "id": "market",
+      "label": "a market town square",
+      "examples": [
+        "striped stalls selling apples, swords and potions",
+        "a stone fountain in the middle of a cobbled square",
+        "a town crier ringing a bell on a crate",
+        "a pickpocket slipping through the crowd"
+      ],
+      "words": [
+        "marketplace",
+        "market square",
+        "market day",
+        "bazaar",
+        "town square",
+        "village",
+        "town",
+        "market stall*",
+        "merchant*",
+        "shopkeeper*",
+        "cobble*",
+        "town crier"
+      ]
+    },
+    {
+      "id": "wizardschool",
+      "label": "a wizard school's great hall",
+      "examples": [
+        "long tables of students in robes and pointed hats",
+        "floating candles under a vaulted ceiling",
+        "a stern professor at a lectern with a wand",
+        "a classroom of feathers and frogs levitating badly"
+      ],
+      "words": [
+        "wizard school",
+        "magic school",
+        "academy",
+        "school of magic",
+        "classroom*",
+        "lecture hall*",
+        "professor*",
+        "student*",
+        "apprentice*",
+        "wand*",
+        "dormitor*",
+        "spell class*"
+      ]
+    },
+    {
+      "id": "tabletop",
+      "label": "the tabletop: players around a table with dice and minis",
+      "examples": [
+        "friends around a kitchen table covered in dice and character sheets",
+        "painted miniatures on a gridded battle map",
+        "a game master peering over a folding screen",
+        "snacks, rulebooks and a tower of rolled dice"
+      ],
+      "words": [
+        "tabletop",
+        "dice",
+        "d20",
+        "die roll*",
+        "character sheet*",
+        "miniature*",
+        "minis",
+        "game master",
+        "dungeon master",
+        "rulebook*",
+        "battle map",
+        "game night"
+      ]
+    },
+    {
+      "id": "fortress",
+      "label": "the dark lord's fortress gate",
+      "examples": [
+        "a black iron gate in a wall of jagged stone",
+        "spiked towers under a stormy red sky",
+        "rows of helmeted guards on the battlements",
+        "a single burning window at the top of the tallest tower"
+      ],
+      "words": [
+        "fortress*",
+        "dark lord*",
+        "dark tower",
+        "citadel",
+        "stronghold",
+        "fortress gate*",
+        "iron gate*",
+        "battlement*",
+        "rampart*",
+        "siege",
+        "overlord*",
+        "castle keep"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "registry office",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "guild office",
+      "guild registry",
+      "guild desk",
+      "adventurers' guild desk",
+      "quest registration",
+      "tax office",
+      "tax collector's office",
+      "counting house",
+      "treasury office",
+      "permit office",
+      "licensing office",
+      "customs house",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "control room",
+      "console*",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "corporate tower"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "tax form*",
+      "tax return*",
+      "tithe form*",
+      "guild dues",
+      "membership form*",
+      "quest permit*",
+      "adventuring licen*",
+      "liability waiver*",
+      "loot receipt*",
+      "incident report*",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "sign-off sheet*"
+    ]
+  }
+}
