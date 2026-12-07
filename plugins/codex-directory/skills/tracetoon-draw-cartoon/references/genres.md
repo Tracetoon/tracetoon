@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `cyberpunk`: Cyberpunk
+
+- **Setting:** cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic
+- **Archetypes:** netrunners, street samurai, fixers, androids, rogue AIs and drones from the archetype guide
+- **Props that carry the PR's words:** giant neon shop sign; jacked-in deck with cables; holo billboard; ICE wall drawn as a glowing grid; fixer's job board; corporate tower logo shape
+- **Joke hooks:** the firewall is one sleepy guard; the heroic hack is a typo fix; the implant needs a reboot; the ICE wall is a rate limit; the memory implant serves yesterday's cache; the decoy android is a test double; the trace countdown is a CI timeout; the rogue AI only wanted its tests to pass
+- **Styles that suit it:** `cyberpunk-retro`, `cyberpunk-anime`, `cyberpunk-modern`
+- **Cast:** generated from an archetype guide of 101 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (retro `cyberpunk-retro`, anime `cyberpunk-anime`, modern `cyberpunk-modern`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -131,10 +141,6 @@ that genre's data files with its own manifest and any files it adds.
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `cyberpunk` (Cyberpunk): cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic; a generated cast from 101 archetypes; styles `cyberpunk-retro`, `cyberpunk-anime`, `cyberpunk-modern`.
 
 Classic one-file genres awaiting conversion:
 

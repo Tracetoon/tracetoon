@@ -1,8 +1,8 @@
 ---
 id: cyberpunk
 name: Cyberpunk
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic
 audience: a long-time cyberpunk reader, player and anime fan
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
