@@ -15,6 +15,18 @@ This page is the plan for converting them, one at a time.
 | `space-opera` | archetypes, casting, presentation, memes, settings, staples | by the lead's era: `space-modern`, `space-classic` |
 | `anime-fantasy` | archetypes, casting, presentation, memes, settings, staples, scenes | `anime-fantasy` (style mix) |
 | `anime-scifi` | archetypes (100 people, 30 mecha), casting, presentation, memes, settings, staples | by the lead's era: `anime-scifi-retro`, `anime-scifi-nineties`, `anime-scifi-modern` |
+| `developer-humor` | full package (119 archetypes, tools cast as coworkers, the business side as the heel) | style mix: `developer-strip`, `dev-office-strip`, `dev-flat-vector`, `dev-stick-figure` |
+| `anime-shounen` | full package (B and C-tier cast, no recurring main cast of the top series) | by the lead's era: `shounen-classic`, `shounen-modern` |
+| `anime-magical-girls` | full package (mascots and monsters cast like characters) | by the lead's era: `magical-girl-classic`, `magical-girl-modern` |
+| `superhero` | full package (B and C-tier heroes, original costumes and insignia) | by the lead's era: `superhero-silver`, `superhero-bronze`, `superhero-modern` |
+| `fantasy-quest` | full package (creatures cast like characters, the tabletop session) | by the lead's era: `fantasy-classic`, `fantasy-modern` |
+| `cyberpunk` | full package (Western and anime cyberpunk, machines as characters) | by the lead's era: `cyberpunk-retro`, `cyberpunk-anime`, `cyberpunk-modern` |
+| `noir-detective` | full package (animal detectives and toons) | by the lead's era: `noir-classic`, `noir-neo` |
+| `caper` | full package (spy and heist; gadget cars and henchmen as characters) | by the lead's era: `caper-sixties`, `caper-modern` |
+| `retro-rpg` | full package (no series logos, insignia or capture balls) | by the lead's era: `retro-eightbit`, `retro-sixteenbit` |
+| `pirates` | lighter package, weight 0.5 | by the lead's era: `pirates-golden`, `pirates-modern` |
+| `wild-west` | lighter package, weight 0.5 | by the lead's era: `western-classic`, `western-spaghetti` |
+| `post-apocalyptic` | lighter package, weight 0.5 | by the lead's era: `wasteland-eighties`, `wasteland-modern` |
 
 ## The bar for `status: ready`
 
@@ -37,6 +49,13 @@ conversion's own evidence.
    one-file predecessor (or the current release) overall, without losing on
    about-the-PR.
 
+The twelve genres converted in December 2026 met 5 and 6 a different way, at the
+user's request: candidate pages drawn on real PRs (every era's look shown) went to
+a human review page, and each genre was voted ready there, after one rework round
+for five of them (no recurring main cast of the top series, no series insignia,
+developer humor's four looks). The human vote stood in for the style probe and the
+benchmark round; no comicbench score is claimed for them.
+
 ## How a conversion goes
 
 1. **Research** the genre's works: archetypes (leads, companions, world
@@ -55,26 +74,13 @@ The space opera rebuild is the worked example (comicbench write-ups
 
 ## Backlog
 
-Unranked for now: the order is the user's call. Ids that a genre absorbed keep
-working as pins and in comic history through its `replaces`.
-
-| Genre | Notes | Weight |
-| --- | --- | --- |
-| `developer-humor` | New. Developer humor strips and the jokes developers share, mirroring the audience (as the Tracetoon homepage does); a clean modern look, never stick figures. Absorbs `everyday`. | 1 |
-| `anime-shounen` | New. Battle and adventure shounen (pirate crews, ninjas, spirit swordsmen, tournament fighters, hero academies); excludes what the other anime genres cover. | 1 |
-| `anime-magical-girls` | New. Magical girl anime and manga; excludes what the other anime genres cover. | 1 |
-| `superhero` | Western capes and teams, golden age to modern; era styles likely. | 1 |
-| `fantasy-quest` | Western sword and sorcery, the counterpart to `anime-fantasy`. Absorbs `dungeon-crawl`. | 1 |
-| `cyberpunk` | Western and anime cyberpunk together (kept out of `anime-scifi`). | 1 |
-| `noir-detective` | Hard-boiled and neo-noir. | 1 |
-| `caper` | Spy and heist capers. Merges `heist` and `spy-thriller`. | 1 |
-| `retro-rpg` | 8/16-bit video game worlds. | 1 |
-| `pirates` | High-seas adventure; less source material, so fewer turns. | 0.5 |
-| `wild-west` | Frontier westerns; less source material, so fewer turns. | 0.5 |
-| `post-apocalyptic` | Wasteland road stories; less source material, so fewer turns. | 0.5 |
+Empty: every built-in genre is ready. A new genre starts here as a one-file
+`genre.md` with `status: backlog` and follows the conversion above. Ids that a
+genre absorbed keep working as pins and in comic history through its `replaces`.
 
 **Absorbed by ready genres:** `mecha` and `kaiju` by `anime-scifi`;
-`mission-control` by `space-opera`.
+`mission-control` by `space-opera`; `everyday` by `developer-humor`; `dungeon-crawl`
+by `fantasy-quest`; `heist` and `spy-thriller` by `caper`.
 
 **Dropped:** `time-travel` and `haunted-house` (low value for PR comics). A
 repo that pinned one now gets it as a custom genre phrase.
