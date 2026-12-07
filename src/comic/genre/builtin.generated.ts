@@ -31,6 +31,12 @@ import f3_3 from '../../../genres/anime-shounen/staples.json' with { type: 'json
 import f3_4 from '../../../genres/anime-shounen/memes.json' with { type: 'json' };
 import f3_5 from '../../../genres/anime-shounen/presentation.json' with { type: 'json' };
 import m4 from '../../../genres/caper/genre.md' with { type: 'text' };
+import f4_0 from '../../../genres/caper/archetypes.json' with { type: 'json' };
+import f4_1 from '../../../genres/caper/casting.json' with { type: 'json' };
+import f4_2 from '../../../genres/caper/settings.json' with { type: 'json' };
+import f4_3 from '../../../genres/caper/staples.json' with { type: 'json' };
+import f4_4 from '../../../genres/caper/memes.json' with { type: 'json' };
+import f4_5 from '../../../genres/caper/presentation.json' with { type: 'json' };
 import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
 import f5_0 from '../../../genres/cyberpunk/archetypes.json' with { type: 'json' };
 import f5_1 from '../../../genres/cyberpunk/casting.json' with { type: 'json' };
@@ -84,7 +90,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-magical-girls', manifest: m1, files: { 'archetypes.json': f1_0, 'casting.json': f1_1, 'settings.json': f1_2, 'staples.json': f1_3, 'memes.json': f1_4, 'presentation.json': f1_5 } },
   { dir: 'anime-scifi', manifest: m2, files: { 'archetypes.json': f2_0, 'casting.json': f2_1, 'settings.json': f2_2, 'staples.json': f2_3, 'memes.json': f2_4, 'presentation.json': f2_5 } },
   { dir: 'anime-shounen', manifest: m3, files: { 'archetypes.json': f3_0, 'casting.json': f3_1, 'settings.json': f3_2, 'staples.json': f3_3, 'memes.json': f3_4, 'presentation.json': f3_5 } },
-  { dir: 'caper', manifest: m4, files: {  } },
+  { dir: 'caper', manifest: m4, files: { 'archetypes.json': f4_0, 'casting.json': f4_1, 'settings.json': f4_2, 'staples.json': f4_3, 'memes.json': f4_4, 'presentation.json': f4_5 } },
   { dir: 'cyberpunk', manifest: m5, files: { 'archetypes.json': f5_0, 'casting.json': f5_1, 'settings.json': f5_2, 'staples.json': f5_3, 'memes.json': f5_4, 'presentation.json': f5_5 } },
   { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },
   { dir: 'fantasy-quest', manifest: m7, files: { 'archetypes.json': f7_0, 'casting.json': f7_1, 'settings.json': f7_2, 'staples.json': f7_3, 'memes.json': f7_4, 'presentation.json': f7_5 } },
