@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 14 below. The
-1 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 15 below. The
+0 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -197,6 +197,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 60 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (golden `pirates-golden`, modern `pirates-modern`) in `assignedStyle`.
 
+## `post-apocalyptic`: Wasteland
+
+- **Setting:** the wasteland after the fall, played as adventure comedy: a convoy on a broken highway, a scrap fort, a vault door opening, a trading post, a ruined mall, an oasis, drawn as a wasteland comic
+- **Archetypes:** road warriors, scrap tinkerers, traders, vault dwellers, war rigs and robots from the guide
+- **Props that carry the PR's words:** spray-painted road sign; barter board; salvage crate stencil; radio scanner; vault door number drawn big; steering wheel on a pole
+- **Joke hooks:** the last working build is guarded like water; a relic from the old world is a README; trading for one passing test; the legacy system still running after centuries; the war rig runs on duct tape and one patch; the vault door opens on the wrong branch; the radio signal is a webhook from far away; the old-world vending machine still works if you kick it right
+- **Styles that suit it:** `wasteland-eighties`, `wasteland-modern`
+- **Cast:** generated from an archetype guide of 61 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (eighties `wasteland-eighties`, modern `wasteland-modern`) in `assignedStyle`.
+
 ## `retro-rpg`: Retro video game
 
 - **Setting:** an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic
@@ -244,4 +254,4 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
-- `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
+

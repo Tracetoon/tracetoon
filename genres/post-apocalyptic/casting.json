@@ -1,0 +1,217 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} animal or small-robot sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "machine_cap",
+      "count": {
+        "ids_in": "machine_ids"
+      },
+      "message": "This preset prefers at most {cap} vehicles or robots on the page; found {count}.",
+      "coverage": "machine_count"
+    }
+  ],
+  "preset_weights": {
+    "convoy_run": 2,
+    "scrap_fort": 2,
+    "vault_door": 2,
+    "trading_post": 2,
+    "ruined_mall": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Tone: comic adventure, never despair. The wasteland is sunny, dusty and funny: no gore, no corpses, no cannibalism, no starvation, no real-world disasters and no nuclear horror imagery (no mushroom clouds, bombs, radiation burns or sickness). The old world's relics are funny: a toaster worshipped as an idol, a parking meter mistaken for a helmet, a shopping trolley used as a chariot."
+    },
+    {
+      "note": "Comic combat is welcome and nobody gets hurt: vehicles crash into scrap piles and everyone climbs out dusty and arguing; boomerangs, nets, lassos, harpoons and beam swords hit tyres, ropes, machines and props, never people. No real firearms are aimed at anyone."
+    },
+    {
+      "note": "Warlords, raiders and enforcers are comic: their menace is speeches, posters, pomp and spectacularly bad driving. No captives in chains, no cruelty, and they end the comic outwitted, never hurt."
+    },
+    {
+      "note": "Romance stays off for everyone; partners in the source works become friends, rivals and crewmates here."
+    },
+    {
+      "note": "Signature designs are nods, not copies: each cast character, vehicle, robot or creature shows one or two family cues from its presentation (a single shoulder pauldron, a blower through the bonnet, stacked engines on an armoured tanker, a box robot with binocular eyes, a hovering butler, a two-headed cow, a jumpsuit with a big number) in its own invented colours and markings; never one work's exact costume, vehicle, robot, mascot or complete colour scheme, and never the thumbs-up shelter mascot."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (a boomerang throw, a ram, a lasso, a roar) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A child or teen needs an adult on the page (a drifter, a mechanic, a survivalist, a medic); they stay out of harm and romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several drivers and pilots: give one the wheel and the others a different job in this story (the roof, the map, the winch, the radio) so their beats differ."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "machine",
+            "vehicle"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast vehicle or robot is a character with its own goal and signature move: draw it at its true scale (a monster truck dwarfs a person, a cleanup robot is knee-high), give it one beat where its will matters (it refuses, it insists, it saves the day), and keep a person on the page with it."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "vehicle"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two vehicles: give each a clearly different silhouette, colour and job (one hauls, one chases) and one beat where they race, collide harmlessly or team up."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "creature"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast animal is never hurt and never in real danger; it does its signature move and gets the last look in a panel."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "N07",
+            "N12",
+            "N18"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Crowds come in threes: draw at most three raiders, herd robots or zombies, and nobody is hurt, bitten or trampled; zombies stay slapstick, never gory."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "rig_needs_tanker",
+      "main": "M12",
+      "supporter": {
+        "ids_any": [
+          "P13"
+        ]
+      },
+      "message": "The rig driver's story is the armoured tanker she smuggles off-route: cast P13 beside M12."
+    },
+    {
+      "rule": "barbarian_needs_friend",
+      "main": "M02",
+      "supporter": {
+        "ids_any": [
+          "P03",
+          "P04"
+        ]
+      },
+      "message": "The barbarian's wrong names need a friend who knows better or one who roars along: cast P03 or P04 beside M02."
+    },
+    {
+      "rule": "astronaut_needs_ape",
+      "main": "M07",
+      "supporter": {
+        "ids_any": [
+          "P05",
+          "N04"
+        ]
+      },
+      "message": "The stranded astronaut needs an ape to lecture about the old world: cast P05 or N04 with M07."
+    },
+    {
+      "rule": "rules_need_rulebreaker",
+      "main": "M16",
+      "supporter": {
+        "ids_any": [
+          "P18",
+          "P21",
+          "P22"
+        ]
+      },
+      "message": "The rule-list survivor needs a braver companion who ignores the rules: cast P18, P21 or P22 beside M16."
+    },
+    {
+      "rule": "teen_hero_needs_adult",
+      "main": "M08",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P04",
+          "P06",
+          "P07"
+        ]
+      },
+      "message": "The teen junk hero needs an adult on the page: cast P01, P04, P06 or P07 beside M08."
+    },
+    {
+      "rule": "burrow_kid_needs_adult",
+      "main": "M19",
+      "supporter": {
+        "ids_any": [
+          "P21",
+          "P23",
+          "P24"
+        ]
+      },
+      "message": "The burrow kid is a teen and needs an adult on the page: cast P21, P23 or P24 beside M19."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "eighties": "wasteland-eighties",
+    "modern": "wasteland-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}
