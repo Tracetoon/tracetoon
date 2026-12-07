@@ -270,16 +270,17 @@
     },
     "M09": {
       "base": "human",
-      "presentation": "A scrawny, scruffy adult wizard with a straggly ginger beard and very long skinny legs, caught mid-sprint in sandals. He wears a tattered, faded moss-green robe with a ragged hem and a battered floppy pointed hat with the word WIZARD sewn on in big, crooked white letters, the last letter hanging loose by a thread.",
+      "presentation": "A scrawny, scruffy adult wizard with a straggly ginger beard and very long skinny legs, caught mid-sprint in sandals. He wears a tattered, faded moss-green robe with a ragged hem and a battered floppy pointed hat patched with big crooked white stars and a moon, one star hanging loose by a thread.",
       "notOnPage": [
         "a large wooden chest running on dozens of little legs right behind him (another archetype; cast separately)",
         "the misspelling 'Wizzard' on the hat (one wizard's exact hat)",
         "a tall blue star-covered hat with a white beard (a classic mentor wizard)",
         "a magic wand that actually works",
         "anyone hurt",
-        "a tattered red robe with a pointed hat spelling its word in silver sequins (one wizard's exact look)"
+        "a tattered red robe with a pointed hat spelling its word in silver sequins (one wizard's exact look)",
+        "a hat with a word sewn or lettered on it"
       ],
-      "look": "Design recipe: scrawny ginger-bearded wizard mid-sprint on long skinny legs, tattered faded moss-green robe, battered pointed hat with WIZARD sewn on crookedly.",
+      "look": "Design recipe: scrawny ginger-bearded wizard mid-sprint on long skinny legs, tattered faded moss-green robe, battered pointed hat patched with crooked stars and a moon.",
       "core": "A failed wizard who never mastered a single spell is nonetheless the great survivor of every disaster, because his one real talent is running away at extraordinary speed, usually in the direction where the plot needs him.",
       "variants": [
         "Expelled wizard in a tattered robe who is followed everywhere by a loyal walking chest",
