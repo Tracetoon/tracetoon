@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.61",
-  "buildId": "3a6358cfea01863031f8ed93952d51bbe0e6e1749941ae5045bcd218ca073ee3",
+  "version": "1.0.0-rc.62",
+  "buildId": "259f028550e4e4688f9d94e65fa19d680070e24ba410f3032c3f2838fafbd604",
   "artifact": {
-    "runId": 47614925656,
-    "id": 15973620931,
-    "name": "tracetoon-candidate-084e740851e26b7a6060d04629a6e2b4d73cfd71-attempt-1",
-    "digest": "sha256:18221a0a700c974ba52266f9fc18ca9ea6cb8bba36f0fc60d799b7e1a639a0ec"
+    "runId": 47730894608,
+    "id": 16021733685,
+    "name": "tracetoon-candidate-2cf5f8f3cfe921fa6634bdaf44d98185ccd54f0f-attempt-1",
+    "digest": "sha256:88a347e6bed32afbcd610b3a410dff09c56a123a46da803cdfe2380b76d4bc85"
   },
   "expected": {
-    "manifestSha256": "7fe72fb0a8aeffe246f97707773c216aa7b5d08e0ad1b8a479fd3471b4d0f644",
-    "checksumsSha256": "7d748471ce4143aa6e75bc99496b553de899ef578b9be5daedafc5ee88270298",
-    "windowsSha256": "67068ceaa9dbfcd55e82159b0d0fdbfd19cb1460da99455ccbe95e1f7e1099d9",
-    "bundleSha256": "457a5c99d1fc69ae5c23a4ad6f14ea11861ad5a5b2c34716f5e2256f9f96717e"
+    "manifestSha256": "8c48aac55e8849f85f19f4d676829ba415e92e65dff426a895b6b029e01224fa",
+    "checksumsSha256": "096ccd311304da1060d53b7c5df8f79a7dbaf378f61d7d51b2a985688c398a33",
+    "windowsSha256": "9c23783bd5cb2671717acf7262bbf7266e29d9bca56d17bc7710430b25a66ab2",
+    "bundleSha256": "0c2ef78dd1ca37e263f86bbf7b46c5ff3c71be3e07406a88ece582d4302360d0"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-06T06:03:16.000Z",
-    "reason": "The user asked to cut rc.61 once the release layout, release hook and comic retry changes merged. The release carries 5 pull requests merged since v1.0.0-rc.60: Anime sci-fi: a full genre package that replaces the one-file mecha genre (#288); Genre backlog: caper and developer-humor merges, two drops, two new anime genres and rotation weights (#292); Release PRs: list each PR once, and drop group headings for small releases (#289); Advise release mode on release commands: skill guidance and a PreToolUse hint (#290); Comic loop: one concept retry when the selected joke falls flat (#291). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-07T02:00:19.000Z",
+    "reason": "The user asked to cut rc.62 for the comic retry tie-breaker. The release carries 1 pull request merged since v1.0.0-rc.61: Comic concept retry: break a split comparison with the observer's scores (#295). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
