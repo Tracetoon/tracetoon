@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `developer-humor`: Developer humor
+
+- **Setting:** a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session, a hackathon
+- **Archetypes:** developers, reviewers, product people and personified tools from the archetype guide
+- **Props that carry the PR's words:** giant sticky note; standup board; big glowing monitor; the launch-day slide deck; pull request page on a wall screen; on-call pager held up; the big deploy button
+- **Joke hooks:** it works on my machine; it was the cache all along; sure, let's deploy on Friday; the sales VP already sold the feature that does not exist; the flaky test passes only when someone watches; the build server has moods; the code review nitpicks a comment and approves the bug; the AI assistant agrees with every correction
+- **Styles that suit it:** `developer-strip`, `dev-office-strip`, `dev-flat-vector`, `dev-stick-figure`
+- **Cast:** generated from an archetype guide of 119 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style mix:** `developer-strip` 3, `dev-office-strip` 3, `dev-flat-vector` 2, `dev-stick-figure` 2; each comic's style is assigned in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -148,7 +158,6 @@ Classic one-file genres awaiting conversion:
 - `anime-shounen` (Shounen anime): battle and adventure shounen: a training ground, a tournament arena, a pirate crew's ship, a ninja village, a spirit swordsmen's battlefield, drawn as shounen manga; styles `shonen-action`, `manga-ink`, `chibi-anime`, `webtoon`.
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `cyberpunk` (Cyberpunk): neon alleys, rain-slick rooftops, back-room netrunner dens; styles `noir`, `manga-ink`, `webtoon`.
-- `developer-humor` (Developer humor): a developer's working life: a standup, a code review, an on-call night, a deploy gone sideways, a pairing session; styles `webcomic`, `sunday-strip`, `yonkoma`.
 - `fantasy-quest` (Fantasy quest): a road through enchanted woods, a castle gate, a wizard tower, torchlit dungeon corridors, a boss chamber; styles `fantasy-adventure`, `euro-humor`, `shonen-action`.
 - `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.

@@ -201,6 +201,69 @@ export const STYLES: Style[] = [
     moods: ['gag', 'everyday', 'relatable', 'small fix'],
     lettering: 'friendly hand-lettered balloons',
   },
+  // Developer humor's house look (genre.md styleMix): the Tracetoon homepage comics, so
+  // readers see themselves; never the stick figures many developer strips use.
+  {
+    id: 'developer-strip',
+    name: 'Developer humor strip',
+    family: 'webcomic',
+    prompt:
+      'modern developer humor comic page, thick confident black outlines with rounded ends, bright cel-shaded color with one hard shadow tone, very expressive cartoon faces with big eyes, wide grins, gritted teeth and sweat drops, real proportions slightly stylized with big heads and hands, no stick figures, everyday developer gear drawn large and readable: laptops, hoodies, headphones, mugs, sticky notes and big glowing monitors, each panel on one bright flat color field with radiating burst lines behind the reaction, simple desks and rooms in thinner line behind the characters',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'deadpan', 'everyday', 'developer-humor'],
+    lettering:
+      'bold rounded hand lettering in white balloons with thick black borders, cream caption boxes with big hand-lettered titles, words on screens, sticky notes and signs lettered large, punchy sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one bright flat color field with a few radiating burst lines, kept sharp',
+      detailed: 'Detailed desk and room in thinner line that stays quieter than the characters',
+    },
+  },
+  // Developer humor's style mix also draws three developer-comic looks (genre.md styleMix).
+  {
+    id: 'dev-stick-figure',
+    name: 'Stick-figure dev strip',
+    family: 'webcomic',
+    prompt:
+      'stick-figure webcomic page: every character, whatever the script describes, is drawn as a stick figure with a plain round circle head, single black lines for the body, arms and legs, and dot eyes, and each description becomes at most one bold accessory drawn large (a beard, a tie, a headset, a hood, a mug), never clothes, hairstyles and shading on a body; machines and props as plain line drawings (a laptop, a server rack, a whiteboard); plain white panels with thin black borders, lots of empty white space, black ink with one accent color, deadpan timing with a quiet beat before the punchline',
+    palettes: ['bw-accent'],
+    moods: ['deadpan', 'dry humor', 'gag', 'developer-humor'],
+    lettering:
+      'neat hand-lettered text near each speaker with a short tail line, plain white balloons with thin borders, a short hand-lettered title above the strip',
+    backgrounds: {
+      soft: 'Plain white background behind the figures, kept sharp',
+      detailed: 'A few plain line objects behind the figures, the rest left white',
+    },
+  },
+  {
+    id: 'dev-office-strip',
+    name: 'Office newspaper strip',
+    family: 'newspaper',
+    prompt:
+      'classic newspaper office comic strip in thin even black ink with no shading, pale flat colors (beige, pale blue, pale yellow) on white, every character drawn as an exaggerated deadpan cartoon with an oversized head, a small body, an odd hair shape and half-lidded eyes, plain cubicle partitions, meeting tables and desk monitors behind them, stiff poses, small mouths, the punchline delivered without expression in the last panel',
+    palettes: ['full-color', 'limited'],
+    moods: ['deadpan', 'satire', 'dry humor', 'developer-humor'],
+    lettering:
+      'hand-lettered all-caps dialogue in simple white balloons, the last panel line kept the shortest, words on whiteboards and memos lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a plain cubicle wall in one flat pale color, kept sharp',
+      detailed: 'Plain office furniture in thin even line that stays quieter than the characters',
+    },
+  },
+  {
+    id: 'dev-flat-vector',
+    name: 'Flat vector dev comic',
+    family: 'webcomic',
+    prompt:
+      'flat vector developer webcomic page, clean geometric shapes with no outlines, flat pastel colors with soft single-tone shadows, simple expressive faces with dot eyes and big mouths, rounded friendly characters, glowing laptop and monitor screens as bright color blocks, tidy minimal offices and server rooms, generous white margins between panels',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'dry humor', 'developer-humor'],
+    lettering:
+      'clean rounded lettering in white balloons, short punchy lines, a bold caption box for the title, words on screens and sticky notes lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat pastel color field, kept sharp',
+      detailed: 'Minimal flat office shapes behind the characters, quieter than the figures',
+    },
+  },
   {
     id: 'editorial-cartoon',
     name: 'Editorial cartoon',
