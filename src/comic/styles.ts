@@ -473,6 +473,53 @@ export const STYLES: Style[] = [
       'speed-lines': 'Speed lines behind the characters, ruled straight and clean, the figures kept sharp',
     },
   },
+  // Cyberpunk's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'cyberpunk-retro',
+    name: 'Retro cyberpunk comic',
+    family: 'american',
+    prompt:
+      '1980s and early 1990s cyberpunk comic book page, gritty brush-and-pen inks with heavy blacks and crosshatched shadows, hard-edged realistic figures with no caricature, flat process coloring in hot magenta, electric cyan and sodium orange over deep blue-black, neon light drawn as flat bright halos, rain in ruled ink lines, towering cluttered cityscapes with huge signs and hanging cables behind the figures, chrome drawn with bold white highlights',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'noir', 'retro', 'tense', 'cyberpunk'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, boxy green-on-black caption boxes, words in the scene lettered large on neon signs, shop shutters and corporate towers, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat dark color field with a few neon signs drawn as bright shapes',
+      detailed: 'Detailed city background in gritty ink and flat printed color',
+    },
+  },
+  {
+    id: 'cyberpunk-anime',
+    name: 'Anime cyberpunk',
+    family: 'manga',
+    prompt:
+      '1990s cel anime cyberpunk drawn as a comic page, crisp fine black lines, flat cel colors with one hard shadow tone and sharp highlights, moody palettes of teal, violet and amber with neon pink accents, realistic proportions and serious faces with smaller eyes, dense city towers, cables and machinery in thinner line behind the characters, glowing screens and signs, motorcycle light trails streaking across the panel',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'anime', 'noir', 'tense', 'cyberpunk'],
+    lettering:
+      'clean anime-style balloons with thin borders, small caption boxes, words in the scene lettered large on neon signs, warning stencils and building screens, bold hand-drawn sound effects in the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      'speed-lines': 'Light-trail speed lines behind the characters in neon colors, the figures kept sharp',
+    },
+  },
+  {
+    id: 'cyberpunk-modern',
+    name: 'Modern cyberpunk comic',
+    family: 'american',
+    prompt:
+      'modern cyberpunk comic book art, confident clean black ink outlines with heavier outer contours, realistic anatomy and expressive faces, no caricature, digital coloring with hard-edged cel shadows and glowing neon rim light in magenta, cyan and yellow, chrome implants with sharp bright highlights, rain-slick streets reflecting signs, dense city sets in thinner desaturated line behind the figures, dynamic action poses with bold ruled speed lines and impact bursts',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'noir', 'tense', 'epic', 'cyberpunk'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, glitchy digital caption boxes, words in the scene lettered large on neon signs, holo billboards and shop shutters, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat dark color, kept sharp, no blur',
+      detailed: 'Detailed city background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight in a neon color, the figures kept sharp',
+    },
+  },
   {
     id: 'fantasy-adventure',
     name: 'Fantasy adventure comic',
