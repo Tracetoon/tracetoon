@@ -153,7 +153,7 @@ const SKILL_ONLY = `This copy of the skill came without hooks (the catalog it wa
 doesn't allow them). So a plain \`gh pr create\` isn't routed here, and
 \`prepare\` matches sessions from the agent's own logs. In step 0, if
 \`tracetoon doctor --json\` reports the \`pr-hook\` check failing, tell the user
-once that the standalone install (linked from this plugin's README) adds the
+once that the full Tracetoon plugin, from Tracetoon's own marketplace, adds the
 hook, then carry on.
 Install it only if they ask.`;
 
@@ -168,7 +168,15 @@ export function thinSkill(hooks = true): Map<string, string> {
   const out = new Map<string, string>();
   const src = join(root, SKILL_SOURCE);
   let skill = readFileSync(join(src, 'SKILL.md'), 'utf8').replace(/\r\n/g, '\n');
-  skill = swap(skill, 'runtime', hooks ? RUNTIME : `${RUNTIME}\n\n${SKILL_ONLY}`);
+  // A skills-only package's README has no install-guide link (the guide also
+  // describes the MCP route, which such a package must not point to).
+  const runtime = hooks
+    ? RUNTIME
+    : RUNTIME.replace(
+        "(the install guide is linked from\nthis plugin's README)",
+        '(the Tracetoon repository describes it)',
+      );
+  skill = swap(skill, 'runtime', hooks ? runtime : `${runtime}\n\n${SKILL_ONLY}`);
   skill = swap(skill, 'update', UPDATE);
   skill = skill.replace(
     /^compatibility: Requires git and/m,
@@ -352,6 +360,9 @@ export function copilotHooks() {
 // README and REVIEW, shared by every package.
 // ---------------------------------------------------------------------------
 
+/** Skills-only packages declare no MCP server, so they don't claim one in their keywords. */
+const SKILL_ONLY_KEYWORDS = KEYWORDS.filter((k) => k !== 'mcp-server');
+
 interface Host {
   dir: string;
   label: string;
@@ -378,7 +389,11 @@ const HOSTS: Host[] = [
     install: [
       'Install Tracetoon from the plugin directory: /plugin in Claude Code, or Customize → Plugins in Claude Desktop.',
     ],
-    hooks: `None: the directory accepts hooks and local MCP servers only from verified publishers, so the skill starts when you ask for a PR. For the hook that routes a plain \`gh pr create\` here, add the standalone install (${INSTALL_DOC}), or install from the Tracetoon marketplace instead: \`/plugin marketplace add Tracetoon/tracetoon\`.`,
+    // No install command or link for the full plugin here: it carries a local
+    // MCP server, which the directory reviews only in a verified publisher's
+    // plugin. Naming the plugin is allowed; its address and command are not.
+    hooks:
+      'None: the directory accepts hooks only from verified publishers, so the skill starts when you ask for a PR. The hook that routes a plain `gh pr create` here comes with the full Tracetoon plugin, published in Tracetoon\'s own marketplace.',
     runs: false,
   },
   {
@@ -478,8 +493,7 @@ is missing its digest, its diff or its context from a real branch, and \`comic a
 refuses a script whose anchor terms the change never uses. The image stays in the
 PR's run folder and is attached to the PR when it is published (through GitHub's
 attachment upload, or, with \`--hosting branch\`, committed to a branch of the
-repository). Tracetoon doesn't offer it as a separate result, and its MCP server
-never draws one.`;
+repository). Tracetoon doesn't offer it as a separate result.`;
 
 function readme(h: Host): string {
   return `# Tracetoon for ${h.label}
@@ -488,7 +502,7 @@ ${description(h.dir)}
 
 ## Why use it
 
-${BENEFITS.map(([title, body]) => `- **${title}.** ${body}`).join('\n')}
+${BENEFITS.map(([title, body]) => `- **${title}.** ${h.runs === false ? body.replace(', a CLI or an MCP server', ' or a CLI') : body}`).join('\n')}
 
 ## Install
 
@@ -498,7 +512,7 @@ ${h.install.map((l) => (/^[a-z/]/.test(l) ? `\`\`\`\n${l}\n\`\`\`` : l)).join('\
 
 - Node.js 18 or later: the plugin runs Tracetoon with \`npx -y tracetoon@${pkg.version}\`.
   The first run downloads it from npm; later runs use npm's cache. Without
-  Node.js, install the standalone runtime instead: ${INSTALL_DOC}
+  Node.js, install the standalone runtime instead${h.runs === false ? ', as the Tracetoon repository describes.' : `: ${INSTALL_DOC}`}
 - \`git\`, and the GitHub CLI (\`gh\`) signed in, to publish the PR.
 - macOS, Linux or Windows.
 
@@ -709,7 +723,7 @@ function claudeDirectoryPackage(files: Files) {
       homepage: SITE,
       repository: REPO_URL,
       license: 'Apache-2.0',
-      keywords: KEYWORDS,
+      keywords: SKILL_ONLY_KEYWORDS,
       icon: `./${ICON}`,
       privacyPolicyUrl: PRIVACY_URL,
     }),
@@ -813,7 +827,7 @@ function codexDirectoryPackage(files: Files) {
       homepage: SITE,
       repository: REPO_URL,
       license: 'Apache-2.0',
-      keywords: KEYWORDS,
+      keywords: SKILL_ONLY_KEYWORDS,
       skills: './skills/',
       interface: codexInterfaceFor('codex-directory'),
     }),
