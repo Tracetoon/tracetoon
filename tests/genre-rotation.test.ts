@@ -72,13 +72,14 @@ describe('genres take turns', () => {
   });
 
   test('a refreshed PR keeps its genre while it still takes turns', () => {
-    // Every ready genre but space opera was used recently, so space opera is next.
+    // Over the three shipped genres, every one but space opera was used recently, so space opera is next.
+    const catalog = GENRES.filter((g) => ['space-opera', 'anime-fantasy', 'anime-scifi'].includes(g.id));
     const history = [{ genre: 'anime-fantasy' }, { genre: 'anime-scifi' }];
-    expect(genreOptions([], { history })[0]!.id).toBe('space-opera');
-    expect(genreOptions([], { history, keep: 'anime-fantasy' })[0]!.id).toBe('anime-fantasy');
+    expect(genreOptions([], { history, catalog })[0]!.id).toBe('space-opera');
+    expect(genreOptions([], { history, catalog, keep: 'anime-fantasy' })[0]!.id).toBe('anime-fantasy');
     // A kept genre that left the rotation gives way to the next turn.
-    expect(genreOptions([], { history, keep: 'pirates' })[0]!.id).toBe('space-opera');
-    expect(genreOptions([], { history, keep: 'anime-fantasy', allowed: ['space-opera'] })[0]!.id).toBe('space-opera');
+    expect(genreOptions([], { history, catalog, keep: 'pirates' })[0]!.id).toBe('space-opera');
+    expect(genreOptions([], { history, catalog, keep: 'anime-fantasy', allowed: ['space-opera'] })[0]!.id).toBe('space-opera');
   });
 
   test('with no history, the first pick spreads evenly across seeds', () => {

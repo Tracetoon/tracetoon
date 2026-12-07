@@ -1,8 +1,8 @@
 ---
 id: caper
 name: Spy and heist caper
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 # Merged from the one-file heist and spy-thriller genres: old pins and comics naming them count as this genre.
 replaces:
   - heist
