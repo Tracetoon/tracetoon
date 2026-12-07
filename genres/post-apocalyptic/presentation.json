@@ -1,0 +1,1526 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "mutant": {
+      "bodyNote": "an upright two-armed, two-legged body whose described mutant features (giant size, an unusual skin tone, leathery skin) are drawn bold and clearly visible, nothing else added, with no sores, no wounds and no body horror",
+      "flagSpeciesWords": true
+    },
+    "humanoid animal": {
+      "bodyNote": "an upright two-armed, two-legged body with the described animal head, fur and features drawn bold and clearly visible, wearing only the clothes described",
+      "flagSpeciesWords": false
+    },
+    "android": {
+      "bodyNote": "a machine-made body with visible seams and panel lines at the neck, wrists and temples, exactly as described",
+      "flagSpeciesWords": false
+    },
+    "robot": {
+      "bodyNote": "exactly the machine body described, with no skin, no fur and no face unless described"
+    },
+    "vehicle": {
+      "bodyNote": "exactly the vehicle described, at its true scale beside people, with no face, no eyes and no mouth unless described"
+    },
+    "creature": {
+      "bodyNote": "an animal body exactly as described, at its natural scale, with no human face and no clothes beyond the described gear"
+    },
+    "zombie": {
+      "bodyNote": "a shambling human body with pale grey-green skin and blank cartoon eyes, exactly as described, with no wounds, no blood, no exposed bone and no rot",
+      "flagSpeciesWords": false
+    }
+  },
+  "speciesWords": [
+    "lizard*",
+    "reptilian",
+    "reptoid",
+    "saurian",
+    "insectoid",
+    "arachnoid",
+    "avian",
+    "birdman",
+    "fishman",
+    "amphibian",
+    "cephalopod",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "werewolf",
+    "beastman",
+    "beastmen",
+    "anthro",
+    "anthropomorphic",
+    "yeti",
+    "sasquatch",
+    "orc",
+    "goblin*",
+    "elf",
+    "elven",
+    "ghoul*",
+    "zombie*",
+    "undead"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "A lean, weathered adult drifter standing beside a dusty muscle car, in a sun-faded canvas driving jacket with one big scuffed metal pauldron strapped over the left shoulder only, fingerless gloves, goggles hanging round the neck and tall dusty boots. One hand grips a dented red jerrycan; a scruffy cattle dog sits at his heel. Squinting, unshaven, mouth set in a flat line.",
+      "notOnPage": [
+        "a black leather police jacket with a single left shoulder pauldron, a knee brace and a sawn-off shotgun, all together (one film hero's exact look)",
+        "a matte black muscle coupe with a supercharger and twin rear fuel tanks (one film hero's exact car)",
+        "a gun aimed at anyone",
+        "blood, scars, a leg in a cast",
+        "a metal muzzle mask over the mouth"
+      ],
+      "look": "Design recipe: lean weathered drifter, one big shoulder pauldron on the left, sun-faded canvas driving jacket, goggles at the neck, dented red jerrycan in hand, scruffy cattle dog at heel.",
+      "core": "A weathered loner drives the broken highways looking for nothing but fuel, gets talked into saving a settlement every single time, and leaves before anyone can thank him.",
+      "variants": [
+        "Grey-stubbled veteran driver who answers every question with a grunt",
+        "Wiry young drifter whose shoulder pauldron is two sizes too big",
+        "Broad-shouldered woman driver who trades fuel tips for directions but never gives her name"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Max_Rockatansky",
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "https://en.wikipedia.org/wiki/Waterworld",
+        "note: one body: the canvas-jacketed drifter; nods used: the single shoulder pauldron and the dog; the black leather police outfit, leg brace and shotgun are left out"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A towering, muscular adult barbarian with a wild dark mane, in a rough fur tunic slung over one shoulder, a wide leather belt, leather wrist cuffs and sandals laced to the knee, astride a shaggy brown horse. One fist raises a metal hilt blazing with a long humming blade of golden light. Behind him a rusted traffic light leans out of the sand.",
+      "notOnPage": [
+        "a fur-clad barbarian with a sun-yellow beam sword riding beside a lion-maned furry giant and a blonde princess sorceress, all together (one cartoon trio's exact look)",
+        "a horned helmet and a battle axe",
+        "a bare chest with no tunic",
+        "blood",
+        "a gun"
+      ],
+      "look": "Design recipe: towering barbarian with a wild mane, fur tunic over one shoulder, laced sandals, shaggy horse, metal hilt blazing into a golden beam blade.",
+      "core": "A big-hearted barbarian freedom fighter, born long after the fall, rides through the ruins with two loyal friends freeing villages from tyrants with a sword made of light, and gets the name of every old-world thing gloriously wrong.",
+      "variants": [
+        "Black-maned barbarian who calls every vending machine a treasure god",
+        "Copper-bearded giant who duels a rusted robot because he thinks it insulted him",
+        "Braided warrior woman who rides a mutant horse and names every ruin after a hero"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian",
+        "https://en.wikipedia.org/wiki/Kamandi",
+        "https://en.wikipedia.org/wiki/Gamma_World",
+        "note: one body: the fur-tunic barbarian on horseback; nod used: the hilt that projects a beam blade"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A wiry young adult punk standing up out of the open hatch of a small battered tank painted with daisies and scrawled doodles, her head shaved except for a few spiky tufts, big welding goggles pushed up on her forehead, a huge army-green jacket covered in sewn-on patches over a sleeveless shirt, cut-off combat trousers and mismatched boots. A teapot steams on the turret and a washing line of socks is strung from the cannon barrel.",
+      "notOnPage": [
+        "a kangaroo co-driver beside her (one comic's exact partner)",
+        "a bikini top, a bare midriff",
+        "a lit cigarette",
+        "a gun aimed at people",
+        "a plain camouflage tank with no decoration"
+      ],
+      "look": "Design recipe: wiry punk with a tufted shaved head, goggles pushed up, patched army jacket, standing in the hatch of a daisy-painted tank with a teapot on the turret.",
+      "core": "A gleefully anarchic punk uses a battered little tank as her house, her car and her argument-winner, and treats every warlord, water baron and checkpoint as a dare.",
+      "variants": [
+        "Shaved-head punk who parks her tank in the warlord's swimming pool",
+        "Pink-mohawked driver who turns a bulldozer into a tank with a front porch",
+        "Grinning grandmother punk whose tank tows a caravan of potted plants"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tank_Girl",
+        "https://en.wikipedia.org/wiki/Tank_Girl_(film)",
+        "note: one body: the patched-jacket punk in her decorated tank; the kangaroo partner is left out"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "A wide-eyed young adult stepping blinking into bright sunlight, in a bright blue one-piece jumpsuit with a big white number painted across the back, neatly combed hair, a canvas rucksack with a rolled sleeping mat, a canteen at the hip, and both hands holding a big hand-drawn map with one tiny part circled in red. Behind, a round steel shelter door stands open in a hillside.",
+      "notOnPage": [
+        "a blue jumpsuit with yellow trim, a yellow number and a chunky green-screen wrist computer, all together (one game series' exact shelter outfit)",
+        "a cartoon mascot giving a thumbs-up",
+        "a radiation symbol, a gas mask",
+        "a gun",
+        "the white tunics and palm crystals of a domed city"
+      ],
+      "look": "Design recipe: wide-eyed young dweller in a blue jumpsuit with a big white number on the back, rucksack and canteen, holding a hand-drawn map, round shelter door behind.",
+      "core": "Raised in a sealed underground shelter on old manuals and good manners, a sheltered dweller is sent up to the surface with one job, bring back the replacement part before the shelter's machines quit, and meets the wasteland with total sincerity.",
+      "variants": [
+        "Wide-eyed young dweller on an errand for a replacement water-pump chip",
+        "Shelter-raised gentleman in a blue jumpsuit who greets raiders with old-fashioned manners",
+        "Runaway from a domed city who sees the sun, a cat and rain for the first time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+        "https://fallout.wiki/wiki/Jacoren",
+        "https://en.wikipedia.org/wiki/Blast_from_the_Past_(film)",
+        "https://en.wikipedia.org/wiki/Logan's_Run_(film)",
+        "note: one body: the blue-jumpsuit dweller; nod used: the jumpsuit with a big number; the yellow trim, wrist computer and mascot are left out"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "A lanky adult drifter in a dusty blue-grey uniform jacket with brass buttons and a peaked cap, a patched brown travelling cloak over it, a huge bulging leather mailbag slung across the chest with envelopes poking out, riding a grumpy grey mule with saddlebags down a broken highway. One hand holds up a letter like a proclamation.",
+      "notOnPage": [
+        "a real postal service's eagle emblem, shoulder patch and exact uniform",
+        "a rifle",
+        "a stagecoach",
+        "a cowboy hat"
+      ],
+      "look": "Design recipe: lanky drifter in a blue-grey uniform jacket and peaked cap, patched cloak, bulging leather mailbag across the chest, riding a grumpy grey mule.",
+      "core": "A wandering performer finds an old mail carrier's uniform, puts it on for the warmth, and accidentally becomes the official of a long-gone mail service, so now every town expects its letters delivered.",
+      "variants": [
+        "Bearded drifter who performs old plays for a meal and delivers the mail as an encore",
+        "Young courier in a borrowed uniform who swears every letter will arrive by Thursday",
+        "Old trouper who carries one precious crate across the whole wasteland on a mule"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Postman_(film)",
+        "https://en.wikipedia.org/wiki/Damnation_Alley",
+        "note: one body: the uniformed drifter on a mule"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A thin adult swordsman in a rumpled black suit, skinny black tie and dusty boots, with thick black-rimmed glasses and a slick quiff of dark hair, walking through desert scrub. A long sheathed sword and a battered cherry-red electric guitar are slung crossed on his back; one hand rests on the sword hilt.",
+      "notOnPage": [
+        "a real rock star's face as a likeness",
+        "a crown and a white rhinestone jumpsuit (one real singer's stage look)",
+        "blood, a severed limb",
+        "a gun"
+      ],
+      "look": "Design recipe: thin swordsman in a rumpled black suit, black-rimmed glasses, slick quiff, sword and cherry-red electric guitar crossed on his back.",
+      "core": "A lanky guitar-playing swordsman walks across the desert to the last city, where the throne goes to the best musician, and settles every ambush with a sword in one hand and a guitar in the other.",
+      "variants": [
+        "Bespectacled crooner swordsman who tunes his guitar between duels",
+        "Pompadoured rocker who leads a band of fuzzy mutant musicians to the big show",
+        "Old bluesman with a sword in his cane who wins every standoff with one chord"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Six-String_Samurai",
+        "https://en.wikipedia.org/wiki/Rock_&_Rule",
+        "note: one body: the suited guitar-swordsman"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "An athletic adult astronaut in a scuffed silver-white flight suit with a big round mission patch on the chest, a three-day beard and tousled hair, holding a cracked round bubble helmet under one arm and pointing at a rusted road sign as if lecturing. Behind, the nose of a crashed rocket juts out of a desert lake.",
+      "notOnPage": [
+        "a half-buried giant statue on a beach (one film's exact final scene)",
+        "a loincloth, a bare chest",
+        "a gun",
+        "an orange spacesuit with a real space agency's logo"
+      ],
+      "look": "Design recipe: athletic astronaut in a scuffed silver flight suit with a big round patch, cracked bubble helmet under one arm, pointing and lecturing, crashed rocket behind.",
+      "core": "An astronaut wakes from a crash-landing far in the future to find a world run by talking apes and mutants, and spends the whole adventure explaining old-world facts that nobody believes.",
+      "variants": [
+        "Square-jawed captain who crash-lands among talking apes and demands a fair hearing",
+        "Wiry pilot thawed out after five centuries who teaches the future to dance",
+        "Pair of stranded astronauts who argue about which year it is"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)",
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(TV_series)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+        "note: one body: the silver-suited astronaut; mechanism time_displacement"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "A skinny teenager skidding a battered BMX to a stop, wearing a homemade hero suit: a motocross chest protector spray-painted with a big orange lightning bolt, knee and elbow pads, a green bike helmet with a scavenged visor and a short cape cut from a blue tarp. One forearm wears a chunky homemade gauntlet with a big glowing dial. A milk crate of comic books is strapped behind the seat.",
+      "notOnPage": [
+        "one film hero's exact helmet, armour and wrist weapon copied as a set",
+        "blood, gore, a severed limb",
+        "a gun",
+        "a skin-tight spandex costume"
+      ],
+      "look": "Design recipe: skinny teen on a battered BMX, spray-painted chest protector with a lightning bolt, green bike helmet, tarp cape, chunky glowing gauntlet, milk crate of comics.",
+      "core": "A teenage comic-book fan scavenges the junk-strewn wasteland on a BMX bike, dresses as his favourite hero in a suit made of scrap, and finds out the costume works better than he hoped.",
+      "variants": [
+        "Skinny teen in a spray-painted hero suit who rides a BMX through the junkyards",
+        "Roller-skating orphan team captain who turns a street match into a rebellion",
+        "Comic-collecting scavenger who builds a new costume piece after every adventure"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turbo_Kid",
+        "https://en.wikipedia.org/wiki/Solarbabies",
+        "note: one body: the scrap-suited BMX teen; teen lead needs an adult on the page"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A breezy young adult survivor striding down an empty, overgrown mall concourse, with a big teased side ponytail, a bright puffy-shouldered jacket with the sleeves pushed up and leg warmers over white trainers, pushing a shopping trolley piled with boxes, a boom box, a hair dryer and a baseball bat. A stalled escalator rises behind her among potted palms gone wild.",
+      "notOnPage": [
+        "corpses, piles of dust shaped like people, blood",
+        "a real shop's logo",
+        "a gun aimed at anyone",
+        "a short-skirted cheerleader uniform"
+      ],
+      "look": "Design recipe: breezy young survivor with a teased side ponytail, puffy-shouldered jacket, leg warmers, pushing a trolley of boxes, boom box, hair dryer and bat through an overgrown mall.",
+      "core": "A breezy young survivor treats the empty city as the world's biggest sale, goes shopping in the abandoned mall for the perfect outfit, and turns out to be dangerously competent with everything she buys.",
+      "variants": [
+        "Teased-hair valley girl who shops the abandoned mall for a battle outfit",
+        "Tomboy kid sister who skateboards between the shops with a megaphone",
+        "Cinema usher who spends the end of the world in the projection booth and comes out with a plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Night_of_the_Comet",
+        "https://en.wikipedia.org/wiki/Dawn_of_the_Dead_(1978_film)",
+        "note: one body: the eighties mall-rat with her trolley"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "A sturdy adult ranger in a dusty khaki uniform under a long canvas duster coat with a big white star painted across the back, a wide-brimmed campaign hat, a bandolier of tools across the chest and a huge backpack radio whose whip antenna arcs high over the head. She holds the radio handset to her mouth, one boot up on a rock, scanning the desert.",
+      "notOnPage": [
+        "a real state ranger's badge, insignia and uniform",
+        "a gun aimed at anyone",
+        "a cowboy outfit with chaps and spurs",
+        "a military gas mask"
+      ],
+      "look": "Design recipe: sturdy ranger in a khaki uniform and long duster with a big white star on the back, campaign hat, tool bandolier, huge backpack radio with an arcing whip antenna.",
+      "core": "A desert ranger patrols the wasteland with a small squad, answers every distress call on the radio, and keeps the peace with a stubborn code of conduct in a place that has no other law.",
+      "variants": [
+        "Weathered ranger sergeant who reads raiders a code of conduct before every scuffle",
+        "Fresh recruit on her first patrol who logs every tumbleweed on the radio",
+        "Lone ranger in a frozen wasteland who keeps the radio net alive for three towns"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wasteland_(video_game)",
+        "https://en.wikipedia.org/wiki/Wasteland_2",
+        "https://en.wikipedia.org/wiki/Wasteland_3",
+        "https://en.wikipedia.org/wiki/Rage_2",
+        "note: one body: the duster-coated ranger with the backpack radio"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A cheerful young adult in a bright blue jumpsuit with the top half unzipped and tied round the waist over a white T-shirt, yellow work gloves, a coil of rope over one shoulder and a tin lunchbox with a painted sun in one hand, giving a polite little wave with a big sincere smile. A rusted wasteland signpost leans behind her.",
+      "notOnPage": [
+        "a blue jumpsuit with yellow trim and a yellow number with a chunky wrist computer, all together (one game series' exact shelter outfit)",
+        "a cartoon mascot giving a thumbs-up",
+        "a gun",
+        "a skin-tight jumpsuit",
+        "blood"
+      ],
+      "look": "Design recipe: cheerful young dweller, blue jumpsuit tied at the waist over a white T-shirt, yellow work gloves, rope coil, tin lunchbox with a painted sun, polite wave.",
+      "core": "A cheerful, sheltered dweller climbs out of an underground vault on a rescue mission and answers the brutal wasteland with good manners, fair play and an unbreakable can-do attitude.",
+      "variants": [
+        "Sunny vault schoolteacher who negotiates with raiders using the rules of a board game",
+        "Sheltered nineteen-year-old who leaves the vault to find a missing parent and befriends everyone on the way",
+        "Polite vault farmer's daughter who apologises before every punch"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fallout_(American_TV_series)",
+        "https://fallout.wiki/wiki/Lucy_MacLean",
+        "https://en.wikipedia.org/wiki/Fallout_3",
+        "https://fallout.wiki/wiki/Lone_Wanderer",
+        "note: one body: the jumpsuit-tied-at-the-waist dweller; differs from M04 by the lunchbox, gloves and tied sleeves"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A tall, rangy adult driver with a long dust-caked braid and aviator goggles pushed up on the forehead, in a sleeveless canvas vest, cargo trousers and big boots. Her left arm is a heavy mechanical arm of riveted steel plates and leather straps, and on her right arm she carries a huge black steering wheel like a shield, standing in front of the giant chrome grille of an armoured tanker truck.",
+      "notOnPage": [
+        "a shaved head with black grease smeared across the forehead and a steel left arm, all together (one film heroine's exact look)",
+        "a stump, a wound, blood",
+        "a gun aimed at anyone",
+        "chained captives"
+      ],
+      "look": "Design recipe: rangy driver with a dusty braid and aviator goggles, sleeveless vest, heavy riveted mechanical arm, steering wheel carried like a shield, tanker grille behind.",
+      "core": "The best driver in a warlord's convoy is trusted with the giant armoured tanker, and on the most important run of the year she quietly turns the wheel off the planned route to carry a load of runaways to freedom.",
+      "variants": [
+        "Rangy rig driver with a steel arm who turns the convoy east when everyone expected west",
+        "Veteran trucker grandmother who smuggles seedlings in the spare fuel tank",
+        "Young apprentice driver who learned the secret route from a star chart painted on her sleeve"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Imperator_Furiosa",
+        "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+        "https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga",
+        "note: one body: the braided driver; nods used: the mechanical arm and the War Rig; shaved head and forehead grease left out"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "An athletic adult treasure hunter grinning mid-swagger, in a loud yellow-and-black striped hazard jacket with the sleeves cut off, a long red scarf flying, cargo trousers bristling with pockets and fingerless gloves. A huge cracked key fragment glowing teal is strapped across the back like a shield, and one hand twirls a grappling-hook launcher.",
+      "notOnPage": [
+        "a masked bandit in a gas mask with a buzz axe (one game series' cover character)",
+        "glowing blue tattoos running down one arm (one character's exact look)",
+        "a gun aimed at anyone",
+        "piles of guns"
+      ],
+      "look": "Design recipe: swaggering treasure hunter in a striped hazard jacket with cut-off sleeves, long red scarf, pocketed cargo trousers, glowing teal key fragment strapped on the back.",
+      "core": "A cocky treasure hunter joins a crew of misfits to find a legendary sealed vault said to be full of wonders, assembles its key one stolen piece at a time, and never stops talking on the way.",
+      "variants": [
+        "Lanky sharpshooter with a hawk on the shoulder who gives every loot pile a name",
+        "Hulking brawler who punches doors because they look locked",
+        "Wiry hunter in a huge cowl hood whose glowing hands crack ancient locks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Borderlands_(video_game)",
+        "https://en.wikipedia.org/wiki/Borderlands_(series)",
+        "https://en.wikipedia.org/wiki/Borderlands_2",
+        "note: one body: the striped-jacket hunter; nod used: the vault key in pieces"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A wiry adult porter in a hooded olive poncho and tall hiking boots, gripping two trekking poles and leaning forward under a scrap-metal pack frame stacked with crates, taped parcels and a rolled ladder that towers a full head above them. The parcel on top carries a big red fragile label.",
+      "notOnPage": [
+        "a black hooded suit with a glass pod holding a baby on the chest (one game's exact porter)",
+        "a skeleton, a ghost, an oily black monster",
+        "a gun",
+        "an ice-cream van driven by a clown"
+      ],
+      "look": "Design recipe: wiry porter in a hooded olive poncho with trekking poles, leaning under a scrap-metal pack frame of crates and parcels towering a head above them.",
+      "core": "A dogged courier hauls parcels on foot between isolated settlements under a scrap-metal backpack stacked taller than themselves, and delivers every package intact even when the road falls apart.",
+      "variants": [
+        "Silent loner porter who climbs cliffs with a tower of parcels on their back",
+        "Motor-mouthed courier who chats to every package and keeps forgetting their own name",
+        "Stocky veteran porter who has never lost a delivery and keeps a tally scratched on the pack frame"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Death_Stranding",
+        "https://en.wikipedia.org/wiki/Twisted_Metal_(TV_series)",
+        "https://en.wikipedia.org/wiki/Fallout:_New_Vegas",
+        "note: one body: the poncho porter with the towering pack"
+      ]
+    },
+    "M15": {
+      "base": "human",
+      "presentation": "A lithe young adult hunter crouched on a mossy rock in an overgrown ruin, with a mane of beaded braids, a hide-and-scrap-metal armour tunic with a fur collar, a woven-grass shoulder cape, shin wraps and a big brass scanning scope strapped over one eye on a headband. She draws a huge recurve bow at a giant robot deer grazing below.",
+      "notOnPage": [
+        "long red braids, freckles and a small triangular device at the temple, all together (one game heroine's exact look)",
+        "a giant robot tyrannosaur (one game's signature machine)",
+        "a gun",
+        "a hurt animal"
+      ],
+      "look": "Design recipe: lithe hunter with beaded braids, hide-and-scrap armour, grass cape, brass scanning scope over one eye, drawing a huge recurve bow at a robot deer.",
+      "core": "A sharp-eyed young hunter raised as an outsider tracks the giant robot animals that roam the overgrown ruins, studies each one through an old-world scanning scope, and brings it down with a bow and a plan.",
+      "variants": [
+        "Braided outsider huntress who rides a re-tamed robot horse",
+        "Staff-swinging acrobat who climbs overgrown towers to protect a tech-savvy partner",
+        "Grizzled trapper who keeps a notebook sketch of every robot beast he has ever scanned"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aloy",
+        "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+        "https://en.wikipedia.org/wiki/Enslaved:_Odyssey_to_the_West",
+        "note: one body: the hide-armoured huntress; nod used: robot beasts and the scanning device, enlarged to a scope"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A lanky young adult with a mop of curly hair, in a hooded sweatshirt under a padded vest, a bike helmet and knee pads, clutching a homemade crossbow and peering round a corner with wide anxious eyes. A long paper scroll of numbered rules is taped to his hiking backpack and trails down to his ankles.",
+      "notOnPage": [
+        "blood, gore, a zombie being shot",
+        "a gun",
+        "a cowboy hat (the survivalist's tell)",
+        "a kiss, a sweetheart"
+      ],
+      "look": "Design recipe: lanky anxious survivor with curly hair, hoodie and padded vest, bike helmet, homemade crossbow, long scroll of numbered rules trailing from the backpack.",
+      "core": "A nervous, list-making survivor has stayed alive this long by obeying a long numbered list of survival rules, and now has to cross the dangerous wasteland on a mission that breaks most of them.",
+      "variants": [
+        "Curly-haired student with a numbered list for surviving the shambling hordes",
+        "Freeze-up bunker cook who walks eighty miles across monster country to keep a promise",
+        "Nervous survivalist who waterproofs every rule and consults the list mid-chase"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zombieland",
+        "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+        "note: one body: the hoodie-and-helmet survivor with the rules scroll"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A scruffy adult tinkerer with a wild beard, in a faded bathrobe over cargo shorts with a tool belt and a welding visor flipped up on his head, standing proudly beside a lanky homemade robot built from a fridge door, shopping-trolley wheels and a camera head. A row of sports balls with painted faces sits on a garden wall behind them.",
+      "notOnPage": [
+        "one film's exact trio of a gangly robot, an old man in a protective suit and a dog",
+        "graves, corpses",
+        "a gun",
+        "a spacesuit"
+      ],
+      "look": "Design recipe: scruffy bearded tinkerer in a bathrobe with a tool belt and a flipped-up welding visor, beside a lanky robot made of a fridge door, trolley wheels and a camera head.",
+      "core": "Convinced he is the last person left, a lonely tinkerer fills the empty town with company he built himself, a scrap robot, a row of painted ball friends and a homemade butler, and is completely unprepared when real people turn up.",
+      "variants": [
+        "Bearded slacker in a bathrobe who paints faces on sports balls and throws them a party",
+        "Ageing engineer who builds a gangly robot to look after his dog and teaches it to drive",
+        "Retired tinkerer whose homemade robot insists on proper table manners"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Last_Man_on_Earth_(TV_series)",
+        "https://en.wikipedia.org/wiki/Finch_(film)",
+        "note: one body: the bathrobe tinkerer with his junk robot"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "A young adult actor striking a grand pose on the fold-down stage of a horse-drawn wagon painted with stars, wearing a dramatic cape cut from a red velvet theatre curtain over patchwork travelling clothes, a gold paper crown askew on the head and a belt of stage knives at the hip, holding up a prop sword made from a car antenna. A small crowd of settlers claps in the dusk.",
+      "notOnPage": [
+        "a yellow-skinned cartoon family (one TV show's exact designs)",
+        "a real playwright's face",
+        "blood",
+        "a gun"
+      ],
+      "look": "Design recipe: young actor in a red velvet curtain cape and gold paper crown, belt of stage knives, antenna prop sword, posing on a star-painted wagon stage.",
+      "core": "The star of a travelling troupe rides from settlement to settlement in a wagon full of costumes, staging old plays and garbled versions of old TV episodes for anyone who will watch, because people need stories as much as water.",
+      "variants": [
+        "Leading lady of a travelling symphony who throws stage knives with perfect aim",
+        "Booming actor-manager who restages a half-remembered cartoon episode as high tragedy",
+        "Young understudy who knows every part and saves the show when the lead gets stage fright"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Station_Eleven_(miniseries)",
+        "https://en.wikipedia.org/wiki/Station_Eleven",
+        "https://en.wikipedia.org/wiki/Mr._Burns,_a_Post-Electric_Play",
+        "note: one body: the curtain-caped actor on the wagon stage"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "A cheerful teenager with a big puffy cloud of dark hair, in an oversized orange hooded jacket with two round ear bumps on the hood, rolled-up trousers and bright sneakers, a backpack bristling with burrow gadgets, crouching to offer a snack to a huge mutant pig with a spiky mane, which sniffs it curiously. Overgrown city ruins behind.",
+      "notOnPage": [
+        "a white hat with bear ears and a blue T-shirt (one cartoon hero's exact look)",
+        "a stretchy yellow dog (one cartoon's exact partner)",
+        "monsters attacking, blood",
+        "a gun"
+      ],
+      "look": "Design recipe: cheerful teen with a puffy cloud of hair, oversized orange hood with two ear bumps, gadget backpack, offering a snack to a huge spiky-maned mutant pig.",
+      "core": "A curious teen raised in an underground burrow is flung up to the surface, a wild world ruled by talking mutant animals, and sets about making friends with every one of them, including the grumpy ones.",
+      "variants": [
+        "Burrow-raised teen who hums a tune to calm a giant mutant monkey",
+        "Sword-carrying kid hero in an eared hood who adventures with a big-brother friend",
+        "Shy underground kid who keeps a field guide of every mutant she has befriended"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kipo_and_the_Age_of_Wonderbeasts",
+        "https://en.wikipedia.org/wiki/Finn_the_Human",
+        "https://en.wikipedia.org/wiki/Adventure_Time",
+        "note: one body: the eared-hood burrow kid; teen lead needs an adult on the page"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "A tall, gangly adult aviator with a toothy grin, a leather flying helmet with loose earflaps, round goggles pushed up, a long patched greatcoat with a fur collar and a flapping scarf, leaning on a rickety open-frame gyrocopter with a big two-blade rotor and a lawn-chair seat.",
+      "notOnPage": [
+        "one film's exact gyrocopter pilot copied in face and costume",
+        "a crash with anyone hurt",
+        "a military helicopter",
+        "a gun"
+      ],
+      "look": "Design recipe: gangly grinning aviator, leather flying helmet with loose earflaps, round goggles, long patched fur-collared greatcoat, rickety open-frame gyrocopter.",
+      "core": "A gangly, chattering aviator scrapes a living in a rickety homemade gyrocopter, swindling travellers and scouting for fuel, and swears he is only in it for himself right up until he swoops in to save everyone.",
+      "variants": [
+        "Gangly gyrocopter scavenger who keeps a snake in a box as a booby trap for thieves",
+        "Father-and-son pilots who steal a camel train and then sell rides in their old plane",
+        "Wiry stunt pilot who drops supplies to convoys and then sends them the bill"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "note: one body: the gangly gyrocopter pilot"
+      ]
+    },
+    "P02": {
+      "base": "human",
+      "presentation": "A small wild child with a huge tangle of sandy hair, a ragged fur vest, sack-cloth shorts and bare feet with wrapped ankles, crouched on the roof of a rusted car with a wide grin, a big shiny steel boomerang raised ready to throw.",
+      "notOnPage": [
+        "blood, a hurt target",
+        "any weapon other than the boomerang",
+        "one film's exact feral boy copied as a likeness",
+        "a child alone with no adult in the scene"
+      ],
+      "look": "Design recipe: small wild child with a huge tangle of sandy hair, ragged fur vest, sack-cloth shorts, bare wrapped feet, big shiny steel boomerang.",
+      "core": "A wild, wordless kid who lives on the edges of the camp talks in grunts and grins, follows the hero everywhere, and is the best shot in the wasteland with a steel boomerang that always comes back.",
+      "variants": [
+        "Tangle-haired feral boy who growls instead of talking and adopts the hero",
+        "Fierce teen leader of a tribe of lost kids who believes the hero is a legendary pilot",
+        "Kid tagalong who follows a wandering musician through the desert asking for lessons"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "https://en.wikipedia.org/wiki/Six-String_Samurai",
+        "note: one body: the tangle-haired feral kid; a child needs an adult on the page"
+      ]
+    },
+    "P03": {
+      "base": "humanoid animal",
+      "presentation": "A towering upright mutant, a head and a half taller than anyone, covered in shaggy russet fur with a big tawny mane round a broad flat-nosed face, long powerful arms, a heavy leather harness across the chest and a bent steel girder over one shoulder as a club. He roars proudly while stepping very carefully round a small puddle.",
+      "notOnPage": [
+        "a lion-faced orange-furred giant in a brown harness beside a barbarian and a princess (one cartoon's exact companion)",
+        "a kangaroo in a vest beside a punk girl (one comic's exact partner)",
+        "blood",
+        "a gun"
+      ],
+      "look": "Design recipe: towering shaggy russet mutant with a tawny mane, leather harness, bent steel girder club, roaring while edging round a puddle.",
+      "core": "A towering, shaggy mutant brawler who only roars and growls is the most loyal friend in the wasteland, charges in first every time, and is terrified of exactly one harmless thing: water.",
+      "variants": [
+        "Lion-maned giant who roars at warlords and hides from the rain",
+        "Mutant kangaroo bruiser who boxes raiders and is the hero's best friend",
+        "Grey-furred mutant elder who growls advice that only one friend understands"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian",
+        "https://en.wikipedia.org/wiki/Tank_Girl",
+        "note: one body: the maned mutant brute; the fear of water is the documented Mok trait"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A slender young adult sorceress with long flowing dark hair held by a jewelled circlet, in a high-collared violet tunic, a short cape and tall boots, a satchel stuffed with crumbling old books on her hip. Golden light swirls between her raised hands as she lectures, pointing at a half-buried bowling-alley sign.",
+      "notOnPage": [
+        "one cartoon princess sorceress's exact costume beside a barbarian and a furry giant",
+        "a revealing outfit",
+        "a pointed witch hat and a broomstick",
+        "a gun"
+      ],
+      "look": "Design recipe: slender sorceress with a jewelled circlet, violet high-collared tunic and short cape, satchel of old books, golden light between her raised hands.",
+      "core": "A brilliant young sorceress who has read every surviving scrap of old-world history guides her friends through the ruins, explains what every relic was really for, and fires dazzling spells when the explanation runs long.",
+      "variants": [
+        "Princess sorceress who reads old road signs like scripture and blasts tyrants with light",
+        "Bumbling old wizard who wins every duel with the one trick nobody expects",
+        "Ink-fingered apprentice who catalogues every relic and argues with the wizard about each one"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian",
+        "https://en.wikipedia.org/wiki/Wizards_(film)",
+        "note: one body: the circlet sorceress; mechanism mystic_power"
+      ]
+    },
+    "P05": {
+      "base": "humanoid animal",
+      "presentation": "An upright adult chimpanzee person with expressive brows and a lively face, in a long rust-orange scholar's tunic with a high collar and a leather satchel across the chest, peering through a big magnifying glass at an old-world rubber duck held up in her other hand.",
+      "notOnPage": [
+        "the green outfits and exact ape makeup of one film's chimpanzee scientists",
+        "a caged human prisoner",
+        "a gun",
+        "an ordinary chimpanzee walking on all fours"
+      ],
+      "look": "Design recipe: upright chimpanzee scientist in a long rust-orange high-collared tunic and leather satchel, peering through a big magnifying glass at an old-world relic.",
+      "core": "A brilliant chimpanzee scientist in a world run by apes is the only one curious enough to believe the strange talking human, and risks her reputation to help him.",
+      "variants": [
+        "Chimpanzee animal psychologist who insists the human can talk and proves it",
+        "Chimpanzee archaeologist who digs up an old-world doll and starts a scandal",
+        "Young chimpanzee who befriends two stranded astronauts and helps them escape"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)",
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(TV_series)",
+        "note: one body: the tunic-wearing chimpanzee scholar"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A wiry adult inventor with wild grey hair escaping a leather aviator cap, huge welding goggles pushed up, a long leather apron bristling with tools over patched overalls and a scrap-metal backpack with a little propeller spinning on top, holding a big wrench up in triumph. A patchwork hot-air balloon tugs at its rope behind.",
+      "notOnPage": [
+        "one film's exact inventor and balloon",
+        "an explosion with anyone hurt",
+        "a jet fighter",
+        "a gun"
+      ],
+      "look": "Design recipe: wiry wild-haired inventor in a leather aviator cap and welding goggles, tool-laden leather apron, propeller backpack, patchwork balloon behind.",
+      "core": "A brilliant, scatterbrained scrap inventor builds balloons, gliders and jet packs from junk, and every machine works perfectly for exactly as long as it takes to get everyone into trouble.",
+      "variants": [
+        "Wild-haired old inventor who floats off alone in a patchwork balloon by mistake",
+        "Shy young jet mechanic who only speaks up once the engine is running",
+        "Cheerful tinkerer who builds a glider out of a shop sign and a bedframe"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Waterworld",
+        "https://en.wikipedia.org/wiki/Tank_Girl_(film)",
+        "note: one body: the goggled balloon inventor"
+      ]
+    },
+    "P07": {
+      "base": "human",
+      "presentation": "A stout, cheerful adult trader in a wide-brimmed straw hat and a long duster coat sewn all over with jangling bottle caps like fish scales, flicking beads on a big abacus strung with bottle caps and leaning on a walking staff hung with pots and trinkets. Behind, a pack animal is loaded high with crates.",
+      "notOnPage": [
+        "a real soft-drink brand's logo on the bottle caps",
+        "a gun",
+        "captives in chains",
+        "a hungry, ragged customer"
+      ],
+      "look": "Design recipe: stout cheerful trader in a straw hat and a duster coat scaled with bottle caps, big bottle-cap abacus, staff hung with pots, loaded pack animal behind.",
+      "core": "A shrewd, cheerful caravan master leads pack animals along the trade routes between settlements, haggles over everything in bottle caps, and can price any object in the wasteland at a glance.",
+      "variants": [
+        "Stout caravan master whose coat jingles with bottle caps at every step",
+        "Sharp-eyed grandmother trader who runs the safest route in the wasteland under a parasol",
+        "Young caravan guard who haggles with raiders in the middle of an ambush"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+        "https://fallout.wiki/wiki/Crimson_Caravan",
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "note: one body: the bottle-cap-coated trader"
+      ]
+    },
+    "P08": {
+      "base": "android",
+      "presentation": "A slim adult-sized android with a smooth silver face, big round friendly eyes and a moulded pageboy fringe, in a simple padded grey jumpsuit with bold panel seams at the neck and wrists, waving brightly. A dinner-plate-sized disc computer with a glowing amber face hangs on a strap round its neck, frowning.",
+      "notOnPage": [
+        "a stubby gold robot wearing a disc computer exactly as one TV show's pair",
+        "exposed wires, a damaged body, an android being switched off",
+        "glowing red robot eyes",
+        "a gun"
+      ],
+      "look": "Design recipe: slim silver-faced android with big round friendly eyes, padded grey jumpsuit with bold panel seams, glowing disc computer hanging on a strap at its neck.",
+      "core": "A bright, curious android left behind by the old world attaches itself to a band of runaways, offers helpful facts nobody asked for, and is far more capable than its polite manners suggest.",
+      "variants": [
+        "Silver-faced android who joins two runaways and keeps correcting their maps",
+        "Stubby chrome robot who carries its smarter talking disc friend everywhere",
+        "Bubbly friendship-model android who adopts a lonely scavenger"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan's_Run_(TV_series)",
+        "https://en.wikipedia.org/wiki/Buck_Rogers_in_the_25th_Century_(TV_series)",
+        "https://en.wikipedia.org/wiki/Turbo_Kid",
+        "note: one body: the silver-faced android with the disc companion"
+      ]
+    },
+    "P09": {
+      "base": "creature",
+      "presentation": "A medium, wiry cattle dog with a mottled blue-grey coat, tan legs, upright ears and a sharp muzzle, a scruffy red bandana knotted round its neck, frozen in a perfect point with one front paw raised and its nose aimed straight at a patch of sand where a fuel can lies half buried.",
+      "notOnPage": [
+        "a hurt dog, a dog in danger",
+        "a talking dog",
+        "one film's exact dog beside a black-leather driver",
+        "a readable collar tag"
+      ],
+      "look": "Design recipe: wiry blue-grey cattle dog with tan legs, upright ears and a red bandana, frozen in a point with one paw raised at a half-buried fuel can.",
+      "core": "A wiry blue-grey cattle dog with a nose for trouble guards the hero's things, sniffs out hidden fuel, water and ambushes, and has no patience for strangers who come near the car.",
+      "variants": [
+        "Blue-grey cattle dog who guards the car and growls at every stranger",
+        "Tireless red mutt who joins any lone traveller who shares a scrap of food",
+        "Grizzled old shepherd mix who finds the hidden cache and then lies down on it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Dogmeat_(Fallout)",
+        "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+        "note: one body: the blue-grey cattle dog; signature move the point"
+      ]
+    },
+    "P10": {
+      "base": "creature",
+      "presentation": "A huge shaggy cow with two heads side by side on one thick neck, the left head with curling horns and a sleepy, stubborn look, the right head hornless and wide-eyed, the two heads pulling in opposite directions; a patchy brown-and-cream hide and a towering load of crates, pots and bedrolls strapped to its back.",
+      "notOnPage": [
+        "a hairless, lumpy-skinned two-headed cow with giant udders (one game series' exact pack animal)",
+        "meat, butchery",
+        "an animal in pain",
+        "a human face on the cow"
+      ],
+      "look": "Design recipe: huge shaggy two-headed cow, one horned sleepy head and one hornless wide-eyed head pulling opposite ways, towering load of crates and pots on its back.",
+      "core": "A huge, patient two-headed mutant cow carries the caravan's whole load across the wasteland, and its two heads disagree about absolutely everything, including which way to walk.",
+      "variants": [
+        "Shaggy two-headed pack cow that carries a whole caravan's goods",
+        "Piebald two-headed cow whose bare head keeps nibbling the other head's straw hat",
+        "Old cream cow with a cowbell on each neck that never ring in time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Brahmin",
+        "https://en.wikipedia.org/wiki/Gamma_World",
+        "note: one body: the shaggy two-headed cow; nod used: the two heads; the hairless lumpy hide is left out"
+      ]
+    },
+    "P11": {
+      "base": "vehicle",
+      "presentation": "A long, low two-door muscle coupe in rust-red primer with sun-faded patches, a huge chrome supercharger with a belt drive sticking up through a hole in the bonnet, side exhaust pipes, a front spoiler and two big fuel drums strapped on the back, skidding sideways in a cloud of dust.",
+      "notOnPage": [
+        "a matte black coupe with a supercharger, eight side pipes and twin cylindrical fuel tanks in the boot (one film's exact car)",
+        "a face, eyes and a mouth on the car",
+        "a crash with anyone hurt",
+        "a real carmaker's badge"
+      ],
+      "look": "Design recipe: long low rust-red muscle coupe, huge chrome supercharger through the bonnet, side pipes, two fuel drums strapped on the back.",
+      "core": "A battered, souped-up muscle car with a huge supercharger poking through the bonnet is the fastest thing on the highway, has a temperamental mind of its own and keeps a nasty surprise for every thief.",
+      "variants": [
+        "Rust-red pursuit coupe whose blower roars on with the flick of a switch",
+        "Sand-yellow fastback with an all-analog engine and not one computer chip",
+        "Patched green muscle sedan that a hired tracker drives deep into the lawless zones"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pursuit_Special",
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://fallout.wiki/wiki/Highwayman",
+        "https://en.wikipedia.org/wiki/Cherry_2000",
+        "note: one body: the rust-red coupe; nods used: the bonnet supercharger and the rear fuel drums; black paint and the exact car left out"
+      ]
+    },
+    "P12": {
+      "base": "vehicle",
+      "presentation": "A long, boxy armoured rover on twelve big off-road wheels set in three-wheel triangular clusters, white and sky-blue panels, a wedge-shaped glass cockpit at the front, a rooftop observation bubble and a radio mast, one wheel cluster rolling end over end to climb a heap of rubble. Its rear ramp hangs open on shelves packed with books.",
+      "notOnPage": [
+        "one film's exact twelve-wheeled armoured carrier with rocket launchers on the roof",
+        "a face on the vehicle",
+        "a gun turret firing",
+        "a military battle tank"
+      ],
+      "look": "Design recipe: long boxy white-and-sky-blue rover on twelve wheels in triangular clusters, wedge glass cockpit, roof bubble and radio mast, rear ramp open on shelves of books.",
+      "core": "A huge twelve-wheeled armoured rover, half laboratory and half fortress, rolls across the wasteland carrying a crew of scientists and the last library of old-world knowledge, and almost nothing can stop it.",
+      "variants": [
+        "White twelve-wheeled rover that carries the last library across the wasteland",
+        "Sand-coloured armoured carrier that climbs a wrecked city to answer a radio signal",
+        "Rust-orange rover with a solar sail and a chimpanzee navigator"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Damnation_Alley_(film)",
+        "https://en.wikipedia.org/wiki/Damnation_Alley",
+        "https://en.wikipedia.org/wiki/Ark_II",
+        "https://en.wikipedia.org/wiki/Spacehunter:_Adventures_in_the_Forbidden_Zone",
+        "note: one body: the white library rover; nod used: the triangular wheel clusters"
+      ]
+    },
+    "P13": {
+      "base": "vehicle",
+      "presentation": "A colossal semi-truck with two engine blocks stacked on the bonnet and twin smokestacks, its cab armoured with welded plates and spikes, hauling a giant cylindrical tanker trailer with a crow's-nest lookout platform on top, painted rust with hand-drawn teal flame stripes, roaring down a broken desert highway in a wall of dust.",
+      "notOnPage": [
+        "a black tanker rig with a vintage car cab welded on top and a stack of twin engines (one film's exact rig)",
+        "a face on the truck",
+        "anyone falling under the wheels",
+        "skulls on every surface"
+      ],
+      "look": "Design recipe: colossal armoured semi with stacked engines and twin smokestacks, spiked plated cab, giant tanker trailer with a crow's-nest, rust with teal flame stripes.",
+      "core": "A colossal armoured tanker truck with a fortress cab, spiked bumpers and a crew perched all over it hauls the wasteland's most precious cargo; it is slow to start, impossible to stop and sometimes a decoy.",
+      "variants": [
+        "Rust-and-teal battle tanker that carries a whole town's water across the desert",
+        "Dust-white rig with a cattle-grille ram that shoves wrecks off the highway",
+        "Old hauler whose tanker turns out to be full of sand while the real fuel rides in the cab"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+        "https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga",
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "note: one body: the rust-and-teal battle tanker; nods used: the stacked engines and the armoured tanker; the decoy-sand payoff comes from Mad Max 2"
+      ]
+    },
+    "P14": {
+      "base": "vehicle",
+      "presentation": "A small open-frame dune buggy with a tubular roll cage, huge knobbly balloon tyres, a big exposed engine at the back with flame-tipped exhausts, welded spikes along the bumpers and roll bars, a little mesh windscreen and a flag on a whip antenna, painted lime green with racing numbers, launching off a dune with all four wheels in the air.",
+      "notOnPage": [
+        "one game's exact black armoured car with a blower and a harpoon",
+        "a face on the buggy",
+        "a gun turret firing at people",
+        "a driver thrown out and hurt"
+      ],
+      "look": "Design recipe: small lime-green roll-cage dune buggy, huge knobbly tyres, exposed engine with flame exhausts, welded spikes, whip-antenna flag, mid-jump.",
+      "core": "A tiny, furious roll-cage dune buggy covered in welded spikes treats the wasteland as a racetrack, jumps every dune it sees, and lands most of them.",
+      "variants": [
+        "Lime-green racing buggy with a flag on a whip antenna",
+        "Rusty rat-rod buggy that gets a new upgrade after every race it wins",
+        "Purple buggy whose roof rack launches fireworks instead of shells"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rage_(video_game)",
+        "https://en.wikipedia.org/wiki/Rage_2",
+        "https://en.wikipedia.org/wiki/Mad_Max_(2015_video_game)",
+        "note: one body: the lime-green spiked buggy"
+      ]
+    },
+    "P15": {
+      "base": "robot",
+      "presentation": "A knee-high boxy robot the size of a crate, faded teal paint flaking to rust, walking on two short stubby legs with flat feet, two stubby arms with claw hands and a head of two big round camera lenses on a neck that folds like binoculars. It proudly holds up a squeaky rubber toy beside a tower of neatly compacted junk cubes.",
+      "notOnPage": [
+        "a rusty yellow cube robot on caterpillar treads with binocular eyes (one film's exact robot)",
+        "a sleek white egg-shaped robot (one film's exact partner robot)",
+        "lips, teeth, a human face",
+        "a crushed animal"
+      ],
+      "look": "Design recipe: knee-high faded-teal box robot on stubby legs, claw hands, binocular lens head, holding a squeaky toy beside towers of junk cubes.",
+      "core": "A small, rusty trash-compacting robot has spent centuries tidying a deserted city alone, squashing garbage into neat cubes and keeping the most wonderful bits of junk for its collection, and it is overjoyed to finally have company.",
+      "variants": [
+        "Faded-teal cube robot that stacks junk cubes into skyscrapers",
+        "Mossy caretaker robot that tends an abandoned sky garden and feeds the birds",
+        "Little cleanup robot that befriends a beetle and collects old songs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/WALL-E",
+        "https://en.wikipedia.org/wiki/WALL-E_(character)",
+        "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+        "note: one body: the teal cube robot on legs; nods used: the box body and binocular lens head; yellow paint and treads are left out"
+      ]
+    },
+    "P16": {
+      "base": "robot",
+      "presentation": "A barrel-shaped chrome robot hovering on a little jet flame, a bowler hat welded to the top of its dome, one big round lens eye, a painted-on bow tie and two jointed arms, one balancing a silver tray with a teapot and cups, the other flicking a feather duster, waiting beside a doormat laid out in the open desert.",
+      "notOnPage": [
+        "a floating chrome sphere with three eye stalks and three arms holding a buzz saw, a claw and a flamer (one game series' exact robot butler)",
+        "a human face",
+        "a servant's collar, chains",
+        "a gun"
+      ],
+      "look": "Design recipe: barrel-shaped chrome robot hovering on a jet flame, bowler hat on its dome, one round lens eye, painted bow tie, tray arm and feather-duster arm.",
+      "core": "A fussy, impeccably mannered robot butler has kept the family house spotless for two hundred years after everyone left, and adopts the first visitors as its new household on the spot.",
+      "variants": [
+        "Chrome butler robot that greets newcomers as the long-lost family",
+        "Brass housekeeper robot that still makes breakfast for nobody every morning",
+        "Dented gardener robot that trims the hedges of a house with no walls left"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Codsworth",
+        "https://en.wikipedia.org/wiki/Fallout_4",
+        "https://en.wikipedia.org/wiki/There_Will_Come_Soft_Rains_(short_story)",
+        "note: one body: the bowler-hatted hovering butler; nods used: the hover jet and the tool arms; the three eye stalks and buzz saw are left out"
+      ]
+    },
+    "P17": {
+      "base": "robot",
+      "presentation": "A waist-high robot balanced on one big wheel, with an upturned-bucket dome body in chipped orange paint, a square screen for a face showing a huge cartoon grin, two springy accordion arms flung wide and a little whip antenna with a flag, stopped at the bottom of a concrete staircase.",
+      "notOnPage": [
+        "a yellow boxy robot with one big blue eye on a single wheel (one game series' exact mascot)",
+        "a wheeled security robot with a cowboy face on its screen (one game's exact robot)",
+        "a robot being kicked, broken",
+        "a gun"
+      ],
+      "look": "Design recipe: waist-high one-wheeled robot, chipped-orange bucket dome body, square screen face with a huge cartoon grin, springy accordion arms, whip antenna flag.",
+      "core": "A small, relentlessly chatty one-wheeled robot calls everyone its best friend, agrees with whoever spoke last, narrates every adventure as if it were the hero, and is stopped cold by the first staircase.",
+      "variants": [
+        "Chipped-orange bucket robot that declares every stranger its new best friend",
+        "Mint-green robot whose screen face agrees with whoever spoke last",
+        "Rusty little robot that finally gets a stair-climbing upgrade and will not stop showing it off"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Claptrap",
+        "https://fallout.wiki/wiki/Yes_Man",
+        "note: one body: the orange bucket robot; nods used: the single wheel (one family) and the grinning screen face (the other)"
+      ]
+    },
+    "P18": {
+      "base": "creature",
+      "presentation": "A medium scruffy mutt with a shaggy wheaten coat, one ear up and one flopped, a big expressive face and a handkerchief collar, wearing a little saddle-pack with a water bottle on each side, sitting firmly in front of a bush of glowing purple berries and gazing up at its human with patient disapproval.",
+      "notOnPage": [
+        "a hurt dog",
+        "a talking dog",
+        "a dog with mutations",
+        "one show's exact German shepherd beside a cowboy"
+      ],
+      "look": "Design recipe: scruffy wheaten mutt with one floppy ear, handkerchief collar, little saddle-pack with two water bottles, sitting firmly in front of poisonous berries.",
+      "core": "A scruffy, clever stray dog adopts a hapless human and quietly keeps them alive, warning them off poisonous berries, finding shelter and herding them away from danger, while the human thinks they are the one in charge.",
+      "variants": [
+        "Shaggy stray that saves an anxious traveller from a giant toad and stays",
+        "Brindle terrier who distrusts the robot built to look after it until the robot learns to play fetch",
+        "Loyal shepherd mix that leads its human through the ruins to a hidden shelter"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+        "https://en.wikipedia.org/wiki/Finch_(film)",
+        "https://en.wikipedia.org/wiki/Dogmeat_(Fallout)",
+        "https://fallout.wiki/wiki/CX404",
+        "note: one body: the wheaten mutt with the saddle-pack; signature move the warning sit"
+      ]
+    },
+    "P19": {
+      "base": "human",
+      "presentation": "A lanky adult musician strapped by bungee cords to a harness on the front of a truck stacked with salvaged loudspeakers, wearing big round welding goggles and a long fringed leather coat flapping in the wind, shredding a double-necked electric guitar whose headstock spits a burst of flame.",
+      "notOnPage": [
+        "a red long-johns suit with a face mask and empty eye sockets (one film's exact musician)",
+        "anyone burned",
+        "skulls",
+        "a gun"
+      ],
+      "look": "Design recipe: lanky goggled musician bungee-strapped to a speaker-stacked truck, long fringed leather coat, double-necked guitar spitting flame from the headstock.",
+      "core": "The convoy's hype musician rides bungee-strapped to the front of a speaker-stacked truck, shredding a guitar that spits fire, and plays a heroic soundtrack for every moment, including the boring ones.",
+      "variants": [
+        "Goggled shredder strapped to a speaker truck whose guitar spits flame on the high notes",
+        "Travelling horn player who blows a fanfare at every crossroads",
+        "Grey-bearded drummer who keeps the convoy's rhythm on oil-drum kettledrums"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+        "https://en.wikipedia.org/wiki/Station_Eleven_(miniseries)",
+        "note: one body: the goggled flame guitarist; nods used: the flame guitar and the speaker truck; the red suit and eyeless face are left out"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "A wiry young adult with a shaved head, painted chalk-white from head to toe with black soot smudged round the eyes, in cargo trousers and big boots, a dented chrome hood ornament swinging on a chain round his neck, mid-leap between two speeding vehicles with arms flung wide and a huge hopeful grin.",
+      "notOnPage": [
+        "a mouth sprayed with chrome paint (one film's exact ritual)",
+        "scars, growths, wounds",
+        "a self-destructive act",
+        "a skull-faced mask"
+      ],
+      "look": "Design recipe: wiry shaved-head recruit painted chalk-white head to toe, soot round the eyes, chrome hood ornament on a chain, mid-leap between vehicles.",
+      "core": "An over-eager young gang recruit, painted chalk-white from head to toe, wants nothing more than for the warlord to notice him, throws himself into every stunt to prove it, and slowly realises the heroes are the ones who actually see him.",
+      "variants": [
+        "Chalk-painted recruit who switches sides after the heroes share their lunch",
+        "Hulking masked brute whose gentle inner voice keeps arguing with his loud outer one",
+        "Eager young mechanic who names every engine and talks to it before a race"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+        "https://en.wikipedia.org/wiki/Imperator_Furiosa",
+        "https://en.wikipedia.org/wiki/Borderlands_2",
+        "note: one body: the chalk-painted recruit; nod used: the white body paint; the chrome-spray ritual is left out"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "A rangy adult survivalist in a battered cowboy hat, aviator sunglasses, a snakeskin jacket, jeans and snakeskin boots, a banjo slung on his back, rummaging eagerly through the shelves of a wrecked roadside shop with one hand while holding up an empty snack-cake wrapper in the other.",
+      "notOnPage": [
+        "a real snack brand's wrapper and logo",
+        "zombies being killed, blood",
+        "a gun",
+        "a cigar"
+      ],
+      "look": "Design recipe: rangy cowboy survivalist in a battered hat, aviators, snakeskin jacket and boots, banjo on his back, holding up an empty snack-cake wrapper.",
+      "core": "A swaggering survivalist in a cowboy hat is the toughest traveller on the road, has an answer for every danger, and is driven by one burning quest: to find the last cream-filled snack cake on Earth.",
+      "variants": [
+        "Snakeskin-jacketed cowboy who checks every wrecked shop for the last snack cake",
+        "Grizzled mountain man who teaches a nervous kid to survive and pretends he does not care",
+        "Tough grandma survivalist who swings a frying pan and quotes old westerns"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zombieland",
+        "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+        "note: one body: the snakeskin cowboy with a banjo"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "A small child in an oversized adult greatcoat with the sleeves rolled up many times, a battered top hat far too big for the head and a sash made from an old car seat belt, standing on an upturned crate and shouting a new rule through a dented megaphone at a group of puzzled grown-ups.",
+      "notOnPage": [
+        "a child holding a gun",
+        "a child in danger",
+        "a cigarette",
+        "one game's exact kid mayor copied as a likeness"
+      ],
+      "look": "Design recipe: small child in an oversized greatcoat with rolled sleeves, too-big top hat, seat-belt sash, shouting through a dented megaphone from an upturned crate.",
+      "core": "The tiny, bossy mayor of a hidden town run entirely by kids enforces strict rules, no grown-ups allowed, drives a hard bargain with every visitor and is far more competent than any adult wants to admit.",
+      "variants": [
+        "Top-hatted kid mayor of a cave town who bans everyone over sixteen",
+        "Sharp-eyed scavenger girl who travels with a gruff survivalist and corrects his every move",
+        "Tiny kid on stilts who out-haggles every trader at the market"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/MacCready",
+        "https://fallout.wiki/wiki/Little_Lamplight",
+        "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+        "note: one body: the top-hatted kid mayor; a child needs an adult on the page"
+      ]
+    },
+    "P23": {
+      "base": "mutant",
+      "presentation": "A gentle giant twice the height of a person, with a huge hunched frame, slate-grey skin, a bald head and a thoughtful brow, in a patchwork poncho, carrying a backpack frame built from an old bookshelf loaded with books, holding one open book delicately between two enormous fingers while reading aloud to a small crowd.",
+      "notOnPage": [
+        "a hulking green-yellow-skinned mutant in spiked scrap armour (one game series' exact mutant)",
+        "wounds, sores, blood",
+        "a big gun",
+        "a monster attacking"
+      ],
+      "look": "Design recipe: gentle slate-grey hunched giant with a bald head, patchwork poncho, bookshelf backpack full of books, reading aloud from a tiny open book.",
+      "core": "A towering, hulking mutant with a deep rumbling voice turns out to be the most well-read soul in the wasteland, carries a teetering library of rescued books everywhere, and would much rather discuss poetry than fight.",
+      "variants": [
+        "Slate-grey giant who breaks out of a cell, apologises, and asks where the library is",
+        "Brick-red giant who searches the wasteland for the meaning of a line from an old play",
+        "Hulking giant who reads bedtime stories to the town's kids"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Fawkes",
+        "https://fallout.wiki/wiki/Strong",
+        "https://fallout.wiki/wiki/Marcus",
+        "note: one body: the slate-grey bookish giant; the family's green skin and spiked armour are left out"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A wiry adult medic in a stained white coat over a leather apron, a surgical mask pulled down under the chin, a bright headlamp and rubber gloves, grinning beside a battered vending machine on wheels stocked with bandages, plasters and tonic bottles, a big green duffel bag with a white plus sign slung over one shoulder.",
+      "notOnPage": [
+        "a red cross emblem",
+        "blood, surgery, wounds",
+        "a syringe close-up",
+        "a gun"
+      ],
+      "look": "Design recipe: wiry medic in a stained white coat and leather apron, mask under the chin, headlamp, beside a wheeled vending machine of bandages, green duffel with a white plus.",
+      "core": "A cheerful, slightly sketchy wasteland medic runs a clinic out of a battered vending machine on wheels, patches up anyone for a fair price, and is very good at it despite never having seen a diploma.",
+      "variants": [
+        "Unlicensed medic who sells bandages from a battered vending machine",
+        "Former paramedic who becomes the travelling troupe's medic and midwife",
+        "Earnest young healer from a charitable order who quotes old textbooks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Borderlands_(video_game)",
+        "https://en.wikipedia.org/wiki/Borderlands_2",
+        "https://en.wikipedia.org/wiki/Station_Eleven",
+        "https://fallout.wiki/wiki/Arcade_Gannon",
+        "note: one body: the headlamp medic with the vending machine"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "A huge muscular adult warlord in a full-face welded metal mask with a breathing grille, a leather harness with studded shoulder straps, armoured gloves and a cape made from an old parachute, standing on the roof of a battered truck and booming into a big brass megaphone horn on a pole, one arm raised in a grand gesture.",
+      "notOnPage": [
+        "a white hockey mask on a bodybuilder in a leather harness (one film's exact warlord)",
+        "chained prisoners, captives tied to vehicles",
+        "a gun",
+        "skulls, corpses"
+      ],
+      "look": "Design recipe: huge masked warlord in a welded full-face mask, studded leather harness, parachute cape, booming into a brass megaphone horn from a truck roof.",
+      "core": "A hulking masked warlord leads a howling gang across the wasteland and loves nothing more than a grand speech, booming generous-sounding deals nobody asked for through a giant megaphone.",
+      "variants": [
+        "Muscle-bound masked giant who offers the settlers a deal over the megaphone every dawn",
+        "One-eyed showman who keeps his crew rowing by pretending he has decoded the treasure map",
+        "Scrawny warlord in a mask much too big for him who borrows his speeches from old adverts"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Waterworld",
+        "note: one body: the parachute-caped masked warlord; nod used: the full-face mask; the hockey mask is left out"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A tall, striking adult ruler with a towering mane of hair, in a long shimmering dress of linked chain mail and metal discs over big boots and a long fur-trimmed cloak, holding a gold staff topped with a big gear, smiling down from the top of a scrap-metal gate studded with hubcaps.",
+      "notOnPage": [
+        "a short chain-mail dress with big frizzy hair and huge earrings (one film's exact town ruler)",
+        "a real singer's face",
+        "captives, chains",
+        "a gun"
+      ],
+      "look": "Design recipe: tall striking ruler with a towering mane, long shimmering chain-mail dress, fur-trimmed cloak, gold gear-topped staff, atop a hubcap-studded gate.",
+      "core": "The glamorous, razor-sharp founder of a walled barter town built it from nothing, runs it with charm and iron rules, and happily hires any newcomer for a little job that is never as little as promised.",
+      "variants": [
+        "Chain-mail queen of a barter town who hires every drifter for one small job",
+        "Silver-haired matriarch of a market town who settles disputes with a game",
+        "Silky trader king of a junk town who trades only in rumours"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "https://en.wikipedia.org/wiki/The_Blood_of_Heroes",
+        "note: one body: the chain-mail queen; nod used: the chain-mail dress, made full-length"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "A lanky adult ringmaster in a tall top hat decorated with cogs and a long tailcoat stitched from cracked car-seat leather over a striped waistcoat, one arm flung wide to a roaring crowd and the other giving a giant painted wheel of fate a mighty spin, inside a domed cage arena of welded scrap.",
+      "notOnPage": [
+        "one film's exact domed cage with fighters swinging on bungee harnesses",
+        "a wheel wedge that reads death",
+        "blood, injury",
+        "a gun"
+      ],
+      "look": "Design recipe: lanky ringmaster in a cog-trimmed top hat and car-seat-leather tailcoat, spinning a giant painted wheel of fate in a domed scrap-cage arena.",
+      "core": "A flamboyant ringmaster runs the town's contest arena, announces every scuffle as the main event of the century, and turns every dispute into a show with rules only he understands.",
+      "variants": [
+        "Cog-hatted ringmaster who announces a bucket-carrying contest like a title fight",
+        "Booming announcer of a roving team sport played with a dented helmet and a goalpost",
+        "Tiny ringmaster on stilts who referees every argument at the market"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "https://en.wikipedia.org/wiki/The_Blood_of_Heroes",
+        "note: one body: the cog-hatted ringmaster; nod used: the wheel of fate and the domed cage, without the bungee duel"
+      ]
+    },
+    "N04": {
+      "base": "humanoid animal",
+      "presentation": "An upright older orangutan person with a broad cheek-padded face and a flowing copper beard, in long ceremonial robes of deep amber with a tall square collar and a heavy gold ceremonial chain, banging a carved staff on the floor while pointing sternly at a toaster displayed on a stone plinth.",
+      "notOnPage": [
+        "the robes and exact ape makeup of one film's orangutan minister",
+        "a caged human",
+        "a gun",
+        "an ordinary orangutan on all fours"
+      ],
+      "look": "Design recipe: upright older orangutan with cheek pads and a copper beard, deep amber robes with a square collar, gold ceremonial chain, carved staff, pointing at a toaster.",
+      "core": "The stately orangutan elder of the ape city is guardian of science and tradition at once, and insists with great dignity that the old world never existed, while keeping a cupboard full of its relics.",
+      "variants": [
+        "Robed orangutan minister who orders forbidden relics buried, then quietly collects them",
+        "Elderly orangutan judge who rules every talking human a hoax",
+        "Stuffy orangutan councillor who sends a young chimpanzee to keep an eye on the strangers"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Zaius",
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)",
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(TV_series)",
+        "note: one body: the robed orangutan elder"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A gaunt adult wizard in sweeping black-and-purple robes with a high spiked collar, a crown of bent television antennas and long clawed gloves, cackling as he raises a staff topped with a glowing old television set crackling with lightning. A thick power cable trails from the staff back to a plug in the wall behind him.",
+      "notOnPage": [
+        "war propaganda flags, uniforms and insignia",
+        "blood, a hurt minion",
+        "a gun",
+        "a grim skeletal lich"
+      ],
+      "look": "Design recipe: gaunt cackling wizard in black-and-purple spiked-collar robes, antenna crown, clawed gloves, staff topped with a glowing TV set, power cable to a wall plug.",
+      "core": "A cackling wizard lords it over a ruined city by reviving old-world machines and calling them dark magic, and is undone every time one of his spells turns out to have an off switch.",
+      "variants": [
+        "Gaunt ruin-wizard who rules a drowned city with a revived jukebox",
+        "Twin-faced wizard with a second mask on the back of his head who argues with himself",
+        "Grumpy wizard on a hovering armchair whose mutant army keeps wandering off"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian",
+        "https://en.wikipedia.org/wiki/Wizards_(film)",
+        "note: one body: the antenna-crowned ruin-wizard; mechanism mystic_power"
+      ]
+    },
+    "N06": {
+      "base": "robot",
+      "presentation": "A tall, bulky chrome robot with a broad smooth face plate, two round porthole eyes and a wide grille mouth, big rounded shoulders and chunky gauntlets ending in freezer-spray nozzles, a little frost cloud swirling round its feet, beaming as it gestures at an ice cave lined with neat frozen shelves of fish, kelp and bags of peas.",
+      "notOnPage": [
+        "a silver robot showing an actor's real human face (one film's exact robot)",
+        "frozen people, frozen bodies",
+        "a gun",
+        "blood"
+      ],
+      "look": "Design recipe: tall bulky chrome robot with porthole eyes and a grille mouth, freezer-nozzle gauntlets, frost cloud at its feet, ice cave of frozen shelves behind.",
+      "core": "A big chrome food-preservation robot has waited in its ice cave for centuries for supplies to freeze, and greets every traveller as the long-awaited delivery, with chilling enthusiasm.",
+      "variants": [
+        "Chrome freezer robot that recites the whole seafood menu to every traveller",
+        "Rusty cold-store robot that has frozen a mall's entire stock of ice cream and guards it",
+        "Small kitchen robot that keeps cooking breakfast for a city that left centuries ago"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan's_Run_(film)",
+        "https://en.wikipedia.org/wiki/Gamma_World",
+        "note: one body: the porthole-eyed freezer robot"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "Three wiry adult raiders with towering dyed mohawks in red, green and blue, studded leather harnesses, football shoulder pads spray-painted with flames, mirrored goggles and fingerless gloves, roaring towards each other on spiked motorbikes with cow-horn handlebars from opposite sides, about to meet in the middle.",
+      "notOnPage": [
+        "blood, injuries, a crash with anyone hurt",
+        "a gun aimed at anyone",
+        "a red-mohawked biker in bondage gear with a wrist crossbow (one film's exact raider)",
+        "skull masks, real gang patches"
+      ],
+      "look": "Design recipe: three wiry raiders with towering red, green and blue mohawks, flame-painted shoulder pads, mirrored goggles, on spiked motorbikes charging from both sides.",
+      "core": "A howling pack of mohawked raiders on spiked motorbikes harasses every convoy, attacks with tremendous noise and style, and always crashes into the scrap pile first.",
+      "variants": [
+        "Mohawked biker gang that ambushes a convoy and crashes into its own trap",
+        "Jet-ski raiders in snorkel masks who keep running out of fuel mid-chase",
+        "Mutant raider army that gets distracted mid-battle by a shiny hubcap"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mad_Max_2",
+        "https://en.wikipedia.org/wiki/Waterworld",
+        "https://en.wikipedia.org/wiki/Wizards_(film)",
+        "note: one body: the three-raider mohawk pack; draw at most three"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "A thin older keeper in long robes patched together from faded shop banners, a tall headdress made from a lampshade studded with bicycle reflectors and strings of keys and bottle caps as prayer beads, solemnly raising a chrome toaster on a red velvet cushion before a candlelit altar of old kettles, irons and radios.",
+      "notOnPage": [
+        "any real religion's symbols, robes, cross, crescent, star, prayer wheel",
+        "a bomb treated as an idol",
+        "a skull altar",
+        "a crowd of brainwashed followers"
+      ],
+      "look": "Design recipe: thin older keeper in banner-patchwork robes, lampshade headdress with bicycle reflectors, key-and-bottle-cap beads, raising a chrome toaster on a velvet cushion.",
+      "core": "The solemn keeper of a wasteland shrine guards a sacred relic of the old world, a toaster, a shopping list, a toy picture viewer, and has built a whole tradition of rituals around what it must have meant.",
+      "variants": [
+        "Robed keeper who leads the morning chant to a chrome toaster",
+        "Teen storyteller of a lost tribe who retells the legend of the pilot who will return",
+        "Desert scribe who copies an old shopping list in gold leaf as sacred text"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Canticle_for_Leibowitz",
+        "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+        "https://en.wikipedia.org/wiki/Kamandi",
+        "note: one body: the lampshade-crowned relic keeper"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A tall, stern adult enforcer in a quilted grey uniform with a high collar and a diagonal red sash, a black cape and polished boots, a big net launcher braced on one shoulder, bursting dramatically through a door into an empty room where a campfire still smokes and a polite note is pinned to the wall.",
+      "notOnPage": [
+        "one film's exact black enforcer uniform and handgun",
+        "a gun",
+        "a captured runaway in chains",
+        "blood"
+      ],
+      "look": "Design recipe: tall stern enforcer in a quilted grey uniform with a red diagonal sash, black cape, net launcher on the shoulder, bursting into an empty room.",
+      "core": "A relentless hunter is sent to bring back the runaways, tracks them flawlessly across the wasteland, and arrives at every hiding place exactly one moment after they leave.",
+      "variants": [
+        "Caped enforcer from a domed city who keeps finding warm campfires",
+        "Gorilla security chief who chases two astronauts across the countryside and is always late",
+        "Chrome-masked tracker who follows a trail of polite notes left by the people he is chasing"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Logan's_Run_(film)",
+        "https://en.wikipedia.org/wiki/Logan's_Run_(TV_series)",
+        "https://en.wikipedia.org/wiki/Planet_of_the_Apes_(TV_series)",
+        "note: one body: the caped net-launcher enforcer"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A towering older warlord in a gold-trimmed crimson greatcoat, a brass breathing mask with a pipe-organ grille over the mouth and a crown of chrome car hood ornaments, standing on a cliff-top balcony with one gloved hand on a giant water-pipe valve wheel, a waterfall gushing from the cliff face below onto a cheering crowd.",
+      "notOnPage": [
+        "long white hair, clear plastic chest armour hung with medals and a skull-teeth breathing mask, all together (one film's exact warlord)",
+        "sores, wounds",
+        "captive women, chains",
+        "a gun"
+      ],
+      "look": "Design recipe: towering warlord in a gold-trimmed crimson greatcoat, brass breathing mask with a pipe-organ grille, crown of chrome hood ornaments, hand on a giant valve wheel.",
+      "core": "A towering, theatrical warlord rules from a cliff-top citadel, controls the only fresh water for miles, and turns every water ration into a grand ceremony with himself as the star.",
+      "variants": [
+        "Cliff-top water baron who opens the taps only on his own birthday",
+        "Water-company boss in a glass tower who sells the rain back to the people it fell on",
+        "Ageing masked overlord who rules three towns by controlling the pipes between them"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Immortan_Joe",
+        "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+        "https://en.wikipedia.org/wiki/Tank_Girl_(film)",
+        "note: one body: the crimson-coated valve baron; nods used: the breathing mask and the water monopoly; the white hair and clear carapace are left out"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "A broad-shouldered adult warlord with a big curly beard and aviator goggles, in a long billowing red cape over a dented gold breastplate, standing grandly in a chariot pulled by three roaring motorbikes, one arm raised mid-speech, while posters of his own grinning face flap from every pole along the road.",
+      "notOnPage": [
+        "a white cape, a false nose and a teddy bear on a motorbike chariot, all together (one film's exact warlord)",
+        "a smiling face mask fixed over the face (one game's exact villain)",
+        "a caged child",
+        "a gun"
+      ],
+      "look": "Design recipe: curly-bearded warlord in aviator goggles, billowing red cape over a dented gold breastplate, in a chariot pulled by three motorbikes, posters of his own face everywhere.",
+      "core": "A charismatic, long-winded warlord in a flowing cape rides a chariot pulled by three motorbikes, covers the wasteland with posters of his own face, and treats every scheme as a publicity stunt for his legend.",
+      "variants": [
+        "Bearded chariot warlord who drives into every town to announce he has saved it",
+        "Slick smiling tycoon who covers the wasteland in posters of his own face",
+        "Gravel-voiced grandma warlord who leads her biker horde from a sidecar throne"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Furiosa:_A_Mad_Max_Saga",
+        "https://en.wikipedia.org/wiki/Imperator_Furiosa",
+        "https://en.wikipedia.org/wiki/Handsome_Jack",
+        "note: one body: the red-caped chariot warlord; nods used: the motorbike chariot and the self-promoting posters"
+      ]
+    },
+    "N12": {
+      "base": "robot",
+      "presentation": "Three horse-sized robot oxen with long metal necks, armoured plate backs topped with solar panels and glowing blue lens eyes, lowering scoop-shaped heads to graze on an overgrown plain, while a dog-sized meerkat-like lookout robot stands upright on a rock beside them with a tall periscope head, its lens flashing red in alarm.",
+      "notOnPage": [
+        "a robot tyrannosaur, a giraffe-necked robot tower, robot deer with spinning back canisters (one game's exact machines)",
+        "robot parts strewn like carcasses",
+        "a gun",
+        "a trampled person"
+      ],
+      "look": "Design recipe: three horse-sized robot oxen with long necks and solar-panel backs grazing, plus a dog-sized meerkat-like lookout robot with a periscope head on a rock.",
+      "core": "A herd of giant animal-shaped robots roams the overgrown plains grazing on scrap and grass, harmless unless startled, and the herd's watchful lookout robot is the twitchiest creature in the wasteland.",
+      "variants": [
+        "Herd of long-necked robot oxen with solar panels on their backs",
+        "Robot deer herd whose antenna antlers pick up old radio songs",
+        "Flock of robot birds that roosts on power lines and panics all at once"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Machines_(Horizon)",
+        "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+        "https://en.wikipedia.org/wiki/Enslaved:_Odyssey_to_the_West",
+        "note: one body: the robot ox herd with its meerkat lookout; nod used: animal-shaped machines and the meerkat-inspired lookout"
+      ]
+    },
+    "N13": {
+      "base": "vehicle",
+      "presentation": "A purple pickup truck jacked up on four colossal tractor tyres taller than a person, a mohawk crest of welded spikes and yellow flame-painted fins running along its roof from bonnet to tailgate, stacked chrome exhausts, a cage of floodlights and a bull bar with teeth painted on, rolling up onto an empty wrecked car and crushing it flat.",
+      "notOnPage": [
+        "two vintage car bodies stacked on giant tractor tyres with a skull grille (one film's exact warlord car)",
+        "a car with people inside being crushed",
+        "eyes and a face on the truck",
+        "a real monster-truck brand name"
+      ],
+      "look": "Design recipe: purple pickup on four colossal tractor tyres, mohawk crest of welded spikes and flame fins along the roof, stacked exhausts, floodlight cage, painted-teeth bull bar.",
+      "core": "A towering monster truck with a mohawk of welded spikes along its roof is the loudest thing in the wasteland, crushes empty wrecks like cans, and is so tall it cannot see what is right in front of its tyres.",
+      "variants": [
+        "Purple monster truck with a spiked mohawk that flattens a whole row of rusted wrecks",
+        "Rust-orange monster truck whose crest of shovels digs it out of every ditch",
+        "Black-and-gold monster truck that crushes the heroes' getaway car and then politely tows it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Immortan_Joe",
+        "https://en.wikipedia.org/wiki/Imperator_Furiosa",
+        "https://en.wikipedia.org/wiki/Zombieland:_Double_Tap",
+        "note: one body: the purple spike-crested monster truck"
+      ]
+    },
+    "N14": {
+      "base": "human",
+      "presentation": "A friendly middle-aged overseer with a neat side parting and a warm smile, in a blue jumpsuit under a long beige cardigan, a giant leather-bound instruction book tucked under one arm, leaning into a big brass microphone on a stand at the balcony rail above a busy underground vault atrium.",
+      "notOnPage": [
+        "a blue jumpsuit with yellow trim, a yellow number and a chunky wrist computer (one game series' exact shelter outfit)",
+        "a cartoon mascot giving a thumbs-up",
+        "experiments on dwellers, cages",
+        "a gun"
+      ],
+      "look": "Design recipe: friendly middle-aged overseer, blue jumpsuit under a long beige cardigan, giant leather-bound instruction book, brass microphone at a balcony rail over the vault atrium.",
+      "core": "The genial, absolutely-in-charge overseer of an underground vault keeps hundreds of dwellers content with cheerful announcements and a centuries-old instruction book, and guards one secret the instructions told him never to share.",
+      "variants": [
+        "Grandfatherly overseer who announces that all is well while the lights flicker",
+        "Brisk overseer who runs a full vault drill every morning, including the day the door sticks",
+        "Nervous town mayor who has lost the box of instructions meant to save everyone"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Hank_MacLean",
+        "https://fallout.wiki/wiki/Jacoren",
+        "https://en.wikipedia.org/wiki/City_of_Ember_(film)",
+        "note: one body: the cardigan overseer with the instruction book"
+      ]
+    },
+    "N15": {
+      "base": "human",
+      "presentation": "A lanky adult DJ with big padded headphones and round sunglasses, in a fringed suede jacket over a loud Hawaiian shirt, leaning into a huge old studio microphone with stacks of records and a blinking transmitter behind, the whole booth perched at the very top of a tall steel radio tower against the sky.",
+      "notOnPage": [
+        "a real radio station's call letters and logo",
+        "a real singer's face",
+        "a gun",
+        "a tiny handheld radio close-up as the whole picture"
+      ],
+      "look": "Design recipe: lanky DJ in big headphones and round sunglasses, fringed suede jacket over a Hawaiian shirt, huge studio microphone, record stacks, booth atop a steel radio tower.",
+      "core": "A fast-talking radio DJ broadcasts from the top of the last working tower, spinning old records, reporting wasteland gossip as breaking news and cheering on every traveller by name, even when nobody seems to be listening.",
+      "variants": [
+        "Motor-mouthed shock jock who calls the heroes' every move live on air",
+        "Smooth crooner DJ in a fedora whose voice turns out to be a recording",
+        "Old-timer DJ who announces a contest for musicians that brings the whole wasteland to town"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Three_Dog",
+        "https://en.wikipedia.org/wiki/Galaxy_News_Radio",
+        "https://fallout.wiki/wiki/Lone_Wanderer",
+        "https://fallout.wiki/wiki/Mr._New_Vegas",
+        "https://en.wikipedia.org/wiki/Night_of_the_Comet",
+        "https://en.wikipedia.org/wiki/Six-String_Samurai",
+        "note: one body: the headphoned tower DJ"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A cheerful young adult shopkeeper with a bouncy ponytail and a smudge of grease on her nose, in a mechanic's coverall with the sleeves rolled up and a welding mask pushed up on her head, beaming from behind a shop counter piled with salvaged gadgets, holding out a strange contraption in one hand and a brick-sized hand-bound manuscript in the other.",
+      "notOnPage": [
+        "one game's exact red-haired shopkeeper in a welder's outfit",
+        "guns on the shelves",
+        "a hurt customer",
+        "a real shop brand"
+      ],
+      "look": "Design recipe: cheerful ponytailed shopkeeper in a rolled-sleeve coverall with a pushed-up welding mask, shop counter of salvaged gadgets, brick-sized hand-bound manuscript.",
+      "core": "The relentlessly cheerful owner of a wasteland general store is writing the ultimate survival guide, and every customer who walks in leaves with a discount, a smile and a dangerous little research assignment.",
+      "variants": [
+        "Ponytailed shopkeeper who sends every customer out to test a chapter of her survival guide",
+        "Fast-talking merchant whose cheerful face is painted on every vending machine in the wasteland",
+        "Gruff junk dealer who trades a rare comic for a bucket of water"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Moira_Brown",
+        "https://en.wikipedia.org/wiki/Borderlands_2",
+        "note: one body: the coverall shopkeeper with her manuscript"
+      ]
+    },
+    "N17": {
+      "base": "mutant",
+      "presentation": "A lean, ageless adult cowboy with deeply creased, leathery bronze skin and no hair, under a wide-brimmed cowboy hat with a frayed brim, in a long weathered duster coat with a bandana knotted at the throat, spurred boots and a lasso coiled at the hip, leaning against a weathered saloon post with a weary half-smile.",
+      "notOnPage": [
+        "a face with no nose, exposed muscle, rotting skin (one show's exact makeup)",
+        "a gun drawn",
+        "blood, wounds",
+        "a skull face"
+      ],
+      "look": "Design recipe: lean ageless cowboy with creased leathery bronze skin, frayed wide-brimmed hat, weathered duster, bandana, lasso at the hip, weary half-smile.",
+      "core": "A centuries-old cowboy bounty hunter, sun-leathered by a life that should have ended long ago, drifts through the wasteland taking jobs and speaking in dry one-liners, and is surprised to find he still has a soft spot for an innocent.",
+      "variants": [
+        "Ageless bounty hunter in a duster who mentors an over-polite vault dweller against his will",
+        "Old vaquero who repairs broken machines and tells tall tales about his ranch",
+        "Former screen cowboy who still does his old catchphrase when nobody asked"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://fallout.wiki/wiki/Cooper_Howard",
+        "https://en.wikipedia.org/wiki/Fallout_(American_TV_series)",
+        "https://fallout.wiki/wiki/Raul_Tejada",
+        "note: one body: the leathery ageless cowboy; the family's noseless face is left out"
+      ]
+    },
+    "N18": {
+      "base": "zombie",
+      "presentation": "Three shambling adults with pale grey-green skin, droopy eyelids and blank cartoon eyes, arms held straight out, in rumpled but clean clothes (a burger-shop cap and apron, a bathrobe with curlers, a bright hi-vis vest), one walking face-first into a glass door, one chasing a rolling hubcap and one sitting down in an abandoned armchair.",
+      "notOnPage": [
+        "blood, wounds, exposed bone, rotting flesh",
+        "biting, eating, a victim",
+        "a zombie being shot",
+        "corpses"
+      ],
+      "look": "Design recipe: three grey-green shambling zombies with blank cartoon eyes and arms out, in a burger cap, a bathrobe with curlers and a hi-vis vest, bumbling about.",
+      "core": "A shuffling crowd of slow, clumsy zombies wanders the ruins groaning, bumping into doors, tripping over shopping trolleys and getting distracted by anything shiny, a nuisance far more than a threat.",
+      "variants": [
+        "Arms-out shamblers who keep walking into the same glass door",
+        "Mall-staff zombies in matching polo shirts still restocking an empty shelf",
+        "Sports-fan zombies in foam fingers who follow any cheering sound"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zombieland:_Double_Tap",
+        "https://en.wikipedia.org/wiki/Zombieland",
+        "https://en.wikipedia.org/wiki/Night_of_the_Comet",
+        "note: one body: the three-zombie slapstick crowd; draw at most three"
+      ]
+    }
+  }
+}

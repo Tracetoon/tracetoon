@@ -61,6 +61,54 @@ export const STYLES: Style[] = [
     lettering:
       'classic uppercase comic lettering in white balloons, exclamation-heavy, narration boxes',
   },
+  // Superhero's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
+  // drawn comics in the look of each era's newsstand superhero books.
+  {
+    id: 'superhero-silver',
+    name: 'Silver Age superhero comic',
+    family: 'american',
+    prompt:
+      '1960s American superhero comic book page printed on newsprint, bold even black ink outlines, clean heroic anatomy and square confident faces, no caricature, flat four-color process coloring in bright primaries, visible Ben-Day halftone dots in tints and skies, big theatrical poses with arms flung wide, flat color backgrounds behind the figures, starburst impacts and bold action lines, gadgets and machines drawn big and boxy',
+    palettes: ['full-color'],
+    moods: ['heroic', 'melodrama', 'retro', 'showdown', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons with bold italic emphasis words, yellow narration boxes, exclamation-heavy dialogue, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with halftone dots, kept sharp',
+      detailed: 'Detailed city background in bold ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-bronze',
+    name: 'Bronze Age superhero comic',
+    family: 'american',
+    prompt:
+      '1970s and early 1980s American superhero comic book page, dynamic muscular anatomy and emotive drawn faces with realistic proportions, no caricature, heavier brush inks with feathered shadows and big spotted blacks, moody four-color process coloring in deep blues, purples, reds and greens, visible halftone dots in light tints, rain-slick city streets, rooftops and water towers at night, dramatic diagonal compositions and figures leaping out of the panel',
+    palettes: ['full-color'],
+    moods: ['heroic', 'showdown', 'retro', 'drama', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, thought balloons with bubble tails, yellow narration captions, words in the scene lettered large on signs and billboards, huge outlined multicolor sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed city background in loose brush ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-modern',
+    name: 'Modern superhero comic',
+    family: 'american',
+    prompt:
+      'modern American superhero comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital coloring in flat base colors with hard-edged cel shadows, glowing colored energy effects on powers and gadgets, rim light separating each figure from the background, dynamic foreshortened action poses with bold ruled speed lines and impact bursts with flying debris, detailed but quieter city sets behind the characters',
+    palettes: ['full-color'],
+    moods: ['heroic', 'rescue', 'big win', 'showdown', 'superhero'],
+    lettering:
+      'all-caps comic lettering in white oval balloons with thin black borders, jagged burst balloons for shouts, rectangular caption boxes, words in the scene lettered large on signs and screens, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean in the scene\'s mood color, the figures kept sharp',
+    },
+  },
   {
     id: 'alt-comix',
     name: 'Indie alt-comix',
@@ -82,6 +130,38 @@ export const STYLES: Style[] = [
     lettering:
       'manga balloons with bold lettering, huge hand-drawn sound effects integrated into the art',
   },
+  // Anime shounen's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'shounen-classic',
+    name: 'Classic shounen anime',
+    family: 'manga',
+    prompt:
+      'late 1990s and 2000s shonen anime drawn as a color comic page, bold tapered black brush-pen outlines, flat cel colors with one hard shadow tone and sharp highlights, screentone dots in shadows and skies, spiky gravity-defying hair and big angular silhouettes, determined eyes and huge shouting mouths, comic reactions with sweat drops and anger marks, heavy speed lines, impact frames and bursting energy auras in bold flat color, simple backgrounds that drop away during action',
+    palettes: ['full-color'],
+    moods: ['battle', 'rivalry', 'comeback', 'training', 'anime', 'anime-shounen'],
+    lettering:
+      'manga-style balloons with bold lettering, jagged burst balloons for battle cries, attack names lettered huge across the panel, hand-drawn sound effects integrated into the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat color field with screentone dots, kept sharp',
+      'speed-lines': 'Heavy hand-drawn speed lines behind the characters, the figures kept sharp',
+    },
+  },
+  {
+    id: 'shounen-modern',
+    name: 'Modern shounen anime',
+    family: 'manga',
+    prompt:
+      'modern digital shonen anime drawn as a comic page, crisp clean line art with heavier outer contours, two-tone cel shading with sharp rim light, saturated colors, glowing energy effects in vivid hues wrapping attacks, weapons and auras, dynamic foreshortened action poses with bold motion smears, big expressive faces that snap to simple comic reactions for jokes, detailed but quieter sets behind the figures, figures standing out sharply in every panel',
+    palettes: ['full-color'],
+    moods: ['battle', 'rivalry', 'comeback', 'epic', 'anime', 'anime-shounen'],
+    lettering:
+      'clean anime-style balloons with thin borders, jagged burst balloons for battle cries, attack names lettered huge with a glow, outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters in the attack\'s glow color, the figures kept sharp',
+    },
+  },
   {
     id: 'manga-ink',
     name: 'Seinen manga',
@@ -101,6 +181,38 @@ export const STYLES: Style[] = [
     palettes: ['limited', 'full-color'],
     moods: ['dramatic feelings', 'romance parody', 'wholesome', 'devotion'],
     lettering: 'elegant manga lettering, floating inner-monologue text, sparkly emphasis',
+  },
+  // Magical girl anime's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'magical-girl-classic',
+    name: 'Classic magical girl anime',
+    family: 'manga',
+    prompt:
+      '1990s magical girl anime drawn as a color comic page, clean soft black ink outlines, flat cel colors in candy pastels with one shadow tone, big sparkling eyes with layered highlights, long flowing hair in bold sweeping shapes, sparkles, stars, ribbons and flower bursts framing transformation and attack poses, airbrushed glows only around magic, pastel backgrounds with big dots and soft color bands behind close-ups, comic reactions with sweat drops and puffed cheeks',
+    palettes: ['full-color'],
+    moods: ['transformation', 'friendship', 'wholesome', 'showdown', 'anime', 'anime-magical-girls'],
+    lettering:
+      'rounded manga-style balloons with thin borders, sparkly emphasis on shouted spell names, attack names lettered huge in ribbon shapes, hand-drawn sound effects in the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a pastel color field with big dots and sparkles, kept sharp',
+      'speed-lines': 'Radiating sparkle lines behind the characters in pastel colors, the figures kept sharp',
+    },
+  },
+  {
+    id: 'magical-girl-modern',
+    name: 'Modern magical girl anime',
+    family: 'manga',
+    prompt:
+      'modern digital magical girl anime drawn as a comic page, clean thin line art, bright saturated colors with two-tone cel shading and glossy highlights, glowing magic circles and ribbons of light in vivid colors, bold readable costume silhouettes with big bows, skirts and boots, large expressive eyes and clear acting, dynamic transformation and battle poses, figures standing out sharply from quieter detailed sets, comic reactions that snap to simple faces',
+    palettes: ['full-color'],
+    moods: ['transformation', 'friendship', 'epic', 'showdown', 'anime', 'anime-magical-girls'],
+    lettering:
+      'clean anime-style balloons with thin borders, glowing lettering on spell names, attack names lettered huge with a sparkle, outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Radiating light lines behind the characters in the magic\'s color, the figures kept sharp',
+    },
   },
   {
     id: 'chibi-anime',
@@ -132,6 +244,38 @@ export const STYLES: Style[] = [
     moods: ['adventure', 'investigation', 'clever', 'travel'],
     lettering: 'neat hand lettering in clean rounded balloons',
   },
+  // Caper's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'caper-sixties',
+    name: '1960s spy-fi comic',
+    family: 'american',
+    prompt:
+      '1960s spy-fi and caper comic book page, clean confident ink line with stylish graphic shapes, sleek elegant figures with realistic proportions, no caricature, flat bold colors in mod orange, teal, mustard and cherry red, visible halftone dots in tints, op-art patterns and geometric color fields behind the figures, sleek gadgets, sports cars and villain lairs drawn in crisp line, dramatic poses with a wink of humor',
+    palettes: ['full-color'],
+    moods: ['spy', 'heist', 'retro', 'clever', 'caper'],
+    lettering:
+      'stylish hand-lettered all-caps dialogue in white balloons, bold typewriter captions stamped like dossiers, words in the scene lettered large on vault doors, casino signs and gadget tags, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat mod color field with a bold geometric pattern, kept sharp',
+      detailed: 'Detailed background in crisp ink and flat printed color',
+    },
+  },
+  {
+    id: 'caper-modern',
+    name: 'Modern caper comic',
+    family: 'american',
+    prompt:
+      'modern caper and spy comic book art, crisp clean black ink outlines, stylish realistic characters with confident poses and sharp expressive faces, no caricature, digital coloring in flat base colors with hard cel shadows, cool teal and warm amber lighting, laser grids and gadget lights glowing bright, sleek vaults, casinos and city rooftops in thinner quieter line behind the figures, bold speed lines and tilted angles in the chase',
+    palettes: ['full-color'],
+    moods: ['spy', 'heist', 'clever', 'chase', 'caper'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, sleek caption boxes with a time stamp, words in the scene lettered large on vault doors, blueprints and casino signs, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean, the figures kept sharp',
+    },
+  },
   {
     id: 'euro-humor',
     name: 'Franco-Belgian humor',
@@ -143,6 +287,37 @@ export const STYLES: Style[] = [
     lettering:
       'lively hand lettering in rounded balloons, onomatopoeia drawn into the scene',
   },
+  // Wild West's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'western-classic',
+    name: 'Classic western comic',
+    family: 'american',
+    prompt:
+      'classic western comic book page, bold clean brush inks, rugged figures with realistic anatomy and squinting weathered faces, no caricature, flat four-color process coloring in dusty ochre, sky blue, red rock and sage green, visible halftone dots in skies, wide desert vistas with mesas and cacti in clear line behind the figures, wooden frontier towns with big lettered signs, dramatic stances and galloping horses',
+    palettes: ['full-color'],
+    moods: ['showdown', 'adventure', 'retro', 'frontier', 'wild-west'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, rope-bordered narration boxes, words in the scene lettered large on saloon signs, wanted posters and telegraph forms, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed desert-sky color field with a distant mesa line, kept sharp',
+      detailed: 'Detailed frontier town background in clean ink and flat printed color',
+    },
+  },
+  {
+    id: 'western-spaghetti',
+    name: 'Spaghetti western comic',
+    family: 'american',
+    prompt:
+      'spaghetti western comic page, sun-blasted high-contrast inks with deep black shadows under hat brims, extreme close-ups of squinting eyes cut against small figures on vast empty desert, gritty textured linework, a hot palette of burnt orange, bleached yellow and dusty brown, wide panoramic panels, dust devils and heat shimmer drawn as rippling lines, long tense stare-downs',
+    palettes: ['full-color', 'limited'],
+    moods: ['showdown', 'tense', 'deadpan', 'frontier', 'wild-west'],
+    lettering:
+      'sparse hand-lettered dialogue in tight white balloons, sun-bleached caption boxes, words in the scene lettered large on wanted posters, coffins and saloon signs, a few huge outlined sound effects',
+    backgrounds: {
+      soft: 'Background reduced to an empty sun-bleached desert and sky, kept sharp',
+      detailed: 'Detailed dusty town background in gritty textured ink',
+    },
+  },
   {
     id: 'sunday-strip',
     name: 'Sunday funnies',
@@ -152,6 +327,69 @@ export const STYLES: Style[] = [
     palettes: ['full-color', 'limited'],
     moods: ['gag', 'everyday', 'relatable', 'small fix'],
     lettering: 'friendly hand-lettered balloons',
+  },
+  // Developer humor's house look (genre.md styleMix): the Tracetoon homepage comics, so
+  // readers see themselves; never the stick figures many developer strips use.
+  {
+    id: 'developer-strip',
+    name: 'Developer humor strip',
+    family: 'webcomic',
+    prompt:
+      'modern developer humor comic page, thick confident black outlines with rounded ends, bright cel-shaded color with one hard shadow tone, very expressive cartoon faces with big eyes, wide grins, gritted teeth and sweat drops, real proportions slightly stylized with big heads and hands, no stick figures, everyday developer gear drawn large and readable: laptops, hoodies, headphones, mugs, sticky notes and big glowing monitors, each panel on one bright flat color field with radiating burst lines behind the reaction, simple desks and rooms in thinner line behind the characters',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'deadpan', 'everyday', 'developer-humor'],
+    lettering:
+      'bold rounded hand lettering in white balloons with thick black borders, cream caption boxes with big hand-lettered titles, words on screens, sticky notes and signs lettered large, punchy sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one bright flat color field with a few radiating burst lines, kept sharp',
+      detailed: 'Detailed desk and room in thinner line that stays quieter than the characters',
+    },
+  },
+  // Developer humor's style mix also draws three developer-comic looks (genre.md styleMix).
+  {
+    id: 'dev-stick-figure',
+    name: 'Stick-figure dev strip',
+    family: 'webcomic',
+    prompt:
+      'stick-figure webcomic page: every character, whatever the script describes, is drawn as a stick figure with a plain round circle head, single black lines for the body, arms and legs, and dot eyes, and each description becomes at most one bold accessory drawn large (a beard, a tie, a headset, a hood, a mug), never clothes, hairstyles and shading on a body; machines and props as plain line drawings (a laptop, a server rack, a whiteboard); plain white panels with thin black borders, lots of empty white space, black ink with one accent color, deadpan timing with a quiet beat before the punchline',
+    palettes: ['bw-accent'],
+    moods: ['deadpan', 'dry humor', 'gag', 'developer-humor'],
+    lettering:
+      'neat hand-lettered text near each speaker with a short tail line, plain white balloons with thin borders, a short hand-lettered title above the strip',
+    backgrounds: {
+      soft: 'Plain white background behind the figures, kept sharp',
+      detailed: 'A few plain line objects behind the figures, the rest left white',
+    },
+  },
+  {
+    id: 'dev-office-strip',
+    name: 'Office newspaper strip',
+    family: 'newspaper',
+    prompt:
+      'classic newspaper office comic strip in thin even black ink with no shading, pale flat colors (beige, pale blue, pale yellow) on white, every character drawn as an exaggerated deadpan cartoon with an oversized head, a small body, an odd hair shape and half-lidded eyes, plain cubicle partitions, meeting tables and desk monitors behind them, stiff poses, small mouths, the punchline delivered without expression in the last panel',
+    palettes: ['full-color', 'limited'],
+    moods: ['deadpan', 'satire', 'dry humor', 'developer-humor'],
+    lettering:
+      'hand-lettered all-caps dialogue in simple white balloons, the last panel line kept the shortest, words on whiteboards and memos lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a plain cubicle wall in one flat pale color, kept sharp',
+      detailed: 'Plain office furniture in thin even line that stays quieter than the characters',
+    },
+  },
+  {
+    id: 'dev-flat-vector',
+    name: 'Flat vector dev comic',
+    family: 'webcomic',
+    prompt:
+      'flat vector developer webcomic page, clean geometric shapes with no outlines, flat pastel colors with soft single-tone shadows, simple expressive faces with dot eyes and big mouths, rounded friendly characters, glowing laptop and monitor screens as bright color blocks, tidy minimal offices and server rooms, generous white margins between panels',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'dry humor', 'developer-humor'],
+    lettering:
+      'clean rounded lettering in white balloons, short punchy lines, a bold caption box for the title, words on screens and sticky notes lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat pastel color field, kept sharp',
+      detailed: 'Minimal flat office shapes behind the characters, quieter than the figures',
+    },
   },
   {
     id: 'editorial-cartoon',
@@ -163,6 +401,38 @@ export const STYLES: Style[] = [
     moods: ['commentary', 'irony', 'big picture', 'satire'],
     lettering:
       'hand-lettered words on objects in the scene, a short caption under the drawing',
+  },
+  // Wasteland's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'wasteland-eighties',
+    name: '1980s wasteland comic',
+    family: 'american',
+    prompt:
+      '1980s wasteland comic book page, gritty scratchy pen inks with heavy crosshatching and big spotted blacks, rugged figures with realistic anatomy and grimy determined faces, no caricature, a sun-scorched palette of rust orange, sand, faded teal and black, visible halftone dots in skies, spiked vehicles and scrap forts drawn in chunky detailed line, dust clouds and exhaust in bold shapes, high-speed chase poses',
+    palettes: ['full-color'],
+    moods: ['adventure', 'chase', 'retro', 'scrappy', 'post-apocalyptic'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, rusty-metal caption boxes, words in the scene spray-painted large on scrap walls, road signs and vehicle doors, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed sand-and-sky color field, kept sharp',
+      detailed: 'Detailed scrap and desert background in gritty ink and flat printed color',
+    },
+  },
+  {
+    id: 'wasteland-modern',
+    name: 'Modern wasteland comic',
+    family: 'american',
+    prompt:
+      'modern wasteland adventure comic book art, clean confident black ink outlines with heavier outer contours, expressive characters with lively comic acting, no caricature, digital coloring with hard cel shadows in a bright desert palette of orange sand, teal sky and chrome, rusted machines and overgrown ruins in thinner quieter line behind the figures, dynamic action with bold speed lines and dust bursts',
+    palettes: ['full-color'],
+    moods: ['adventure', 'chase', 'epic', 'scrappy', 'post-apocalyptic'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, stenciled caption boxes, words in the scene spray-painted large on scrap walls, road signs and vault doors, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the ruins in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters with a dust trail, the figures kept sharp',
+    },
   },
   {
     id: 'magazine-cartoon',
@@ -185,6 +455,38 @@ export const STYLES: Style[] = [
     moods: ['drama', 'reaction', 'slow reveal', 'vertical'],
     lettering: 'clean digital balloons, oversized reaction text',
   },
+  // Pirates' era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'pirates-golden',
+    name: 'Golden-age swashbuckler comic',
+    family: 'american',
+    prompt:
+      'golden-age swashbuckler adventure comic book page, bold confident brush inks, dashing heroic figures with realistic anatomy and expressive faces, no caricature, flat four-color process coloring in deep sea blues, sail whites, treasure golds and crimson, visible halftone dots in skies and seas, tall ships with billowing sails and rigging in clear line, dramatic poses on yardarms and gangplanks, rolling waves drawn in bold curls',
+    palettes: ['full-color'],
+    moods: ['adventure', 'treasure', 'retro', 'swashbuckling', 'pirates'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, parchment-colored narration boxes, words in the scene lettered large on treasure maps, wanted posters and tavern signs, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed sea-and-sky color field, kept sharp',
+      detailed: 'Detailed ship and harbor background in bold ink and flat printed color',
+    },
+  },
+  {
+    id: 'pirates-modern',
+    name: 'Modern pirate comic',
+    family: 'american',
+    prompt:
+      'modern pirate adventure comic book art, clean confident black ink outlines with heavier outer contours, weathered expressive characters with lively comic acting, no caricature, rich digital coloring with hard cel shadows, glowing lantern light and moonlit seas, detailed ships, rigging and docks in thinner quieter line behind the figures, dynamic swinging and sword-clanging action with bold speed lines',
+    palettes: ['full-color'],
+    moods: ['adventure', 'treasure', 'epic', 'swashbuckling', 'pirates'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, weathered parchment caption boxes, words in the scene lettered large on treasure maps, wanted posters and crates, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the ship in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled clean in the color of the sea, the figures kept sharp',
+    },
+  },
   {
     id: 'saturday-cartoon',
     name: '90s Saturday-morning cartoon',
@@ -204,6 +506,37 @@ export const STYLES: Style[] = [
     palettes: ['bw-accent', 'limited'],
     moods: ['mystery', 'debugging', 'investigation', 'confession', 'noir-detective', 'caper'],
     lettering: 'typewriter caption boxes with hard-boiled narration, tight balloons',
+  },
+  // Noir detective's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'noir-classic',
+    name: 'Classic noir comic',
+    family: 'american',
+    prompt:
+      '1940s and 1950s crime comic book page, heavy black brush inks with deep shadows and stark contrast, venetian-blind light falling across figures in hard stripes, realistic hard-boiled faces with no caricature, black ink and grey wash on cream newsprint with one accent color per scene, rain in ruled ink lines, streetlamps throwing hard cones of light, fedoras and trench coats in strong silhouettes, cars, neon and fire escapes drawn in bold line',
+    palettes: ['limited', 'bw-accent'],
+    moods: ['mystery', 'investigation', 'confession', 'retro', 'noir-detective'],
+    lettering:
+      'typewriter-style narration in cream caption boxes, hand-lettered all-caps dialogue in tight white balloons, words in the scene lettered large on frosted office doors, neon signs and newspaper headlines',
+    backgrounds: {
+      soft: 'Simple background behind the characters: deep black shadow with one shape of light, kept sharp',
+      detailed: 'Detailed city background in heavy brush ink and grey wash',
+    },
+  },
+  {
+    id: 'noir-neo',
+    name: 'Neo-noir graphic novel',
+    family: 'american',
+    prompt:
+      'neo-noir graphic novel art, bold high-contrast inks with big shapes of solid black and white, figures in stark silhouettes, realistic faces carved by strong shadows, no caricature, black and white with one saturated accent color per scene, rain and neon reflected on wet streets, extreme angles and dramatic close-ups, sparse backgrounds dropped to black behind the characters',
+    palettes: ['bw-accent', 'limited'],
+    moods: ['mystery', 'investigation', 'tense', 'confession', 'noir-detective'],
+    lettering:
+      'hard-boiled narration in black caption boxes with white lettering, tight white balloons, words in the scene lettered large on neon signs, office doors and headlines, stark sound effects',
+    backgrounds: {
+      soft: 'Background dropped to solid black behind the characters, kept sharp',
+      detailed: 'Detailed city background in bold high-contrast ink',
+    },
   },
   {
     id: 'space-opera',
@@ -298,6 +631,53 @@ export const STYLES: Style[] = [
       'speed-lines': 'Speed lines behind the characters, ruled straight and clean, the figures kept sharp',
     },
   },
+  // Cyberpunk's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'cyberpunk-retro',
+    name: 'Retro cyberpunk comic',
+    family: 'american',
+    prompt:
+      '1980s and early 1990s cyberpunk comic book page, gritty brush-and-pen inks with heavy blacks and crosshatched shadows, hard-edged realistic figures with no caricature, flat process coloring in hot magenta, electric cyan and sodium orange over deep blue-black, neon light drawn as flat bright halos, rain in ruled ink lines, towering cluttered cityscapes with huge signs and hanging cables behind the figures, chrome drawn with bold white highlights',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'noir', 'retro', 'tense', 'cyberpunk'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, boxy green-on-black caption boxes, words in the scene lettered large on neon signs, shop shutters and corporate towers, huge outlined sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a flat dark color field with a few neon signs drawn as bright shapes',
+      detailed: 'Detailed city background in gritty ink and flat printed color',
+    },
+  },
+  {
+    id: 'cyberpunk-anime',
+    name: 'Anime cyberpunk',
+    family: 'manga',
+    prompt:
+      '1990s cel anime cyberpunk drawn as a comic page, crisp fine black lines, flat cel colors with one hard shadow tone and sharp highlights, moody palettes of teal, violet and amber with neon pink accents, realistic proportions and serious faces with smaller eyes, dense city towers, cables and machinery in thinner line behind the characters, glowing screens and signs, motorcycle light trails streaking across the panel',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'anime', 'noir', 'tense', 'cyberpunk'],
+    lettering:
+      'clean anime-style balloons with thin borders, small caption boxes, words in the scene lettered large on neon signs, warning stencils and building screens, bold hand-drawn sound effects in the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      'speed-lines': 'Light-trail speed lines behind the characters in neon colors, the figures kept sharp',
+    },
+  },
+  {
+    id: 'cyberpunk-modern',
+    name: 'Modern cyberpunk comic',
+    family: 'american',
+    prompt:
+      'modern cyberpunk comic book art, confident clean black ink outlines with heavier outer contours, realistic anatomy and expressive faces, no caricature, digital coloring with hard-edged cel shadows and glowing neon rim light in magenta, cyan and yellow, chrome implants with sharp bright highlights, rain-slick streets reflecting signs, dense city sets in thinner desaturated line behind the figures, dynamic action poses with bold ruled speed lines and impact bursts',
+    palettes: ['full-color'],
+    moods: ['sci-fi', 'noir', 'tense', 'epic', 'cyberpunk'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, glitchy digital caption boxes, words in the scene lettered large on neon signs, holo billboards and shop shutters, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat dark color, kept sharp, no blur',
+      detailed: 'Detailed city background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight in a neon color, the figures kept sharp',
+    },
+  },
   {
     id: 'fantasy-adventure',
     name: 'Fantasy adventure comic',
@@ -309,6 +689,38 @@ export const STYLES: Style[] = [
     lettering:
       'classic comic lettering in balloons, parchment caption boxes, carved-rune signs in the scene',
   },
+  // Fantasy quest's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'fantasy-classic',
+    name: 'Classic fantasy comic',
+    family: 'american',
+    prompt:
+      '1970s and 1980s fantasy adventure comic book page, bold brush inks with heavy feathering and big spotted blacks, heroic figures with realistic anatomy and weathered expressive faces, no caricature, flat four-color process coloring in earthy greens, golds, crimson and deep blue, visible halftone dots in light tints, torchlit dungeons, craggy castles and twisted forests in loose inked line, monsters drawn big and scaly, dramatic heroic poses and flaring torchlight',
+    palettes: ['full-color'],
+    moods: ['quest', 'fantasy', 'dungeon', 'retro', 'fantasy-quest'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, parchment-colored narration boxes, words in the scene carved large on gates, signposts and tavern boards, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed background in loose brush ink and flat printed color',
+    },
+  },
+  {
+    id: 'fantasy-modern',
+    name: 'Modern fantasy comic',
+    family: 'american',
+    prompt:
+      'modern fantasy comic book art, clean confident black ink outlines with heavier outer contours, expressive characters with clear acting and lively comic timing, realistic proportions, no caricature, rich digital coloring with two-tone cel shading, warm torchlight and glowing magic in vivid hues, detailed but quieter castles, forests and taverns behind the figures, dynamic action poses with spell bursts and sweeping sword arcs, monsters with big readable shapes',
+    palettes: ['full-color'],
+    moods: ['quest', 'fantasy', 'dungeon', 'epic', 'fantasy-quest'],
+    lettering:
+      'all-caps comic lettering in white balloons with thin black borders, parchment caption boxes, words in the scene carved large on gates, signposts and tavern boards, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters in the spell\'s glow color, the figures kept sharp',
+    },
+  },
   {
     id: 'anime-fantasy',
     name: 'Fantasy anime',
@@ -319,6 +731,37 @@ export const STYLES: Style[] = [
     moods: ['fantasy', 'isekai', 'quest', 'cozy', 'level up', 'anime-fantasy'],
     lettering:
       'clean anime-style balloons, glowing fantasy status windows as captions, hand-drawn sound effects in the art',
+  },
+  // Retro video game's era styles (genre casting.json `style_by_era` assigns one by the lead's era).
+  {
+    id: 'retro-eightbit',
+    name: '8-bit game comic',
+    family: 'webcomic',
+    prompt:
+      '8-bit video game role-playing game drawn as a pixel-art comic page, chunky square pixels in a limited palette of about sixteen flat colors with no gradients, big-headed sprite characters with bold black pixel outlines and big readable eyes, tile-based grass, stone and water backgrounds in repeating pixel tiles, each panel framed like an old game screen with a thick border, simple blocky pixel effects for spells, hits and treasure sparkles, strong clear silhouettes',
+    palettes: ['limited', 'full-color'],
+    moods: ['quest', 'level up', 'boss fight', 'retro', 'retro-rpg'],
+    lettering:
+      'pixel-font dialogue in black text windows with a white border, menu boxes with a pointing arrow cursor, item names and damage numbers popping up in pixel digits, big blocky pixel sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat color field with a row of pixel tiles, kept sharp',
+      detailed: 'Detailed background in repeating pixel tiles that stays quieter than the sprites',
+    },
+  },
+  {
+    id: 'retro-sixteenbit',
+    name: '16-bit game comic',
+    family: 'webcomic',
+    prompt:
+      '16-bit video game role-playing game drawn as a pixel-art comic page, crisp detailed pixels in a rich palette with dithered shading, expressive sprite characters with larger proportions and clear faces, lush tile-based towns, forests and dungeons with layered backgrounds, bright pixel spell effects and glowing treasure, battle panels framed like a turn-based menu screen, clean panel borders',
+    palettes: ['full-color'],
+    moods: ['quest', 'level up', 'boss fight', 'epic', 'retro-rpg'],
+    lettering:
+      'pixel-font dialogue in blue gradient text windows with a silver border, menu boxes with a hand cursor, item names and damage numbers popping up in pixel digits, big pixel sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat color field with a few pixel tiles, kept sharp',
+      detailed: 'Detailed background in layered pixel tiles that stays quieter than the sprites',
+    },
   },
   {
     id: 'pixel-16bit',

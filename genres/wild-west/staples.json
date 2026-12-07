@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "showdown-at-high-noon",
+    "name": "The showdown at high noon",
+    "what": "Two gunslingers face each other down the length of an empty main street as the clock strikes twelve, townsfolk peering from behind shutters, hands hovering over holsters while everyone waits to see who flinches first.",
+    "cues": [
+      "two figures at opposite ends of a dusty street, short noon shadows pooled at their boots",
+      "a church clock with both hands on twelve",
+      "hands hovering over holsters, every gun still holstered",
+      "faces peeking from behind shutters and rain barrels"
+    ],
+    "jokeHandles": [
+      "panel 1, a test labelled 'passes 99 times out of 100' is nailed to the clock tower; last panel, at the stroke of noon both gunslingers are still standing ready and the test has flipped red all by itself, with nobody having drawn at all",
+      "the challenger demands a showdown at high noon, and the sheriff asks, dry, which time zone the CI runner thinks noon is",
+      "the duel keeps getting pushed back by a five-minute retry until the sun has set",
+      "both gunslingers finally draw at once, and each pulls out the same rolled-up stack trace"
+    ],
+    "topics": [
+      "flaky*",
+      "flake*",
+      "intermittent*",
+      "race condition*",
+      "nondetermin*",
+      "heisenbug*",
+      "rerun*",
+      "timing",
+      "timeout*",
+      "deadline*",
+      "time zone*",
+      "timezone*"
+    ],
+    "series": [
+      "High Noon (1952)",
+      "The Good, the Bad and the Ugly (1966)",
+      "Gunsmoke",
+      "Tombstone (1993)",
+      "Lucky Luke"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Quick_Draw",
+      "https://en.wikipedia.org/wiki/High_Noon",
+      "https://en.wikipedia.org/wiki/Mexican_standoff"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ]
+  },
+  {
+    "id": "saloon-brawl",
+    "name": "The saloon brawl",
+    "what": "One spilled hand of cards and the whole saloon erupts: chairs splinter, tables flip, somebody swings from the chandelier, and through it all the piano player keeps playing; the furniture takes every hit and nobody ends up hurt.",
+    "cues": [
+      "a chair bursting apart in mid-air over an empty table",
+      "a cowboy swinging from a wagon-wheel chandelier",
+      "the piano player still playing, unbothered",
+      "the bartender ducking behind the bar clutching a stack of glasses"
+    ],
+    "jokeHandles": [
+      "panel 1, two cowboys reach for the same lone chair at the card table; last panel, the brawl is over, every other stick of furniture is kindling, and the one surviving chair has a sign on it: RESOLVED, BOTH CHANGES KEPT",
+      "the saloon keeper surveys the wreckage, and the piano player says, dry, that technically it rebased cleanly",
+      "the whole brawl started over who touched the same line of the same file first",
+      "every flying chair is labelled with a file name from the refactor"
+    ],
+    "topics": [
+      "merge conflict*",
+      "conflict*",
+      "rebase*",
+      "refactor*",
+      "rewrite*",
+      "restructur*",
+      "reorganiz*",
+      "overhaul*",
+      "tangle*",
+      "spaghetti code",
+      "big bang",
+      "messy"
+    ],
+    "series": [
+      "Destry Rides Again (1939)",
+      "Blazing Saddles (1974)",
+      "They Call Me Trinity (1970)",
+      "Tombstone (1993)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bar_Brawl",
+      "https://allthetropes.org/wiki/The_Piano_Player",
+      "https://en.wikipedia.org/wiki/Blazing_Saddles"
+    ],
+    "suits": [
+      "N05",
+      "N03",
+      "N09",
+      "P07",
+      "P16",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "id": "train-robbery",
+    "name": "The train robbery",
+    "what": "Masked outlaws gallop alongside a steaming locomotive, leap onto the cars and work their way back to the express car, where the payroll strongbox waits behind one very nervous guard.",
+    "cues": [
+      "riders galloping beside a puffing locomotive",
+      "an outlaw leaping from saddle to train roof",
+      "an iron strongbox in a swaying express car",
+      "a bandana pulled up over a nose"
+    ],
+    "jokeHandles": [
+      "panel 1, the conductor waves goodbye with a key ring dangling from his back pocket; last panel, the outlaws crack the strongbox and find it empty except for a note: 'key rotated, see you never'",
+      "the outlaws demand the strongbox combination, and the guard says, dry, that it's chalked on the side of the strongbox",
+      "the gang realizes the secret they came to steal has been printed in the train's public timetable all along",
+      "the robbery stalls while the outlaws argue over which of the three hidden lockboxes holds the real key"
+    ],
+    "topics": [
+      "secret*",
+      "credential*",
+      "api key*",
+      "token*",
+      "password*",
+      "private key*",
+      "leak*",
+      "exfiltrat*",
+      "hardcoded",
+      "plaintext",
+      "redact*",
+      "rotate*"
+    ],
+    "series": [
+      "The Great Train Robbery (1903)",
+      "Butch Cassidy and the Sundance Kid (1969)",
+      "The Wild Wild West",
+      "Red Dead Redemption 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Train_Job",
+      "https://en.wikipedia.org/wiki/The_Great_Train_Robbery_(1903_film)",
+      "https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "N12",
+      "N06",
+      "M08",
+      "M06"
+    ]
+  },
+  {
+    "id": "stagecoach-chase",
+    "name": "The stagecoach chase",
+    "what": "A six-horse stagecoach thunders down a canyon road with riders in hot pursuit, the driver cracking the whip from the box seat while the passengers bounce around inside and the strongbox rattles on the roof, all the way to the next relay station.",
+    "cues": [
+      "a stagecoach careening around a canyon bend on two wheels",
+      "a driver standing on the box seat with the reins in both fists",
+      "a strongbox and luggage bouncing on the roof rack",
+      "the pursuers' dust cloud closing in behind"
+    ],
+    "jokeHandles": [
+      "panel 1, the driver tosses a mailbag off at the first relay station with a cheery wave; last panel, the coach arrives triumphant at the end of the line, where the passenger who needed that mailbag stands waiting empty-handed: the artifact never left stage one",
+      "the passengers ask why the coach stops at every relay station, and the driver says, dry, that it's a six-stage pipeline and they're on stage two",
+      "the pursuers give up because the coach is parked at a station, still waiting for a free horse",
+      "the guard insists on re-checking every bag at every station, so the chase takes all week"
+    ],
+    "topics": [
+      "pipeline*",
+      "ci pipeline",
+      "github actions",
+      "workflow*",
+      "stage*",
+      "build step*",
+      "runner*",
+      "artifact*",
+      "upload*",
+      "download*",
+      "transfer*",
+      "in transit"
+    ],
+    "series": [
+      "Stagecoach (1939)",
+      "Calamity Jane (1953)",
+      "Lucky Luke",
+      "The Lone Ranger"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Stagecoach",
+      "https://en.wikipedia.org/wiki/Stagecoach",
+      "https://en.wikipedia.org/wiki/Calamity_Jane_(1953_film)",
+      "https://en.wikipedia.org/wiki/Lucky_Luke"
+    ],
+    "suits": [
+      "P04",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "P08"
+    ]
+  },
+  {
+    "id": "jailbreak",
+    "name": "The jailbreak",
+    "what": "The gang rides up behind the town jail, ties a rope from the cell-window bars to their saddle horns and yanks the whole back wall out, while the deputy snores in his chair out front.",
+    "cues": [
+      "a rope pulled taut from cell-window bars to a galloping horse",
+      "the jail's back wall tearing away in a cloud of bricks",
+      "a deputy asleep in a tilted chair with a key ring on his belt",
+      "a prisoner waving goodbye through the gap"
+    ],
+    "jokeHandles": [
+      "panel 1, the deputy proudly locks the cell and hangs the key ring on a nail just out of reach; last panel, the wall is gone, the cell door is still locked tight, and the prisoner is waving from beyond the town limits",
+      "the sheriff surveys the hole in the wall, and the deputy says, dry, that the cell door itself was never breached",
+      "the prisoner escapes the cell, the jail and the town, only to find himself inside a bigger, identical jail",
+      "the gang tunnels in to break the boss out, and he refuses to leave because the cell has better permissions than the hideout"
+    ],
+    "topics": [
+      "sandbox*",
+      "container escape",
+      "escape*",
+      "isolation",
+      "privilege*",
+      "privilege escalation",
+      "permission*",
+      "chroot",
+      "namespace*",
+      "seccomp",
+      "breakout",
+      "root access"
+    ],
+    "series": [
+      "Lucky Luke (the Dalton cousins)",
+      "Rio Bravo (1959)",
+      "Red Dead Redemption 2"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Daltons_(Lucky_Luke)",
+      "https://en.wikipedia.org/wiki/Rio_Bravo_(film)",
+      "https://allthetropes.org/wiki/Prison_Break"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M07",
+      "P01",
+      "P19",
+      "M06"
+    ]
+  },
+  {
+    "id": "wanted-poster",
+    "name": "The wanted poster",
+    "what": "A fresh wanted poster goes up on the jailhouse wall with the culprit's sketched face and a big reward, and the whole town crowds around to study it, each one sure they've seen that face somewhere.",
+    "cues": [
+      "a poster with a huge WANTED headline and a sketched face",
+      "a reward in big dollar figures",
+      "townsfolk crowding around squinting at the sketch",
+      "a deputy with a hammer and a mouthful of nails"
+    ],
+    "jokeHandles": [
+      "panel 1, a friendly stranger holds the ladder while the deputy nails up a poster for 'the varmint who broke the build'; last panel, someone runs blame, and the sketch matches the friendly stranger exactly, still holding the ladder",
+      "the sheriff asks for a better description of the outlaw, and the telegraph operator says, dry, 'last seen somewhere between commit two thousand and two thousand four hundred'",
+      "the bounty hunter searches the town by halves, ruling out one half of the houses each time, until he's knocking on his own door",
+      "the poster reads 'cannot reproduce' where the face should be"
+    ],
+    "topics": [
+      "bug report*",
+      "bisect*",
+      "culprit",
+      "blame",
+      "git blame",
+      "root cause*",
+      "regression*",
+      "reproduc*",
+      "repro",
+      "known issue*",
+      "issue template*",
+      "triage"
+    ],
+    "series": [
+      "Lucky Luke",
+      "Once Upon a Time in the West (1968)",
+      "The Good, the Bad and the Ugly (1966)",
+      "Red Dead Redemption 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wanted_Poster",
+      "https://en.wikipedia.org/wiki/Wanted_poster",
+      "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M17",
+      "P18",
+      "M10"
+    ]
+  },
+  {
+    "id": "new-sheriff-in-town",
+    "name": "The new sheriff in town",
+    "what": "A stranger pins on the tin star, strides into the saloon and announces new rules for the whole town, no guns past the town limits, no riding on the boardwalk, while the regulars trade looks over their cards.",
+    "cues": [
+      "a shiny star pinned on a stranger's vest",
+      "a freshly painted sign listing the town's new rules",
+      "regulars exchanging looks over their cards",
+      "a gun rack by the jailhouse door filling up"
+    ],
+    "jokeHandles": [
+      "panel 1, the new sheriff nails up a sign with one rule: 'NO TABS'; last panel, the sign has grown into a towering wall of rules, and the sheriff himself is getting written up for an unused variable",
+      "the new sheriff announces he'll be enforcing the style guide, and the old-timer says, dry, that the last sheriff said the same thing and now runs the general store",
+      "every regular who rides in gets stopped at the town limits for a pre-ride check",
+      "the sheriff's one new rule turns out to need forty exceptions by sundown"
+    ],
+    "topics": [
+      "lint*",
+      "linter",
+      "eslint",
+      "rule*",
+      "enforce*",
+      "branch protection",
+      "codeowners",
+      "policy",
+      "policies",
+      "governance",
+      "style guide",
+      "pre-commit"
+    ],
+    "series": [
+      "Rango (2011)",
+      "Destry Rides Again (1939)",
+      "Support Your Local Sheriff! (1969)",
+      "Blazing Saddles (1974)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Sheriff",
+      "https://en.wikipedia.org/wiki/Rango_(2011_film)",
+      "https://en.wikipedia.org/wiki/Destry_Rides_Again",
+      "https://en.wikipedia.org/wiki/Support_Your_Local_Sheriff!"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "N05",
+      "N03",
+      "N09"
+    ]
+  },
+  {
+    "id": "gold-strike",
+    "name": "The gold strike",
+    "what": "An old prospector swirls his pan in the creek one more time and a fat golden nugget glints back at him; he whoops, dances a jig, and within a day the whole territory is stampeding toward his claim.",
+    "cues": [
+      "a prospector holding up a glittering nugget from his pan",
+      "a mule with a pickaxe and shovel strapped to its pack",
+      "a hand-lettered claim stake",
+      "a dust cloud of stampeding fortune-seekers on the horizon"
+    ],
+    "jokeHandles": [
+      "panel 1, the prospector scowls at a giant monthly bill pinned to his tent pole; last panel, he strikes it rich by finding an old forgotten mine that was still charging him rent, and nails it shut",
+      "the prospector announces a forty percent cost cut, and his mule says, dry, that he only had to stop paying for the mine he wasn't using",
+      "the whole town stampedes to the claim, and the bill for the stampede is bigger than the gold",
+      "he finds a nugget, and the fine print on his shovel's license says it belongs to the shovel company"
+    ],
+    "topics": [
+      "cost*",
+      "billing",
+      "savings",
+      "budget",
+      "pricing",
+      "payment*",
+      "invoice*",
+      "revenue",
+      "monetiz*",
+      "license*",
+      "quota*",
+      "cloud spend"
+    ],
+    "series": [
+      "The Treasure of the Sierra Madre (1948)",
+      "The Good, the Bad and the Ugly (1966)",
+      "Lucky Luke"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Prospector",
+      "https://allthetropes.org/wiki/Gold_Fever",
+      "https://en.wikipedia.org/wiki/The_Treasure_of_the_Sierra_Madre_(film)"
+    ],
+    "suits": [
+      "N07",
+      "N08",
+      "P08",
+      "P10",
+      "N14",
+      "N05",
+      "N03",
+      "N09"
+    ]
+  },
+  {
+    "id": "cattle-drive",
+    "name": "The cattle drive",
+    "what": "A handful of cowhands drive a thousand head of cattle across rivers, plains and stampede country to the railhead, singing to the herd at night and counting heads every morning.",
+    "cues": [
+      "a long river of longhorn cattle stretching to the horizon",
+      "cowhands on horseback flanking the herd, lariats swinging",
+      "a chuckwagon bouncing along behind",
+      "a trail boss pointing the way with his hat"
+    ],
+    "jokeHandles": [
+      "panel 1, the trail boss counts exactly 1,000 head as the drive sets out; last panel, they reach the railhead and count 1,003 plus one baffled buffalo, and the drive is declared complete anyway",
+      "the trail boss asks if every steer made the river crossing, and the cook says, dry, that most of them did and the rest are a known issue",
+      "halfway there, the whole herd has to turn around because somebody renamed the railhead",
+      "the cowhands move the herd one steer at a time so nobody notices it's a migration"
+    ],
+    "topics": [
+      "migrat*",
+      "backfill*",
+      "batch*",
+      "bulk*",
+      "codemod*",
+      "mass update",
+      "rename*",
+      "move*",
+      "port*",
+      "upgrade all",
+      "data migration",
+      "schema change*"
+    ],
+    "series": [
+      "Rawhide",
+      "City Slickers (1991)",
+      "Lucky Luke"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cattle_Drive",
+      "https://en.wikipedia.org/wiki/Rawhide_(TV_series)",
+      "https://en.wikipedia.org/wiki/City_Slickers",
+      "https://en.wikipedia.org/wiki/Cattle_drives_in_the_United_States"
+    ],
+    "suits": [
+      "P24",
+      "P08",
+      "P10"
+    ]
+  },
+  {
+    "id": "the-posse",
+    "name": "The posse",
+    "what": "The sheriff bursts into the saloon calling for every able rider, and within minutes a mismatched posse of shopkeepers, gamblers and one very old prospector is thundering out of town after the outlaws.",
+    "cues": [
+      "a sheriff on horseback waving his hat for riders",
+      "a mismatched line of townsfolk mounting up",
+      "a tracker crouched over hoofprints",
+      "dust boiling up behind the galloping posse"
+    ],
+    "jokeHandles": [
+      "panel 1, the sheriff deputizes the barber, the baker and the piano player in a hurry; last panel, the posse corners the trouble and the piano player is the only one who knows how it started, because he started it",
+      "the sheriff yells 'mount up, this is a sev-one!', and the gambler asks, dry, whether there's a rotation or it's just whoever was in the saloon",
+      "the posse rides out at full gallop and comes straight back for the runbook",
+      "every rider follows a different set of hoofprints, and they all lead back to the same water trough"
+    ],
+    "topics": [
+      "incident*",
+      "outage*",
+      "on-call",
+      "oncall",
+      "hotfix*",
+      "postmortem*",
+      "pager*",
+      "sev1",
+      "sev-1",
+      "escalat*",
+      "mitigat*",
+      "firefight*"
+    ],
+    "series": [
+      "High Noon (1952)",
+      "Butch Cassidy and the Sundance Kid (1969)",
+      "Gunsmoke",
+      "Rango (2011)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Posse",
+      "https://en.wikipedia.org/wiki/High_Noon",
+      "https://en.wikiquote.org/wiki/Butch_Cassidy_and_the_Sundance_Kid"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "P07",
+      "P16",
+      "N07"
+    ]
+  },
+  {
+    "id": "telegraph-message",
+    "name": "The telegraph message",
+    "what": "In a tiny station at the end of the wire, the telegraph operator hunches over his brass key tapping out dots and dashes while a crowd presses against the window, waiting for the urgent news to clatter back down the line.",
+    "cues": [
+      "an operator in sleeve garters and a green eyeshade tapping a brass key",
+      "telegraph poles marching across the prairie",
+      "a paper strip message with STOP after every phrase",
+      "a crowd pressed against the station window"
+    ],
+    "jokeHandles": [
+      "panel 1, the operator wires 'DEPLOY DONE STOP' to the next town; last panel, the reply clatters back forty times in a row, every station down the line retrying the same message",
+      "the sheriff asks if the message got through, and the operator says, dry, that the line answered two hundred, so it went somewhere",
+      "every message ends in STOP, and the town at the other end keeps stopping things",
+      "the operator gets so many alert telegrams he starts sleeping under the key"
+    ],
+    "topics": [
+      "webhook*",
+      "notification*",
+      "notify",
+      "alert*",
+      "event*",
+      "message queue",
+      "pubsub",
+      "pub sub",
+      "callback*",
+      "log*",
+      "logging",
+      "telemetry"
+    ],
+    "series": [
+      "Western Union (1941)",
+      "Lucky Luke",
+      "Once Upon a Time in the West (1968)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Western_Union_(film)",
+      "https://en.wikipedia.org/wiki/First_transcontinental_telegraph",
+      "https://en.wikipedia.org/wiki/Lucky_Luke"
+    ],
+    "suits": [
+      "N04",
+      "M06",
+      "M15",
+      "N12",
+      "N06",
+      "M08",
+      "M12"
+    ]
+  },
+  {
+    "id": "snake-oil-pitch",
+    "name": "The snake-oil pitch",
+    "what": "A traveling salesman in a loud checked suit pulls his painted wagon into town, climbs onto the tailgate and pitches a miracle elixir that cures everything from baldness to rattlesnake bites, while a planted helper in the crowd swears it worked on him.",
+    "cues": [
+      "a painted medicine wagon with curly gold lettering",
+      "a salesman in a checked suit holding up a brown bottle",
+      "a crowd of skeptical townsfolk",
+      "a suspiciously enthusiastic helper in the front row"
+    ],
+    "jokeHandles": [
+      "panel 1, the salesman tips one drop of his tonic into the town's water pump; last panel, the pump is gushing purple, the town has three hundred new bottles on every shelf, and the wagon is already a dust cloud on the horizon",
+      "the salesman swears his tonic makes any app ten times faster, and the sheriff says, dry, that the last three tonics said the same",
+      "the bottle's label lists one ingredient: another tonic, whose label lists another tonic, whose label lists another tonic",
+      "the 'cured' helper in the front row turns out to be the tonic's own maintainer"
+    ],
+    "topics": [
+      "new dependenc*",
+      "add dependenc*",
+      "third-party",
+      "framework*",
+      "library",
+      "libraries",
+      "sdk*",
+      "package*",
+      "plugin*",
+      "vendor*",
+      "npm install",
+      "pip install"
+    ],
+    "series": [
+      "Lucky Luke (Dr. Doxey)",
+      "Red Dead Redemption (2010)",
+      "Western medicine-show convention"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Snake_Oil_Salesman",
+      "https://allthetropes.org/wiki/Medicine_Show",
+      "https://en.wikipedia.org/wiki/Snake_oil",
+      "https://en.wikipedia.org/wiki/Medicine_show"
+    ],
+    "suits": [
+      "N14",
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "N05",
+      "N03",
+      "N09"
+    ]
+  },
+  {
+    "id": "riding-into-the-sunset",
+    "name": "Riding into the sunset",
+    "what": "The job is done, so the hero tips his hat to the townsfolk, swings into the saddle and rides slowly away toward an enormous setting sun while the music swells.",
+    "cues": [
+      "a lone rider silhouetted against a giant orange sun",
+      "townsfolk waving from the edge of town",
+      "a long shadow stretching back over the trail",
+      "'THE END' lettered across the sky"
+    ],
+    "jokeHandles": [
+      "panel 1, the townsfolk hand the departing hero a farewell cake iced 'v1'; last panel, the hero is a dot on the horizon, and three townsfolk are still tying their horses to the empty hitching post where he used to stand",
+      "the hero announces he's riding into the sunset, and the mayor says, dry, 'you said that two major versions ago'",
+      "the hero rides off into the sunset, then rides back because somebody still depends on his horse",
+      "the farewell notice is so polite that nobody notices the hero leaving"
+    ],
+    "topics": [
+      "deprecat*",
+      "sunset*",
+      "remov*",
+      "delet*",
+      "cleanup",
+      "retire*",
+      "decommission*",
+      "end of life",
+      "eol",
+      "drop support",
+      "legacy",
+      "farewell"
+    ],
+    "series": [
+      "Lucky Luke",
+      "Shane (1953)",
+      "The Roy Rogers Show"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Riding_Into_the_Sunset",
+      "https://en.wikipedia.org/wiki/Lucky_Luke",
+      "https://en.wikipedia.org/wiki/Shane_(film)"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "P08",
+      "P10",
+      "M07",
+      "P01",
+      "P19"
+    ]
+  },
+  {
+    "id": "town-gathers-in-the-saloon",
+    "name": "The town gathers in the saloon",
+    "what": "With trouble on the way, the whole town crowds into the saloon to argue about what to do: the mayor raps on the bar for order, the preacher, the blacksmith and the banker each have a plan, and nobody agrees on anything.",
+    "cues": [
+      "a packed saloon with townsfolk standing on chairs",
+      "a mayor rapping a boot heel on the bar for order",
+      "a forest of hands raised for a vote",
+      "a chalkboard listing three competing plans"
+    ],
+    "jokeHandles": [
+      "panel 1, the mayor chalks three plans on the board and calls for a quick vote; last panel, the sun is coming up, the board holds forty plans, and the outlaw has already ridden through town and out again",
+      "the blacksmith proposes building a wall, and the saloon keeper says, dry, that they voted on the wall last spring and it's still under discussion",
+      "everyone finally agrees on a plan, then argues the rest of the night about what to name it",
+      "the town carves its decision into the bar top so the next town doesn't have to have this argument"
+    ],
+    "topics": [
+      "rfc*",
+      "proposal*",
+      "design doc*",
+      "discussion*",
+      "vote*",
+      "consensus",
+      "decision*",
+      "adr*",
+      "architecture decision*",
+      "debate*",
+      "poll*",
+      "roadmap*"
+    ],
+    "series": [
+      "High Noon (1952)",
+      "Blazing Saddles (1974)",
+      "The Magnificent Seven (1960)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/High_Noon",
+      "https://allthetropes.org/wiki/Saloon_Owner",
+      "https://en.wikipedia.org/wiki/The_Magnificent_Seven"
+    ],
+    "suits": [
+      "N05",
+      "N03",
+      "N09",
+      "M06",
+      "M15",
+      "P07",
+      "P16",
+      "N12"
+    ]
+  },
+  {
+    "id": "tumbleweed-silence",
+    "name": "The tumbleweed silence",
+    "what": "Someone calls out across the empty main street and waits for an answer that never comes; the wind moans, a shutter bangs, and a lone tumbleweed bounces slowly past.",
+    "cues": [
+      "a lone tumbleweed rolling down an empty street",
+      "a sign creaking on one hinge",
+      "a single figure standing in the middle of the road",
+      "a distant coyote howling at nothing"
+    ],
+    "jokeHandles": [
+      "panel 1, a hopeful cowboy hangs a 'REVIEW WANTED' sign on the empty saloon door; last panel, the sign is sun-bleached, a family of cactus wrens is nesting in it, and the tumbleweed has worn a groove in the street from rolling past so often",
+      "the cowboy shouts 'is anybody going to review this?', and the only other soul in town, a sleepy old-timer on a porch, says, dry, 'they all moved to the other repo'",
+      "the bot pings the reviewers again, and three more tumbleweeds roll by",
+      "the cowboy rings the town bell for reviewers, and only the echo answers"
+    ],
+    "topics": [
+      "stale",
+      "inactive",
+      "abandon*",
+      "no response",
+      "awaiting review",
+      "needs review",
+      "review request*",
+      "bump",
+      "ping",
+      "idle",
+      "unmaintained",
+      "ghost town"
+    ],
+    "series": [
+      "Western film convention",
+      "Red Dead Redemption (2010)",
+      "Rango (2011)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Chirping_Crickets",
+      "https://allthetropes.org/wiki/Ghost_Town",
+      "https://en.wikipedia.org/wiki/Tumbleweed"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "N05",
+      "N03",
+      "N09",
+      "N04"
+    ]
+  },
+  {
+    "id": "quick-draw-contest",
+    "name": "The quick-draw contest",
+    "what": "A cocky young gun challenges the fastest draw in the territory to prove who's quicker, and the whole town lines the street to watch them shoot tin cans off a fence rail.",
+    "cues": [
+      "a row of tin cans lined up on a fence rail",
+      "two gunslingers side by side, hands hovering at their hips",
+      "smoke puffs and cans spinning through the air",
+      "a judge holding up a stopwatch"
+    ],
+    "jokeHandles": [
+      "panel 1, the young gun polishes his pistol for an hour while the old-timer naps; last panel, the young gun wins by a hair on his second try, and the old-timer points out that his first draw only lost because his holster was still cold",
+      "the young gun claims he's ten times faster, and the old-timer asks, dry, 'on which cans, and how many runs?'",
+      "both shooters miss every can, and the scoreboard says they're each three percent faster than last week",
+      "the whole contest comes down to one slow can at the end of the rail that takes forever to fall"
+    ],
+    "topics": [
+      "benchmark*",
+      "perf*",
+      "performance",
+      "speed*",
+      "faster",
+      "latency",
+      "cold start",
+      "startup time",
+      "p99",
+      "p95",
+      "load test*",
+      "profil*"
+    ],
+    "series": [
+      "Lucky Luke",
+      "Tombstone (1993)",
+      "Annie Get Your Gun (1950)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Quick_Draw",
+      "https://allthetropes.org/wiki/Fastest_Gun_in_the_West",
+      "https://en.wikipedia.org/wiki/Fast_draw",
+      "https://en.wikipedia.org/wiki/Anything_You_Can_Do_(song)"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M17",
+      "P18"
+    ]
+  },
+  {
+    "id": "lasso-rescue",
+    "name": "The lasso rescue",
+    "what": "Someone dangles from a crumbling canyon edge, tumbles off a runaway wagon or gets swept down the river, and at the last possible second a cowboy's lasso sails through the air and snags them.",
+    "cues": [
+      "a lasso loop sailing through the air",
+      "a figure dangling from a crumbling canyon edge",
+      "a cowboy bracing in the saddle as the rope snaps taut",
+      "a horse digging its hooves into the dirt"
+    ],
+    "jokeHandles": [
+      "panel 1, the cowboy spends all morning roping a fence post painted 'NULL'; last panel, the supply wagon goes over the cliff and his lasso snags the one crate stencilled 'NULL' just before it hits the rocks",
+      "the rescued passenger thanks the cowboy for catching him, and the cowboy says, dry, that he catches everything, he just never writes any of it down",
+      "the cowboy's lasso catches the falling crate, the wagon, the horse and a chunk of the canyon wall all at once",
+      "the rope saves the passenger, but nobody ever pulls him back up"
+    ],
+    "topics": [
+      "catch",
+      "exception*",
+      "error handling",
+      "try catch",
+      "recover*",
+      "rescue",
+      "fallback*",
+      "graceful*",
+      "crash*",
+      "panic*",
+      "null*",
+      "guard*"
+    ],
+    "series": [
+      "Pecos Bill (Disney's Melody Time)",
+      "Lucky Luke",
+      "Western cowboy convention"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lasso",
+      "https://en.wikipedia.org/wiki/Pecos_Bill",
+      "https://allthetropes.org/wiki/Cowboy"
+    ],
+    "suits": [
+      "P08",
+      "P10",
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "P04"
+    ]
+  },
+  {
+    "id": "stranger-rides-into-town",
+    "name": "The stranger rides into town",
+    "what": "A dusty stranger nobody's ever seen rides slowly down main street; doors close, curtains twitch, the saloon goes quiet, and by sundown he has fixed the one problem the whole town had been living with for years.",
+    "cues": [
+      "a dusty rider entering town at a slow walk",
+      "curtains twitching in upstairs windows",
+      "a saloon door swinging shut",
+      "children peering from under the boardwalk"
+    ],
+    "jokeHandles": [
+      "panel 1, the stranger hitches his horse beside a faded sign, 'GOOD FIRST ISSUE, OPEN SINCE 1871'; last panel, the sign is crossed out, the townsfolk are staring, and the stranger is already riding off without waiting for thanks",
+      "the stranger asks where he can find the contributing guide, and the saloon keeper says, dry, that nobody has ever asked that before",
+      "the town argues about whether to trust the stranger's fix until he rides away, and then they merge it",
+      "the stranger asks for a review and every townsperson suddenly remembers urgent business across the street"
+    ],
+    "topics": [
+      "first-time contributor*",
+      "first contribution",
+      "new contributor*",
+      "good first issue",
+      "onboard*",
+      "welcome",
+      "contributing*",
+      "readme",
+      "getting started",
+      "newcomer*",
+      "drive-by",
+      "community"
+    ],
+    "series": [
+      "Shane (1953)",
+      "A Fistful of Dollars (1964)",
+      "Rango (2011)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Drifter",
+      "https://en.wikipedia.org/wiki/Man_with_No_Name",
+      "https://en.wikipedia.org/wiki/Shane_(film)"
+    ],
+    "suits": [
+      "M17",
+      "P18",
+      "N05",
+      "N03",
+      "N09",
+      "M06",
+      "M15",
+      "P08"
+    ]
+  },
+  {
+    "id": "golden-spike",
+    "name": "The golden spike",
+    "what": "Two railroad crews laying track from opposite ends of the country finally meet in the middle, and the railroad baron raises a sledgehammer to drive the ceremonial golden spike while the photographer holds his breath.",
+    "cues": [
+      "two sets of rails joining end to end",
+      "a railroad baron in a top hat swinging a sledgehammer",
+      "a gleaming golden spike",
+      "two locomotives nose to nose behind a cheering crowd"
+    ],
+    "jokeHandles": [
+      "panel 1, the two crews wave to each other from opposite horizons, each laying track its own way; last panel, they meet in the middle and the rails miss each other by three feet",
+      "the baron swings for the golden spike and misses, and the foreman says, dry, that the end-to-end test is still pending",
+      "the two crews meet and discover they each built to a different version of the survey map",
+      "the spike goes in, the crowd cheers, and the first train through times out halfway across"
+    ],
+    "topics": [
+      "integrat*",
+      "end-to-end",
+      "e2e",
+      "api client",
+      "interop*",
+      "adapter*",
+      "connect*",
+      "glue",
+      "wire up",
+      "handshake",
+      "bridge*",
+      "contract test*"
+    ],
+    "series": [
+      "Once Upon a Time in the West (1968)",
+      "Blazing Saddles (1974)",
+      "Lucky Luke"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Golden_spike",
+      "https://allthetropes.org/wiki/Railroad_Baron",
+      "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+    ],
+    "suits": [
+      "N12",
+      "N06",
+      "M08",
+      "M12",
+      "N04"
+    ]
+  },
+  {
+    "id": "high-stakes-poker",
+    "name": "The high-stakes poker game",
+    "what": "At the back table of the saloon, a ring of gamblers bets their horses, their claims and their boots on one hand of cards, while a cool professional in a silk vest calmly raises again.",
+    "cues": [
+      "a green felt table piled with chips, a deed and a pocket watch",
+      "a gambler in a silk vest fanning his cards",
+      "an ace peeking out of a sleeve",
+      "onlookers crowding around the table"
+    ],
+    "jokeHandles": [
+      "panel 1, the gambler flips a tiny switch hidden under the table edge before the deal; last panel, every other player stares at a hand of blank cards, because the new deck is only switched on for him",
+      "the gambler wants to bet everything on the new deck, and the dealer says, dry, 'let's start with five percent of the table'",
+      "every hand is shuffled with the same seed, so the old-timer wins with the same full house every night",
+      "the gambler hedges by keeping two decks, one old and one new, and a switch in his boot heel"
+    ],
+    "topics": [
+      "feature flag*",
+      "toggle*",
+      "a b test*",
+      "experiment*",
+      "canary",
+      "rollout*",
+      "gradual",
+      "percentage",
+      "random*",
+      "rng",
+      "seed*",
+      "shuffle*"
+    ],
+    "series": [
+      "Maverick",
+      "Tombstone (1993)",
+      "Red Dead Redemption 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Professional_Gambler",
+      "https://en.wikipedia.org/wiki/Maverick_(TV_series)",
+      "https://allthetropes.org/wiki/Tombstone"
+    ],
+    "suits": [
+      "P07",
+      "P16",
+      "N05",
+      "N03",
+      "N09",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "id": "bounty-hunter",
+    "name": "The bounty hunter",
+    "what": "A grim bounty hunter rides in with a sheaf of wanted posters, tracks each outlaw across the territory and collects the reward at the sheriff's door, crossing off one name at a time.",
+    "cues": [
+      "a long-coated bounty hunter flipping through a sheaf of wanted posters",
+      "names on the posters crossed off in charcoal",
+      "a sheriff counting out reward money",
+      "a tied-up outlaw looking sheepish on the back of a horse"
+    ],
+    "jokeHandles": [
+      "panel 1, the bounty hunter quietly pins a note to the jailhouse door, 'your back gate doesn't lock'; last panel, three outlaws sneak up to the back gate, find it bolted tight, and the bounty hunter pockets his reward for the warning",
+      "the bounty hunter reports the hole in the town fence, and the sheriff asks, dry, whether he could have waited until after the town fair to mention it",
+      "the reward poster promises ninety days before anybody talks, and the outlaws are counting them down on a calendar",
+      "the bounty hunter finds the hideout by reading the town's own map, which was nailed up in public"
+    ],
+    "topics": [
+      "security*",
+      "vulnerab*",
+      "cve*",
+      "exploit*",
+      "bug bounty",
+      "disclos*",
+      "advisory",
+      "pentest*",
+      "audit*",
+      "patch*",
+      "injection",
+      "xss"
+    ],
+    "series": [
+      "For a Few Dollars More (1965)",
+      "The Good, the Bad and the Ugly (1966)",
+      "Red Dead Redemption 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bounty_Hunter",
+      "https://en.wikipedia.org/wiki/For_a_Few_Dollars_More",
+      "https://en.wikipedia.org/wiki/Man_with_No_Name"
+    ],
+    "suits": [
+      "M17",
+      "P18",
+      "M06",
+      "M15",
+      "M10",
+      "M11",
+      "M12",
+      "M13"
+    ]
+  },
+  {
+    "id": "this-town-aint-big-enough",
+    "name": "This town ain't big enough for the two of us",
+    "what": "Two gunslingers who each claim to run the town square off in the street, both insisting they're the one true sheriff, while the townsfolk try to remember which of them they actually hired.",
+    "cues": [
+      "two gunslingers in nearly identical outfits nose to nose",
+      "two identical sheriff's stars on two vests",
+      "a confused crowd on the boardwalk",
+      "a town sign split down the middle"
+    ],
+    "jokeHandles": [
+      "panel 1, two gunslingers in identical hats ride into town from opposite ends; last panel, they're stuck sharing one horse, one star and one set of rules, and both look happier than they'll admit",
+      "the two sheriffs demand the town pick one, and the saloon keeper says, dry, that the town only listens to whichever one loads second",
+      "the townsfolk realize both sheriffs are the same man in two different hats",
+      "after the standoff, one sheriff's star gets quietly re-engraved 'DEPUTY (DEPRECATED)'"
+    ],
+    "topics": [
+      "duplicat*",
+      "dedup*",
+      "consolidat*",
+      "unif*",
+      "single source of truth",
+      "redundan*",
+      "two versions",
+      "conflicting config*",
+      "copy-paste*",
+      "copy paste",
+      "dry",
+      "merge duplicate*"
+    ],
+    "series": [
+      "Bugs Bunny Rides Again (Looney Tunes)",
+      "Toy Story",
+      "A Fistful of Dollars (1964)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bugs_Bunny_Rides_Again",
+      "https://en.wikiquote.org/wiki/Toy_Story",
+      "https://en.wikipedia.org/wiki/Spaghetti_Western"
+    ],
+    "suits": [
+      "M06",
+      "M15",
+      "M07",
+      "P01",
+      "P19",
+      "M10",
+      "M11",
+      "M12"
+    ]
+  },
+  {
+    "id": "outlaw-hiding-in-town",
+    "name": "The outlaw hiding in town",
+    "what": "The most wanted outlaw in the territory isn't out in the badlands at all; he has been living quietly in town for years under another name, running the barber shop, and half the town depends on him.",
+    "cues": [
+      "a friendly barber with a thick mustache and his own old wanted poster tucked behind the mirror",
+      "a line of townsfolk waiting for a shave",
+      "the sheriff in the barber chair, lathered up",
+      "an old wanted poster curling at the corners"
+    ],
+    "jokeHandles": [
+      "panel 1, the sheriff settles in for his usual shave, chatting with the friendly barber; last panel, the sheriff finally runs the barber out of town, and every clock, pump and lamp in town stops at once, because they all secretly ran through the barber shop",
+      "the sheriff asks who in town relies on the barber, and the barber says, dry, 'everyone who imports a haircut'",
+      "the outlaw has lived in so many towns under so many names that nobody can draw his whole family tree",
+      "a harmless-looking crate arrives at the general store with the outlaw folded up inside it"
+    ],
+    "topics": [
+      "hidden dependenc*",
+      "transitive*",
+      "implicit*",
+      "side effect*",
+      "global state",
+      "global*",
+      "singleton*",
+      "monkey patch*",
+      "circular*",
+      "import cycle*",
+      "coupl*",
+      "undocumented"
+    ],
+    "series": [
+      "Western Union (1941)",
+      "Unforgiven (1992)",
+      "Western film convention (the retired outlaw)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Retired_Outlaw",
+      "https://en.wikipedia.org/wiki/Western_Union_(film)",
+      "https://en.wikipedia.org/wiki/Unforgiven"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M06",
+      "M15",
+      "N05",
+      "N03"
+    ]
+  },
+  {
+    "id": "breaking-the-bronco",
+    "name": "Breaking the bronco",
+    "what": "A wild horse explodes out of the corral gate, bucking and spinning, and the cowboy on its back hangs on with one hand in the air for as long as he can while the crowd on the rails counts the seconds.",
+    "cues": [
+      "a bucking horse with all four hooves off the ground",
+      "a cowboy with one hand flung high in the air",
+      "a hat flying off mid-buck",
+      "cowhands perched on the corral rails counting"
+    ],
+    "jokeHandles": [
+      "panel 1, the cowboy adjusts one tiny buckle on the saddle before climbing on; last panel, the bronco is perfectly calm in the practice corral and throws him clean over the barn in the big arena",
+      "the cowboy lasts eight seconds on the new settings, and the old hand says, dry, that the old ones lasted eight years",
+      "the bronco only bucks when someone whispers one particular word in its ear",
+      "every cowhand cinches the saddle a different way, and the horse obeys whichever cinch was tied last"
+    ],
+    "topics": [
+      "config*",
+      "configuration",
+      "setting*",
+      "yaml",
+      "toml",
+      "env var*",
+      "environment variable*",
+      "default*",
+      "option*",
+      "parameter*",
+      "dotenv",
+      "cli flag*"
+    ],
+    "series": [
+      "City Slickers (1991)",
+      "Rodeo tradition",
+      "Lucky Luke"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bronc_riding",
+      "https://en.wikipedia.org/wiki/Rodeo",
+      "https://allthetropes.org/wiki/Cowboy"
+    ],
+    "suits": [
+      "P08",
+      "P10",
+      "M07",
+      "P01",
+      "P19",
+      "M06",
+      "M15"
+    ]
+  },
+  {
+    "id": "boomtown",
+    "name": "The boomtown",
+    "what": "Word of a gold strike gets out and an empty valley becomes a roaring town of tents, saloons and false-front stores overnight; a year later the gold runs out and everybody leaves just as fast.",
+    "cues": [
+      "a valley crammed with tents and hastily built false-front stores",
+      "a line of wagons stretching back over the hill",
+      "a town sign with the population number crossed out again and again",
+      "the same street a year later, empty but for one tumbleweed"
+    ],
+    "jokeHandles": [
+      "panel 1, the mayor proudly paints 'POPULATION: 12' on the town sign; last panel, the sign reads 40,000 crossed out, then 3, and the town is still paying for forty thousand empty tents",
+      "the town grows from twelve people to forty thousand overnight, and the stable owner says, dry, that he still only has the one horse",
+      "the town builds another saloon every time the first one gets a line out the door",
+      "the boomtown empties so fast that the last one out forgets to blow out the lamps"
+    ],
+    "topics": [
+      "scal*",
+      "autoscal*",
+      "traffic spike*",
+      "load",
+      "capacity",
+      "scale up",
+      "scale down",
+      "scale to zero",
+      "replica*",
+      "cluster*",
+      "resources",
+      "provision*"
+    ],
+    "series": [
+      "Red Dead Redemption (2010)",
+      "The Treasure of the Sierra Madre (1948)",
+      "Western gold-rush convention"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boomtown",
+      "https://en.wikipedia.org/wiki/Ghost_town",
+      "https://allthetropes.org/wiki/Ghost_Town",
+      "https://allthetropes.org/wiki/Gold_Fever"
+    ],
+    "suits": [
+      "N07",
+      "N08",
+      "N05",
+      "N03",
+      "N09",
+      "N12",
+      "N06",
+      "M08"
+    ]
+  }
+]

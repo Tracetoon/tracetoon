@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "pi-001",
+    "name": "More what you'd call guidelines",
+    "allusion": "A cursed pirate captain in a huge plumed hat, reminded that the sacred pirate code says he must set his captive free, shrugs that the code is more what you'd call guidelines than actual rules ('The contributing guide is more what you'd call guidelines').",
+    "cues": [
+      "A pirate captain in an enormous plumed hat giving a smug shrug",
+      "A thick leather-bound book of the pirate code lying open",
+      "A furious captive jabbing a finger at the page"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "M09",
+      "N14",
+      "M07",
+      "M13",
+      "N12"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "pi-002",
+    "name": "Why is the grog always gone?",
+    "allusion": "Marooned on a sandbar with a hidden cache of grog barrels, the captain wakes to find his companion has burned every barrel in a towering signal fire, and wails 'Why is the grog always gone?' ('Why is the cache always gone?').",
+    "cues": [
+      "A towering bonfire of stacked wooden barrels on a tiny sandbar",
+      "A rakish captain in a battered tricorn throwing up both hands in despair",
+      "A navy sail rising over the horizon"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/why-is-the-rum-gone"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M08",
+      "N01"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "pi-003",
+    "name": "X marks the spot",
+    "allusion": "A tattered, burn-edged chart of a lonely island shows a dotted trail winding past a skull-shaped hill to a big red X where the treasure lies buried ('X marks the line that broke the build').",
+    "cues": [
+      "A tattered parchment map with burned edges",
+      "A dotted trail ending in a big red X",
+      "A compass rose and a doodled sea serpent in the corner"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/X_Marks_the_Spot"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M15",
+      "P07",
+      "P10"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "pi-004",
+    "name": "You fight like a dairy farmer",
+    "allusion": "Two pirates cross swords on a cliff path, but the duel is really won with words: every insult must be parried with its one perfect comeback, and whoever is left speechless loses ('You code like a dairy farmer!' 'How appropriate. You review like a cow.').",
+    "cues": [
+      "Two pirates fencing on a narrow cliff path",
+      "Duelling speech balloons crossing like blades",
+      "A third pirate chalking the score on a barrel"
+    ],
+    "series": "The Secret of Monkey Island (1990)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M03",
+      "P04"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "pi-005",
+    "name": "Fifteen men on the dead man's chest",
+    "allusion": "A scarred old sea dog lodging at a seaside inn pounds the table and roars the old chantey about fifteen men on a dead man's chest, yo-ho-ho, until the whole room joins in ('Fifteen commits on the dead man's branch, yo-ho-ho and a rebase to go').",
+    "cues": [
+      "A scarred old sailor in a faded blue coat beside a battered sea chest",
+      "Musical notes thundering through a firelit inn room",
+      "A wary boy peeking out from behind the inn's counter"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Fifteen_Men_on_the_Dead_Man's_Chest"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P21",
+      "N16",
+      "M03",
+      "P04",
+      "N03"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "pi-006",
+    "name": "But you have heard of me",
+    "allusion": "A navy commodore inspects a captured pirate's sorry belongings and pronounces him the worst pirate he has ever heard of; the pirate beams back, 'But you have heard of me' ('Worst library I've ever heard of.' 'But you have heard of me.').",
+    "cues": [
+      "A stiff navy commodore in a white wig holding up a dented compass",
+      "A grinning pirate in shackles on the dock",
+      "Redcoat marines smirking behind them"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/but-you-have-heard-of-me"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "N01",
+      "N09",
+      "P12"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "pi-007",
+    "name": "The dread pirate is a title",
+    "allusion": "The most feared pirate on the seas turns out to be a name, not a man: each captain retires rich and quietly hands the black mask and the fearsome reputation to a chosen successor ('The legendary maintainer has been five different people since 2009').",
+    "cues": [
+      "A masked pirate in black handing the mask to a nervous successor",
+      "A crew in the background none the wiser",
+      "A wanted poster showing nothing but a mask"
+    ],
+    "series": "The Princess Bride (novel 1973, film 1987)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Dread_Pirate_Roberts"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M03",
+      "P04"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "pi-008",
+    "name": "Yo ho, a pirate's life for me",
+    "allusion": "A boatload of cheerful pirates rows past, arms linked, bellowing the jaunty chorus that a pirate's life is the only life for them ('Yo ho, yo ho, an on-call life for me').",
+    "cues": [
+      "A row of grinning pirates arm in arm, mouths wide in song",
+      "Musical notes floating over a lantern-lit harbour",
+      "A skull-and-crossbones flag flapping overhead"
+    ],
+    "series": "Pirates of the Caribbean (Disneyland attraction, 1967)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Yo_Ho_(A_Pirate's_Life_for_Me)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P09",
+      "P21"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "pi-009",
+    "name": "Walk the plank",
+    "allusion": "The captain's prisoners are marched blindfold along a single plank jutting off the ship's side while the crew jeers, inch by inch toward the splash ('Deprecated endpoints, walk the plank').",
+    "cues": [
+      "A narrow plank sticking out over the water from a ship's rail",
+      "A hook-handed captain pointing to the far end of it",
+      "A blindfolded figure inching along with arms held out"
+    ],
+    "series": "Peter Pan (J. M. Barrie, 1904 play, 1911 novel)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Walking_the_plank"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M08",
+      "N01"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "pi-010",
+    "name": "You keep using that word",
+    "allusion": "Every time the scheming little boss shrieks 'Inconceivable!' the thing happens anyway, until his swordsman finally says, 'You keep using that word. I do not think it means what you think it means' ('You keep saying idempotent...').",
+    "cues": [
+      "A tall swordsman with a rapier giving a deadpan sideways look",
+      "A small boss sputtering with fists clenched",
+      "A masked figure calmly climbing a sheer cliff behind them"
+    ],
+    "series": "The Princess Bride (1987)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-keep-using-that-word-i-do-not-think-it-means-what-you-think-it-means"
+    },
+    "suits": [
+      "P13",
+      "P18",
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N18"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "pi-011",
+    "name": "The day you almost caught me",
+    "allusion": "Cornered on the fort wall by an entire navy garrison, the captain bows grandly and announces that they will always remember this as the day they almost caught him, then tips backwards off the wall and is gone ('You will always remember this as the day you almost reproduced the bug').",
+    "cues": [
+      "A captain bowing with a flourish on a fort parapet",
+      "A ring of redcoat marines with mouths agape",
+      "A rope trailing over the wall behind him"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-day-you-almost-caught-captain-jack-sparrow"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "N01",
+      "N09",
+      "M14",
+      "M18",
+      "N06",
+      "N10"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pi-012",
+    "name": "The ticking crocodile",
+    "allusion": "A huge crocodile that once swallowed a clock follows the hook-handed captain across the seas, and at the first faint tick-tock he leaps into his bosun's arms in terror ('Tick-tock: the cron job is coming').",
+    "cues": [
+      "A giant grinning crocodile in the water with a clock-face bulge in its belly",
+      "Big 'TICK TOCK' sound lettering",
+      "A hook-handed captain clinging to his bosun"
+    ],
+    "series": "Peter Pan (J. M. Barrie); Peter Pan (1953 film); Hook (1991)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Captain_Hook"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P16"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pi-013",
+    "name": "Arrr!",
+    "allusion": "A rolling-eyed pirate cook leans on his crutch and growls a long West Country 'Arrr!', the sound every stage pirate since has copied ('Arrr, the linter be angry today').",
+    "cues": [
+      "A pirate with one eye squinted shut and a wide growling mouth",
+      "A long 'ARRR!' speech balloon",
+      "A crutch tucked under one arm"
+    ],
+    "series": "Treasure Island (1950 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Robert_Newton"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P21",
+      "P13",
+      "P18"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pi-014",
+    "name": "Look behind you, a three-headed monkey!",
+    "allusion": "Trapped and out of options, the young pirate points over his captor's shoulder and cries 'Look behind you, a three-headed monkey!', and it works every single time ('Look behind you, a three-headed flaky test!').",
+    "cues": [
+      "A young pirate pointing wildly over an enemy's shoulder",
+      "The enemy turning his head to look",
+      "A three-headed monkey peeking out of the palms, unnoticed"
+    ],
+    "series": "The Secret of Monkey Island (1990) and sequels",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    "suits": [
+      "P14",
+      "M03",
+      "P04",
+      "M16",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P03"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "pi-015",
+    "name": "Pieces of eight!",
+    "allusion": "The ship's cook's big green parrot squawks 'Pieces of eight! Pieces of eight!' from his shoulder at every possible moment ('Pieces of eight! Eight failing checks!').",
+    "cues": [
+      "A big green parrot on a pirate's shoulder, beak wide open",
+      "A spill of silver coins from a leather pouch",
+      "A one-legged cook on a crutch, grinning"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Pieces_of_eight"
+    },
+    "suits": [
+      "P02",
+      "M04",
+      "P21",
+      "M01",
+      "M02",
+      "M05",
+      "P15",
+      "N04",
+      "N15"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pi-016",
+    "name": "Parley!",
+    "allusion": "Seized by a boarding party, the governor's daughter shouts 'Parley!', and under the pirate code the grumbling pirates must carry her to their captain unharmed to talk terms ('Parley! Take me to your code owner').",
+    "cues": [
+      "A young woman raising one hand and shouting the word",
+      "Scowling pirates lowering their cutlasses",
+      "A rowboat waiting to carry her out to the pirate ship"
+    ],
+    "series": "Pirates of the Caribbean film series (2003-2017)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Pirates_of_the_Caribbean"
+    },
+    "suits": [
+      "M14",
+      "N07",
+      "P13",
+      "P18",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M18",
+      "N06"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pi-017",
+    "name": "The grand entrance on a sinking boat",
+    "allusion": "The captain sails into port standing proudly atop the mast of a tiny boat that is sinking beneath him, and steps onto the dock with perfect timing just as the masthead goes under ('Merged just as the branch sank').",
+    "cues": [
+      "A captain posing heroically at the top of a little mast",
+      "The boat's hull already underwater",
+      "A harbourmaster staring in disbelief"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Pirates_of_the_Caribbean"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M12",
+      "M16",
+      "N05",
+      "N09"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pi-018",
+    "name": "I'm a mighty pirate",
+    "allusion": "A gangly, very green young man introduces himself to every tough in the harbour as a mighty pirate, to universal laughter, and then somehow keeps winning ('Hi, I'm a mighty senior engineer!').",
+    "cues": [
+      "A lanky youth in a loose white shirt puffing out his chest",
+      "Three grizzled pirates at a tavern table laughing",
+      "A skull-shaped sign over the tavern door"
+    ],
+    "series": "The Secret of Monkey Island (1990)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    "suits": [
+      "M03",
+      "P04",
+      "M16",
+      "M01",
+      "M02",
+      "M04",
+      "M05"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pi-019",
+    "name": "Talk Like a Pirate Day",
+    "allusion": "Once a year everyone ashore and afloat speaks only in pirate, ahoy, avast, matey and arrr, from the harbourmaster to the cook ('Ahoy! Avast ye merge, ye scurvy bot').",
+    "cues": [
+      "A whole harbour of people in tricorns and eyepatches shouting 'Ahoy!'",
+      "A calendar page reading September 19",
+      "A parrot squawking 'Avast!'"
+    ],
+    "series": "International Talk Like a Pirate Day (1995)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/talk-like-a-pirate-day"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P02",
+      "N16",
+      "P15",
+      "N03",
+      "N07",
+      "N11",
+      "N17"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "pi-020",
+    "name": "The black spot",
+    "allusion": "A blind old pirate taps his way up to the inn and presses a scrap of paper into a captain's palm, blackened on one side: the black spot, the crew's verdict that his time is up ('You have been given the black spot: your branch is stale').",
+    "cues": [
+      "A hunched blind figure with a tapping stick",
+      "A paper scrap with a big black circle on it",
+      "An old sea captain going pale"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Black_Spot_(Treasure_Island)"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "M09",
+      "N14",
+      "M07",
+      "M06",
+      "M11"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pi-021",
+    "name": "Riding a dagger down the sail",
+    "allusion": "The swashbuckling hero drives his dagger into the top of a great sail and rides it all the way down to the deck as the canvas splits open behind him ('Riding the release branch all the way down to prod').",
+    "cues": [
+      "A hero sliding down a huge sail gripping a dagger",
+      "A long rip trailing up the canvas behind him",
+      "Astonished pirates looking up from the deck"
+    ],
+    "series": "The Black Pirate (1926)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Black_Pirate"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P08",
+      "P22"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pi-022",
+    "name": "The crew that sinks its own ship",
+    "allusion": "A hapless pirate crew spots the heroes' little boat on the horizon and, to save everyone time, scuttles its own ship before anyone can do it for them ('Reverting our own PR before review even starts').",
+    "cues": [
+      "Pirates bailing out of their own sinking ship",
+      "A peg-legged lookout in the crow's nest shouting a warning",
+      "A tiny boat with two heroes far off on the horizon"
+    ],
+    "series": "Asterix (Goscinny and Uderzo, from 1959)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Asterix_characters"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P08",
+      "P22",
+      "N13"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pi-023",
+    "name": "You're in a ghost story",
+    "allusion": "The pirate captain steps from shadow into moonlight and turns into a grinning skeleton, telling his captive she'd best start believing in ghost stories, because she's in one ('Best start believing in race conditions: you're in one').",
+    "cues": [
+      "A pirate half in moonlight, the lit half a skeleton in ragged clothes",
+      "A shocked captive backing away",
+      "A full moon behind a ship's rigging"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-best-start-believing-in-ghost-stories-youre-in-one"
+    },
+    "suits": [
+      "M09",
+      "N14",
+      "M02",
+      "M07",
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M11",
+      "M17"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pi-024",
+    "name": "The real treasure was the friends we made",
+    "allusion": "After a long, perilous hunt the crew finally pries open the chest to find it empty, and someone suggests the real treasure was the friends they made along the way ('Maybe the real feature was the tests we wrote along the way').",
+    "cues": [
+      "A battered treasure chest open and completely empty",
+      "A ragged crew peering in with long faces",
+      "One sailor forcing a hopeful smile and a group hug"
+    ],
+    "series": "Internet phrasal template (worthless-treasure cliche)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/maybe-the-real-treasure-was-the-friends-we-made-along-the-way"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N01",
+      "P11",
+      "M03",
+      "P04",
+      "M15",
+      "P07",
+      "P10"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "pi-025",
+    "name": "Overheard from the apple barrel",
+    "allusion": "The cabin boy climbs into the apple barrel on deck for a late snack and, hidden inside, overhears the friendly ship's cook plotting mutiny with half the crew ('Overheard from the apple barrel: the real plan for the refactor').",
+    "cues": [
+      "A boy's wide eyes peeking over the rim of an apple barrel",
+      "A one-legged cook on a crutch leaning on the barrel, whispering",
+      "A moonlit deck with a huddle of conspiring sailors"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Treasure_Island"
+    },
+    "suits": [
+      "M03",
+      "P04",
+      "M16",
+      "M04",
+      "P21",
+      "P13",
+      "P18"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-026",
+    "name": "Running up the black flag",
+    "allusion": "At the last moment the harmless-looking merchant ship hauls down its friendly colours and runs up the black skull-and-crossbones ('Hauling down the draft label, running up ready for review').",
+    "cues": [
+      "A black flag with a white skull and crossed bones rising up a mast",
+      "A grinning sailor hauling hard on the line",
+      "A merchant crew on the next ship dropping their spyglass"
+    ],
+    "series": "Pirate folklore; Captain Blood (1935); Treasure Island",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Jolly_Roger"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M12",
+      "M16",
+      "N05",
+      "N09"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-027",
+    "name": "The very model of a modern major-general",
+    "allusion": "A medal-covered major-general rattles off a breathless patter song of everything he knows, from algebra to ancient history, while knowing nothing useful about soldiering ('I am the very model of a modern full-stack generalist').",
+    "cues": [
+      "A plump general covered in medals singing at top speed",
+      "A tumbling cloud of words whirling around his head",
+      "Pirates listening open-mouthed"
+    ],
+    "series": "The Pirates of Penzance (Gilbert and Sullivan, 1879)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/I_Am_the_Very_Model_of_a_Modern_Major-General"
+    },
+    "suits": [
+      "M02",
+      "M08",
+      "N01",
+      "N09",
+      "M14",
+      "N07",
+      "P12",
+      "N10"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-028",
+    "name": "The flailing-arms escape",
+    "allusion": "Chased across the beach by a furious crowd, the captain flees at full tilt with both arms flapping wildly at his sides, and somehow outruns everyone ('Me running from the production incident').",
+    "cues": [
+      "A captain sprinting with arms flailing out to either side",
+      "A crowd of furious pursuers charging behind him",
+      "Sand flying up from his boots"
+    ],
+    "series": "Pirates of the Caribbean: Dead Man's Chest (2006)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/jack-sparrow-run"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M16"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-029",
+    "name": "I am not left-handed",
+    "allusion": "Two master swordsmen duel along a cliff top, trading compliments, until one reveals he has been fighting left-handed all along and switches hands, and the other smiles and admits he isn't left-handed either ('I've only been reviewing with half my attention.' 'So have I.').",
+    "cues": [
+      "Two fencers mid-duel on a cliff edge",
+      "A rapier tossed from one hand to the other",
+      "Both swordsmen grinning at each other"
+    ],
+    "series": "The Princess Bride (1987)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Princess_Bride_(film)"
+    },
+    "suits": [
+      "P13",
+      "P18",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P08",
+      "P22",
+      "N13"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-030",
+    "name": "The swaggering surgeon's walk",
+    "allusion": "The ship's surgeon strides through the tavern with enormous, bouncing, utterly confident steps, laughing, his two companions hurrying to keep up, as if he owns the place ('Me walking into the retro after fixing prod').",
+    "cues": [
+      "A tall lanky surgeon in a tricorn mid-stride with a huge bouncy step",
+      "Two companions hurrying to keep up",
+      "Tavern regulars turning to stare"
+    ],
+    "series": "Treasure Island (Soviet animated film, 1986-1988)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dr-livesey-walk"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "P13",
+      "P18",
+      "M02",
+      "M08",
+      "N09",
+      "P12",
+      "P16",
+      "N18"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "pi-031",
+    "name": "Cutlass between the teeth",
+    "allusion": "A boarding pirate swings across from the rigging on a rope, both hands full, with a cutlass clamped between his grinning teeth ('Both hands on the rope, hotfix between the teeth').",
+    "cues": [
+      "A pirate swinging on a rope between two ships",
+      "A curved cutlass clenched in his grin",
+      "Cannon smoke drifting over the rails below"
+    ],
+    "series": "Peter Pan (J. M. Barrie); swashbuckler films",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Cutlass_Between_the_Teeth"
+    },
+    "suits": [
+      "P13",
+      "P18",
+      "P09",
+      "M01",
+      "M02",
+      "M04",
+      "M05"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pi-032",
+    "name": "Born on leap day",
+    "allusion": "A pirate apprentice bound to the crew until his twenty-first birthday discovers he was born on the 29th of February, so he has had only five birthdays and owes the pirates another sixty-odd years ('Indentured until the twenty-first leap-year release').",
+    "cues": [
+      "A calendar with the 29th of February circled",
+      "A young pirate apprentice staring in horror",
+      "A jolly pirate chief cheerfully tapping the contract"
+    ],
+    "series": "The Pirates of Penzance (Gilbert and Sullivan, 1879)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Pirates_of_Penzance"
+    },
+    "suits": [
+      "M03",
+      "P04",
+      "M16",
+      "P17",
+      "M01",
+      "M02",
+      "M04",
+      "M05"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pi-033",
+    "name": "The compass that doesn't point north",
+    "allusion": "The captain's battered little compass doesn't point north at all; it points to whatever its holder wants most, which is a problem when he can't make up his mind ('A compass that doesn't point to main').",
+    "cues": [
+      "A small brass compass open in a palm with its needle spinning",
+      "A captain squinting at it, baffled",
+      "A navy officer sneering at the useless instrument"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003); Dead Man's Chest (2006)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N01",
+      "P11",
+      "M08",
+      "N09"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pi-034",
+    "name": "You are a pirate!",
+    "allusion": "A ridiculously energetic pirate bursts into song, yar-har-fiddle-dee-dee, promising that being a pirate is all right to be and a pirate is free to do what he wants ('Yar-har-fiddle-dee-dee, being on call is all right to be').",
+    "cues": [
+      "A lanky pirate in a giant hat kicking his legs mid-dance",
+      "Bright musical notes and a fluttering treasure map",
+      "A crew of kids dancing along"
+    ],
+    "series": "LazyTown (2004)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-are-a-pirate"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M16"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "pi-035",
+    "name": "Shiver me timbers!",
+    "allusion": "A salty old pirate reels back in shock and cries 'Shiver me timbers!', as if the ship's own wooden frame had just jolted under him ('Shiver me dependencies!').",
+    "cues": [
+      "A pirate reeling back with both hands thrown up",
+      "Wooden deck planks rattling with shake lines",
+      "A parrot's feathers puffed out in alarm"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883); pirate speech tradition",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Shiver_me_timbers"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P21",
+      "P02"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pi-036",
+    "name": "Dead men tell no tales",
+    "allusion": "A talking skull over a stone archway warns everyone passing beneath that dead men tell no tales, just before their little boat plunges down a dark waterfall ('Dead branches tell no tales').",
+    "cues": [
+      "A talking skull with crossed swords over an archway",
+      "A small boat tipping over a dark waterfall drop",
+      "Glowing eye sockets in the gloom"
+    ],
+    "series": "Pirates of the Caribbean (Disneyland attraction, 1967)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(attraction)"
+    },
+    "suits": [
+      "M09",
+      "N14",
+      "M02",
+      "M07",
+      "M01",
+      "M04",
+      "M05",
+      "M06",
+      "M11",
+      "M13",
+      "M17",
+      "N12"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pi-037",
+    "name": "The parrot who gives you away",
+    "allusion": "The hero hides in a barrel, then a coil of rope, then a cannon, and every time the captain's parrot flaps over squawking 'He's in there! He's in there!' ('The stack trace squawks exactly where the bug is hiding').",
+    "cues": [
+      "A parrot hovering over a barrel, pointing down with one wing",
+      "A pair of eyes peeking out from under the barrel lid",
+      "A short, fiery-tempered pirate charging in with a cutlass"
+    ],
+    "series": "Buccaneer Bunny (1948 cartoon)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Buccaneer_Bunny"
+    },
+    "suits": [
+      "P02",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M16",
+      "N04",
+      "N15"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pi-038",
+    "name": "Rule one of the pirate code",
+    "allusion": "Grim-faced pirates solemnly recite the rules of the pirate code, which turn out to be wholesome: rule one, never make another pirate cry ('Rule one of the pirate code: never push to main on a Friday').",
+    "cues": [
+      "A burly pirate captain reading from a scroll with great solemnity",
+      "A long scroll of kind, gentle rules",
+      "A crew nodding with tears in their eyes"
+    ],
+    "series": "Internet image macros (2023)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/rules-of-the-pirate-code"
+    },
+    "suits": [
+      "P17",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P23"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "pi-039",
+    "name": "The dog with the jail keys",
+    "allusion": "Locked-up pirates whistle, coax and dangle a bone through the bars at a scruffy little dog who sits just out of reach with the cell keys in its mouth ('The deploy key, just out of reach').",
+    "cues": [
+      "Pirates pressed against cell bars, arms reaching out",
+      "A small dog sitting calmly with a key ring in its mouth",
+      "A bone dangled on a string"
+    ],
+    "series": "Pirates of the Caribbean (Disneyland attraction, 1967); The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(attraction)"
+    },
+    "suits": [
+      "P13",
+      "P18",
+      "P09",
+      "M03",
+      "P04",
+      "M16",
+      "P16"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pi-040",
+    "name": "Here be monsters",
+    "allusion": "The navigator unrolls the chart to its very edge, where the coastline gives out and an old mapmaker has drawn a coiled sea serpent and written 'Here be monsters' ('Here be legacy code').",
+    "cues": [
+      "The ragged edge of a sea chart with a coiled sea serpent drawing",
+      "Curly old-style lettering spelling out the warning",
+      "A navigator's finger hovering at the edge"
+    ],
+    "series": "Old sea charts; Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Here_be_dragons"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pi-041",
+    "name": "Pirates versus ninjas",
+    "allusion": "The eternal argument over who would win, pirates or ninjas, breaks out again, and both sides turn up on the beach ready to settle it ('Tabs versus spaces, but with cutlasses').",
+    "cues": [
+      "A pirate crew and a band of ninjas facing off on a beach",
+      "A referee holding up a big scorecard",
+      "A tricorn and a ninja hood chalked on a scoreboard"
+    ],
+    "series": "Internet debate (Real Ultimate Power, 2003)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/pirates-vs-ninjas"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P09",
+      "N08"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pi-042",
+    "name": "The parrot that's really a dodo",
+    "allusion": "The captain's beloved, oddly large 'parrot' turns out to be a dodo, which a visiting naturalist recognises at once as the last of its kind and worth a fortune ('Our trusty helper script turns out to be the last working copy of the build system').",
+    "cues": [
+      "A plump round dodo perched awkwardly on a captain's shoulder",
+      "A bespectacled naturalist gasping and pointing",
+      "A crew insisting it's a parrot"
+    ],
+    "series": "The Pirates! In an Adventure with Scientists! (Band of Misfits, 2012)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Pirates!_In_an_Adventure_with_Scientists!"
+    },
+    "suits": [
+      "P02",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P15",
+      "N04",
+      "N11",
+      "N13",
+      "N15"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "pi-043",
+    "name": "The cowardly captain and the clever cabin boy",
+    "allusion": "The portly, cowardly captain of a scruffy pirate ship takes all the credit, while his cabin boy, the only one aboard who can actually sail the ship, quietly saves the day ('The captain gets the credit, the cabin boy wrote the fix').",
+    "cues": [
+      "A round, bushy-bearded captain striking a heroic pose",
+      "A small cabin boy steering the wheel behind him",
+      "A concertina tucked under the boy's arm"
+    ],
+    "series": "Captain Pugwash (John Ryan, from 1950)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Captain_Pugwash"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M16"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pi-044",
+    "name": "The map torn in pieces",
+    "allusion": "The treasure map has been torn into pieces scattered across the islands, each held by a different rogue, and nobody can dig until every scrap is found and fitted together ('The fix is split across four repos').",
+    "cues": [
+      "Four torn map pieces held edge to edge",
+      "A dotted trail running across the jagged seams",
+      "A big X that only appears once the last piece fits"
+    ],
+    "series": "Monkey Island 2: LeChuck's Revenge (1991)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Treasure_Map"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M15",
+      "P07",
+      "P10"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pi-045",
+    "name": "The imaginary feast",
+    "allusion": "A ragtag band of kids sits down at a long table of empty bowls and pretends to feast, and the moment the doubtful newcomer finally plays along the table fills with real, brightly coloured food ('Once you believe in the mock data, it becomes the fixture').",
+    "cues": [
+      "A long table of empty bowls and plates",
+      "One end of the table bursting with brightly coloured food",
+      "A doubtful grown-up with a spoon halfway up"
+    ],
+    "series": "Hook (1991)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Hook"
+    },
+    "suits": [
+      "M04",
+      "P21",
+      "M03",
+      "P04",
+      "M16",
+      "P01",
+      "P06",
+      "P24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pi-046",
+    "name": "The gentleman pirate on a salary",
+    "allusion": "A wealthy gentleman with no seafaring experience buys himself a ship, fills the cabin with armchairs and fine china, and hires a pirate crew on a regular wage ('Becoming an open-source maintainer, but with wages').",
+    "cues": [
+      "A dapper captain in an embroidered coat on a pirate deck",
+      "A ship's cabin fitted out like a parlour with armchairs",
+      "Pirates lining up to collect coins from a pay chest"
+    ],
+    "series": "Our Flag Means Death (2022); Stede Bonnet (historical)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Stede_Bonnet"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "P23",
+      "N02"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pi-047",
+    "name": "The shanty everyone joins",
+    "allusion": "One sailor starts a shanty alone, then a second voice joins with the harmony, then a third with the bass, until a whole layered crew is roaring the chorus together ('One co-author, then five, then the whole team on the PR').",
+    "cues": [
+      "A single sailor singing into the wind",
+      "A grid of more singers joining one by one",
+      "Musical notes stacking up like rigging"
+    ],
+    "series": "The Wellerman and Sea Shanty TikTok (2021)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-wellerman"
+    },
+    "suits": [
+      "P13",
+      "P18",
+      "M04",
+      "P21",
+      "P09",
+      "P01",
+      "P05",
+      "P19",
+      "P20",
+      "P24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "pi-048",
+    "name": "Lit fuses under the hat",
+    "allusion": "The most feared captain on the seas goes into battle with smouldering slow fuses tucked under his hat, wreathing his huge black beard in menacing smoke ('Shipping with every warning lit').",
+    "cues": [
+      "A huge black-bearded pirate with wisps of smoke curling from under his hat",
+      "Glowing fuse tips ringing his head",
+      "Merchant sailors fleeing in terror"
+    ],
+    "series": "Blackbeard (historical; A General History of the Pyrates, 1724); Blackbeard the Pirate (1952)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Blackbeard"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P09",
+      "N08"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-049",
+    "name": "Bad form!",
+    "allusion": "The foppish hook-handed captain cares more about good manners than winning, and even in defeat his last indignant cry is 'Bad form!' ('Force-pushing to main? Bad form!').",
+    "cues": [
+      "A foppish captain in lace cuffs and a plumed hat",
+      "A raised hook hand wagging in disapproval",
+      "A grinning boy hovering just out of reach"
+    ],
+    "series": "Peter Pan (J. M. Barrie); Hook (1991)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Captain_Hook"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "N01",
+      "N09",
+      "M14",
+      "M12",
+      "M17",
+      "N05"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-050",
+    "name": "The skeleton that points the way",
+    "allusion": "On the treasure trail the crew comes upon an old skeleton laid out stiff on the ground, both bony arms stretched out as a pointer toward the buried gold ('A null pointer, but at least it points somewhere').",
+    "cues": [
+      "A skeleton lying straight with both arms pointing the same way",
+      "Nervous pirates following the direction with their eyes",
+      "A distant tall tree on a hill"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Treasure_Island"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "M09",
+      "N14",
+      "M02",
+      "M07",
+      "M01",
+      "M04",
+      "M10",
+      "M13",
+      "N12"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-051",
+    "name": "Savvy?",
+    "allusion": "Told that his outrageous plan can't possibly work, the swaggering captain answers with his own name and a single word, 'Savvy?', and walks off before anyone can reply ('We'll rewrite it in a weekend. Savvy?').",
+    "cues": [
+      "A rakish captain with one finger raised mid-point",
+      "Two baffled sailors exchanging looks",
+      "A big empty ship he plans to sail with just two"
+    ],
+    "series": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P05",
+      "P19",
+      "P20"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-052",
+    "name": "Grog that eats through the mug",
+    "allusion": "The harbour grog is so fierce it melts straight through a pewter mug, so the young pirate dashes across town pouring it from mug to fresh mug before each bottom gives way ('Passing the hotfix from buffer to buffer before it eats through').",
+    "cues": [
+      "A pewter mug with smoking holes eating through its bottom",
+      "A young pirate running with a stack of fresh mugs",
+      "A dribble of green liquid hissing on the cobbles"
+    ],
+    "series": "The Secret of Monkey Island (1990)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Monkey_Island_(series)"
+    },
+    "suits": [
+      "N16",
+      "M04",
+      "P21",
+      "M03",
+      "P04",
+      "M16",
+      "P06",
+      "N03",
+      "N11",
+      "N17",
+      "N18"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-053",
+    "name": "The bone organ riddle",
+    "allusion": "Deep in an old pirate's tunnels the kids find a pipe organ built of bones; play the notes from the map and a passage opens, hit one wrong key and the floor drops away ('Play the wrong key in the config and the floor drops out').",
+    "cues": [
+      "A pipe organ made of bones in a cavern",
+      "A girl at the keys reading notes from a scrap of map",
+      "A trapdoor yawning open beside her"
+    ],
+    "series": "The Goonies (1985)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/The_Goonies"
+    },
+    "suits": [
+      "M03",
+      "P04",
+      "M16",
+      "N01",
+      "P11",
+      "P03",
+      "P14"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-054",
+    "name": "The crew votes on the captain",
+    "allusion": "The captain's grand plan has to wait: the crew has called a vote, and under the pirate code a show of hands decides whether he keeps his hat ('The maintainers have called a vote on your RFC').",
+    "cues": [
+      "A crowd of pirates on deck with hands raised",
+      "A quartermaster counting the hands",
+      "A captain gripping his hat brim and sweating"
+    ],
+    "series": "Black Sails (2014-2017)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Black_Sails_episodes"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "P23",
+      "N02"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "pi-055",
+    "name": "Dreamed of cheese, toasted mostly",
+    "allusion": "A wild-haired castaway marooned for three years bursts out of the bushes and confesses that many a long night he has dreamed of cheese, toasted mostly ('Many a long night I've dreamed of a green build, rerun mostly').",
+    "cues": [
+      "A ragged castaway in goatskins with a long tangled beard",
+      "A thought bubble holding a wedge of toasted cheese",
+      "A startled boy on a jungle path"
+    ],
+    "series": "Treasure Island (Robert Louis Stevenson, 1883)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Treasure_Island"
+    },
+    "suits": [
+      "N01",
+      "P11",
+      "M04",
+      "P21",
+      "P01",
+      "P06",
+      "P24"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pi-056",
+    "name": "Spare the orphans",
+    "allusion": "Soft-hearted pirates who never rob an orphan discover that every ship they capture is crewed entirely by orphans ('Every PR we review says it's only a typo fix').",
+    "cues": [
+      "A whole merchant crew holding up hand-lettered 'ORPHAN' signs",
+      "A weeping pirate chief clutching a handkerchief",
+      "An empty loot sack hanging limp"
+    ],
+    "series": "The Pirates of Penzance (Gilbert and Sullivan, 1879)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Pirates_of_Penzance"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "N01",
+      "N09",
+      "M14",
+      "M10",
+      "N06",
+      "N10"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pi-057",
+    "name": "The duel on the sea-washed rocks",
+    "allusion": "Two rival pirate captains duel on slick rocks at the water's edge while the surf crashes around their boots and both crews watch from the beach ('Two maintainers duelling over one merge while the CI crashes around them').",
+    "cues": [
+      "Two fencers on slick black rocks in the surf",
+      "Big waves breaking white behind them",
+      "Rival crews watching from the sand"
+    ],
+    "series": "Captain Blood (1935)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Captain_Blood"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "P05",
+      "P19",
+      "P20"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pi-058",
+    "name": "The missing page of the log",
+    "allusion": "Every crew in the islands is hunting a treasure galleon whose route was written on one page torn from a captured ship's log, and the new ship's cook has quietly tucked it into his apron ('The one commit that explains everything, missing from history').",
+    "cues": [
+      "A torn-out page with a ragged edge and a sailing route on it",
+      "A ship's cook slipping it into his apron",
+      "A furious captain thumbing through a logbook with a gap"
+    ],
+    "series": "Black Sails (2014)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Black_Sails_episodes"
+    },
+    "suits": [
+      "M04",
+      "P21",
+      "M01",
+      "M02",
+      "M05",
+      "P17",
+      "N02",
+      "N17"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "pi-059",
+    "name": "The duel by candlelight",
+    "allusion": "In the climactic palace duel the hero snuffs out the candles one by one with the tip of his rapier, until the fight is lit by a single flame and two giant shadows ('Switching off feature flags one by one until only the bug is left in the light').",
+    "cues": [
+      "Two fencers crossing rapiers in a stone palace hall",
+      "A rapier tip snuffing a candle with a curl of smoke",
+      "Huge sword shadows thrown across the wall"
+    ],
+    "series": "The Sea Hawk (1940)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/The_Sea_Hawk"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M08",
+      "N01",
+      "N09",
+      "M14",
+      "M10",
+      "M18"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "pi-060",
+    "name": "Fired from the cannon",
+    "allusion": "With no other way across, a pirate climbs into the ship's cannon and has himself fired at the enemy deck: a BOOM, a long whistle through the sky, and a landing in a heap of sailcloth ('Deploying straight to prod by cannon').",
+    "cues": [
+      "A pirate's boots sticking out of a cannon mouth",
+      "A big 'BOOM!' and a whistling arc across the sky",
+      "A soft landing in a heap of sailcloth"
+    ],
+    "series": "The Secret of Monkey Island (1990) and sequels",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Human_Cannonball"
+    },
+    "suits": [
+      "P09",
+      "M03",
+      "P04",
+      "M16",
+      "P14",
+      "P03",
+      "N08"
+    ],
+    "priority": 82
+  }
+]

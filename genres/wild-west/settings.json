@@ -1,0 +1,344 @@
+{
+  "settings": [
+    {
+      "id": "saloon",
+      "label": "a frontier saloon",
+      "examples": [
+        "swinging batwing doors at the saloon entrance",
+        "a long bar with a brass foot rail and a big mirror behind it",
+        "an upright piano in the corner by the stairs",
+        "card tables under a wagon-wheel chandelier"
+      ],
+      "words": [
+        "saloon*",
+        "batwing door*",
+        "swinging door*",
+        "barroom",
+        "bar room",
+        "card table*",
+        "poker table*",
+        "upright piano",
+        "chandelier*",
+        "sarsaparilla",
+        "bartender*",
+        "foot rail"
+      ]
+    },
+    {
+      "id": "mainstreet",
+      "label": "a frontier town's main street at high noon",
+      "examples": [
+        "a dusty main street lined with false-front buildings",
+        "a wooden boardwalk with hitching posts and water troughs",
+        "a church clock tower showing twelve o'clock",
+        "a tumbleweed rolling between two squared-off gunslingers"
+      ],
+      "words": [
+        "main street",
+        "high noon",
+        "noon",
+        "boardwalk*",
+        "false front*",
+        "false-front*",
+        "hitching post*",
+        "water trough*",
+        "clock tower",
+        "showdown*",
+        "tumbleweed*",
+        "frontier town"
+      ]
+    },
+    {
+      "id": "trainroof",
+      "label": "the roof of a speeding steam train",
+      "examples": [
+        "the rocking roofs of passenger cars at full speed",
+        "a smokestack belching black smoke back over the cars",
+        "a low tunnel mouth rushing toward the train",
+        "riders galloping alongside the express car"
+      ],
+      "words": [
+        "train roof*",
+        "train*",
+        "locomotive*",
+        "steam engine*",
+        "express car",
+        "boxcar*",
+        "caboose",
+        "railroad*",
+        "railway*",
+        "smokestack*",
+        "coal tender",
+        "cowcatcher"
+      ]
+    },
+    {
+      "id": "canyonroad",
+      "label": "a stagecoach on a canyon road",
+      "examples": [
+        "a six-horse stagecoach rounding a cliffside bend",
+        "towering red canyon walls above a dry wash",
+        "a strongbox lashed to the coach roof",
+        "a relay station corral at the far end of the road"
+      ],
+      "words": [
+        "stagecoach*",
+        "stage coach*",
+        "stage line",
+        "canyon*",
+        "gulch*",
+        "mesa*",
+        "butte*",
+        "relay station*",
+        "stage station*",
+        "strongbox*",
+        "mountain pass",
+        "dry wash"
+      ]
+    },
+    {
+      "id": "jailhouse",
+      "label": "the sheriff's jailhouse",
+      "examples": [
+        "iron-barred cells with a cot and a tin cup",
+        "a key ring hanging on a nail just out of reach",
+        "a gun rack beside a wall of wanted posters",
+        "a deputy dozing in a chair tilted against the wall"
+      ],
+      "words": [
+        "jail*",
+        "jailhouse",
+        "jail cell*",
+        "barred cell*",
+        "sheriff s office",
+        "marshal s office",
+        "lockup",
+        "hoosegow",
+        "calaboose",
+        "key ring",
+        "wanted poster*",
+        "gun rack"
+      ]
+    },
+    {
+      "id": "campfire",
+      "label": "a cattle-drive campfire at night",
+      "examples": [
+        "a crackling campfire under a sky full of stars",
+        "a chuckwagon with its tailgate folded down into a camp kitchen",
+        "a coffeepot and a skillet of beans over the coals",
+        "cowhands on bedrolls with the herd lowing in the dark"
+      ],
+      "words": [
+        "campfire*",
+        "camp fire*",
+        "chuckwagon*",
+        "chuck wagon*",
+        "bedroll*",
+        "coffeepot*",
+        "skillet*",
+        "cattle drive*",
+        "herd*",
+        "cowhand*",
+        "trail boss",
+        "night watch"
+      ]
+    },
+    {
+      "id": "goldmine",
+      "label": "a gold mine in the hills",
+      "examples": [
+        "a timber-braced mine entrance in a rocky hillside",
+        "an ore cart on narrow rails vanishing into the dark",
+        "lanterns hanging from the support beams",
+        "a prospector panning in the creek outside"
+      ],
+      "words": [
+        "gold mine*",
+        "mineshaft*",
+        "mine shaft*",
+        "ore cart*",
+        "mine cart*",
+        "pickaxe*",
+        "claim stake*",
+        "gold pan*",
+        "panning",
+        "nugget*",
+        "sluice*",
+        "prospector*"
+      ]
+    },
+    {
+      "id": "generalstore",
+      "label": "a frontier general store",
+      "examples": [
+        "shelves stacked with canned goods, rope and lamp oil",
+        "a cracker barrel and a pickle barrel by the pot-bellied stove",
+        "a long wooden counter with a brass scale and candy jars",
+        "a storekeeper in an apron and sleeve garters"
+      ],
+      "words": [
+        "general store",
+        "mercantile",
+        "dry goods",
+        "cracker barrel",
+        "pickle barrel",
+        "storekeeper*",
+        "shopkeeper*",
+        "trading post",
+        "feed store",
+        "candy jar*",
+        "pot-bellied stove",
+        "brass scale"
+      ]
+    },
+    {
+      "id": "desert",
+      "label": "a desert of saguaro cacti under a circling vulture",
+      "examples": [
+        "giant saguaro cacti with upraised arms",
+        "a vulture circling high in a blazing sky",
+        "a sun-bleached cattle skull half buried in the sand",
+        "heat shimmer over red rock buttes"
+      ],
+      "words": [
+        "desert*",
+        "cactus",
+        "cacti",
+        "saguaro*",
+        "vulture*",
+        "buzzard*",
+        "badlands",
+        "cattle skull*",
+        "mirage*",
+        "heat shimmer",
+        "sagebrush",
+        "red rock*"
+      ]
+    },
+    {
+      "id": "corral",
+      "label": "a ranch corral",
+      "examples": [
+        "a split-rail corral with a bucking bronco inside",
+        "cowhands perched along the top rail",
+        "a big red barn and a creaking windmill behind",
+        "a coiled lasso hanging on a fence post"
+      ],
+      "words": [
+        "corral*",
+        "ranch*",
+        "rancher*",
+        "barn*",
+        "windmill*",
+        "bronco*",
+        "bronc*",
+        "stable*",
+        "horse pen",
+        "hayloft",
+        "lasso*",
+        "lariat*"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "cubicle*",
+      "cube farm",
+      "open-plan",
+      "open plan",
+      "open office",
+      "open-office",
+      "hot desk*",
+      "standing desk*",
+      "reception desk",
+      "conference room",
+      "meeting room",
+      "boardroom",
+      "break room",
+      "breakroom",
+      "copy room",
+      "printer room",
+      "mail room",
+      "mailroom",
+      "server room",
+      "data center",
+      "call center",
+      "help desk",
+      "it department",
+      "hr department",
+      "hr office",
+      "human resources",
+      "corporate office*",
+      "head office",
+      "corporate campus",
+      "office park",
+      "business park",
+      "office building",
+      "office tower",
+      "coworking",
+      "co-working",
+      "workstation*",
+      "water cooler",
+      "watercooler"
+    ],
+    "jokes": [
+      "timesheet*",
+      "time sheet*",
+      "time card*",
+      "clock in",
+      "clocking in",
+      "meeting minutes",
+      "stand-up meeting*",
+      "standup meeting*",
+      "status meeting*",
+      "staff meeting*",
+      "sync meeting*",
+      "all-hands",
+      "all hands meeting",
+      "team building",
+      "team-building",
+      "performance review*",
+      "annual review*",
+      "human resources",
+      "hr department",
+      "hr complaint*",
+      "spreadsheet*",
+      "slide deck*",
+      "pivot table*",
+      "quarterly report*",
+      "expense report*",
+      "tps report*",
+      "reply all",
+      "reply-all",
+      "out of office",
+      "org chart",
+      "middle manager*",
+      "middle management",
+      "synergy",
+      "kpi*",
+      "okr*",
+      "circle back",
+      "action item*",
+      "calendar invite*",
+      "one-on-one",
+      "dress code",
+      "casual friday",
+      "office politics",
+      "sticky note*",
+      "memo",
+      "memos",
+      "inbox",
+      "paperwork",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "desk job",
+      "office job",
+      "pencil pusher*",
+      "paper pusher*",
+      "filing cabinet*",
+      "mandatory fun"
+    ]
+  }
+}

@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "sh-001",
+    "name": "The reading is over nine thousand",
+    "allusion": "A proud rival reads an opponent's power off his one-eyed power-reading visor, crushes the device in his fist and roars that the number is over nine thousand ('It's over nine thousand... failing tests!').",
+    "cues": [
+      "One-eyed power-reading visor clipped over an ear",
+      "The crushed device sparking in a gloved fist",
+      "A burly sidekick asking nervously what it says"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/its-over-9000"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N21"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "sh-002",
+    "name": "You're already finished",
+    "allusion": "A stoic martial artist taps a swaggering thug once, turns his back and says calmly that he is already finished; the thug manages a startled 'What?!' before his tough-guy vest pops off and he flops over, dazed ('You're already merged').",
+    "cues": [
+      "Stoic fighter walking away without looking back",
+      "One fingertip still raised from the tap",
+      "Thug frozen mid-swagger with a big 'WHAT?!' balloon"
+    ],
+    "series": "Fist of the North Star",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-are-already-dead-omae-wa-mou-shindeiru"
+    },
+    "suits": [
+      "M21",
+      "M05",
+      "N21",
+      "M09",
+      "P07",
+      "P37"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "sh-003",
+    "name": "The hundred-crack fist",
+    "allusion": "A stoic martial artist unleashes a blur of a hundred punches with a high-pitched 'ATATATATATA!' and finishes with one calm, drawn-out 'WATAAA!'",
+    "cues": [
+      "Dozens of after-image fists in a fan around one body",
+      "Huge 'ATATATA' sound-effect lettering across the panel",
+      "Opponent's hat spinning off into the air"
+    ],
+    "series": "Fist of the North Star",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/hokuto-hyakuretsu-ken-ah-tatatatatata"
+    },
+    "suits": [
+      "M02",
+      "M31",
+      "P24",
+      "M12",
+      "M17",
+      "P29",
+      "N10"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-004",
+    "name": "The crater pose",
+    "allusion": "The team's weakest fighter is the first one knocked out of every battle and always ends up curled in a smoking crater in the very same pose, swirly-eyed but unhurt, so the pose itself becomes shorthand for losing first.",
+    "cues": [
+      "Fighter curled on his side in a round smoking crater",
+      "Swirly cartoon eyes and a little puff of smoke",
+      "Teammates glancing down at him from the crater rim"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/yamchas-death-pose"
+    },
+    "suits": [
+      "P18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-005",
+    "name": "Not even my final form",
+    "allusion": "The tyrant villain smirks that this isn't even his final form, then transforms again, and again, each form smaller, sleeker and smugger than the last ('This isn't even my final build').",
+    "cues": [
+      "Villain mid-transformation in a glowing shell",
+      "A row of discarded bulkier forms behind him like husks",
+      "Heroes groaning with their heads in their hands"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/this-isnt-even-my-final-form"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-006",
+    "name": "The planet that explodes in five minutes",
+    "allusion": "The villain announces the planet will blow up in five minutes, and the fight then lasts ten more episodes of shouting, charging and flashbacks while the five minutes never quite run out ('Five minutes until the deploy window closes').",
+    "cues": [
+      "Cracked, glowing ground and erupting lava columns",
+      "A giant countdown reading 5:00 that never moves",
+      "Two fighters still trading speeches mid-air"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Magic_Countdown"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-007",
+    "name": "The power-up scream that lasts an episode",
+    "allusion": "The hero clenches his fists and screams himself into a new form for what feels like an entire episode, hair rising and rocks floating, while everyone, villain included, politely waits for him to finish.",
+    "cues": [
+      "Hero mid-scream with a towering flame-shaped aura",
+      "Pebbles and rubble floating upward around his boots",
+      "Villain checking an imaginary watch"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Transformation_Is_a_Free_Action"
+    },
+    "suits": [
+      "M31",
+      "P24",
+      "M12",
+      "M17",
+      "M29",
+      "M19",
+      "N21",
+      "P29"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-008",
+    "name": "The fusion dance",
+    "allusion": "Two fighters must perform a silly, perfectly synchronised dance ending with their fingertips touching to fuse into one stronger warrior; one finger out of place and they fuse into a feeble, wheezing blob instead ('Merge conflict').",
+    "cues": [
+      "Two fighters mirroring a goofy side-step pose",
+      "Fingertips touching in a burst of light",
+      "A puny, flabby fused fighter wheezing in the smoke"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Fusion_Dance"
+    },
+    "suits": [
+      "P18",
+      "M01",
+      "N23",
+      "P24",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "requires": [
+      "fusion_technique"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-009",
+    "name": "Everyone, lend me your energy",
+    "allusion": "The hero raises both arms to the sky and asks every living thing on the planet to lend him energy; a giant glowing sphere grows overhead while the whole world raises its hands, except one stubborn skeptic who holds out until the last second.",
+    "cues": [
+      "Hero with both arms raised beneath a huge glowing sphere",
+      "Crowds of tiny figures raising their hands far below",
+      "One grumpy holdout with arms crossed"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Combined_Energy_Attack"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P18",
+      "N05",
+      "M07",
+      "M14",
+      "M16",
+      "N12",
+      "N28"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-010",
+    "name": "The instinct form",
+    "allusion": "The hero's face goes perfectly calm and his body dodges every blow without him thinking about it, while a choir chants in the background ('The body ships the fix before the brain reads the ticket').",
+    "cues": [
+      "Hero with a perfectly serene, half-lidded expression",
+      "A swirl of afterimages as punches miss him",
+      "Opponent sweating mid-swing"
+    ],
+    "series": "Dragon Ball Super",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ultra-instinct"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P20"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-011",
+    "name": "Everything becomes a tournament arc",
+    "allusion": "Whatever the plot was, it pauses for a giant martial-arts tournament with a bracket board, a sunglasses-wearing announcer and a stone ring that gets smashed every single round.",
+    "cues": [
+      "Huge tournament bracket board with names crossed out",
+      "Announcer in sunglasses with a microphone",
+      "Cracked stone ring and a cheering stadium"
+    ],
+    "series": "Dragon Ball",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Tournament_Arc"
+    },
+    "suits": [
+      "N05",
+      "N11",
+      "M13",
+      "P25",
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M14"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-012",
+    "name": "The rival's 'not bad'",
+    "allusion": "Beaten again, the arrogant rival wipes his lip, smirks 'Not bad' and refuses to admit anything more, then trains twice as hard in secret ('LGTM... I guess').",
+    "cues": [
+      "Rival with arms crossed, smirking with one eye closed",
+      "A torn cape edge and a dusty cheek",
+      "Hero grinning back with a thumbs-up"
+    ],
+    "series": "Dragon Ball Z",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Worthy_Opponent"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-013",
+    "name": "Ten thousand thank-you punches",
+    "allusion": "An elderly master once spent years throwing a punch of gratitude every morning, bowing before each one, until his punches outran sound; now his prayer summons a towering thousand-armed statue behind him.",
+    "cues": [
+      "Tiny old man with a long beard pressing his palms together",
+      "A gigantic many-armed golden statue looming behind him",
+      "A tally board showing an enormous number of punches"
+    ],
+    "series": "Hunter x Hunter",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Hunter_%C3%97_Hunter_characters"
+    },
+    "suits": [
+      "P20",
+      "P19",
+      "P28",
+      "P35",
+      "P07"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "sh-014",
+    "name": "The endless hiatus",
+    "allusion": "A legendary saga freezes mid-arc for years at a time, and fans wait in front of a shuttered shop with an 'ON BREAK' sign while the heroes stand mid-punch gathering cobwebs ('Release date: TBD, again').",
+    "cues": [
+      "Two fighters frozen mid-punch, covered in cobwebs",
+      "A big 'ON BREAK' sign hung between them",
+      "A calendar with its pages flying off"
+    ],
+    "series": "Hunter x Hunter",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Schedule_Slip"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M01",
+      "N23",
+      "P18",
+      "P24"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "sh-015",
+    "name": "The arms-back ninja run",
+    "allusion": "A ninja sprints head-down with both arms swept straight back behind him, so iconic that fans once planned to run that way en masse ('Shipping it at ninja speed').",
+    "cues": [
+      "Runner leaning far forward, arms streaming straight back",
+      "Speed lines and a trail of dust",
+      "A headband tails flapping in the wind"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/naruto-run"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "P15",
+      "P33",
+      "P34"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "sh-016",
+    "name": "The filler arc",
+    "allusion": "The story pauses for months of side adventures that change nothing, while fans count episodes on a wall calendar until the real plot comes back ('This PR is 40% chore commits').",
+    "cues": [
+      "Heroes on an obviously pointless side quest, like a turnip-picking mission",
+      "A wall calendar crossed off for months",
+      "A sign reading 'MAIN STORY: COMING SOON'"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/naruto-fillers"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-017",
+    "name": "The dynamic entry",
+    "allusion": "An overly enthusiastic sensei bursts into the scene feet first with a flying kick, shouting the name of his own entrance, and bowls the villain over before anyone can finish their sentence.",
+    "cues": [
+      "Flying kick from outside the panel border",
+      "Huge shouted entrance caption",
+      "Villain tumbling head over heels, unhurt"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Dynamic_Entry"
+    },
+    "suits": [
+      "P19",
+      "P28",
+      "P35",
+      "M31",
+      "P24",
+      "M12",
+      "M17",
+      "P30",
+      "P31",
+      "P36",
+      "N19",
+      "N20",
+      "N26"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-018",
+    "name": "The reconciliation handshake",
+    "allusion": "Two legendary rival founders clasp hands to seal a truce, and fans endlessly relabel the pair as any two enemies who secretly agree on one thing ('Frontend and backend: \"blame the cache\"').",
+    "cues": [
+      "Two rival warriors gripping hands firmly",
+      "Labels floating over each warrior's head",
+      "A cliff edge and a sunrise behind them"
+    ],
+    "series": "Naruto Shippuden",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/naruto-handshake"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N07"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-019",
+    "name": "The chief sends a clone to the party",
+    "allusion": "The hero finally becomes village chief and is on call for every crisis in the village, so he sends a puff-of-smoke clone to his own kid's birthday party, where it pops at the worst moment ('A mock showed up for the demo').",
+    "cues": [
+      "Village chief in a cape on the rooftop of the chief's tower, looking out over the village",
+      "A clone holding a birthday cake, half vanished in smoke",
+      "Kid glaring with arms crossed"
+    ],
+    "series": "Boruto: Naruto the Movie",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Boruto:_Naruto_the_Movie"
+    },
+    "suits": [
+      "N07",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-020",
+    "name": "The clone army",
+    "allusion": "A ninja crosses his fingers and a hundred solid copies of himself puff into existence, swarming the enemy and occasionally bumping into each other ('Spin up a hundred workers').",
+    "cues": [
+      "Dozens of identical ninjas leaping from puffs of smoke",
+      "The original making a cross-fingered sign",
+      "Two clones colliding mid-air"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Doppelganger_Attack"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "P15",
+      "P33",
+      "P34"
+    ],
+    "requires": [
+      "clone_technique"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-021",
+    "name": "The hand-sign sequence",
+    "allusion": "Before every technique a ninja flashes through a rapid sequence of finger signs, so fast the panel shows a blur of hands, and one wrong sign ruins the whole thing.",
+    "cues": [
+      "A blur of hands making rapid signs in front of the chest",
+      "A row of sign icons ticking by like a combo",
+      "A fizzled technique producing one sad puff"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Hand_Seals"
+    },
+    "suits": [
+      "M04",
+      "M22",
+      "N06",
+      "N07",
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "P15",
+      "P33",
+      "P34"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-022",
+    "name": "Lost on the road of life",
+    "allusion": "The lanky sensei strolls in hours late, waving casually, with a fresh excuse every time ('Sorry, I got lost on the road of life').",
+    "cues": [
+      "Tall teacher waving casually as he strolls in hours late",
+      "Students glaring with a clock behind them",
+      "A big 'LATE AGAIN' caption"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Naruto"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-023",
+    "name": "What a drag",
+    "allusion": "A genius tactician lies on a rooftop watching clouds and sighs 'What a drag' at every task, then wins with a plan nobody else saw coming.",
+    "cues": [
+      "Lazy youth lying on a roof with hands behind his head",
+      "Clouds drifting overhead",
+      "A board-game piece clicking down on a winning square"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Shikamaru_Nara"
+    },
+    "suits": [
+      "P06",
+      "M06",
+      "P19",
+      "P28"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-024",
+    "name": "The exam's real question",
+    "allusion": "The proctor lines the candidates up in the arena and warns that anyone who takes the final question and gets it wrong can never sit the exam again; the real test was whether you had the nerve to stay ('The hidden test was the code review').",
+    "cues": [
+      "Rows of sweating candidates kneeling on the arena floor",
+      "A towering proctor in a long coat with his arms folded",
+      "One candidate refusing to leave, arms crossed"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Secret_Test_of_Character"
+    },
+    "suits": [
+      "P19",
+      "P28",
+      "P35",
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M32",
+      "P31",
+      "P36",
+      "N20",
+      "N26",
+      "N27"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-025",
+    "name": "The talk-no-technique",
+    "allusion": "Mid-battle the hero stops punching and gives the villain a heartfelt speech about bonds and loneliness, and the villain, moved to tears, quietly switches sides.",
+    "cues": [
+      "Hero gripping the villain's collar, shouting a speech",
+      "Villain's eyes welling up",
+      "A big scroll of speech-balloon text"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Power_of_Friendship"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "N21",
+      "P18"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-026",
+    "name": "The leg weights come off",
+    "allusion": "A fighter casually takes off his leg weights and drops them; they crater the ground with a huge THOOM, and everyone realises he's been holding back all along ('Turns out debug mode was on').",
+    "cues": [
+      "Two weights dropping and smashing small craters",
+      "A giant 'THOOM' sound effect",
+      "Onlookers with jaws on the floor"
+    ],
+    "series": "Naruto (and Dragon Ball)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Power_Limiter"
+    },
+    "suits": [
+      "M31",
+      "P24",
+      "M12",
+      "M17",
+      "P19",
+      "P28",
+      "P35",
+      "M01",
+      "P30",
+      "P31",
+      "N19",
+      "N26"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-027",
+    "name": "The verbal tic of a future chief",
+    "allusion": "A loudmouth rookie ends every sentence with the same verbal tic and tells anyone who'll listen that he's going to be the village's greatest leader someday, believe it.",
+    "cues": [
+      "Rookie pointing at the camera with a huge grin",
+      "A carved cliff of past leaders' faces behind him",
+      "Classmates rolling their eyes"
+    ],
+    "series": "Naruto",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-028",
+    "name": "I'm going to be king of the pirates",
+    "allusion": "A grinning boy stands on the prow and announces to a bar full of hardened pirates that he's going to be king of them all, as if it were obvious ('I'm gonna be the maintainer of this whole repo!').",
+    "cues": [
+      "Grinning boy with one foot on the ship's prow",
+      "Hardened pirates spitting out their drinks",
+      "A huge sunny sky and the open sea"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/One_Piece"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-029",
+    "name": "The treasure is real",
+    "allusion": "A legendary pirate's last words about a fabled treasure send the whole world to sea, and decades later fans still shout that the treasure is real.",
+    "cues": [
+      "Crowd of ships racing toward the horizon",
+      "A giant treasure-map scroll unrolling",
+      "A fan shouting 'IT'S REAL!' with raised fists"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/the-one-piece-is-real"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "P03",
+      "M30",
+      "P05",
+      "N01",
+      "N02"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-030",
+    "name": "He laughed",
+    "allusion": "Shown the answer to the world's greatest mystery, the legendary captain just threw back his head and laughed, and fans now caption every absurd reveal 'he laughed' ('Saw the root cause. He laughed.').",
+    "cues": [
+      "Captain throwing his head back in a huge laugh",
+      "Crew staring in disbelief",
+      "A glowing secret off-panel"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/he-laughed-roger-just-laughed"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "N05",
+      "P37"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-031",
+    "name": "The swordsman who always gets lost",
+    "allusion": "A fearsome swordsman gets lost walking in a straight line, climbs the stairs when told to go down, and insists everyone else moved.",
+    "cues": [
+      "Swordsman with a sheathed blade at his hip, standing at a crossroads",
+      "Signposts all pointing one way while he walks the other",
+      "Crewmates shouting 'WRONG WAY!' from far behind"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/No_Sense_of_Direction"
+    },
+    "suits": [
+      "M28",
+      "N18",
+      "P21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-032",
+    "name": "The wanted poster that got the face wrong",
+    "allusion": "The crew's suave cook finally earns a bounty, but the wanted poster shows a ridiculous scribbled sketch instead of his photo, and he sulks while strangers mistake a lookalike for him.",
+    "cues": [
+      "Wanted poster with a goofy child's-drawing face",
+      "The real cook fuming at the poster",
+      "Crewmates howling with laughter behind him"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sanji_(One_Piece)"
+    },
+    "suits": [
+      "P39",
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "M30",
+      "P38",
+      "N22"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-033",
+    "name": "The bottomless stomach",
+    "allusion": "The captain eats an entire banquet in seconds, his belly swelling like a beach ball, then sneaks the meat off everyone else's plates the moment they look away.",
+    "cues": [
+      "Captain with a hugely swollen round belly",
+      "A hand darting across the table to snatch a bone-in steak",
+      "Crew guarding their plates in panic"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Monkey_D._Luffy"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "P39",
+      "M08",
+      "M30"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-034",
+    "name": "The can't-go-on-this-island disease",
+    "allusion": "The crew's jittery sharpshooter clutches his chest at every scary-looking island and announces he's come down with a sudden can't-go-on-this-island disease ('I've caught can't-merge-this-PR disease').",
+    "cues": [
+      "Jittery sharpshooter collapsing dramatically on deck",
+      "A spooky island looming behind",
+      "Crewmates dragging him off by the ankles"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Usopp"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M20",
+      "P01",
+      "P26",
+      "P41"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-035",
+    "name": "Compliments won't make me happy",
+    "allusion": "The crew's tiny doctor, praised for his skill, yells that compliments won't make him happy, you jerk, while wiggling in an obviously delighted dance ('Your code review didn't make me happy, jerk!').",
+    "cues": [
+      "Tiny doctor in an oversized coat dancing",
+      "Blushing face and flailing arms",
+      "A crewmate giving a thumbs-up"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Tony_Tony_Chopper"
+    },
+    "suits": [
+      "P16",
+      "P05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-036",
+    "name": "The cook who only fights with his feet",
+    "allusion": "The crew's chef refuses to throw a punch because his hands are only for cooking, and takes down a whole gang with spinning kicks without spilling the soup he's carrying.",
+    "cues": [
+      "Chef in an apron spinning upside down in a hands-free kick",
+      "A tray of food balanced perfectly",
+      "Thugs tumbling away dizzy"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sanji_(One_Piece)"
+    },
+    "suits": [
+      "P39"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-037",
+    "name": "The hat to give back someday",
+    "allusion": "A pirate captain plops his treasured hat on a crying kid's head and makes him promise to return it once he's become a great pirate.",
+    "cues": [
+      "Big hand placing a battered old hat on a small boy's head",
+      "Boy crying with a determined face",
+      "A pirate ship sailing off at dawn"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Shanks_(One_Piece)"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "N24",
+      "P08",
+      "P20",
+      "M08",
+      "P38",
+      "N22"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-038",
+    "name": "The shocked giant stare",
+    "allusion": "A colossal horned warlord freezes mid-fight, eyes bulging and jaw slack, as the hero suddenly turns into a goofy, bouncing cartoon in front of him ('When the legacy code suddenly passes').",
+    "cues": [
+      "Huge horned brute frozen with saucer eyes",
+      "Hero suddenly drawn as a bouncy, goofy cartoon",
+      "Tiny sweat drop on the giant's temple"
+    ],
+    "series": "One Piece",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/kaido-stare-shocked-kaido"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "M01",
+      "N23",
+      "N24",
+      "P08"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "sh-039",
+    "name": "Release the sword's final form",
+    "allusion": "A swordsman calls his blade by name, shouts the release command, and the plain katana erupts into a towering final form that fills the panel ('Release: production mode').",
+    "cues": [
+      "Swordsman in a flowing robe raising a plain katana",
+      "A shockwave of spirit energy bursting outward",
+      "The blade transformed into something enormous"
+    ],
+    "series": "Bleach",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/bankai"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-040",
+    "name": "Since when were you under the impression?",
+    "allusion": "The heroes finally land the decisive blow, and the smiling mastermind appears calmly behind them, asking since when they were under the impression that was really him ('Since when were you under the impression that test was real?').",
+    "cues": [
+      "A cracking illusion shattering like glass",
+      "Calm mastermind smiling behind the heroes",
+      "Heroes frozen with wide eyes"
+    ],
+    "series": "Bleach",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/sosuke-aizen"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "P06",
+      "N04",
+      "N09"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-041",
+    "name": "The shades come off",
+    "allusion": "The carefree strongest teacher who never takes off his dark glasses finally pushes them up with one finger, revealing dazzling eyes, and the whole fight changes in one panel ('Read-only mode: off').",
+    "cues": [
+      "Lanky teacher pushing his dark glasses up with one finger",
+      "A burst of light from his uncovered eyes",
+      "Enemy sweating, taking one step back"
+    ],
+    "series": "Jujutsu Kaisen",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-042",
+    "name": "I alone am the honored one",
+    "allusion": "Pointing one finger to the sky and one to the ground, the strongest fighter declares that throughout heaven and earth he alone is the honored one ('Throughout staging and prod, I alone have admin').",
+    "cues": [
+      "Fighter with one finger up and one finger down",
+      "Swirling energy around both hands",
+      "A halo-like glow behind his head"
+    ],
+    "series": "Jujutsu Kaisen",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "P06",
+      "P19",
+      "P28",
+      "N09"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-043",
+    "name": "The strongest teammate, sealed in a box",
+    "allusion": "Right before the decisive battle, the team's unbeatable ace is trapped inside a tiny cube and spends the whole arc sitting on a shelf ('Your senior dev is on leave until after the release').",
+    "cues": [
+      "A small glowing cube with eyes all over its faces",
+      "Villain tossing the cube casually in one hand",
+      "Teammates staring at the cube in horror"
+    ],
+    "series": "Jujutsu Kaisen",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Satoru_Gojo"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28",
+      "N21",
+      "M29",
+      "M12",
+      "M17",
+      "P36",
+      "N14",
+      "N20",
+      "N25"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "sh-044",
+    "name": "The jackpot dance",
+    "allusion": "A gambler-fighter whose power only works once he hits the jackpot breaks into a goofy hip-swinging dance while slot-machine lights flash and a pounding song plays ('All tests green: JACKPOT').",
+    "cues": [
+      "Fighter in a long coat doing a loose, swaying dance",
+      "Slot-machine reels showing three matching symbols",
+      "Flashing 'JACKPOT' lights and confetti"
+    ],
+    "series": "Jujutsu Kaisen",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/tuca-donka-hakari-dance"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "P02",
+      "P04",
+      "N01",
+      "N02"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-045",
+    "name": "Quitting time makes him stronger",
+    "allusion": "A grown-up fighter works strictly to the clock; the second his watch passes quitting time he rolls up his sleeves and gets stronger with every minute past it ('Past the deadline: power up').",
+    "cues": [
+      "Fighter on a rooftop glancing at a big wristwatch",
+      "Sleeves rolled up and collar loosened, ready to go",
+      "A clock tower behind him just past six"
+    ],
+    "series": "Jujutsu Kaisen",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Jujutsu_Kaisen_characters"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-046",
+    "name": "The swordsman who wins asleep",
+    "allusion": "A shrieking, cowardly swordsman faints from fear, and the instant he's asleep he rises and knocks the enemy flat with one lightning-fast draw, then wakes up asking what happened ('The cron job fixed it overnight').",
+    "cues": [
+      "Swordsman with eyes closed and a snot bubble, sword drawn",
+      "A single blur streak across the panel",
+      "Same swordsman later, awake and confused"
+    ],
+    "series": "Demon Slayer: Kimetsu no Yaiba",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Demon_Slayer:_Kimetsu_no_Yaiba_characters"
+    },
+    "suits": [
+      "M03",
+      "M12",
+      "M15",
+      "M18",
+      "M28",
+      "P27",
+      "N18"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-047",
+    "name": "The devil puppy",
+    "allusion": "A stubby little devil dog wags its stub of a tail, and the scruffy hero would do anything for it.",
+    "cues": [
+      "Small round devil pup with one stubby horn",
+      "Wagging stubby tail",
+      "Scruffy hero hugging it"
+    ],
+    "series": "Chainsaw Man",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/pochita"
+    },
+    "suits": [
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "P16",
+      "M12",
+      "M18",
+      "P27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-048",
+    "name": "The humble dream",
+    "allusion": "While every other hero vows to become king, this one's whole dream is to eat toast with jam and sleep in a real bed ('My dream: one green CI run').",
+    "cues": [
+      "Scruffy hero staring dreamily at a slice of toast",
+      "A thought bubble with a soft bed",
+      "Other heroes posing grandly in the background"
+    ],
+    "series": "Chainsaw Man",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Denji_(Chainsaw_Man)"
+    },
+    "suits": [
+      "M03",
+      "M12",
+      "M15",
+      "M18",
+      "M29",
+      "M17",
+      "M19",
+      "P27"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "sh-049",
+    "name": "The fox hand-sign summon",
+    "allusion": "A calm agent in a suit makes a shadow-puppet fox with one hand and murmurs 'Fox'; a gigantic fox head bursts out of nowhere, gulps the enemy, and spits him out dazed.",
+    "cues": [
+      "Agent in a suit holding up a fox-shaped hand sign",
+      "A colossal spectral fox head bursting from the street",
+      "Enemy tumbling out of its mouth, dizzy"
+    ],
+    "series": "Chainsaw Man",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Chainsaw_Man_characters"
+    },
+    "suits": [
+      "M03",
+      "M12",
+      "M15",
+      "M18",
+      "M05",
+      "M06",
+      "M01",
+      "N23"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-050",
+    "name": "The finger spirit gun",
+    "allusion": "A delinquent spirit detective points his index finger like a pistol and fires a blast of spirit energy from the fingertip, shouting the shot's name ('One-shot fix, fired from the hip').",
+    "cues": [
+      "Delinquent in a school uniform pointing a finger gun",
+      "A glowing ball of energy at the fingertip",
+      "A blast streaking across the panel"
+    ],
+    "series": "Yu Yu Hakusho",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Yusuke_Urameshi"
+    },
+    "suits": [
+      "M07",
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "M16",
+      "N28"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-051",
+    "name": "The best friend's spirit sword",
+    "allusion": "The hero's lanky, loudmouthed best friend loses nearly every fight, gets back up every time, and pulls a glowing sword out of thin air because his honor demands it.",
+    "cues": [
+      "Lanky delinquent with his fists up and his chin out",
+      "A glowing energy sword in both fists",
+      "A stubborn grin as he climbs back up"
+    ],
+    "series": "Yu Yu Hakusho",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Kazuma_Kuwabara"
+    },
+    "suits": [
+      "P18"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-052",
+    "name": "The con-man mentor",
+    "allusion": "A self-proclaimed psychic with no powers at all runs a shabby spirit-consultation shopfront, solves everything with massage tricks and a handful of salt, and his genuinely all-powerful student believes in him completely ('Senior engineer, entirely on vibes').",
+    "cues": [
+      "Smooth-talking man in a cheap suit pointing confidently",
+      "A shy student floating objects behind him",
+      "A sign reading 'SPIRIT CONSULTATIONS'"
+    ],
+    "series": "Mob Psycho 100",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mob_Psycho_100"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28",
+      "N09"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-053",
+    "name": "The legendary sword nobody wants",
+    "allusion": "The most powerful legendary sword in the world lies free for anyone to pull from the stone, but it comes with a five-hour life story, a thousand rules and a cane-waving 'Fool!', so everyone politely walks away.",
+    "cues": [
+      "A small, smug top-hatted sword spirit waving a cane",
+      "A shining blade in a stone behind it",
+      "Heroes tiptoeing away with exhausted faces"
+    ],
+    "series": "Soul Eater",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/excalibur-face"
+    },
+    "suits": [
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "M09",
+      "P37"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "sh-054",
+    "name": "Is that a reference?",
+    "allusion": "Someone strikes a twisting, impossible pose in the background of an ordinary scene, and a bystander squints at it: 'Is that a reference?'",
+    "cues": [
+      "Background figure contorted in a dramatic fashion-model pose",
+      "Bystander squinting with a raised eyebrow",
+      "An everyday scene like a lunch queue"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/is-this-a-jojo-reference"
+    },
+    "suits": [
+      "P18",
+      "P13",
+      "P23",
+      "P32",
+      "N17"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "sh-055",
+    "name": "Menacing",
+    "allusion": "Two rivals stand face to face while huge katakana 'ゴゴゴゴ' sound-effect characters float in the air around them, menacing the very atmosphere ('ゴゴゴゴ: the PR has 400 changed files').",
+    "cues": [
+      "Two figures in a tense face-off",
+      "Giant floating 'ゴゴゴゴ' lettering",
+      "Heavy cross-hatched shadows on their faces"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/menacing"
+    },
+    "suits": [
+      "N21",
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M13",
+      "P14",
+      "P17"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-056",
+    "name": "The impossible pose",
+    "allusion": "Every character strikes a twisted fashion-model pose, hips cocked and a hand splayed over the face, even while doing something as dull as ordering lunch.",
+    "cues": [
+      "Character bent backward with one hand over his face",
+      "Hips twisted at an impossible angle",
+      "A cashier calmly waiting for the order"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/jojos-pose"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-057",
+    "name": "Time, stop!",
+    "allusion": "The vampire villain shouts for time to stop, the world fades to inverted colours, and he leaps into the frozen air to drop a steamroller from the sky, shrieking 'WRYYY!' ('Breakpoint hit: the whole world freezes').",
+    "cues": [
+      "World washed in inverted colours, everything frozen",
+      "Villain leaping high with a steamroller overhead",
+      "A clock with its hands stopped"
+    ],
+    "series": "JoJo's Bizarre Adventure: Stardust Crusaders",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/za-warudo-wryyyyy"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "M03",
+      "M05",
+      "M15",
+      "P14",
+      "N04"
+    ],
+    "requires": [
+      "time_stop"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-058",
+    "name": "It was me!",
+    "allusion": "At every twist, the smirking villain leans into frame to announce 'It was me!', no matter how implausible the reveal ('It was me, the config file!').",
+    "cues": [
+      "Villain leaning in from the panel edge with a huge grin",
+      "A peeled-off disguise falling away",
+      "Hero recoiling in shock"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/it-was-me-dio"
+    },
+    "suits": [
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "N04"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-059",
+    "name": "The rapid-fire spirit rush",
+    "allusion": "Two spirit guardians hover behind their users and trade a blur of fists, each screaming its own rapid-fire battle cry until one is knocked out of the panel ('Retry, retry, retry, retry!').",
+    "cues": [
+      "Two muscular spirit figures floating behind their users",
+      "A storm of after-image fists between them",
+      "Battle-cry lettering repeated across the panel"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/stand-cries-ora-ora-ora-muda-muda-muda"
+    },
+    "suits": [
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "M01",
+      "N23",
+      "P18",
+      "P24"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-060",
+    "name": "To be continued",
+    "allusion": "Right before something goes horribly wrong, the frame freezes, a sepia tint washes over it, and a wobbly 'To Be Continued' arrow slides in while a prog-rock bassline plays.",
+    "cues": [
+      "Frozen frame tinted sepia",
+      "A wobbly 'TO BE CONTINUED' arrow in the corner",
+      "A character mid-fall, about to land in trouble"
+    ],
+    "series": "JoJo's Bizarre Adventure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/to-be-continued"
+    },
+    "suits": [
+      "N05",
+      "P13",
+      "P23",
+      "P32",
+      "N17",
+      "N27"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-061",
+    "name": "Oh? You're approaching me?",
+    "allusion": "Two enemies walk calmly toward each other; one stops: 'Oh? You're approaching me?' The other: 'I can't beat you without getting closer.' They keep walking until their noses nearly touch.",
+    "cues": [
+      "Two fighters striding toward each other on an empty street",
+      "Speech balloons trading the famous exchange",
+      "Their faces inches apart, both smug"
+    ],
+    "series": "JoJo's Bizarre Adventure: Stardust Crusaders",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/oh-youre-approaching-me-jojo-approach"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N21",
+      "M13",
+      "P14",
+      "P17"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-062",
+    "name": "Your next line is...",
+    "allusion": "A cocky fighter points at his foe and predicts his next line word for word; the foe says it, then gasps in horror at having said it ('Your next line is: \"It works on my machine!\"').",
+    "cues": [
+      "Smirking fighter pointing straight at his opponent",
+      "Opponent mid-sentence with a matching caption",
+      "Opponent's horrified double-take"
+    ],
+    "series": "JoJo's Bizarre Adventure: Battle Tendency",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/your-next-line-is"
+    },
+    "suits": [
+      "P06",
+      "M01",
+      "N23",
+      "P18",
+      "P24"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-063",
+    "name": "Good grief",
+    "allusion": "A towering delinquent jams his hands in his pockets and sighs 'good grief' at every absurd thing that happens around him ('Good grief. Another merge conflict.').",
+    "cues": [
+      "Tall teen slouching with a heavy sigh",
+      "Hands jammed deep in his pockets",
+      "Chaos going on behind him"
+    ],
+    "series": "JoJo's Bizarre Adventure: Stardust Crusaders",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/yare-yare-daze"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M07",
+      "M29",
+      "M12",
+      "M17",
+      "M16",
+      "N28"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-064",
+    "name": "Even the commentator is afraid",
+    "allusion": "A loyal sidekick narrates every fight for the reader, and when the villain appears the hero notes gravely that even the commentator is afraid.",
+    "cues": [
+      "Loyal sidekick trembling behind a pillar",
+      "Hero pointing back at him, solemn",
+      "A looming villain silhouette"
+    ],
+    "series": "JoJo's Bizarre Adventure: Phantom Blood",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/even-speedwagon-is-afraid"
+    },
+    "suits": [
+      "N05",
+      "P18"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-065",
+    "name": "The family's secret technique: run",
+    "allusion": "Facing an unbeatable foe, a hero announces he'll use his family's ultimate secret technique, then turns and sprints away at full speed ('Rollback is a valid strategy').",
+    "cues": [
+      "Hero sprinting away with arms pumping",
+      "His buddy left mid-sentence, stunned",
+      "A huge 'RUN!' shout in a burst balloon"
+    ],
+    "series": "JoJo's Bizarre Adventure: Battle Tendency",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/nigerundayo-smokey"
+    },
+    "suits": [
+      "P18",
+      "P06"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-066",
+    "name": "Go beyond!",
+    "allusion": "A hero academy's motto is a shouted Latin battle cry to go further beyond, and the beaming number-one hero yells it before every impossible feat ('Go beyond! Ship it!').",
+    "cues": [
+      "Giant muscular hero thrusting a fist skyward",
+      "Students echoing the shout with raised fists",
+      "A school banner flapping behind them"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://comicbook.com/anime/news/my-hero-academia-plus-ultra-true-meaning-latin"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "M31",
+      "N29"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-067",
+    "name": "I am here!",
+    "allusion": "A giant grinning hero with a wall of muscles bursts onto a disaster scene, laughing, and announces that everything is fine now, because he is here ('It's fine now. Why? Because the fix is here!').",
+    "cues": [
+      "Towering hero with an enormous grin",
+      "Dust and debris blasting outward from his landing",
+      "Rescued civilians tucked under each arm"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://knowyourmeme.com/memes/deku-playing-with-his-mother-watashi-wa-kita"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "N25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-068",
+    "name": "The hero who deflates",
+    "allusion": "The towering, muscular number-one hero puffs out of his power form in a cloud of steam and becomes a gaunt, coughing beanpole, because he can only hold the form a few hours a day ('Free tier just ran out').",
+    "cues": [
+      "A cloud of steam bursting around a suddenly skinny man",
+      "Baggy clothes hanging off his thin frame",
+      "A startled student staring at him"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "P20"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-069",
+    "name": "Always go for this, only villains do that",
+    "allusion": "The beloved number-one hero points at two options on a chalkboard: 'Always go for this' and 'Only villains do that' ('Always write tests / Only villains push to main').",
+    "cues": [
+      "Big hero pointing at a two-column chalkboard",
+      "A happy doodle on one side and a scowling one on the other",
+      "Students taking notes"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/always-go-for-this-only-villains-do-that"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M19",
+      "M21",
+      "M31",
+      "N29"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "sh-070",
+    "name": "The muttering fanboy",
+    "allusion": "A nervous hero-in-training mutters a nonstop stream of analysis under his breath while scribbling in a battered notebook full of every hero's powers, and his classmates back away slowly.",
+    "cues": [
+      "Nervous student hunched over a battered notebook",
+      "A cloud of tiny muttered text around his head",
+      "Classmates edging away"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Izuku_Midoriya"
+    },
+    "suits": [
+      "M19",
+      "M31",
+      "N29",
+      "M12",
+      "M29",
+      "M17"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-071",
+    "name": "It was a logical ruse",
+    "allusion": "A scruffy, exhausted teacher threatens to expel whoever comes last on the first-day test, then reveals afterward that it was all 'a logical ruse' ('The failing test was a logical ruse').",
+    "cues": [
+      "Tired teacher yawning beside the starting line",
+      "A stopwatch dangling from his hand",
+      "Students frozen in horror at a scoreboard"
+    ],
+    "series": "My Hero Academia",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28",
+      "M12",
+      "P30",
+      "N19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-072",
+    "name": "OK.",
+    "allusion": "The hero who wins every fight with one punch reacts to the most dramatic revelation imaginable with a flat, scribbled 'OK.'",
+    "cues": [
+      "Hero suddenly drawn in a simple, scribbly style",
+      "A tiny 'OK.' speech balloon",
+      "Someone else mid-dramatic speech beside him"
+    ],
+    "series": "One-Punch Man",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/saitama-ok"
+    },
+    "suits": [
+      "P25",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-073",
+    "name": "The one-punch reveal",
+    "allusion": "A monster delivers a long speech about its ultimate evolution and planet-shattering power, and the bored hero ends the fight with one ordinary punch; the monologue was longer than the battle ('One-line fix').",
+    "cues": [
+      "Huge monster mid-boast with scrolling speech balloons",
+      "Bored hero yawning, fist out",
+      "One giant 'PUNCH' sound effect and a blown-away monster"
+    ],
+    "series": "One-Punch Man",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/one-punch-man"
+    },
+    "suits": [
+      "P25",
+      "M12",
+      "M17",
+      "M19",
+      "N21",
+      "N25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "sh-074",
+    "name": "A hundred push-ups a day",
+    "allusion": "Asked the secret of his power, the unbeatable hero explains: 100 push-ups, 100 sit-ups, 100 squats and a 10 km run every day; his disciple writes it all down reverently ('100 unit tests, 100 lint fixes, every day').",
+    "cues": [
+      "Hero counting on his fingers",
+      "Earnest disciple scribbling in a notebook",
+      "A training checklist on the wall"
+    ],
+    "series": "One-Punch Man",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)"
+    },
+    "suits": [
+      "P25",
+      "M12",
+      "M17",
+      "M19",
+      "M31",
+      "N29",
+      "P29"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-075",
+    "name": "The heartbeat engine",
+    "allusion": "The world's supposedly strongest hero is a frightened gamer whose heart pounds so loudly that monsters mistake the sound for a terrifying battle engine and flee.",
+    "cues": [
+      "Big intimidating man frozen stiff with a sweating face",
+      "Huge 'BA-DUMP BA-DUMP' heartbeat lettering",
+      "Monsters backing away in terror"
+    ],
+    "series": "One-Punch Man",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+    },
+    "suits": [
+      "N01",
+      "P03",
+      "P04",
+      "N10"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-076",
+    "name": "The bicycle hero",
+    "allusion": "The lowest-ranked hero pedals up on a bicycle to face a monster far beyond him, gets knocked flat, and keeps getting up anyway, because someone has to.",
+    "cues": [
+      "Hero in a helmet and goggles beside a battered bicycle",
+      "A towering monster looming over him",
+      "Him standing up again, wobbling but determined"
+    ],
+    "series": "One-Punch Man",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-077",
+    "name": "Give up and the game is over",
+    "allusion": "A gentle old coach smiles at his despairing player and says softly that the moment you give up is the moment the game is over ('Close the ticket now and the bug wins').",
+    "cues": [
+      "Smiling old coach on the bench",
+      "A sweating player on his knees on the court",
+      "The scoreboard showing a big deficit"
+    ],
+    "series": "Slam Dunk",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://soranews24.com/2013/07/31/unforgettable-lines-from-popular-manga/"
+    },
+    "suits": [
+      "N12",
+      "N22",
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P11"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-078",
+    "name": "The self-proclaimed genius",
+    "allusion": "A towering delinquent who only took up basketball last month announces 'I'm a genius!' after every play, including the ones he fouls out on.",
+    "cues": [
+      "Tall teen pointing at himself with a huge laugh",
+      "A ball bouncing off his head",
+      "Teammates face-palming on the bench"
+    ],
+    "series": "Slam Dunk",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Hanamichi_Sakuragi"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P11",
+      "M23",
+      "M24"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-079",
+    "name": "Physics-defying tennis",
+    "allusion": "The tennis matches escalate until players serve balls that vanish, split into clones and blow craters in the court, and nobody on the bench questions it for a moment.",
+    "cues": [
+      "A tennis ball trailing flames and splitting into copies",
+      "A smoking crater in the court surface",
+      "Calm spectators sipping drinks"
+    ],
+    "series": "The Prince of Tennis",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Prince_of_Tennis"
+    },
+    "suits": [
+      "P09",
+      "P11",
+      "M23",
+      "M24",
+      "M01",
+      "N23",
+      "P18",
+      "P24"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-080",
+    "name": "The ball is my friend",
+    "allusion": "A soccer prodigy who has slept with a ball since infancy calls it his friend, and the pitch stretches so far that you can see the curve of the earth between the goals.",
+    "cues": [
+      "Boy cradling a soccer ball like a buddy",
+      "A pitch so long it curves over the horizon",
+      "Teammates sprinting for what looks like miles"
+    ],
+    "series": "Captain Tsubasa",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa"
+    },
+    "suits": [
+      "P09",
+      "P11",
+      "M23",
+      "M24",
+      "M32",
+      "P21",
+      "M01",
+      "N23"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "sh-081",
+    "name": "The invisible player",
+    "allusion": "An utterly unremarkable player nobody notices, not even his own teammates who scream whenever he speaks, slips through the court unseen to deliver the perfect pass ('The fix nobody noticed').",
+    "cues": [
+      "Plain player appearing suddenly beside a teammate",
+      "Teammate leaping in fright",
+      "A no-look pass curving to the basket"
+    ],
+    "series": "Kuroko's Basketball",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Kuroko%27s_Basketball"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P11",
+      "M23",
+      "M24"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-082",
+    "name": "The lucky item of the day",
+    "allusion": "A meticulous sharpshooter who never misses carries his horoscope's lucky item of the day onto the court, whether it's a frog figurine or a full-size traffic cone.",
+    "cues": [
+      "Tall shooter mid-jump-shot",
+      "A random lucky item tucked under one arm",
+      "A morning horoscope printout taped to his locker"
+    ],
+    "series": "Kuroko's Basketball",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Kuroko%27s_Basketball_characters"
+    },
+    "suits": [
+      "P09",
+      "P11",
+      "M23",
+      "M24",
+      "P06",
+      "M08"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-083",
+    "name": "The little giant",
+    "allusion": "The shortest player on the volleyball team jumps higher than anyone, flying over the net with his eyes closed for a lightning-fast quick set, while the tall blockers stare at the floor where the ball already landed.",
+    "cues": [
+      "Small player soaring impossibly high above the net",
+      "Tall blockers jumping a beat too late",
+      "The ball embedded on the floor with a 'BAM'"
+    ],
+    "series": "Haikyu!!",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Haikyu!!"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P11",
+      "M23",
+      "M24"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-084",
+    "name": "...a genius...",
+    "allusion": "A striker stares wide-eyed, hand clutching his head, at a teammate's absurd play and whispers '...a genius...' ('...a one-line fix... a genius...').",
+    "cues": [
+      "Wide-eyed striker clutching his head",
+      "A tiny awed whisper balloon",
+      "A teammate mid-impossible-kick in the background"
+    ],
+    "series": "Blue Lock",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/a-genius-blue-lock"
+    },
+    "suits": [
+      "P09",
+      "P11",
+      "M23",
+      "M24",
+      "M01",
+      "N23",
+      "P18",
+      "P24"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-085",
+    "name": "The figure-eight weave",
+    "allusion": "A shy boxer sways his body in a huge sideways figure-eight, gaining speed with every swing, and unloads punch after punch from the momentum until the opponent is spun dizzy.",
+    "cues": [
+      "Boxer weaving in a sideways figure-eight trail of after-images",
+      "Infinity-shaped motion lines",
+      "Opponent's eyes spinning"
+    ],
+    "series": "Hajime no Ippo",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Hajime_no_Ippo"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P09",
+      "P11",
+      "M23",
+      "M24"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-086",
+    "name": "The gofer behind the visor",
+    "allusion": "The timid team gofer, who got fast from years of running errands for bullies, hides behind a tinted visor helmet as the team's mystery star running back.",
+    "cues": [
+      "Small player in a helmet with a tinted visor",
+      "A blur of speed lines as he outruns huge linemen",
+      "Teammates whispering 'who IS that?'"
+    ],
+    "series": "Eyeshield 21",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Eyeshield_21"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19",
+      "P38",
+      "M32",
+      "P21"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-087",
+    "name": "Believe in the heart of the cards",
+    "allusion": "Down to his last draw, the duelist closes his eyes, trusts the heart of the cards and draws exactly the card he needed ('Trust the heart of the CI').",
+    "cues": [
+      "Duelist's hand on the top card of his deck, eyes closed",
+      "A golden glow bursting from the drawn card",
+      "Rival's jaw dropping across the arena"
+    ],
+    "series": "Yu-Gi-Oh!",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Yugi_Mutou"
+    },
+    "suits": [
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-088",
+    "name": "The five forbidden pieces",
+    "allusion": "A duelist slaps down the fifth piece of a sealed giant, two arms, two legs and a head, and wins instantly as the colossus rises and shouts its one-word finishing order ('All five reviewers approved: instant merge').",
+    "cues": [
+      "Five cards fanned out showing limbs and a head",
+      "A colossal chained giant rising behind the duelist",
+      "Opponent blown off his feet by the glow"
+    ],
+    "series": "Yu-Gi-Oh!",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/exodia-the-forbidden-one"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N15"
+    ],
+    "requires": [
+      "card_duel"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-089",
+    "name": "You just activated my trap card",
+    "allusion": "The duelist grins as his opponent attacks: 'You just activated my trap card!' and a face-down card flips up with a flash ('You just activated my pre-commit hook!').",
+    "cues": [
+      "Face-down card flipping up in a burst of light",
+      "Duelist pointing with a smug grin",
+      "Opponent's monster frozen mid-attack"
+    ],
+    "series": "Yu-Gi-Oh!",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-just-activated-my-trap-card"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N21"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-090",
+    "name": "Screw the rules, I have money",
+    "allusion": "Caught breaking a rule of the game, the billionaire rival tosses the rulebook over his shoulder and declares that rules don't apply because he has money.",
+    "cues": [
+      "Rich rival with his chin raised in a sharp suit",
+      "Stacks of cash raining behind him",
+      "A rulebook tossed over his shoulder"
+    ],
+    "series": "Yu-Gi-Oh! The Abridged Series",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/screw-the-rules-i-have-money"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N21",
+      "M06",
+      "N03",
+      "N16",
+      "P17"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "sh-091",
+    "name": "Card games on motorcycles",
+    "allusion": "Two duelists play a deadly serious trading-card match while racing motorcycles down a highway, their cards floating beside them at 200 km/h.",
+    "cues": [
+      "Two riders on futuristic motorcycles side by side",
+      "Cards hovering in mid-air beside the bikes",
+      "Speed lines and a long highway"
+    ],
+    "series": "Yu-Gi-Oh! 5D's",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/card-games-on-motorcycles"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N11",
+      "N15"
+    ],
+    "requires": [
+      "card_duel"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "sh-092",
+    "name": "The greedy pot card",
+    "allusion": "A duelist plays a grinning green pot card and loudly explains that it lets him draw two more cards, as if anyone in the stadium needed telling ('I play the pot that lets me draw two more tickets').",
+    "cues": [
+      "A big grinning pot printed on a card",
+      "Duelist holding it up proudly",
+      "Bored audience mouthing along"
+    ],
+    "series": "Yu-Gi-Oh!",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/pot-of-greed"
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M20",
+      "P01",
+      "P26",
+      "P41"
+    ],
+    "requires": [
+      "card_duel"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "sh-093",
+    "name": "I'll take a potato chip... and eat it!",
+    "allusion": "A student genius studies late under a single lamp while secretly plotting, and to the gravest dramatic music he grabs a potato chip from the bag... and eats it ('I'll take a commit... and SQUASH IT!').",
+    "cues": [
+      "Student hunched over a textbook under a single lamp, eyes blazing",
+      "A potato chip held up in dramatic close-up",
+      "Huge 'CRUNCH' sound effect"
+    ],
+    "series": "Death Note",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ill-take-a-potato-chip-and-eat-it"
+    },
+    "suits": [
+      "P06",
+      "N21",
+      "N14"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "sh-094",
+    "name": "Just as planned",
+    "allusion": "The schemer smirks as his elaborate plan clicks into place and thinks 'Just as planned' (translator's note: plan means plan).",
+    "cues": [
+      "Schemer smirking in deep shadow",
+      "A chessboard with a final piece placed",
+      "A tiny translator's note box in the corner"
+    ],
+    "series": "Death Note",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/just-as-planned"
+    },
+    "suits": [
+      "P06",
+      "N21",
+      "N14"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-095",
+    "name": "The ghost at the board",
+    "allusion": "A schoolboy who knows nothing about an ancient board game is haunted by the ghost of a master player from an ancient imperial court, who points a folding fan at every move the boy should make.",
+    "cues": [
+      "Boy at a board-game table looking confused",
+      "Elegant translucent ghost pointing a folding fan at the board",
+      "Stunned opponent across the board"
+    ],
+    "series": "Hikaru no Go",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Spirit_Advisor"
+    },
+    "suits": [
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-096",
+    "name": "Three, two, one, let it rip!",
+    "allusion": "Kids aim spinning tops on ripcord launchers into a dish stadium, count down 'three, two, one, let it rip!', and the clashing tops summon giant beast spirits overhead.",
+    "cues": [
+      "Kids yanking ripcords over a round dish stadium",
+      "Spinning tops sparking as they collide",
+      "Huge spectral beasts rising above the tops"
+    ],
+    "series": "Beyblade",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Beyblade"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "N05",
+      "P02",
+      "N02"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-097",
+    "name": "One bite and the judge ascends",
+    "allusion": "One bite of the hero's dish and the stern judge is swept into a cosmic vision of flavor, his tall chef's hat and necktie blasting off in a burst of light, before landing back in his chair speechless ('One look at the hotfix and the reviewer ascended').",
+    "cues": [
+      "Judge with a fork frozen at his lips, eyes wide",
+      "A swirling cosmic burst of light behind him",
+      "His chef's hat rocketing off into the sky"
+    ],
+    "series": "Food Wars!: Shokugeki no Soma",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Food_Wars!:_Shokugeki_no_Soma"
+    },
+    "suits": [
+      "M11",
+      "M27",
+      "N08",
+      "N13",
+      "P39",
+      "P22"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "sh-098",
+    "name": "The cooking duel with stakes",
+    "allusion": "Two student chefs bet their club room, their job or their dignity on a formal cooking duel, judged before a roaring crowd under a giant scoreboard.",
+    "cues": [
+      "Two chefs in white jackets facing off across cooking stations",
+      "A giant scoreboard and three judges' seats",
+      "A roaring stadium crowd"
+    ],
+    "series": "Food Wars!: Shokugeki no Soma",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Cooking_Duel"
+    },
+    "suits": [
+      "P39",
+      "M11",
+      "M27",
+      "N08",
+      "N13",
+      "N05",
+      "P40"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-099",
+    "name": "The experimental disaster dish",
+    "allusion": "A genius diner cook who almost never loses a duel also loves inventing revolting experiments, like squid tentacles in peanut butter, and makes his friends taste them ('It passed CI, but nobody should run it').",
+    "cues": [
+      "Grinning cook holding out a plate of something purple and wriggling",
+      "A friend turning green with a fork in hand",
+      "A notebook of crossed-out recipes"
+    ],
+    "series": "Food Wars!: Shokugeki no Soma",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Food_Wars!:_Shokugeki_no_Soma_characters"
+    },
+    "suits": [
+      "P39",
+      "P13",
+      "P23",
+      "P32",
+      "N17",
+      "N27"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "sh-100",
+    "name": "The dumpling dragon",
+    "allusion": "A teenage chef lifts the steamer lid and his dumpling, shaped like a dragon, stands up on its own in the rising steam while the judges' jaws drop.",
+    "cues": [
+      "A bamboo steamer lid lifting in a burst of steam",
+      "A dragon-shaped dumpling rearing up",
+      "Judges gasping with chopsticks raised"
+    ],
+    "series": "Cooking Master Boy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Cooking_Master_Boy"
+    },
+    "suits": [
+      "P39",
+      "M11",
+      "M27",
+      "N08",
+      "N13",
+      "P22",
+      "P40"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-101",
+    "name": "The pun-powered reaction",
+    "allusion": "A stern tournament judge takes one bite of bread and launches into a wildly elaborate pun-based reaction, complete with costume change and backdrop.",
+    "cues": [
+      "Judge in sunglasses mid-pose in an absurd costume",
+      "A huge pun written across the backdrop",
+      "Bakers staring blankly"
+    ],
+    "series": "Yakitate!! Japan",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Yakitate!!_Japan"
+    },
+    "suits": [
+      "M11",
+      "M27",
+      "N08",
+      "N13",
+      "P22",
+      "P40"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "sh-102",
+    "name": "The national bread quest",
+    "allusion": "A boy with warm 'solar hands' sets out to bake a single bread worthy of being his whole country's national bread, and declares the dream to every bakery he walks into.",
+    "cues": [
+      "Boy holding up a steaming loaf like a trophy",
+      "A bakery sign and a line of rival bakers",
+      "A national flag drawn on the loaf's crust"
+    ],
+    "series": "Yakitate!! Japan",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Yakitate!!_Japan"
+    },
+    "suits": [
+      "P39",
+      "M29",
+      "M12",
+      "M17",
+      "M19"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "sh-103",
+    "name": "It's not that nickname, it's my name",
+    "allusion": "A rebel leader is greeted by the same silly nickname every time, and corrects it every single time, even mid-explosion ('It's not a bug, it's a feature!').",
+    "cues": [
+      "Rebel leader pointing angrily while running",
+      "An explosion behind him",
+      "A friend calling out the nickname with a smirk"
+    ],
+    "series": "Gintama",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Gintama"
+    },
+    "suits": [
+      "M01",
+      "N23",
+      "P18",
+      "P24",
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N11",
+      "N15"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-104",
+    "name": "The mascot with the signboards",
+    "allusion": "A giant, silent costumed mascot never says a word, holding up hand-lettered signboards instead, and nobody knows who's inside the costume.",
+    "cues": [
+      "Huge mascot costume standing perfectly still",
+      "A hand-lettered signboard held up high",
+      "Hairy human legs visible under the costume"
+    ],
+    "series": "Gintama",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/List_of_Gintama_characters"
+    },
+    "suits": [
+      "P16",
+      "M03",
+      "M05",
+      "M06",
+      "M15",
+      "M09"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "sh-105",
+    "name": "The lazy samurai and his weekly magazine",
+    "allusion": "A dead-eyed freelance samurai spends the rent money on nonsense and fights anyone who stands between him and this week's issue of his manga magazine.",
+    "cues": [
+      "Slouching samurai with a sword tucked in his sash",
+      "A thick weekly manga magazine in one hand",
+      "A landlady shaking a rent bill at him"
+    ],
+    "series": "Gintama",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Gintama"
+    },
+    "suits": [
+      "M06",
+      "P06",
+      "P19",
+      "P28",
+      "M28",
+      "N18",
+      "P21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-106",
+    "name": "The fourth wall falls",
+    "allusion": "The cast stops the story to complain about the budget, the ratings and the editor, while censor bars and bleeps cover their parody of somebody else's hit show.",
+    "cues": [
+      "Characters turned to face the reader directly",
+      "Big black censor bars over a parody",
+      "A 'BLEEP' sound effect"
+    ],
+    "series": "Gintama",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Gintama"
+    },
+    "suits": [
+      "N05",
+      "M14",
+      "N10",
+      "N12"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "sh-107",
+    "name": "The psychic hiding his powers",
+    "allusion": "A boy with every psychic power imaginable wants nothing but an ordinary, unnoticed school life, and spends all his powers secretly hiding his powers ('The feature flag exists only to hide the feature').",
+    "cues": [
+      "Bored teen with antenna-like hair clips and green glasses",
+      "Tiny telekinesis sparkles fixing a disaster behind him",
+      "Classmates noticing nothing"
+    ],
+    "series": "The Disastrous Life of Saiki K.",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/The_Disastrous_Life_of_Saiki_K."
+    },
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M20",
+      "P01",
+      "P02",
+      "P04",
+      "P26",
+      "P41"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "sh-108",
+    "name": "The octopus teacher",
+    "allusion": "A grinning yellow tentacled teacher who moves at Mach 20 tutors every student one-on-one in a blur, and also grades their attempts to catch him with rubber knives.",
+    "cues": [
+      "Round grinning teacher with a dozen tentacles",
+      "A blur of afterimages beside every student",
+      "Students lunging with rubber knives, missing"
+    ],
+    "series": "Assassination Classroom",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Assassination_Classroom"
+    },
+    "suits": [
+      "M12",
+      "N21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "sh-109",
+    "name": "The smug 'heh'",
+    "allusion": "A tiny telepathic girl reads everyone's minds and responds with a smug, scrunched-up 'heh' face ('Heh. I already read your diff').",
+    "cues": [
+      "Small girl with a scrunched, smug grin",
+      "A little 'heh' balloon",
+      "An adult sweating nervously beside her"
+    ],
+    "series": "SPY x FAMILY",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/anyas-heh-face-anya-smug-face"
+    },
+    "suits": [
+      "P16",
+      "P03",
+      "P05"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "sh-110",
+    "name": "The retired legend who got round",
+    "allusion": "The world's most feared retired fighter now runs a corner shop, round and mild, and slims back into his legendary self only when he gets serious.",
+    "cues": [
+      "Round, mild shopkeeper behind a counter",
+      "A lean, sharp-eyed silhouette of his old self behind him",
+      "A crushed can held in one calm hand"
+    ],
+    "series": "Sakamoto Days",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sakamoto_Days"
+    },
+    "suits": [
+      "P20",
+      "P07"
+    ],
+    "priority": 82
+  }
+]

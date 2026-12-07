@@ -1,0 +1,225 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} pet or talking-vehicle sidekick; found {count}.",
+      "coverage": "sidekick_count"
+    }
+  ],
+  "preset_weights": {
+    "office_night": 2,
+    "jazz_club": 2,
+    "crime_scene_rain": 2,
+    "interrogation_room": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Nobody gets hurt and guns are never aimed at people on the page: fists land on doors, desks and crates, chases end in a pile of boxes or a splash into the harbour, and the crime is a theft, a swap, a disappearance or a frame-up. A gun, if one appears at all, stays holstered, in a drawer or pointed at the ceiling. No bodies, blood or chalk outlines of people; a chalk outline around the missing object is fine."
+    },
+    {
+      "note": "Fatales are competent schemers, never sexualised: the joke is the plan, the cover story and the double-cross. They dress in tailored suits, long gloves, hats and coats, never revealing clothes or pin-up poses, and romance stays off."
+    },
+    {
+      "note": "No smoking as a tell: no cigarettes, cigars, pipes or holders in hands or mouths and no smoke curling through panels (the haze in a club is lighting). Give hands a telephone receiver, a notebook, a camera, a hat brim or a coffee cup instead."
+    },
+    {
+      "note": "Noir look that still reads: night, rain, streetlamps, venetian-blind shadows and neon, but every face, hat, coat and prop must stay readable at page size; big silhouette tells (a fedora with the collar up, a long-glove gesture, a press card in a hat band, a cab driver's cap, a big flashlight beam) beat fine details."
+    },
+    {
+      "note": "Signature props stay props, drawn large enough to read: the priceless black bird statuette everyone chases (an invented bird shape, never one film's exact figurine), the humming box nobody should open, the detective's battered car, the frosted-glass office door with the name lettered backwards, and the chalk outline around a missing object."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M27",
+            "M28",
+            "M29",
+            "P15",
+            "P33",
+            "P34",
+            "P35",
+            "P36",
+            "P37",
+            "N14",
+            "N27",
+            "N28"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Animal characters are upright animal people dressed for the job, drawn bold and plainly their species at true relative size (a hamster boss beside rhino bodyguards); the species is a nod to the role, never a joke at the character's expense. In an animal-city cast everyone on the page is an animal."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M15",
+            "M30",
+            "M32",
+            "P14",
+            "P38",
+            "P39",
+            "P40",
+            "N13",
+            "N29",
+            "N30"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Toons and people share the page: draw toons as flat, bright, rubbery cartoons with thick outlines and the people as solid noir figures so the contrast reads. Toons bounce back from every gag; nobody is ever harmed, dissolved or erased."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A teen or child (the teen detective, the newsboy kid, the schoolyard know-it-all) needs an adult on the page (a parent, an agency boss, a friendly cop); romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members take the physical risks: give each a different beat (a rooftop chase, a bluff, a tackle into the crates, a getaway drive) instead of the same punch."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M08",
+            "N20"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two master schemers on one page: one of them must be the other's mark, so the double-cross has a winner."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M25",
+            "N25"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "The oblivious lieutenant and the chief whose eye twitches are a set: let the chief react to the wreckage the lieutenant never notices."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "armchair_needs_legman",
+      "main": "M14",
+      "supporter": {
+        "ids_any": [
+          "P02"
+        ]
+      },
+      "message": "The armchair genius never leaves his chair: cast the wisecracking legman (P02) to do the walking."
+    },
+    {
+      "rule": "rookie_needs_hustler",
+      "main": "M29",
+      "supporter": {
+        "ids_any": [
+          "P33"
+        ]
+      },
+      "message": "The small rookie cop's story is the con-and-cop pair: cast the smooth fox hustler (P33) beside M29."
+    },
+    {
+      "rule": "dog_needs_chaos_partner",
+      "main": "M28",
+      "supporter": {
+        "ids_any": [
+          "P34"
+        ]
+      },
+      "message": "The suited dog's joke is his unhinged partner: cast the gleeful chaos sidekick (P34) beside M28."
+    },
+    {
+      "rule": "framed_toon_needs_detective",
+      "main": "M30",
+      "supporter": {
+        "ids_any": [
+          "P14",
+          "P38"
+        ]
+      },
+      "message": "A framed toon can't clear himself: cast the deadpan cartoon police dog (P14) or the toon cop partner (P38) to work the case."
+    },
+    {
+      "rule": "toon_hater_needs_toon",
+      "main": "M31",
+      "supporter": {
+        "ids_any": [
+          "P14",
+          "P37",
+          "P38",
+          "P39",
+          "P40"
+        ]
+      },
+      "message": "The toon-hating private eye's joke needs a toon at his side: cast P14, P37, P38, P39 or P40."
+    },
+    {
+      "rule": "agent_needs_driver",
+      "main": "M32",
+      "supporter": {
+        "ids_any": [
+          "P39",
+          "P40"
+        ]
+      },
+      "message": "The skeleton travel agent travels with a driver: cast the giant monster driver (P40) or the toon taxi (P39)."
+    },
+    {
+      "rule": "teen_needs_adult",
+      "main": "M21",
+      "supporter": {
+        "ages_any": [
+          "adult"
+        ]
+      },
+      "message": "The teen detective needs an adult companion on the page (a parent, an agency boss or a friendly cop)."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "classic": "noir-classic",
+    "neo": "noir-neo"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

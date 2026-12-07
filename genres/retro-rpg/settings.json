@@ -1,0 +1,386 @@
+{
+  "settings": [
+    {
+      "id": "overworld",
+      "label": "a pixel overworld map",
+      "examples": [
+        "a tiny hero striding across a patchwork of forest and mountain tiles",
+        "a castle no bigger than a cottage beside a winding river",
+        "a stone bridge crossing to a new continent",
+        "a cave mouth in a ring of jagged mountains"
+      ],
+      "words": [
+        "overworld",
+        "world map",
+        "map screen",
+        "overland",
+        "continent*",
+        "field map",
+        "plains",
+        "mountain range",
+        "river crossing",
+        "bridge*",
+        "foothills",
+        "world tour"
+      ]
+    },
+    {
+      "id": "dungeon",
+      "label": "a dungeon corridor with a treasure chest",
+      "examples": [
+        "a torchlit stone corridor ending at a lone treasure chest",
+        "a room of pushable stone blocks and a glowing floor switch",
+        "a cracked wall waiting for a bomb",
+        "stairs spiralling down to the next floor"
+      ],
+      "words": [
+        "dungeon*",
+        "corridor*",
+        "labyrinth*",
+        "maze*",
+        "catacomb*",
+        "crypt*",
+        "cave*",
+        "cavern*",
+        "treasure chest*",
+        "chest room",
+        "stairs down",
+        "basement floor*"
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "a town item shop",
+      "examples": [
+        "a shopkeeper behind a wooden counter under hanging swords",
+        "shelves of potion bottles with little price tags",
+        "a 'BUY / SELL' sign by the door",
+        "an armor stand wearing a shiny new helmet"
+      ],
+      "words": [
+        "shop",
+        "shops",
+        "item shop",
+        "weapon shop",
+        "armor shop",
+        "armory",
+        "armoury",
+        "store",
+        "merchant*",
+        "market stall*",
+        "potion shop",
+        "magic shop"
+      ]
+    },
+    {
+      "id": "inn",
+      "label": "a village inn",
+      "examples": [
+        "a row of quilted beds under a sloping roof",
+        "an innkeeper holding a candle at the counter",
+        "the moon in the window above sleeping heroes",
+        "a swinging sign painted with a bed"
+      ],
+      "words": [
+        "inn",
+        "inns",
+        "innkeeper*",
+        "tavern*",
+        "guest room*",
+        "lodging*",
+        "bunk*",
+        "bedroom*",
+        "night s rest",
+        "sleep over",
+        "quilt*",
+        "rest stop"
+      ]
+    },
+    {
+      "id": "bossarena",
+      "label": "a boss arena",
+      "examples": [
+        "a vast dark chamber behind a giant ornate door",
+        "a towering boss looming over the tiny party",
+        "a glowing weak point on the boss's chest",
+        "cracked pillars ringing the edge of the floor"
+      ],
+      "words": [
+        "boss room",
+        "boss arena",
+        "boss chamber",
+        "boss fight*",
+        "boss battle*",
+        "arena*",
+        "lair*",
+        "boss door",
+        "showdown*",
+        "final battle",
+        "big bad",
+        "mini-boss*"
+      ]
+    },
+    {
+      "id": "throne",
+      "label": "a castle throne room",
+      "examples": [
+        "a king on a red-carpeted dais handing the hero his quest",
+        "guards with tall spears flanking the carpet",
+        "three small treasure chests beside the throne",
+        "stained-glass windows high above the court"
+      ],
+      "words": [
+        "throne room",
+        "throne*",
+        "castle*",
+        "king*",
+        "queen*",
+        "royal court",
+        "palace*",
+        "dais",
+        "audience chamber",
+        "royal*",
+        "crown*",
+        "court"
+      ]
+    },
+    {
+      "id": "airship",
+      "label": "an airship deck",
+      "examples": [
+        "a wooden deck under a huge balloon with spinning propellers",
+        "the goggled engineer at the ship's wheel",
+        "clouds streaming past the rail",
+        "a tiny world map far below"
+      ],
+      "words": [
+        "airship*",
+        "deck",
+        "propeller*",
+        "ship s wheel",
+        "helm",
+        "crow s nest",
+        "balloon*",
+        "blimp*",
+        "sky ship*",
+        "flying ship*",
+        "gondola*",
+        "cloud*"
+      ]
+    },
+    {
+      "id": "savecamp",
+      "label": "a save point by a campfire",
+      "examples": [
+        "a glowing save crystal hovering above a little camp",
+        "the party resting around a crackling fire",
+        "a tent pitched in a dungeon corner",
+        "a journal open on a log"
+      ],
+      "words": [
+        "save point*",
+        "save crystal*",
+        "campfire*",
+        "camp*",
+        "tent*",
+        "rest point*",
+        "checkpoint*",
+        "journal",
+        "healing spring*",
+        "save star*",
+        "safe room*",
+        "save slot*"
+      ]
+    },
+    {
+      "id": "tallgrass",
+      "label": "a tall-grass route",
+      "examples": [
+        "a dirt path cutting through waist-high grass",
+        "a kid in a cap at the edge of the grass",
+        "a wooden route sign with a number",
+        "a rival with an exclamation mark over his head"
+      ],
+      "words": [
+        "tall grass",
+        "grass*",
+        "route*",
+        "meadow*",
+        "field*",
+        "trail*",
+        "hedge*",
+        "ledge*",
+        "wild area",
+        "bushes",
+        "grassland*",
+        "path*"
+      ]
+    },
+    {
+      "id": "finaldungeon",
+      "label": "the final dungeon",
+      "examples": [
+        "a spiked fortress floating in a red sky",
+        "a long bridge to an ominous gate",
+        "endless stairs of glowing crystal",
+        "the villain's silhouette on a distant throne"
+      ],
+      "words": [
+        "final dungeon",
+        "last dungeon",
+        "fortress*",
+        "citadel*",
+        "dark tower*",
+        "floating castle*",
+        "tower*",
+        "demon castle*",
+        "spire*",
+        "stronghold*",
+        "final level*",
+        "endgame"
+      ]
+    },
+    {
+      "id": "titlescreen",
+      "label": "a game title screen",
+      "examples": [
+        "a huge blocky made-up game title over a starry sky",
+        "a blinking 'PRESS START' under the title",
+        "a little menu reading NEW GAME and CONTINUE",
+        "a hero silhouetted on a cliff edge"
+      ],
+      "words": [
+        "title screen*",
+        "press start",
+        "start screen*",
+        "main menu",
+        "new game",
+        "continue",
+        "splash screen*",
+        "logo*",
+        "attract mode",
+        "insert coin*",
+        "game over",
+        "high score*"
+      ]
+    },
+    {
+      "id": "battle",
+      "label": "a turn-based battle screen",
+      "examples": [
+        "a row of monsters on the left facing the party on the right",
+        "a blue menu box reading FIGHT, MAGIC, ITEM, RUN",
+        "damage numbers bouncing over a slime",
+        "the party striking victory poses"
+      ],
+      "words": [
+        "battle*",
+        "battle screen*",
+        "battle menu*",
+        "turn-based",
+        "combat",
+        "encounter*",
+        "command menu*",
+        "menu box*",
+        "damage number*",
+        "hp bar*",
+        "victory fanfare*",
+        "fight*"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "cubicle*",
+      "paperwork",
+      "filing*",
+      "records room",
+      "registry office",
+      "registration office",
+      "reception*",
+      "lobby",
+      "waiting room",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "guild office",
+      "guild registry",
+      "guild desk",
+      "adventurer registration",
+      "hero registration",
+      "tax office",
+      "counting house",
+      "treasury office",
+      "census office",
+      "permit office",
+      "licensing office",
+      "customs house",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "it department",
+      "server room",
+      "data center",
+      "call center",
+      "workstation*",
+      "corporate tower",
+      "head office"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "overtime",
+      "unpaid overtime",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "tax form*",
+      "hero licen*",
+      "adventuring licen*",
+      "quest permit*",
+      "registration form*",
+      "liability waiver*",
+      "loot receipt*",
+      "inn receipt*",
+      "item requisition*",
+      "monster report*",
+      "incident report*",
+      "expense report*",
+      "quarterly report*",
+      "budget meeting*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "org chart",
+      "permit form*",
+      "spreadsheet*",
+      "sticky note*",
+      "take a number",
+      "reply all",
+      "out of office",
+      "sign-off sheet*"
+    ]
+  }
+}

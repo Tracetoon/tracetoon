@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "convoy-chase",
+    "name": "The convoy chase",
+    "what": "A lumbering war rig thunders down a broken highway with a pack of spiked buggies, dune bikes and pole-swinging boarders swarming it from every side, and the crew has to hold the rig together at full speed until they break free.",
+    "cues": [
+      "a huge armored tanker rig kicking up a wall of dust",
+      "spiked buggies and dune bikes racing alongside",
+      "a crew member leaping between moving vehicles",
+      "a cracked highway sign whipping past"
+    ],
+    "jokeHandles": [
+      "panel 1, the driver shrugs off the warning light on the dash that says TESTS SKIPPED; last panel, the rig sits nose-down in the one ditch the tests would have flagged, the crew perched on the cab looking sheepish",
+      "the raiders board the rig at full speed and the driver remarks, dry, that this is still faster than the CI queue",
+      "the chase goes on for hours because every buggy in the pack is waiting for the one in front to finish its job",
+      "the rig finally breaks free and the crew realises the pursuers were their own retry jobs all along"
+    ],
+    "topics": [
+      "pipeline*",
+      "ci run*",
+      "workflow run*",
+      "job queue",
+      "concurren*",
+      "parallel*",
+      "race condition*",
+      "throughput",
+      "speed up",
+      "faster",
+      "latency",
+      "queue*"
+    ],
+    "series": [
+      "Mad Max 2: The Road Warrior",
+      "Mad Max: Fury Road",
+      "Furiosa: A Mad Max Saga",
+      "Waterworld"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max_2",
+      "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+      "https://allthetropes.org/wiki/Vehicular_Combat"
+    ],
+    "suits": [
+      "M12",
+      "P13",
+      "M03",
+      "P19",
+      "M01",
+      "M02",
+      "M05",
+      "M06"
+    ]
+  },
+  {
+    "id": "scrap-fort-build",
+    "name": "Building the scrap fort",
+    "what": "The survivors raise a fort out of whatever the wasteland gives them: car doors for walls, a school bus for a gate, oil drums for towers, and a hand-painted sign naming the place home.",
+    "cues": [
+      "walls built from rusty car doors and corrugated metal",
+      "a school bus wedged in as the main gate",
+      "oil drums stacked into lookout towers",
+      "a hand-painted sign over the gate"
+    ],
+    "jokeHandles": [
+      "panel 1, the builder props one oil drum labeled TEMP under the gate tower; last panel, the whole fort is still standing on that one drum years later and nobody dares touch it",
+      "the tinkerer admires the finished walls and the scout points out, dry, that the gate is just a bus with the doors open",
+      "every settler insists on building their own lookout tower until the fort is nine towers and no wall",
+      "the fort is finished and the first visitor asks where the front door is"
+    ],
+    "topics": [
+      "scaffold*",
+      "boilerplate",
+      "bootstrap*",
+      "new project",
+      "initial commit",
+      "monorepo",
+      "folder structure",
+      "project layout",
+      "skeleton",
+      "starter",
+      "template*",
+      "setup"
+    ],
+    "series": [
+      "Mad Max 2: The Road Warrior",
+      "Fallout 4",
+      "Waterworld",
+      "Mad Max Beyond Thunderdome"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Scavenger_World",
+      "https://en.wikipedia.org/wiki/Fallout_4",
+      "https://en.wikipedia.org/wiki/Waterworld"
+    ],
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "N01",
+      "P09",
+      "P24",
+      "M01"
+    ]
+  },
+  {
+    "id": "vault-door-opens",
+    "name": "The vault door rolls open",
+    "what": "Sirens wail, yellow lights spin, and the giant round cog-shaped vault door grinds out of the rock and rolls aside, and a dweller in a jumpsuit squints into daylight for the first time.",
+    "cues": [
+      "a giant round cog-toothed door rolling aside on a track",
+      "spinning yellow warning lights",
+      "a dweller in a blue jumpsuit shielding her eyes from the glare",
+      "a dusty wasteland stretching out beyond the opening"
+    ],
+    "jokeHandles": [
+      "panel 1, the overseer pats a tiny lever marked PUBLIC = FALSE; last panel, the door rolls open on a crowd of wastelanders already queued up because someone flipped it during the night",
+      "the vault door takes ten minutes to roll open and the dweller notes, dry, that the cold start could use some work",
+      "the dweller steps out heroically and immediately steps back in to grab her credentials",
+      "the door opens, the wasteland takes one look at the vault, and closes it again"
+    ],
+    "topics": [
+      "unlock*",
+      "open up",
+      "expose*",
+      "visibility",
+      "go public",
+      "make public",
+      "unseal*",
+      "release gate*",
+      "access control",
+      "permission*",
+      "auth*",
+      "login"
+    ],
+    "series": [
+      "Fallout",
+      "Fallout 3",
+      "Fallout (TV series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fallout_Shelter",
+      "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+      "https://en.wikipedia.org/wiki/Fallout_(American_TV_series)"
+    ],
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "P16",
+      "M08",
+      "M10"
+    ]
+  },
+  {
+    "id": "wasteland-barter",
+    "name": "The barter",
+    "what": "Across a scrap-metal counter, the hero and a sharp-eyed trader haggle with whatever passes for money out here: bottle caps, a jar of dirt, a can of beans, a working light bulb.",
+    "cues": [
+      "a scrap-metal counter piled with odd goods",
+      "a trader squinting through a jeweler's loupe",
+      "a jar of bottle caps pushed across the counter",
+      "a hand-chalked price board full of crossed-out prices"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero tosses in one shiny passing test to sweeten the deal; last panel, the trader has rebuilt the whole stall around that one passing test, priced at a fortune",
+      "the hero offers his last can of beans for the part and the trader answers, dry, that beans don't compile",
+      "the trader keeps changing the exchange rate every time the hero reaches for his bag",
+      "the deal is struck and both sides realise they traded the same broken part back and forth"
+    ],
+    "topics": [
+      "trade-off*",
+      "tradeoff*",
+      "negotiat*",
+      "exchange*",
+      "swap*",
+      "barter",
+      "convert*",
+      "conversion*",
+      "currency",
+      "price*",
+      "deal*",
+      "compromise*"
+    ],
+    "series": [
+      "Mad Max Beyond Thunderdome",
+      "Fallout",
+      "Waterworld",
+      "Turbo Kid"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+      "https://fallout.wiki/wiki/Bottle_cap",
+      "https://en.wikipedia.org/wiki/Waterworld",
+      "https://en.wikipedia.org/wiki/Turbo_Kid"
+    ],
+    "suits": [
+      "N01",
+      "P09",
+      "P24",
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01"
+    ]
+  },
+  {
+    "id": "water-rights-dispute",
+    "name": "Who controls the water",
+    "what": "The boss of the only well opens the valve for exactly ten seconds a day while the whole crowd below holds up buckets, and today somebody stands up and asks who decided that.",
+    "cues": [
+      "a crowd holding buckets under a cliff-top pipe",
+      "a boss on a ledge with his hand on a giant valve wheel",
+      "a short gush of water splashing down",
+      "a painted gauge on the tank showing almost empty"
+    ],
+    "jokeHandles": [
+      "panel 1, the boss bolts a tiny meter labeled 100 PER HOUR onto the pipe; last panel, the whole town is lined up behind one kid whose single bucket used up the hour",
+      "the boss warns the crowd not to get addicted to water and a settler replies, dry, that he means the API",
+      "the crowd organises a fair rota for the well and it promptly hits the same limit",
+      "the rebels seize the valve and discover the wheel was only ever connected to a sign that says SLOW DOWN"
+    ],
+    "topics": [
+      "rate limit*",
+      "throttl*",
+      "quota*",
+      "resource limit*",
+      "cpu limit*",
+      "allocation",
+      "connection pool*",
+      "pool size",
+      "backpressure",
+      "capacity",
+      "fair share",
+      "starvation"
+    ],
+    "series": [
+      "Mad Max: Fury Road",
+      "Fallout",
+      "Fallout: New Vegas"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road",
+      "https://fallout.wiki/wiki/Water_chip",
+      "https://allthetropes.org/wiki/Thirsty_Desert",
+      "https://allthetropes.org/wiki/Water_Source_Tampering",
+      "https://en.wikipedia.org/wiki/Fallout:_New_Vegas"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "N01",
+      "P09",
+      "P24",
+      "M11"
+    ]
+  },
+  {
+    "id": "relic-misunderstood",
+    "name": "The old-world relic, misunderstood",
+    "what": "The tribe proudly shows off a sacred relic of the old world, a traffic cone worn as a crown, a toaster on an altar, a garden gnome as a household god, and explains with total confidence what it was for.",
+    "cues": [
+      "a traffic cone worn as a ceremonial crown",
+      "a toaster on a stone altar with candles",
+      "an elder pointing at a faded old-world poster",
+      "wide-eyed kids listening to the legend"
+    ],
+    "jokeHandles": [
+      "panel 1, the elder bows to an ancient scroll labeled README; last panel, a kid unrolls it and the whole sacred text is 'TODO: write docs'",
+      "the elder explains the relic summons rain and the scavenger points out, dry, that it is a deprecated config file",
+      "the tribe has been worshipping the same broken function for generations because nobody dared delete it",
+      "an outsider uses the relic for its real purpose and the tribe is horrified"
+    ],
+    "topics": [
+      "legacy",
+      "legacy code",
+      "old code",
+      "readme",
+      "docs",
+      "documentation",
+      "comment*",
+      "misread*",
+      "misunderstand*",
+      "undocumented",
+      "archaeolog*",
+      "tribal knowledge"
+    ],
+    "series": [
+      "Mad Max Beyond Thunderdome",
+      "WALL-E",
+      "Horizon Zero Dawn",
+      "Fallout"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Future_Imperfect",
+      "https://allthetropes.org/wiki/Lost_Technology",
+      "https://en.wikipedia.org/wiki/WALL-E"
+    ],
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M11",
+      "M04",
+      "M07",
+      "M13"
+    ]
+  },
+  {
+    "id": "arena-challenge",
+    "name": "The arena challenge",
+    "what": "The dispute goes to the arena: a domed cage of welded pipe with the crowd hanging off the bars, two challengers bouncing on elastic harnesses, and a ringmaster bellowing the rules, played as a showdown where nobody gets hurt.",
+    "cues": [
+      "a domed cage of welded pipes crowded with spectators",
+      "two challengers bouncing on bungee harnesses",
+      "a ringmaster with a megaphone on a high platform",
+      "silly arena props: a giant foam hammer and a rubber chicken"
+    ],
+    "jokeHandles": [
+      "panel 1, the ringmaster hangs a little scoreboard reading BENCHMARK; last panel, both challengers are tied because they were secretly running the same code",
+      "the challenger flexes and his rival notes, dry, that his warm-up alone took longer than the fight",
+      "two implementations enter the dome, one implementation leaves, and the crowd demands a best of three",
+      "the arena champion turns out to win every bout only because it skipped the hard test cases"
+    ],
+    "topics": [
+      "benchmark*",
+      "a b test*",
+      "ab test*",
+      "head-to-head",
+      "compare",
+      "comparison",
+      "versus",
+      "competing",
+      "bake-off",
+      "shootout",
+      "contest",
+      "duel"
+    ],
+    "series": [
+      "Mad Max Beyond Thunderdome",
+      "Borderlands (Mad Moxxi's Underdome Riot)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gladiator_Games",
+      "https://en.wikiquote.org/wiki/Mad_Max_Beyond_Thunderdome",
+      "https://en.wikipedia.org/wiki/Borderlands_(video_game)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M05",
+      "N01",
+      "P09",
+      "P24"
+    ]
+  },
+  {
+    "id": "far-radio-signal",
+    "name": "The radio signal from far away",
+    "what": "Crackling through the static of a scavenged radio comes a voice from somewhere far across the wasteland, and the whole camp leans in to hear one word clearly.",
+    "cues": [
+      "a scavenged radio with a bent antenna on a crate",
+      "a camp crowded around it, holding their breath",
+      "a crackling speech balloon full of static",
+      "a distant radio tower blinking on the horizon"
+    ],
+    "jokeHandles": [
+      "panel 1, the radio operator tapes a note to the set: PING EVERY 30 SECONDS; last panel, the voice from far away turns out to be their own echo bouncing off the tower",
+      "the camp finally hears the faraway voice clearly and the scout says, dry, that it is asking them to accept its cookies",
+      "the signal only comes through when one kid stands on the roof holding the antenna at exactly the right angle",
+      "the whole camp treks for weeks toward the signal and finds a webhook that has been retrying since the fall"
+    ],
+    "topics": [
+      "webhook*",
+      "ping*",
+      "heartbeat*",
+      "health check*",
+      "telemetry",
+      "signal*",
+      "broadcast*",
+      "notification*",
+      "listener*",
+      "event stream*",
+      "pub sub",
+      "subscribe*"
+    ],
+    "series": [
+      "Fallout 3",
+      "Love and Monsters",
+      "Fallout 4"
+    ],
+    "sources": [
+      "https://fallout.wiki/wiki/Galaxy_News_Radio",
+      "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+      "https://allthetropes.org/wiki/Radio_Voice"
+    ],
+    "suits": [
+      "N15",
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M11",
+      "M04",
+      "M07"
+    ]
+  },
+  {
+    "id": "map-to-green-place",
+    "name": "The map to the green place",
+    "what": "Someone carries a crumpled map to the legendary green place where water runs and things grow, and the crew sets off across the wasteland trusting a drawing nobody can fully read.",
+    "cues": [
+      "a crumpled hand-drawn map with a green blob circled",
+      "a dusty crew squinting at it on a car hood",
+      "a cracked desert stretching ahead",
+      "a single green sprout on the horizon"
+    ],
+    "jokeHandles": [
+      "panel 1, the guide points at a tiny note on the map margin: 'turn left at v2'; last panel, the crew arrives at the green place and finds a sign reading MOVED TO v3",
+      "the crew reaches the spot marked on the map and the navigator notes, dry, that the map was a mockup",
+      "every member of the crew holds a different version of the map and they all disagree",
+      "the green place turns out to be a single potted plant somebody keeps watering"
+    ],
+    "topics": [
+      "roadmap",
+      "migration path",
+      "migrat*",
+      "upgrade path",
+      "plan",
+      "rfc",
+      "proposal",
+      "milestone*",
+      "vision",
+      "target state",
+      "destination",
+      "goal*"
+    ],
+    "series": [
+      "Mad Max: Fury Road",
+      "Waterworld",
+      "WALL-E"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+      "https://en.wikipedia.org/wiki/Waterworld",
+      "https://allthetropes.org/wiki/Treasure_Map"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P19",
+      "M08",
+      "M19"
+    ]
+  },
+  {
+    "id": "rig-fixed-with-junk",
+    "name": "The broken-down rig fixed with junk",
+    "what": "The rig dies in the middle of nowhere, and the crew brings it back to life with whatever is lying around: a hubcap for a gasket, a fork for a fuse, a belt from somebody's trousers.",
+    "cues": [
+      "a war rig on its side of the road with the hood up and steam pouring out",
+      "a tinkerer elbow-deep in the engine",
+      "a pile of junk parts: hubcaps, forks, a teddy bear",
+      "duct tape wrapped around a pipe in huge loops"
+    ],
+    "jokeHandles": [
+      "panel 1, the tinkerer jams a fork into the engine with a sticky tag reading TEMPORARY; last panel, the rig is polished and decorated years later and the fork is still the most important part",
+      "the engine roars back to life and the driver asks, dry, what the leftover bolt was for",
+      "every fix makes a new noise until the rig sounds like a whole marching band",
+      "the crew fixes the rig with duct tape and an old README rolled up as a pipe"
+    ],
+    "topics": [
+      "hotfix*",
+      "workaround*",
+      "patch*",
+      "quick fix",
+      "band-aid",
+      "duct tape",
+      "hack",
+      "hacky",
+      "temporary fix",
+      "monkey patch*",
+      "shim*",
+      "polyfill*"
+    ],
+    "series": [
+      "Mad Max: Fury Road",
+      "Mad Max 2: The Road Warrior",
+      "Fallout 4",
+      "Borderlands 2"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/MacGyvering",
+      "https://allthetropes.org/wiki/Scrap_Heap_Hero",
+      "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road"
+    ],
+    "suits": [
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M12",
+      "P13",
+      "M03",
+      "P19"
+    ]
+  },
+  {
+    "id": "friendly-mutant",
+    "name": "The mutant turns out to be friendly",
+    "what": "Something huge, horned and terrifying looms out of the dust, the crew screams and grabs their weapons, and it turns out to be a gentle soul who just wants to return a lost boot.",
+    "cues": [
+      "a huge horned silhouette looming out of the dust",
+      "the crew screaming and brandishing frying pans",
+      "the mutant holding out a lost boot politely",
+      "a little flower tucked behind the mutant's ear"
+    ],
+    "jokeHandles": [
+      "panel 1, the scanner on the camp wall flashes a big red WARNING at the shape in the dust; last panel, the 'monster' is sipping tea at the campfire and the scanner is still flashing",
+      "the crew finally lowers their weapons and the mutant says, dry, that it only came to report a typo",
+      "the scariest mutant in the wastes turns out to be the most careful code reviewer the crew ever had",
+      "everyone panics over a giant scary diff that turns out to be a renamed folder"
+    ],
+    "topics": [
+      "false positive*",
+      "warning*",
+      "lint warning*",
+      "scary diff",
+      "big diff",
+      "red herring",
+      "harmless",
+      "noise",
+      "spurious",
+      "alert fatigue",
+      "flagged",
+      "suspicious"
+    ],
+    "series": [
+      "Fallout 2",
+      "Fallout 3",
+      "Thundarr the Barbarian",
+      "Tank Girl",
+      "Love and Monsters"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gentle_Giant",
+      "https://fallout.wiki/wiki/Goris",
+      "https://fallout.wiki/wiki/Harold",
+      "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)"
+    ],
+    "suits": [
+      "M19",
+      "P05",
+      "M02",
+      "M03",
+      "M08",
+      "P02",
+      "P22",
+      "M01"
+    ]
+  },
+  {
+    "id": "robot-still-working",
+    "name": "The robot that kept working for centuries",
+    "what": "In the ruins, one old robot is still faithfully doing its job centuries after everyone left: sweeping the porch, compacting the trash, watering the garden, greeting guests who never come.",
+    "cues": [
+      "a rusty robot sweeping the porch of a ruined house",
+      "a calendar on the wall frozen centuries ago",
+      "a neat garden in the middle of the ruins",
+      "dust inches thick on everything except the robot's path"
+    ],
+    "jokeHandles": [
+      "panel 1, a faded note on the robot reads 'job: run nightly until told to stop'; last panel, the explorers find the off switch and the robot is so relieved it sits down in a rocking chair",
+      "the explorers ask the robot who it still works for and it answers, dry, that nobody ever removed the cron job",
+      "the robot has been dutifully backing up a server that was unplugged three hundred years ago",
+      "the robot is thrilled to finally have a user and immediately asks them to rate its service five stars"
+    ],
+    "topics": [
+      "cron*",
+      "scheduled job*",
+      "background job*",
+      "daemon*",
+      "worker*",
+      "long-running",
+      "uptime",
+      "legacy service*",
+      "still running",
+      "orphan*",
+      "stale process*",
+      "keepalive"
+    ],
+    "series": [
+      "WALL-E",
+      "Castle in the Sky",
+      "Fallout 4",
+      "There Will Come Soft Rains"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/WALL-E",
+      "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+      "https://fallout.wiki/wiki/Codsworth",
+      "https://en.wikipedia.org/wiki/There_Will_Come_Soft_Rains_(short_story)"
+    ],
+    "suits": [
+      "P16",
+      "M08",
+      "M10",
+      "M13",
+      "N12",
+      "P02",
+      "M11",
+      "M04"
+    ]
+  },
+  {
+    "id": "trading-post-scam",
+    "name": "The trading post scam",
+    "what": "A grinning trader at a ramshackle post swears his goods are genuine old-world quality, and the hero walks away with a 'working' radio that is a painted brick.",
+    "cues": [
+      "a ramshackle trading post with a hand-painted HONEST GOODS sign",
+      "a grinning trader spreading his arms over a table of junk",
+      "a shiny radio that turns out to be a painted brick",
+      "a sign promising NO REFUNDS in tiny letters"
+    ],
+    "jokeHandles": [
+      "panel 1, the trader hands over a package with a tiny misspelled label; last panel, the hero opens the crate back at camp and a swarm of gremlins pours out of the 'genuine' parts",
+      "the trader swears the part is brand new and the tinkerer notes, dry, that the checksum disagrees",
+      "the hero haggles the price down and ends up buying his own stolen part back",
+      "the trader's whole stall is the same three parts with different stickers"
+    ],
+    "topics": [
+      "supply chain",
+      "typosquat*",
+      "malicious package*",
+      "dependency confusion",
+      "third-party",
+      "vendor*",
+      "untrusted",
+      "integrity check*",
+      "checksum*",
+      "lockfile*",
+      "pinning",
+      "pin version*"
+    ],
+    "series": [
+      "Turbo Kid",
+      "Waterworld",
+      "Borderlands",
+      "Fallout 3"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Honest_John%27s_Dealership",
+      "https://en.wikipedia.org/wiki/Turbo_Kid",
+      "https://allthetropes.org/wiki/Borderlands"
+    ],
+    "suits": [
+      "N01",
+      "P09",
+      "P24",
+      "M08",
+      "M09",
+      "M13",
+      "M15",
+      "M19"
+    ]
+  },
+  {
+    "id": "dust-storm",
+    "name": "The dust storm",
+    "what": "A towering wall of dust rolls across the desert, lightning crackling inside it, and the crew has minutes to batten everything down before it swallows the convoy.",
+    "cues": [
+      "a towering wall of dust rolling across the desert",
+      "lightning crackling inside the storm",
+      "the crew lashing tarps over the rig",
+      "goggles and scarves pulled up tight"
+    ],
+    "jokeHandles": [
+      "panel 1, a lookout notices one tiny dust devil labeled LOG SPAM; last panel, the whole convoy is buried in a storm of log lines and the lookout is pointing at it, saying 'that one'",
+      "the storm passes, the crew digs out the rig, and the driver says, dry, that at least the monitoring finally noticed",
+      "everyone shelters in the rig until the storm passes, except the retry job, which keeps going outside",
+      "the storm turns out to be every service on the convoy retrying at once"
+    ],
+    "topics": [
+      "outage*",
+      "incident*",
+      "degraded",
+      "downtime",
+      "flaky network",
+      "network error*",
+      "timeout*",
+      "packet loss",
+      "noisy logs",
+      "log spam",
+      "retry storm",
+      "thundering herd"
+    ],
+    "series": [
+      "Mad Max: Fury Road",
+      "WALL-E"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
+      "https://en.wikipedia.org/wiki/WALL-E_(character)",
+      "https://allthetropes.org/wiki/Thirsty_Desert"
+    ],
+    "suits": [
+      "M12",
+      "M03",
+      "P19",
+      "P13",
+      "M01",
+      "M02",
+      "M05"
+    ]
+  },
+  {
+    "id": "last-can-of-food",
+    "name": "The last can of food",
+    "what": "The crew finds one last dented can of beans in the ruins, and the whole camp gathers around it with spoons while everyone tries to work out a fair way to share it.",
+    "cues": [
+      "one dented can of beans glowing on an empty shelf",
+      "a ring of survivors holding spoons, eyes locked on it",
+      "a rusty can opener passed hand to hand",
+      "a hand-drawn chart dividing the beans into tiny portions"
+    ],
+    "jokeHandles": [
+      "panel 1, the cook leaves the last can on the shelf with a note 'do not open until needed'; last panel, the crew finally opens it and it's full of more notes saying 'do not open until needed'",
+      "the crew argues for an hour over who gets the can and the scavenger says, dry, that the memory leak ate it",
+      "the can is split into so many portions that each survivor gets a single bean",
+      "the camp finally opens the can and finds it's the coconut flavor nobody wants"
+    ],
+    "topics": [
+      "out of memory",
+      "oom",
+      "memory leak*",
+      "disk full",
+      "disk space",
+      "low memory",
+      "exhaust*",
+      "running out",
+      "limit reached",
+      "free tier",
+      "leak*",
+      "heap"
+    ],
+    "series": [
+      "Zombieland",
+      "Fallout",
+      "WALL-E"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zombieland",
+      "https://fallout.wiki/wiki/Pork_n%27_Beans",
+      "https://allthetropes.org/wiki/Scavenger_World"
+    ],
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "N01",
+      "P09",
+      "P24",
+      "P18"
+    ]
+  },
+  {
+    "id": "vending-machine-still-works",
+    "name": "The old-world vending machine still works",
+    "what": "In a ruined station, a vending machine still hums and glows after centuries, and when the hero feeds it a coin it cheerfully dispenses exactly the thing they needed, plus a free jingle.",
+    "cues": [
+      "a glowing vending machine in a ruined station",
+      "a cheerful old-world jingle in music notes",
+      "a bottle dropping into the tray with a clunk",
+      "rubble and vines all around the machine"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero notices a tiny sticker on the machine: 'API v1, do not unplug'; last panel, half the wasteland runs on that one vending machine and someone is reaching for the plug",
+      "the machine dispenses a perfect soda after three hundred years and the tinkerer says, dry, that it has better uptime than prod",
+      "the machine only accepts exact change in a currency that hasn't existed for centuries",
+      "the hero presses B4 and gets a fully working command line tool"
+    ],
+    "topics": [
+      "self-service",
+      "self serve",
+      "endpoint*",
+      "public api",
+      "rest api",
+      "sdk",
+      "client library",
+      "cli command*",
+      "command line",
+      "vend*",
+      "one-click",
+      "button"
+    ],
+    "series": [
+      "Fallout 3",
+      "Fallout 4",
+      "Borderlands"
+    ],
+    "sources": [
+      "https://fallout.wiki/wiki/Nuka-Cola_vending_machine",
+      "https://allthetropes.org/wiki/Borderlands"
+    ],
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "N01",
+      "P09",
+      "P24",
+      "N12"
+    ]
+  },
+  {
+    "id": "raider-roadblock",
+    "name": "The raider roadblock",
+    "what": "A wall of burnt-out cars and spiked barricades blocks the only road, a raider gang lounges on top, and the boss demands a toll before anyone passes.",
+    "cues": [
+      "a barricade of burnt-out cars across the highway",
+      "spiked shoulder pads and mohawks on the raiders lounging on top",
+      "a painted TOLL sign hanging from a chain",
+      "the hero's rig idling at the barricade"
+    ],
+    "jokeHandles": [
+      "panel 1, a raider hangs a tiny sign on the barricade: 'requires 2 approvals'; last panel, the hero rolls up with two approvals and the barricade swings open like a garden gate",
+      "the boss demands a toll and the driver points out, dry, that the barricade is a required check that has never passed",
+      "the raiders wave everyone through except the one rig carrying the actual fix",
+      "the hero finds a way around the roadblock and the raiders are deeply offended"
+    ],
+    "topics": [
+      "blocker*",
+      "blocked",
+      "blocking",
+      "gate*",
+      "quality gate*",
+      "required check*",
+      "branch protection",
+      "merge block*",
+      "status check*",
+      "toll",
+      "firewall",
+      "proxy"
+    ],
+    "series": [
+      "Mad Max 2: The Road Warrior",
+      "Mad Max: Fury Road",
+      "Fallout"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Spikes_of_Villainy",
+      "https://allthetropes.org/wiki/Bandits",
+      "https://en.wikiquote.org/wiki/Mad_Max_2"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M06",
+      "M05",
+      "M12",
+      "P19"
+    ]
+  },
+  {
+    "id": "fuel-running-dry",
+    "name": "Running on the last drop of fuel",
+    "what": "The fuel gauge needle is flat on empty, the engine coughs, and the crew has to decide what to throw overboard so the rig can coast to the next fuel dump.",
+    "cues": [
+      "a fuel gauge needle flat on E",
+      "a coughing engine puffing black smoke",
+      "the crew tossing junk off the back of the rig",
+      "a faded billboard for an old-world fuel station ahead"
+    ],
+    "jokeHandles": [
+      "panel 1, a crewman leaves a tiny tap dripping fuel into a bucket labeled DEBUG LOGGING; last panel, the rig coasts to a stop a hundred metres short of the fuel dump while that bucket overflows",
+      "the gauge hits empty and the navigator says, dry, that they spent the fuel running the same job twice",
+      "the crew throws everything overboard to save fuel, including the map to the fuel dump",
+      "the rig finally makes it to the fuel dump on fumes and finds a sign reading CI MINUTES EXHAUSTED"
+    ],
+    "topics": [
+      "ci minutes",
+      "credits",
+      "billing",
+      "cost*",
+      "cheaper",
+      "spend*",
+      "cloud cost*",
+      "token budget",
+      "usage limit*",
+      "burn rate",
+      "savings",
+      "budget*"
+    ],
+    "series": [
+      "Mad Max (1979)",
+      "Mad Max 2: The Road Warrior",
+      "Mad Max: Fury Road"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max_2",
+      "https://en.wikiquote.org/wiki/Mad_Max:_Fury_Road",
+      "https://allthetropes.org/wiki/Scavenger_World"
+    ],
+    "suits": [
+      "M12",
+      "M03",
+      "P19",
+      "P13",
+      "M01",
+      "M02",
+      "M05"
+    ]
+  },
+  {
+    "id": "replacement-part-quest",
+    "name": "The quest for one replacement part",
+    "what": "The whole settlement depends on one machine, and it's down for want of one small part, so a lone hero is sent across the wasteland with a picture of the part and a deadline.",
+    "cues": [
+      "a big dead machine with one obviously empty socket",
+      "a hero holding up a drawing of the missing part",
+      "a countdown painted on the settlement wall",
+      "a long road winding toward far-off ruins"
+    ],
+    "jokeHandles": [
+      "panel 1, the elder hands the hero a drawing of the part labeled version 1.2; last panel, the hero returns triumphant with version 1.3 and it doesn't fit",
+      "the hero crosses the whole wasteland for the part and the tinkerer says, dry, that it was in the junk drawer all along",
+      "every trader on the road has the part, but only in the wrong size",
+      "the hero finds a warehouse with ten thousand of the part, all marked deprecated"
+    ],
+    "topics": [
+      "missing dependency",
+      "missing module",
+      "module not found",
+      "not found",
+      "missing file*",
+      "missing package*",
+      "peer dependenc*",
+      "vendored",
+      "replacement",
+      "drop-in",
+      "compatible version*",
+      "version mismatch"
+    ],
+    "series": [
+      "Fallout",
+      "Fallout 2"
+    ],
+    "sources": [
+      "https://fallout.wiki/wiki/Water_chip",
+      "https://fallout.wiki/wiki/Garden_of_Eden_Creation_Kit",
+      "https://allthetropes.org/wiki/Fetch_Quest",
+      "https://en.wikipedia.org/wiki/Fallout_(video_game)"
+    ],
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M08",
+      "M09",
+      "M15",
+      "M01"
+    ]
+  },
+  {
+    "id": "settlement-needs-help",
+    "name": "Another settlement needs help",
+    "what": "No sooner has the hero helped one settlement than a breathless messenger arrives with news that another settlement needs help, and he's already marked it on the map.",
+    "cues": [
+      "a breathless messenger in a long coat running up",
+      "a map covered in pins and red circles",
+      "a hero slumping with an armful of tasks",
+      "a smoking signal fire on a distant hill"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero pins one small request on the board marked 'quick one'; last panel, the board has collapsed under a thousand pins and the 'quick one' is at the very bottom",
+      "the messenger announces another settlement needs help and the hero asks, dry, whether this one has steps to reproduce",
+      "the hero helps the same settlement four times because it keeps getting reopened",
+      "the messenger marks it on the map and the map is now completely solid red"
+    ],
+    "topics": [
+      "issue*",
+      "bug report*",
+      "ticket*",
+      "backlog",
+      "triage",
+      "feature request*",
+      "support request*",
+      "help wanted",
+      "good first issue",
+      "user report*",
+      "customer*",
+      "follow-up*"
+    ],
+    "series": [
+      "Fallout 4",
+      "Mad Max 2: The Road Warrior"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/another-settlement-needs-our-help",
+      "https://en.wikipedia.org/wiki/Fallout_4",
+      "https://allthetropes.org/wiki/Fetch_Quest"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "N01",
+      "P09",
+      "P24",
+      "N15"
+    ]
+  },
+  {
+    "id": "old-world-message-plays",
+    "name": "The old-world recording plays",
+    "what": "Deep in the ruins the explorers find an old recording, a flickering tape, a hologram, a dusty training film, and someone from before the fall cheerfully explains exactly what went wrong.",
+    "cues": [
+      "a flickering hologram of a cheerful old-world presenter",
+      "explorers huddled around an old tape player",
+      "a dusty projector beam full of floating dust",
+      "a faded logo on the wall behind the screen"
+    ],
+    "jokeHandles": [
+      "panel 1, the presenter on the tape mentions 'a small known issue we'll fix next week'; last panel, the explorers look out at the ruined world and realise next week never came",
+      "the recording finishes explaining the disaster and the scavenger notes, dry, that it's the best postmortem anyone ever wrote",
+      "the explorers find the recording that explains everything and it is a two-hour commit message",
+      "the cheerful presenter ends every warning with a thumbs-up and a jingle"
+    ],
+    "topics": [
+      "changelog*",
+      "release notes",
+      "commit message*",
+      "commit history",
+      "git log",
+      "blame",
+      "history",
+      "postmortem*",
+      "decision record*",
+      "adr",
+      "recording*",
+      "archive*"
+    ],
+    "series": [
+      "Fallout 3",
+      "Horizon Zero Dawn",
+      "WALL-E"
+    ],
+    "sources": [
+      "https://fallout.wiki/wiki/Holotape",
+      "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+      "https://allthetropes.org/wiki/Video_Wills",
+      "https://allthetropes.org/wiki/Hologram"
+    ],
+    "suits": [
+      "M11",
+      "M04",
+      "M07",
+      "M13",
+      "M08",
+      "M19",
+      "P02",
+      "P22"
+    ]
+  },
+  {
+    "id": "survival-rules-list",
+    "name": "The survival rules list",
+    "what": "One survivor lives by a long numbered list of rules for staying alive in the wasteland, and every time one applies, the rule pops up in giant letters right there in the scene.",
+    "cues": [
+      "a survivor with a dog-eared rule notebook",
+      "giant floating letters: RULE #4",
+      "a fellow survivor rolling their eyes",
+      "a ruined road stretching behind them"
+    ],
+    "jokeHandles": [
+      "panel 1, the survivor adds a tiny rule to the bottom of the list: 'always check the seatbelt'; last panel, that rule is the only reason the whole crew is still in the buggy after the crash",
+      "the survivor recites rule forty-seven and his companion says, dry, that rule forty-seven contradicts rule twelve",
+      "the rules list gets so long that the survivor needs a second survivor just to carry it",
+      "every rule pops up in giant letters except the one they actually broke"
+    ],
+    "topics": [
+      "lint*",
+      "linter",
+      "eslint",
+      "rule*",
+      "style guide",
+      "guideline*",
+      "convention*",
+      "best practice*",
+      "checklist*",
+      "policy",
+      "contributing",
+      "coding standard*"
+    ],
+    "series": [
+      "Zombieland",
+      "Love and Monsters"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zombieland",
+      "https://en.wikiquote.org/wiki/Zombieland",
+      "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)"
+    ],
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M01",
+      "M02",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "too-much-loot",
+    "name": "Carrying too much loot",
+    "what": "The scavenger has picked up every tin can, toaster and teddy bear in the ruins, and now staggers along at a crawl under a backpack taller than they are.",
+    "cues": [
+      "a scavenger staggering under a junk pile taller than they are",
+      "toasters, teddy bears and hubcaps teetering on top",
+      "a snail overtaking them on the road",
+      "an OVERLOADED tag dangling from the backpack"
+    ],
+    "jokeHandles": [
+      "panel 1, the scavenger tucks one extra toaster on top of the pile 'just in case'; last panel, that toaster is the one that tips the whole pile over in front of the gate",
+      "the scavenger refuses to drop anything and the crew points out, dry, that the bundle won't fit through the vault door",
+      "the scavenger finally sorts the pile and finds forty copies of the same library",
+      "the crew begs the scavenger to drop something and they drop the one thing that was actually needed"
+    ],
+    "topics": [
+      "bundle size",
+      "bloat*",
+      "large file*",
+      "binary size",
+      "image size",
+      "docker image*",
+      "artifact size",
+      "heavy",
+      "too large",
+      "slim*",
+      "trim*",
+      "tree shak*"
+    ],
+    "series": [
+      "Fallout 3",
+      "Fallout 4",
+      "Borderlands"
+    ],
+    "sources": [
+      "https://fallout.wiki/wiki/Overencumbered",
+      "https://allthetropes.org/wiki/Inventory_Management_Puzzle",
+      "https://allthetropes.org/wiki/Kleptomaniac_Hero",
+      "https://fallout.wiki/wiki/Desk_fan"
+    ],
+    "suits": [
+      "M08",
+      "M19",
+      "P02",
+      "P22",
+      "M09",
+      "M13",
+      "M15",
+      "N01"
+    ]
+  },
+  {
+    "id": "drifter-rides-in",
+    "name": "The drifter rides into town",
+    "what": "A lone stranger rolls into the settlement out of the dust, says almost nothing, fixes the town's biggest problem, and rolls out again before anyone learns his name.",
+    "cues": [
+      "a lone drifter in a dusty coat rolling into town",
+      "settlers peering out from behind shutters",
+      "the town's broken machine humming again",
+      "the drifter's dust trail heading back out to the horizon"
+    ],
+    "jokeHandles": [
+      "panel 1, the drifter quietly tightens one bolt on the town's water pump on his way in; last panel, he rides off and the whole town is celebrating the pump without knowing who fixed it",
+      "the townsfolk ask the drifter his name and he says, dry, that it's in the commit",
+      "the drifter fixes the town's problem and leaves behind three new ones and no tests",
+      "every settlement on the road has a legend about the same quiet drifter who fixed their build"
+    ],
+    "topics": [
+      "new contributor*",
+      "first contribution*",
+      "first pr",
+      "first-time",
+      "outside contributor*",
+      "drive-by",
+      "fork*",
+      "external pr*",
+      "community",
+      "newcomer*",
+      "welcome",
+      "contributor"
+    ],
+    "series": [
+      "Mad Max 2: The Road Warrior",
+      "Waterworld",
+      "Fallout: New Vegas"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mad_Max_2",
+      "https://en.wikipedia.org/wiki/Waterworld",
+      "https://en.wikipedia.org/wiki/Fallout:_New_Vegas"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M12",
+      "P19",
+      "P09",
+      "P18"
+    ]
+  },
+  {
+    "id": "dog-finds-the-way",
+    "name": "The dog sniffs out the way",
+    "what": "The crew is lost and arguing over the map, while the loyal wasteland dog quietly sniffs the ground, barks once, and trots off in exactly the right direction.",
+    "cues": [
+      "a scruffy cattle dog nose-down on the trail",
+      "a crew arguing over an upside-down map",
+      "the dog barking at a half-buried hatch",
+      "paw prints leading straight to the answer"
+    ],
+    "jokeHandles": [
+      "panel 1, the dog sniffs a tiny scrap of paper labeled 'commit a1b2c3'; last panel, the dog is sitting on the exact broken line in the code while the humans are still arguing",
+      "the dog digs up the bug in seconds and the crew lead remarks, dry, that it should get commit access",
+      "the crew follows the dog for miles and it leads them back to the original commit",
+      "the dog finds the problem and the humans spend an hour pretending they knew all along"
+    ],
+    "topics": [
+      "bisect*",
+      "git bisect",
+      "root cause",
+      "trace*",
+      "tracing",
+      "debug*",
+      "find*",
+      "search",
+      "lookup",
+      "locate*",
+      "detect*",
+      "investigat*"
+    ],
+    "series": [
+      "Mad Max 2: The Road Warrior",
+      "Fallout",
+      "Love and Monsters",
+      "Fallout 4"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Canine_Companion",
+      "https://allthetropes.org/wiki/Heroic_Dog",
+      "https://en.wikipedia.org/wiki/Love_and_Monsters_(film)",
+      "https://fallout.wiki/wiki/Dogmeat_(Fallout)"
+    ],
+    "suits": [
+      "P09",
+      "P18",
+      "M01",
+      "M02",
+      "M03",
+      "M05",
+      "M08",
+      "M19"
+    ]
+  }
+]

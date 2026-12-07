@@ -1,0 +1,1809 @@
+[
+  {
+    "id": "assembling-the-crew",
+    "name": "Assembling the crew",
+    "what": "The mastermind tracks down one specialist at a time, the safecracker, the driver, the tech whiz, the grifter, each pulled out of an ordinary life with a one-line pitch, until the whole crew is standing together.",
+    "cues": [
+      "a freeze-frame of each recruit with a nickname lettered beside them",
+      "the mastermind leaning in a doorway holding a folder",
+      "each specialist mid-skill: dealing cards, spinning a dial, typing",
+      "the full crew walking toward the viewer in a line"
+    ],
+    "jokeHandles": [
+      "panel 1, the mastermind recruits a grumpy old reviewer who insists he's retired; last panel, the whole crew is stuck at the vault door, and only the 'retired' reviewer can read the lock's ancient code",
+      "the mastermind lists the eleven specialists the job needs, and the tech whiz asks, dry, why it can't just be one small PR",
+      "every recruit says 'I'm in' before hearing the plan, including the one who has never written a test",
+      "the crew assembly montage runs so long that the job's deadline passes during it"
+    ],
+    "topics": [
+      "team",
+      "contributor*",
+      "codeowners",
+      "onboard*",
+      "new maintainer*",
+      "reviewers",
+      "assign*",
+      "collaborator*",
+      "add member*",
+      "pairing",
+      "mob programming",
+      "permissions"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "The Italian Job (1969)",
+      "Mission: Impossible (1966 TV series)",
+      "Leverage",
+      "Money Heist"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Putting_the_Band_Back_Together",
+      "https://en.wikipedia.org/wiki/Ocean's_Eleven",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "P08",
+      "M02"
+    ]
+  },
+  {
+    "id": "big-board-briefing",
+    "name": "The briefing at the big board",
+    "what": "The crew gathers in the hideout while the mastermind walks them through the job on a huge board of blueprints, photos and string: who goes where, when the guards change, and how everyone gets out.",
+    "cues": [
+      "a wall of blueprints, photos and red string",
+      "the mastermind tapping a target with a telescoping pointer",
+      "a scale model of the building on a table",
+      "crew members sitting backward on chairs"
+    ],
+    "jokeHandles": [
+      "panel 1, a tiny scrap of paper in the corner of the big board reads 'exit: TBD'; last panel, the crew is inside the vault with the loot and nobody knows how to get out",
+      "the mastermind spends ten minutes on the elaborate plan, and the safecracker asks, dry, whether anyone has tried just asking for access",
+      "the red string on the big board turns out to be the real dependency graph, and it's one big knot",
+      "every briefing ends with 'any questions?' and the same question about snacks"
+    ],
+    "topics": [
+      "architecture",
+      "diagram*",
+      "design doc*",
+      "rfc",
+      "proposal",
+      "plan",
+      "roadmap",
+      "readme",
+      "documentation",
+      "overview",
+      "adr",
+      "spec"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "Mission: Impossible (1966 TV series)",
+      "Money Heist",
+      "Leverage",
+      "Catch Me If You Can"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Big_Board",
+      "https://allthetropes.org/wiki/Mission_Briefing",
+      "https://en.wikipedia.org/wiki/Money_Heist"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N03",
+      "P08",
+      "M02",
+      "M13"
+    ]
+  },
+  {
+    "id": "inside-man",
+    "name": "The inside man",
+    "what": "One crew member is already on the inside, a casino dealer, a new guard, a vault technician, quietly unlocking doors and blinding cameras while wearing the target's own uniform.",
+    "cues": [
+      "a crew member in the target's staff uniform giving a tiny nod",
+      "a service door propped open with a folded napkin",
+      "a staff badge on a long lanyard swinging as he walks",
+      "the rest of the crew waiting just outside the door"
+    ],
+    "jokeHandles": [
+      "panel 1, the inside man props open the service door with a folded napkin; last panel, a helpful waiter tidies the napkin away and the whole crew is locked out on the loading dock",
+      "the inside man has been undercover so long he's been promoted, and the mastermind asks, dry, whether he still remembers which side he's on",
+      "the inside man is so good at his cover job that he reports a bug in the heist",
+      "the whole plan depends on the inside man, who is on vacation this week"
+    ],
+    "topics": [
+      "dependency injection",
+      "inject*",
+      "plugin*",
+      "hook*",
+      "middleware",
+      "interceptor*",
+      "sidecar",
+      "embedded",
+      "internal api*",
+      "insider",
+      "integration",
+      "extension*"
+    ],
+    "series": [
+      "The Italian Job (2003)",
+      "Ocean's Eleven (2001)",
+      "Money Heist",
+      "Leverage"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+      "https://allthetropes.org/wiki/Inside_Man",
+      "https://allthetropes.org/wiki/The_Mole"
+    ],
+    "suits": [
+      "M10",
+      "N20",
+      "P06",
+      "P25",
+      "N12",
+      "N18",
+      "N06",
+      "N29"
+    ]
+  },
+  {
+    "id": "the-distraction",
+    "name": "The distraction",
+    "what": "While the real job happens out of sight, one crew member stages a loud, ridiculous scene up front, a fake fainting spell, a spilled tray, a furious complaint, so every guard and camera turns the wrong way.",
+    "cues": [
+      "a grifter fake-fainting dramatically in a marble lobby",
+      "guards rushing toward the commotion",
+      "a thief slipping through a door behind them",
+      "a tray of champagne glasses mid-tumble"
+    ],
+    "jokeHandles": [
+      "panel 1, the grifter rehearses a dramatic fainting spell for a two-second distraction; last panel, the job was finished in two seconds and the grifter is still fainting, now with an ambulance and a crowd",
+      "the distraction is so good the thief stops to watch it too, and the mastermind asks, dry, who exactly was supposed to be distracted",
+      "the loading spinner is the distraction while the real work happens in the background",
+      "the distraction draws more guards than the actual heist ever would have"
+    ],
+    "topics": [
+      "loading spinner",
+      "skeleton screen",
+      "placeholder*",
+      "async",
+      "background job*",
+      "defer*",
+      "lazy load*",
+      "non-blocking",
+      "optimistic update*",
+      "debounce",
+      "throttl*",
+      "progress bar"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "The Sting",
+      "Leverage",
+      "How to Steal a Million"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ocean's_Eleven",
+      "https://en.wikipedia.org/wiki/Leverage_(American_TV_series)",
+      "https://allthetropes.org/wiki/The_Caper"
+    ],
+    "suits": [
+      "M31",
+      "N06",
+      "N29",
+      "P05",
+      "P27",
+      "M10",
+      "N20",
+      "P06"
+    ]
+  },
+  {
+    "id": "laser-grid",
+    "name": "The laser grid",
+    "what": "The last room before the prize is crisscrossed with red alarm beams; the thief reveals them with a puff of powder, then bends, twists and limbos through, one hair from tripping the alarm.",
+    "cues": [
+      "a dark gallery crisscrossed with red laser beams",
+      "a puff of powder making the beams glow",
+      "a thief frozen in a contorted limbo",
+      "the prize glowing on a pedestal beyond"
+    ],
+    "jokeHandles": [
+      "panel 1, the thief cracks her knuckles and stretches for the laser maze; last panel, she has limboed through forty beams perfectly, and the guard strolls in through the side door that had no lasers at all",
+      "the thief contorts through every beam, and the tech whiz asks, dry, whether she'd like him to just switch the grid off now",
+      "each laser is a required check, and the last one is the linter complaining about a trailing space",
+      "the only gap in the grid is shaped exactly like the one crew member who refuses to stretch"
+    ],
+    "topics": [
+      "lint*",
+      "validation",
+      "validator*",
+      "constraint*",
+      "schema check*",
+      "type check*",
+      "required check*",
+      "pre-commit",
+      "branch protection",
+      "guardrail*",
+      "strict mode",
+      "ruleset*"
+    ],
+    "series": [
+      "Entrapment",
+      "Ocean's Twelve",
+      "Mission: Impossible",
+      "Leverage",
+      "The Pink Panther"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Laser_Hallway",
+      "https://en.wikipedia.org/wiki/Entrapment_(film)",
+      "https://en.wikipedia.org/wiki/Ocean's_Twelve"
+    ],
+    "suits": [
+      "P05",
+      "P27",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N06",
+      "N29"
+    ]
+  },
+  {
+    "id": "vent-crawl",
+    "name": "The vent crawl",
+    "what": "The agent pops a ceiling grille and crawls through the air ducts, which are somehow wide enough, clean enough and lead exactly where the plan needs, as long as nobody below hears the clang.",
+    "cues": [
+      "an agent elbow-crawling through a shiny metal duct",
+      "a vent grille lifted from the inside",
+      "a flashlight clenched in the agent's teeth",
+      "a guard below glancing up at a hollow clang"
+    ],
+    "jokeHandles": [
+      "panel 1, the agent stuffs a sandwich in her pocket before climbing into the vent; last panel, she drops into the vault, and the guard dog that followed the sandwich smell all the way drops in after her",
+      "the agent crawls forty metres of duct, and the tech whiz radios, dry, that the door at the start was unlocked",
+      "the duct is the workaround, and it ends at another duct stencilled 'temporary'",
+      "every vent in the building somehow leads to the same broom cupboard"
+    ],
+    "topics": [
+      "workaround",
+      "bypass*",
+      "side channel",
+      "escape hatch",
+      "fallback path",
+      "tunnel*",
+      "port forward*",
+      "reverse proxy",
+      "detour",
+      "shortcut",
+      "undocumented",
+      "back door"
+    ],
+    "series": [
+      "Mission: Impossible (1996)",
+      "Sneakers (1992)",
+      "Ocean's Eleven (2001)",
+      "Leverage",
+      "Archer"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Air_Vent_Passageway",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P05",
+      "P27",
+      "N06",
+      "N29"
+    ]
+  },
+  {
+    "id": "safe-wont-open",
+    "name": "The safe that won't open",
+    "what": "The crew finally reaches the giant vault door; the safecracker presses an ear to the dial, listens for the clicks, and turns, and turns, and turns, while the clock ticks and the guards' footsteps get closer.",
+    "cues": [
+      "a huge round vault door with a spoked wheel",
+      "a safecracker with a stethoscope pressed to the dial",
+      "beads of sweat and a ticking clock on the wall",
+      "the crew hovering anxiously behind"
+    ],
+    "jokeHandles": [
+      "panel 1, a folded scrap of paper flutters off the vault door unnoticed; last panel, after an hour at the dial, the safecracker picks up the scrap from the floor: it's the combination, 0000",
+      "the safecracker cracks the dial after three hours, and the guard asks, dry, why they didn't just use the badge reader",
+      "the vault is locked with the same password as the guest wifi",
+      "the safe finally swings open on a smaller safe with a 'permission denied' sign"
+    ],
+    "topics": [
+      "auth*",
+      "login",
+      "credential*",
+      "password*",
+      "permission denied",
+      "403",
+      "401",
+      "locked",
+      "lockout",
+      "unlock*",
+      "access denied",
+      "decrypt*"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "The Italian Job (1969)",
+      "Money Heist",
+      "Rififi",
+      "Sneakers (1992)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Safecracking",
+      "https://en.wikipedia.org/wiki/Rififi"
+    ],
+    "suits": [
+      "P05",
+      "P27",
+      "N06",
+      "N29",
+      "M06",
+      "M16",
+      "M17",
+      "M18"
+    ]
+  },
+  {
+    "id": "gadget-demonstration",
+    "name": "The gadget demonstration",
+    "what": "Before the mission the gadget master leads the agent around the lab, showing off each device, a briefcase with a hidden compartment, a pen that isn't just a pen, a car full of hidden buttons, while tests misfire in the background.",
+    "cues": [
+      "a gadget master in a lab coat holding up an ordinary-looking pen",
+      "a workbench of disguised devices",
+      "a test dummy being launched across the background",
+      "the agent reaching for the one gadget he was told not to touch"
+    ],
+    "jokeHandles": [
+      "panel 1, the gadget master warns the agent never to press the little red button on the new briefcase; last panel, in the middle of the gala, the agent presses it and a full-size inflatable raft fills the ballroom",
+      "the gadget master demonstrates all twelve features, and the agent asks, dry, which one actually opens the door",
+      "every gadget in the lab is a feature preview that only works in the lab",
+      "a background test explodes on cue in every demo and nobody even looks up anymore"
+    ],
+    "topics": [
+      "demo",
+      "showcase",
+      "storybook",
+      "example*",
+      "sample*",
+      "playground",
+      "tutorial",
+      "walkthrough",
+      "new feature",
+      "feature preview",
+      "screenshot*",
+      "release notes"
+    ],
+    "series": [
+      "Goldfinger",
+      "Skyfall",
+      "Kingsman: The Secret Service",
+      "Get Smart",
+      "Mission: Impossible"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Q_(James_Bond)",
+      "https://allthetropes.org/wiki/Gadgeteer_Genius",
+      "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+    ],
+    "suits": [
+      "P01",
+      "P30",
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13"
+    ]
+  },
+  {
+    "id": "one-trick-gadget",
+    "name": "The gadget that does exactly one thing",
+    "what": "The agent is issued one oddly specific gadget, a watch with a tiny saw, a shoe with a phone in it, a lighter that picks exactly one kind of lock, and the whole mission somehow comes down to exactly that one thing.",
+    "cues": [
+      "an agent holding up a very specific gadget with pride",
+      "the one trick in action: a pop-out saw, a hook, a spark",
+      "the gadget master's smug told-you-so face",
+      "a trap shaped exactly for that gadget"
+    ],
+    "jokeHandles": [
+      "panel 1, the gadget master hands over a wristwatch that can cut exactly one wire; last panel, the agent faces a bomb with exactly one wire, and the watch's tiny saw glides through it",
+      "the agent asks what the gadget does, and the gadget master answers, dry, 'exactly what it says on the tin'",
+      "the one-line helper function turns out to be the only thing standing between the release and disaster",
+      "the agent carries a gadget for every situation except the one he's in"
+    ],
+    "topics": [
+      "single-purpose",
+      "util*",
+      "helper*",
+      "one-liner",
+      "snippet",
+      "micro*",
+      "tiny",
+      "special case",
+      "edge case",
+      "hardcod*",
+      "magic number*",
+      "small fix"
+    ],
+    "series": [
+      "James Bond film series",
+      "Get Smart",
+      "Inspector Gadget",
+      "Our Man Flint"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gadget_Watch",
+      "https://allthetropes.org/wiki/Chekhov's_Gun",
+      "https://en.wikipedia.org/wiki/Shoe_phone"
+    ],
+    "suits": [
+      "P01",
+      "P30",
+      "M02",
+      "M33",
+      "P32",
+      "M04"
+    ]
+  },
+  {
+    "id": "villain-explains-scheme",
+    "name": "The villain's monologue",
+    "what": "With the hero tied up at last, the villain can't resist explaining the whole scheme, how it works, why it's brilliant and, accidentally, exactly how to stop it.",
+    "cues": [
+      "a villain in a high-collared jacket gesturing at a giant wall map",
+      "the bound hero listening very carefully",
+      "a white cat yawning on the armrest",
+      "henchmen checking their watches"
+    ],
+    "jokeHandles": [
+      "panel 1, the villain taps one tiny unlabelled lever on his doomsday machine while bragging; last panel, the agent slips free and pulls exactly that lever, and the machine powers down with a sad whine",
+      "the villain finishes forty minutes of explanation, and the hero asks, dry, whether all that will be in the docs",
+      "the monologue is so thorough it gets merged as the design doc",
+      "the henchmen take notes, because nobody ever explains the plan to them"
+    ],
+    "topics": [
+      "verbose",
+      "log level",
+      "debug log*",
+      "logging",
+      "stack trace*",
+      "error message*",
+      "explain*",
+      "comment*",
+      "docstring*",
+      "changelog",
+      "console log",
+      "print statement*"
+    ],
+    "series": [
+      "Goldfinger",
+      "Austin Powers: International Man of Mystery",
+      "Despicable Me",
+      "The Spy Who Loved Me"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Just_Between_You_and_Me",
+      "https://allthetropes.org/wiki/Evil_Gloating",
+      "https://en.wikiquote.org/wiki/Goldfinger_(film)"
+    ],
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "M02",
+      "M33",
+      "P32",
+      "M04"
+    ]
+  },
+  {
+    "id": "deathtrap-escape",
+    "name": "The deathtrap escape",
+    "what": "Instead of finishing the hero off, the villain leaves him in an absurdly slow deathtrap, a laser crawling up a table, a rope lowering over a shark tank, and walks out; the hero escapes with a gadget and a quip.",
+    "cues": [
+      "an agent strapped to a table under a creeping laser beam",
+      "a rope slowly lowering over a tank of circling sharks",
+      "the villain's back as he strolls out the door",
+      "a tiny gadget glinting in the hero's hand"
+    ],
+    "jokeHandles": [
+      "panel 1, the agent quietly palms a cufflink before the guards tie him down; last panel, the cufflink is a tiny cutting torch, and he's free before the laser reaches his shoes",
+      "the villain sets the slowest deathtrap ever built, and his henchman asks, dry, whether they could just switch it to the fast setting",
+      "the deathtrap is an infinite loop, and the hero escapes by adding a timeout",
+      "the sharks are far more interested in each other's head-mounted lasers than in the hero"
+    ],
+    "topics": [
+      "deadlock*",
+      "infinite loop*",
+      "timeout*",
+      "hang*",
+      "trap*",
+      "stuck",
+      "livelock",
+      "recursion",
+      "stack overflow",
+      "oom",
+      "out of memory",
+      "freeze*"
+    ],
+    "series": [
+      "Goldfinger",
+      "Austin Powers: International Man of Mystery",
+      "Live and Let Die",
+      "The Man from U.N.C.L.E."
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Death_Trap",
+      "https://allthetropes.org/wiki/Bond_Villain_Stupidity",
+      "https://allthetropes.org/wiki/Shark_Pool"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M16",
+      "M25",
+      "N01",
+      "N02"
+    ]
+  },
+  {
+    "id": "crew-double-cross",
+    "name": "The double-cross",
+    "what": "Just as the crew loads the loot, one of their own turns on them, the trusted partner, the smooth new recruit, and drives off with everything, revealing he was working for the other side all along.",
+    "cues": [
+      "a crew member smirking at the wheel of the getaway van",
+      "the rest of the crew left standing in the dust",
+      "a crew photo with one face circled",
+      "a second set of plans sliding out of a jacket"
+    ],
+    "jokeHandles": [
+      "panel 1, the new recruit insists on carrying the only copy of the vault key 'for safekeeping'; last panel, he drives off with the loot, and the mastermind calmly holds up the real key: the recruit's copy was a decoy",
+      "the traitor reveals his betrayal in a long speech, and the safecracker asks, dry, whether he could do it after the build passes",
+      "the double-cross is a breaking change shipped in a patch version",
+      "everyone on the crew was double-crossing everyone else, and they all end up back at the hideout with the same empty bag"
+    ],
+    "topics": [
+      "breaking change*",
+      "regression*",
+      "backward compat*",
+      "deprecat*",
+      "semver",
+      "major version",
+      "api change*",
+      "contract",
+      "unexpected behavio*",
+      "side effect*",
+      "upgrade",
+      "incompatib*"
+    ],
+    "series": [
+      "The Italian Job (2003)",
+      "Mission: Impossible (1996)",
+      "The Sting",
+      "Ocean's Eleven (2001)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+      "https://allthetropes.org/wiki/Double_Agent"
+    ],
+    "suits": [
+      "M10",
+      "N20",
+      "P06",
+      "P25",
+      "M06",
+      "M16",
+      "M17",
+      "M18"
+    ]
+  },
+  {
+    "id": "plan-b-reveal",
+    "name": "The plan B reveal",
+    "what": "Everything has gone wrong, the vault is empty, the crew is caught, and then the mastermind smiles: the disaster was part of the real plan, and a flashback shows how they set it up.",
+    "cues": [
+      "a mastermind smiling calmly in handcuffs",
+      "a sepia flashback panel showing the setup",
+      "the villain's face falling as he realises",
+      "a van pulling away with the real loot"
+    ],
+    "jokeHandles": [
+      "panel 1, the tech whiz quietly swaps two identical-looking cables in the background; last panel, the villain triumphantly unplugs 'the crew's system' and switches off his own alarms",
+      "the mastermind reveals the plan behind the plan behind the plan, and the driver asks, dry, whether there's a plan for lunch",
+      "the fallback was in the config the whole time, under 'plan_b: true'",
+      "every time the plan fails, the mastermind says 'exactly as planned' with a little less confidence"
+    ],
+    "topics": [
+      "fallback*",
+      "failover",
+      "backup*",
+      "redundan*",
+      "contingency",
+      "graceful degrad*",
+      "plan b",
+      "secondary",
+      "standby",
+      "disaster recovery",
+      "circuit breaker*",
+      "retry polic*"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "The Sting",
+      "Now You See Me",
+      "Leverage",
+      "The Thomas Crown Affair (1999)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Xanatos_Gambit",
+      "https://allthetropes.org/wiki/Unspoken_Plan_Guarantee",
+      "https://en.wikipedia.org/wiki/The_Sting"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P08",
+      "M02",
+      "M13",
+      "M25"
+    ]
+  },
+  {
+    "id": "getaway-chase",
+    "name": "The getaway chase",
+    "what": "The crew bursts out with the loot and the driver takes off, weaving through traffic, down stone steps, through tunnels and across rooftops in tiny nimble cars while the police pile up behind them.",
+    "cues": [
+      "three small boxy cars bouncing down a stone staircase",
+      "police cars piled up in a fountain",
+      "the driver calmly shifting gears with one hand",
+      "a tunnel mouth swallowing the chase"
+    ],
+    "jokeHandles": [
+      "panel 1, the driver tapes a hand-drawn route map to the dashboard with one shortcut circled; last panel, every police car takes the shortcut and ends up in the canal while the crew drives off the long way",
+      "the driver pulls off an incredible escape, and the mastermind asks, dry, whether they could stop at the bank they just robbed for change",
+      "the rollback is a getaway car that only drives in reverse",
+      "the getaway car spends the whole chase stuck behind a learner driver"
+    ],
+    "topics": [
+      "rollback",
+      "roll back",
+      "revert*",
+      "undo",
+      "downgrade",
+      "back out",
+      "hotfix",
+      "emergency",
+      "incident",
+      "outage",
+      "abort",
+      "escape*"
+    ],
+    "series": [
+      "The Italian Job (1969)",
+      "Baby Driver",
+      "Fast Five",
+      "The Italian Job (2003)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Italian_Job",
+      "https://en.wikipedia.org/wiki/Baby_Driver",
+      "https://en.wikipedia.org/wiki/Fast_Five"
+    ],
+    "suits": [
+      "M28",
+      "P12",
+      "P23",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08"
+    ]
+  },
+  {
+    "id": "rubber-mask",
+    "name": "The rubber mask",
+    "what": "The trusted face in the room reaches up and peels off his own face: it was a perfect latex mask, and the agent was standing among the enemy the whole time.",
+    "cues": [
+      "a hand tearing a lifelike rubber face off in one pull",
+      "the real face grinning underneath",
+      "a stunned villain dropping his drink",
+      "a mask-maker's head form on a workbench"
+    ],
+    "jokeHandles": [
+      "panel 1, the 'security chief' keeps scratching behind his ear all through the briefing; last panel, he peels off his face, it was the tech whiz all along, which is why the security passwords were suddenly so good",
+      "the agent dramatically peels off the mask, and the villain says, dry, that he'd recognised him by the shoes",
+      "the mock service wears a perfect mask of production until someone asks it a real question",
+      "under the mask is another mask, and another, until the tech whiz mutters 'that's just recursion'"
+    ],
+    "topics": [
+      "mock*",
+      "stub*",
+      "fake*",
+      "spoof*",
+      "impersonat*",
+      "masquerade",
+      "alias*",
+      "rename*",
+      "wrapper*",
+      "shim*",
+      "facade",
+      "disguise*"
+    ],
+    "series": [
+      "Mission: Impossible (1966 TV series)",
+      "Mission: Impossible film series",
+      "Leverage",
+      "Get Smart"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Latex_Perfection",
+      "https://allthetropes.org/wiki/Master_of_Disguise"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M31",
+      "M10",
+      "N20",
+      "P06"
+    ]
+  },
+  {
+    "id": "guard-shift-change",
+    "name": "The guard shift change",
+    "what": "The crew has timed the guards' rounds to the second; the job happens in the few minutes when one shift walks out and the next hasn't walked in, while the crew hides in plain sight.",
+    "cues": [
+      "two guards passing each other at a door with a yawn",
+      "a big wall clock ticking past the hour",
+      "a thief pressed flat in the shadow of a pillar",
+      "the crew's stopwatch clicking"
+    ],
+    "jokeHandles": [
+      "panel 1, the mastermind circles the two o'clock shift change on the guards' schedule; last panel, the clocks went back an hour overnight and the crew is standing in the lobby face to face with both shifts",
+      "the crew waits four hours for the shift change, and the guard asks, dry, whether they'd like him to buzz them in",
+      "the cron job is the shift change, and it runs in the wrong time zone",
+      "the new shift is one guard who never, ever takes a break"
+    ],
+    "topics": [
+      "cron",
+      "schedul*",
+      "rotation",
+      "rotate*",
+      "on-call",
+      "shift",
+      "handoff",
+      "time window",
+      "maintenance window",
+      "lease*",
+      "ttl",
+      "time zone*"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "Money Heist",
+      "Rififi",
+      "How to Steal a Million"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Guards_Must_Be_Crazy",
+      "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+      "https://en.wikipedia.org/wiki/Rififi"
+    ],
+    "suits": [
+      "N06",
+      "N29",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M10",
+      "N20"
+    ]
+  },
+  {
+    "id": "alarm-not-wired",
+    "name": "The alarm that wasn't wired",
+    "what": "The crew tiptoes around a terrifying alarm system for the whole job, only to learn it was never plugged in, or that the guards switched it off after it went off one too many times.",
+    "cues": [
+      "a huge brass alarm bell on the wall",
+      "a thief frozen mid-tiptoe beneath it",
+      "a dangling unplugged cable",
+      "a guard yawning with his feet up"
+    ],
+    "jokeHandles": [
+      "panel 1, the thief nudges the giant alarm bell's dangling plug aside with her foot; last panel, after an agonising silent heist, the bell finally rings: a guard plugged it back in to charge his phone",
+      "the crew spends a week disabling the alarm, and the guard says, dry, that it's been switched off since it kept going off for no reason",
+      "the alert has been muted for so long that nobody remembers what it was for",
+      "the alarm finally rings, and crew and guards alike assume it's a false positive"
+    ],
+    "topics": [
+      "alert*",
+      "monitor*",
+      "alarm*",
+      "notification*",
+      "pager*",
+      "silenc*",
+      "mute*",
+      "false positive*",
+      "noisy",
+      "flaky",
+      "health check*",
+      "observability"
+    ],
+    "series": [
+      "How to Steal a Million",
+      "Ocean's Eleven (2001)",
+      "Sneakers (1992)",
+      "Topkapi"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/How_to_Steal_a_Million",
+      "https://allthetropes.org/wiki/The_Caper"
+    ],
+    "suits": [
+      "P05",
+      "P27",
+      "N06",
+      "N29",
+      "P08",
+      "M02",
+      "M13",
+      "M16"
+    ]
+  },
+  {
+    "id": "decoy-briefcase",
+    "name": "The decoy briefcase",
+    "what": "Two identical briefcases, two identical couriers: in the crowd one is swapped for the other, and the villain marches off proudly with a case full of newspaper while the real one leaves by another door.",
+    "cues": [
+      "two identical metal briefcases side by side",
+      "a crowd of men in matching bowler hats",
+      "a villain opening a case stuffed with newspaper",
+      "a gloved hand slipping one case under a table"
+    ],
+    "jokeHandles": [
+      "panel 1, the mastermind scratches a tiny mark on one briefcase handle 'so we can tell them apart'; last panel, all twelve briefcases in the room have the same scratch and nobody knows which one is real",
+      "the villain opens the decoy and finds a note reading 'test double', and his henchman asks, dry, whether the real one is in staging",
+      "the decoy passes every test, because the tests only check that it's a briefcase",
+      "the crew swaps the cases so many times they end up with their own lunch"
+    ],
+    "topics": [
+      "test double*",
+      "dummy",
+      "fixture*",
+      "seed data",
+      "sample data",
+      "test data",
+      "decoy",
+      "canary",
+      "honeypot",
+      "synthetic",
+      "factor*",
+      "placeholder data"
+    ],
+    "series": [
+      "The Thomas Crown Affair (1999)",
+      "Mission: Impossible (1996)",
+      "Ocean's Eleven (2001)",
+      "The Italian Job (2003)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Briefcase_Full_of_Money",
+      "https://allthetropes.org/wiki/Decoy_Getaway",
+      "https://en.wikipedia.org/wiki/The_Thomas_Crown_Affair_(1999_film)"
+    ],
+    "suits": [
+      "M31",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M25",
+      "N01",
+      "N02"
+    ]
+  },
+  {
+    "id": "countdown-self-destruct",
+    "name": "The countdown to self-destruct",
+    "what": "Someone hits the big red button and the villain's lair announces it will self-destruct in sixty seconds; the agent races the glowing countdown through collapsing corridors, sometimes stopping it with a breath to spare.",
+    "cues": [
+      "a giant red countdown display ticking down",
+      "a big red button under a flipped-up cover",
+      "warning lights flashing in a shaking lair",
+      "an agent sliding under a closing blast door"
+    ],
+    "jokeHandles": [
+      "panel 1, the villain proudly shows off the self-destruct button under its 'do not touch' cover; last panel, with three seconds left the agent finds the abort switch, right under the same cover, labelled 'abort'",
+      "the lair announces self-destruct in sixty seconds, and the henchman asks, dry, whether that's sixty real seconds or sixty build-server seconds",
+      "the self-destruct timer is a feature flag nobody remembered to turn off",
+      "the countdown stops at seven, and everyone pretends that number means nothing"
+    ],
+    "topics": [
+      "countdown",
+      "timer*",
+      "deadline*",
+      "ephemeral",
+      "teardown",
+      "purge*",
+      "auto-delet*",
+      "retention",
+      "garbage collect*",
+      "destroy*",
+      "self-destruct*",
+      "expir*"
+    ],
+    "series": [
+      "Goldfinger",
+      "You Only Live Twice",
+      "Mission: Impossible (1966 TV series)",
+      "Austin Powers: International Man of Mystery"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Self-Destruct_Mechanism",
+      "https://allthetropes.org/wiki/Time_Bomb",
+      "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M16",
+      "M25",
+      "N01",
+      "N02"
+    ]
+  },
+  {
+    "id": "we-were-never-here",
+    "name": "The 'we were never here' exit",
+    "what": "After the job, the crew puts everything back exactly as it was, straightens the painting, wipes the fingerprints, rewinds the cameras, and walks out as if nothing happened, leaving only a puzzled guard.",
+    "cues": [
+      "a thief straightening a picture frame on the way out",
+      "a gloved hand wiping a door handle",
+      "a guard scratching his head in a perfectly normal room",
+      "the crew walking off in different directions at dawn"
+    ],
+    "jokeHandles": [
+      "panel 1, the safecracker sets his coffee cup on the vault shelf 'just for a second'; last panel, the vault is spotless, the cameras rewound, the crew long gone, and the guard picks up a coffee cup printed with the crew's name",
+      "the crew leaves no trace at all, and the investigator remarks, dry, that a vault this tidy is the most suspicious thing he's ever seen",
+      "the commits are squashed so the history shows no heist ever happened",
+      "the crew is so good at leaving no trace that they can't remember whether they did the job"
+    ],
+    "topics": [
+      "cleanup",
+      "clean up",
+      "no-op",
+      "idempotent",
+      "stateless",
+      "leave no trace",
+      "remove debug*",
+      "squash*",
+      "rebase*",
+      "history rewrite",
+      "force push",
+      "side-effect free"
+    ],
+    "series": [
+      "The Thomas Crown Affair (1999)",
+      "Ocean's Eleven (2001)",
+      "Mission: Impossible (1966 TV series)",
+      "Leverage"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/The_Caper",
+      "https://allthetropes.org/wiki/Heist_Film",
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "N08",
+      "N19"
+    ]
+  },
+  {
+    "id": "rehearsal-on-replica",
+    "name": "The rehearsal on the replica",
+    "what": "Before the real job, the crew builds a full-size copy of the vault in a warehouse and runs the heist again and again with a stopwatch until every move is perfect.",
+    "cues": [
+      "a plywood replica of a vault inside a warehouse",
+      "the mastermind clicking a stopwatch",
+      "crew members running their marks in practice gear",
+      "chalk lines on the floor marking the guards' routes"
+    ],
+    "jokeHandles": [
+      "panel 1, the crew practises on a plywood vault whose door swings to the left; last panel, in the real vault, the safecracker heaves left with all his might, and the real door opens to the right",
+      "the crew nails the rehearsal in record time, and the inside man asks, dry, whether they plan to rob the replica",
+      "the dry run passes perfectly because the staging vault has no guards",
+      "the replica is so convincing the crew accidentally robs it too"
+    ],
+    "topics": [
+      "staging",
+      "dry run",
+      "dry-run",
+      "sandbox",
+      "preview environment*",
+      "local dev*",
+      "emulator*",
+      "simulat*",
+      "replica*",
+      "rehears*",
+      "smoke test*",
+      "test environment*"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "Money Heist",
+      "The Italian Job (2003)",
+      "Mission: Impossible (1966 TV series)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ocean's_Eleven",
+      "https://en.wikipedia.org/wiki/Money_Heist"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "M28",
+      "P12"
+    ]
+  },
+  {
+    "id": "camera-loop",
+    "name": "The security camera loop",
+    "what": "The tech whiz taps into the security feed and loops a recording of an empty hallway, so the guards watch nothing happen while the crew strolls right past the camera.",
+    "cues": [
+      "a bank of security monitors showing empty hallways",
+      "a guard munching snacks in front of them",
+      "the crew tiptoeing past a camera on a ceiling bracket",
+      "a tech whiz with a laptop clipped into a junction box"
+    ],
+    "jokeHandles": [
+      "panel 1, a moth lands on the hallway camera's lens while the tech whiz records the loop; last panel, the guard watches the same moth land on the screen every eight seconds and slowly sits up",
+      "the tech whiz loops the feed perfectly, and the guard remarks, dry, that the clock on screen has said 2:14 for an hour",
+      "the dashboard is green because it's replaying yesterday's cached results",
+      "the loop is so good the guard dozes off, wakes up, and is still watching himself doze"
+    ],
+    "topics": [
+      "cache*",
+      "cached",
+      "stale",
+      "snapshot*",
+      "replay*",
+      "record*",
+      "golden file*",
+      "vcr",
+      "screenshot test*",
+      "memoiz*",
+      "loop*",
+      "playback"
+    ],
+    "series": [
+      "Ocean's Eleven (2001)",
+      "Sneakers (1992)",
+      "Now You See Me",
+      "Mission: Impossible"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ocean's_Eleven",
+      "https://allthetropes.org/wiki/Hollywood_Hacking"
+    ],
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "N06",
+      "N29",
+      "N12",
+      "N18"
+    ]
+  },
+  {
+    "id": "cable-drop",
+    "name": "The cable drop",
+    "what": "The thief is lowered on wires through a hole in the ceiling into a room where touching the floor trips the alarm, hanging horizontal just above it while a partner strains on the rope above.",
+    "cues": [
+      "a black-clad figure dangling horizontally on cables",
+      "a single bead of sweat falling toward a spotless floor",
+      "a partner straining on a rope in the ceiling hole",
+      "the prize glowing just out of reach"
+    ],
+    "jokeHandles": [
+      "panel 1, a pigeon waddles up beside the partner holding the rope in the ceiling vent; last panel, the thief hangs one inch above the floor, perfectly still, as the pigeon lands on his back",
+      "the thief is lowered with exquisite care to change one character, and the tech whiz asks, dry, whether a one-line change really needed the cables",
+      "the hotfix is lowered into production on wires, touching nothing else",
+      "every sensor in the room is armed except the one that detects people hanging from the ceiling"
+    ],
+    "topics": [
+      "surgical",
+      "precise",
+      "precision",
+      "minimal diff",
+      "one-line*",
+      "patch",
+      "targeted fix",
+      "pinpoint",
+      "narrow",
+      "careful*",
+      "delicate",
+      "zero downtime"
+    ],
+    "series": [
+      "Mission: Impossible (1996)",
+      "Topkapi",
+      "Mission: Impossible (1966 TV series)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
+      "https://en.wikipedia.org/wiki/Topkapi_(film)",
+      "https://allthetropes.org/wiki/The_Caper"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P05",
+      "P27",
+      "P08",
+      "M13"
+    ]
+  },
+  {
+    "id": "black-tie-infiltration",
+    "name": "The black-tie infiltration",
+    "what": "The crew slips into the gala or the casino in tuxedos and evening gowns, blending in with champagne and small talk, while the real work happens one floor down.",
+    "cues": [
+      "an agent in a perfect tuxedo straightening his cuffs",
+      "a glittering ballroom under a chandelier",
+      "a waiter's tray of champagne flutes",
+      "a guarded staircase leading down"
+    ],
+    "jokeHandles": [
+      "panel 1, the agent tucks the stolen access card into his bow tie; last panel, after the perfect heist, he unties the bow tie with a flourish and the card flies into the punch bowl",
+      "the agent blends into the gala perfectly, and the host asks, dry, why his tuxedo has a climbing harness under it",
+      "the redesign is the tuxedo: underneath, everything still runs on the same old backend",
+      "the crew is so busy blending in that they win the charity auction they came to rob"
+    ],
+    "topics": [
+      "ui",
+      "css",
+      "styling",
+      "theme*",
+      "polish*",
+      "design system",
+      "dark mode",
+      "font*",
+      "layout",
+      "redesign",
+      "frontend",
+      "cosmetic"
+    ],
+    "series": [
+      "Dr. No",
+      "Casino Royale (2006)",
+      "Ocean's Eleven (2001)",
+      "Kingsman: The Secret Service",
+      "The Thomas Crown Affair (1999)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Tuxedo_and_Martini",
+      "https://en.wikipedia.org/wiki/Dr._No_(film)",
+      "https://en.wikipedia.org/wiki/Casino_Royale_(2006_film)"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "M31",
+      "N12",
+      "N18"
+    ]
+  },
+  {
+    "id": "secret-entrance",
+    "name": "The secret entrance",
+    "what": "Spy headquarters is never behind the front door: you reach it through a tailor's fitting room, a phone booth that drops through the floor, or a bookcase that swings aside when you tilt the right book.",
+    "cues": [
+      "a tailor's fitting-room wall sliding open",
+      "a phone booth sinking into the floor",
+      "a bookcase swinging aside on a hidden hinge",
+      "a gleaming steel corridor beyond"
+    ],
+    "jokeHandles": [
+      "panel 1, the agent tilts the third book from the left out of pure habit; last panel, headquarters moved last week, and he is tilting books in a public library while a librarian glares",
+      "the agent goes through the hidden door, the trapdoor and the sliding wall, and the tailor says, dry, that the front door was open",
+      "the secret route only works if you add a trailing slash",
+      "the new recruit can't find the entrance and leaves with his trousers hemmed"
+    ],
+    "topics": [
+      "route*",
+      "routing",
+      "endpoint*",
+      "entry point*",
+      "url",
+      "deep link*",
+      "redirect*",
+      "hidden route*",
+      "admin panel",
+      "gateway",
+      "ingress",
+      "permalink*"
+    ],
+    "series": [
+      "The Man from U.N.C.L.E.",
+      "Get Smart",
+      "Kingsman: The Secret Service"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E.",
+      "https://en.wikipedia.org/wiki/Get_Smart",
+      "https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03",
+      "P01",
+      "P30"
+    ]
+  },
+  {
+    "id": "code-phrase",
+    "name": "The code phrase",
+    "what": "Two strangers meet on a park bench and trade an absurd, oddly specific password and reply, the swallow flies south at midnight, and if either one gets a word wrong the whole meeting is off.",
+    "cues": [
+      "two people on a park bench pretending to read newspapers",
+      "eyes peering over the top of a newspaper",
+      "a briefcase on the bench between them",
+      "a pigeon watching suspiciously"
+    ],
+    "jokeHandles": [
+      "panel 1, the spymaster hands the agent a card with the code phrase and the agent pockets it unread; last panel, the contact murmurs 'the swallow flies at midnight' and the agent can only reply 'lovely weather for it'",
+      "the agent recites the password perfectly, and the contact says, dry, that it was rotated on Tuesday",
+      "the token handshake needs a phrase, a countersign and a third phrase nobody documented",
+      "every stranger in the park turns out to know the code phrase"
+    ],
+    "topics": [
+      "token*",
+      "api key*",
+      "secret*",
+      "handshake",
+      "signature*",
+      "nonce",
+      "passphrase",
+      "challenge",
+      "verif*",
+      "hmac",
+      "oauth",
+      "jwt"
+    ],
+    "series": [
+      "Get Smart",
+      "Mission: Impossible (1966 TV series)",
+      "Austin Powers: International Man of Mystery",
+      "Archer"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Spy_Speak",
+      "https://allthetropes.org/wiki/Secret_Handshake"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "N03",
+      "M10",
+      "N20",
+      "P06"
+    ]
+  },
+  {
+    "id": "hacker-im-in",
+    "name": "The hacker's 'I'm in'",
+    "what": "The crew's tech whiz hammers a keyboard in the back of a van while green text scrolls, the firewall crumbles in seconds, and he leans back to announce 'I'm in.'",
+    "cues": [
+      "a tech whiz in a van surrounded by glowing monitors",
+      "green text scrolling at impossible speed",
+      "a huge 'ACCESS GRANTED' banner",
+      "teammates leaning in over his shoulder"
+    ],
+    "jokeHandles": [
+      "panel 1, the tech whiz cracks his knuckles and launches into a frantic typing montage; last panel, he shouts 'I'm in!' and the view pulls back: he has hacked the building's vending machine",
+      "the hacker breaks through three firewalls, and the inside man says, dry, that he could have just used the guest wifi",
+      "two tech whizzes type on the same keyboard at once to go twice as fast",
+      "the whole break-in comes down to the admin panel's default password, and the tech whiz is offended by how easy it was"
+    ],
+    "topics": [
+      "shell",
+      "terminal",
+      "cli",
+      "command line",
+      "script*",
+      "access granted",
+      "root",
+      "admin access",
+      "exploit*",
+      "vulnerab*",
+      "cve*",
+      "penetration test*"
+    ],
+    "series": [
+      "Sneakers (1992)",
+      "The Italian Job (2003)",
+      "Leverage",
+      "Ocean's Eleven (2001)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Hollywood_Hacking",
+      "https://en.wikipedia.org/wiki/Sneakers_(1992_film)"
+    ],
+    "suits": [
+      "P08",
+      "M02",
+      "M13",
+      "M16",
+      "M10",
+      "N20",
+      "P06",
+      "P25"
+    ]
+  },
+  {
+    "id": "calling-card",
+    "name": "The calling card",
+    "what": "The gentleman thief always leaves a signature at the scene, a single white glove, a playing card, a monogrammed note, so the investigator knows exactly who did it and can do nothing about it.",
+    "cues": [
+      "an empty pedestal with a single white glove on it",
+      "an embossed card propped against the glass",
+      "a frustrated investigator holding it up with tweezers",
+      "an open window with a curtain fluttering"
+    ],
+    "jokeHandles": [
+      "panel 1, the thief proudly unboxes a fresh batch of monogrammed calling cards; last panel, the investigator tracks her down by the print shop's address on the back of the card",
+      "the thief leaves her card on the empty pedestal, and the investigator remarks, dry, that a signed commit is still a confession",
+      "the signature on every commit is the calling card that blame follows home",
+      "the thief has left so many calling cards that the museum puts them on display"
+    ],
+    "topics": [
+      "watermark*",
+      "attribution",
+      "author*",
+      "credits",
+      "license header*",
+      "copyright",
+      "user agent",
+      "fingerprint*",
+      "trace id*",
+      "signed commit*",
+      "commit message*",
+      "co-authored"
+    ],
+    "series": [
+      "The Pink Panther (1963)",
+      "Carmen Sandiego",
+      "The Thomas Crown Affair (1999)",
+      "Ocean's Twelve"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Calling_Card",
+      "https://allthetropes.org/wiki/Gentleman_Thief",
+      "https://allthetropes.org/wiki/Phantom_Thief"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08",
+      "N19",
+      "M31"
+    ]
+  },
+  {
+    "id": "impossible-theft",
+    "name": "The impossible theft",
+    "what": "The mastermind doesn't steal a painting; she steals the whole landmark, a tower, a statue, a pyramid, the moon, overnight, and the world wakes up to an empty skyline.",
+    "cues": [
+      "a skyline with a landmark-shaped gap",
+      "giant tow cables trailing off into the night",
+      "tourists photographing an empty plinth",
+      "a villain holding a shrunken landmark like a souvenir"
+    ],
+    "jokeHandles": [
+      "panel 1, the villain slips a postcard of the famous tower into his coat; last panel, the city wakes to find the real tower gone and the postcard propped up in its place",
+      "the villain steals the entire landmark, and the henchman asks, dry, where exactly they plan to park it",
+      "the migration moves the whole monolith in one PR, and nobody notices until the skyline looks wrong",
+      "the thief puts the landmark back one block to the left and nobody can prove a thing"
+    ],
+    "topics": [
+      "migration",
+      "migrate*",
+      "monorepo",
+      "transfer*",
+      "relocat*",
+      "port to",
+      "lift and shift",
+      "rewrite",
+      "replatform*",
+      "big bang",
+      "move repo",
+      "whole module"
+    ],
+    "series": [
+      "Where in the World Is Carmen Sandiego?",
+      "Despicable Me",
+      "Carmen Sandiego (2019 TV series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Monumental_Theft",
+      "https://en.wikipedia.org/wiki/Despicable_Me",
+      "https://en.wikipedia.org/wiki/Where_in_the_World_Is_Carmen_Sandiego%3F_(game_show)"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M25",
+      "N01",
+      "N02",
+      "N08"
+    ]
+  },
+  {
+    "id": "con-within-con",
+    "name": "The con inside the con",
+    "what": "The mark thinks he's in on a sure-thing swindle against someone else, but the whole thing, the tip, the rival, even the police raid, is a staged show built just to fleece him.",
+    "cues": [
+      "a wealthy mark grinning as he places a giant bet",
+      "a room full of 'customers' all winking at each other",
+      "a fake police raid with costume badges",
+      "the grifters counting the take after the curtain drops"
+    ],
+    "jokeHandles": [
+      "panel 1, the grifter makes a show of letting the mark 'overhear' a secret tip; last panel, the mark storms out, and every 'gambler' in the room peels off a fake mustache",
+      "the mark finally realises the whole betting parlor was staged, and the grifter says, dry, that technically the coffee was real",
+      "the abstraction layer is a con: it pretends to call the real service but only calls another wrapper",
+      "the con men are so busy conning each other that the mark walks off with the money"
+    ],
+    "topics": [
+      "misdirect*",
+      "indirection",
+      "obfuscat*",
+      "encapsulat*",
+      "abstraction*",
+      "layer*",
+      "polymorph*",
+      "interface*",
+      "dispatch*",
+      "late binding",
+      "proxy",
+      "delegat*"
+    ],
+    "series": [
+      "The Sting",
+      "Now You See Me",
+      "Leverage",
+      "Ocean's Eleven (2001)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Kansas_City_Shuffle",
+      "https://en.wikipedia.org/wiki/The_Sting"
+    ],
+    "suits": [
+      "M31",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "N08",
+      "N19"
+    ]
+  },
+  {
+    "id": "one-last-heist",
+    "name": "One last job",
+    "what": "The retired master thief has sworn he's out for good, until an old partner turns up with one last job, the biggest score ever, and he grumbles that he's too old for this as he dusts off his tools.",
+    "cues": [
+      "a gray-haired thief in a cardigan opening a dusty tool case",
+      "an old crew photo pinned to a wall",
+      "a young mastermind holding out a folder",
+      "reading glasses perched over a blueprint"
+    ],
+    "jokeHandles": [
+      "panel 1, the retired thief tucks his reading glasses into a drawer and says he won't need them; last panel, the vault's keypad has buttons the size of rice grains and the whole crew turns to squint at him",
+      "the old thief agrees to one last job, and his old partner asks, dry, whether that's what he said about the last three",
+      "the final release before the project is archived, which everyone knows means a hotfix next week",
+      "the retired crew reunites and spends the whole heist arguing about how they did it in the old days"
+    ],
+    "topics": [
+      "final release",
+      "last release",
+      "end of life",
+      "eol",
+      "sunset*",
+      "legacy",
+      "maintenance mode",
+      "archiv*",
+      "farewell",
+      "retire*",
+      "code freeze",
+      "last commit"
+    ],
+    "series": [
+      "Baby Driver",
+      "The Italian Job (1969)",
+      "Inception",
+      "Ocean's Eleven (2001)",
+      "Sneakers (1992)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/One_Last_Job",
+      "https://en.wikipedia.org/wiki/Baby_Driver"
+    ],
+    "suits": [
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "P05",
+      "P27",
+      "M28",
+      "P12"
+    ]
+  },
+  {
+    "id": "walk-in-like-you-own-it",
+    "name": "Walking in like you own the place",
+    "what": "No mask, no tunnel: the grifter just strides in wearing a hard hat or a lab coat with a clipboard, barks orders with total confidence, and nobody dares to question him.",
+    "cues": [
+      "a grifter in a hard hat and hi-vis vest waving a clipboard",
+      "guards stepping aside and holding the gate",
+      "an 'authorised personnel only' sign being ignored",
+      "the crew carrying a crate right past the checkpoint"
+    ],
+    "jokeHandles": [
+      "panel 1, the grifter grabs a hard hat from a building site on the way in; last panel, he has bluffed his way past every guard into the vault, and the real foreman walks in and asks him to fix the lift",
+      "the grifter barks orders so confidently that the guard asks, dry, whether he'd like the vault combination written down",
+      "force-pushing to main in a hard hat with a confident face",
+      "the bluff works so well that the target offers him a job"
+    ],
+    "topics": [
+      "admin",
+      "override*",
+      "god mode",
+      "skip ci",
+      "no-verify",
+      "bypass review",
+      "sudo",
+      "privilege*",
+      "elevat*",
+      "service account*",
+      "root access",
+      "allowlist*"
+    ],
+    "series": [
+      "Catch Me If You Can",
+      "Leverage",
+      "Ocean's Eleven (2001)",
+      "Mission: Impossible (1966 TV series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bavarian_Fire_Drill",
+      "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can"
+    ],
+    "suits": [
+      "M31",
+      "N06",
+      "N29",
+      "M10",
+      "N20",
+      "P06",
+      "P25"
+    ]
+  },
+  {
+    "id": "red-or-blue-wire",
+    "name": "Red wire or blue wire",
+    "what": "The bomb's timer reads ten seconds, the casing is open, and the agent has to cut one wire, red or blue, with no idea which stops it; the pliers hover, the sweat drips, snip.",
+    "cues": [
+      "pliers hovering between a red and a blue wire",
+      "a big countdown display ticking down",
+      "a bead of sweat flying off the agent's brow",
+      "a partner peeking between their fingers"
+    ],
+    "jokeHandles": [
+      "panel 1, the gadget master hands over a thin manual and the agent tosses it aside; last panel, with one second left the agent snips the red wire, the display goes dark, and the manual on the floor lies open at 'red: turns off the display'",
+      "the agent agonises over red or blue, and the tech whiz remarks, dry, that the whole device runs off a battery he could just unplug",
+      "the disarm switch is a feature flag, and the agent has to guess whether 'true' means on",
+      "both wires are the same color, labelled 'final_v2' and 'final_v2_real'"
+    ],
+    "topics": [
+      "feature flag*",
+      "toggle*",
+      "switch*",
+      "a b test*",
+      "experiment*",
+      "kill switch*",
+      "conditional*",
+      "boolean",
+      "enable*",
+      "disable*",
+      "opt-in",
+      "opt-out"
+    ],
+    "series": [
+      "Goldfinger",
+      "Archer",
+      "James Bond film series",
+      "Mission: Impossible"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Wire_Dilemma",
+      "https://allthetropes.org/wiki/Time_Bomb",
+      "https://en.wikipedia.org/wiki/Goldfinger_(film)"
+    ],
+    "suits": [
+      "M02",
+      "M33",
+      "P32",
+      "M04",
+      "P08",
+      "M13",
+      "M16",
+      "P01"
+    ]
+  },
+  {
+    "id": "investigator-one-step-behind",
+    "name": "The investigator one step behind",
+    "what": "A dogged investigator, the insurance sleuth, the federal agent, the bumbling inspector, follows the crew's trail from city to city, always arriving just after they've gone, holding the clue they left on purpose.",
+    "cues": [
+      "an investigator in a rumpled raincoat holding up a clue",
+      "a still-swinging door with the crew's shadows leaving",
+      "a map with pins and a trail of red string",
+      "a cooling cup of coffee on the crew's abandoned table"
+    ],
+    "jokeHandles": [
+      "panel 1, the thief drops a single matchbook on her way out of the hotel; last panel, the investigator follows the matchbook to the next city, and the thief is waiting there with another matchbook and two cups of coffee",
+      "the investigator finally corners the crew, and the mastermind asks, dry, whether he'd like to join, since they could use someone who actually reads the logs",
+      "the investigator bisects the trail across six countries and it leads back to his own commit",
+      "the inspector is always one step behind because he keeps tripping over that step"
+    ],
+    "topics": [
+      "audit*",
+      "trac*",
+      "debug*",
+      "investigat*",
+      "root cause",
+      "postmortem",
+      "bisect*",
+      "forensic*",
+      "blame",
+      "repro*",
+      "diagnos*",
+      "bug hunt*"
+    ],
+    "series": [
+      "Catch Me If You Can",
+      "The Thomas Crown Affair (1999)",
+      "The Pink Panther (1963)",
+      "Money Heist",
+      "Now You See Me"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Inspector_Javert",
+      "https://allthetropes.org/wiki/Hero_Antagonist",
+      "https://allthetropes.org/wiki/Clueless_Detective"
+    ],
+    "suits": [
+      "N08",
+      "N19",
+      "M06",
+      "M16",
+      "M17",
+      "M18",
+      "M31"
+    ]
+  },
+  {
+    "id": "ransom-demand",
+    "name": "The ransom demand to the world",
+    "what": "From his lair the villain cuts into every screen on the planet to deliver his demands to the world's leaders, a staggering sum or else, while his henchmen try very hard to keep a straight face.",
+    "cues": [
+      "a villain's face on a giant screen over a world map",
+      "world leaders around a big round table looking aghast",
+      "a doomsday device glowing behind the villain",
+      "henchmen holding up cue cards off camera"
+    ],
+    "jokeHandles": [
+      "panel 1, the villain rehearses his ransom speech with one pinky pressed to his lip; last panel, the world's leaders burst out laughing, because the sum he demands is decades out of date",
+      "the villain demands one billion dollars, and a world leader asks, dry, whether that's per month or per seat",
+      "the ransom is a rate limit: pay up, or your requests go into the volcano",
+      "the villain delivers a flawless ransom speech and forgets to say where to send the money"
+    ],
+    "topics": [
+      "quota*",
+      "rate limit*",
+      "billing",
+      "pricing",
+      "cost*",
+      "paywall",
+      "usage limit*",
+      "spend*",
+      "subscription*",
+      "license fee*",
+      "tier*",
+      "metered"
+    ],
+    "series": [
+      "Thunderball",
+      "Austin Powers: International Man of Mystery",
+      "Despicable Me",
+      "You Only Live Twice"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thunderball_(film)",
+      "https://allthetropes.org/wiki/Doomsday_Device",
+      "https://en.wikiquote.org/wiki/Austin_Powers:_International_Man_of_Mystery"
+    ],
+    "suits": [
+      "M16",
+      "M25",
+      "N01",
+      "N02",
+      "N28",
+      "P34",
+      "N03"
+    ]
+  }
+]

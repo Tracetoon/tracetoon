@@ -18,7 +18,7 @@ Install Tracetoon from the plugin directory: /plugin in Claude Code, or Customiz
 
 ## What it needs
 
-- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.63`.
+- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.64`.
   The first run downloads it from npm; later runs use npm's cache. Without
   Node.js, install the standalone runtime instead, as the Tracetoon repository describes.
 - `git`, and the GitHub CLI (`gh`) signed in, to publish the PR.
@@ -28,8 +28,8 @@ Install Tracetoon from the plugin directory: /plugin in Claude Code, or Customiz
 
 - **Skill:** `skills/tracetoon`. Your agent follows it whenever it opens a PR, or when you ask it to describe one.
 - **Hooks:** None: the directory accepts hooks only from verified publishers, so the skill starts when you ask for a PR. The hook that routes a plain `gh pr create` here comes with the full Tracetoon plugin, published in Tracetoon's own marketplace.
-- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.63, its source at
-  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.63, published from GitHub Actions with npm provenance.
+- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.64, its source at
+  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.64, published from GitHub Actions with npm provenance.
 
 ## What it reads
 

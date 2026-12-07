@@ -1,0 +1,386 @@
+{
+  "settings": [
+    {
+      "id": "vault",
+      "label": "a bank vault",
+      "examples": [
+        "a huge round vault door swung open on its hinge",
+        "walls of safe-deposit boxes from floor to ceiling",
+        "gold bars stacked on steel shelves",
+        "a time-lock clock ticking above the door"
+      ],
+      "words": [
+        "vault*",
+        "bank",
+        "safecrack*",
+        "safe door*",
+        "strongroom",
+        "safe-deposit",
+        "deposit box*",
+        "gold bar*",
+        "bullion",
+        "time lock",
+        "combination lock",
+        "treasury"
+      ]
+    },
+    {
+      "id": "casino",
+      "label": "a casino floor",
+      "examples": [
+        "a roulette wheel spinning under a chandelier",
+        "a baccarat table piled with tall stacks of chips",
+        "rows of slot machines flashing",
+        "the casino boss watching from a balcony"
+      ],
+      "words": [
+        "casino*",
+        "roulette",
+        "baccarat",
+        "blackjack",
+        "poker",
+        "slot machine*",
+        "croupier*",
+        "pit boss",
+        "chips",
+        "high roller*",
+        "gaming floor",
+        "card table*"
+      ]
+    },
+    {
+      "id": "museumgala",
+      "label": "a museum gala hall",
+      "examples": [
+        "a priceless painting behind a velvet rope",
+        "a diamond on a pedestal under a glass dome",
+        "guests in evening wear sipping champagne among statues",
+        "a marble staircase with a guard at the top"
+      ],
+      "words": [
+        "museum*",
+        "gallery",
+        "galleries",
+        "exhibit*",
+        "gala",
+        "painting*",
+        "masterpiece*",
+        "pedestal*",
+        "display case*",
+        "sculpture*",
+        "statue*",
+        "art collection*"
+      ]
+    },
+    {
+      "id": "volcanolair",
+      "label": "a villain's volcano lair",
+      "examples": [
+        "a rocket on a launch pad inside a hollow crater",
+        "a monorail gliding past glowing lava pools",
+        "the villain's high-backed chair facing a giant world map",
+        "henchmen in matching jumpsuits on steel catwalks"
+      ],
+      "words": [
+        "lair*",
+        "volcano*",
+        "crater",
+        "secret base",
+        "doomsday*",
+        "monorail",
+        "launch pad",
+        "henchm*",
+        "evil base",
+        "underground base",
+        "island base",
+        "world domination"
+      ]
+    },
+    {
+      "id": "gadgetlab",
+      "label": "the gadget master's lab",
+      "examples": [
+        "a workbench strewn with disguised gadgets",
+        "a test dummy being launched across the room",
+        "an exploding briefcase on a blast-proof table",
+        "a sports car on a turntable with its hidden panels open"
+      ],
+      "words": [
+        "lab",
+        "labs",
+        "laboratory",
+        "gadget*",
+        "workshop",
+        "workbench",
+        "prototype*",
+        "test range",
+        "quartermaster",
+        "armory",
+        "armoury",
+        "invention*"
+      ]
+    },
+    {
+      "id": "hideout",
+      "label": "the crew's hideout",
+      "examples": [
+        "a big board of blueprints, photos and red string",
+        "a scale model of the target on a pool table",
+        "crew members lounging on mismatched sofas",
+        "takeout boxes stacked beside a laptop"
+      ],
+      "words": [
+        "hideout",
+        "safe house",
+        "safehouse",
+        "warehouse",
+        "loft",
+        "base of operations",
+        "blueprint*",
+        "scale model*",
+        "crew hideout",
+        "heist plan*",
+        "big board",
+        "planning board"
+      ]
+    },
+    {
+      "id": "rooftop",
+      "label": "a city rooftop at night",
+      "examples": [
+        "a cat burglar silhouetted against a full moon",
+        "a zip line stretched to the next building",
+        "a glowing skylight above a jewelry store",
+        "water towers and neon signs far below"
+      ],
+      "words": [
+        "rooftop*",
+        "roof",
+        "skylight*",
+        "zip line",
+        "zipline",
+        "ledge*",
+        "skyline",
+        "penthouse",
+        "cat burglar*",
+        "fire escape*",
+        "chimney*",
+        "water tower*"
+      ]
+    },
+    {
+      "id": "getawaystreet",
+      "label": "a getaway car on a city street",
+      "examples": [
+        "a driver drumming on the wheel with the engine running",
+        "three small boxy cars squeezing down an alley",
+        "police cars piled up behind a fruit stand",
+        "a tunnel mouth at the end of the street"
+      ],
+      "words": [
+        "getaway",
+        "car",
+        "cars",
+        "getaway driver*",
+        "chase",
+        "traffic",
+        "street*",
+        "highway",
+        "tunnel*",
+        "alley*",
+        "garage",
+        "wheelman"
+      ]
+    },
+    {
+      "id": "embassyball",
+      "label": "an embassy ballroom",
+      "examples": [
+        "a string quartet under crystal chandeliers",
+        "diplomats in sashes and medals",
+        "a waiter's tray of champagne flutes",
+        "a guarded double door to the ambassador's study"
+      ],
+      "words": [
+        "embassy",
+        "ballroom",
+        "masked ball",
+        "diplomat*",
+        "ambassador*",
+        "consulate",
+        "state dinner",
+        "soiree",
+        "chandelier*",
+        "dance floor",
+        "black tie",
+        "gala dinner"
+      ]
+    },
+    {
+      "id": "lasergallery",
+      "label": "a laser-grid gallery",
+      "examples": [
+        "red laser beams crisscrossing a dark corridor",
+        "a puff of powder making the beams glow",
+        "a thief contorted mid-limbo",
+        "a jewel glowing on a pedestal at the far end"
+      ],
+      "words": [
+        "laser*",
+        "beam*",
+        "security grid",
+        "sensor*",
+        "motion detector*",
+        "tripwire*",
+        "pressure plate*",
+        "infrared",
+        "alarm system*",
+        "security system*",
+        "corridor*",
+        "maze"
+      ]
+    },
+    {
+      "id": "trainroof",
+      "label": "the roof of a speeding train",
+      "examples": [
+        "an agent crouched against the wind on a carriage roof",
+        "a low tunnel rushing up ahead",
+        "a henchman clinging to the next carriage",
+        "countryside streaking past in a blur"
+      ],
+      "words": [
+        "train*",
+        "railway",
+        "railroad",
+        "carriage*",
+        "locomotive",
+        "express",
+        "rail*",
+        "tracks",
+        "boxcar*",
+        "sleeper car",
+        "dining car",
+        "station"
+      ]
+    },
+    {
+      "id": "cablecar",
+      "label": "a mountain-top cable car",
+      "examples": [
+        "a gondola swaying on its cable over a misty drop",
+        "snowy peaks and a revolving summit restaurant",
+        "a henchman inching along the cable",
+        "skiers far below"
+      ],
+      "words": [
+        "cable car*",
+        "gondola*",
+        "cable",
+        "ski*",
+        "mountain*",
+        "summit",
+        "peak*",
+        "alpine",
+        "chalet",
+        "chairlift*",
+        "snow*",
+        "avalanche"
+      ]
+    }
+  ],
+  "officeParody": {
+    "places": [
+      "office",
+      "offices",
+      "desk",
+      "desks",
+      "rows of desks",
+      "cubicle*",
+      "open-plan",
+      "open plan",
+      "corner office",
+      "paperwork",
+      "filing*",
+      "records room",
+      "personnel office",
+      "admin office",
+      "accounts department",
+      "payroll office",
+      "registry",
+      "reception*",
+      "waiting room",
+      "waiting area",
+      "meeting room",
+      "conference room",
+      "break room",
+      "staff room",
+      "bureau*",
+      "clerk*",
+      "front desk",
+      "help desk",
+      "service counter",
+      "service window",
+      "ticket window",
+      "insurance office",
+      "claims office",
+      "permit office",
+      "workstation*",
+      "server room",
+      "data center",
+      "call center",
+      "mail room",
+      "mailroom",
+      "copy room",
+      "typing pool"
+    ],
+    "jokes": [
+      "paperwork",
+      "bureaucra*",
+      "red tape",
+      "in triplicate",
+      "rubber stamp*",
+      "timesheet*",
+      "time card*",
+      "memo",
+      "memos",
+      "inbox",
+      "filing cabinet*",
+      "desk job",
+      "office job",
+      "middle manager*",
+      "middle management",
+      "unpaid overtime",
+      "clerk*",
+      "receptionist*",
+      "performance review*",
+      "human resources",
+      "hr department",
+      "expense report*",
+      "expense claim*",
+      "per diem",
+      "travel expense*",
+      "receipts",
+      "quarterly report*",
+      "tps report*",
+      "staff meeting",
+      "stand-up meeting*",
+      "standup meeting*",
+      "team building",
+      "office politics",
+      "org chart",
+      "requisition form*",
+      "approval form*",
+      "fill out",
+      "pencil pusher*",
+      "spreadsheet*",
+      "sticky note*",
+      "reply all",
+      "out of office",
+      "annual leave",
+      "dress code",
+      "casual friday",
+      "water cooler"
+    ]
+  }
+}

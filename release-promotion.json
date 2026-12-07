@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.63",
-  "buildId": "a0148b6b46cabbb6397707c6b7f0b48b551624b0da0abf8e44d4e462d940567e",
+  "version": "1.0.0-rc.64",
+  "buildId": "312a40f50f5c072cda147c046625366200c2bededbe4c187f38245153644e1e5",
   "artifact": {
-    "runId": 47833316190,
-    "id": 16065989624,
-    "name": "tracetoon-candidate-36bb376307fcefab41b68fd4d710d02f0fdf5cc9-attempt-1",
-    "digest": "sha256:f87877feffe7de16b22eae65b59683e6c87386f14b1229fae058d80899633ccd"
+    "runId": 47876224565,
+    "id": 16086620874,
+    "name": "tracetoon-candidate-59e765bb5d6c6a711a27f557536b3a5f965f7771-attempt-1",
+    "digest": "sha256:db18c260768eea3a69c9b15618dc1a51c78edea6ccd363b86864445b35b7d983"
   },
   "expected": {
-    "manifestSha256": "cccd86ce49af44f19b1ae50409312207ae0dfbaf0f197e10f15f005cfb6382a0",
-    "checksumsSha256": "7d69888d4c51b52c18720e323d3505ea4aec1a33c2965516ecf67888c810c537",
-    "windowsSha256": "6e9ebd6cfcd4cee1bdb44f71d1467a5620276c73210c8b844b909a085de24a50",
-    "bundleSha256": "27d20be92afd98880ccb6a802228f6b649dfa0cff320b3754703c5c331bb7234"
+    "manifestSha256": "b7e61fc1057a569cad74fe4ff1d4f3f2d642c80ac8ca781c127ed3b511c7b42c",
+    "checksumsSha256": "6af4330dffcd4a11d76e6677d104a87033455a5d8c2b10f48f7cf291c1a8e230",
+    "windowsSha256": "898cdd6ebf5efb0aa8aa7beb92966f3b962d4798261aa869ce3265c0580fe35c",
+    "bundleSha256": "6770062f5a71b0c9cb5a419d404e2e2717d1922817c39a430c25c72677225a74"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-07T13:56:10.000Z",
-    "reason": "The user asked for rc.63 to carry only the fix for the Claude plugin directory's rejection of rc.62, built from rc.62 so no other change ships before the review passes. The release carries 1 pull request merged since v1.0.0-rc.62: Claude directory package: point to no MCP server it doesn't declare (#297). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-07T17:28:58.000Z",
+    "reason": "The user asked to release the twelve genre packages that the human review voted ready (\"we hit the bar to ship these themes. go ahead and commit, merge, and release this work\"), as 1.0.0-rc.64 after the rc.63 plugin fix. The release carries 15 pull requests merged since v1.0.0-rc.63: test(genres): hold every genre package to the same content rules (#293); genres: ship the developer-humor package and add it to the rotation (#298); Add the superhero genre package (B and C-tier heroes) and mark it ready (#299); Add the anime-shounen genre package and put it in the rotation (#300); Anime magical girls: a full genre package, voted ready and in the rotation (#301); genres: ship the fantasy-quest package and add it to the genre rotation (#302); genres: ship the cyberpunk package and keep rotation tests independent of which genres are ready (#303); genres(noir-detective): ship the noir detective package and make rotation tests genre-count independent (#304); genres: ship the caper package (spy and heist) as a ready genre (#305); genres: ship the retro-rpg package and add it to the rotation (#306); Pirates genre: a lighter package for a weight-0.5 genre, ready for the rotation (#307); genres(wild-west): ship the western package and add it to the rotation (#308); Wasteland: a lighter post-apocalyptic genre package, voted ready for the rotation (#309); Release 1.0.0-rc.62 (#296); Claude directory package: point to no MCP server it doesn't declare (#297, already released in rc.63). The genres were judged by a human review of candidate comic pages, not by a comicbench round, and the retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {

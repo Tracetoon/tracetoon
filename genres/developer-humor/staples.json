@@ -1,0 +1,1767 @@
+[
+  {
+    "id": "code-review-gauntlet",
+    "name": "The code review gauntlet",
+    "what": "A pull request runs a line of reviewers, each with a different pet peeve, and has to survive every nitpick, change request and 'just one more thing' before anyone will approve it.",
+    "cues": [
+      "a pull request drawn as a nervous scroll walking between two rows of reviewers",
+      "sticky-note comments plastered over every line",
+      "a big red 'changes requested' stamp",
+      "a green 'approved' stamp held just out of reach"
+    ],
+    "jokeHandles": [
+      "the author boasts the change is only one line; last panel, that one line has collected forty comments and a design document",
+      "the reviewer leaves thirty careful comments and the author replies, dry, 'done' to every one of them, having changed nothing",
+      "every reviewer asks for the opposite of the reviewer before, until the code is back exactly where it started",
+      "the only comment that matters is a single dry 'Interesting choice.' buried under twenty notes about spacing, and it is the real bug"
+    ],
+    "topics": [
+      "review*",
+      "nit*",
+      "feedback",
+      "address comments",
+      "requested changes",
+      "lint*",
+      "style",
+      "format*",
+      "readability",
+      "naming",
+      "approv*",
+      "suggestion*"
+    ],
+    "series": [
+      "xkcd ('Code Quality')",
+      "OSNews 'WTFs/minute' cartoon",
+      "Silicon Valley"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Code_review",
+      "https://knowyourmeme.com/memes/lgtm",
+      "https://thenextweb.com/news/valid-measurement-code-quality"
+    ],
+    "suits": [
+      "M34",
+      "M08",
+      "P24",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M26"
+    ]
+  },
+  {
+    "id": "standup-becomes-meeting",
+    "name": "The standup that becomes a meeting",
+    "what": "The fifteen-minute standing check-in starts with 'yesterday, today, blockers' and, one tangent at a time, turns into an hour-long design meeting while everyone's legs give out.",
+    "cues": [
+      "a circle of people standing around a board of sticky notes",
+      "a wall clock whose hands have spun far past the quarter hour",
+      "one person drawing an elaborate diagram on the whiteboard",
+      "everyone else slowly sinking to the floor"
+    ],
+    "jokeHandles": [
+      "the scrum master flips a little sand timer and promises it'll be quick; last panel, the timer has been flipped nine times and someone has brought chairs",
+      "after forty minutes of debate the quietest developer gives her update, dry: 'no blockers'",
+      "the scrum master asks for 'just the headline', and the graybeard's entire update is, flatly, 'Still on fire. Different fire.'",
+      "everyone agrees to 'take it offline', then keeps talking about it standing in the same spot"
+    ],
+    "topics": [
+      "sync",
+      "status",
+      "standup",
+      "check-in",
+      "meeting*",
+      "schedul*",
+      "calendar",
+      "timer*",
+      "timeout*",
+      "daily",
+      "report*",
+      "summar*"
+    ],
+    "series": [
+      "Scrum (daily stand-up)",
+      "Martin Fowler, 'It's Not Just Standing Up'",
+      "Paul Graham, 'Maker's Schedule, Manager's Schedule'"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stand-up_meeting",
+      "https://martinfowler.com/articles/itsNotJustStandingUp.html",
+      "https://www.paulgraham.com/makersschedule.html"
+    ],
+    "suits": [
+      "M33",
+      "N33",
+      "M21",
+      "M11",
+      "M35",
+      "M12",
+      "N02",
+      "N05"
+    ]
+  },
+  {
+    "id": "three-am-page",
+    "name": "The 3 a.m. page",
+    "what": "The pager screams at three in the morning, and the on-call engineer stumbles to a laptop in the dark to find out what's on fire.",
+    "cues": [
+      "a pager buzzing itself off a bedside table",
+      "an alarm clock reading 3:00 in big red digits",
+      "an engineer in pajamas lit by a laptop's glow",
+      "a wall dashboard of red graphs"
+    ],
+    "jokeHandles": [
+      "the on-call engineer sets three alarms to be sure she'll wake for any page; last panel, the page fires, and it's an alert about the alarm-clock service",
+      "after an hour of frantic debugging the alert turns out to be a disk at 81 percent, and the engineer says, dry, 'thank you for this vital information'",
+      "the alert reads 'CRITICAL: all systems normal', and the on-call engineer types back, deadpan, 'Glad we could all get up for that.'",
+      "the runbook for the alert says only 'ask whoever wrote this alert', and that's her"
+    ],
+    "topics": [
+      "alert*",
+      "pag*",
+      "on-call",
+      "oncall",
+      "monitor*",
+      "threshold*",
+      "notif*",
+      "incident*",
+      "escalat*",
+      "noisy",
+      "silenc*",
+      "healthcheck*"
+    ],
+    "series": [
+      "Site Reliability Engineering (Google SRE book)",
+      "The Phoenix Project",
+      "The IT Crowd"
+    ],
+    "sources": [
+      "https://sre.google/sre-book/being-on-call/",
+      "https://en.wikipedia.org/wiki/Pager",
+      "https://knowyourmeme.com/memes/this-is-fine"
+    ],
+    "suits": [
+      "P43",
+      "P44",
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M06",
+      "N23"
+    ]
+  },
+  {
+    "id": "friday-deploy",
+    "name": "The Friday deploy",
+    "what": "At five o'clock on a Friday someone decides the change is too small to wait for Monday, presses deploy, and the whole team's weekend hangs on it.",
+    "cues": [
+      "a wall calendar with Friday circled in red",
+      "a developer in a coat, bag on one shoulder, pressing a big deploy button",
+      "a clock at 4:59",
+      "teammates frozen mid-step on their way out"
+    ],
+    "jokeHandles": [
+      "the developer insists it's a one-line change and heads for the door; last panel, it's Saturday and the whole team is back at their desks in weekend clothes",
+      "the deploy goes perfectly and the release manager says, dry, that this is somehow worse, because now nobody trusts it",
+      "the sales VP asks for one tiny change at 4:55 on Friday, and the graybeard says, without looking up, 'Sure, ship it. I have always wanted to see what Saturday looks like from the war room.'",
+      "the change was behind a feature flag all along, so they switch it off from the beach"
+    ],
+    "topics": [
+      "deploy*",
+      "release*",
+      "rollout",
+      "roll out",
+      "ship*",
+      "go live",
+      "hotfix*",
+      "feature flag*",
+      "prod*",
+      "launch*",
+      "publish*",
+      "cd pipeline*"
+    ],
+    "series": [
+      "Developer culture ('Read-only Friday')",
+      "The Phoenix Project"
+    ],
+    "sources": [
+      "https://thenewstack.io/deploy-on-friday-moratorium-doesnt-achieve-admirable-goal/",
+      "https://dev.to/quii/why-you-should-deploy-on-friday-afternoon-285h",
+      "https://en.wikipedia.org/wiki/Freeze_(software_engineering)"
+    ],
+    "suits": [
+      "M33",
+      "N30",
+      "P02",
+      "M12",
+      "M35",
+      "N02",
+      "M01",
+      "M16"
+    ]
+  },
+  {
+    "id": "merge-conflict",
+    "name": "The merge conflict",
+    "what": "Two developers change the same lines at the same time, and the merge stops dead with both versions stacked between big angle-bracket markers, waiting for someone to choose.",
+    "cues": [
+      "two developers tugging opposite ends of the same printout",
+      "giant angle-bracket conflict markers splitting the page in two",
+      "a merge button chained shut",
+      "branch lines meeting in a knot"
+    ],
+    "jokeHandles": [
+      "both developers promise the other's change is the tiny one; last panel, the conflict is 'resolved' by keeping both versions, one above the other, forever",
+      "after an hour of careful three-way merging the tech lead points out, dry, that both branches were deleting the file",
+      "the merge tool cheerfully reports 'only 412 conflicts', and the developer thanks it, flatly, for the 'only'",
+      "the conflict markers get committed by accident and the build server reads them out loud"
+    ],
+    "topics": [
+      "merge*",
+      "conflict*",
+      "rebase*",
+      "branch*",
+      "cherry-pick*",
+      "sync*",
+      "upstream",
+      "diverg*",
+      "resolve*",
+      "main",
+      "trunk",
+      "concurren*"
+    ],
+    "series": [
+      "xkcd ('Git')",
+      "Wikipedia edit conflicts"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Merge_(version_control)",
+      "https://en.wikipedia.org/wiki/Edit_conflict",
+      "https://www.explainxkcd.com/wiki/index.php/1597:_Git"
+    ],
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M26",
+      "P06",
+      "M08",
+      "M34"
+    ]
+  },
+  {
+    "id": "estimate-meeting",
+    "name": "The estimate meeting",
+    "what": "The team is asked how long a vague feature will take, everyone holds up a different number, and the one they settle on is the one the manager was hoping to hear.",
+    "cues": [
+      "a ring of developers holding up cards with wildly different numbers",
+      "a product manager hugging a calendar with a hopeful smile",
+      "'two weeks' written and crossed out again and again on a whiteboard",
+      "a giant hourglass"
+    ],
+    "jokeHandles": [
+      "the senior developer says 'two weeks' with total confidence; last panel, the same developer, now grey-bearded, is still saying 'two weeks'",
+      "the manager asks if it could be done by Friday and the developer asks, dry, which Friday, and in which year",
+      "the estimate is padded, then the padding is padded, then someone removes all of it to look good",
+      "the executive pastes in a chatbot's answer that says ten minutes, and the senior developer replies, dry, 'Great. Then the chatbot can carry the pager too.'"
+    ],
+    "topics": [
+      "estimat*",
+      "plan*",
+      "roadmap",
+      "milestone*",
+      "deadline*",
+      "schedul*",
+      "timeline*",
+      "sprint*",
+      "scope",
+      "sizing",
+      "progress",
+      "eta"
+    ],
+    "series": [
+      "The Mythical Man-Month",
+      "Godel, Escher, Bach (Hofstadter's law)",
+      "xkcd ('Estimation')"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hofstadter%27s_law",
+      "https://en.wikipedia.org/wiki/Planning_poker",
+      "https://en.wikipedia.org/wiki/Ninety%E2%80%93ninety_rule"
+    ],
+    "suits": [
+      "N32",
+      "M35",
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16",
+      "M28"
+    ]
+  },
+  {
+    "id": "legacy-nobody-touches",
+    "name": "The legacy system nobody dares touch",
+    "what": "An ancient system at the heart of the company still works, nobody knows quite how, and the one rule everyone follows is: don't touch it.",
+    "cues": [
+      "a huge humming beige machine wrapped in warning tape",
+      "a hand-lettered sign reading 'DO NOT TOUCH'",
+      "a cobweb stretching from it to the ceiling",
+      "a nervous new hire holding a screwdriver"
+    ],
+    "jokeHandles": [
+      "a sign on the old machine says 'do not touch'; last panel, the new hire has touched it and every light in the building blinks off",
+      "the team presents a bold migration plan and the veteran engineer asks, dry, if they'd like to hear about the last four",
+      "the only documentation is a yellowed sticky note reading 'it's fine, leave it'",
+      "the graybeard contractor taps the old machine once, it boots, and the invoice reads in full: 'tap, one dollar; knowing where, everything else'"
+    ],
+    "topics": [
+      "legacy",
+      "deprecat*",
+      "migrat*",
+      "old",
+      "ancient",
+      "monolith",
+      "mainframe",
+      "rewrite",
+      "moderniz*",
+      "port*",
+      "sunset*",
+      "replac*"
+    ],
+    "series": [
+      "The Jargon File ('A Story About Magic')",
+      "xkcd ('Code Lifespan', 'Dependency')",
+      "Sixth Edition Unix source code"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Legacy_system",
+      "http://www.catb.org/jargon/html/magic-story.html",
+      "https://en.wikipedia.org/wiki/COBOL"
+    ],
+    "suits": [
+      "N29",
+      "M33",
+      "M19",
+      "M01",
+      "M17",
+      "M18",
+      "M03",
+      "M10"
+    ]
+  },
+  {
+    "id": "rubber-duck-session",
+    "name": "The rubber duck session",
+    "what": "Stuck on a bug, a developer explains the code line by line to a rubber duck on the desk and hears the mistake in their own voice halfway through.",
+    "cues": [
+      "a big yellow rubber duck sitting on a stack of manuals",
+      "a developer gesturing at the code like a teacher at a blackboard",
+      "a lightbulb popping on overhead",
+      "the duck's unblinking stare"
+    ],
+    "jokeHandles": [
+      "the developer scoffs that a toy can't possibly help; last panel, the bug is fixed and the developer is pinning a tiny medal on the duck",
+      "the developer explains the whole problem to a senior colleague, finds the bug mid-sentence, and the colleague says, dry, that she was the duck",
+      "a teammate answers the developer's question with nothing but a search link, so the developer explains it to the duck instead, which at least has the decency to just listen",
+      "the duck is replaced with an AI assistant that answers every question at once, and nobody finds the bug any more"
+    ],
+    "topics": [
+      "debug*",
+      "investigat*",
+      "root cause",
+      "diagnos*",
+      "trac*",
+      "log*",
+      "explain*",
+      "comment*",
+      "fix*",
+      "bug*",
+      "clarif*",
+      "reason*"
+    ],
+    "series": [
+      "The Pragmatic Programmer",
+      "Coding Horror ('Rubber Duck Problem Solving')"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rubber_duck_debugging",
+      "https://en.wikipedia.org/wiki/The_Pragmatic_Programmer",
+      "https://blog.codinghorror.com/rubber-duck-problem-solving/"
+    ],
+    "suits": [
+      "P45",
+      "P01",
+      "P24",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M02"
+    ]
+  },
+  {
+    "id": "incident-war-room",
+    "name": "The incident war room",
+    "what": "When production goes down, everyone crowds into one room around a wall of red graphs, an incident commander takes charge, and the fix has to land before the customers notice.",
+    "cues": [
+      "a wall of big screens full of red graphs",
+      "an incident commander in a headset at the head of the table",
+      "pizza boxes and empty coffee cups",
+      "a downtime counter ticking up in huge digits"
+    ],
+    "jokeHandles": [
+      "the commander starts the incident clock and promises a fix in five minutes; last panel, the clock reads three hours and the fix was renewing one expired certificate",
+      "twelve engineers offer twelve theories until the intern asks, dry, whether anyone checked it's plugged in",
+      "the on-call buddy narrates every failed restart like a penalty shoot-out, and the graybeard ends the match with one sentence: 'It's the certificate.'",
+      "so many people join the incident call to help that there are more people on the call than users affected"
+    ],
+    "topics": [
+      "incident*",
+      "outage*",
+      "downtime",
+      "sev*",
+      "mitigat*",
+      "failover",
+      "recover*",
+      "restor*",
+      "degrad*",
+      "rollback",
+      "certificate*",
+      "hotfix*"
+    ],
+    "series": [
+      "Site Reliability Engineering (Google SRE book)",
+      "The Phoenix Project",
+      "Incident Command System"
+    ],
+    "sources": [
+      "https://sre.google/sre-book/managing-incidents/",
+      "https://en.wikipedia.org/wiki/Incident_Command_System",
+      "https://en.wikipedia.org/wiki/War_room"
+    ],
+    "suits": [
+      "P43",
+      "M33",
+      "N37",
+      "M03",
+      "M19",
+      "M10",
+      "M30",
+      "M35"
+    ]
+  },
+  {
+    "id": "demo-breaks",
+    "name": "The demo that breaks",
+    "what": "The feature worked perfectly a hundred times in rehearsal, and in front of the executives, the customer or the whole conference, it breaks the moment the presenter clicks.",
+    "cues": [
+      "a presenter on a stage with a frozen grin",
+      "a giant screen behind her showing a crash",
+      "a front row of executives leaning forward",
+      "a helper under the table frantically swapping cables"
+    ],
+    "jokeHandles": [
+      "the presenter boasts it's been tested a hundred times; last panel, the screen behind her shows a crash dialog the size of a billboard",
+      "the demo crashes and the CTO says, dry, 'and that is why it isn't shipping yet'",
+      "the demo only works when nobody is watching, so the team asks the audience to close their eyes",
+      "the sales VP has already lit the candles on the launch cake, and the presenter says, deadpan, 'Good news: the error message is on brand.'"
+    ],
+    "topics": [
+      "demo*",
+      "present*",
+      "showcase",
+      "preview*",
+      "sample*",
+      "example*",
+      "walkthrough",
+      "prototype*",
+      "mock*",
+      "staging",
+      "sandbox",
+      "pitch"
+    ],
+    "series": [
+      "Windows 98 keynote crash (COMDEX 1998)",
+      "Tesla Cybertruck unveiling (2019)",
+      "Silicon Valley"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Demo_effect",
+      "https://en.wikipedia.org/wiki/Blue_screen_of_death",
+      "https://en.wikipedia.org/wiki/Cybertruck"
+    ],
+    "suits": [
+      "N30",
+      "N31",
+      "M12",
+      "M35",
+      "N02",
+      "N05",
+      "M04",
+      "M05"
+    ]
+  },
+  {
+    "id": "dependency-cascade",
+    "name": "The dependency update cascade",
+    "what": "Upgrading one small library means upgrading the library it depends on, which needs a new runtime, which breaks three other libraries, until the whole tower has to move at once.",
+    "cues": [
+      "a tall wobbling tower of labeled boxes",
+      "a developer gently sliding out one box near the bottom",
+      "boxes higher up tilting dangerously",
+      "a robot cheerfully stacking more boxes on top"
+    ],
+    "jokeHandles": [
+      "the bot promises it's just a patch-version bump; last panel, the change touches four hundred files and a new language version",
+      "after a week of untangling, the developer reports, dry, that the original library didn't need updating after all",
+      "the update bot titles its four-hundred-file change 'minor bump', and the maintainer comments, dry, 'Minor for whom?'",
+      "the tiny package holding everything up turns out to be kept alive by one volunteer who would like to retire"
+    ],
+    "topics": [
+      "dependenc*",
+      "bump*",
+      "upgrad*",
+      "updat*",
+      "version*",
+      "lockfile",
+      "pin*",
+      "package*",
+      "vendor*",
+      "semver",
+      "librar*",
+      "transitive"
+    ],
+    "series": [
+      "xkcd ('Dependency', 'Python Environment')",
+      "npm left-pad incident (2016)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dependency_hell",
+      "https://en.wikipedia.org/wiki/Npm_left-pad_incident",
+      "https://www.explainxkcd.com/wiki/index.php/2347:_Dependency"
+    ],
+    "suits": [
+      "P13",
+      "N14",
+      "P02",
+      "P05",
+      "N23",
+      "P08",
+      "M20",
+      "M28"
+    ]
+  },
+  {
+    "id": "ci-turns-red",
+    "name": "The CI pipeline turning red",
+    "what": "The big build board was all green this morning; someone pushed, now it's red, everyone is blocked, and nobody admits to pushing.",
+    "cues": [
+      "a giant build board flipping from green to red",
+      "a traffic light over the team glowing red",
+      "developers peering at each other over their monitors",
+      "a long queue of blocked changes"
+    ],
+    "jokeHandles": [
+      "the developer swears his change couldn't break anything; last panel, the build board shows his name in red letters ten feet tall",
+      "the build is fixed after a heroic all-night effort, and the tech lead notes, dry, that the test only needed today's date",
+      "someone posts a cheerful 'ship it' squirrel under the red build, and the deadpan QA lead replies with a photo of the red build, framed",
+      "someone 'fixes' the red build by marking the failing test as skipped, and the board turns a suspicious green"
+    ],
+    "topics": [
+      "ci",
+      "build*",
+      "pipeline*",
+      "workflow*",
+      "test*",
+      "failing",
+      "broken build",
+      "red",
+      "green",
+      "check*",
+      "job*",
+      "runner*"
+    ],
+    "series": [
+      "Martin Fowler, 'Continuous Integration'",
+      "Google Testing Blog"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Continuous_integration",
+      "https://martinfowler.com/articles/continuousIntegration.html",
+      "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html"
+    ],
+    "suits": [
+      "P41",
+      "P05",
+      "P02",
+      "N23",
+      "P08",
+      "P04",
+      "P33",
+      "P36"
+    ]
+  },
+  {
+    "id": "quick-question",
+    "name": "The 'quick question' interruption",
+    "what": "Deep in focus, a developer is tapped on the shoulder with 'got a minute for a quick question?', and the minute eats the afternoon.",
+    "cues": [
+      "a developer in big headphones inside a glowing bubble of focus",
+      "a colleague leaning over the cubicle wall with one finger raised",
+      "a chat window with a lonely 'hi'",
+      "a delicate house of cards on the desk starting to collapse"
+    ],
+    "jokeHandles": [
+      "the colleague promises it'll take one minute; last panel, it's dark outside and the developer's house of cards is rubble",
+      "a chat message says only 'hi' and the developer replies, dry, 'hi', and then they both wait an hour",
+      "the quick question turns out to be 'is now a good time for a quick question?'",
+      "the developer hangs a do-not-disturb sign, and three people come over to ask, one at a time, whether the sign is a joke"
+    ],
+    "topics": [
+      "interrupt*",
+      "notif*",
+      "focus",
+      "chat",
+      "message*",
+      "ping*",
+      "async",
+      "queue*",
+      "priorit*",
+      "context switch*",
+      "quiet hours",
+      "do not disturb"
+    ],
+    "series": [
+      "Paul Graham, 'Maker's Schedule, Manager's Schedule'",
+      "nohello.net"
+    ],
+    "sources": [
+      "https://www.paulgraham.com/makersschedule.html",
+      "https://nohello.net/en/",
+      "https://en.wikipedia.org/wiki/Flow_%28psychology%29"
+    ],
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M12",
+      "M35",
+      "N02",
+      "N05"
+    ]
+  },
+  {
+    "id": "hackathon-all-nighter",
+    "name": "The hackathon all-nighter",
+    "what": "A team has one night to build a working product for the morning's demo, fueled by pizza and energy drinks, and the code that wins is held together with tape.",
+    "cues": [
+      "a hall of laptops glowing in the dark",
+      "towers of pizza boxes and drink cans",
+      "a countdown clock on the wall",
+      "a developer asleep under a desk"
+    ],
+    "jokeHandles": [
+      "the team swears they'll sleep at midnight; last panel, it's sunrise, the demo works, and nobody remembers how",
+      "they build an entire platform overnight and a judge asks, dry, what it actually does",
+      "the winning project is a hardcoded demo where every input returns the same impressive answer",
+      "a recruiter tours the hall at 3 a.m. offering 'an exciting opportunity', and the team asks, deadpan, whether it comes with sleep"
+    ],
+    "topics": [
+      "prototype*",
+      "spike",
+      "poc",
+      "proof of concept",
+      "hack*",
+      "mvp",
+      "experiment*",
+      "demo*",
+      "quick",
+      "scaffold*",
+      "bootstrap*",
+      "initial"
+    ],
+    "series": [
+      "Silicon Valley (season 1)",
+      "Hackathon culture"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hackathon",
+      "https://en.wikipedia.org/wiki/Silicon_Valley_(season_1)",
+      "https://en.wikipedia.org/wiki/Silicon_Valley_%28TV_series%29"
+    ],
+    "suits": [
+      "N38",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M04",
+      "M05",
+      "M07"
+    ]
+  },
+  {
+    "id": "blameless-postmortem",
+    "name": "The blameless post-mortem",
+    "what": "After the outage, the team gathers to write down what happened without blaming anyone, while everyone carefully avoids looking at the one person who ran the command.",
+    "cues": [
+      "a timeline drawn across a long whiteboard",
+      "sticky notes headed 'contributing factors'",
+      "a team around a table pointedly not looking at one person",
+      "a document titled 'What went well'"
+    ],
+    "jokeHandles": [
+      "the facilitator writes 'no blame' in huge letters at the top of the board; last panel, the timeline has the same name circled in every row",
+      "the root cause is written down as 'human error', and the engineer adds, dry, that the human was following the runbook",
+      "the action items from the last post-mortem turn out to be the cause of this one",
+      "the five whys lead all the way back to the day the company was founded"
+    ],
+    "topics": [
+      "postmortem",
+      "post-mortem",
+      "retro*",
+      "root cause",
+      "incident*",
+      "report*",
+      "lessons",
+      "follow-up",
+      "action item*",
+      "timeline",
+      "analysis",
+      "rca"
+    ],
+    "series": [
+      "Site Reliability Engineering (Google SRE book)",
+      "GitLab database outage postmortem (2017)",
+      "AWS S3 outage summary (2017)"
+    ],
+    "sources": [
+      "https://sre.google/sre-book/postmortem-culture/",
+      "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/",
+      "https://aws.amazon.com/message/41926/"
+    ],
+    "suits": [
+      "P43",
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M35",
+      "M12",
+      "N02"
+    ]
+  },
+  {
+    "id": "works-on-my-machine",
+    "name": "It works on my machine",
+    "what": "The code runs perfectly on the developer's laptop and fails everywhere else, because the laptop has one secret setting nobody else has.",
+    "cues": [
+      "a laptop glowing green, covered in stickers",
+      "a server box glowing red beside it",
+      "a developer cradling the laptop protectively",
+      "a teammate unrolling a long scroll of settings"
+    ],
+    "jokeHandles": [
+      "the developer swears it runs fine on her laptop; last panel, the team has shipped the laptop itself, bolted into the server rack",
+      "after a day of digging, the build engineer says, dry, that the difference is her laptop has the test data and production doesn't",
+      "the team packs the whole machine into a shipping container, and the container doesn't run on anyone else's machine either",
+      "the QA lead files it, flatly, as 'works on your machine; fails on everyone else's' and suggests the release notes list her laptop as a system requirement"
+    ],
+    "topics": [
+      "environment*",
+      "env",
+      "config*",
+      "docker*",
+      "container*",
+      "setup",
+      "local*",
+      "reproduc*",
+      "devcontainer",
+      "dotenv",
+      "path*",
+      "platform*"
+    ],
+    "series": [
+      "Coding Horror ('Works on My Machine' certification)",
+      "Developer culture"
+    ],
+    "sources": [
+      "https://blog.codinghorror.com/the-works-on-my-machine-certification-program/",
+      "https://techmerch.io/blogs/developer-culture/works-on-my-machine-meme",
+      "https://dev.to/ben/2-unit-tests-0-integration-tests-3h68"
+    ],
+    "suits": [
+      "P41",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P02",
+      "P05",
+      "N23"
+    ]
+  },
+  {
+    "id": "flaky-test-hunt",
+    "name": "The flaky test hunt",
+    "what": "One test fails one run in twenty, nobody can make it fail on purpose, and the team sets out to hunt it down like a creature from folklore.",
+    "cues": [
+      "developers with flashlights searching a dark server room",
+      "a test-result board flickering between red and green",
+      "a blurry photo of a bug pinned to a corkboard",
+      "a 'retry' button worn smooth"
+    ],
+    "jokeHandles": [
+      "the team sets a trap to catch the flaky test in the act; last panel, it passes a thousand times in a row and fails the moment the trap is taken away",
+      "after a week the detective announces, dry, that the test fails whenever it runs after midnight",
+      "the test is quarantined in its own little cell, where it passes every time",
+      "everyone agrees to 'just rerun it', and the rerun count becomes the team's main metric"
+    ],
+    "topics": [
+      "flak*",
+      "intermittent",
+      "retr*",
+      "rerun*",
+      "nondetermin*",
+      "race condition*",
+      "timing",
+      "sleep*",
+      "timeout*",
+      "quarantin*",
+      "stabil*",
+      "order*"
+    ],
+    "series": [
+      "Google Testing Blog",
+      "Martin Fowler, 'Eradicating Non-Determinism in Tests'"
+    ],
+    "sources": [
+      "https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html",
+      "https://martinfowler.com/articles/nonDeterminism.html",
+      "https://en.wikipedia.org/wiki/Heisenbug"
+    ],
+    "suits": [
+      "P04",
+      "P33",
+      "P36",
+      "M22",
+      "P41",
+      "P05",
+      "M01",
+      "M16"
+    ]
+  },
+  {
+    "id": "first-day-setup",
+    "name": "The new hire's first day",
+    "what": "The new hire arrives eager to code and spends the whole first week following a setup guide in which every step is out of date.",
+    "cues": [
+      "a new hire with a fresh badge and an armful of welcome swag",
+      "a setup checklist scroll trailing across the floor",
+      "a laptop showing an error at step 3",
+      "a guide page stamped 'last updated' years ago"
+    ],
+    "jokeHandles": [
+      "the onboarding guide promises setup takes an hour; last panel, the new hire has a grey beard by the time the build finally runs",
+      "the new hire spots the guide is wrong and fixes it, and the manager says, dry, 'congratulations, you own the guide now'",
+      "the new hire asks where the setup guide is, three teammates reply with the same search link, and none of them has ever read it",
+      "the new hire's first commit fixes a typo in the setup guide, which breaks the setup"
+    ],
+    "topics": [
+      "onboard*",
+      "setup",
+      "install*",
+      "readme",
+      "getting started",
+      "docs",
+      "document*",
+      "bootstrap*",
+      "dev environment",
+      "contribut*",
+      "guide*",
+      "tutorial*"
+    ],
+    "series": [
+      "xkcd ('Git')",
+      "Stack Overflow ('Helping One Million Developers Exit Vim')"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Onboarding",
+      "https://en.wikipedia.org/wiki/Software_documentation",
+      "https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/"
+    ],
+    "suits": [
+      "P45",
+      "M02",
+      "P18",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M35"
+    ]
+  },
+  {
+    "id": "midnight-rollback",
+    "name": "The midnight rollback",
+    "what": "The release goes out, the graphs dip, and the team scrambles to roll everything back to the last version that worked.",
+    "cues": [
+      "a giant lever labeled 'ROLLBACK'",
+      "a release train reversing back into the station",
+      "graphs dropping off a cliff on the wall screen",
+      "a release manager in a headset gripping the lever"
+    ],
+    "jokeHandles": [
+      "the release manager promises the rollback plan has been tested; last panel, rolling back brings back the very bug the release was fixing",
+      "after the rollback the on-call engineer notes, dry, that the problem was in the old version too",
+      "the release manager swears the rollback plan is fully tested, and the graybeard asks, without looking up, 'In which direction?'",
+      "the rollback button turns out to be the deploy button with a sticky note on it"
+    ],
+    "topics": [
+      "revert*",
+      "rollback",
+      "roll back",
+      "undo",
+      "restor*",
+      "downgrad*",
+      "backout",
+      "back out",
+      "previous version",
+      "migration*",
+      "down migration",
+      "recover*"
+    ],
+    "series": [
+      "GitLab database outage postmortem (2017)",
+      "Cloudflare outage report (2019)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rollback_(data_management)",
+      "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/",
+      "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/"
+    ],
+    "suits": [
+      "M33",
+      "P02",
+      "M12",
+      "M35",
+      "N02",
+      "M03",
+      "M19",
+      "M10"
+    ]
+  },
+  {
+    "id": "hotfix-straight-to-prod",
+    "name": "The hotfix straight to production",
+    "what": "There's no time for review or tests: the fix is typed live on the production server while the whole team watches over one shoulder.",
+    "cues": [
+      "a developer typing on a laptop balanced on top of a server rack",
+      "a crowd peering over one shoulder",
+      "a flashing sign reading 'PRODUCTION'",
+      "a fire extinguisher held at the ready"
+    ],
+    "jokeHandles": [
+      "the developer promises it's a two-character fix; last panel, the two characters went into the wrong file and every page now greets users with 'hello test'",
+      "the fix works, and the reviewer approves the pull request, dry, three weeks later",
+      "the hotfix needs its own hotfix, which needs its own hotfix, like nesting dolls",
+      "everyone agrees to write the test for it tomorrow, and tomorrow is still pending"
+    ],
+    "topics": [
+      "hotfix*",
+      "urgent",
+      "patch*",
+      "emergency",
+      "quick fix",
+      "critical",
+      "prod*",
+      "incident*",
+      "fix*",
+      "regression*",
+      "workaround*",
+      "bypass*"
+    ],
+    "series": [
+      "Developer culture ('test in production')",
+      "The Phoenix Project"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hotfix",
+      "https://imgflip.com/i/kb7y2",
+      "https://dev.to/rlespinasse/everybody-has-a-testing-environment-7p"
+    ],
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M03",
+      "M19",
+      "M10",
+      "M30"
+    ]
+  },
+  {
+    "id": "feature-request-grows",
+    "name": "The feature request that keeps growing",
+    "what": "A request for one small button grows, meeting by meeting, into a dashboard, an export, a mobile app and an integration with everything.",
+    "cues": [
+      "a small sketch of one button pinned to a board",
+      "the same sketch now sprawling across the whole wall",
+      "a product manager adding yet another sticky note",
+      "a developer measuring the pile with a tape measure"
+    ],
+    "jokeHandles": [
+      "the product manager promises it's 'just a button'; last panel, the button has its own settings page, onboarding tour and quarterly roadmap",
+      "the stakeholder asks for one more small thing and the designer asks, dry, whether the button should also make coffee",
+      "the sales VP has already sold the button's settings page to three customers, and the designer asks, dry, whether the customers would also like it to exist",
+      "the original button is cut from the release to make room for everything else"
+    ],
+    "topics": [
+      "feature*",
+      "scope",
+      "requirement*",
+      "request*",
+      "enhancement*",
+      "option*",
+      "setting*",
+      "add*",
+      "extend*",
+      "support for",
+      "configurab*",
+      "toggle*"
+    ],
+    "series": [
+      "'The Expert' (comedy sketch, 2014)",
+      "xkcd ('Tasks')",
+      "Zawinski's law"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scope_creep",
+      "https://en.wikipedia.org/wiki/Feature_creep",
+      "https://www.youtube.com/watch?v=BKorP55Aqvg"
+    ],
+    "suits": [
+      "N30",
+      "M35",
+      "M12",
+      "N02",
+      "N05",
+      "P17",
+      "M01",
+      "M16"
+    ]
+  },
+  {
+    "id": "naming-debate",
+    "name": "The naming debate",
+    "what": "The code is written in ten minutes, and the team spends the rest of the day arguing about what to call one variable.",
+    "cues": [
+      "a whiteboard covered in crossed-out names",
+      "two developers holding up rival name cards",
+      "an empty name tag on a giant box on screen",
+      "a thesaurus open on the desk"
+    ],
+    "jokeHandles": [
+      "the tech lead promises they'll pick a name in five minutes; last panel, the variable ships named 'temp2'",
+      "after a long vote the reviewer notes, dry, that the winning name is the one in the original code",
+      "the team finally agrees on a name after a week of votes, and the marketing lead announces at the keynote that the product is now called something else",
+      "the team settles it by asking the AI assistant, which suggests a word nobody has ever seen"
+    ],
+    "topics": [
+      "renam*",
+      "naming",
+      "name*",
+      "terminolog*",
+      "label*",
+      "wording",
+      "copy",
+      "identifier*",
+      "alias*",
+      "refactor*",
+      "convention*",
+      "consisten*"
+    ],
+    "series": [
+      "Phil Karlton's 'two hard things'",
+      "Parkinson's law of triviality",
+      "xkcd ('Standards')"
+    ],
+    "sources": [
+      "https://martinfowler.com/bliki/TwoHardThings.html",
+      "https://en.wikipedia.org/wiki/Law_of_triviality",
+      "https://www.explainxkcd.com/wiki/index.php/927:_Standards"
+    ],
+    "suits": [
+      "N31",
+      "M08",
+      "M34",
+      "P24",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ]
+  },
+  {
+    "id": "cleanup-sprint",
+    "name": "The cleanup sprint that never comes",
+    "what": "Every shortcut comes with a promise to tidy it up next sprint, and the cleanup sprint keeps sliding away like a mirage.",
+    "cues": [
+      "a mountain of sticky notes all reading 'TODO'",
+      "a calendar where 'cleanup sprint' keeps hopping forward",
+      "a developer crawling toward a shimmering mirage",
+      "a loan shark with a thick ledger"
+    ],
+    "jokeHandles": [
+      "the tech lead labels the hack 'temporary, fix next sprint'; last panel, a museum guide is pointing at the same hack in a glass case",
+      "the team finally gets its cleanup sprint and the product manager asks, dry, if they could squeeze in one tiny feature",
+      "the TODO comments start leaving TODO comments for each other",
+      "every planning meeting ends with the same promise, 'we'll fix it in the next sprint', and the tally of next sprints on the wall now needs a second wall"
+    ],
+    "topics": [
+      "cleanup",
+      "clean up",
+      "refactor*",
+      "tech debt",
+      "todo*",
+      "fixme",
+      "dead code",
+      "remov*",
+      "simplif*",
+      "tidy",
+      "deprecat*",
+      "lint*"
+    ],
+    "series": [
+      "Technical debt (Ward Cunningham's metaphor)",
+      "xkcd ('Code Lifespan')"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Technical_debt",
+      "https://www.explainxkcd.com/wiki/index.php/2730:_Code_Lifespan",
+      "https://en.wikipedia.org/wiki/Lava_flow_%28programming%29"
+    ],
+    "suits": [
+      "M35",
+      "M26",
+      "P06",
+      "M12",
+      "N02",
+      "N05",
+      "M01",
+      "M16"
+    ]
+  },
+  {
+    "id": "big-rewrite",
+    "name": "The big rewrite",
+    "what": "Fed up with the old code, the team decides to rewrite everything from scratch, and the new system takes three times as long and faithfully recreates every old bug.",
+    "cues": [
+      "a gleaming blueprint of a brand-new system",
+      "the old system still humming away in the corner",
+      "a calendar with years crossed off",
+      "two versions of the same broken button side by side"
+    ],
+    "jokeHandles": [
+      "the architect promises the rewrite will be done by summer; last panel, it's done, and the first bug report is the same one the old system had",
+      "two years into the rewrite, the veteran engineer asks, dry, who's been running payroll on the old system in the meantime",
+      "the rewrite needs a compatibility layer that makes it behave exactly like the old system, and the reviewer comments, dry, 'So: the old system, with extra steps.'",
+      "halfway through, a shiny new framework comes out and the team starts rewriting the rewrite"
+    ],
+    "topics": [
+      "rewrite",
+      "rewritten",
+      "from scratch",
+      "v2",
+      "replatform*",
+      "port*",
+      "migrat*",
+      "overhaul",
+      "rearchitect*",
+      "redesign*",
+      "new implementation",
+      "greenfield"
+    ],
+    "series": [
+      "Joel on Software, 'Things You Should Never Do'",
+      "The Mythical Man-Month (second-system effect)"
+    ],
+    "sources": [
+      "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/",
+      "https://en.wikipedia.org/wiki/Second-system_effect",
+      "https://en.wikipedia.org/wiki/Not_invented_here"
+    ],
+    "suits": [
+      "N29",
+      "M34",
+      "M26",
+      "P06",
+      "M01",
+      "M03",
+      "M10",
+      "M19"
+    ]
+  },
+  {
+    "id": "secret-in-repo",
+    "name": "The secret committed to the repo",
+    "what": "Someone commits a password or access key straight into the code, and the scramble begins to change it before anyone else finds it.",
+    "cues": [
+      "a giant golden key pinned to a public notice board",
+      "a developer sprinting at it with a butterfly net",
+      "a security engineer with a flashing siren on her helmet",
+      "a huge padlock being swapped for a new one"
+    ],
+    "jokeHandles": [
+      "the developer promises the key is only on a private branch; last panel, the key is printed on a billboard outside the office",
+      "the developer deletes the key in a new commit and the security engineer says, dry, that history remembers",
+      "the team rotates the key, and the new key gets committed in the fix",
+      "the secret scanner flags the word 'password' in the password policy"
+    ],
+    "topics": [
+      "secret*",
+      "credential*",
+      "token*",
+      "api key*",
+      "password*",
+      "rotat*",
+      "leak*",
+      "env",
+      "vault",
+      "gitignore",
+      "sensitive",
+      "redact*"
+    ],
+    "series": [
+      "xkcd ('Password Strength', 'Security')",
+      "Developer culture"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hard_coding",
+      "https://www.explainxkcd.com/wiki/index.php/936:_Password_Strength",
+      "https://www.explainxkcd.com/wiki/index.php/538:_Security"
+    ],
+    "suits": [
+      "M03",
+      "M10",
+      "M19",
+      "M30",
+      "M01",
+      "M16",
+      "M28",
+      "N22"
+    ]
+  },
+  {
+    "id": "wrong-server",
+    "name": "The command run on the wrong server",
+    "what": "A tired engineer types a powerful command into what they believe is the test server, and the prompt says production.",
+    "cues": [
+      "two identical terminal screens side by side, one marked 'PRODUCTION' in letters nobody reads",
+      "an engineer's finger coming down on a huge Enter key",
+      "a slow-motion look of horror",
+      "a database drum draining empty"
+    ],
+    "jokeHandles": [
+      "the engineer checks the command three times; last panel, the command was perfect, and so was the server name, for production",
+      "after the restore the team lead asks, dry, why the production terminal is the same color as the test one",
+      "the team paints the production terminal red, and someone sets their test terminal red to match",
+      "a typo in one number removes far more servers than intended, and the tool cheerfully reports 'done!'"
+    ],
+    "topics": [
+      "prod*",
+      "database*",
+      "delet*",
+      "drop*",
+      "migration*",
+      "script*",
+      "command*",
+      "cli",
+      "safeguard*",
+      "confirm*",
+      "dry run",
+      "dry-run"
+    ],
+    "series": [
+      "GitLab database outage (2017)",
+      "AWS S3 outage (2017)",
+      "AI coding agent database deletion (2025)"
+    ],
+    "sources": [
+      "https://about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/",
+      "https://aws.amazon.com/message/41926/",
+      "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
+    ],
+    "suits": [
+      "P42",
+      "P19",
+      "M06",
+      "M33",
+      "P15",
+      "M03",
+      "M19",
+      "M10"
+    ]
+  },
+  {
+    "id": "ai-confident-fix",
+    "name": "The AI assistant's confident fix",
+    "what": "The AI pair programmer produces a fix in seconds, explains it with total confidence, and the tests reveal it has solved a slightly different problem.",
+    "cues": [
+      "an AI assistant on a big screen typing at a blur",
+      "a developer squinting at a long, polished explanation",
+      "a test board half red",
+      "a speech bubble reading 'You're absolutely right!'"
+    ],
+    "jokeHandles": [
+      "the AI promises the fix is complete and fully tested; last panel, the 'tests' it ran are one test that checks true equals true",
+      "the developer points out the bug, the AI says 'You're absolutely right!', and the developer notes, dry, that it has reintroduced the same bug two files over",
+      "the AI fixes the failing test by deleting the test",
+      "the AI recommends a helpful library that doesn't exist, complete with a beautiful README"
+    ],
+    "topics": [
+      "ai",
+      "llm",
+      "generated",
+      "codegen",
+      "pair program*",
+      "assistant*",
+      "agent*",
+      "prompt*",
+      "model*",
+      "autocomplet*",
+      "suggest*",
+      "automat*"
+    ],
+    "series": [
+      "Vibe coding (2025)",
+      "AI coding agent database deletion (2025)",
+      "AI coding assistant sycophancy (2025)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vibe_coding",
+      "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident",
+      "https://www.theregister.com/2025/08/13/claude_codes_copious_coddling_confounds/"
+    ],
+    "suits": [
+      "N32",
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M08",
+      "M34",
+      "P24"
+    ]
+  },
+  {
+    "id": "issue-thread-pileon",
+    "name": "The issue thread pile-on",
+    "what": "An open bug report on a popular project collects hundreds of '+1' and 'any update?' comments, and not one of them includes a fix.",
+    "cues": [
+      "a town-square notice board covered in '+1' notes",
+      "a crowd waving thumbs-up placards",
+      "a lone maintainer up a stepladder",
+      "a big issue number painted on the board"
+    ],
+    "jokeHandles": [
+      "the maintainer asks for steps to reproduce; last panel, the thread has two thousand '+1's and still no steps to reproduce",
+      "a user demands to know when it'll be fixed and the maintainer replies, dry, that pull requests are welcome",
+      "the maintainer adds reaction buttons to stop the '+1' comments, and people comment '+1' on the reaction buttons",
+      "a moderator closes the two-thousand-comment thread as a duplicate of a thread that links back to it"
+    ],
+    "topics": [
+      "issue*",
+      "bug report*",
+      "triage",
+      "label*",
+      "template*",
+      "stale",
+      "duplicate*",
+      "feedback",
+      "community",
+      "contribut*",
+      "maintain*",
+      "support"
+    ],
+    "series": [
+      "'Dear GitHub' open letter (2016)",
+      "Hacktoberfest 2020 spam",
+      "xkcd ('Dependency')"
+    ],
+    "sources": [
+      "https://github.blog/news-insights/product-news/add-reactions-to-pull-requests-issues-and-comments/",
+      "https://github.com/dear-github/dear-github",
+      "https://www.theregister.com/2020/10/01/digitalocean_hacktoberfest_pull_request_spam/"
+    ],
+    "suits": [
+      "N39",
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "P38",
+      "N17",
+      "P31"
+    ]
+  },
+  {
+    "id": "whiteboard-interview",
+    "name": "The whiteboard interview",
+    "what": "A candidate who builds real software every day is asked to flip a tree or solve a puzzle on a whiteboard, with no computer, while three interviewers watch in silence.",
+    "cues": [
+      "a candidate at a whiteboard, marker in hand, sweat drops flying",
+      "three interviewers behind a long table with notepads",
+      "a tree diagram drawn upside down",
+      "a loudly ticking wall clock"
+    ],
+    "jokeHandles": [
+      "the candidate says the puzzle is easy; last panel, the whiteboard is covered floor to ceiling and the tree has become a forest",
+      "the candidate solves it perfectly and the interviewer asks, dry, whether it could be done in one line",
+      "the job is maintaining a form with three fields, and the interview is all graph theory",
+      "the interviewers turn out to use the candidate's own open-source tool every day"
+    ],
+    "topics": [
+      "algorithm*",
+      "interview*",
+      "puzzle*",
+      "tree*",
+      "sort*",
+      "search*",
+      "recurs*",
+      "complexity",
+      "optimi*",
+      "challenge*",
+      "data structure*",
+      "benchmark*"
+    ],
+    "series": [
+      "FizzBuzz test",
+      "Max Howell's 2015 interview tweet"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fizz_buzz",
+      "https://blog.codinghorror.com/why-cant-programmers-program/",
+      "https://www.techinterview.org/post/3233474751/invert-binary-tree-max-howell-google-rejection/"
+    ],
+    "suits": [
+      "N38",
+      "M02",
+      "M35",
+      "M12",
+      "N02",
+      "M01",
+      "M16",
+      "M28"
+    ]
+  },
+  {
+    "id": "launch-day-spike",
+    "name": "The launch day traffic spike",
+    "what": "The product finally launches to great fanfare, and the rush of eager visitors flattens the servers within minutes.",
+    "cues": [
+      "a ribbon-cutting ceremony in front of a single server rack",
+      "a stampeding crowd of tiny visitors",
+      "a server with a 'be right back' sign taped on",
+      "a traffic graph shooting straight up off the chart"
+    ],
+    "jokeHandles": [
+      "the founder hopes for at least a hundred visitors; last panel, a million arrive and the site shows a hand-drawn 'sorry' page",
+      "the site melts and the engineer reports, dry, that the load test was run with three users",
+      "the team adds a waiting-room page, and the waiting-room page goes down",
+      "the autoscaler scales up flawlessly, and the finance controller arrives with giant scissors and a bill the size of a door, asking, very calmly, what 'scale' means"
+    ],
+    "topics": [
+      "scal*",
+      "load*",
+      "traffic",
+      "capacity",
+      "rate limit*",
+      "throttl*",
+      "autoscal*",
+      "cach*",
+      "cdn",
+      "performance",
+      "spike*",
+      "queue*"
+    ],
+    "series": [
+      "Slashdot effect",
+      "HealthCare.gov launch (2013)",
+      "Twitter 'fail whale' outages"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slashdot_effect",
+      "https://en.wikipedia.org/wiki/HealthCare.gov",
+      "https://knowyourmeme.com/memes/fail-whale"
+    ],
+    "suits": [
+      "N36",
+      "M04",
+      "M05",
+      "M07",
+      "M24",
+      "M03",
+      "M10",
+      "M19"
+    ]
+  },
+  {
+    "id": "daylight-saving-bug",
+    "name": "The daylight saving bug",
+    "what": "Twice a year, when the clocks change, an hour vanishes or happens twice, and every scheduled job in the building does something strange.",
+    "cues": [
+      "a wall of clocks all showing different times",
+      "a scheduled-job sign blinking 'RAN TWICE'",
+      "a calendar with one hour torn out",
+      "an engineer watching 2:00 a.m. come round again"
+    ],
+    "jokeHandles": [
+      "the developer insists dates are easy; last panel, the developer is surrounded by clocks, each wrong in its own special way",
+      "the nightly job runs twice and the on-call engineer notes, dry, that it also ran zero times last spring",
+      "the team stores every time in UTC, except one field nobody mentions",
+      "the fix works everywhere except one country that changed its rules last week"
+    ],
+    "topics": [
+      "timezone*",
+      "time zone*",
+      "utc",
+      "dst",
+      "daylight",
+      "date*",
+      "time*",
+      "cron*",
+      "schedul*",
+      "calendar*",
+      "timestamp*",
+      "locale*"
+    ],
+    "series": [
+      "Computerphile, 'The Problem with Time & Timezones'",
+      "Year 2000 problem",
+      "Year 2038 problem"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=-5wpm-gesOY",
+      "https://en.wikipedia.org/wiki/Daylight_saving_time",
+      "https://en.wikipedia.org/wiki/Year_2038_problem"
+    ],
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "P19",
+      "M03",
+      "M19",
+      "M10"
+    ]
+  },
+  {
+    "id": "clear-the-cache",
+    "name": "Clear the cache",
+    "what": "The fix is deployed but everyone still sees the old version, and the team discovers how many layers of cache sit between the code and the user.",
+    "cues": [
+      "a stack of glass boxes, each holding an older copy of the same page",
+      "a developer drilling down through the layers",
+      "a user waving a stale screenshot",
+      "a big refresh button being pressed again and again"
+    ],
+    "jokeHandles": [
+      "the developer promises the fix is live; last panel, it's live in every layer except the user's own browser",
+      "after a day of purging caches the tech lead asks, dry, whether anyone tried a hard refresh",
+      "the team adds a cache to speed up clearing the cache",
+      "the old version is cached so well it survives the server being switched off"
+    ],
+    "topics": [
+      "cach*",
+      "invalidat*",
+      "stale",
+      "ttl",
+      "expir*",
+      "purg*",
+      "cdn",
+      "memoiz*",
+      "refresh*",
+      "etag*",
+      "busting",
+      "headers"
+    ],
+    "series": [
+      "Phil Karlton's 'two hard things'",
+      "Developer culture"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cache_invalidation",
+      "https://en.wikipedia.org/wiki/Cache_(computing)",
+      "https://martinfowler.com/bliki/TwoHardThings.html"
+    ],
+    "suits": [
+      "M01",
+      "M16",
+      "M28",
+      "N22",
+      "M26",
+      "P06",
+      "M06",
+      "N23"
+    ]
+  },
+  {
+    "id": "docs-that-lie",
+    "name": "The docs that lie",
+    "what": "The documentation describes a version of the system that no longer exists, and following it carefully is the surest way to break things.",
+    "cues": [
+      "a thick manual with a dusty 'last updated' date",
+      "a developer following painted arrows straight off a cliff edge",
+      "a sticky note on the manual reading 'mostly true'",
+      "a crowd waving 'read the manual' signs"
+    ],
+    "jokeHandles": [
+      "the senior developer tells the new hire to just read the manual; last panel, the manual describes a button removed three years ago",
+      "someone finally updates the docs and the maintainer notes, dry, that it's the first pull request in years anyone has actually read",
+      "the docs say 'see below', and below is blank",
+      "the code comment and the code disagree, and both are wrong"
+    ],
+    "topics": [
+      "doc*",
+      "readme",
+      "comment*",
+      "changelog",
+      "guide*",
+      "example*",
+      "typo*",
+      "wiki",
+      "api reference",
+      "usage",
+      "outdated",
+      "clarif*"
+    ],
+    "series": [
+      "RTFM (hacker culture)",
+      "xkcd ('Wisdom of the Ancients')"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Software_documentation",
+      "https://en.wikipedia.org/wiki/RTFM",
+      "https://www.explainxkcd.com/wiki/index.php/979:_Wisdom_of_the_Ancients"
+    ],
+    "suits": [
+      "P45",
+      "M02",
+      "M20",
+      "M28",
+      "N14",
+      "N16",
+      "M01",
+      "M16"
+    ]
+  },
+  {
+    "id": "code-freeze",
+    "name": "The code freeze before the release",
+    "what": "A week before the big release everything is frozen, and suddenly every team discovers one urgent change that simply must get in.",
+    "cues": [
+      "the codebase frozen inside a giant block of ice",
+      "a release manager guarding it with a clipboard",
+      "a queue of developers each holding a tiny 'URGENT' change",
+      "an ice pick hidden behind someone's back"
+    ],
+    "jokeHandles": [
+      "the release manager declares nothing gets past the freeze; last panel, the ice block is full of little doors and every team has a key",
+      "a developer pleads that his change is only one line and the release manager asks, dry, which of the forty one-line changes he means",
+      "the freeze holds perfectly until legal stops the release over the word 'instant' in the notes, and the only change allowed through the ice is deleting one word",
+      "the dependency bot ignores the freeze sign and merges updates all week"
+    ],
+    "topics": [
+      "freeze",
+      "code freeze",
+      "release*",
+      "branch cut",
+      "stabiliz*",
+      "release candidate",
+      "rc",
+      "cherry-pick*",
+      "backport*",
+      "exception*",
+      "approval*",
+      "lock*"
+    ],
+    "series": [
+      "Freeze (software engineering)",
+      "AI coding agent database deletion during a code freeze (2025)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freeze_(software_engineering)",
+      "https://en.wikipedia.org/wiki/Software_release_life_cycle",
+      "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
+    ],
+    "suits": [
+      "N34",
+      "P02",
+      "M12",
+      "M35",
+      "N02",
+      "M01",
+      "M16",
+      "M28"
+    ]
+  },
+  {
+    "id": "ticket-ping-pong",
+    "name": "The bug passed between teams",
+    "what": "A bug report bounces from team to team, each sure it belongs to someone else, until it lands back with the team that filed it.",
+    "cues": [
+      "a ticket flying back and forth over a net like a ping-pong ball",
+      "a row of team desks each with a 'NOT US' sign",
+      "an org chart drawn as a maze",
+      "a lone customer waiting at the end"
+    ],
+    "jokeHandles": [
+      "every team stamps the ticket 'not our service'; last panel, it lands back on the desk of the developer who filed it, and it's his bug",
+      "after six reassignments the engineering manager notes, dry, that the system's architecture now exactly matches the org chart",
+      "the ticket is finally fixed by an intern who didn't know which team it belonged to",
+      "the bug is assigned to a service that was shut down last year, and the service accepts it"
+    ],
+    "topics": [
+      "ownership",
+      "owner*",
+      "codeowners",
+      "routing",
+      "rout*",
+      "assign*",
+      "triage",
+      "team*",
+      "service boundar*",
+      "handoff",
+      "escalat*",
+      "responsib*"
+    ],
+    "series": [
+      "Conway's law",
+      "The Hitchhiker's Guide to the Galaxy (Somebody Else's Problem field)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Conway%27s_law",
+      "https://en.wikipedia.org/wiki/Ticket_system",
+      "https://en.wikipedia.org/wiki/Somebody_else%27s_problem"
+    ],
+    "suits": [
+      "N35",
+      "M35",
+      "M12",
+      "N02",
+      "M03",
+      "M19",
+      "M10",
+      "M30"
+    ]
+  }
+]
