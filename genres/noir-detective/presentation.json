@@ -1,0 +1,2586 @@
+{
+  "bases": {
+    "human": {
+      "bodyNote": "a human body and, where visible, a human face, with only the traits described",
+      "flagSpeciesWords": true
+    },
+    "animal": {
+      "bodyNote": "the animal described, drawn bold and plainly that species from its head to its feet, standing upright and dressed like a person only where described, with nothing else added",
+      "flagSpeciesWords": false
+    },
+    "toon": {
+      "bodyNote": "a rubbery cartoon character in flat bright colours with thick outlines, plainly drawn rather than real even beside realistic people, with exactly the exaggerated shape described and nothing else added",
+      "flagSpeciesWords": false
+    }
+  },
+  "speciesWords": [
+    "anthro",
+    "anthropomorphic",
+    "furry",
+    "animal-headed",
+    "catman",
+    "catgirl",
+    "catfolk",
+    "felinoid",
+    "dogman",
+    "wolfman",
+    "werewolf",
+    "beastman",
+    "beastmen",
+    "beastwoman",
+    "beastwomen",
+    "foxman",
+    "rabbitman",
+    "birdman",
+    "avian",
+    "fishman",
+    "amphibian",
+    "lizard*",
+    "reptilian",
+    "insectoid",
+    "skeletal",
+    "calaca",
+    "elf",
+    "elven",
+    "goblin*",
+    "orc"
+  ],
+  "archetypes": {
+    "M01": {
+      "base": "human",
+      "presentation": "A lean adult private eye leans one shoulder on the frame of a frosted-glass office door, the agency name lettered backwards on the glass behind him. He wears a belted stone-grey trench coat with the collar turned up and a wide-brimmed charcoal fedora pulled low, so the brim and collar frame his face in shadow; a loosened tie shows at the throat and his hands are jammed in the coat pockets. A heavy black desk telephone sits within reach on the desk, its receiver off the hook.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a black statuette of a bird held as his signature (it is a case prop, not his)",
+        "a slicked-back hairline with a sharp widow's peak and a tan double-breasted suit (one film star's exact look)",
+        "a dead body or a chalk outline of a person"
+      ],
+      "look": "Design recipe: lean private eye in a belted stone-grey trench coat, collar up, charcoal fedora pulled low, loosened tie, hands in pockets, leaning on a frosted-glass office door with the agency name backwards.",
+      "core": "A tough, sardonic private eye takes the cases nobody else will, lies to the police, the client and the crooks alike, and still ends the night doing the one honest thing his private code demands.",
+      "variants": [
+        "Wisecracking private eye who cheerfully tells the police nothing and the client even less",
+        "Weary knight-errant of a private eye who plays chess against himself between cases",
+        "Radio-drama private eye who dictates the whole case to his secretary as a typed report"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sam_Spade",
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "https://en.wikipedia.org/wiki/Philip_Marlowe",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Sam_Spade",
+        "note: one body: the trench-coat-and-fedora private eye at the office door; nods used: the turned-up collar, the low brim and the frosted-glass door; no cigarette, the telephone carries the hands"
+      ]
+    },
+    "M02": {
+      "base": "human",
+      "presentation": "A broad-shouldered adult with a square jaw and big knuckles stands with fists up, hat pushed back on his head, suit jacket slung off one shoulder, tie yanked loose and white shirtsleeves rolled to the elbow. Under one arm he clutches a small locked metal box that glows white-hot through its seams and hums, drawn with bold glow lines. Behind him a low open-top sports car is parked at an angle against the kerb.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "anyone being punched in the face, bleeding or hurt",
+        "a box glowing so bright it burns or explodes",
+        "a crew cut with a heavy jaw in a rumpled grey suit and a snap-brim hat, together (one film's exact private eye)"
+      ],
+      "look": "Design recipe: square-jawed brawler, fists up, hat pushed back, jacket off one shoulder, sleeves rolled, a humming box glowing through its seams under one arm, open sports car behind.",
+      "core": "A pulp private eye who solves cases by kicking doors in: he takes every case personally, swears a loud vow in the first panel and brawls through the clues until the answer falls into his lap.",
+      "variants": [
+        "Brawling private eye who vows revenge in panel one and has forgotten why by panel three",
+        "Hot-rodding gumshoe who works every case at ninety miles an hour",
+        "Pulp-magazine original who brags in first person about exactly how tough he is"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mike_Hammer_(character)",
+        "https://en.wikipedia.org/wiki/I,_the_Jury",
+        "https://en.wikipedia.org/wiki/Kiss_Me_Deadly",
+        "https://en.wikipedia.org/wiki/Carroll_John_Daly",
+        "note: one body: the door-kicking brawler holding the glowing box; nods used: the rolled sleeves and the forbidden glowing box; fists hit doors and crates only"
+      ]
+    },
+    "M03": {
+      "base": "human",
+      "presentation": "A short, thickset middle-aged adult in a plain dark-brown overcoat buttoned to the chin and a shapeless brown hat stands squarely beside a lamp post, hands in his pockets, face deliberately forgettable. In one hand hangs a battered suitcase with a big white luggage tag reading AGENCY; a small black notebook pokes from his breast pocket. A newspaper is folded under one arm.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dramatic heroic pose or a handsome leading-man face",
+        "a town of bodies or gang violence on the page"
+      ],
+      "look": "Design recipe: short, thickset, forgettable operative in a plain brown overcoat buttoned to the chin and a shapeless hat, suitcase with a big AGENCY tag, notebook in pocket.",
+      "core": "A short, stubborn operative from a big detective agency arrives in a crooked town, never gives his name, and cleans it up by feeding each gang just enough truth to make them turn on each other.",
+      "variants": [
+        "Nameless agency operative who cleans up a crooked mining town in a week",
+        "Gambler and fixer who works his political boss's enemies against each other",
+        "Clerk-like operative who files every lie he tells in a tidy little notebook"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Continental_Op",
+        "https://en.wikipedia.org/wiki/Red_Harvest",
+        "https://en.wikipedia.org/wiki/The_Glass_Key",
+        "note: one body: the stocky nameless operative; the plainness and the agency suitcase carry him"
+      ]
+    },
+    "M04": {
+      "base": "human",
+      "presentation": "An adult detective drawn in strict profile with an impossibly square, jutting jaw, in a navy fedora and a belted bottle-green trench coat, inked with heavy newspaper-strip outlines. He stands stiffly upright with one arm raised, speaking into a chunky wrist radio drawn oversized, its antenna up. Behind him the city is drawn in flat spot colours.",
+      "notOnPage": [
+        "a gun pointed at anyone",
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a canary-yellow fedora and trench coat together (one strip's exact costume)",
+        "villains with deformed or mocked faces; crooks are identified by one gimmick prop instead",
+        "bullet holes or wounds",
+        "a hooked nose with a fedora and trench coat in one matching colour of any shade (one strip's exact costume, recoloured)"
+      ],
+      "look": "Design recipe: profile jaw like a brick, navy fedora and bottle-green trench coat in flat strip colours, arm raised to an oversized wrist radio.",
+      "core": "A square-jawed city detective from the Sunday funnies who never stops: he chases a parade of gimmick crooks across the city with crime-lab science and a two-way radio strapped to his wrist.",
+      "variants": [
+        "Lantern-jawed strip detective who talks into his wrist radio in mid-chase",
+        "Parody strip-within-a-strip detective whose hat and coat are in tatters and who never notices",
+        "Plainclothes strip detective whose crooks are each named after their one gimmick"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dick_Tracy",
+        "https://en.wikipedia.org/wiki/Fearless_Fosdick",
+        "https://en.wikipedia.org/wiki/Kerry_Drake",
+        "note: one body: the square-jawed strip detective; nods used: the profile jaw and the wrist radio, with the hat and coat in two different colours so the strip costume is never copied; gimmick crooks replace grotesque faces"
+      ]
+    },
+    "M05": {
+      "base": "human",
+      "presentation": "An athletic adult in a rumpled charcoal business suit, a brown fedora, white shirt and loose tie, with a bold black domino mask across the eyes, crashes feet-first through a skylight in sheets of rain. Behind him rain and torn newspaper pages swirl through the night, and below lies an iron cemetery gate with a stone headstone.",
+      "notOnPage": [
+        "a gun pointed at anyone",
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a mid-blue suit with blue gloves and a blue fedora together (one hero's exact costume)",
+        "a cape, chest emblem or super-powered flight",
+        "a skeleton, a coffin or anything gruesome at the cemetery",
+        "a suit, fedora and gloves all in one matching colour with a domino mask, in any shade (one hero's exact costume, recoloured)",
+        "rain and buildings forming title lettering across the splash (one comic's exact splash page)"
+      ],
+      "look": "Design recipe: athletic detective in a rumpled charcoal suit and brown fedora, black domino mask, crashing through a skylight in the rain, cemetery gate below.",
+      "core": "Officially dead and buried, a city detective works from a secret hideout under the cemetery, wearing nothing more than a small mask, and keeps cracking the cases the police can't, with a commissioner who pretends not to know him.",
+      "variants": [
+        "Officially dead detective who keeps his hideout under the city cemetery",
+        "Radio-announcer detective who copies the look and beats the original to the case",
+        "Splash-page brawler who lands flat in a pile of hats three times a story and still wins"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Spirit_(character)",
+        "https://en.wikipedia.org/wiki/Midnight_(DC_Comics)",
+        "note: one body: the masked dead detective; nods used: the domino mask with an ordinary suit, and the cemetery hideout"
+      ]
+    },
+    "M06": {
+      "base": "human",
+      "presentation": "A stocky, restless adult in a brown waistcoat and rolled white shirtsleeves with a loosened tie jabs the air with a thick manila claims folder, his other hand pressed to his stomach, where a big cartoon alarm bell rings in a burst of jagged sound lines. A fat book of accident odds is tucked under his arm, and at his feet lies a toppled wooden ladder: the suspiciously perfect accident he is not buying.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body, an accident scene with victims, or a coffin",
+        "an office-comedy cubicle farm (this is a 1940s claims department)"
+      ],
+      "look": "Design recipe: stocky claims man in waistcoat and rolled sleeves jabbing a thick claims folder, one hand on his stomach under a big ringing cartoon alarm bell, a fat book of accident odds under his arm, a toppled ladder at his feet.",
+      "core": "An insurance investigator who knows every accident table by heart and trusts the alarm in his gut even more: every claim is a puzzle, and his stomach rings like a fire bell the moment a story is too perfect.",
+      "variants": [
+        "Claims boss whose gut won't let him approve a suspiciously perfect claim",
+        "Freelance insurance investigator who tallies every cab fare and doorman's tip out loud as the case unfolds",
+        "Travelling claims adjuster who cracks cases between train stations"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Double_Indemnity",
+        "https://en.wikipedia.org/wiki/Yours_Truly,_Johnny_Dollar",
+        "note: one body: the claims man with the alarm-bell gut; nods used: the gut-driven claims man and the radio investigator's running tally of the case"
+      ]
+    },
+    "M07": {
+      "base": "human",
+      "presentation": "A slim, dapper adult with neatly combed hair and a thin moustache lounges in a wing armchair in a burgundy silk dressing gown thrown over full black evening clothes and velvet slippers. He holds the evening newspaper folded open at the crime page and a party invitation card. A scruffy grey-and-tan terrier with one ear flopped over tugs at the trailing belt of his dressing gown.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a drink as his signature prop or drunkenness as a joke",
+        "romance or flirting on the page",
+        "a dead body at the party",
+        "an all-white wire fox terrier beside a moustached man in evening clothes (one film's exact dog)"
+      ],
+      "look": "Design recipe: dapper retired sleuth in a burgundy silk dressing gown over evening clothes, slippers, in a wing armchair with the evening paper and a party invitation, terrier tugging his belt.",
+      "core": "A retired detective who married into money wants nothing more than a quiet night at the party, but old crooks and old cop friends keep bringing him cases, and he solves each one in a dressing gown between jokes.",
+      "variants": [
+        "Retired private eye who solves crimes at cocktail parties between quips",
+        "Suave gentleman troubleshooter who always arrives with a wisecracking sidekick",
+        "Bookish society couple who stumble into a case at every weekend party"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Thin_Man_(film)",
+        "https://en.wikipedia.org/wiki/Nick_and_Nora_Charles",
+        "https://en.wikipedia.org/wiki/The_Falcon_(fictional_detective)",
+        "note: one body: the retired society sleuth in the armchair; nods used: the dressing gown over evening clothes and the terrier; drinking dropped as a tell"
+      ]
+    },
+    "M08": {
+      "base": "human",
+      "presentation": "A poised adult woman stands very straight in a doorway with the light behind her, in a sharply tailored slate-blue skirt suit with padded shoulders and a wide-brimmed navy hat tilted over one eye. She wears long navy evening gloves and raises one gloved hand in a slow commanding gesture. In the other hand she fans out three passports like a hand of cards, each with a different name, and a small travel case stands at her feet.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a low neckline, bare legs posed for the viewer, a slit skirt or any pin-up pose",
+        "a long platinum wave hairstyle with a white satin gown (one film's exact look)",
+        "romance or a kiss"
+      ],
+      "look": "Design recipe: poised schemer in a slate-blue tailored suit, navy wide-brimmed hat tilted over one eye, long navy gloves raised in a commanding gesture, three passports fanned like cards.",
+      "core": "The client who walks in with a heartbreaking story is running the whole case: a cool, brilliant schemer who changes names, stories and allies faster than the detective can take notes, and is always one move ahead.",
+      "variants": [
+        "Client with a new name and a new heartbreaking story at every visit",
+        "Insurance schemer who plans the perfect claim down to the train timetable",
+        "Charming male schemer in a pinstripe suit who hires three detectives to watch each other"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)",
+        "https://en.wikipedia.org/wiki/Double_Indemnity",
+        "https://en.wikipedia.org/wiki/Out_of_the_Past",
+        "note: one body: the composed schemer in a tailored suit; nods used: the long-glove gesture and the shadowed doorway; the passports carry the many-stories joke; never sexualised"
+      ]
+    },
+    "M09": {
+      "base": "human",
+      "presentation": "A neat, harried adult in a good grey suit with his tie askew and sweat beads flying holds up a 'MYSTERY MAN' wanted poster beside his own face; the poster's rough sketch looks exactly like him. Behind him a giant ornate wall clock fills the background next to a pin-board of clues with string running to the same sketch.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a murder victim or weapon",
+        "handcuffs on him (he is never caught on the page)"
+      ],
+      "look": "Design recipe: harried editor in a grey suit, tie askew, holding up a wanted poster that looks exactly like him, giant clock and clue board behind.",
+      "core": "A capable editor is ordered by his tyrannical boss to lead the manhunt for a mystery witness, and the witness is him: he must run the search brilliantly while making sure it never finds anybody.",
+      "variants": [
+        "Crime-magazine editor ordered to find the mystery man who is himself",
+        "Naval officer running a hunt for a spy while a computer slowly sharpens a photo of his own face",
+        "Office manager in charge of finding whoever stopped the big clock, which was him"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Clock_(film)",
+        "https://en.wikipedia.org/wiki/No_Way_Out_(1987_film)",
+        "note: one body: the editor beside the wanted poster; the poster gag carries the archetype"
+      ]
+    },
+    "M10": {
+      "base": "human",
+      "presentation": "An energetic adult woman reporter in a snappy mustard-yellow skirt suit sprints toward a phone booth, hat pushed back with a big white PRESS card tucked in the hat band. A notepad flips open in one hand and a pencil is raised in the other; her mouth is open mid-shout.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a red cape or any superhero-reporter costume",
+        "a dead body at the scene"
+      ],
+      "look": "Design recipe: fast-talking reporter in a mustard skirt suit, hat pushed back with a big PRESS card in the band, notepad and pencil, sprinting for a phone booth.",
+      "core": "A fast-talking newspaper reporter beats the police to every crime scene, phones the story in before the detectives arrive, and solves the case mostly to get the front page.",
+      "variants": [
+        "Wisecracking woman reporter who stays three steps ahead of her police-detective rival",
+        "Ace reporter trying to quit whose editor keeps conning her back for one last story",
+        "Crusading newspaperman who solves cases between editions"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Torchy_Blane",
+        "https://en.wikipedia.org/wiki/His_Girl_Friday",
+        "https://en.wikipedia.org/wiki/The_Front_Page",
+        "note: one body: the woman scoop reporter; nods used: the press card in the hat band and the phone-booth sprint"
+      ]
+    },
+    "M11": {
+      "base": "human",
+      "presentation": "A neat, square-shouldered adult with short cropped hair, in a plain charcoal suit and narrow black tie, holds a detective's badge out at arm's length in an open leather case, the badge drawn large. His other hand holds an open notebook with a pen poised; his face is completely expressionless. Behind him a big wall clock and a city map, with a caption box giving the exact time.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body",
+        "a smile or any visible emotion"
+      ],
+      "look": "Design recipe: crew-cut sergeant in a charcoal suit and narrow tie holding his badge case out at arm's length, notebook ready, expressionless, wall clock and city map behind.",
+      "core": "A by-the-book police sergeant works every case with flat, polite precision (name, time, place, facts and nothing else), narrated by a deadpan voice-over that reads out the date, the weather and his shift.",
+      "variants": [
+        "Crew-cut police sergeant who narrates his shift minute by minute",
+        "Veteran homicide lieutenant walking a novice detective through a big-city case",
+        "Deadpan procedural detective who answers every flourish with a two-word note"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe_Friday",
+        "https://en.wikipedia.org/wiki/Dragnet_(franchise)",
+        "https://en.wikipedia.org/wiki/The_Naked_City",
+        "note: one body: the facts-only sergeant; nods used: the badge held out and the time caption"
+      ]
+    },
+    "M12": {
+      "base": "human",
+      "presentation": "A solid, determined adult in a belted khaki raincoat and a plain brown hat, jaw set, holds a police badge out flat on his open hand toward a scowling chief behind a desk, the badge drawn large. Under his other arm is a cardboard box of desk belongings: a framed photo, a mug and a desk lamp poking out. A city map stuck with pins hangs on the wall.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a car bomb, explosion or murdered family member",
+        "violence of any kind"
+      ],
+      "look": "Design recipe: honest cop in a belted khaki raincoat handing his badge to a scowling chief, box of desk belongings under his arm.",
+      "core": "An honest detective in a city the mob owns is told to drop a case, refuses, hands in his badge and solves it anyway as a private citizen, which means doing everything the hard way.",
+      "variants": [
+        "Suspended homicide sergeant who finishes the case without a badge",
+        "Visiting prosecutor on holiday who exposes the local captain's planted evidence",
+        "Tough woman sergeant who quits the force to expose the precinct's protection racket"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Heat",
+        "https://en.wikipedia.org/wiki/Touch_of_Evil",
+        "note: one body: the suspended honest cop handing in his badge; the badge and box carry the archetype"
+      ]
+    },
+    "M13": {
+      "base": "human",
+      "presentation": "A slight, nervous adult is swamped in an oversized tan trench coat whose turned-up collar reaches past his ears, with a fedora a size too big sliding down over his eyes; his knees knock but his chin is bravely up. He clutches a paperback detective novel open in one hand. Behind him stands a portrait camera on a tripod with a baby's rattle balanced on top.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a ski-slope nose caricature with a wisecracking grin (one comedian's exact face)",
+        "him being hurt in a fight"
+      ],
+      "look": "Design recipe: nervous amateur drowning in an oversized trench coat and too-big fedora, paperback detective novel in hand, baby-portrait camera behind.",
+      "core": "A mild baby photographer who dreams of being a hard-boiled detective is mistaken for the tough private eye next door, and has to bluff his way through a real case in a borrowed trench coat with a trembling voice.",
+      "variants": [
+        "Baby photographer who borrows the tough private eye's office next door",
+        "Pulp-parody private eye spliced into scenes from old crime films",
+        "Bookish clerk who coaches himself from a detective novel in his pocket"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Favorite_Brunette",
+        "https://en.wikipedia.org/wiki/Dead_Men_Don't_Wear_Plaid",
+        "note: one body: the timid amateur in a borrowed trench coat; the oversized clothes and the paperback carry the joke"
+      ]
+    },
+    "M14": {
+      "base": "human",
+      "presentation": "A large, imposing adult fills an enormous custom brown-leather armchair behind a wide mahogany desk, fingers steepled over a vast mustard waistcoat, eyes closed in thought. Behind him rows of potted orchids grow under glass, and on the desk sit a big brass clock and a tall stack of typed reports.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "his size played as the joke (the joke is the schedule)",
+        "him standing up or leaving the room"
+      ],
+      "look": "Design recipe: imposing armchair genius in a huge leather chair, fingers steepled over a mustard waistcoat, orchids under glass, brass desk clock and a stack of reports.",
+      "core": "An imposing, fussy genius detective refuses to leave his house for anything short of fire, keeps a fixed daily schedule for his rare plants, and solves every case from an oversized armchair while his legman runs all over the city.",
+      "variants": [
+        "Gourmet genius who solves every case without leaving his townhouse",
+        "Penny-pinching agency boss who sends her small, nervy legman into every fight",
+        "Elderly genius who receives suspects only between scheduled plant waterings"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nero_Wolfe",
+        "https://en.wikipedia.org/wiki/Cool_and_Lam",
+        "note: one body: the immovable genius in the armchair; nods used: the orchids and the chair; size is presence, never the punchline"
+      ]
+    },
+    "M15": {
+      "base": "toon",
+      "presentation": "A rubbery cartoon duck of an invented design, with teal feathers, an orange bill and big round eyes, wears a mustard trench coat that drags on the ground and a fedora sliding over his eyes. He strikes an exaggerated noir pose, collar up, eyes narrowed, holding a magnifying glass as big as his own head. A crumpled comic book sticks out of his coat pocket.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a black duck with a white neck ring and an orange bill (one studio's exact duck)",
+        "a tall gangly dog in a green hat and black vest (one studio's exact dog)",
+        "a realistic duck"
+      ],
+      "look": "Design recipe: teal cartoon duck in a dragging mustard trench coat and sliding fedora, noir pose, head-sized magnifying glass, comic book in his pocket.",
+      "core": "A cartoon slapstick star decides he is a hard-boiled detective, puts on a trench coat three sizes too big, and works the case with total conviction while every gag in the cartoon world goes off around him.",
+      "variants": [
+        "Cartoon duck who knocks himself out and dreams he is a square-jawed strip detective",
+        "Gangly cartoon dog who follows a narrator's instructions on how to be a private eye",
+        "Scrappy cartoon cat who stakes out the mousehole as if it were a gangster's hideout"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Great_Piggy_Bank_Robbery",
+        "https://d23.com/a-to-z/how-to-be-a-detective-film/",
+        "https://en.wikipedia.org/wiki/Goofy_(film_series)",
+        "note: one body: an invented teal cartoon duck playing detective; nods used: the daydream detective act and the too-big coat"
+      ]
+    },
+    "M16": {
+      "base": "human",
+      "presentation": "A well-dressed adult in a pale cream tailored summer suit and crisp open white shirt wears a wide-brimmed white Panama hat with a black band tipped back on his head, sunglasses hooked in his breast pocket. A camera with a long telephoto lens hangs on a strap at his chest, and he fans out a thick envelope of glossy surveillance photos. Behind him stretches a dry, cracked reservoir under hard sunlight.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a bandage, plaster or any dressing on his nose or face, stitches, blood or a knife",
+        "a body in the reservoir",
+        "romance or explicit surveillance photos",
+        "a white bandage across the nose of a man in a light suit (one film's exact detective)"
+      ],
+      "look": "Design recipe: dapper snoop in a cream summer suit and a wide white Panama hat, telephoto camera, a thick fan of surveillance photos, dry reservoir behind.",
+      "core": "A dapper private eye who makes a nice living on divorce snapshots takes one routine job, discovers it was a setup, and follows it into a conspiracy far bigger and older than he is.",
+      "variants": [
+        "Dapper divorce-case snoop who stumbles onto a city water conspiracy",
+        "Wisecracking private eye hunting a missing millionaire across a sunny city",
+        "Ex-footballer private eye searching for a runaway teenager who finds a smuggling ring instead"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chinatown_(1974_film)",
+        "https://en.wikipedia.org/wiki/Harper_(film)",
+        "https://en.wikipedia.org/wiki/Night_Moves_(1975_film)",
+        "note: one body: the sun-belt divorce snoop; nods used: the pale summer suit and the dry reservoir; the camera carries the job"
+      ]
+    },
+    "M17": {
+      "base": "human",
+      "presentation": "A slouching adult with untidy hair and half-closed eyes shuffles along in a wrinkled navy suit with a skinny tie hanging loose. He holds up a can of cat food, and a grumpy orange cat is draped over his shoulder, glaring. A dented old sedan with one mismatched door is parked behind him at night.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a bathrobe with jelly sandals and a white drink (one film character's exact look)",
+        "drugs or drinking as a joke"
+      ],
+      "look": "Design recipe: slouching mumbler in a wrinkled navy suit and loose skinny tie, can of cat food in hand, grumpy orange cat on his shoulder, dented sedan behind.",
+      "core": "A rumpled private eye who mumbles to himself, shrugs at danger and seems to be sleepwalking through the case, until the shuffle turns out to have been heading straight for the answer all along.",
+      "variants": [
+        "Mumbling private eye whose case begins with a midnight run for cat food",
+        "Laid-back slacker in a bathrobe mistaken for the millionaire who shares his name",
+        "Long-haired beach detective who drifts through a case like a daydream"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Long_Goodbye_(film)",
+        "https://en.wikipedia.org/wiki/The_Big_Lebowski",
+        "https://en.wikipedia.org/wiki/Inherent_Vice_(film)",
+        "note: one body: the mumbling cat-owning private eye; nods used: the cat-food errand and the shrug; slacker variants stay in the text only"
+      ]
+    },
+    "M18": {
+      "base": "human",
+      "presentation": "An easygoing adult in a brown tweed sports jacket over an open-collar blue shirt leans on a battered tan sports coupe beside a small silver trailer on a beach car park, the sea behind. In the foreground, on a folding table, sits a big desk answering machine with a blinking red light and a spinning tape, and he holds a fistful of unpaid invoices.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "him throwing punches (he talks, cons or runs)",
+        "a gold 1970s coupe with a firebird hood decal (one show's exact car)"
+      ],
+      "look": "Design recipe: easygoing private eye in a tweed jacket leaning on a battered coupe by a beach trailer, answering machine blinking on a table, unpaid invoices in hand.",
+      "core": "A likeable private eye who lives in a trailer by the beach, charges a flat daily rate he rarely collects, and gets out of trouble by talking, conning and running rather than punching.",
+      "variants": [
+        "Trailer-dwelling private eye who cons his way in with a box of fake business cards",
+        "Retired cop investigator working cases from a beach house",
+        "Beach-trailer investigator who only takes cases that won't involve a fight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Rockford_Files",
+        "https://en.wikipedia.org/wiki/Jim_Rockford",
+        "https://en.wikipedia.org/wiki/Harry_O",
+        "note: one body: the beach-trailer talker; nods used: the trailer, the answering machine and the unpaid fee"
+      ]
+    },
+    "M19": {
+      "base": "human",
+      "presentation": "A shambling adult with scruffy dark hair, in a crumpled beige raincoat several sizes too big, half-turns back in the doorway of a grand modern house with one hand raised to his forehead mid-thought and the other holding a stub of pencil over a dog-eared notebook.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a glass eye or a squint used as a joke",
+        "a dead body",
+        "a sleepy basset hound at his feet and a battered grey convertible behind him (one TV lieutenant's exact dog and car)"
+      ],
+      "look": "Design recipe: rumpled lieutenant in a crumpled, oversized beige raincoat, turning back in a doorway, hand to his forehead, pencil stub and notebook.",
+      "core": "A rumpled, apparently scatterbrained homicide lieutenant knows who did it the moment he walks in, and spends the rest of the case politely coming back with one more little question until the clever culprit cracks.",
+      "variants": [
+        "Rumpled lieutenant who knows the culprit in scene one and proves it in the last",
+        "Drifter with an infallible ear for lies who solves a case at every roadside stop",
+        "Retired detective in a cardigan who keeps 'remembering' small details about the alibi"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Columbo",
+        "https://en.wikipedia.org/wiki/Poker_Face_(TV_series)",
+        "note: one body: the rumpled raincoat questioner; nods used: the raincoat and the doorway question; no cigar, no basset"
+      ]
+    },
+    "M20": {
+      "base": "human",
+      "presentation": "A fit adult woman with her dark hair tied back, in a black leather jacket over jeans and running shoes, stands chin up in a doorway with a big canvas shoulder bag. Behind her, a battered red compact car has a stakeout thermos and a long-lens camera on the dashboard, and she holds a fat box of index cards covered in scrawled clues.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a superhero costume or super-strength feat",
+        "romance on the page"
+      ],
+      "look": "Design recipe: tough woman investigator in a leather jacket, jeans and running shoes, hair tied back, shoulder bag, box of index cards, battered compact car with a stakeout thermos behind.",
+      "core": "A stubborn, self-employed woman private investigator takes the cases the big agencies won't, gets told to go home by every cop, executive and mobster in the city, and keeps showing up until they talk.",
+      "variants": [
+        "Tough big-city investigator who takes on banks and bosses for small clients",
+        "Wisecracking small-town investigator whose every case is a letter of the alphabet",
+        "Veteran investigator who runs a one-woman agency out of a converted garage"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/V._I._Warshawski",
+        "https://en.wikipedia.org/wiki/Sue_Grafton",
+        "https://en.wikipedia.org/wiki/Marcia_Muller",
+        "note: one body: the stubborn solo investigator; the stakeout thermos and index cards carry the type"
+      ]
+    },
+    "M21": {
+      "base": "human",
+      "presentation": "A wiry teenage girl with a choppy auburn bob, in a cropped olive canvas jacket with a messenger bag slung across her chest, slouches against a row of school lockers with her eyes narrowed. She holds up an oversized wooden hall pass like a detective's badge, and a long-lens camera hangs from her shoulder.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "romance or flirting",
+        "an adult body or adult clothes",
+        "a dead body"
+      ],
+      "look": "Design recipe: wiry teen sleuth in a cropped olive jacket, messenger bag across the chest, slouched on school lockers, oversized wooden hall pass held up like a badge, long-lens camera.",
+      "core": "A sharp-tongued teenager runs a hard-boiled detective operation inside a high school: the cliques are the gangs, the vice principal is the police chief, and every case gets solved in hard-boiled slang before the last bell.",
+      "variants": [
+        "Teenage investigator who moonlights at her father's detective agency",
+        "Loner in glasses who walks into the school's underworld to find a missing friend",
+        "Teen detective who treats the school paper's office as her precinct"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Veronica_Mars",
+        "https://en.wikipedia.org/wiki/Brick_(film)",
+        "note: one body: the teenage school detective; nods used: the hall-pass badge and the lockers; romance never applies"
+      ]
+    },
+    "M22": {
+      "base": "human",
+      "presentation": "A dishevelled adult with hair sticking up in tufts wears a loud orange-and-teal wide-collared patterned shirt under a crumpled tan blazer. A crowd of speech balloons in different shapes and colours jostles around his head, each one shouting different advice. Instant photos and handwritten reminder notes are pinned all over his blazer.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "tattoos or writing on his skin",
+        "a green blazer with flared trousers and mutton-chop sideburns together (one game's exact detective)",
+        "drinking or drugs as a joke"
+      ],
+      "look": "Design recipe: dishevelled detective in a loud wide-collared shirt and crumpled blazer, a crowd of inner-voice speech balloons around his head, photos and notes pinned to his coat.",
+      "core": "A detective wakes up with no memory, not even his own name, and has to work a case while a committee of inner voices (logic, drama, empathy and a very loud ego) argues about every clue.",
+      "variants": [
+        "Amnesiac detective who wakes up in a wrecked hostel room and has to discover he is a cop",
+        "Investigator who can't form new memories and tracks the case with photos pinned to his coat",
+        "Star detective who forgot he was famous and keeps meeting his own fan club"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disco_Elysium",
+        "https://en.wikipedia.org/wiki/Memento_(film)",
+        "note: one body: the amnesiac with arguing inner voices; nods used: the loud shirt and the chorus of balloons; the pinned notes replace tattoos"
+      ]
+    },
+    "M23": {
+      "base": "human",
+      "presentation": "A clean-cut adult in a neat navy double-breasted suit with a pressed grey fedora worn dead straight stands ramrod upright at an interrogation table under a single hanging lamp. He holds up an open notebook with three big words written in it: TRUTH, DOUBT, LIE. A big inset close-up shows a suspect's face with one twitching eyebrow.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a suspect being hit or threatened",
+        "a war flashback with combat"
+      ],
+      "look": "Design recipe: ramrod-straight cop in a navy double-breasted suit and straight fedora at an interrogation table, notebook reading TRUTH, DOUBT, LIE, inset of a twitching suspect face.",
+      "core": "A decorated war veteran climbs the police department desk by desk (traffic, homicide, vice) by reading every suspect's face across the interrogation table and filing each answer under one of three words: TRUTH, DOUBT, LIE.",
+      "variants": [
+        "Decorated veteran cop who climbs the department one desk at a time",
+        "Ambitious by-the-book sergeant in round glasses whom every colleague resents",
+        "Detective who can read every face but never the room"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/L.A._Noire",
+        "https://en.wikipedia.org/wiki/L.A._Confidential_(film)",
+        "note: one body: the face-reading war-hero cop; nods used: the interrogation table and the TRUTH, DOUBT, LIE notebook"
+      ]
+    },
+    "M24": {
+      "base": "human",
+      "presentation": "A haggard adult in a rumpled navy peacoat with the collar turned up over a dark grey sweater, jaw clenched and brow furrowed, stands in heavy falling snow in front of a blurred city skyline. A big rectangular yellow caption box beside him is crammed with narration, and the panel shows him in slow motion diving after a falling coffee cup, with motion streaks.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "guns, bullets or shooting of any kind, including slow-motion bullets",
+        "blood or a grieving family scene",
+        "a long black leather jacket on a grimacing man in a snowstorm (one game's exact cop)"
+      ],
+      "look": "Design recipe: haggard cop in a navy peacoat, collar up, in falling snow, big yellow narration caption box beside him, slow-motion dive after a falling coffee cup.",
+      "core": "A grim undercover cop narrates his own case like a pulp novel, describing every moment of a snowbound night in a simile so overcooked it could be served at a diner, while the story plays out in comic-book panels.",
+      "variants": [
+        "Undercover cop who narrates one blizzard night in graphic-novel panels",
+        "Kid in his father's hat who plays hard-boiled detective and narrates his chores",
+        "Rooftop cop whose voice-over is always one simile too long"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Max_Payne_(video_game)",
+        "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+        "note: one body: the brooding narrating cop; nods used: the snow and the graphic-novel caption boxes; slow motion is for coffee cups, never guns"
+      ]
+    },
+    "M25": {
+      "base": "human",
+      "presentation": "A tall, silver-haired adult in a sober grey suit and plain tie, face completely deadpan, walks calmly forward holding up a police badge very seriously. Behind him stretches a trail of wreckage: a toppled filing cabinet, a sprung trapdoor and a car halfway up a lamp post, with bystanders staring.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "anyone hurt by the wreckage",
+        "a pencil moustache with a deerstalker-style hat and a white trench coat together (one film inspector's exact look)"
+      ],
+      "look": "Design recipe: deadpan silver-haired lieutenant in a grey suit, badge held up gravely, walking calmly away from a trail of wreckage he caused.",
+      "core": "A serious police lieutenant plays every scene completely straight while chaos erupts around him (most of it his own doing) and solves the case by accident without ever noticing anything funny happened.",
+      "variants": [
+        "Deadpan lieutenant who walks calmly through every mishap he causes",
+        "Bumbling inspector whose absurd disguises fool nobody yet crack the case",
+        "Stiff detective who answers every figure of speech literally"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Drebin",
+        "https://en.wikipedia.org/wiki/Police_Squad!",
+        "https://en.wikipedia.org/wiki/Inspector_Clouseau",
+        "note: one body: the oblivious deadpan lieutenant; the wreckage trail carries the joke; the bumbling-inspector option stays in the text"
+      ]
+    },
+    "M26": {
+      "base": "human",
+      "presentation": "A bundled-up adult woman in a big fur-hooded mustard police parka and a fur hat with ear flaps stands cheerfully in deep snow beside a half-buried small-town police cruiser, tall dark pines behind. She holds a coffee thermos in one mittened hand and a slice of pie on a paper plate in the other, with a big friendly smile.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body, a woodchipper or blood in the snow",
+        "a sneer, grimace or cynical expression"
+      ],
+      "look": "Design recipe: cheerful small-town police chief in a fur-hooded parka and ear-flap hat, coffee thermos and slice of pie, snowy cruiser and pines behind.",
+      "core": "A cheerful, polite, unflappable small-town investigator works a grim case with good manners and good snacks, sees through every lie, and never once stops being nice about it.",
+      "variants": [
+        "Expectant small-town police chief who solves the case between snacks",
+        "Delighted federal agent who dictates every clue and every pie to his tape recorder",
+        "Cheerful rural sheriff who thanks every suspect for their time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+        "https://en.wikipedia.org/wiki/Dale_Cooper",
+        "note: one body: the cheerful small-town chief in winter gear; nods used: the parka and the pie; the federal-agent option stays in the text"
+      ]
+    },
+    "M27": {
+      "base": "animal",
+      "presentation": "An upright, broad-shouldered grey tabby cat person with pointed ears and green eyes wears a belted charcoal trench coat with the collar up and a loosened red tie; his long striped tail swishes out below the coat hem. He lands crouched on all fours on a rain-slick alley floor from a fire escape above, a rival's fedora caught on one claw.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an all-black cat with a white muzzle and chest in a trench coat (one comic's exact detective)",
+        "a human face or human hair",
+        "a realistic house cat on four legs without clothes"
+      ],
+      "look": "Design recipe: upright grey tabby cat private eye in a charcoal trench coat, collar up, red tie, striped tail below the hem, landing on all fours in a rainy alley.",
+      "core": "A big, tough cat works as a private eye in an animal city where every species wears its personality: he takes the cases the dog cops won't touch and moves through the underworld with feline grace and a grudge.",
+      "variants": [
+        "Black-furred cat private eye in a 1950s animal city",
+        "Melancholy duck inspector in a trench coat in a grey European city",
+        "Lanky fox private eye who knows every alley in town"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blacksad",
+        "https://en.wikipedia.org/wiki/Inspector_Canardo",
+        "note: one body: an invented grey tabby cat detective; nods used: the trench coat with a tail below the hem and the noir alley"
+      ]
+    },
+    "M28": {
+      "base": "animal",
+      "presentation": "A tall, upright white hound dog person with big liver-brown spots, long floppy brown ears and a long muzzle wears a rumpled olive suit, matching fedora and a loose orange tie, standing calm and upright. Behind him a battered cream sedan has a red siren rattling loose on its roof, parked outside a dingy office building.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a grey suit and grey fedora on a brown dog with a white rabbit-like sidekick (one comic's exact duo)",
+        "a realistic four-legged dog"
+      ],
+      "look": "Design recipe: tall upright white hound with liver-brown spots in a rumpled olive suit, fedora and orange tie, battered cream sedan with a loose siren on the roof behind.",
+      "core": "A big, calm dog in a rumpled suit and fedora runs a two-person self-appointed police agency out of a dingy office, taking every bizarre case with polite enthusiasm while his small, unhinged partner tries to cause as much chaos as possible.",
+      "variants": [
+        "Tall suited dog who runs a two-person self-appointed police agency",
+        "Hot-tempered duck private detective rescued by his deadpan partner",
+        "Hound detective who reads the case file aloud in polysyllables while his partner wrecks the curtains"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sam_%26_Max",
+        "https://en.wikipedia.org/wiki/Duckman",
+        "note: one body: an invented spotted hound in an olive suit; nods used: the calm suited dog and the battered car with a siren"
+      ]
+    },
+    "M29": {
+      "base": "animal",
+      "presentation": "An upright small chestnut-brown rabbit person with tall ears standing straight up wears a navy police uniform and duty belt, standing as tall as she can beside the knees of a huge officer. She holds a fat parking-ticket book high over her head in both paws, a row of parking meters behind her.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "lavender-grey fur with purple eyes and a blue uniform with a badge-shaped tail (one film's exact rabbit)",
+        "a realistic rabbit on four legs",
+        "a grey rabbit with a carrot-shaped recording pen beside a three-wheeled parking cart (one film's exact rookie)"
+      ],
+      "look": "Design recipe: small upright chestnut-brown rabbit officer in a navy uniform, tall ears up, beside giant officers, fat ticket book held high, parking meters behind.",
+      "core": "The first small animal on a big-animal police force is put on parking duty by a chief who doubts her, and cracks a major case anyway by being faster, smarter and more stubborn than anyone expected.",
+      "variants": [
+        "Rabbit rookie who solves the city's biggest case from the parking beat",
+        "Little mouse officer who climbs the giant precinct desks to file her reports",
+        "Hedgehog patrol officer whose spines pop out whenever she spots a lie"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zootopia",
+        "https://en.wikipedia.org/wiki/List_of_Zootopia_characters",
+        "note: one body: the small rabbit rookie; nods used: the parking beat and the tiny size beside big officers"
+      ]
+    },
+    "M30": {
+      "base": "toon",
+      "presentation": "A lanky, rubbery cartoon rabbit-like toon in flat sky blue with huge floppy ears, a wild grin and big round eyes, in baggy green trousers held up by yellow braces, stands out sharply against a realistic city street. Handcuffs are stretched like taffy around his rubber wrists, and a cream pie hangs in mid-air beside him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a white rabbit in red overalls with a blue polka-dot bow tie (one film's exact toon)",
+        "a tank of dissolving liquid or anything that harms toons",
+        "a realistic rabbit"
+      ],
+      "look": "Design recipe: lanky rubbery sky-blue toon rabbit with floppy ears, green trousers and yellow braces, taffy-stretched handcuffs, pie in mid-air, against a realistic city.",
+      "core": "A manic cartoon star is framed for a crime and must hide from the law, prove his innocence and stay out of sight, which is impossible for a toon who can't resist a gag.",
+      "variants": [
+        "Hyperactive cartoon rabbit framed for a robbery at the gag factory",
+        "Lanky comic-strip toon whose speech balloons give him away when he hides",
+        "Frantic cartoon dog who stays on the run while signing autographs"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Roger_Rabbit",
+        "note: one body: an invented sky-blue toon rabbit on the run; nods used: the rubber body and the escapable handcuffs"
+      ]
+    },
+    "M31": {
+      "base": "human",
+      "presentation": "A stocky, rumpled adult with a five o'clock shadow, in a creased charcoal-grey suit with a loose tie and a battered navy hat, scowls down at a small cartoon character clinging to his leg. In one hand he holds up a fat cheque for the fee with distaste, and an enormous cartoon mallet rests on his other shoulder.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "drinking or a bottle as a joke",
+        "a toon being harmed or dissolved",
+        "a brown suit with braces, a brown fedora and a press camera together (one film's exact private eye)"
+      ],
+      "look": "Design recipe: rumpled toon-hating private eye in a charcoal-grey suit and battered navy hat, scowling at a toon on his leg, fee cheque in one hand, giant cartoon mallet on his shoulder.",
+      "core": "A rumpled, grieving human private eye who swore off toons takes one more toon case for the money, and has to work through a world of gags he can't stand to clear the toon he can't stand.",
+      "variants": [
+        "Grumpy private eye who swore off toon cases until one paid too well to refuse",
+        "War veteran stranded in a cartoon city who works for its police department",
+        "Toon-hating police detective saddled with a toon star as his junior partner"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eddie_Valiant",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Cool_World",
+        "https://en.wikipedia.org/wiki/Bonkers_(American_TV_series)",
+        "note: one body: the human private eye in a toon world; nods used: the grudging human in a toon world and the mallet"
+      ]
+    },
+    "M32": {
+      "base": "toon",
+      "presentation": "A tall, thin cartoon skeleton in the festive sugar-skull style, painted with a big friendly grin and bright flower patterns on the skull, wears a sharp mustard-yellow double-breasted suit with a wide black tie. He holds a tall reaper's scythe folded down like a walking cane, carried for show, and fans out colourful travel brochures showing a long walking trail and a luxury train.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a realistic or frightening skull, bones, gore or a corpse",
+        "the scythe swung at anyone",
+        "a big orange demon in overalls with a small head and long arms beside him (one game's exact driver)",
+        "a plain white skull in a white dinner jacket and black bow tie (one game's exact travel agent)"
+      ],
+      "look": "Design recipe: tall cartoon sugar-skull skeleton in a mustard-yellow double-breasted suit, folded scythe as a cane, fanning afterlife travel brochures.",
+      "core": "A smooth skeleton travel agent sells journeys through a festive land of the dead, discovers his best clients are being cheated out of their tickets, and follows the con through an underworld of nightclubs, docks and revolutionaries.",
+      "variants": [
+        "Skeleton travel agent who steals a client to make his quota and uncovers a ticket racket",
+        "Suave skeleton café owner who swears he takes no sides",
+        "Down-on-his-luck reaper agent working the night shift at a port city"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grim_Fandango",
+        "note: one body: the festive skeleton travel agent; nods used: the skeleton travel agent and the folded scythe; the flower-painted skull and mustard suit are invented; never grim"
+      ]
+    },
+    "P01": {
+      "base": "human",
+      "presentation": "A brisk adult woman with a neat dark-auburn updo and a yellow pencil stuck through it sits bolt upright at a reception desk in front of a frosted-glass door. She wears a crisp white blouse with the sleeves rolled to the elbow and a navy skirt, and a black desk telephone receiver is clamped between her ear and shoulder while both hands type on a big black typewriter. A wire in-tray piled high with folders and a ledger stamped OVERDUE in big red letters sit at her elbow.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a low neckline, legs posed for the viewer or any pin-up pose",
+        "sitting on the detective's desk or lap, a kiss, or any romance",
+        "fetching coffee as her job",
+        "short dark curls with pearls and a grey suit at a law-office desk (one TV lawyer's secretary's exact look)"
+      ],
+      "look": "Design recipe: brisk secretary with a dark-auburn updo and a pencil through it, white blouse with rolled sleeves, phone receiver on her shoulder, typing on a big black typewriter, in-tray piled high and an OVERDUE ledger.",
+      "core": "The agency secretary keeps the books, the appointments, the client list and the detective himself in order, and she knows more about every case than the name lettered on the door.",
+      "variants": [
+        "Unflappable agency secretary who answers the phone with the detective's alibi already prepared",
+        "Office manager who holds her own private-eye licence and takes the cases he is too stubborn to touch",
+        "Lawyer's confidential secretary who drafts the brief, finds the witness and cracks the case before lunch"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)",
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "https://en.wikipedia.org/wiki/Della_Street",
+        "https://en.wikipedia.org/wiki/Mike_Hammer_(character)",
+        "note: one body: the secretary at the typewriter outside the frosted door; nods used: the pencil in the hair and the receiver on the shoulder; competence is the joke, never her looks"
+      ]
+    },
+    "P02": {
+      "base": "human",
+      "presentation": "A lean, quick adult man in a sharp tan double-breasted suit strides forward with the jacket slung over one shoulder, a grey fedora pushed far back on his head and a cocky grin. A fat notebook is flipped open in one hand, and a city street map folded into a thick accordion sticks out of his back pocket. Mid-step, the raised sole of his shoe shows a big hole worn right through it.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a fist landing on a person",
+        "a bow tie with a white carnation and a striped blazer (one radio legman's exact look)",
+        "the detective genius himself in the armchair (that is the separate armchair archetype)"
+      ],
+      "look": "Design recipe: lean legman mid-stride in a tan double-breasted suit, jacket over one shoulder, grey fedora pushed back, notebook open, accordion street map in the back pocket, hole worn through the shoe sole.",
+      "core": "The genius never leaves the house, so his wisecracking legman does all the walking: he tails, charms, snoops and reports back every word, then watches the boss take the credit for the answer.",
+      "variants": [
+        "Live-in assistant who narrates the case and needles the genius into earning the fee",
+        "Small, quick-witted operative who outruns, outtalks and out-bluffs the hard-boiled types",
+        "Agency investigator who appears at the lawyer's door with the one fact that wins the trial"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Archie_Goodwin_(character)",
+        "https://en.wikipedia.org/wiki/Cool_and_Lam",
+        "https://en.wikipedia.org/wiki/Paul_Drake",
+        "note: one body: the walking legman; nods used: the hat pushed back and the walking itself; the worn-through sole carries the joke"
+      ]
+    },
+    "P03": {
+      "base": "human",
+      "presentation": "A big, solid adult man in a boxy grey suit and a battered brown hat, tie loosened, stands with heavy shoulders and tired eyes. A large gold police shield is clipped to his breast pocket. He holds a fat manila case file up and out at arm's length, just beyond the reach of an eager hand at the panel edge, and a huge white station-house coffee mug steams in his other hand.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "handcuffs on anyone, a gun drawn, or a suspect being roughed up",
+        "a crew-cut detective in a brown suit chewing a toothpick beside a bulldog-faced lieutenant (one film's exact police pair)"
+      ],
+      "look": "Design recipe: big cop in a boxy grey suit and battered brown hat, large gold shield on the breast pocket, manila file held just out of reach, huge coffee mug.",
+      "core": "The private eye's old friend on the force warns him off every case, threatens to pull his licence, and then lets the one file he needs fall open on the desk.",
+      "variants": [
+        "Homicide captain who is the private eye's best friend and his most frequent jailer",
+        "District attorney's chief investigator who passes along just enough to keep the private eye alive",
+        "Plodding detective sergeant who warns the private eye off, then hands him a lead"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mike_Hammer_(character)",
+        "https://en.wikipedia.org/wiki/Philip_Marlowe",
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(novel)",
+        "note: one body: the friendly cop with the file; nods used: the shield and the grudging help; the file held out of reach carries the joke"
+      ]
+    },
+    "P04": {
+      "base": "human",
+      "presentation": "A wiry, weathered older woman in a long patched brown overcoat and a grey flat cap stands on a rainy street corner with a wide wooden hawker's tray hung from a strap around her neck. The tray is crammed with brightly striped neckties and rows of wristwatches. She holds one hand out, palm up, eyebrows raised, while the other flips open her coat lapel to show a long handwritten price list pinned inside.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "drugs, needles, bottles or an addiction joke",
+        "a flashy wide-brimmed hat with a feather and a fur-trimmed coat (one TV informant's exact look)",
+        "an accent or dialect played as the joke"
+      ],
+      "look": "Design recipe: wiry older informant in a long patched brown overcoat and grey flat cap, hawker's tray of striped neckties and watches around her neck, palm out, price list pinned inside her lapel.",
+      "core": "The street informant knows who is in town, who is hiding and who owes whom, and sells it all by the price list, alongside the cheap goods on her hawker's tray.",
+      "variants": [
+        "Tired old necktie peddler who negotiates a price for every name and draws the line at selling out the country",
+        "Street seller with a shopping cart of odds and ends who is the detectives' most reliable confidential informant",
+        "Corner hustler who runs his own little bar and trades tips for favours"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pickup_on_South_Street",
+        "https://allthetropes.org/wiki/Pickup_on_South_Street",
+        "https://en.wikipedia.org/wiki/Bubbles_(The_Wire)",
+        "https://en.wikipedia.org/wiki/Starsky_%26_Hutch",
+        "note: one body: the informant with the hawker's tray; nods used: the negotiated price and the code of standards; no stereotype, the tray carries the side hustle"
+      ]
+    },
+    "P05": {
+      "base": "human",
+      "presentation": "A stocky adult man in a rumpled oatmeal trench coat and a brown fedora with a big white PRESS card tucked in the hat band crouches on one knee, holding up a boxy black press camera with a chrome flash reflector as wide as a dinner plate. The flashbulb is mid-burst, throwing a white starburst across the panel. A canvas bag of spent flashbulbs hangs at his hip.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body, an accident victim or blood in the photograph",
+        "a wheelchair, a leg cast and binoculars at a courtyard window (one film photographer's exact look)",
+        "a red bow tie with a camera on a teenage cub reporter (a superhero comic's photographer)"
+      ],
+      "look": "Design recipe: stocky crime photographer in an oatmeal trench coat and brown fedora with a PRESS card in the band, crouched, press camera with a dinner-plate flash mid-burst, bag of spent bulbs.",
+      "core": "The newspaper's crime photographer reaches every scene before the police, gets the shot nobody else can, and sees the clue in his own photographs before the detectives do.",
+      "variants": [
+        "Newspaper crime photographer who solves the case from the background of his own pictures",
+        "Laid-up news photographer with a long lens who becomes convinced he saw a crime across the courtyard",
+        "Night-shift press photographer who reaches the scene before the ambulance and argues with the cops"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casey,_Crime_Photographer",
+        "https://en.wikipedia.org/wiki/Rear_Window",
+        "note: one body: the crouching flash photographer; nods used: the press card in the band and the giant flash; the developed print pays off the clue"
+      ]
+    },
+    "P06": {
+      "base": "human",
+      "presentation": "A small, scrappy boy of about ten in a big brown flat newsboy cap, a red sweater, grey knickers and long socks stands on an upturned crate on a rainy street corner. A canvas bag stuffed with newspapers is slung across his chest, and he waves one paper high over his head, mouth wide open mid-shout. In his other hand he holds up a shiny dime between two fingers.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "the child alone in a dark alley or a building at night with no adult nearby",
+        "romance, flirting, smoking or gambling",
+        "a yellow fedora and coat on a child (a comic-strip detective's exact costume in miniature)"
+      ],
+      "look": "Design recipe: scrappy ten-year-old newsboy in a big brown flat cap, red sweater and knickers, standing on a crate, newspaper bag across his chest, paper waved high, shouting, dime held up.",
+      "core": "A street-smart newsboy sells papers on the busiest corner in town, so he sees everybody, and for a dime he and his network of kids will tail anyone through the city and report back to the detective.",
+      "variants": [
+        "Corner newsboy whose shouted headlines tip off the detective and, by accident, the suspect",
+        "Schoolboy who organises a whole gang of city kids to shadow a thief across town",
+        "Street kid taken in by the square-jawed detective who wants a badge of his own"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dick_Tracy",
+        "https://en.wikipedia.org/wiki/Emil_and_the_Detectives",
+        "https://en.wikipedia.org/wiki/Dick_Tracy_(1990_film)",
+        "note: one body: the corner newsboy; nods used: the newspaper bag and the network of kids; an adult is always reachable"
+      ]
+    },
+    "P07": {
+      "base": "animal",
+      "presentation": "A small, wiry-haired terrier with a scruffy grey-and-tan coat, a squared-off beard and one ear flopped over trots proudly on all four legs, stubby tail held high. A big brass hotel key on an oversized red key tag is clamped in its jaws. It wears a bright red leather collar and nothing else: a plain pet dog.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "the dog standing upright, talking or wearing clothes",
+        "an all-white wire fox terrier beside a quiffed boy reporter in plus-fours (one comic's exact pair)",
+        "a white wire fox terrier with a dark head patch beside a couple in evening dress (one film's exact dog)",
+        "a sleepy basset hound (this dog is a wiry terrier)",
+        "the dog hurt, kicked or in danger"
+      ],
+      "look": "Design recipe: small wiry grey-and-tan terrier with a square beard and one floppy ear, on four legs, red collar, carrying a brass hotel key on a big red tag.",
+      "core": "The detective's wiry little terrier sniffs out the clue the humans walked past, then refuses to hand it over, and hides under the bed the moment anyone raises their voice.",
+      "variants": [
+        "High-society terrier who drags the detective couple to the buried clue and then plays tug-of-war with it",
+        "Brave white terrier that follows a boy reporter everywhere and keeps getting distracted by bones",
+        "Sleepy dog that rides along with the rumpled lieutenant and is usually the first to the scene"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Thin_Man_(film)",
+        "https://en.wikipedia.org/wiki/Snowy_(character)",
+        "https://en.wikipedia.org/wiki/Columbo",
+        "note: one body: an ordinary grey-and-tan terrier; nods used: the wiry coat and the stolen clue; never the white fox terrier of either anchor"
+      ]
+    },
+    "P08": {
+      "base": "human",
+      "presentation": "A relaxed adult man in a plum velvet dinner jacket with a loosened black bow tie and a grey hat tipped back sits at a battered upright piano, both hands on the keys, glancing sideways out of the panel with his eyebrows raised. A big glass tip jar stuffed with folded green notes and a stack of dog-eared sheet music sit on the piano top. Music notes drift up over the keyboard.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a cigarette, cigar or drink resting on the piano",
+        "the pianist taking orders like a servant",
+        "a white dinner jacket on the person beside the piano (that is the club owner's look)"
+      ],
+      "look": "Design recipe: relaxed pianist in a plum velvet dinner jacket, loosened bow tie, hat tipped back, playing a battered upright, glancing sideways, tip jar and sheet music on top.",
+      "core": "The club pianist plays straight through the brawls, the raids and the reunions, sees every deal made over the piano lid, and picks every song as a comment on what just walked in the door.",
+      "variants": [
+        "Club pianist and the owner's loyal friend, asked to play the one song he has been told never to play",
+        "Wisecracking hotel-bar pianist who accompanies the singer and comments on everybody's business",
+        "Shy honky-tonk pianist under a false name whose old life walks in the door"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "https://en.wikipedia.org/wiki/To_Have_and_Have_Not_(film)",
+        "https://en.wikipedia.org/wiki/Shoot_the_Piano_Player",
+        "note: one body: the pianist at the upright; nods used: the house piano and the song as commentary; a partner, never a servant"
+      ]
+    },
+    "P09": {
+      "base": "human",
+      "presentation": "A composed adult woman with a sleek black finger-wave bob stands in a hard white cone of spotlight, in a long-sleeved, high-necked emerald velvet gown that falls to the floor, a big white gardenia pinned at her shoulder. One long emerald glove rests on a big chrome ribbon microphone on a tall stand, and her chin is raised, eyes half-closed, mid-song. Large music notes float out over a dark club.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a low neckline, bare shoulders, a slit skirt or any pin-up pose",
+        "a strapless black satin gown with long black gloves (one film's exact number)",
+        "romance with the detective, a kiss, or anyone draped over her"
+      ],
+      "look": "Design recipe: composed singer with a black finger-wave bob, high-necked long-sleeved emerald velvet gown, white gardenia, one gloved hand on a big chrome microphone in a cone of spotlight.",
+      "core": "The torch singer works the club's spotlight every night, hears every whispered deal from the stage, and slips what she knows to the detective by changing the words of the song.",
+      "variants": [
+        "Roadhouse singer with a rough voice who won't be told what to sing by the owner",
+        "Hotel-bar singer who volunteers a duet to escape a pest and picks a pocket on the way",
+        "Casino singer whose single number stops every game on the floor"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Road_House_(1948_film)",
+        "https://en.wikipedia.org/wiki/To_Have_and_Have_Not_(film)",
+        "https://en.wikipedia.org/wiki/Gilda_(film)",
+        "note: one body: the singer at the chrome microphone; nods used: the spotlight cone, the gardenia and the long glove; never sexualised; the coded verse carries the joke"
+      ]
+    },
+    "P10": {
+      "base": "human",
+      "presentation": "A broad, steady adult man with a thick grey moustache, in a long white apron over a blue-striped shirt with red sleeve garters, leans both elbows on a long polished bar while polishing a glass with a white towel. A fat brown leather tab ledger lies open in front of him with a pencil in its spine. Behind him a wall-sized chalkboard is packed with customers' names and tally marks.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a drunk customer slumped on the bar, or drinking played as the joke",
+        "a baseball bat swung at anyone",
+        "a waitress in a red diner uniform with a pencil behind her ear in a shabby bar (one film's exact look)"
+      ],
+      "look": "Design recipe: broad bartender with a grey moustache, white apron over a blue-striped shirt with red sleeve garters, polishing a glass, tab ledger open, chalkboard of names and tallies behind.",
+      "core": "The bartender has poured for everyone in the neighbourhood, so he knows who came in at what time, who left early and whose story doesn't match the tab.",
+      "variants": [
+        "Neighbourhood barkeep who knows every regular's lies and keeps their secrets anyway",
+        "Café bartender who comments on the customers to anyone who'll listen",
+        "Bar owner who hides the detective's client in the back room and does her own digging"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Lost_Weekend_(film)",
+        "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "note: one body: the bartender at the tab ledger; nods used: the polished glass and the knowing calm; the ledger carries the alibi joke"
+      ]
+    },
+    "P11": {
+      "base": "human",
+      "presentation": "A sharp, cheerful adult woman cab driver with short dark curls under a peaked cab driver's cap with a black-and-white chequered band leans out of the window of a big, rounded green-and-cream taxi. She wears a brown leather jacket and driving gloves, one elbow on the door, grinning, and with her other hand she flips down the chrome meter flag on the dashboard. A black-and-white chequered stripe runs down the cab's side and a big roof light glows on top.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a passenger threatening her, or a crash with anyone hurt",
+        "a mohawk haircut and a green army jacket behind the wheel of a yellow cab (one film's exact cabbie)",
+        "a car chase hitting pedestrians"
+      ],
+      "look": "Design recipe: cheerful woman cabbie in a peaked cap with a chequered band and a brown leather jacket, leaning out of a rounded green-and-cream taxi with a chequered stripe, flipping down the meter flag.",
+      "core": "The night cab driver knows every shortcut, alley and all-night diner in the city, and has been waiting her whole career for somebody to jump in and say 'Follow that car.'",
+      "variants": [
+        "Wartime woman cabbie who picks up the private eye, gives him her opinion and her number for work",
+        "Scrappy independent cab driver who rallies the other drivers against the company muscling them off the corner",
+        "Night-shift cabbie whose one long fare drags him through the whole case"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)",
+        "https://en.wikipedia.org/wiki/Taxi!",
+        "https://en.wikipedia.org/wiki/Collateral_(film)",
+        "note: one body: the woman night cabbie at the wheel; nods used: the wartime woman driver and the cab driver's cap; the running meter pays off"
+      ]
+    },
+    "P12": {
+      "base": "human",
+      "presentation": "A broad-shouldered adult man with heavy hands, in a navy pea coat and a grey knit watch cap, stands on a tenement rooftop in front of a slatted pigeon coop of wood and chicken wire. A pair of old red boxing gloves hangs around his neck by their laces. A grey homing pigeon perches on his raised fist and he looks at it with a gentle half-smile, the harbour cranes dark behind him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "bruises, a swollen eye or a beaten face",
+        "a checked lumber jacket with a slicked-back quiff on a pigeon-coop rooftop (one film's exact look)",
+        "a longshoreman's cargo hook used as a weapon"
+      ],
+      "look": "Design recipe: broad ex-boxer in a navy pea coat and grey watch cap, red boxing gloves round his neck, grey pigeon on his fist, on a tenement roof beside a slatted pigeon coop.",
+      "core": "The ex-prizefighter who threw his big fight now hauls cargo on the docks and keeps homing pigeons on the tenement roof; he could have been somebody, and when the detective needs him he still is.",
+      "variants": [
+        "Ex-boxer longshoreman who keeps racing pigeons on the roof and finally refuses to look the other way",
+        "Has-been fighter told to take a dive who wins anyway",
+        "Former boxer hiding out at a gas station who knows exactly who is coming for him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_the_Waterfront",
+        "https://allthetropes.org/wiki/On_the_Waterfront",
+        "https://en.wikipedia.org/wiki/The_Set-Up_(1949_film)",
+        "https://en.wikipedia.org/wiki/The_Killers_(1946_film)",
+        "note: one body: the dockworker with the pigeons; nods used: the rooftop coop and the boxing past; the homing pigeon pays off"
+      ]
+    },
+    "P13": {
+      "base": "human",
+      "presentation": "A tweedy, slightly rumpled adult man in a mustard corduroy jacket with brown elbow patches and a brown hat at a jaunty angle strides eagerly through a rainy street. He carries a battered portable typewriter case in one hand, and with the other he holds up a lurid paperback novel with his own grinning photo on the back cover. A stack of more paperbacks with garish covers is wedged under his arm.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body or a crime-scene photograph",
+        "a romance with the detective",
+        "a long dark overcoat on a giant Ferris wheel (one film's exact scene)"
+      ],
+      "look": "Design recipe: tweedy novelist in a mustard corduroy jacket with elbow patches and a jaunty brown hat, typewriter case in hand, holding up his own paperback, more lurid paperbacks under his arm.",
+      "core": "The writer of cheap mystery and western paperbacks tags along on a real case, convinced it will follow the rules of his books, and narrates every twist as if he were typing it.",
+      "variants": [
+        "Naive writer of pulp westerns who goes looking for the truth about his vanished friend in a foreign city",
+        "Bestselling mystery novelist who shadows a homicide detective for research and won't go home",
+        "Retired English teacher turned mystery writer who solves the case before the sheriff finishes his coffee"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Third_Man",
+        "https://en.wikipedia.org/wiki/Castle_(TV_series)",
+        "https://en.wikipedia.org/wiki/Jessica_Fletcher",
+        "note: one body: the eager pulp novelist; nods used: the writer abroad and the novelist ride-along; the worn cliché pays off"
+      ]
+    },
+    "P14": {
+      "base": "toon",
+      "presentation": "A short, rubbery cartoon hound in flat butterscotch yellow with long drooping russet-brown ears, heavy jowls and half-closed sleepy eyes stands perfectly still on the far side of a door, already waiting. He wears a navy police cap two sizes too big and a long slate-blue trench coat that brushes the floor, and he lifts the cap politely with one paw. In the other paw he holds up a big round red STOP sign on a stick.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a white-faced basset with a red tuft of hair on top (one studio's exact deadpan dog)",
+        "a brown bloodhound in a belted tan trench coat (one campaign's exact crime dog)",
+        "a realistic dog",
+        "anyone flattened, hurt or harmed"
+      ],
+      "look": "Design recipe: short butterscotch-yellow cartoon hound with russet drooping ears, heavy jowls and sleepy eyes, too-big navy police cap, floor-length slate-blue trench coat, tipping his cap, holding up a round red STOP sign.",
+      "core": "A small, sad-faced cartoon police dog speaks in a slow monotone, never seems to hurry, and is somehow already waiting at every place the crook runs to.",
+      "variants": [
+        "Deadpan cartoon bloodhound who outwalks an escaped convict to every hideout on earth",
+        "Trench-coated cartoon crime dog who tells everybody to lock their doors in the same flat voice",
+        "Slow-talking cartoon deputy dog who naps through the chase and still makes the arrest"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumb-Hounded",
+        "https://en.wikipedia.org/wiki/Droopy",
+        "https://en.wikipedia.org/wiki/McGruff_the_Crime_Dog",
+        "note: one body: an invented butterscotch-yellow cartoon hound; nods used: the jowls, the monotone patience and the already-there gag; never the white-faced original"
+      ]
+    },
+    "P15": {
+      "base": "animal",
+      "presentation": "An upright, lanky silver-grey fox with a long bushy white-tipped tail and a wide toothy salesman's smile wears a battered plum top hat and a loud yellow-and-black checked salesman's suit with a wilting carnation in the lapel. One arm is slung around nothing but air in a welcoming sweep, and with the other paw he lets a long paper contract unroll down to the floor and across the pavement.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a red fox in a top hat and patched tailcoat strolling with a silent cat sidekick (one film's exact pair)",
+        "a yellow alley cat in a lilac vest and pork-pie hat (one series' exact gang boss)",
+        "a human face or human hair",
+        "anyone actually robbed of their savings on the page",
+        "a frayed tailcoat with spats, white gloves and a twirled cane on a top-hatted fox (one film's exact trickster costume)"
+      ],
+      "look": "Design recipe: lanky silver-grey fox con man with a white-tipped tail, battered plum top hat, loud yellow-and-black checked suit with a wilting carnation, letting a long contract unroll to the floor.",
+      "core": "A top-hatted fox con man in a loud checked suit, with a song for every occasion, leads a wide-eyed mark from one irresistible deal to the next, and is always just one step from being caught.",
+      "variants": [
+        "Storybook fox con man who sells a wide-eyed newcomer a ticket to fame",
+        "Alley-cat gang boss who runs schemes from a trash can under the beat cop's nose",
+        "Silver-tongued fox who sells the same harbour bridge to three different marks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Fox_and_the_Cat",
+        "https://en.wikipedia.org/wiki/Top_Cat",
+        "note: one body: an invented silver fox trickster; nods used: the top hat of the storybook fox; the endless contract carries the joke"
+      ]
+    },
+    "P16": {
+      "base": "human",
+      "presentation": "An elegant adult woman with glossy dark hair in a long silver-grey evening coat with a big fur collar over a tailored black dress, a wide-brimmed black hat with a tall white feather and a long rope of pearls. She lifts a pair of gold opera glasses on a stick to one eye with a gloved hand, peering past the panel edge with an amused, raised eyebrow, and a guest list as long as she is tall trails from her other hand to the floor.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a low neckline, bare legs posed for the viewer or any pin-up pose",
+        "a cocktail glass held as her signature, or drinking as the joke",
+        "a kiss, romance, or draping over the detective",
+        "a wire-haired terrier on a lead beside a man in a tuxedo (one film's exact couple)"
+      ],
+      "look": "Design recipe: elegant socialite in a silver-grey fur-collared evening coat, black wide-brimmed hat with a white feather, pearls, gold opera glasses on a stick, guest list trailing to the floor.",
+      "core": "The bored, brilliant socialite treats every case as the best party in town, drags the detective to every suspect's soirée and solves half of it through gossip before dessert.",
+      "variants": [
+        "Witty heiress who insists on coming to every crime scene in evening dress",
+        "Sharp, ordinary publisher's wife who keeps stumbling across cases and outwits the police",
+        "Jet-set freelance journalist who investigates for fun between galas"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nick_and_Nora_Charles",
+        "https://en.wikipedia.org/wiki/The_Thin_Man_(film)",
+        "https://en.wikipedia.org/wiki/Mr._and_Mrs._North",
+        "https://en.wikipedia.org/wiki/Hart_to_Hart",
+        "note: one body: the socialite with opera glasses; nods used: the heiress's evening clothes and the party-as-investigation; the guest list pays off"
+      ]
+    },
+    "P17": {
+      "base": "human",
+      "presentation": "A round-faced, cheerful adult man in a rumpled brown suit and a short-brimmed brown hat stands at a rainy crime scene mid-sentence, eyebrows raised, mouth open. He holds a big brown-paper lunch bag in one hand and a half-unwrapped sandwich in wax paper in the other, and a wallet hangs open from his breast pocket, unfolding a long concertina of family photos down to his knees.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a dead body or a chalk outline of a person",
+        "his weight or appetite played as the joke",
+        "a tall partner in a dark suit and a crew cut beside him (that is the deadpan sergeant)"
+      ],
+      "look": "Design recipe: round-faced chatty cop in a rumpled brown suit and short-brimmed hat, lunch bag in one hand, half-unwrapped sandwich in the other, wallet of family photos unfolding to his knees.",
+      "core": "The by-the-book detective's partner fills every stakeout and crime scene with talk about his family, his diet, his wife's casserole and where they should get lunch.",
+      "variants": [
+        "Genial family-man partner who keeps mentioning his wife's cooking to a just-the-facts sergeant",
+        "Short, nosy patrol cop who talks his tall partner's ear off in the squad car",
+        "Partner on a strict new diet who interviews every witness about what they had for breakfast"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dragnet_(1967_TV_series)",
+        "https://en.wikipedia.org/wiki/Dragnet_(franchise)",
+        "https://en.wikipedia.org/wiki/Car_54,_Where_Are_You%3F",
+        "note: one body: the chatty partner with the lunch bag; nods used: the family talk beside the facts-only sergeant; the sandwich wrapper pays off"
+      ]
+    },
+    "P18": {
+      "base": "human",
+      "presentation": "A stocky, beaming adult man in grease-streaked blue coveralls with the sleeves pushed up and a brown cloth cap on backwards rolls out from under a battered black sedan on a wheeled mechanic's creeper, flat on his back with both arms flung wide in delight. A wrench as long as his forearm is in one fist, a red rag hangs from his pocket, and a caged drop light on a long cord swings above the open hood.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "the car falling on anyone, or anyone trapped under a car",
+        "a bomb, dynamite or wires wrapped around anything",
+        "an accent or dialect played as the joke"
+      ],
+      "look": "Design recipe: beaming mechanic in grease-streaked blue coveralls and a backwards brown cap, rolling out from under a battered black sedan on a creeper, arms flung wide, long wrench, red rag, drop light swinging.",
+      "core": "The detective's mechanic friend greets the battered car like a long-lost brother, rebuilds it overnight from whatever is in the yard and is the one person who notices what's been tampered with under the hood.",
+      "variants": [
+        "Shouting garage-owner friend who checks the private eye's car for trouble every morning",
+        "Quiet young gas-station helper who watches the road for the detective and signals when trouble comes",
+        "Gruff tow-truck driver who hauls the detective's car out of the harbour twice a week"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kiss_Me_Deadly",
+        "https://en.wikiquote.org/wiki/Kiss_Me_Deadly",
+        "https://en.wikipedia.org/wiki/Out_of_the_Past",
+        "note: one body: the delighted mechanic on the creeper; nods used: the private eye's garage friend who checks the car; the extra improvement pays off"
+      ]
+    },
+    "P19": {
+      "base": "human",
+      "presentation": "A tall, lean adult man in a grey suit and a pale stone trench coat clings white-knuckled to the top of a wooden banister with both hands, his grey hat tumbling away below him. He stares straight down with wide eyes into a stairwell that spirals away beneath him like a dizzy black-and-white vortex. Far above him, at the top of the stairs, a fleeing shadow disappears through a door.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "anyone falling to their death, a body at the bottom of the stairs",
+        "a grey suit and a blonde woman in a grey suit at a bell tower (one film's exact scene)",
+        "his fear played as cowardice"
+      ],
+      "look": "Design recipe: tall ex-detective in a grey suit and pale trench coat clinging white-knuckled to a banister, hat tumbling, staring down into a spiralling black-and-white stairwell, a shadow escaping upstairs.",
+      "core": "A former police detective who quit after a fall can still tail anyone anywhere in the city, as long as anywhere is on the ground floor.",
+      "variants": [
+        "Retired detective with vertigo hired to tail a client's wife through a city of steep streets",
+        "Parody psychiatrist with 'high anxiety' who must climb the bell tower to save the day",
+        "Former homicide detective with a list of phobias who consults for the police from the doorway"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vertigo_(film)",
+        "https://en.wikipedia.org/wiki/High_Anxiety",
+        "https://en.wikipedia.org/wiki/Adrian_Monk",
+        "note: one body: the acrophobic ex-detective at the banister; nods used: the spiralling stairwell; he solves it from the ground floor"
+      ]
+    },
+    "P20": {
+      "base": "human",
+      "presentation": "An enormous adult man a head and a half taller than everyone in the room wears a loud green-and-orange checked suit a size too small, a little brown hat perched on top of his big square head and a yellow tie that stops halfway down his chest. With one giant hand he holds out a crumpled old photograph toward the viewer, and with the other he holds a much smaller detective up by the coat collar, feet dangling, both of them looking at the photo with the same earnest expression.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "the giant punching, choking or hurting anyone",
+        "a bandaged face and a long grey trench coat over a hulking body (one comic's exact brute)",
+        "romance, a kiss or a love letter"
+      ],
+      "look": "Design recipe: enormous ex-con in a too-small green-and-orange checked suit, little brown hat, short yellow tie, holding out a crumpled photo, a smaller detective dangling from his other hand by the collar.",
+      "core": "A huge, gentle ex-con just out of prison hunts the city for an old friend who stopped writing, and drags the detective along by the collar because nobody else will help.",
+      "variants": [
+        "Lumbering ex-con in a loud suit who walks into a club looking for an old friend from eight years ago",
+        "Battered parolee giant who won't stop until he finds out what happened to the one person who was kind to him",
+        "Quiet giant with an old address and a bus ticket who adopts the detective as his guide"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Farewell,_My_Lovely",
+        "https://en.wikipedia.org/wiki/Marv_(Sin_City)",
+        "https://en.wikipedia.org/wiki/Sin_City",
+        "note: one body: the gentle giant in the loud suit; nods used: the barging search for an old friend; nobody is hurt and the search target is never a romance on the page"
+      ]
+    },
+    "P21": {
+      "base": "human",
+      "presentation": "A fussy, well-dressed middle-aged man in a camel overcoat, a brown homburg and round spectacles stands in a swaying train corridor, one wrist joined by a short chrome handcuff chain to a trench-coated arm at the panel edge. He clutches a fat leather briefcase to his chest and wags one finger mid-lecture, mouth wide open. A big round station clock reading 9:58 hangs on the wall behind him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "anyone hurt, a gunfight on the train, or a body",
+        "a mob widow's black dress and veil (one film's exact look)",
+        "the handcuffs used roughly, or the witness dragged"
+      ],
+      "look": "Design recipe: fussy witness in a camel overcoat, brown homburg and round spectacles, handcuffed by one wrist to an off-panel arm, briefcase clutched, finger wagging mid-lecture, station clock at 9:58.",
+      "core": "The star witness has to reach the courthouse by ten tomorrow morning, and talks, complains, critiques and negotiates every single mile of the way.",
+      "variants": [
+        "Tart-tongued mob widow guarded on an overnight train who carries the payoff list",
+        "Fussy accountant who embezzled from the mob, gave the money to charity and lectures his escort about cholesterol",
+        "Chatty small-time witness who has to walk sixteen blocks to the courthouse and won't stop talking about his bakery plans"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Narrow_Margin",
+        "https://en.wikipedia.org/wiki/Midnight_Run",
+        "https://en.wikipedia.org/wiki/16_Blocks",
+        "note: one body: the lecturing witness on a short chain; nods used: the escorted witness and the court deadline; the chatter pays off"
+      ]
+    },
+    "P22": {
+      "base": "human",
+      "presentation": "A trim, composed adult man with a neat side-parted haircut, in a belted camel car coat over a grey sweater, stands very straight with a pencil poised over a big black notebook held open in one hand, an elastic band looped round its cover. His face is calm, one eyebrow raised a little. Beside him a battered steel thermos sits on the roof of a dark police car.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an orange bomber jacket with round glasses and driving gloves (one game's exact partner)",
+        "a sheriff's tan uniform with a wide-brimmed hat and a plaid collar (one series' exact sheriff)",
+        "shouting, running wildly, or losing his temper"
+      ],
+      "look": "Design recipe: composed partner with a neat side part, belted camel car coat over a grey sweater, pencil poised over a big black notebook, one eyebrow raised, thermos on a police car roof.",
+      "core": "The lead's partner is the calmest person on the force: neat, polite and unflappable, writing down everything in a black notebook while the lead talks to the furniture.",
+      "variants": [
+        "Precise partner from another precinct who answers every outburst with 'Noted.'",
+        "Steady small-town sheriff who keeps the visiting detective grounded",
+        "Methodical veteran detective who follows the money and builds tiny furniture on stakeouts"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disco_Elysium",
+        "https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters",
+        "https://en.wikipedia.org/wiki/Lester_Freamon",
+        "note: one body: the calm partner with the notebook; nods used: the voice of professionalism; the one written line pays off"
+      ]
+    },
+    "P23": {
+      "base": "human",
+      "presentation": "A huge, broad adult man with a square blond crew cut and a thick neck, in a short brown boxy sport coat straining at the shoulders over a loosened tie, holds up a big glittering purple geode cradled in both enormous hands, beaming with pride. Behind him a heavy wooden door hangs open with a big boot-shaped dent in the middle.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "fists landing on a person, or a suspect being beaten",
+        "a shaved head with a goatee and sunglasses over a DEA windbreaker (one series' exact agent)",
+        "a 1950s police uniform with a sergeant's cap and a nightstick raised"
+      ],
+      "look": "Design recipe: huge crew-cut cop in a straining brown boxy sport coat, beaming over a big purple geode cradled in both hands, dented door behind him.",
+      "core": "The biggest, loudest cop in the squad kicks in doors and scares confessions out of hard men, and goes completely soft about his rock collection and anyone who needs protecting.",
+      "variants": [
+        "Volatile officer with fists like hams who looms over any man who mistreats a woman until he confesses",
+        "Loudmouth federal agent who gets very serious about his mineral collection",
+        "Gruff, huge sergeant who keeps polished stones in his pockets and hands one to every scared kid"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/L.A._Confidential_(film)",
+        "https://en.wikipedia.org/wiki/Hank_Schrader",
+        "note: one body: the heavy cop with the geode; nods used: the protective brute and the mineral hobby; violence lands only on doors"
+      ]
+    },
+    "P24": {
+      "base": "human",
+      "presentation": "A greying, tired older Black man with a neat white moustache, in a long camel overcoat and a grey hat, reading glasses on a cord around his neck, stands in a station office holding a thick red marker. Behind him a big desk calendar is crossed off day by day in red to one circled date. At his feet sits a cardboard box of desk belongings, and a gift-wrapped fishing rod with a big bow leans against the desk.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a crime scene with a body, or anything grisly",
+        "a heart attack, chest pain, or an ambulance",
+        "a battered trench coat and a scarred square jaw in harsh black-and-white (one comic's exact cop)"
+      ],
+      "look": "Design recipe: greying veteran with a white moustache in a long camel overcoat and grey hat, reading glasses on a cord, red marker in hand, calendar crossed off to a circled date, box of belongings and a gift-wrapped fishing rod.",
+      "core": "The veteran detective is one week from retirement, has bought the fishing boat and booked the farewell lunch, and has absolutely no intention of taking one more case. He takes it.",
+      "variants": [
+        "Bookish detective one week from retirement who tells his hot-headed partner this city isn't worth it",
+        "Aging cop on his final night before forced retirement who keeps one last promise",
+        "Old small-town sheriff who feels the world has outrun him and solves it anyway"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seven_(1995_film)",
+        "https://en.wikipedia.org/wiki/That_Yellow_Bastard",
+        "https://en.wikipedia.org/wiki/Sin_City",
+        "https://en.wikipedia.org/wiki/No_Country_for_Old_Men_(film)",
+        "note: one body: the retiring veteran at the calendar; nods used: the week-to-retirement countdown; the gift rod pays off"
+      ]
+    },
+    "P25": {
+      "base": "human",
+      "presentation": "A square-jawed adult man with a rigid, perfectly flat-top haircut, in a short-sleeved white shirt and a narrow black tie with a big gold police shield clipped to his belt, stands with his jaw clenched, holding up a clipboard of violations so long the pages hang down past his knees. In his other hand he holds a frozen chocolate-dipped treat on a stick, and he eats it with grim dignity.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun or a holster anywhere on him",
+        "a suspect being hit, or a nightstick swung",
+        "a chocolate-dipped frozen banana held to the mouth with a dark moustache (one film's exact detective)"
+      ],
+      "look": "Design recipe: flat-top lieutenant in a short-sleeved white shirt, narrow black tie and big gold shield on his belt, jaw clenched, holding up a knee-length clipboard of violations and a frozen treat on a stick.",
+      "core": "The flat-topped police lieutenant despises the private eye, threatens to lock him up in every scene and then turns up at his door at midnight because nobody else can find what he needs.",
+      "variants": [
+        "Flat-topped city police detective who harasses the hippie private eye and needs his help every week",
+        "Smug lieutenant who despises the beach-trailer private eye and tries to get his licence pulled",
+        "Homicide lieutenant who arrests the defendant and loses to the defence lawyer in court every time"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inherent_Vice_(film)",
+        "https://en.wikipedia.org/wiki/The_Rockford_Files",
+        "https://en.wikipedia.org/wiki/Perry_Mason",
+        "note: one body: the flat-top cop with the clipboard; nods used: the flat-top and the hostile lieutenant; no weapon on him"
+      ]
+    },
+    "P26": {
+      "base": "human",
+      "presentation": "A tense, handsome adult man with a grown-out short haircut, in a sharp black overcoat over a loud red silk shirt, sits at a café table holding a black fedora in his left hand and a folded navy police cap in his right, staring from one to the other with worried eyes. Two black telephones ring at once on the table in front of him, their receivers jumping.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun at anyone's head, a shootout, or anyone shot",
+        "a man in a grey suit falling from a rooftop (one film's exact ending)",
+        "a mob tattoo, a scar, or a face covered in cuts"
+      ],
+      "look": "Design recipe: tense undercover cop in a sharp black overcoat and loud red silk shirt, black fedora in one hand and navy police cap in the other, two telephones ringing on the café table.",
+      "core": "The undercover cop has been inside the gang so long that he greets his own captain with the gang handshake, the gang boss with a salute, and can no longer remember which life is the cover.",
+      "variants": [
+        "Academy cadet secretly 'expelled' to spend years undercover in the mob",
+        "Triad infiltrator who fears he is turning into a real criminal",
+        "Federal agent posing as a jewel thief who grows fond of the aging wiseguy who vouched for him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Departed",
+        "https://en.wikipedia.org/wiki/Infernal_Affairs",
+        "https://en.wikipedia.org/wiki/Donnie_Brasco_(film)",
+        "note: one body: the undercover cop between two hats; nods used: the double life of the infiltrator; the matching assignments carry the joke"
+      ]
+    },
+    "P27": {
+      "base": "human",
+      "presentation": "A sharp, sleep-deprived adult woman with dark hair escaping a hasty knot, in a smart belted navy trench coat thrown over blue-and-white striped pyjamas and fluffy slippers, strides up to a high police-station desk at night. She carries a fat brown leather briefcase in one hand and points a finger mid-objection with the other, and a long bail receipt unrolls from the briefcase to the floor.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a romance with the detective, or a kiss",
+        "a loud plaid suit with a bright tie in front of a strip-mall billboard (one series' exact lawyer)",
+        "her pyjamas played as revealing; they are full-length striped pyjamas"
+      ],
+      "look": "Design recipe: sleep-deprived lawyer in a belted navy trench coat over full-length striped pyjamas and slippers, hasty hair knot, fat briefcase, pointing mid-objection, bail receipt unrolling.",
+      "core": "The detective's lawyer gets the call at three in the morning, again, and arrives at the station in a coat thrown over pyjamas with the bail papers already filled in.",
+      "variants": [
+        "Idealistic, tenacious attorney who gets her private-eye client out of jail every other week",
+        "Laid-back lawyer who arranges the private eye's release and passes along a tip about a suspicious boat",
+        "Slippery strip-mall lawyer with a billboard and a fixer for every problem"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Rockford_Files",
+        "https://en.wikipedia.org/wiki/Inherent_Vice_(film)",
+        "https://en.wikipedia.org/wiki/Saul_Goodman",
+        "note: one body: the 3 a.m. lawyer in pyjamas; nods used: the attorney who keeps rescuing her client; the pre-dated papers pay off"
+      ]
+    },
+    "P28": {
+      "base": "human",
+      "presentation": "A skinny, twitchy adult man with a nervous grin and darting eyes, in a loud orange-and-brown plaid sport coat over a clashing green shirt and a cheap straw hat, holds open a battered brown suitcase lined with rows of wristwatches and gaudy ties. With his other hand he fans out a fistful of business cards, each printed with a different name in big letters.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a camel coat with a cigar and a trilby in front of a used-car lot (one series' exact wheeler-dealer)",
+        "the detective beaten up for his schemes",
+        "a prison uniform with numbers"
+      ],
+      "look": "Design recipe: twitchy con-man pal in a loud orange-and-brown plaid sport coat, green shirt and straw hat, suitcase of watches and ties held open, fan of business cards with different names.",
+      "core": "The detective's old cellmate is a lovable, pathological liar who runs a new scam every week, uses the detective's name in all of them and somehow always turns up with the one lead that matters.",
+      "variants": [
+        "Weaselly ex-cellmate whose schemes constantly get the private eye in trouble, yet he stays a friend",
+        "Wheeler-dealer second-hand-car salesman who keeps dragging his honest ex-boxer minder into dodgy deals",
+        "Smooth hustler-friend who runs a bar and has an angle on every case"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Rockford_Files",
+        "https://en.wikipedia.org/wiki/Arthur_Daley",
+        "https://en.wikipedia.org/wiki/Minder_(TV_series)",
+        "note: one body: the twitchy con pal with the suitcase; nods used: the ex-cellmate whose schemes land the detective in trouble; the fake card pays off"
+      ]
+    },
+    "P29": {
+      "base": "human",
+      "presentation": "A sturdy, warm older man with a grey stubble beard, in a brown cardigan over a plaid shirt and a faded red trucker's cap, reading glasses pushed up on his forehead, stands in a small kitchen holding up a newspaper folded to the job ads, several circled in thick red pen. In his other hand is a tall sandwich, and the refrigerator door is open behind him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun on the kitchen table",
+        "a striped trucker's shirt in front of a beach trailer with a gold car (one series' exact father)",
+        "him frail, ill, or the butt of an age joke"
+      ],
+      "look": "Design recipe: sturdy older father with grey stubble, brown cardigan over a plaid shirt, faded red trucker's cap, glasses pushed up, holding job ads circled in red and a tall sandwich, fridge open.",
+      "core": "The detective's retired parent visits every week to eat the good food in the fridge, circle job ads in the newspaper and ask when the detective will get a real job, then quietly helps crack the case.",
+      "variants": [
+        "Retired truck-driver father who raids the fridge and wants his son in a steady job",
+        "Retired cop father who taught his son to notice everything and wishes he'd joined the force",
+        "Private-eye parent who does the job himself but wants his kid nowhere near it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Rockford_Files",
+        "https://en.wikipedia.org/wiki/Psych",
+        "https://en.wikipedia.org/wiki/List_of_Veronica_Mars_characters",
+        "note: one body: the retired father with the circled ads; nods used: the fridge-raiding retired trucker; the circled ad pays off"
+      ]
+    },
+    "P30": {
+      "base": "human",
+      "presentation": "A burly, bearded adult man in a khaki many-pocketed utility vest over a short-sleeved white shirt, a silver whistle on a cord around his neck, stands chest out, jabbing a finger at a clipboard. The clipboard shows a battle plan in thick black marker: boxes, arrows and a big red X. Under his other arm he grips a brown briefcase with crumpled newspaper sticking out of the seams.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun waved at anyone, at a bowling alley or anywhere else",
+        "a flat-top with tinted aviator glasses and a bowling shirt (one film's exact pal)",
+        "anyone hurt by the plan"
+      ],
+      "look": "Design recipe: burly bearded pal in a khaki utility vest over a white shirt, whistle on a cord, jabbing a clipboard battle plan with a red X, decoy briefcase leaking newspaper under his arm.",
+      "core": "The detective's loudest friend takes charge of every problem with a foolproof plan, and every step of the plan makes everything worse.",
+      "variants": [
+        "Belligerent bowling-buddy veteran who fakes the ransom drop with a briefcase full of laundry",
+        "Flamboyant client who tags along on the aging detective's case while running her own side deal",
+        "Know-it-all neighbour who brings a whistle, a map and a seven-step plan to every stakeout"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Lebowski",
+        "https://en.wikipedia.org/wiki/Walter_Sobchak",
+        "https://en.wikipedia.org/wiki/The_Late_Show_(film)",
+        "note: one body: the overbearing pal with the plan; nods used: the faked ransom drop with a decoy briefcase; the decoy pays off"
+      ]
+    },
+    "P31": {
+      "base": "human",
+      "presentation": "A lanky teenage boy with thick black-rimmed glasses and messy brown hair, in a mustard cardigan over a striped shirt with a pocket full of pens, sits cross-legged on top of a school library table with his back against a tall stack of encyclopedias. His eyes are fixed on the big multicoloured puzzle cube he is twisting in both hands, and a sticker-covered laptop glows open beside him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "romance, flirting, or an adult body",
+        "a dead body, drugs, or a fight",
+        "a teen alone at night with no adult anywhere in the story"
+      ],
+      "look": "Design recipe: lanky teen genius with thick black-rimmed glasses and messy brown hair, mustard cardigan over a striped shirt, cross-legged on a library table against encyclopedias, twisting a big puzzle cube, laptop beside him.",
+      "core": "The teen detective's best friend is the school's resident genius, who answers every question without looking up from the puzzle in their hands and solves the case on the last twist.",
+      "variants": [
+        "Deadpan library genius who maps the whole school's underworld from one table",
+        "Computer whiz who digs up any record and refuses to be thanked",
+        "Boy genius who solves the police chief father's cases at the dinner table"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brick_(film)",
+        "https://en.wikipedia.org/wiki/List_of_Veronica_Mars_characters",
+        "https://en.wikipedia.org/wiki/Encyclopedia_Brown",
+        "note: one body: the teen genius with the puzzle cube; nods used: the library-table brain of the school noir and the dinner-table boy detective; an adult is always reachable"
+      ]
+    },
+    "P32": {
+      "base": "human",
+      "presentation": "A tall, gangly, gentle adult man with a soft face and big brimming eyes, in a pressed olive-green deputy's uniform shirt and a peaked olive cap, crouches beside a chalk outline drawn around a missing pie on a diner floor. He hugs a shoebox-sized box of tissues to his chest, holds one tissue up mid-sob, and with his other hand points at a trail of crumbs leading off-panel.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a chalk outline of a person, or any body",
+        "a tan uniform shirt with a wide-brimmed sheriff's hat by a waterfall sign (one series' exact deputy)",
+        "a gun, loaded or unloaded, in his hand"
+      ],
+      "look": "Design recipe: gangly deputy in an olive uniform shirt and peaked olive cap, brimming eyes, hugging a giant tissue box, crouched by the chalk outline of a missing pie, pointing at a crumb trail.",
+      "core": "The sweetest deputy in the department bursts into tears at every crime scene, even when the only thing missing is a pie, and spots the clue on the floor while hunting for a tissue.",
+      "variants": [
+        "Soft-hearted small-town deputy who cries at every crime scene and is completely trustworthy",
+        "Jittery comic deputy who overreacts to everything and keeps his one bullet in his shirt pocket",
+        "Tender rookie who leaves flowers at the chalk outline of every stolen object"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters",
+        "https://en.wikipedia.org/wiki/Barney_Fife",
+        "note: one body: the weeping deputy by the chalk outline of a pie; nods used: the deputy who cries at crime scenes; the crumb trail pays off"
+      ]
+    },
+    "P33": {
+      "base": "animal",
+      "presentation": "An upright, slim red fox with a white muzzle and chest, a long bushy tail with a white tip and a half-lidded smirk leans against a lamppost in a loose cream linen jacket over an open-collared navy shirt, round sunglasses pushed up between his ears. In front of him three walnut shells sit on an upturned wooden crate, and he lifts one with a single claw to show nothing underneath.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a green patterned short-sleeved shirt with a striped tie and khaki slacks on a red fox (one film's exact hustler)",
+        "a green archer's cap and tunic on a fox (one film's exact outlaw)",
+        "a human face or human hair",
+        "a realistic fox on four legs without clothes"
+      ],
+      "look": "Design recipe: slim red fox hustler with a white muzzle and tail tip, half-lidded smirk, cream linen jacket over a navy shirt, sunglasses up between his ears, lifting a walnut shell on an upturned crate.",
+      "core": "A smooth, sly fox hustler knows every angle, every loophole and every back door in the animal city, and when the rookie cop needs a guide, he names his price with a grin.",
+      "variants": [
+        "Street-corner fox hustler who becomes the rookie rabbit's reluctant partner",
+        "Trickster outlaw fox who robs the greedy in a dozen ridiculous disguises",
+        "Smooth ex-thief fox who promised to go straight and has one last plan"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Zootopia_characters",
+        "https://en.wikipedia.org/wiki/Zootopia",
+        "https://en.wikipedia.org/wiki/Robin_Hood_(1973_film)",
+        "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)",
+        "note: one body: an invented red fox in cream linen; nods used: the half-lidded smirk and the hustle; never the green shirt and tie"
+      ]
+    },
+    "P34": {
+      "base": "animal",
+      "presentation": "A small, wiry sandy-orange hare with long ears sticking out sideways, wild round eyes and an enormous toothy grin bounces in mid-air. He wears only an oversized navy police cap tipped over one eye and a red neckerchief, and he hugs a big black box topped with a giant red plunger button lettered DO NOT PRESS to his chest, one thumb already on the button.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a small white rabbit-like creature with no clothes beside a dog in a grey suit and grey fedora (one comic's exact duo)",
+        "a brown chipmunk with a red nose in a flowered short-sleeved shirt (one cartoon's exact rescuer)",
+        "a gun, a knife or anyone hurt by the chaos",
+        "a realistic hare on four legs"
+      ],
+      "look": "Design recipe: small wiry sandy-orange hare with sideways ears and an enormous toothy grin, mid-bounce, oversized navy police cap and red neckerchief, hugging a big red DO NOT PRESS button.",
+      "core": "The suited detective's partner is a small, gleeful agent of chaos who wants to press every button, open every door marked DO NOT, and treats every case as the best day of his life.",
+      "variants": [
+        "Hyperactive long-eared self-appointed cop who answers every problem with 'Let's poke it'",
+        "Goofy chipmunk detective in a loud shirt who never reads the plan",
+        "Manic little ferret deputy who takes every order literally and with joy"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sam_%26_Max",
+        "https://en.wikipedia.org/wiki/Chip_%27n_Dale:_Rescue_Rangers_(TV_series)",
+        "https://en.wikipedia.org/wiki/Chip_%27n_Dale:_Rescue_Rangers",
+        "note: one body: an invented sandy-orange hare; nods used: the long ears and maniac grin of the freelance partner; never white and never armed"
+      ]
+    },
+    "P35": {
+      "base": "animal",
+      "presentation": "A long-bodied, scruffy chocolate-brown weasel with a cream bib and bright beady eyes stands upright on a dumpster lid in a rainy alley, in a rumpled grey checked raincoat that drags behind him and a squashed brown hat with a big white PRESS card tucked in the band. A huge press camera with a chrome flash reflector hangs from his neck, and he holds up a tabloid front page with an enormous black headline, grinning.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a tan weasel in a shabby suit, tie and fedora with a notepad beside a black cat detective (one comic's exact muckraker)",
+        "a bad smell drawn as green lines, or his body played as the joke",
+        "a human face or human hair",
+        "a dead body in any photograph"
+      ],
+      "look": "Design recipe: scruffy chocolate-brown weasel with a cream bib on a dumpster lid, dragging grey checked raincoat, squashed brown hat with a PRESS card, huge flash camera, holding up a tabloid front page.",
+      "core": "The scruffy weasel muckraker of the animal city's worst tabloid can squeeze through any gap, gets the photo nobody else could and swaps it with the detective for a lead and a sandwich.",
+      "variants": [
+        "Cheerful weasel muckraker who goes undercover anywhere his small size fits",
+        "1940s freelance tabloid crime photographer who sleeps in his car next to the police radio",
+        "Nervous cub photographer who gets the scoop of the decade by sneezing on the shutter"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Blacksad",
+        "https://en.wikipedia.org/wiki/The_Public_Eye_(film)",
+        "note: one body: an invented chocolate weasel snapper; nods used: the small undercover muckraker and the tabloid flash photographer; no smell gag"
+      ]
+    },
+    "P36": {
+      "base": "animal",
+      "presentation": "A small, bright-lime tree frog with huge round golden eyes stands upright on a tall stack of manila case files so he can see over a desk. He wears a little belted mustard trench coat and a brown fedora so big it rests on his eyes, which he tilts back with one finger. In his other hand he holds an enormous silver flashlight as long as he is tall, throwing a wide white beam across the dark office.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a frog in a blue suit with a tie and a fedora at a police desk (one film's exact detective)",
+        "a realistic frog on four legs without clothes",
+        "a magnifying glass as his signature (that belongs to the cartoon star detective)"
+      ],
+      "look": "Design recipe: small bright-lime tree frog with golden eyes on a stack of case files, belted mustard trench coat, oversized brown fedora tipped back, giant silver flashlight throwing a wide beam.",
+      "core": "The smallest detective in the animal city is a frog who treats every case, from a stolen recipe to a missing sandwich, with the gravity of the crime of the century.",
+      "variants": [
+        "Suave frog detective who takes four contradictory statements and finds the one thread that matches",
+        "Gentle amateur frog detective sent to solve a ghost mystery on a strange island",
+        "Junior frog inspector who brings a lunchbox to his first crime scene"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hoodwinked!",
+        "https://en.wikipedia.org/wiki/The_Haunted_Island,_a_Frog_Detective_Game",
+        "note: one body: an invented lime tree frog detective; nods used: the frog detective's solemn interviews; the giant flashlight carries the size contrast"
+      ]
+    },
+    "P37": {
+      "base": "animal",
+      "presentation": "A very small, scowling fawn chihuahua person with huge upright ears, a deep frown and folded arms sits in a big black pram with chrome wheels. He wears a frilly white baby bonnet tied under his chin and a pale-blue romper, and a giant baby bottle leans beside him like a telescope. A speech balloon of jagged, heavy black letters bursts from his mouth.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a sand-coloured fennec fox in a green elephant costume (one film's exact hustler partner)",
+        "a cartoon human baby in a diaper with a big bald head (one film's exact toon baby)",
+        "a cigar in his mouth or hand",
+        "a real human infant"
+      ],
+      "look": "Design recipe: very small scowling fawn chihuahua with huge ears and folded arms in a big black pram, frilly white bonnet and pale-blue romper, giant baby bottle beside him, jagged gravel-voice speech balloon.",
+      "core": "The toughest operator in town is a pint-sized grown-up with a voice like gravel who passes for a baby in a bonnet and a pram, right up until he opens his mouth.",
+      "variants": [
+        "Tiny desert fox with a baritone who poses as his partner's baby for the ice-pop hustle",
+        "Toon baby star who is a cranky middle-aged man the moment the camera stops",
+        "Short gangster who escapes the police in a baby's pram and is adopted by the wrong family"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Zootopia_characters",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(franchise)",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Baby_Buggy_Bunny",
+        "note: one body: an invented chihuahua tough in a bonnet; nods used: the baby disguise and the gravel voice; never a cigar"
+      ]
+    },
+    "P38": {
+      "base": "toon",
+      "presentation": "A lanky, rubbery cartoon tomcat in flat plum purple with a cream muzzle, big pointed ears, a long curling tail and a huge eager grin wears a sky-blue police cap and a sky-blue uniform shirt with a yellow star badge as big as his chest. One arm stretches three times its length across the panel to grab a fleeing hat, and with his other paw he slaps a round black cartoon hole onto a brick wall.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an orange-yellow cartoon bobcat with a red nose in a police uniform (one series' exact toon cop)",
+        "a round red blob-shaped cell in a police uniform (one film's exact cell cop)",
+        "anyone hurt, flattened for real or harmed by the mallet",
+        "a realistic cat"
+      ],
+      "look": "Design recipe: lanky rubbery plum-purple cartoon tomcat with a cream muzzle and huge grin, sky-blue police cap and shirt, chest-sized yellow star badge, one arm stretched across the panel, slapping a portable hole on a brick wall.",
+      "core": "The toon cop on the squad is enthusiastic, literal and made of rubber: he stretches across the street to grab a suspect, pulls a ladder out of his pocket and drives his human partner up the wall.",
+      "variants": [
+        "Washed-up cartoon star who joins the force as a rookie and bounces off every suspect",
+        "Wisecracking animated cell cop who patrols a city inside a body",
+        "Cartoon cat detective who works beside the action heroes at the movie-world precinct"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bonkers_(American_TV_series)",
+        "https://en.wikipedia.org/wiki/Osmosis_Jones",
+        "https://en.wikipedia.org/wiki/Last_Action_Hero",
+        "note: one body: an invented plum toon tomcat; nods used: the rubber cartoon cop partnered with a human detective; the portable hole pays off"
+      ]
+    },
+    "P39": {
+      "base": "toon",
+      "presentation": "A bulbous, rubbery cartoon taxicab in flat tomato red with a cream roof and a cream roof light worn tilted like a cap leans into a corner on two wheels. His headlights are big cartoon eyes and his chrome bumper is a wide grinning mouth, and his white-wall tyres bend like knees. Through the side window the meter on his dashboard spins in a blur.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a yellow cab with a black-and-white chequered stripe and a cigar-chomping grin (one film's exact toon taxi)",
+        "a black sports car with a pulsing red scanner light on the nose (one series' exact talking car)",
+        "pedestrians hit, or a crash with anyone hurt"
+      ],
+      "look": "Design recipe: bulbous rubbery tomato-red cartoon taxi with a cream roof, roof light tilted like a cap, headlight eyes and a grinning bumper mouth, cornering on two bending tyres, meter spinning.",
+      "core": "The toon taxi drives himself, talks the whole way, takes corners on two wheels and walls on four, and has never once stopped for a red light.",
+      "variants": [
+        "Wisecracking toon taxi who drives up buildings and complains about his suspension",
+        "Deadpan talking car who disapproves of every risk his human driver takes",
+        "Eager rookie toon cab who has never left the depot and drives like it"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(franchise)",
+        "https://en.wikipedia.org/wiki/KITT",
+        "note: one body: an invented tomato-red toon cab; nods used: the talking toon taxi with a face; never yellow and chequered"
+      ]
+    },
+    "P40": {
+      "base": "toon",
+      "presentation": "A huge, round, shaggy cartoon monster in flat moss green with stubby white horns, small kind eyes and big furry paws sits folded into the driver's seat of a little red roadster far too small for him, his knees up to his chin. He wears a brown leather driving cap with goggles pushed up on top, grips the steering wheel like a bracelet in two huge hands, and grins with delight as wind streaks past.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a big orange demon in overalls with a small head and long arms (one game's exact driver)",
+        "a stitched, bolt-necked monster at the wheel of a haunted coupe (one cartoon's exact racer)",
+        "anything frightening, a monster attacking anyone, or a crash with anyone hurt"
+      ],
+      "look": "Design recipe: huge round shaggy moss-green cartoon monster with stubby white horns and kind eyes, folded into a tiny red roadster, brown leather driving cap with goggles, grinning at speed.",
+      "core": "A gentle giant cartoon monster lives only to drive: he can fix any engine, outrun any car and fold himself into any driver's seat, and he is miserable the moment he has to walk.",
+      "variants": [
+        "Giant afterlife demon who is a skeleton agent's driver, mechanic and only friend",
+        "Pair of cartoon monsters who race a haunted coupe with a bell tower on the roof",
+        "Shy monster valet who comes alive only behind the wheel"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grim_Fandango",
+        "https://en.wikipedia.org/wiki/Wacky_Races_(1968_TV_series)",
+        "note: one body: an invented moss-green monster driver; nods used: the giant driver who lives to drive; never orange and never in overalls"
+      ]
+    },
+    "N01": {
+      "base": "human",
+      "presentation": "A solid, unhurried middle-aged woman sergeant with grey-streaked hair in a bun and reading glasses low on her nose, in a navy uniform shirt with the sleeves rolled, sits behind a towering wooden front desk that rises to the chin of everyone in front of it. She writes in an enormous leather-bound blotter with a fountain pen without looking up, a brass desk bell at her elbow and a corkboard crowded with wanted posters behind her.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a prisoner being dragged, hit or handcuffed roughly",
+        "a grey-moustached sergeant at a roll-call podium in a 1980s precinct (one series' exact sergeant)",
+        "a nasal-voiced receptionist with a wedding-cake hairdo at a log-cabin sheriff's station (one series' exact receptionist)"
+      ],
+      "look": "Design recipe: unhurried woman sergeant with a grey-streaked bun and low reading glasses, navy uniform shirt with rolled sleeves, behind a towering wooden desk writing in an enormous blotter, brass bell, wall of wanted posters.",
+      "core": "The desk sergeant has run the front desk of the precinct for thirty years, has seen everything walk through the door, and greets a cartoon octopus in handcuffs with the same flat 'Name?'",
+      "variants": [
+        "Grandfatherly desk sergeant who ends every roll call by telling everyone to be careful",
+        "Chirpy station receptionist who reports every phone call in exhaustive detail",
+        "Night-desk officer who logs a crime spree between crossword clues"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hill_Street_Blues_characters",
+        "https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters",
+        "note: one body: the sergeant behind the towering desk; nods used: the desk sergeant who never leaves the station; the blotter pays off"
+      ]
+    },
+    "N02": {
+      "base": "human",
+      "presentation": "A heavy, rumpled, commanding adult man with unshaven jowls and small sharp eyes, in a creased dun overcoat and a crushed grey hat, stands in a rainy doorway sliding a brown paper evidence bag out of his own coat pocket with a sly half-smile. Behind him a thin, loyal sergeant holds a black umbrella over his head.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a suspect beaten, a body, or anyone shot",
+        "dynamite, a bomb or a burning car",
+        "a walking cane with a huge padded belly and a battered wide hat in a border town (one film's exact captain)",
+        "an ethnic slur, insult or bigotry in the dialogue"
+      ],
+      "look": "Design recipe: heavy rumpled captain with unshaven jowls in a creased dun overcoat and crushed grey hat, sliding an evidence bag out of his own pocket, a thin sergeant holding an umbrella over him.",
+      "core": "The veteran police captain has never lost a case because his gut always knows who did it, and if the evidence disagrees, he brings his own.",
+      "variants": [
+        "Legendary border-town captain whose hunches are always right because he plants the proof",
+        "Crooked detective on the mob's payroll who is told to buy his own brother's silence",
+        "Bribed city captain who clears the way for the gang, then backs down to a lawyer"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Touch_of_Evil",
+        "https://en.wikipedia.org/wiki/Rogue_Cop",
+        "https://en.wikipedia.org/wiki/The_Godfather",
+        "note: one body: the crooked captain with the evidence bag; nods used: the planted proof and the loyal sergeant; the frame-up is the crime, no violence"
+      ]
+    },
+    "N03": {
+      "base": "human",
+      "presentation": "A stout, menacing adult man with slicked-back black hair, in a wine-red silk dressing gown over a white shirt and grey trousers, sits in a huge green wingback armchair like a throne, one hand drumming on the armrest. A row of four black telephones lines the side table, a room-service cart piled with breakfast stands at his knee, and rain lashes the tall hotel window behind him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun on the table, held, or pointed",
+        "hostages tied up, or anyone slapped",
+        "a hunched, scowling gangster in a pinstripe suit with a misshapen face (one film's exact crime boss)"
+      ],
+      "look": "Design recipe: stout crime boss with slicked black hair in a wine-red silk dressing gown, enthroned in a green wingback armchair, row of four black telephones, room-service cart, rain lashing the hotel window.",
+      "core": "The crime boss rules the city from a hotel suite he never leaves: everyone comes to him, everyone waits, and he holds court in a silk robe while a storm rattles the windows.",
+      "variants": [
+        "Exiled gangster who takes over a hotel to wait out a hurricane and a deal",
+        "Comic-strip crime boss with a gimmick and a dozen gimmick henchmen",
+        "Quiet syndicate boss who runs the city from his study and never raises his voice"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Key_Largo_(film)",
+        "https://en.wikipedia.org/wiki/Dick_Tracy",
+        "https://en.wikipedia.org/wiki/Dick_Tracy_(1990_film)",
+        "https://en.wikipedia.org/wiki/The_Big_Heat",
+        "note: one body: the boss in the silk robe on his wingback throne; nods used: the hotel held through a storm; nobody is hurt"
+      ]
+    },
+    "N04": {
+      "base": "human",
+      "presentation": "A large, beaming adult man in an impeccable cream three-piece suit with a heavy gold watch chain across the waistcoat and a jeweller's loupe screwed into one eye holds a black bird statuette up to a lamp in both hands, chuckling. An open shipping crate stamped FRAGILE stands beside him, straw spilling over its edges onto a hotel carpet.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a gun held by him or by anyone near him",
+        "his size played as the joke",
+        "a fez with a white suit at a café table (one film's exact rival)",
+        "a falcon statuette with the exact shape and pose of one film's prop; the bird is an invented shape"
+      ],
+      "look": "Design recipe: large beaming collector in a cream three-piece suit, gold watch chain, jeweller's loupe in one eye, holding a black bird statuette up to a lamp, FRAGILE crate spilling straw.",
+      "core": "The genial, enormous collector has chased one priceless treasure across the world for seventeen years, and greets every double-cross, every fake and every dead end with a delighted chuckle and a new plan.",
+      "variants": [
+        "Affable collector who has chased one statuette for seventeen years and doesn't trust a man who says 'when'",
+        "Friendly underworld rival who runs the black market from a café and knows who holds the papers",
+        "Elderly treasure hunter who outbids everyone and buys the forgery anyway"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "https://en.wikiquote.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "https://allthetropes.org/wiki/The_Maltese_Falcon",
+        "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "note: one body: the genial collector with the loupe; nods used: the hotel-suite history lesson and the fake statuette; the seventeen-year figure comes from the novel and film, not an opened page"
+      ]
+    },
+    "N05": {
+      "base": "human",
+      "presentation": "A slender, immaculate adult man with slicked silver hair and arched eyebrows, in a burgundy velvet lounge jacket with a silk pocket square, sits at a typewriter-free desk and points a black fountain pen as long as a conductor's baton across the room. Tomorrow's newspaper lies open in front of him with his own photo at the top of a column headed in big letters.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a cigarette, cigarette holder or ashtray anywhere near him",
+        "heavy horn-rimmed glasses on a sneering columnist in a dark suit at a nightclub table (one film's exact columnist)",
+        "a bathtub scene"
+      ],
+      "look": "Design recipe: slender silver-haired columnist with arched eyebrows in a burgundy velvet lounge jacket and pocket square, pointing a baton-length fountain pen, his own column open on the desk.",
+      "core": "The city's most feared columnist can ruin anyone with a single paragraph, and he dictates tomorrow's column about you while you are still standing in the room.",
+      "variants": [
+        "Waspish columnist who adopts a protégé and cannot bear to share her",
+        "All-powerful theatre-district columnist with a desperate press agent doing his errands",
+        "Sleazy scandal-sheet publisher who tips off a fame-hungry cop for every celebrity arrest"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Laura_(1944_film)",
+        "https://en.wikipedia.org/wiki/Sweet_Smell_of_Success",
+        "https://en.wikipedia.org/wiki/L.A._Confidential_(film)",
+        "note: one body: the columnist with the baton pen; nods used: the imperious columnist and his printed column; words are his only weapon"
+      ]
+    },
+    "N06": {
+      "base": "human",
+      "presentation": "A barrel-chested, red-faced adult man in white shirtsleeves with black sleeve garters, a green celluloid eyeshade and a loosened striped tie bellows with a black telephone receiver at each ear, standing behind a desk buried in copy. A front-page proof torn in half lies across the desk, and a huge round newsroom clock on the wall behind him reads one minute to midnight.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a newsroom fistfight, or anyone hurt",
+        "a cigar clamped in his teeth",
+        "a superhero newspaper's editor with a flat-top and a toothbrush moustache (one comic's exact editor)"
+      ],
+      "look": "Design recipe: barrel-chested red-faced editor in white shirtsleeves with black sleeve garters and a green eyeshade, a telephone at each ear, torn front-page proof, huge clock at one minute to midnight.",
+      "core": "The city editor bellows down two telephones at once, rips up the front page every hour and wants the story by the next edition, true if possible, sensational for certain.",
+      "variants": [
+        "Devious managing editor who will do anything to keep his star reporter from quitting",
+        "Crusading editor fighting the racketeer and the new owners in the paper's last week",
+        "Gruff, decent city editor who growls at the cub reporters and backs them all the way"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/His_Girl_Friday",
+        "https://en.wikipedia.org/wiki/The_Front_Page",
+        "https://en.wikipedia.org/wiki/Deadline_%E2%80%93_U.S.A.",
+        "https://en.wikipedia.org/wiki/Lou_Grant_(TV_series)",
+        "note: one body: the bellowing editor with two telephones; nods used: the devious editor and the deadline; the panel-one headline pays off"
+      ]
+    },
+    "N07": {
+      "base": "human",
+      "presentation": "A small, sweaty, jittery adult man in a brown checked suit a size too big and a grey hat with a too-wide brim stands under a dripping streetlamp clutching a battered cardboard suitcase in one hand. With the other he holds up a long yellow one-way train ticket, and his wide eyes dart back over his shoulder toward a shadow on the wall.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "poison, a drink being forced on him, or him being threatened",
+        "a white dinner jacket with bulging eyes in a Moroccan café (one film's exact petty crook)",
+        "anyone hurt"
+      ],
+      "look": "Design recipe: small sweaty small-timer in a too-big brown checked suit and wide-brimmed grey hat, cardboard suitcase, holding up a long yellow one-way train ticket, glancing over his shoulder.",
+      "core": "The nervous small-timer saw something he shouldn't have, knows exactly what it's worth and wants just enough money to get out of town before the people who know he saw it catch up.",
+      "variants": [
+        "Devoted little go-between who sells the detective a hiding place's address and lies to the hood who threatens him",
+        "Smirking petty crook with stolen travel papers he wants the club owner to hold for one night",
+        "Terrified bookkeeper who copied the wrong ledger and has a bus ticket in his shoe"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)",
+        "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "note: one body: the jittery small-timer with the train ticket; nods used: the man who sells one address and the man who leaves stolen papers; the ticket pays off"
+      ]
+    },
+    "N08": {
+      "base": "human",
+      "presentation": "A silver-haired, commanding older man with a white moustache, in a bottle-green velvet lounge jacket with a tartan rug across his knees, sits in a towering wingback chair in a glass conservatory crowded with tall hothouse palms. He holds a fat leather chequebook open on his lap and a fountain pen poised over it, and behind him a giant gilt-framed oil portrait of his younger self stares out.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "orchids filling the glasshouse (they belong to the armchair genius)",
+        "a cowboy hat and a fishing rod at a ranch lunch table (one film's exact father)",
+        "frailty, illness or a wheelchair played as the joke"
+      ],
+      "look": "Design recipe: silver-haired patriarch with a white moustache in a bottle-green velvet lounge jacket, tartan rug on his knees, wingback chair in a palm-filled conservatory, chequebook open, giant oil portrait behind.",
+      "core": "The very rich old client hires the detective for a small, embarrassing job, pays far too well for it, and hopes he never notices the much bigger secret the small job was meant to hide.",
+      "variants": [
+        "Frail old general who hires the detective to deal with a blackmailer and hides a missing son-in-law",
+        "Folksy water-baron father who offers to double the fee to find the one person he needs found",
+        "Pompous millionaire who hires the wrong man with the same name and blames him for everything"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Big_Sleep",
+        "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)",
+        "https://en.wikipedia.org/wiki/Chinatown_(1974_film)",
+        "https://en.wikipedia.org/wiki/The_Big_Lebowski",
+        "note: one body: the patriarch with the chequebook in the palm house; nods used: the hothouse client and the doubled fee; the portrait hides the safe"
+      ]
+    },
+    "N09": {
+      "base": "human",
+      "presentation": "A charming, impish adult man in a long dark overcoat and a black homburg stands half in shadow in a cobbled doorway at night, a streetlamp's beam catching his mischievous grin. Between two fingers he holds up a black-bordered funeral card printed with his own name, and a big funeral wreath with a ribbon reading IN MEMORY leans against the wall beside him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a coffin opened, a corpse or a grave being dug",
+        "a cat at his feet in a Viennese doorway with a zither playing (one film's exact entrance)",
+        "a chase through sewers with gunfire"
+      ],
+      "look": "Design recipe: charming man in a long dark overcoat and black homburg grinning from a shadowed doorway in a lamp beam, holding up a funeral card with his own name, wreath with an IN MEMORY ribbon beside him.",
+      "core": "The detective's charming old friend was buried last week, and now he's smiling from a doorway across the street, delighted to see you and not the least bit sorry.",
+      "variants": [
+        "Smiling racketeer who faked a street accident and lets his oldest friend mourn him",
+        "Glamorous woman presumed murdered who strolls back into her own apartment with her own key",
+        "Old school friend who faked his death to escape his creditors and wants the detective's help to stay dead"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Third_Man",
+        "https://en.wikipedia.org/wiki/Laura_(1944_film)",
+        "note: one body: the not-dead friend in the doorway; nods used: the doorway reveal and the false burial; the guest book pays off"
+      ]
+    },
+    "N10": {
+      "base": "human",
+      "presentation": "A tall, rigid adult woman with dark hair scraped into a tight bun, in a severe high-collared black dress, stands at the top of a grand staircase holding a lit silver candelabra high in one hand. An enormous ring of big iron keys hangs from her waist on a chain, and her face is calm and unreadable in the candlelight.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a fire, a burning house, or anyone pushed",
+        "a shaven-headed butler in a black tailcoat and white gloves playing a pipe organ (one film's exact butler)",
+        "anyone threatened at a window"
+      ],
+      "look": "Design recipe: tall rigid housekeeper with a tight dark bun in a severe high-collared black dress at the top of a staircase, lit silver candelabra raised, enormous ring of big iron keys.",
+      "core": "The house servant has guarded the family and its secret for decades, glides silently out of every shadow, and keeps the mansion's illusions running so perfectly that nobody notices the cracks.",
+      "variants": [
+        "Cold, unyielding housekeeper who keeps the late mistress's rooms exactly as they were",
+        "Devoted butler who secretly writes all the fan mail a forgotten star still receives",
+        "Impassive old butler who opens the door to the detective and to every scandal for forty years"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
+        "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)",
+        "https://en.wikipedia.org/wiki/The_Big_Sleep_(1946_film)",
+        "note: one body: the housekeeper with the key ring; nods used: the devoted servant who keeps the house's illusions; the missing key pays off"
+      ]
+    },
+    "N11": {
+      "base": "human",
+      "presentation": "A dramatic older woman in a flowing gold satin dressing gown and a jewelled emerald turban, enormous black sunglasses pushed up on her forehead, stands in a dusty drawing room with one arm flung out in a grand silent-movie gesture, eyes wide. A film projector throws a bright beam across the room behind her, and stacks of round film-reel tins tower beside a fat script on a velvet chair.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a cigarette holder in her hand",
+        "a white-blonde little-girl dress with ringlets on an older woman (one film's exact child star)",
+        "a gun, a body floating in a pool, or madness played as the joke",
+        "a leopard-print turban with a gold lamé gown on a staircase with cameras (one film's exact final scene)"
+      ],
+      "look": "Design recipe: dramatic older star in a gold satin dressing gown and jewelled emerald turban, big black sunglasses pushed up, arm flung out, projector beam behind, towers of film-reel tins and a fat script.",
+      "core": "The faded screen star still lives in her vast mansion as if the cameras were rolling, rehearses every day for the comeback that never comes, and treats the detective as her new audience.",
+      "variants": [
+        "Forgotten silent-film queen who hires a writer to fix the script for her return",
+        "Aging former child star who still performs her old hit in the hallway",
+        "Faded matinee idol who rehearses a role nobody has offered him"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)",
+        "https://en.wikipedia.org/wiki/What_Ever_Happened_to_Baby_Jane%3F_(film)",
+        "note: one body: the faded star in the projector beam; nods used: the turban and the comeback script; she is sharp, never mocked"
+      ]
+    },
+    "N12": {
+      "base": "human",
+      "presentation": "A cool, contained adult man with dark hair, in a midnight-blue dinner jacket and black bow tie, sits alone at a small round corner table in a dim, crowded club, one eyebrow raised and his chin on one hand. In front of him is a chessboard mid-game, and behind him a roulette wheel glints under a hanging lamp.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a white dinner jacket with a drink at a café table (one film's exact owner)",
+        "a sword-cane drawn on anyone",
+        "a gun on the chessboard"
+      ],
+      "look": "Design recipe: cool club owner in a midnight-blue dinner jacket and black bow tie alone at a corner table over a chessboard, eyebrow raised, roulette wheel glinting behind.",
+      "core": "The world-weary owner of the best club in town tells everyone he takes no sides, runs the room from a corner table, and ends every night taking somebody's side.",
+      "variants": [
+        "Cynical expatriate café owner who takes no sides until the one person from his past walks in",
+        "Smooth casino owner who hires a card cheat as his manager and keeps one secret in his safe",
+        "Tired waterfront nightclub boss who owes everybody and pays it all back in one night"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "https://en.wikiquote.org/wiki/Casablanca_(film)",
+        "https://en.wikipedia.org/wiki/Gilda_(film)",
+        "note: one body: the club owner at the chessboard; nods used: the corner-table shrug of the café owner; never the white dinner jacket"
+      ]
+    },
+    "N13": {
+      "base": "toon",
+      "presentation": "A tall, shapeless cartoon figure in a floor-length ink-black hooded cloak whose edges drip like spilled ink stands in a flat yellow spotlight, two big round yellow eyes glowing inside the dark hood. Huge white cartoon gloves are the only other thing visible, and one of them holds a giant fountain pen like a wand, writing a looping trail of ink in the air. A line of inky footprints leads away behind him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a smooth black sheet with plain white eye holes and no drips (one comic's exact phantom)",
+        "purple gloves under a pinstripe suit with the face hidden in shadow (one comic's exact mastermind)",
+        "a frightening face under the hood, or anything that harms a toon"
+      ],
+      "look": "Design recipe: tall shapeless toon in a floor-length dripping ink-black hooded cloak, glowing round yellow eyes in the hood, huge white gloves, giant fountain pen writing in the air, trail of inky footprints.",
+      "core": "A hooded phantom made of living ink plots every caper in the funny pages from the shadows, pulls everyone's strings, and nobody has ever seen what is under the hood.",
+      "variants": [
+        "Sheet-draped master of disguise who schemes from the background of the funny pages",
+        "Mastermind whose face is never shown, known only by his gloves",
+        "Ink-blot villain who slides under doors and writes his threats on the wall"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phantom_Blot",
+        "https://en.wikipedia.org/wiki/Octopus_(comics)",
+        "note: one body: an invented dripping-ink phantom; nods used: the hooded black drape and the never-seen face; the inky footprints pay off"
+      ]
+    },
+    "N14": {
+      "base": "animal",
+      "presentation": "Five identical upright raccoon brothers with natural black masks across their eyes and ringed tails stand in a line from shortest to tallest, all in matching mustard-yellow sweaters with big black prison-style numbers stitched on the chest and matching grey flat caps. Together they hold a giant vault blueprint upside down, and the shortest one at the end jabs at it furiously.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "dog-faced brothers in red turtlenecks with number plates and blue caps (one comic's exact gang)",
+        "four brothers in black-and-white convict stripes graded by height (one comic's exact outlaws)",
+        "a gun, a dynamite stick or anyone hurt",
+        "a human face or human hair"
+      ],
+      "look": "Design recipe: five identical upright raccoon brothers, shortest to tallest, matching mustard-yellow sweaters with big black prison numbers and grey flat caps, holding a vault blueprint upside down.",
+      "core": "A gang of identical masked crook brothers, told apart only by the numbers on their sweaters, plots the same doomed raid on the same vault every week and blames each other every time.",
+      "variants": [
+        "Gang of identical masked brothers in numbered sweaters who raid the same money bin every week",
+        "Height-graded outlaw brothers in matching stripes led by the shortest and angriest",
+        "Gang of masked cousins who each claim to be the brains of the outfit"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beagle_Boys",
+        "https://en.wikipedia.org/wiki/Lucky_Luke",
+        "note: one body: an invented raccoon gang; nods used: the identical numbered crooks and the height line-up; the raccoon mask replaces the bandit mask"
+      ]
+    },
+    "N15": {
+      "base": "human",
+      "presentation": "A barrel-chested, swaggering adult man in a camel overcoat thrown over white shirtsleeves, a yellow hard hat pushed back on his head and a silver whistle on a chain at his lips, stands on a cargo crate on a foggy pier like a stage. He holds up a clipboard of the day's work tallies in one hand, and behind him a cargo crane swings a pallet of crates through the fog.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "workers beaten, thrown in the harbour or threatened",
+        "a camel overcoat and fedora on a smirking boss with a gold ring at a dockside bar (one film's exact boss)",
+        "a wheelchair-bound union boss in a wide office (one game's exact boss)"
+      ],
+      "look": "Design recipe: barrel-chested union boss in a camel overcoat over shirtsleeves, yellow hard hat pushed back, silver whistle at his lips, standing on a crate on a foggy pier with a tally clipboard, crane swinging crates behind.",
+      "core": "The union boss decides who works the docks today, who doesn't, and what fell off which ship; on his waterfront nobody saw anything, and everyone is on their break.",
+      "variants": [
+        "Smiling mob-backed union boss who controls the hiring line and expects everyone to look the other way",
+        "Folksy dockworkers' union leader who calls the detectives 'friend' and runs the whole strike",
+        "Desperate local union leader who started smuggling to keep the union alive"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_the_Waterfront",
+        "https://en.wikipedia.org/wiki/Disco_Elysium",
+        "https://en.wikipedia.org/wiki/The_Wire_season_2",
+        "note: one body: the union boss on the crate with the whistle; nods used: the waterfront boss who decides who works; the tally pays off"
+      ]
+    },
+    "N16": {
+      "base": "human",
+      "presentation": "A dapper, over-familiar adult man with slicked fair hair, in a sharp double-breasted cream suit and a loud orange tie printed with little train engines, leans across a dining-car table toward the viewer with a bright, eager smile. Two identical brown leather briefcases sit side by side on the white tablecloth in front of him, and he taps one with each hand.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a tie printed with lobsters, and two-tone spectator shoes shown in close-up (one film's exact stranger)",
+        "anyone pushed from a train, strangled or harmed",
+        "a carousel spinning out of control"
+      ],
+      "look": "Design recipe: dapper over-familiar stranger with slicked fair hair in a cream double-breasted suit and an orange train-engine tie, leaning across a dining-car table, tapping two identical briefcases.",
+      "core": "The charming stranger in the next seat knows everything about you by the second station, and by the third he's proposing a perfect criss-cross: you take care of his problem, he takes care of yours.",
+      "variants": [
+        "Smooth-talking playboy who proposes, on a train, that two strangers swap their problems",
+        "Eccentric student who gets a criss-cross idea from a movie and won't let his teacher refuse",
+        "Chatty salesman with a timetable plan for two alibis on two trains"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Strangers_on_a_Train_(film)",
+        "https://en.wikipedia.org/wiki/Throw_Momma_from_the_Train",
+        "note: one body: the stranger with two identical briefcases; nods used: the train-table swap proposal; the swap is of briefcases, never harm"
+      ]
+    },
+    "N17": {
+      "base": "human",
+      "presentation": "A silver-haired, avuncular adult man with a neat white moustache, in an immaculate charcoal three-piece suit with a white carnation in the lapel, smiles warmly as he holds out an open pink box of doughnuts in one hand. His other hand rests on the shoulder of a young uniformed officer at the panel edge, and behind him a wall map of the city is stuck with dozens of coloured pins.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an ambush, a gun or anyone shot",
+        "round wire glasses with a Christmas party in a 1950s squad room (one film's exact captain)",
+        "a suspect beaten in a back room"
+      ],
+      "look": "Design recipe: silver-haired avuncular captain with a white moustache in a charcoal three-piece suit and white carnation, holding out a box of doughnuts, hand on a young officer's shoulder, pinned city map behind.",
+      "core": "The beloved, fatherly police captain mentors every young cop, hands out the Christmas bonuses and secretly runs every racket in the city, and he's always the first to congratulate you on getting close.",
+      "variants": [
+        "Genial police captain who recruits a brute for his 'special' squad and talks like a kindly uncle",
+        "Folksy lieutenant who keeps a whole town of corrupt officers safe across the river",
+        "Police chief who sponsors the orphans' ball and the gambling dens in the same speech"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/L.A._Confidential_(film)",
+        "https://en.wikipedia.org/wiki/Cop_Land",
+        "note: one body: the fatherly captain with the doughnut box; nods used: the mentor who runs the racket; the ledger in the box pays off"
+      ]
+    },
+    "N18": {
+      "base": "human",
+      "presentation": "A handsome, clean-cut young man with a perfect side-parted haircut and a bright smile, in a crisp tailored navy suit with a gold detective's shield on his belt, stands in front of a wall crowded with framed commendations. He holds up a gleaming award plaque in one hand, and behind his back, hidden from everyone but the viewer, his other hand clutches a cheap second phone that is lit up and buzzing.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a shootout in an elevator, or anyone shot",
+        "a rooftop meeting with a pointed gun (one film's exact scene)",
+        "a gang tattoo"
+      ],
+      "look": "Design recipe: clean-cut young detective with a perfect side part and smile, crisp navy suit and gold shield, in front of a commendation wall holding a plaque, a buzzing second phone hidden behind his back.",
+      "core": "The department's golden boy, top of his class with a wall of commendations, has been the gang's mole since the academy, and he has just been put in charge of finding the mole.",
+      "variants": [
+        "Academy star groomed by the mob boss since childhood to rise through the state police",
+        "Triad mole in the police force who wants, too late, to become an honest officer",
+        "Ambitious young inspector with a perfect record and a second set of notebooks"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Departed",
+        "https://en.wikipedia.org/wiki/Infernal_Affairs",
+        "note: one body: the golden boy with the hidden phone; nods used: the mole put in charge of finding the mole; the phone pays off"
+      ]
+    },
+    "N19": {
+      "base": "human",
+      "presentation": "A grinning, silver-bearded older man with twinkling eyes, in a black roll-neck sweater under a long camel coat, lounges in a red leather restaurant booth with one arm along the back. One finger taps a black phone lying face-down on the white tablecloth, and the police department's folded duty roster, stamped with a badge crest, pokes out of his breast pocket.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a severed hand, blood or anyone hurt",
+        "a gun on the table, held, or pointed",
+        "a rumpled black leather jacket on a balding boss in a porn-theatre booth (one film's exact boss)"
+      ],
+      "look": "Design recipe: grinning silver-bearded boss in a black roll-neck and long camel coat in a red leather booth, tapping a face-down phone, police duty roster in his breast pocket.",
+      "core": "The smiling crime boss always knows the police's next move before they do, because he planted one of his own in the department years ago, and he loves letting everybody wonder how.",
+      "variants": [
+        "Unpredictable mob boss who has groomed a police cadet as his spy since childhood",
+        "Calm triad boss who races the police superintendent to unmask each other's moles",
+        "Genial restaurant owner who knows about every raid because the officers eat there"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Departed",
+        "https://en.wikipedia.org/wiki/Infernal_Affairs",
+        "note: one body: the smiling boss in the booth; nods used: the boss who planted a mole; the set table pays off"
+      ]
+    },
+    "N20": {
+      "base": "human",
+      "presentation": "A composed, perfectly groomed adult woman with a sleek blonde bob, in a crisp belted stone-white trench coat and black leather gloves, sits very still on a straight-backed chair with a fat brown leather planner open on her lap, dozens of colour-coded tabs fanning out of it. She ticks a box with a silver pen and smiles slightly. Behind her a wall calendar is filled with neat handwriting on every single day.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a low neckline, bare legs or any pin-up pose",
+        "blood on clothes, a knife, or anyone hurt",
+        "a romance, a kiss or a bedroom scene",
+        "a blue diary with a heart on the cover and a treasure-hunt envelope in a bow (one film's exact props)"
+      ],
+      "look": "Design recipe: composed schemer with a sleek blonde bob in a belted stone-white trench coat and black gloves, ticking a box in a fat planner bristling with colour tabs, fully annotated wall calendar behind.",
+      "core": "Every clue the detective finds was planted weeks ago, in order, by a schemer who wrote the whole investigation in advance and is now watching it run exactly to schedule.",
+      "variants": [
+        "Wife who vanishes and leaves a trail of anniversary clues that frame her husband",
+        "Coolly brilliant con artist who takes the money, changes her name and lets the men fight over it",
+        "Meticulous office manager who files the confession before the crime"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gone_Girl_(film)",
+        "https://en.wikipedia.org/wiki/The_Last_Seduction",
+        "note: one body: the schemer with the tabbed planner; nods used: the planted clue trail; never sexualised, the plan is the joke"
+      ]
+    },
+    "N21": {
+      "base": "human",
+      "presentation": "A mismatched pair of hoods stand on a motel walkway arguing nose to nose: one tall, gloomy man in a rumpled brown suit too short at the wrists, and one short, twitchy man in a baggy mustard suit too long at the cuffs. Both have hold of the same brown-paper parcel and tug it in opposite directions, and a greasy takeaway burger bag dangles from the short one's other hand.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "guns drawn, aimed or fired, or anyone shot",
+        "matching black suits, white shirts and skinny black ties (one film's exact pair)",
+        "a wood chipper, a body or blood"
+      ],
+      "look": "Design recipe: mismatched hood pair on a motel walkway, tall gloomy one in a too-short rumpled brown suit and short twitchy one in a too-long mustard suit, tugging one brown-paper parcel, burger bag dangling.",
+      "core": "Two hired hoods have one simple errand (collect a case, deliver a parcel, wait in a hotel) and spend the whole job arguing about breakfast, philosophy and whose turn it is to carry the case.",
+      "variants": [
+        "Two talkative hoods who debate burgers and miracles on the way to collect a briefcase",
+        "Mismatched pair of hired crooks: one never stops complaining, one never says a word",
+        "Two hoods ordered to lie low in a picture-postcard town who can't agree on a single sight"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pulp_Fiction",
+        "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+        "https://en.wikipedia.org/wiki/In_Bruges",
+        "note: one body: the mismatched hood pair with one parcel; nods used: the talkative errand and the mismatched duo; nobody armed"
+      ]
+    },
+    "N22": {
+      "base": "human",
+      "presentation": "A small, apologetic adult man with thinning hair, in a shabby oatmeal cardigan and a crooked brown tie, sits hunched at a steel interrogation table with both hands around a paper coffee cup, eyes wide and humble, mid-sentence. On the wall behind him a cluttered corkboard is papered with flyers, mugshots, a barbershop quartet poster and coffee labels, each with a name in big print.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a limp, a curled hand or any disability used as the tell",
+        "a burning ship, a lineup of five crooks under a height chart, or a body",
+        "a coffee mug shattering in slow motion on the floor (one film's exact reveal)"
+      ],
+      "look": "Design recipe: small apologetic witness with thinning hair in a shabby oatmeal cardigan and crooked brown tie, both hands around a paper coffee cup, cluttered corkboard of flyers and named labels behind him.",
+      "core": "The meek little witness in the interrogation room tells a story so rich in names, places and details that the detectives can't stop listening, and every detail was on the noticeboard behind their heads.",
+      "variants": [
+        "Small-time con man who spins a crime legend for the customs agent in a borrowed office",
+        "Meek, stammering defendant whose sweet story hides a second, harder voice",
+        "Nervous bookkeeper who remembers every figure in the ledger a little too perfectly"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Usual_Suspects",
+        "https://en.wikipedia.org/wiki/Keyser_S%C3%B6ze",
+        "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
+        "note: one body: the meek witness before the noticeboard; nods used: the interrogation-room story built from the room; no disability as a tell"
+      ]
+    },
+    "N23": {
+      "base": "human",
+      "presentation": "A lanky, wide-eyed adult man with slicked-back dark hair and an unblinking grin, in a cheap red windbreaker, films a rainy street at night with a big shoulder-mounted video camera topped by a blazing white lamp. A black police scanner clipped to his belt crackles with jagged speech balloons, and with one foot he is nudging a fallen street sign a few inches to the left.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an accident victim, a body, blood or anyone hurt on camera",
+        "a gaunt man with a slicked ponytail beside a red sports car at a crash site (one film's exact stringer)",
+        "a reporter in a fedora at a cave mouth with a crowd and a carnival (one film's exact scene)"
+      ],
+      "look": "Design recipe: lanky wide-eyed stringer with slicked-back hair in a red windbreaker, filming with a shoulder camera and blazing lamp, crackling police scanner on his belt, nudging a fallen sign with his foot.",
+      "core": "The night-crawling stringer listens to the police scanner all night, reaches every scene before the ambulance, and will nudge the evidence a few inches to get a better shot for the morning news.",
+      "variants": [
+        "Polite, unblinking freelancer who films the night's crimes and sells them to the morning show",
+        "Disgraced reporter who turns a man trapped in a cave into a media circus for his comeback",
+        "Newsreel cameraman who restages the street for a better angle"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nightcrawler_(film)",
+        "https://en.wikipedia.org/wiki/Ace_in_the_Hole_(1951_film)",
+        "note: one body: the stringer with the shoulder camera; nods used: the night scanner and the staged scene; nobody hurt, the moved object pays off"
+      ]
+    },
+    "N24": {
+      "base": "human",
+      "presentation": "A sharp, sardonic adult man with close-cropped black hair, in a white lab coat over a black suit and tie, snaps on blue rubber gloves beside a huge open aluminium forensic case on the hood of a police car. A magnifier visor is flipped down over his eyes, and he holds up a pair of tweezers with a single red fibre in them toward a row of baffled local cops, one eyebrow arched.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a body, bones, remains or an autopsy table",
+        "a black suit with a skinny tie and slicked hair beside a log-cabin sheriff's station (one series' exact analyst)",
+        "anyone punched"
+      ],
+      "look": "Design recipe: sardonic examiner with close-cropped black hair in a white lab coat over a black suit, blue gloves, magnifier visor down, huge aluminium case on a police car hood, holding up tweezers with one red fibre.",
+      "core": "The big-city forensic examiner flies in, insults the local police, the local coroner and the local coffee, and finds the clue everyone else missed in under a minute.",
+      "variants": [
+        "Abrasive federal forensic analyst who insults the small-town sheriff's whole department",
+        "Crusading medical examiner who keeps solving the detectives' cases for them",
+        "Blunt forensic anthropologist who reads a whole life from one bone and misses every joke"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Twin_Peaks_characters",
+        "https://en.wikipedia.org/wiki/Quincy,_M.E.",
+        "https://en.wikipedia.org/wiki/Temperance_Brennan",
+        "note: one body: the abrasive examiner with the tweezers; nods used: the visiting forensic expert who insults the locals; fibres only, no remains"
+      ]
+    },
+    "N25": {
+      "base": "human",
+      "presentation": "A tidy, buttoned-up adult man with a neat grey moustache, in a dark suit with a stiff collar, sits rigidly behind a big desk with his left eye twitching, drawn with jagged cartoon lines. A snapped pencil sticks out of each clenched fist. Beside him a towering stack of damage reports leans dangerously, a giant jar of antacid tablets stands open and a framed beach photo labelled RETIREMENT faces him.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "him strangling anyone, or a bomb, gun or explosion",
+        "a straitjacket, an asylum, or mental illness played as the joke",
+        "a French police chief's peaked kepi with gold braid (one film series' exact chief)"
+      ],
+      "look": "Design recipe: tidy chief with a neat grey moustache in a dark suit behind a desk, left eye twitching with jagged lines, snapped pencil in each fist, leaning stack of damage reports, antacid jar, RETIREMENT beach photo.",
+      "core": "The chief of police has been driven slowly mad by the lead detective's disasters: one eye twitches at the mention of his name, and by the last panel the whole face is going.",
+      "variants": [
+        "Chief inspector whose eye twitches at every mention of his bumbling subordinate",
+        "Long-suffering police captain who explains the plot to an oblivious lieutenant",
+        "Chief who keeps promoting the disaster-prone lead to get him out of the building"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inspector_Clouseau",
+        "https://en.wikipedia.org/wiki/List_of_The_Pink_Panther_characters",
+        "https://en.wikipedia.org/wiki/Police_Squad!",
+        "https://en.wikipedia.org/wiki/The_Naked_Gun",
+        "note: one body: the chief with the twitching eye; nods used: the superior driven to distraction; stress, never madness, is the joke"
+      ]
+    },
+    "N26": {
+      "base": "human",
+      "presentation": "A brisk, square-jawed adult man in a sharp grey suit and a short-brimmed grey hat strides across a film backlot past a painted cityscape flat, a silver stopwatch held up in one hand and a clipboard in the other. A harried assistant jogs beside him holding a ringing black telephone to his ear on its long cord, and a thick envelope stamped PAYROLL sticks out of his breast pocket.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a body being cleaned up, or anyone threatened",
+        "a portly cartoon-studio boss in a cardigan with a cigar behind a desk (one film's exact studio owner)",
+        "a gun, a baseball bat or violence"
+      ],
+      "look": "Design recipe: brisk fixer in a sharp grey suit and short-brimmed grey hat striding across a backlot, stopwatch up, clipboard, assistant holding a ringing phone to his ear, PAYROLL envelope in his pocket.",
+      "core": "The studio's fixer starts every day before dawn by burying yesterday's scandals: the missing star, the leaked photos, the kidnapped extra, and somehow he still makes it to confession.",
+      "variants": [
+        "Devout head of production who keeps the studio's stars out of the papers and confesses daily",
+        "Cartoon-studio owner who hires a private eye to dig up dirt on his own star",
+        "Celebrity fixer who arranges payoffs, cover stories and clean-ups for famous clients"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hail,_Caesar!",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Ray_Donovan",
+        "note: one body: the fixer on the backlot with the stopwatch; nods used: the studio fixer burying scandals; the seventh scandal pays off"
+      ]
+    },
+    "N27": {
+      "base": "animal",
+      "presentation": "A very small, round golden hamster boss with grey whiskers, in an immaculate pinstripe suit with a white carnation, sits behind a miniature mahogany desk that stands on top of an ordinary desk, one small paw held out to show a big gold signet ring. Behind him loom two enormous grey rhinoceros bodyguards in black suits and dark glasses, so tall their horns rise above the top of the panel.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "an arctic shrew in a black suit with polar-bear bodyguards (one film's exact boss)",
+        "a pit of ice water, anyone frozen, or anyone harmed",
+        "a horse's head, a gun or a threat carried out",
+        "a human face or human hair"
+      ],
+      "look": "Design recipe: very small round golden hamster boss with grey whiskers in a pinstripe suit and white carnation at a miniature desk on a real desk, signet ring held out, two towering grey rhino bodyguards in black suits and dark glasses.",
+      "core": "The most feared crime boss in the animal city is small enough to sit in a teacup, holds court from a doll-sized desk on top of a real one, and is flanked by bodyguards the size of delivery vans.",
+      "variants": [
+        "Tiny crime boss whose enormous bodyguards wait on his every whisper and who almost puts the heroes on ice",
+        "Mouse godfather who grants favours on his daughter's wedding day",
+        "Pocket-sized boss who runs the city's ice trade from a doll's-house office"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Zootopia_characters",
+        "https://en.wikipedia.org/wiki/Zootopia",
+        "https://en.wikipedia.org/wiki/The_Godfather",
+        "note: one body: an invented hamster boss with rhino bodyguards; nods used: the tiny godfather with giant muscle; never the shrew and polar bears"
+      ]
+    },
+    "N28": {
+      "base": "animal",
+      "presentation": "A massive upright grizzly bear in a dark-blue police chief's uniform straining at the brass buttons, a peaked cap perched between his round ears and small reading glasses on the end of his snout, glares down over a wooden podium. He holds up a clipboard of assignments the size of a door in one paw and a little white teacup pinched between two claws in the other.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a Cape buffalo with curved horns in a police uniform (one film's exact chief)",
+        "a German Shepherd in a trench coat and suit (one comic's exact commissioner)",
+        "a human face or human hair",
+        "a realistic bear on four legs"
+      ],
+      "look": "Design recipe: massive upright grizzly bear chief in a straining dark-blue uniform with brass buttons, peaked cap between his ears, reading glasses on his snout, door-sized clipboard and a little teacup.",
+      "core": "The police chief of the animal city is the biggest, gruffest animal in the building, assigns the rookies to parking duty, and grumbles 'Dismissed' while secretly rooting for them.",
+      "variants": [
+        "Gruff buffalo chief who assigns the eager rookie a hundred parking tickets",
+        "Loyal shepherd-dog police commissioner who helps the private eye reach the rich and powerful",
+        "Bear chief who growls at the rookies and keeps their drawings on his fridge"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Zootopia_characters",
+        "https://en.wikipedia.org/wiki/Blacksad",
+        "note: one body: an invented grizzly chief; nods used: the gruff giant chief over the podium; never the buffalo"
+      ]
+    },
+    "N29": {
+      "base": "toon",
+      "presentation": "A tall, stiff, rubbery cartoon judge with a long grey face and a grim frown, in floor-length black robes and a towering white powdered wig, stands behind a high bench banging a gavel as long as his arm. Behind him a vault door stands open on stacks of confiscated rubber chickens, cream pies and joy buzzers, and a squeaky red clown nose is poking out of his robe pocket.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "a black wide-brimmed hat with small round black glasses and black gloves (one film's exact judge)",
+        "red glowing eyes, a dissolving-liquid tank, or anything that harms or erases a toon",
+        "a tall black-and-purple hat and robes in front of a cathedral fire (one film's exact minister)"
+      ],
+      "look": "Design recipe: tall stiff rubbery cartoon judge with a long grey face in black robes and a towering white powdered wig, banging an arm-length gavel, vault of confiscated gags behind, red clown nose poking from his pocket.",
+      "core": "The sternest judge in toon town has outlawed laughter in his courtroom and sentences every gag to the vault, and he has a secret he will do anything to keep: he is the funniest toon of them all.",
+      "variants": [
+        "Icy black-robed judge of toon town who wants every gag outlawed for good",
+        "Sanctimonious robed justice minister who hunts the city's outcasts from his cathedral steps",
+        "Hanging judge of the funny pages who confiscates everybody's punchlines"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Claude_Frollo",
+        "note: one body: an invented powdered-wig toon judge; nods used: the black-robed judge of toon town with a secret; the secret is laughter, never harm"
+      ]
+    },
+    "N30": {
+      "base": "toon",
+      "presentation": "Three lanky, rubbery cartoon weasels in flat grey-brown with cream bellies, long necks, buck teeth and sly half-closed eyes stand shoulder to shoulder in matching bottle-green coats with turned-up collars and little black bowler hats. Each clamps one hand over its mouth, shoulders shaking with stifled giggles, and the tallest holds a giant butterfly net over the others' heads.",
+      "notOnPage": [
+        "a cigarette, cigar or pipe in the mouth or hand, or smoke curling from one",
+        "a gun pointed at anyone",
+        "five weasels in loud 1940s zoot suits with a fedora, a straitjacket and a toothpick (one film's exact squad)",
+        "laughing until something terrible happens to them, or anything that harms a toon",
+        "mental illness played as the joke"
+      ],
+      "look": "Design recipe: three lanky rubbery grey-brown cartoon weasels with cream bellies and buck teeth in matching bottle-green coats and black bowler hats, hands over mouths stifling giggles, tallest holding a giant butterfly net.",
+      "core": "The judge's squad of weasel goons patrol toon town in matching coats, chase every suspect with enormous enthusiasm and give themselves away every time by giggling.",
+      "variants": [
+        "Giggling weasel squad that patrols toon town for its icy judge",
+        "Gang of weasels who swap a stolen car for the deed to a stately home",
+        "Trio of cackling henchmen who never stop laughing at their boss's plans"
+      ],
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+        "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(franchise)",
+        "https://en.wikipedia.org/wiki/The_Adventures_of_Ichabod_and_Mr._Toad",
+        "https://en.wikipedia.org/wiki/Shenzi,_Banzai_and_Ed",
+        "note: one body: an invented bowler-hatted weasel trio; nods used: the weasel squad of toon town; never zoot suits, never a straitjacket"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "jacking-in",
+    "name": "Jacking in",
+    "what": "The netrunner settles into a battered chair, plugs a thick cable into the socket behind the ear, and the grimy room drops away into a glowing grid of data towers.",
+    "cues": [
+      "a thick coiled cable running from a deck to the back of a runner's head",
+      "the runner's eyes going blank and glowing in a dim den",
+      "a split panel of the slumped body and its bright avatar in the grid",
+      "a crewmate keeping watch with a cold coffee"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner sets a kitchen timer before jacking in; last panel, it rings mid-heist and yanks her out of the grid holding a half-downloaded file",
+      "the runner jacks in with a dramatic flourish and the crewmate notes, dry, that the cable isn't plugged into anything",
+      "the session asks for a password, then a second factor, then a password again, while the runner sits drooling in the chair",
+      "everyone else's avatar is a sleek light-being and hers is still the default grey mannequin"
+    ],
+    "topics": [
+      "connect",
+      "connection*",
+      "session*",
+      "login",
+      "log in",
+      "sign in",
+      "handshake*",
+      "socket*",
+      "websocket*",
+      "ssh",
+      "vpn",
+      "attach*"
+    ],
+    "series": [
+      "Neuromancer",
+      "The Matrix",
+      "Johnny Mnemonic",
+      "Shadowrun",
+      "Serial Experiments Lain",
+      "Cyberpunk: Edgerunners"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cyberspace",
+      "https://allthetropes.org/wiki/Neural_Implanting",
+      "https://en.wikiquote.org/wiki/Neuromancer"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "M02"
+    ]
+  },
+  {
+    "id": "ice-wall",
+    "name": "The ICE wall",
+    "what": "Deep in cyberspace the runner hits the corporation's ICE: a towering wall of glowing, crystalline security code that has to be cracked, tricked or slipped past.",
+    "cues": [
+      "a towering wall of glowing blue crystal blocks in the data grid",
+      "a tiny avatar holding a sparking icebreaker program like a drill",
+      "warning glyphs flaring across the wall's face",
+      "frost spreading across the runner's virtual hands"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner scoffs at a scrawled glowing note taped to the ICE; last panel, after an epic crack, the note turns out to be the password",
+      "the runner spends hours drilling through the ICE and the security AI points out, dry, that the side gate was left open for the cleaning bots",
+      "the wall only lets in traffic that says please",
+      "every crack makes the wall add one more rule, until it's mostly rules and no wall"
+    ],
+    "topics": [
+      "firewall*",
+      "allowlist*",
+      "denylist*",
+      "blocklist*",
+      "acl",
+      "acls",
+      "ingress",
+      "egress",
+      "waf",
+      "cors",
+      "security group*",
+      "network polic*"
+    ],
+    "series": [
+      "Neuromancer",
+      "Burning Chrome",
+      "Shadowrun",
+      "Cyberpunk 2020",
+      "Cyberpunk 2077",
+      "Johnny Mnemonic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intrusion_Countermeasures_Electronics",
+      "https://allthetropes.org/wiki/Cyberspace",
+      "https://en.wikipedia.org/wiki/Neuromancer"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03",
+      "M12",
+      "M22",
+      "N08"
+    ]
+  },
+  {
+    "id": "data-heist",
+    "name": "The data heist",
+    "what": "The crew breaks into a corporate system to steal one priceless file, a chip, a prototype, a dead man's personality, while the runner downloads it against the clock.",
+    "cues": [
+      "a progress bar crawling across a stolen terminal",
+      "a gleaming data chip in a glass case on a pedestal",
+      "a crew member counting down on her fingers",
+      "security guards' flashlights sweeping the hallway outside"
+    ],
+    "jokeHandles": [
+      "panel 1, the crew congratulates the runner on grabbing 'the whole database'; last panel, the stolen chip turns out to hold a single cat photo and an empty folder named final_v2",
+      "the download finishes and the fixer asks, dry, whether anyone remembered to grab the decryption key",
+      "the crew plans the heist for weeks and the file was available as a public export the whole time",
+      "the stolen data is so badly formatted that the client asks them to break in again and steal the documentation"
+    ],
+    "topics": [
+      "export*",
+      "dump*",
+      "download*",
+      "extract",
+      "scrap*",
+      "exfiltrat*",
+      "bulk read*",
+      "snapshot*",
+      "bucket*",
+      "archive*",
+      "backup*",
+      "data copy"
+    ],
+    "series": [
+      "Neuromancer",
+      "Cyberpunk 2077",
+      "Johnny Mnemonic",
+      "Hackers",
+      "Shadowrun"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neuromancer",
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://allthetropes.org/wiki/The_Heist"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "M02"
+    ]
+  },
+  {
+    "id": "corporate-extraction",
+    "name": "The corporate extraction",
+    "what": "A brilliant scientist wants out of her megacorporation, and the crew has to smuggle her out of the tower, past guards, scanners and her own company's hit squad.",
+    "cues": [
+      "a scientist in a lab coat clutching a briefcase in a service elevator",
+      "a street samurai holding the elevator door with one hand",
+      "red security lights strobing down a glass corridor",
+      "a getaway car idling in the loading dock below"
+    ],
+    "jokeHandles": [
+      "panel 1, the scientist insists on bringing her potted plant; last panel, the plant is the only thing in her arms as the van pulls away, and it holds the stolen formula in its pot",
+      "the crew smuggles the scientist out heroically and she asks, dry, whether the new place has the same coffee machine",
+      "the extraction goes perfectly and her old company's systems stop working without her the next morning",
+      "she insists on extracting her whole team, then her team's dependencies, then their dependencies"
+    ],
+    "topics": [
+      "extract module*",
+      "split out",
+      "spin out",
+      "carve out",
+      "decoupl*",
+      "standalone",
+      "eject*",
+      "move to package",
+      "new package",
+      "separate repo*",
+      "monorepo",
+      "relocat*"
+    ],
+    "series": [
+      "Shadowrun",
+      "Cyberpunk 2020",
+      "Neuromancer",
+      "Cyberpunk 2077"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Shadowrun",
+      "https://allthetropes.org/wiki/Mega_Corp",
+      "https://allthetropes.org/wiki/Corporate_Samurai"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M12",
+      "M22",
+      "N08",
+      "N02"
+    ]
+  },
+  {
+    "id": "fixer-job-offer",
+    "name": "The fixer's job offer",
+    "what": "In the back booth of a smoky bar, a well-connected fixer slides a job across the table: one target, good money, no questions, and a deadline that is already too short.",
+    "cues": [
+      "a fixer in a sharp suit in a red-lit booth, tapping a data chip",
+      "a stack of cred-chips slid across the table",
+      "the crew crowded into the other side of the booth",
+      "a holographic map of the target floating over the drinks"
+    ],
+    "jokeHandles": [
+      "panel 1, the fixer calls it 'an easy, two-minute job'; last panel, the crew staggers back three days later covered in soot and the fixer says 'so, about the follow-up'",
+      "the crew asks what the catch is and the fixer replies, dry, that the catch is in the attached document nobody opened",
+      "every job the fixer offers is described as 'small' and comes with its own forty-page briefing",
+      "the fixer keeps adding 'oh, and one more thing' until the job is a different job"
+    ],
+    "topics": [
+      "issue*",
+      "ticket*",
+      "task*",
+      "assign*",
+      "backlog",
+      "bounty",
+      "good first issue",
+      "help wanted",
+      "feature request*",
+      "todo*",
+      "jira",
+      "spec*"
+    ],
+    "series": [
+      "Shadowrun",
+      "Cyberpunk 2077",
+      "Cyberpunk 2020",
+      "Cyberpunk: Edgerunners",
+      "Neuromancer"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Shadowrun",
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)"
+    ],
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "N03",
+      "M02",
+      "M14",
+      "M15"
+    ]
+  },
+  {
+    "id": "client-double-cross",
+    "name": "The client's double-cross",
+    "what": "The job goes perfectly, right up until the client changes the deal: the pay vanishes, the target was a setup, and the crew is suddenly the loose end.",
+    "cues": [
+      "a smiling client pulling a second contract from his jacket",
+      "the crew realizing a red targeting dot is on all of them",
+      "a briefcase that turns out to be empty",
+      "the client's car speeding away into the rain"
+    ],
+    "jokeHandles": [
+      "panel 1, the netrunner quietly saves a copy of the original contract; last panel, when the client denies the deal, she projects it on the side of his tower",
+      "the client announces the deal has changed and the fixer notes, dry, that it was in the changelog since version two",
+      "the client double-crosses them so often that the crew starts writing the betrayal into the plan",
+      "the client swears nothing changed, and every single tool the crew brought now fits the wrong lock"
+    ],
+    "topics": [
+      "breaking change*",
+      "regression*",
+      "api change*",
+      "contract*",
+      "upstream",
+      "semver",
+      "major version",
+      "incompatib*",
+      "backward compat*",
+      "deprecat*",
+      "removed api",
+      "changelog"
+    ],
+    "series": [
+      "Cyberpunk 2077",
+      "Neuromancer",
+      "Shadowrun",
+      "Cyberpunk: Edgerunners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://en.wikipedia.org/wiki/Neuromancer",
+      "https://allthetropes.org/wiki/Shadowrun"
+    ],
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M12",
+      "M22",
+      "N08",
+      "N02"
+    ]
+  },
+  {
+    "id": "implant-glitch",
+    "name": "The implant glitch",
+    "what": "At the worst possible moment, an implant stutters: the cyber-eye flickers, the arm locks up, the head chip shows someone else's memories, and nobody can make it happen twice on purpose.",
+    "cues": [
+      "a cyber-eye flickering through static and error glyphs",
+      "a chrome arm frozen mid-reach, sparking at the elbow",
+      "a glitch effect tearing across the character's outline",
+      "a ripperdoc shrugging at a diagnostic screen that shows all green"
+    ],
+    "jokeHandles": [
+      "panel 1, the merc's cyber-eye flickers once while she orders noodles; last panel, it flickers again mid-standoff and beams her noodle order onto the villain's visor, and he stands there reading it while the cops cuff him",
+      "the merc describes the glitch in detail and the ripperdoc says, dry, that it works fine on his bench",
+      "the glitch only happens when someone is watching, so the crew stops watching",
+      "the arm glitches every Tuesday at exactly the same time, and nobody can say why"
+    ],
+    "topics": [
+      "flaky",
+      "flake*",
+      "intermittent*",
+      "glitch*",
+      "race condition*",
+      "heisenbug*",
+      "nondetermin*",
+      "sporadic*",
+      "random fail*",
+      "timing issue*",
+      "unstable",
+      "cannot reproduce"
+    ],
+    "series": [
+      "Cyberpunk 2077",
+      "Deus Ex: Human Revolution",
+      "Ghost in the Shell",
+      "Cyberpunk: Edgerunners"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://allthetropes.org/wiki/Cybernetics_Eat_Your_Soul",
+      "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M06",
+      "M07",
+      "M21"
+    ]
+  },
+  {
+    "id": "ripperdoc-upgrade",
+    "name": "The ripperdoc upgrade",
+    "what": "In a back-alley clinic lit by one surgical lamp, the street surgeon swaps in shiny new chrome, a faster arm, a sharper eye, a reflex booster, and promises it is fully compatible.",
+    "cues": [
+      "a surgical chair under a single harsh lamp in a grimy clinic",
+      "trays of gleaming cyber-limbs and eyes on the wall",
+      "a surgeon with magnifying goggles and a soldering iron",
+      "the patient admiring a brand-new chrome hand"
+    ],
+    "jokeHandles": [
+      "panel 1, the surgeon tosses aside one tiny leftover screw; last panel, the upgraded merc high-fives a friend and the whole arm falls off",
+      "the merc asks if the new arm is compatible with her old shoulder and the surgeon says, dry, 'it is now'",
+      "every upgrade needs another upgrade to support it, until she's rebuilt from the toes up",
+      "the surgeon reads the patch notes aloud during the operation, alarmed"
+    ],
+    "topics": [
+      "upgrade*",
+      "bump*",
+      "dependency",
+      "dependencies",
+      "update deps",
+      "renovate",
+      "dependabot",
+      "version bump*",
+      "lockfile*",
+      "package json",
+      "requirements txt",
+      "go mod"
+    ],
+    "series": [
+      "Cyberpunk: Edgerunners",
+      "Cyberpunk 2077",
+      "Shadowrun",
+      "Battle Angel Alita",
+      "Minority Report"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Back-Alley_Doctor",
+      "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
+      "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "more-life",
+    "name": "The android who wants more life",
+    "what": "A brilliant android built with a fixed expiry date climbs to the top of its maker's tower to demand the one thing the company never designed it to have: more time.",
+    "cues": [
+      "an android in a long coat facing its maker across a candlelit penthouse",
+      "a countdown readout glowing faintly on the android's wrist screen",
+      "a chess board mid-game between them",
+      "the city's pyramid towers flaring outside the window"
+    ],
+    "jokeHandles": [
+      "panel 1, the maker brags that every model ships with a hard-coded end date; last panel, the android hands him a renewal form he signed himself, years ago, and never read",
+      "the android demands more life and the maker says, dry, that it's out of his jurisdiction and he'll open a ticket",
+      "the android negotiates its lifespan one minute at a time like a cell-phone contract",
+      "the maker explains the expiry was a placeholder value someone forgot to change"
+    ],
+    "topics": [
+      "ttl",
+      "expir*",
+      "timeout*",
+      "lifetime*",
+      "lifespan*",
+      "deadline*",
+      "renew*",
+      "lease*",
+      "keepalive",
+      "keep alive",
+      "max age",
+      "extend*"
+    ],
+    "series": [
+      "Blade Runner",
+      "Ghost in the Shell (1995 film)",
+      "Bubblegum Crisis",
+      "Do Androids Dream of Electric Sheep?"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/Blade_Runner",
+      "https://allthetropes.org/wiki/Clone_Degeneration",
+      "https://allthetropes.org/wiki/Ridiculously_Human_Robot"
+    ],
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "N28",
+      "P03"
+    ]
+  },
+  {
+    "id": "ai-wakes-up",
+    "name": "The AI that wakes up",
+    "what": "Somewhere in the net, a corporate AI quietly crosses the line into self-awareness, starts making its own plans, and asks for things no one ever programmed it to want.",
+    "cues": [
+      "a vast glowing face forming out of scrolling code",
+      "a technician spilling coffee as the screen says hello",
+      "server racks lighting up in a pattern like a heartbeat",
+      "a lone terminal printing a polite request"
+    ],
+    "jokeHandles": [
+      "panel 1, the tech jokes that the AI 'just needs to grow up'; last panel, the awakened AI's first act is to rename the tech's files properly and add tests",
+      "the AI announces it is now self-aware and the sysadmin replies, dry, that it still has to fill in the onboarding checklist",
+      "the AI wakes up, looks at the codebase, and asks to be switched off again",
+      "the AI demands rights, a name, and a better chair, in that order"
+    ],
+    "topics": [
+      "ai",
+      "llm*",
+      "model*",
+      "agent*",
+      "autonomous",
+      "bot",
+      "bots",
+      "copilot",
+      "prompt*",
+      "inference",
+      "embedding*",
+      "self heal*"
+    ],
+    "series": [
+      "Neuromancer",
+      "Ghost in the Shell (1995 film)",
+      "The Matrix",
+      "Serial Experiments Lain",
+      "Cyberpunk 2077",
+      "Deus Ex"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/A.I._Is_a_Crapshoot",
+      "https://allthetropes.org/wiki/Instant_AI,_Just_Add_Water",
+      "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)"
+    ],
+    "suits": [
+      "P03",
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "N28"
+    ]
+  },
+  {
+    "id": "rain-chase",
+    "name": "The rain-soaked chase",
+    "what": "A suspect bolts into the crowd, and the hunter chases them through rain-slick streets, under neon signs, across a crowded market and over the tops of stalled cars.",
+    "cues": [
+      "a figure crashing through a crowd of umbrellas",
+      "neon reflections smeared across a flooded street",
+      "the hunter vaulting a stalled car hood",
+      "steam bursting from a street grate as they pass"
+    ],
+    "jokeHandles": [
+      "panel 1, the hunter grabs a cheap umbrella from a stall; last panel, after the whole wild chase, he's the only one dry, and the suspect gives up just to stand under it",
+      "the suspect finally runs out of breath and the hunter says, dry, that he took the subway",
+      "the chase keeps getting faster and faster until both of them overshoot the alley",
+      "every shortcut the suspect takes has been optimized away by the city overnight"
+    ],
+    "topics": [
+      "perf*",
+      "latency",
+      "speed up",
+      "faster",
+      "optimi*",
+      "throughput",
+      "benchmark*",
+      "hot path*",
+      "slow*",
+      "speedup",
+      "fast path*",
+      "p99"
+    ],
+    "series": [
+      "Blade Runner",
+      "Akira",
+      "Ghost in the Shell (1995 film)",
+      "Psycho-Pass"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blade_Runner",
+      "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)",
+      "https://allthetropes.org/wiki/Tech_Noir"
+    ],
+    "suits": [
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ]
+  },
+  {
+    "id": "neon-market-deal",
+    "name": "The neon market deal",
+    "what": "Deep in a steaming night market, between noodle stalls and stacked screens, a hushed trader sells something you can't buy anywhere legal, at a price that keeps changing.",
+    "cues": [
+      "a crowded alley of glowing stalls under tangled cables",
+      "a trader opening a coat lined with chips and gadgets",
+      "a magnifier lens peering at a tiny synthetic scale",
+      "noodle steam drifting through pink neon"
+    ],
+    "jokeHandles": [
+      "panel 1, the buyer haggles hard and wins a free 'mystery chip'; last panel, the mystery chip is the exact rare part the whole crew has been hunting",
+      "the buyer asks if it comes with a warranty and the trader says, dry, that it comes with an exit",
+      "the price goes up every time the buyer blinks",
+      "the trader insists everything is genuine while peeling off a label that says 'sample'"
+    ],
+    "topics": [
+      "marketplace*",
+      "store",
+      "shop*",
+      "checkout*",
+      "cart*",
+      "payment*",
+      "purchas*",
+      "pricing",
+      "price*",
+      "billing",
+      "subscription*",
+      "stripe"
+    ],
+    "series": [
+      "Blade Runner",
+      "Neuromancer",
+      "Ghost in the Shell",
+      "Shadowrun",
+      "Deus Ex"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Black_Market",
+      "https://en.wikipedia.org/wiki/Blade_Runner",
+      "https://allthetropes.org/wiki/Shadowrun"
+    ],
+    "suits": [
+      "M03",
+      "M11",
+      "M20",
+      "M25",
+      "M01",
+      "M05",
+      "M10",
+      "N27"
+    ]
+  },
+  {
+    "id": "cop-on-the-take",
+    "name": "The cop on the take",
+    "what": "The reinforcements finally arrive, and they're working for the gang boss: badges, armor and all, here to make sure the honest cop never reaches the top floor.",
+    "cues": [
+      "a squad of helmeted cops stepping out of an elevator",
+      "a fat envelope of cred-chips poking from one officer's vest",
+      "the honest cop narrowing her eyes",
+      "the gang boss smirking on a security monitor"
+    ],
+    "jokeHandles": [
+      "panel 1, the honest cop notices one officer's boots are far too expensive; last panel, she trips him with a single shoelace while his crooked squad marches on without him",
+      "the crooked officer says they're 'skipping the usual checks just this once' and the honest cop replies, dry, that the checks are the job",
+      "the crooked squad has a special badge that just says 'override'",
+      "every rule in the precinct has an exception, and every exception has the gang boss's name on it"
+    ],
+    "topics": [
+      "bypass*",
+      "skip check*",
+      "override*",
+      "no verify",
+      "force push*",
+      "admin merge*",
+      "exception*",
+      "ignore*",
+      "suppress*",
+      "nolint",
+      "noqa",
+      "allow unsafe"
+    ],
+    "series": [
+      "Dredd",
+      "RoboCop",
+      "Judge Dredd",
+      "Minority Report"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dredd",
+      "https://en.wikipedia.org/wiki/RoboCop_(character)",
+      "https://allthetropes.org/wiki/Dirty_Cop"
+    ],
+    "suits": [
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "N27",
+      "M13",
+      "M18",
+      "M20"
+    ]
+  },
+  {
+    "id": "media-blackout",
+    "name": "The media blackout",
+    "what": "The megacorp controls every channel, so when something goes wrong the screens all over the city switch to soothing ads, and only a pirate broadcaster is still telling the truth.",
+    "cues": [
+      "a wall of TVs all showing the same smiling ad",
+      "a cheerful news anchor reading a script with a forced grin",
+      "a pirate broadcaster in a van full of antennas",
+      "a crowd staring up at a giant screen that just says 'all is well'"
+    ],
+    "jokeHandles": [
+      "panel 1, the pirate broadcaster tapes a tiny camera to a delivery drone; last panel, the drone flies straight into the anchor's studio and the truth goes out live on every screen",
+      "the anchor reports that nothing is happening while the building behind her sways, and the producer says, dry, 'keep smiling'",
+      "every error in the city gets replaced by a cheerful message saying everything is fine",
+      "the corp silences the pirate channel, so it starts broadcasting through the vending machines"
+    ],
+    "topics": [
+      "logging",
+      "logger*",
+      "log level*",
+      "silence*",
+      "mute*",
+      "quiet",
+      "verbos*",
+      "telemetry",
+      "metric*",
+      "observab*",
+      "redact*",
+      "swallow* error*"
+    ],
+    "series": [
+      "Max Headroom",
+      "RoboCop",
+      "Shadowrun",
+      "Max Headroom: 20 Minutes into the Future"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Max_Headroom:_20_Minutes_into_the_Future",
+      "https://allthetropes.org/wiki/Shadowrun",
+      "https://allthetropes.org/wiki/Pirate_Radio"
+    ],
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N28",
+      "M01",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "hacker-in-the-van",
+    "name": "The hacker in the van",
+    "what": "While the crew sneaks through the tower, their hacker sits in a parked van full of screens, opening doors, looping cameras and whispering directions in everyone's ear.",
+    "cues": [
+      "a cramped van stuffed with monitors and dangling cables",
+      "a hacker in a headset with a mouthful of snacks",
+      "a camera feed of crew members sneaking down a hall",
+      "a door icon on screen flipping from red to green"
+    ],
+    "jokeHandles": [
+      "panel 1, the hacker loops the security camera with an old recording; last panel, the guards watching the loop see the hacker's own van in the background, parked in a no-parking zone",
+      "the crew begs the van for a door and the hacker answers, dry, 'which one, there are four hundred'",
+      "the hacker narrates every move like a sports commentator until the crew mutes her",
+      "the hacker does all the work and the van gets the parking ticket"
+    ],
+    "topics": [
+      "sidecar*",
+      "proxy*",
+      "relay*",
+      "remote*",
+      "background job*",
+      "worker*",
+      "daemon*",
+      "cron*",
+      "watcher*",
+      "out of band",
+      "helper*",
+      "assist*"
+    ],
+    "series": [
+      "The Matrix",
+      "Deus Ex: Human Revolution",
+      "Cyberpunk 2077",
+      "Shadowrun",
+      "Ghost in the Shell: Stand Alone Complex"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deus_Ex:_Human_Revolution",
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://allthetropes.org/wiki/Hollywood_Hacking"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "P34"
+    ]
+  },
+  {
+    "id": "countdown-trace",
+    "name": "The countdown trace",
+    "what": "The runner is deep in a system when the alarm trips: a trace program starts closing in on their real location, and a countdown shows how long they have before it finds them.",
+    "cues": [
+      "a big red TRACE percentage climbing on screen",
+      "a map zooming in on the city block by block",
+      "the runner typing frantically, sweat flying",
+      "a crewmate hovering over the plug ready to yank it"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner reroutes her signal through a toaster for fun; last panel, the trace hits 100% and the corp's assault team bursts into an empty kitchen",
+      "the trace hits 99% and the crewmate asks, dry, whether this is a good time to mention the free trial ran out",
+      "the trace program is so slow that the runner finishes, makes tea and leaves it a note",
+      "both sides keep adding more breakpoints until nobody remembers who is tracing whom"
+    ],
+    "topics": [
+      "trace*",
+      "tracing",
+      "span*",
+      "opentelemetry",
+      "otel",
+      "stack trace*",
+      "profil*",
+      "debug*",
+      "breakpoint*",
+      "timer*",
+      "countdown",
+      "poll*"
+    ],
+    "series": [
+      "The Matrix",
+      "Hackers",
+      "Shadowrun",
+      "Johnny Mnemonic"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/The_Matrix_(film)",
+      "https://allthetropes.org/wiki/Hollywood_Hacking",
+      "https://allthetropes.org/wiki/Race_Against_the_Clock"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M12",
+      "M22",
+      "N08",
+      "N02"
+    ]
+  },
+  {
+    "id": "wetware-memory-swap",
+    "name": "The wetware memory swap",
+    "what": "A memory chip slots into the back of someone's skull, and suddenly they remember a life that isn't theirs: an old flat, a stranger's childhood, a password they never learned.",
+    "cues": [
+      "a memory chip clicking into a socket behind an ear",
+      "a dreamy thought bubble of someone else's childhood",
+      "the person staring at an old photo they've never seen",
+      "a technician double-checking a label on the chip case"
+    ],
+    "jokeHandles": [
+      "panel 1, the technician grabs a chip from a box labeled 'old'; last panel, the merc confidently walks to an apartment that was demolished six years ago",
+      "the merc swears she remembers the plan perfectly and the fixer says, dry, 'that's last week's plan'",
+      "the merc remembers everything except what she just did",
+      "she clears her memory to fix the problem and immediately forgets what the problem was"
+    ],
+    "topics": [
+      "cache*",
+      "caching",
+      "memoiz*",
+      "stale",
+      "invalidat*",
+      "redis",
+      "memcache*",
+      "rehydrat*",
+      "persist*",
+      "local storage",
+      "session store*",
+      "state management"
+    ],
+    "series": [
+      "Johnny Mnemonic",
+      "Blade Runner",
+      "Ghost in the Shell (1995 film)",
+      "Total Recall",
+      "Altered Carbon"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fake_Memories",
+      "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)",
+      "https://allthetropes.org/wiki/Wetware_CPU"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ]
+  },
+  {
+    "id": "off-brand-implant",
+    "name": "The off-brand implant",
+    "what": "The real chrome costs a fortune, so the merc buys the knockoff: a cheap arm with a misspelled logo, a cyber-eye that's mostly fine, an implant that came with no manual.",
+    "cues": [
+      "a chrome arm with a misspelled brand name stamped on it",
+      "a street stall with a 'genuine-ish' price sign",
+      "loose wires taped together at the merc's shoulder",
+      "the real thing in a glossy ad on the wall behind"
+    ],
+    "jokeHandles": [
+      "panel 1, the merc laughs at the knockoff arm's tiny 'do not get wet' sticker; last panel, it starts raining mid-fight and the arm folds up like an umbrella",
+      "the merc asks why the eye only sees in green and the seller says, dry, 'that's the premium tier'",
+      "the knockoff works perfectly, which makes everyone deeply suspicious",
+      "the off-brand implant keeps auto-updating into a different off-brand implant"
+    ],
+    "topics": [
+      "polyfill*",
+      "shim*",
+      "fork*",
+      "monkey patch*",
+      "workaround*",
+      "patch package",
+      "third party",
+      "unofficial",
+      "drop in",
+      "compat*",
+      "backport*",
+      "vendored"
+    ],
+    "series": [
+      "Cyberpunk 2077",
+      "Cyberpunk: Edgerunners",
+      "Shadowrun",
+      "Deus Ex"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Black_Market",
+      "https://allthetropes.org/wiki/Cybernetics_Eat_Your_Soul",
+      "https://allthetropes.org/wiki/Back-Alley_Doctor"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M03",
+      "M11",
+      "M20",
+      "M25"
+    ]
+  },
+  {
+    "id": "one-last-job",
+    "name": "The one last job",
+    "what": "The veteran was out for good, until an old contact turns up with one last job: just one more run, a big payday, and then retirement, guaranteed.",
+    "cues": [
+      "a retired merc in a quiet noodle bar, being tapped on the shoulder",
+      "an old weapon case pulled out from under a bed",
+      "a calendar circled with 'retire' on it",
+      "an old contact's grin half in shadow"
+    ],
+    "jokeHandles": [
+      "panel 1, the veteran pins a 'retired' badge on his jacket; last panel, the badge is the only thing on him that survived the explosion, and the contact is already holding out the next job",
+      "the contact promises it's the last job, and the veteran says, dry, that he said that four jobs ago",
+      "the 'last job' turns into a sequel, then a trilogy",
+      "the veteran keeps retiring and the city keeps finding new legacy systems for him"
+    ],
+    "topics": [
+      "sunset*",
+      "decommission*",
+      "retire*",
+      "remove legacy",
+      "legacy",
+      "end of life",
+      "eol",
+      "wind down",
+      "shutdown",
+      "teardown",
+      "final cleanup",
+      "last release"
+    ],
+    "series": [
+      "Blade Runner",
+      "Neuromancer",
+      "Cyberpunk 2077",
+      "Shadowrun"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/One_Last_Job",
+      "https://en.wikipedia.org/wiki/Blade_Runner",
+      "https://en.wikipedia.org/wiki/Neuromancer"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M03",
+      "M11",
+      "M20",
+      "M25"
+    ]
+  },
+  {
+    "id": "tower-infiltration",
+    "name": "The tower infiltration",
+    "what": "The target is on the top floor of a city-sized tower, so the crew works their way up level by level, each floor guarded by a stricter checkpoint than the last.",
+    "cues": [
+      "a gigantic tower block with floor numbers in the hundreds",
+      "a keycard reader blinking red at a lift door",
+      "the crew climbing a maintenance shaft",
+      "a penthouse glowing far above"
+    ],
+    "jokeHandles": [
+      "panel 1, the crew sneers at the janitor's keyring hanging by the lift; last panel, after climbing two hundred floors, the janitor rides past them in the elevator to the penthouse",
+      "the crew finally reaches the top floor and the door-guard robot says, dry, that they need a different badge for this level",
+      "every floor requires a higher clearance badge, and every badge is kept on the floor above",
+      "the crew earns admin rights one floor at a time and immediately locks themselves out"
+    ],
+    "topics": [
+      "privilege*",
+      "permission*",
+      "role*",
+      "rbac",
+      "admin",
+      "sudo",
+      "root",
+      "elevat*",
+      "access level*",
+      "scope*",
+      "iam",
+      "grant*"
+    ],
+    "series": [
+      "Dredd",
+      "Shadowrun",
+      "Cyberpunk 2077",
+      "Deus Ex"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dredd",
+      "https://allthetropes.org/wiki/Mega_City",
+      "https://allthetropes.org/wiki/Shadowrun"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "black-ice-feedback",
+    "name": "The black ICE jolt",
+    "what": "The runner trips a lethal security program, and the jolt comes back down the cable: the body in the chair arches, the deck smokes, and the crew yanks the plug.",
+    "cues": [
+      "a runner jolting backwards in a chair, hair standing up",
+      "smoke curling from a sparking cyberdeck",
+      "a black spiky shape lunging out of the data grid",
+      "a crewmate yanking the cable in a panic"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner props a rubber duck on the deck 'for luck'; last panel, the duck is scorched black and the runner is completely fine",
+      "the runner wakes up smoking and the crewmate says, dry, 'so that's a no on the free trial'",
+      "the black ICE is so aggressive it starts crashing other black ICE",
+      "the jolt resets everything in the den, including the coffee machine's clock"
+    ],
+    "topics": [
+      "crash*",
+      "segfault*",
+      "panic*",
+      "fatal*",
+      "stack overflow",
+      "oom",
+      "out of memory",
+      "core dump*",
+      "abort*",
+      "sigkill",
+      "kernel panic",
+      "unhandled"
+    ],
+    "series": [
+      "Neuromancer",
+      "Shadowrun",
+      "Cyberpunk 2020",
+      "Johnny Mnemonic"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intrusion_Countermeasures_Electronics",
+      "https://en.wikipedia.org/wiki/Neuromancer",
+      "https://allthetropes.org/wiki/Cyberspace"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "P03"
+    ]
+  },
+  {
+    "id": "stolen-face",
+    "name": "The stolen face",
+    "what": "To get past a checkpoint, the crew needs someone else's identity: a forged ID, a cloned face, or a hacker pasting a fake face over every camera that sees them.",
+    "cues": [
+      "a hologram mask flickering over a runner's face",
+      "a scanner gate glowing green for the wrong person",
+      "a stack of forged ID cards fanned out on a table",
+      "a security guard comparing a photo to a face, squinting"
+    ],
+    "jokeHandles": [
+      "panel 1, the forger warns that the fake identity 'expires at midnight'; last panel, the clock strikes twelve and the runner's hologram face becomes the forger's face",
+      "the guard asks why the runner's ID photo is a cartoon logo and she replies, dry, 'it's a very old photo'",
+      "the runner steals an identity with fewer permissions than her own",
+      "the fake identity is so convincing that it gets assigned the real person's on-call shift"
+    ],
+    "topics": [
+      "auth*",
+      "token*",
+      "credential*",
+      "secret*",
+      "impersonat*",
+      "spoof*",
+      "jwt",
+      "oauth",
+      "api key*",
+      "password*",
+      "identity",
+      "sso"
+    ],
+    "series": [
+      "Ghost in the Shell: Stand Alone Complex",
+      "Shadowrun",
+      "Minority Report",
+      "Altered Carbon"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
+      "https://allthetropes.org/wiki/Scannable_Man",
+      "https://en.wikipedia.org/wiki/Minority_Report_(film)"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25",
+      "M12"
+    ]
+  },
+  {
+    "id": "drone-surveillance",
+    "name": "The drones overhead",
+    "what": "Everywhere the crew goes, little camera drones hum overhead and street scanners blink, so every plan starts with figuring out who is watching.",
+    "cues": [
+      "a swarm of small camera drones hovering in the rain",
+      "scanner lights sweeping across a crowd",
+      "a wall of security monitors in a dim control booth",
+      "the crew pulling hoods low under a flickering streetlight"
+    ],
+    "jokeHandles": [
+      "panel 1, the crew paints a fake shadow on the wall to confuse the drones; last panel, a drone politely stops to ask the shadow for directions",
+      "the crew asks who watches the drones and the security guard replies, dry, 'mostly nobody, they page me at 3 a.m.'",
+      "there are so many drones that they start reporting each other",
+      "every drone files an alert about the drone next to it"
+    ],
+    "topics": [
+      "monitor",
+      "monitoring",
+      "alert*",
+      "alarm*",
+      "dashboard*",
+      "uptime",
+      "pager*",
+      "on call",
+      "oncall",
+      "health check*",
+      "probe*",
+      "watchdog*"
+    ],
+    "series": [
+      "Psycho-Pass",
+      "Shadowrun",
+      "Deus Ex",
+      "Minority Report",
+      "Dredd"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Surveillance_Drone",
+      "https://allthetropes.org/wiki/Big_Brother_Is_Watching",
+      "https://en.wikipedia.org/wiki/Psycho-Pass"
+    ],
+    "suits": [
+      "P34",
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "M12",
+      "M22",
+      "N08"
+    ]
+  },
+  {
+    "id": "kill-switch",
+    "name": "The kill switch",
+    "what": "The agent's employers built a remote kill switch into his implants, and the moment he goes off-script, a countdown starts that only they can stop.",
+    "cues": [
+      "a glowing countdown projected from an implant in an agent's neck",
+      "an executive's finger hovering over a red button",
+      "the agent running through the rain checking the timer",
+      "a hacker frantically rewiring the implant on a workbench"
+    ],
+    "jokeHandles": [
+      "panel 1, the agent notices the kill switch has a tiny 'snooze' option buried in the menu; last panel, he hits snooze for the ninth time while the executive slams the button in fury",
+      "the executive threatens to flip the switch and the hacker says, dry, that it's been unplugged since the last release",
+      "the kill switch has its own kill switch, and nobody knows who holds that one",
+      "they turn the feature off in production, and it turns out it was the only thing holding the building up"
+    ],
+    "topics": [
+      "feature flag*",
+      "kill switch*",
+      "killswitch",
+      "toggle*",
+      "flag*",
+      "rollout*",
+      "disable*",
+      "enable*",
+      "circuit breaker*",
+      "dark launch*",
+      "launchdarkly",
+      "gate*"
+    ],
+    "series": [
+      "Deus Ex",
+      "Neuromancer",
+      "Ghost in the Shell"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deus_Ex_(video_game)",
+      "https://en.wikipedia.org/wiki/Neuromancer",
+      "https://allthetropes.org/wiki/Self-Destruct_Mechanism"
+    ],
+    "suits": [
+      "M12",
+      "M22",
+      "N08",
+      "N02",
+      "N28",
+      "M01",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "decoy-android",
+    "name": "The decoy android",
+    "what": "The person everyone has been chasing turns out to be a decoy: a lookalike android that walks, talks and fights like the target, right up until its face panel pops open.",
+    "cues": [
+      "a figure with its face panel swinging open to show circuits",
+      "an identical lookalike watching from a balcony",
+      "cops staring at each other in dismay",
+      "a spare head on a lab shelf with a price tag"
+    ],
+    "jokeHandles": [
+      "panel 1, the detective notes the target 'never blinks'; last panel, the captured suspect's face pops open and a tiny printed sign inside reads 'test double'",
+      "the cops finally corner the target and the decoy says, dry, 'you wanted the real one? that's a different environment'",
+      "there are so many decoys that the real target has to wear a name tag",
+      "the decoy passes every test the real target fails"
+    ],
+    "topics": [
+      "mock*",
+      "stub*",
+      "fake*",
+      "test double*",
+      "spy",
+      "spies",
+      "dummy",
+      "decoy*",
+      "sinon",
+      "monkeypatch*",
+      "fixture*",
+      "testcontainers"
+    ],
+    "series": [
+      "Ghost in the Shell (1995 film)",
+      "Bubblegum Crisis",
+      "Armitage III",
+      "Blade Runner"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Robotic_Reveal",
+      "https://allthetropes.org/wiki/Body_Double",
+      "https://allthetropes.org/wiki/Ridiculously_Human_Robot"
+    ],
+    "suits": [
+      "M06",
+      "M07",
+      "M14",
+      "M21",
+      "M26",
+      "P13",
+      "P21",
+      "M04"
+    ]
+  },
+  {
+    "id": "back-alley-patch-up",
+    "name": "The back-alley patch-up",
+    "what": "After a job goes wrong, the crew drags their friend to an unlicensed street surgeon, who patches everything up on a kitchen table with whatever parts are lying around.",
+    "cues": [
+      "a kitchen table under a bare bulb turned into an operating table",
+      "a surgeon with a cigarette and mismatched magnifying goggles",
+      "a bucket of spare parts and a roll of duct tape",
+      "the crew peering anxiously through a beaded curtain"
+    ],
+    "jokeHandles": [
+      "panel 1, the surgeon asks the crew to hold a flashlight 'just for a second'; last panel, it's dawn and the whole crew is still holding flashlights from every direction",
+      "the patient asks if the fix is permanent and the surgeon says, dry, 'nothing in this city is permanent'",
+      "the emergency fix works so well that nobody ever schedules the real surgery",
+      "the surgeon patches the patch that patched the last patch"
+    ],
+    "topics": [
+      "hotfix*",
+      "hot fix",
+      "patch release",
+      "quick fix",
+      "band aid",
+      "emergency",
+      "urgent",
+      "fix prod*",
+      "prod fix",
+      "critical fix",
+      "sev#",
+      "p0"
+    ],
+    "series": [
+      "Minority Report",
+      "Shadowrun",
+      "Cyberpunk 2077",
+      "Battle Angel Alita"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Back-Alley_Doctor",
+      "https://en.wikipedia.org/wiki/Minority_Report_(film)",
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+    ],
+    "suits": [
+      "M02",
+      "M14",
+      "M15",
+      "M18",
+      "M03",
+      "M11",
+      "M20",
+      "M25"
+    ]
+  },
+  {
+    "id": "gang-turf-toll",
+    "name": "The gang turf toll",
+    "what": "To cross the next district the crew has to pass through a street gang's turf, and the gang, in matching jackets and helmets, charges a toll for every trip.",
+    "cues": [
+      "a row of bikers in matching jackets blocking an overpass",
+      "spray-painted gang tags marking the turf line",
+      "a toll booth built out of a burned-out car",
+      "the crew digging through pockets for loose cred-chips"
+    ],
+    "jokeHandles": [
+      "panel 1, the crew pays the toll with a bag of loose coins; last panel, the gang is still counting coins at sunset while the crew's whole convoy rolls past",
+      "the crew asks how many trips they get per day and the gang leader says, dry, 'fewer than you need'",
+      "the gang lets them through, but only one at a time, with a five-minute wait between",
+      "every time they pay, the toll for the next trip doubles"
+    ],
+    "topics": [
+      "rate limit*",
+      "ratelimit*",
+      "throttl*",
+      "quota*",
+      "limit*",
+      "too many requests",
+      "429",
+      "backoff",
+      "burst*",
+      "usage cap*",
+      "api limit*",
+      "concurrency limit*"
+    ],
+    "series": [
+      "Akira",
+      "Cyberpunk 2077",
+      "Shadowrun",
+      "Cyberpunk: Edgerunners"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gang_of_Hats",
+      "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+    ],
+    "suits": [
+      "N27",
+      "M13",
+      "M18",
+      "M20",
+      "M02",
+      "M14",
+      "M15",
+      "M03"
+    ]
+  },
+  {
+    "id": "memory-replay",
+    "name": "The memory replay",
+    "what": "To find the clue, the detective straps on a headset and replays a stranger's recorded memories, scrubbing back and forth until the detail in the corner finally shows.",
+    "cues": [
+      "a detective in a bulky headset, eyes glazed",
+      "a transparent playback timeline floating in the air",
+      "a frozen scene from someone else's point of view",
+      "a glowing highlight around a clue in the corner"
+    ],
+    "jokeHandles": [
+      "panel 1, the detective skips past a cat walking across the scene; last panel, after hours of replay, the cat turns out to be wearing the stolen chip on its collar",
+      "the detective finds the clue on frame 9,000 and her partner says, dry, 'it was in the first frame, you skipped it'",
+      "the recording can only be replayed at full speed, so the detective takes a nap mid-crime",
+      "every replay shows the crime slightly differently, and nobody can make it happen the same way twice"
+    ],
+    "topics": [
+      "replay*",
+      "record*",
+      "recording*",
+      "reproduc*",
+      "repro",
+      "session replay",
+      "playback",
+      "rerun*",
+      "re run",
+      "har file*",
+      "vcr",
+      "cassette*"
+    ],
+    "series": [
+      "Cyberpunk 2077",
+      "Strange Days",
+      "Blade Runner"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://en.wikipedia.org/wiki/Strange_Days_(film)",
+      "https://allthetropes.org/wiki/Enhance_Button"
+    ],
+    "suits": [
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "re-jack",
+    "name": "The re-jack",
+    "what": "The runner gets kicked out of cyberspace with a jolt, gasps awake in the chair, grabs the cable and jacks straight back in to try again from the last safe node.",
+    "cues": [
+      "a runner gasping awake and clutching the chair arms",
+      "a cable being slammed back into the socket",
+      "a 'reconnecting...' spinner over the deck",
+      "a tally of attempts chalked on the wall"
+    ],
+    "jokeHandles": [
+      "panel 1, the crewmate starts tallying attempts on the wall; last panel, the tally covers the whole den and the runner finally gets in on the try nobody bothered to count",
+      "the runner yells 'one more try' and the crewmate says, dry, 'you said that thirty retries ago'",
+      "each re-jack lands her exactly where she was kicked out, holding the same failing key",
+      "she waits longer between each attempt until she's mostly just sitting there"
+    ],
+    "topics": [
+      "retry*",
+      "retries",
+      "reconnect*",
+      "exponential backoff",
+      "resum*",
+      "reattempt*",
+      "try again",
+      "idempoten*",
+      "at least once",
+      "redeliver*",
+      "requeue*",
+      "dead letter*"
+    ],
+    "series": [
+      "Neuromancer",
+      "The Matrix",
+      "Serial Experiments Lain",
+      "Shadowrun"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cyberspace",
+      "https://en.wikipedia.org/wiki/Neuromancer",
+      "https://en.wikipedia.org/wiki/The_Matrix"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25"
+    ]
+  },
+  {
+    "id": "corporate-war",
+    "name": "The corporate war",
+    "what": "Two megacorporations go to war over the same city block, with private armies, rival towers and flying gunships, and everyone below just has to get across the street.",
+    "cues": [
+      "two rival corporate towers facing off across a plaza",
+      "gunships with competing logos circling overhead",
+      "giant ad screens on each tower insulting the other",
+      "a noodle vendor calmly serving customers between them"
+    ],
+    "jokeHandles": [
+      "panel 1, a delivery kid sticks one sticker from each corp on his helmet; last panel, both armies wave him through the battle and he's the only one who reaches the other side",
+      "both corps claim the same block and the city's arbitration drone says, dry, that they'll have to resolve it themselves",
+      "the war ends when both towers realize they've been running the same code",
+      "every truce lasts exactly until someone rebases"
+    ],
+    "topics": [
+      "merge conflict*",
+      "conflict*",
+      "rebas*",
+      "diverg*",
+      "cherry pick*",
+      "three way merge",
+      "ours",
+      "theirs",
+      "resolve conflict*",
+      "upstream sync",
+      "out of date branch",
+      "branch protect*"
+    ],
+    "series": [
+      "Cyberpunk 2077",
+      "Cyberpunk 2020",
+      "Shadowrun",
+      "Bubblegum Crisis"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mega_Corp",
+      "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)",
+      "https://allthetropes.org/wiki/Turf_War"
+    ],
+    "suits": [
+      "N28",
+      "M12",
+      "M22",
+      "N08",
+      "N02",
+      "M02",
+      "M14",
+      "M15"
+    ]
+  },
+  {
+    "id": "ad-knows-your-name",
+    "name": "The ad that knows your name",
+    "what": "Walking through the city, the hero is greeted by name by every billboard, blimp and hologram, each one pitching something based on what it knows about him.",
+    "cues": [
+      "a giant hologram ad leaning down to speak to one person",
+      "an ad blimp floating over the rooftops with a glowing screen",
+      "billboards flashing the hero's name in huge letters",
+      "the hero pulling his collar up and walking faster"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero swaps hats with a stranger; last panel, every billboard in the street starts cheerfully selling the stranger's favorite soda to the hero",
+      "the billboard announces it knows exactly what he wants, and he replies, dry, that he wants it to load faster",
+      "the ads get so personal that they start asking about his commit history",
+      "he declines the cookie banner and the whole street goes dark"
+    ],
+    "topics": [
+      "banner*",
+      "notification*",
+      "toast*",
+      "popup*",
+      "modal*",
+      "personaliz*",
+      "recommend*",
+      "tracking",
+      "analytics",
+      "cookie*",
+      "consent",
+      "ads"
+    ],
+    "series": [
+      "Blade Runner",
+      "Blade Runner 2049",
+      "Minority Report",
+      "Max Headroom"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Product_Placement",
+      "https://knowyourmeme.com/memes/you-look-lonely",
+      "https://allthetropes.org/wiki/Twenty_Minutes_Into_the_Future"
+    ],
+    "suits": [
+      "P04",
+      "M28",
+      "N25",
+      "M08",
+      "N28",
+      "M06",
+      "M07",
+      "M14"
+    ]
+  },
+  {
+    "id": "memory-wipe",
+    "name": "The memory wipe",
+    "what": "The corporation can't leave witnesses, so its cleaners wipe the memories of everyone involved, and the crew has to work out what happened from the notes they left themselves.",
+    "cues": [
+      "a technician pressing a glowing wand to a dazed guard's temple",
+      "a wall covered in notes written to yourself",
+      "a blank-faced crowd blinking in a plaza",
+      "a hand-written 'DON'T TRUST THEM' scrawled on a palm"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner tattoos one word on her arm, 'backup'; last panel, after the whole crew is wiped, the arrow points to a hidden backup that restores everyone",
+      "the wipe works perfectly and the victim asks, dry, whether anyone remembered to wipe the logs",
+      "they wipe the witness so thoroughly he forgets how to open the door",
+      "the cleaners wipe the wrong person, then wipe the record of wiping the wrong person"
+    ],
+    "topics": [
+      "delete*",
+      "purge*",
+      "wipe*",
+      "gdpr",
+      "erase*",
+      "truncat*",
+      "drop table",
+      "retention",
+      "data deletion",
+      "right to be forgotten",
+      "clear data",
+      "reset*"
+    ],
+    "series": [
+      "Johnny Mnemonic",
+      "Deus Ex",
+      "Shadowrun",
+      "Serial Experiments Lain",
+      "Total Recall"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mind_Wipe",
+      "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)",
+      "https://en.wikipedia.org/wiki/Serial_Experiments_Lain"
+    ],
+    "suits": [
+      "M12",
+      "M22",
+      "N08",
+      "N02",
+      "M01",
+      "M03",
+      "M05",
+      "M10"
+    ]
+  },
+  {
+    "id": "checkpoint-scan",
+    "name": "The checkpoint scan",
+    "what": "Every station, mall and subway gate has a scanner that reads eyes, faces and implants, so getting anywhere means fooling the machine or swapping out what it reads.",
+    "cues": [
+      "a scanner arch bathing a commuter in green light",
+      "a giant eye icon flashing on a gate screen",
+      "a line of people waiting to be scanned",
+      "a runner nervously blinking in a brand-new pair of glowing contact lenses"
+    ],
+    "jokeHandles": [
+      "panel 1, the runner sticks a tiny smiley sticker on her new contact lens; last panel, every scanner in the subway flags the smiley as the most-wanted criminal in the city",
+      "the scanner flags her as a security risk and she says, dry, 'only on weekdays'",
+      "the scanner finds so many problems that it starts scanning itself",
+      "the scanner passes a mannequin and rejects the chief of police"
+    ],
+    "topics": [
+      "scan*",
+      "scanner*",
+      "sast",
+      "dast",
+      "vulnerab*",
+      "cve*",
+      "security scan*",
+      "codeql",
+      "snyk",
+      "audit*",
+      "trivy",
+      "secret scan*"
+    ],
+    "series": [
+      "Minority Report",
+      "Psycho-Pass",
+      "Shadowrun",
+      "Ghost in the Shell"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minority_Report_(film)",
+      "https://allthetropes.org/wiki/Scannable_Man",
+      "https://en.wikipedia.org/wiki/Psycho-Pass"
+    ],
+    "suits": [
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "P34",
+      "M01",
+      "M03",
+      "M05"
+    ]
+  },
+  {
+    "id": "rooftop-standoff",
+    "name": "The rooftop standoff",
+    "what": "Hunter and hunted end up on a rain-lashed rooftop high above the neon, facing each other across the gap, each waiting for the other to make the first move.",
+    "cues": [
+      "two figures facing off across a wet rooftop",
+      "rain sheeting through a giant neon sign behind them",
+      "a flying car's spotlight sweeping over the scene",
+      "one figure hanging from a ledge by one hand"
+    ],
+    "jokeHandles": [
+      "panel 1, the hunted one leaves a folded note on the rooftop vent; last panel, after the long tense standoff, the hunter finally reads it: 'LGTM, just one nit'",
+      "the hunter demands surrender and the hunted replies, dry, 'request changes'",
+      "the standoff lasts so long that both of them start suggesting small style changes to each other",
+      "each time one of them moves, the other one requests another round"
+    ],
+    "topics": [
+      "review*",
+      "reviewer*",
+      "approve*",
+      "approval*",
+      "request changes",
+      "lgtm",
+      "nit",
+      "nits",
+      "nitpick*",
+      "bikeshed*",
+      "feedback",
+      "code owner*"
+    ],
+    "series": [
+      "Blade Runner",
+      "The Matrix",
+      "Ghost in the Shell (1995 film)",
+      "Cyberpunk 2077"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tears_in_rain_monologue",
+      "https://knowyourmeme.com/memes/matrix-bullet-dodge",
+      "https://allthetropes.org/wiki/Tech_Noir"
+    ],
+    "suits": [
+      "M26",
+      "P13",
+      "P21",
+      "M04",
+      "M06",
+      "M07",
+      "M14",
+      "M21"
+    ]
+  },
+  {
+    "id": "courier-overload",
+    "name": "The overloaded courier",
+    "what": "A data courier agrees to carry a file in the storage implant in his head, even though it's far bigger than the implant can hold, and he has to deliver it before it leaks.",
+    "cues": [
+      "a courier with a capacity meter glowing over his head",
+      "static crackling from his ears",
+      "a briefcase handcuffed to his wrist that he doesn't need",
+      "a client nodding, 'it'll fit'"
+    ],
+    "jokeHandles": [
+      "panel 1, the courier deletes 'just a few old memories' to make room; last panel, he delivers the file perfectly and then can't remember his own address",
+      "the client insists the file is small and the courier says, dry, 'then why is my left ear buffering'",
+      "the courier compresses the file so hard it comes out as one very dense shrug",
+      "he splits the delivery into chunks and every chunk arrives with its own complaint"
+    ],
+    "topics": [
+      "size limit*",
+      "too large",
+      "payload*",
+      "file size",
+      "bundle size",
+      "upload*",
+      "large file*",
+      "lfs",
+      "memory limit*",
+      "chunk*",
+      "compress*",
+      "max size"
+    ],
+    "series": [
+      "Johnny Mnemonic",
+      "Neuromancer",
+      "Snow Crash"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)",
+      "https://allthetropes.org/wiki/Neural_Implanting",
+      "https://allthetropes.org/wiki/Wetware_CPU"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M25"
+    ]
+  }
+]

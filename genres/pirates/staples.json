@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "treasure-map",
+    "name": "The treasure map",
+    "what": "A yellowed, burn-edged map turns up in a dead sailor's sea chest, with a dotted trail, cryptic bearings and a big red X, and suddenly everyone in port wants it.",
+    "cues": [
+      "a tattered parchment map spread out under a lantern",
+      "a dotted trail ending in a big red X",
+      "three rival pirates' hands grabbing the same corner",
+      "cryptic bearings scrawled in the margin"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain proudly unrolls the map to the treasure; in the last panel the X turns out to mark the README, and the whole crew is digging through the docs",
+      "the navigator reads the bearings aloud, and the cabin kid says, dry, that this map was last updated three releases ago",
+      "the map leads to the wrong branch, and the crew digs up a chest marked 'stale'",
+      "every rival has a copy of the map, and every copy has the X in a slightly different place"
+    ],
+    "topics": [
+      "docs",
+      "documentation",
+      "readme*",
+      "user guide",
+      "how-to",
+      "walkthrough",
+      "tutorial*",
+      "roadmap*",
+      "sitemap",
+      "navigation",
+      "directions",
+      "getting started"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "The Goonies (1985)",
+      "Monkey Island 2: LeChuck's Revenge (1991)",
+      "Cutthroat Island (1995)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Treasure_map",
+      "https://allthetropes.org/wiki/Treasure_Map",
+      "https://allthetropes.org/wiki/X_Marks_the_Spot",
+      "https://en.wikipedia.org/wiki/The_Goonies"
+    ],
+    "suits": [
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04"
+    ]
+  },
+  {
+    "id": "mutiny",
+    "name": "The mutiny",
+    "what": "The crew has had enough: whispers behind the mainmast turn into a list of grievances, the captain is backed against the wheel, and the ship decides it would rather be steered by somebody else.",
+    "cues": [
+      "sailors huddled whispering behind the mainmast",
+      "a captain backed up against the ship's wheel",
+      "a crewman waving a paper of grievances",
+      "the bosun pointing at an empty rowboat"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain renames one file without asking anyone; in the last panel the whole crew is crowded round the helm holding up the old filename on a banner",
+      "the mutineers seize the wheel, and the quartermaster asks, dry, which of them actually knows how to cut a release",
+      "the mutiny turns out to be a revert, and the captain is set adrift in a rowboat with the old version",
+      "half the crew forks the ship and sails off in an identical one painted a different colour"
+    ],
+    "topics": [
+      "revert*",
+      "rollback",
+      "roll back",
+      "undo",
+      "back out",
+      "fork*",
+      "overrid*",
+      "veto",
+      "hostile",
+      "objection*",
+      "pushback",
+      "disagree*"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "Captain Pugwash",
+      "Black Sails (2014)",
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mutiny",
+      "https://en.wikipedia.org/wiki/List_of_Black_Sails_episodes",
+      "https://en.wikipedia.org/wiki/Captain_Pugwash",
+      "https://en.wikipedia.org/wiki/Treasure_Island"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "P13",
+      "P18",
+      "P21"
+    ]
+  },
+  {
+    "id": "walk-the-plank",
+    "name": "Walking the plank",
+    "what": "A captive is marched to a plank run out over the ship's side and prodded step by step toward the end while the crew jeers and the sea waits below.",
+    "cues": [
+      "a narrow plank jutting out from the ship's rail",
+      "a blindfolded captive inching along with arms held out",
+      "a jeering crew lining the rail",
+      "the captain tapping a cutlass on the plank"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain orders the old function to walk the plank; in the last panel it climbs straight back aboard, because three modules still import it",
+      "the captive reaches the end of the plank, and the lookout notes, dry, that the ship is still in harbour and the water is knee-deep",
+      "every deprecated feature gets its own plank, and the ship bristles with them like a porcupine",
+      "the plank itself turns out to be dead code and folds up under everyone"
+    ],
+    "topics": [
+      "remove*",
+      "delete*",
+      "deletion",
+      "dead code",
+      "unused",
+      "prune",
+      "cleanup",
+      "clean up",
+      "purge",
+      "drop support",
+      "retire*",
+      "sunset*"
+    ],
+    "series": [
+      "Peter Pan (J. M. Barrie)",
+      "Pirates of the Caribbean film series",
+      "The Curse of Monkey Island (1997)",
+      "Hook (1991)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walking_the_plank",
+      "https://allthetropes.org/wiki/Walk_the_Plank",
+      "https://allthetropes.org/wiki/Peter_Pan"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M08",
+      "N01"
+    ]
+  },
+  {
+    "id": "rigging-swordfight",
+    "name": "The sword fight in the rigging",
+    "what": "Two swordsmen chase each other up the ratlines and along the yards, parrying high above the deck, swinging across on loose ropes and leaping from yard to yard.",
+    "cues": [
+      "two fencers balanced on a yardarm high above the deck",
+      "a rope swing across the gap between two masts",
+      "billowing sails behind the crossed blades",
+      "the crew far below craning their necks"
+    ],
+    "jokeHandles": [
+      "in panel 1 two pirates start fencing over who gets to touch the same line; in the last panel they are both wrapped up together in one knotted rope labelled 'merge conflict'",
+      "the duel climbs higher and higher, and the lookout in the crow's nest asks, dry, whether they could rebase somewhere else",
+      "both swordsmen grab the same rope at once and swing off in opposite directions",
+      "the fight only ends when someone hangs a 'one at a time' sign on the mast"
+    ],
+    "topics": [
+      "merge conflict*",
+      "conflict*",
+      "rebase*",
+      "race condition*",
+      "concurren*",
+      "mutex*",
+      "locking",
+      "deadlock*",
+      "contention",
+      "thread*",
+      "parallel*",
+      "collision*"
+    ],
+    "series": [
+      "The Black Pirate (1926)",
+      "Captain Blood (1935)",
+      "The Crimson Pirate (1952)",
+      "Pirates of the Caribbean: Dead Man's Chest (2006)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Swashbuckler",
+      "https://allthetropes.org/wiki/Sword_Fight",
+      "https://en.wikipedia.org/wiki/The_Black_Pirate",
+      "https://en.wikipedia.org/wiki/The_Crimson_Pirate"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M08",
+      "N01"
+    ]
+  },
+  {
+    "id": "parley",
+    "name": "The parley",
+    "what": "Someone shouts 'Parley!', the cutlasses go down, and both sides meet under a white flag to haggle over terms, each with one hand resting on a hilt in case the talking fails.",
+    "cues": [
+      "a white flag on a pole between two crews",
+      "two captains facing off across a barrel-top table",
+      "a treaty scroll with blank spaces",
+      "both crews eyeing each other over lowered blades"
+    ],
+    "jokeHandles": [
+      "in panel 1 the two captains agree on terms in plain words; in the last panel each side unrolls its own copy of the treaty, the two copies different, both marked final",
+      "the governor's daughter demands parley, and the pirate says, dry, that parley is in the code, and the code is more what you'd call guidelines",
+      "the parley drags on so long that the two crews start their own side negotiations",
+      "the deal is only struck once someone suggests numbering the versions of the treaty"
+    ],
+    "topics": [
+      "negotiat*",
+      "handshake",
+      "protocol*",
+      "interface*",
+      "api contract*",
+      "agreement",
+      "compromise",
+      "rfc",
+      "proposal*",
+      "consensus",
+      "truce",
+      "terms"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "Pirates of the Caribbean film series"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Pirates_of_the_Caribbean",
+      "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+      "https://en.wikipedia.org/wiki/Pirate_code"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M14",
+      "N07",
+      "P17",
+      "M08"
+    ]
+  },
+  {
+    "id": "black-spot",
+    "name": "The black spot",
+    "what": "A scrap of paper, blackened on one side, is pressed into a captain's palm: the crew's summons, warning him he has until a set hour to step down.",
+    "cues": [
+      "a paper scrap with a big black circle on it",
+      "a trembling captain's open palm",
+      "a hooded figure slipping away into the fog",
+      "the back of the scrap still printed with a torn-out page"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain laughs off one little yellow warning in the build output; in the last panel it has spread into a black spot covering his whole hand",
+      "the captain receives the black spot, and the quartermaster points out, dry, that it was cut from the last page of the release notes",
+      "every deprecated function in the hold has a black spot nailed to it",
+      "the captain hands the black spot back with a comment asking for a reproducible test case"
+    ],
+    "topics": [
+      "warning*",
+      "deprecat*",
+      "deprecation notice*",
+      "end of life",
+      "eol",
+      "lint*",
+      "notice*",
+      "ultimatum",
+      "escalat*",
+      "callout",
+      "flagged",
+      "deadline*"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "Muppet Treasure Island (1996)",
+      "Pirates of the Caribbean: Dead Man's Chest (2006)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Spot_(Treasure_Island)",
+      "https://en.wikipedia.org/wiki/Treasure_Island",
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man's_Chest"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "M09",
+      "N14",
+      "M07"
+    ]
+  },
+  {
+    "id": "treasure-dig",
+    "name": "The buried treasure dig",
+    "what": "The crew paces off the bearings from the skull rock, plants the shovels where the X should be and digs by lantern light until a spade finally clunks on wood.",
+    "cues": [
+      "pirates waist-deep in a sandy pit with shovels",
+      "a lantern and the map pinned flat under a rock",
+      "a spade clunking on the lid of a chest",
+      "a skull-shaped rock looming over the dig"
+    ],
+    "jokeHandles": [
+      "in panel 1 the crew strikes wood with a triumphant clunk; in the last panel the chest holds only a note reading 'moved in a previous commit', signed by the castaway who dug it up years ago",
+      "the captain asks how deep they've gone, and the cabin kid says, dry, about forty commits",
+      "they bisect the beach, halving the dig site each time, and find the chest on the sixth hole",
+      "every spadeful turns up somebody else's abandoned treasure hunt"
+    ],
+    "topics": [
+      "bisect*",
+      "git blame",
+      "blame",
+      "investigat*",
+      "root cause",
+      "spike",
+      "archaeolog*",
+      "digging",
+      "excavat*",
+      "search*",
+      "grep",
+      "lookup"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "The Secret of Monkey Island (1990)",
+      "The Goonies (1985)",
+      "Pirates of the Caribbean: Dead Man's Chest (2006)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Buried_Treasure",
+      "https://en.wikipedia.org/wiki/Buried_treasure",
+      "https://en.wikipedia.org/wiki/Treasure_Island",
+      "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N01",
+      "P11",
+      "M03",
+      "P04"
+    ]
+  },
+  {
+    "id": "boarding",
+    "name": "The boarding action",
+    "what": "Grappling hooks fly, the two ships grind together hull to hull, and the boarding party swarms across the gap on ropes and planks to take the other deck.",
+    "cues": [
+      "grappling hooks arcing over the gap between two hulls",
+      "pirates swinging across on ropes",
+      "a boarding plank slammed down between two rails",
+      "a startled crew dropping their mops"
+    ],
+    "jokeHandles": [
+      "in panel 1 the boarding party swarms across to take over the other ship; in the last panel they are stuck learning its completely different rigging, every line labelled in another language",
+      "the boarders cross in triumph, and the gunner observes, dry, that the captured ship has the same leak ours does",
+      "the grappling hooks catch three ships at once, and now the crew has to integrate all of them",
+      "the boarding party arrives to find the other crew has already wrapped every rope in an adapter"
+    ],
+    "topics": [
+      "integrat*",
+      "importer*",
+      "vendor*",
+      "third-party",
+      "third party",
+      "plugin*",
+      "adapter*",
+      "connector*",
+      "ingest*",
+      "embed*",
+      "absorb*",
+      "acquisition"
+    ],
+    "series": [
+      "Captain Blood (1935)",
+      "The Sea Hawk (1940)",
+      "Pirates of the Caribbean film series"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Boarding_Party",
+      "https://en.wikipedia.org/wiki/Boarding_(attack)",
+      "https://allthetropes.org/wiki/Ship-to-Ship_Combat",
+      "https://allthetropes.org/wiki/Cutlass_Between_the_Teeth"
+    ],
+    "suits": [
+      "P13",
+      "P18",
+      "P09",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17"
+    ]
+  },
+  {
+    "id": "storm-at-sea",
+    "name": "The storm at sea",
+    "what": "Black clouds roll in, waves tower over the bow, the helmsman lashes himself to the wheel and the crew fights to haul in the sails before the mast gives way.",
+    "cues": [
+      "a ship heeled over on a giant wave",
+      "a helmsman lashed to the wheel in driving rain",
+      "lightning forking behind the masts",
+      "sailors hauling in torn canvas"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain swears the forecast is clear; in the last panel the ship is spinning in a whirlpool and the barometer needle points to 'incident'",
+      "a giant wave tosses the ship sideways, and the navigator asks, dry, whether anyone tested this course in rough weather",
+      "the crew battens every hatch except the one chalked 'temporary hotfix'",
+      "the storm blows over the moment someone rolls back the last change of course"
+    ],
+    "topics": [
+      "incident*",
+      "outage*",
+      "downtime",
+      "hotfix*",
+      "emergency",
+      "sev1",
+      "sev-1",
+      "firefight*",
+      "crash*",
+      "panic*",
+      "turbulen*",
+      "storm*"
+    ],
+    "series": [
+      "Pirates of the Caribbean: At World's End (2007)",
+      "Sea of Thieves (2018)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_At_World's_End",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+      "https://allthetropes.org/wiki/Sinking_Ship_Scenario"
+    ],
+    "suits": [
+      "N01",
+      "P11",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M12",
+      "M16"
+    ]
+  },
+  {
+    "id": "navy-pursuit",
+    "name": "The navy in pursuit",
+    "what": "A towering navy warship with a stern commodore on its quarterdeck chases the pirates across open water, gaining by the hour, while the pirates heave cargo overboard to lighten the ship.",
+    "cues": [
+      "a towering white-sailed warship on the horizon",
+      "a stern commodore with a long spyglass",
+      "pirates tossing crates overboard",
+      "a pirate ship straining under every sail"
+    ],
+    "jokeHandles": [
+      "in panel 1 the pirates laugh that the navy is miles behind; in the last panel the warship is right alongside, flying a pennant that reads 'security audit'",
+      "the commodore fires a warning shot across the bow, and the captain says, dry, that it's only a dependency advisory",
+      "to lighten the ship the crew throws every unused dependency overboard, and gains a knot",
+      "the navy chases them for a week over one unpatched hatch"
+    ],
+    "topics": [
+      "security",
+      "vulnerab*",
+      "cve*",
+      "audit*",
+      "compliance",
+      "scanner*",
+      "dependabot",
+      "advisory",
+      "advisories",
+      "exploit*",
+      "pentest*",
+      "hardening"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "Captain Blood (1935)",
+      "The Sea Hawk (1940)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+      "https://allthetropes.org/wiki/Privateer",
+      "https://allthetropes.org/wiki/Captain_Blood",
+      "https://allthetropes.org/wiki/The_Sea_Hawk"
+    ],
+    "suits": [
+      "M02",
+      "M08",
+      "N01",
+      "N09",
+      "M01",
+      "M04",
+      "M05",
+      "M14"
+    ]
+  },
+  {
+    "id": "marooning",
+    "name": "The marooning",
+    "what": "The crew rows a troublemaker to a speck of sand with a single palm tree, hands him one flask of water and rows away, leaving him to spell HELP on the beach.",
+    "cues": [
+      "a tiny island with one palm tree",
+      "a castaway waving from the sand",
+      "a rowboat pulling away",
+      "HELP spelled out in rocks on the beach"
+    ],
+    "jokeHandles": [
+      "in panel 1 the crew maroons the flaky module on its own little island; in the last panel the island has a thriving town on it, and its test suite is greener than the ship's",
+      "the castaway spells HELP on the beach, and the lookout notes, dry, that nobody is subscribed to that channel",
+      "the marooned module survives by importing coconuts from the next island over",
+      "the captain maroons one dependency and the whole ship stops moving"
+    ],
+    "topics": [
+      "isolat*",
+      "sandbox*",
+      "quarantin*",
+      "standalone",
+      "orphan*",
+      "offline",
+      "air-gap*",
+      "detach*",
+      "decoupl*",
+      "extract*",
+      "split out",
+      "stranded"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marooning",
+      "https://allthetropes.org/wiki/Desert_Island",
+      "https://allthetropes.org/wiki/Island_Help_Message",
+      "https://en.wikipedia.org/wiki/Ben_Gunn_(Treasure_Island)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N01",
+      "P11",
+      "P21"
+    ]
+  },
+  {
+    "id": "ghost-ship",
+    "name": "The ghost ship in the fog",
+    "what": "Out of a bank of fog glides a ship with shredded sails, green lanterns and a crew of grinning skeletons, and no one aboard can say where it came from.",
+    "cues": [
+      "a ship with shredded sails emerging from thick fog",
+      "green lantern glow along its rails",
+      "skeleton sailors at the oars",
+      "a lookout's spyglass trembling"
+    ],
+    "jokeHandles": [
+      "in panel 1 the crew spots a phantom ship that nobody remembers launching; in the last panel it docks and turns out to be a feature branch forgotten two years ago, still running jobs",
+      "a ghostly crewman moans that he is doomed to sail forever, and the quartermaster says, dry, that's what happens when nobody closes stale PRs",
+      "the ghost ship passes the same rock every night, retrying the same failed voyage",
+      "the skeleton crew is still drawing wages, because nobody switched off their schedule"
+    ],
+    "topics": [
+      "zombie*",
+      "stale",
+      "abandon*",
+      "inactive",
+      "unmaintained",
+      "dangling",
+      "lingering",
+      "leftover*",
+      "ghost*",
+      "phantom",
+      "archiv*",
+      "dead branch*"
+    ],
+    "series": [
+      "The Flying Dutchman (legend)",
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "Sea of Thieves (2018)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Ghost_Ship",
+      "https://allthetropes.org/wiki/Ghost_Pirate",
+      "https://en.wikipedia.org/wiki/Flying_Dutchman",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves"
+    ],
+    "suits": [
+      "M09",
+      "N14",
+      "M02",
+      "M07",
+      "M01",
+      "M04",
+      "M05",
+      "M12"
+    ]
+  },
+  {
+    "id": "cursed-treasure",
+    "name": "The cursed treasure",
+    "what": "The crew finally lays hands on a chest of strange gold, and only afterward learns that every coin carries a curse that won't lift until the whole hoard is returned.",
+    "cues": [
+      "a chest of gleaming coins with a skull carved on the lid",
+      "a pirate's hand turning skeletal in a shaft of moonlight",
+      "a single coin glinting on a chain",
+      "an eerie green glow rising from the hoard"
+    ],
+    "jokeHandles": [
+      "in panel 1 the crew pockets one shiny free coin from the hoard; in the last panel the whole ship is bound to it, every sail printed with its license terms",
+      "the captain admires his new gold, and the navigator says, dry, that it came with three hundred transitive coins",
+      "the curse only lifts when every last coin, down to the vendored copies, is put back",
+      "the crew tries to return the gold and is told to open an issue upstream"
+    ],
+    "topics": [
+      "license*",
+      "licence*",
+      "dependency",
+      "dependencies",
+      "lockfile",
+      "lock file",
+      "transitive",
+      "bloat*",
+      "copyleft",
+      "gpl",
+      "supply chain",
+      "upgrade*"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "The Goonies (1985)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+      "https://allthetropes.org/wiki/Ghost_Pirate",
+      "https://en.wikipedia.org/wiki/The_Goonies"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M09",
+      "N14",
+      "M07",
+      "N11"
+    ]
+  },
+  {
+    "id": "parrot-tells",
+    "name": "The parrot who tells",
+    "what": "The captain whispers the secret hiding place, and his shoulder parrot squawks it to the whole tavern, word for word, at the worst possible moment.",
+    "cues": [
+      "a parrot with its beak wide open on a captain's shoulder",
+      "a captain's hand clamping the beak too late",
+      "a crowded tavern turning to listen",
+      "a rival scribbling down every word"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain murmurs the vault password to his first mate; in the last panel the parrot is perched on the tavern sign, squawking it to the whole harbour",
+      "the parrot repeats the secret, and the first mate says, dry, that at least it didn't get committed to the repo this time",
+      "the crew trains the parrot to squawk 'star star star' instead of the password",
+      "the parrot only ever repeats the one line nobody wanted in the logs"
+    ],
+    "topics": [
+      "secret*",
+      "access token*",
+      "credential*",
+      "api key*",
+      "password*",
+      "redact*",
+      "mask*",
+      "sanitiz*",
+      "pii",
+      "env var*",
+      "logging",
+      "exposure"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "Buccaneer Bunny (1948)",
+      "The Pirates! Band of Misfits (2012)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Pirate_Parrot",
+      "https://en.wikipedia.org/wiki/Buccaneer_Bunny",
+      "https://en.wikipedia.org/wiki/Long_John_Silver"
+    ],
+    "suits": [
+      "P02",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "N16"
+    ]
+  },
+  {
+    "id": "crows-nest",
+    "name": "The crow's nest sighting",
+    "what": "High in the barrel at the top of the mast, the lookout sweeps the horizon with a spyglass until he spots a sail, land or trouble, and bellows down to the deck.",
+    "cues": [
+      "a lookout in a barrel-shaped nest atop the mainmast",
+      "a long brass spyglass aimed at the horizon",
+      "a tiny sail on the far edge of the sea",
+      "the crew below craning up at the shout"
+    ],
+    "jokeHandles": [
+      "in panel 1 the lookout yawns that the horizon is clear; in the last panel he lowers the spyglass to find a fleet right alongside, because the lens cap was on the whole time",
+      "the lookout shouts 'Land ho!', and the captain asks, dry, whether that's land or the same buoy that set him off yesterday",
+      "the lookout reports every single seagull until nobody looks up any more",
+      "a second lookout is posted to watch the first lookout"
+    ],
+    "topics": [
+      "monitor*",
+      "observab*",
+      "metric*",
+      "dashboard*",
+      "alerting",
+      "alert*",
+      "health check*",
+      "uptime",
+      "telemetry",
+      "tracing",
+      "probe*",
+      "watchdog*"
+    ],
+    "series": [
+      "Asterix (from 1959)",
+      "Buccaneer Bunny (1948)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crow's_nest",
+      "https://en.wikipedia.org/wiki/Buccaneer_Bunny",
+      "https://en.wikipedia.org/wiki/List_of_Asterix_characters"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "M03",
+      "P04",
+      "M16"
+    ]
+  },
+  {
+    "id": "message-in-a-bottle",
+    "name": "The message in a bottle",
+    "what": "A corked bottle washes up on the beach with a rolled note inside, a plea for rescue, a scrap of map or a secret, sent who knows how long ago.",
+    "cues": [
+      "a corked glass bottle bobbing onto the sand",
+      "a curled note visible inside the glass",
+      "a castaway unrolling the faded paper",
+      "waves lapping at the shoreline"
+    ],
+    "jokeHandles": [
+      "in panel 1 a castaway corks a bug report into a bottle and hurls it out to sea; in the last panel the bottle bobs back with a reply inside: 'cannot reproduce'",
+      "the castaway pulls out a note that just says 'retry later', and the cook says, dry, that it has been retrying since Tuesday",
+      "a hundred bottles wash up at once, all carrying the same message, delivered at least once",
+      "the note is written in a code nobody aboard can read until the cabin kid finds the old decoder"
+    ],
+    "topics": [
+      "async*",
+      "queue*",
+      "message*",
+      "event bus",
+      "webhook*",
+      "notification*",
+      "email*",
+      "pubsub",
+      "pub sub",
+      "broker*",
+      "callback*",
+      "deferred"
+    ],
+    "series": [
+      "Pirates of the Caribbean: At World's End (2007)",
+      "Sea of Thieves (2018)",
+      "Pippi Longstocking"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Message_in_a_Bottle",
+      "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves"
+    ],
+    "suits": [
+      "N01",
+      "P11",
+      "M03",
+      "P04",
+      "M16",
+      "M04",
+      "P21"
+    ]
+  },
+  {
+    "id": "insult-swordfight",
+    "name": "The insult sword fight",
+    "what": "Two pirates cross blades, but the real duel is verbal: each thrust is an insult, each parry a comeback, and whoever runs out of retorts is beaten.",
+    "cues": [
+      "two pirates fencing with jagged speech balloons crossing like blades",
+      "a crowd keeping score of each line",
+      "one duellist stumped and sweating",
+      "a little book of collected comebacks tucked in a belt"
+    ],
+    "jokeHandles": [
+      "in panel 1 the cabin kid scribbles every retort into a little book; in the last panel he out-quips the sword master by reading her own review comments back to her",
+      "the master duellist sneers that his code reads like a dairy farmer wrote it, and the kid replies, dry, how appropriate, you review like a cow",
+      "the duel stalls for an hour over whether a trailing blank line counts as an insult",
+      "both duellists finally agree on one shared list of insults and call it the lint config"
+    ],
+    "topics": [
+      "code review",
+      "review comment*",
+      "nit*",
+      "nitpick*",
+      "feedback",
+      "comment*",
+      "suggestion*",
+      "style guide",
+      "prettier",
+      "format*",
+      "bikeshed*",
+      "lgtm"
+    ],
+    "series": [
+      "The Secret of Monkey Island (1990)",
+      "Monkey Island 2: LeChuck's Revenge (1991)",
+      "The Princess Bride (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Insult_Sword_Fighting",
+      "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+      "https://en.wikiquote.org/wiki/The_Secret_of_Monkey_Island"
+    ],
+    "suits": [
+      "M03",
+      "P04",
+      "M16",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13"
+    ]
+  },
+  {
+    "id": "pirate-code",
+    "name": "The pirate code",
+    "what": "The crew swears by its code of articles, shares of the loot, the right of parley, how a captain is chosen, but every pirate reads the clauses differently whenever it suits him.",
+    "cues": [
+      "a huge leather-bound code book open on a barrelhead",
+      "crewmen signing the articles with an X",
+      "a captain running a finger down the clauses",
+      "a parrot pecking at a footnote"
+    ],
+    "jokeHandles": [
+      "in panel 1 the quartermaster swears the crew will follow the code to the letter; in the last panel the book falls open at an appendix titled 'exceptions', thicker than the code itself",
+      "the prisoner invokes the code, and the captain says, dry, that the code is more what you'd call guidelines than actual rules",
+      "rule one of the code turns out to be 'never make another pirate cry', and the whole crew dabs its eyes",
+      "the crew argues for a week over whether the code is indented with tabs"
+    ],
+    "topics": [
+      "guideline*",
+      "convention*",
+      "contributing",
+      "code of conduct",
+      "rules",
+      "standards",
+      "best practice*",
+      "policy",
+      "policies",
+      "charter",
+      "editorconfig",
+      "eslint*"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "A General History of the Pyrates (1724)",
+      "Internet pirate-code image macros (2023)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirate_code",
+      "https://knowyourmeme.com/memes/rules-of-the-pirate-code",
+      "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    ],
+    "suits": [
+      "P17",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18"
+    ]
+  },
+  {
+    "id": "captains-hat",
+    "name": "The captain's hat changes hands",
+    "what": "The big plumed captain's hat passes from head to head, by vote, by mutiny, by quiet retirement under an old name, and whoever wears it is suddenly in charge.",
+    "cues": [
+      "an enormous plumed captain's hat in mid-air between two heads",
+      "a crowd of pirates with hands raised in a vote",
+      "an old captain bowing out at the gangway",
+      "a nervous new captain trying the hat on"
+    ],
+    "jokeHandles": [
+      "in panel 1 the old captain hands over the hat and promises 'it's all documented'; in the last panel the new captain finds the hat stuffed with fifty unexplained notes, one per undocumented setting",
+      "the crew votes the hat onto a new head, and the cook asks, dry, whether the hat comes with the on-call rotation",
+      "the hat changes hands so often that everyone has worn it once and nobody remembers who owns the ship",
+      "the hat's previous wearer still answers every question from a rowboat tied alongside"
+    ],
+    "topics": [
+      "maintainer*",
+      "codeowners",
+      "owner*",
+      "ownership",
+      "handoff",
+      "hand off",
+      "handover",
+      "transfer*",
+      "succession",
+      "reassign*",
+      "takeover",
+      "promot*"
+    ],
+    "series": [
+      "The Princess Bride (1987)",
+      "Black Sails (2014)",
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "Golden-age pirate articles (historical)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dread_Pirate_Roberts",
+      "https://allthetropes.org/wiki/Dread_Pirate_Roberts",
+      "https://en.wikipedia.org/wiki/List_of_Black_Sails_episodes",
+      "https://en.wikipedia.org/wiki/Pirate_code"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "P13",
+      "P18"
+    ]
+  },
+  {
+    "id": "sea-monster",
+    "name": "The sea monster attack",
+    "what": "The sea goes glassy and still, then giant tentacles burst up around the hull, coil round the masts and start dragging the whole ship under.",
+    "cues": [
+      "giant tentacles coiling around a mast",
+      "a ship tilting toward a churning whirlpool",
+      "pirates shoving tentacles back with oars",
+      "a huge eye surfacing beside the hull"
+    ],
+    "jokeHandles": [
+      "in panel 1 the cook tosses one little scrap overboard; in the last panel a giant beast made of a thousand tangled tentacles, each a module importing all the others, has the ship in its grip",
+      "the tentacles crush the rail, and the gunner says, dry, that the beast is just everything depending on everything else",
+      "every tentacle they push away is replaced by two more",
+      "the monster lets go the moment someone splits it into a dozen small, polite monsters"
+    ],
+    "topics": [
+      "monolith*",
+      "god object*",
+      "god class*",
+      "spaghetti",
+      "coupling",
+      "tangled",
+      "sprawl*",
+      "circular",
+      "circular dependenc*",
+      "memory leak*",
+      "oom",
+      "out of memory"
+    ],
+    "series": [
+      "Pirates of the Caribbean: Dead Man's Chest (2006)",
+      "Sea of Thieves (2018)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Kraken_and_Leviathan",
+      "https://allthetropes.org/wiki/Sea_Monster",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_Dead_Man's_Chest"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P09",
+      "M12",
+      "M16",
+      "N05"
+    ]
+  },
+  {
+    "id": "broadside",
+    "name": "The broadside",
+    "what": "The ship swings side-on, the gun ports bang open, and every cannon fires at once in a thunderous broadside that wraps the hull in smoke.",
+    "cues": [
+      "a row of open gun ports with cannon muzzles",
+      "a long wall of cannon smoke along the hull",
+      "a gunner holding a lit match on a pole",
+      "cannonballs arcing over the water with whistle lines"
+    ],
+    "jokeHandles": [
+      "in panel 1 the gunner promises the new cannons are twice as fast; in the last panel the broadside fires and every ball plops into the sea in a neat line exactly halfway to the target",
+      "all forty cannons fire at once, and the captain asks, dry, whether anyone measured before they optimized",
+      "the crew fires the cannons one at a time to find the slow one",
+      "the broadside is so loud nobody hears the profiler"
+    ],
+    "topics": [
+      "load test*",
+      "stress test*",
+      "benchmark*",
+      "performance",
+      "perf",
+      "throughput",
+      "latency",
+      "speed*",
+      "optimi*",
+      "faster",
+      "slow*",
+      "bottleneck*"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "Assassin's Creed IV: Black Flag (2013)",
+      "Buccaneer Bunny (1948)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Ship-to-Ship_Combat",
+      "https://en.wikipedia.org/wiki/Assassin's_Creed_IV:_Black_Flag",
+      "https://en.wikipedia.org/wiki/Buccaneer_Bunny",
+      "https://en.wikiquote.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl"
+    ],
+    "suits": [
+      "P09",
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18"
+    ]
+  },
+  {
+    "id": "abandon-ship",
+    "name": "Abandon ship!",
+    "what": "Water pours in through a hole below the waterline, the crew bails with buckets and slaps planks over the leak, and when that fails the captain bellows 'Abandon ship!'",
+    "cues": [
+      "sailors bailing seawater with buckets in a flooding hold",
+      "a carpenter hammering a plank over a spurting leak",
+      "a rowboat being lowered over the side",
+      "the captain clinging to the rising stern"
+    ],
+    "jokeHandles": [
+      "in panel 1 the carpenter says one tiny leak is nothing to worry about; in the last panel the crew is rowing away in the lifeboat painted 'backup', and the backup leaks too",
+      "the ship is half underwater, and the quartermaster says, dry, that at least the restore was tested last spring",
+      "the crew bails faster and faster until somebody finally patches the hole instead",
+      "the captain refuses to leave until every crate has a copy in the lifeboat"
+    ],
+    "topics": [
+      "data loss",
+      "corrupt*",
+      "recover*",
+      "backup*",
+      "restore*",
+      "disaster recovery",
+      "failover",
+      "evacuat*",
+      "graceful shutdown",
+      "shutdown",
+      "teardown",
+      "bail out"
+    ],
+    "series": [
+      "Sea of Thieves (2018)",
+      "Asterix (from 1959)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Abandon_Ship",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+      "https://en.wikipedia.org/wiki/List_of_Asterix_characters"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P13",
+      "P18",
+      "M03",
+      "P04"
+    ]
+  },
+  {
+    "id": "capstan-shanty",
+    "name": "The shanty at the capstan",
+    "what": "The crew leans into the capstan bars and hauls up the anchor in time to a shanty, the shantyman calling each line and everyone heaving on the chorus.",
+    "cues": [
+      "sailors pushing capstan bars round in a circle",
+      "a shantyman with one hand raised calling the verse",
+      "musical notes rising with the anchor chain",
+      "the anchor breaking the surface"
+    ],
+    "jokeHandles": [
+      "in panel 1 one sailor starts a shanty alone at the capstan; in the last panel thirty co-authors are singing the same verse and the anchor finally comes up",
+      "the shantyman calls out a new verse, and the gunner says, dry, that it's the old verse with a version bump",
+      "everyone heaves on a different beat until somebody keeps time on a drum",
+      "the shanty is scheduled for the top of every hour, even in port"
+    ],
+    "topics": [
+      "cron*",
+      "schedul*",
+      "heartbeat*",
+      "cadence",
+      "interval*",
+      "periodic",
+      "ticker",
+      "sync*",
+      "coordinat*",
+      "co-author*",
+      "pairing",
+      "collaborat*"
+    ],
+    "series": [
+      "Assassin's Creed IV: Black Flag (2013)",
+      "Sea of Thieves (2018)",
+      "Sea Shanty TikTok (2021)"
+    ],
+    "sources": [
+      "https://knowyourmeme.com/memes/sea-shanties",
+      "https://en.wikipedia.org/wiki/Assassin's_Creed_IV:_Black_Flag",
+      "https://en.wikipedia.org/wiki/Sea_of_Thieves"
+    ],
+    "suits": [
+      "P13",
+      "P18",
+      "M04",
+      "P21",
+      "P09"
+    ]
+  },
+  {
+    "id": "treasure-chest-opened",
+    "name": "Opening the treasure chest",
+    "what": "After the map, the dig and the fight, the crew gathers round the chest, the lock snaps, the lid creaks up, and golden light spills across their faces.",
+    "cues": [
+      "a lid creaking open with golden light spilling out",
+      "a ring of awestruck pirate faces lit from below",
+      "coins and jewels heaped to the brim",
+      "a skull rock looming over the scene"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain promises the chest holds the finished feature; in the last panel the lid opens on a single note reading 'TODO'",
+      "the crew stares at the heap of gold, and the navigator says, dry, that nobody spends a coin until there's a changelog",
+      "the chest opens to reveal a smaller chest, and a smaller one inside that, all the way down to version 0.0.1",
+      "the quartermaster shares out the treasure in exactly equal portions, down to the last patch version"
+    ],
+    "topics": [
+      "release*",
+      "milestone*",
+      "v1",
+      "1 0",
+      "launch*",
+      "ship it",
+      "deliver*",
+      "feature complete",
+      "ga",
+      "general availability",
+      "go live",
+      "changelog"
+    ],
+    "series": [
+      "Treasure Island (1883)",
+      "The Goonies (1985)",
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "The Secret of Monkey Island (1990)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Treasure_Room",
+      "https://allthetropes.org/wiki/Pirate_Booty",
+      "https://knowyourmeme.com/memes/maybe-the-real-treasure-was-the-friends-we-made-along-the-way"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "P17",
+      "N01",
+      "P11",
+      "M03"
+    ]
+  },
+  {
+    "id": "tavern-recruiting",
+    "name": "Recruiting a crew at the tavern",
+    "what": "With a ship and no crew, the captain makes the rounds of the roughest harbour tavern, sizing up a line of misfits and signing on anyone who can hold a rope.",
+    "cues": [
+      "a line of oddball sailors waiting their turn",
+      "a captain at a barrel table with a quill and the articles",
+      "a parrot judging each recruit",
+      "a dim tavern full of lanterns and fiddles"
+    ],
+    "jokeHandles": [
+      "in panel 1 the captain signs on a crew of eager misfits who all swear they can sail; in the last panel the ship drifts sideways out of the harbour with every recruit pulling a different rope",
+      "a recruit boasts he has sailed all seven seas, and the tavern keeper says, dry, that he is still working on his good first issue",
+      "every new hand is greeted by a bot parrot squawking the rules of the ship",
+      "the captain interviews a monkey, and it turns out to be the only recruit who can tie a knot"
+    ],
+    "topics": [
+      "contributor*",
+      "first contribution",
+      "good first issue",
+      "newcomer*",
+      "welcome",
+      "hiring",
+      "recruit*",
+      "volunteer*",
+      "help wanted",
+      "new member*",
+      "onboard*",
+      "first-timer*"
+    ],
+    "series": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+      "The Secret of Monkey Island (1990)",
+      "Treasure Island (1883)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl",
+      "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+      "https://allthetropes.org/wiki/Treasure_Island"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M04",
+      "M05",
+      "N16",
+      "P17",
+      "P14"
+    ]
+  }
+]

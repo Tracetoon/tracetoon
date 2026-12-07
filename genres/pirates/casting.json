@@ -1,0 +1,239 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} parrot, monkey or talking-skull sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "creature_ship_cap",
+      "count": {
+        "ids_in": "creature_ship_ids"
+      },
+      "message": "This preset prefers at most {cap} cast creatures and ships on the page; found {count}.",
+      "coverage": "creature_ship_count"
+    }
+  ],
+  "preset_weights": {
+    "storm_deck": 2,
+    "treasure_dig": 2,
+    "port_tavern": 2,
+    "navy_pursuit": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Nobody gets hurt: cannonballs splash in the sea and punch holes in sails, swords clang and nobody bleeds, walking the plank ends in a splash and a laugh, a sinking ship leaves everyone bobbing on barrels and grumbling, and a broadside knocks hats off, never heads."
+    },
+    {
+      "note": "Gunners fire cannons at the sea, at targets, at masts and at flags, never at people. Pistols stay in belts and are never aimed at anyone; the action beat is a rope swing, a leap over the rail, a sword clash or a cannon splash."
+    },
+    {
+      "note": "Romance stays off. No kisses, no love interests, no flirting as the joke; pirate queens, governors and mermaids are characters with their own goals, never prizes to rescue, and outfits stay practical."
+    },
+    {
+      "note": "Pirate tells must read in silhouette: a tricorn, a long coat, a cutlass held high, a spyglass, a carved wooden peg leg, a big iron hook. Peg legs, hooks and crutches are drawn as gear, never as wounds, and an eye patch is never the only tell."
+    },
+    {
+      "note": "Signature ships, parrots, monkeys, the talking skull, the crocodile and the sea monsters nod to their design family with one or two cues from their presentation, in invented colours; never one work’s exact ship, flag, figurehead, name or complete colour scheme."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A kid aboard needs an adult on the page (a captain, a bosun, the cook, a parent); kids never fight with real blades, and romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several fighters: give each a different beat (a rope swing, a parry on the stairs, a leap over the rail, a handspring) instead of the same sword clash."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several sailors who can steer: one takes the wheel, one the crow’s nest and one the charts, so their beats differ."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "creature"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast creature has its own goal (crackers, a shiny coin, a snack, a quiet sea) and is never hurt or the butt for being an animal; sea monsters grip masts and hulls, never people, and skeletons rattle apart and put themselves back together."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "ship"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A cast ship is drawn as a real wooden ship at true scale with crew aboard; its personality shows in what it does (outrunning, drifting loose, glowing in the fog, firing a broadside into the sea), not in a cartoon face."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "M09",
+            "M13",
+            "N12",
+            "N13",
+            "N14",
+            "P15"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "Ghosts, curses and skeletons are comic: glowing, see-through, rattling, never rotting flesh or gore. The curse has one simple rule, and the PR’s change is what breaks it."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "mutiny_vote"
+        ]
+      },
+      "note": "Letter the ship’s articles big on one sheet nailed to the mast and make the vote a show of hands; the black spot is a paper disc held up high, never a mark on skin."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "treasure_dig"
+        ]
+      },
+      "note": "Draw the treasure map big with a bold red X and the paced-off steps; the wrong X is the PR’s bug and the real chest is the fix."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "navy_pursuit"
+        ]
+      },
+      "note": "Cannonballs throw up splashes and punch holes in sails; the escape is one clever trick drawn large (a sandbar, a fog bank, a decoy raft, a false flag)."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "port_tavern"
+        ]
+      },
+      "note": "The tavern is lantern-lit under a big painted sign; maps, dice and rumours carry the scene, never drunkenness."
+    }
+  ],
+  "on_page": {
+    "companions": 1,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "cabin_kid_adult",
+      "main": "M03",
+      "supporter": {
+        "ages_any": [
+          "adult"
+        ]
+      },
+      "message": "The cabin kid needs an adult on the page: cast an adult companion or contact (the cook, the hired captain, the hermit, the backer)."
+    },
+    {
+      "rule": "kid_gang_adult",
+      "main": "M16",
+      "supporter": {
+        "ages_any": [
+          "adult"
+        ]
+      },
+      "message": "The kid treasure hunter needs an adult on the page: cast an adult companion or contact (the gentle giant, the hermit, a ghost captain with a living friend)."
+    },
+    {
+      "rule": "hook_captain_foil",
+      "main": "M05",
+      "supporter": {
+        "ids_any": [
+          "P01",
+          "P07",
+          "N04"
+        ]
+      },
+      "message": "The vain hook-handed captain needs his foil: cast the devoted bosun P01, the flying boy P07 or the ticking crocodile N04."
+    },
+    {
+      "rule": "coward_needs_crew",
+      "main": "M06",
+      "supporter": {
+        "functions_any": [
+          "piloting",
+          "utility"
+        ]
+      },
+      "message": "The boastful coward’s joke is the crew member who actually wins: cast a companion with the piloting or utility function."
+    },
+    {
+      "rule": "wannabe_needs_teacher",
+      "main": "M11",
+      "supporter": {
+        "ids_any": [
+          "P15",
+          "P19",
+          "N11",
+          "N17"
+        ]
+      },
+      "message": "The would-be pirate needs someone to learn from: cast the talking skull P15, the swordsmith’s apprentice P19, the sea witch N11 or the used-ship salesman N17."
+    },
+    {
+      "rule": "gentleman_needs_hard_crew",
+      "main": "M12",
+      "supporter": {
+        "ids_any": [
+          "P13",
+          "P17",
+          "P18",
+          "N10"
+        ]
+      },
+      "message": "The gentleman pirate needs someone hardened to be horrified by his niceness: cast the grizzled first mate P13, the quartermaster P17, the boarding fighter P18 or the commodore N10."
+    }
+  ],
+  "retired_archetypes": [],
+  "style_by_era": {
+    "golden": "pirates-golden",
+    "modern": "pirates-modern"
+  },
+  "meme_offer": "weighted",
+  "match_lead_era": true
+}

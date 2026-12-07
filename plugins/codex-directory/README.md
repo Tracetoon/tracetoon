@@ -9,7 +9,7 @@ PRs with receipts. And comics. Tracetoon turns the session logs of Claude Code, 
 - **Cheaper to write.** A compact, cited evidence brief built in an embedded graph database lets the agent draft without rereading raw logs.
 - **Safe to post.** Private paths and secrets are redacted from the evidence, and a leak scan runs before anything is posted.
 - **Follows the house rules.** It reads the repository's PR template, contribution guide and AI-disclosure policy and writes to them.
-- **Works with your agents.** Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Kiro, Cline, Junie, Devin, Goose, Qwen Code and Crush, as an agent skill, a CLI or an MCP server.
+- **Works with your agents.** Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Kiro, Cline, Junie, Devin, Goose, Qwen Code and Crush, as an agent skill or a CLI.
 - **A comic on top.** An optional one-off comic about the change, which reviewers actually read.
 
 ## Install
@@ -20,7 +20,7 @@ Install Tracetoon from the ChatGPT or Codex plugin directory.
 
 - Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.62`.
   The first run downloads it from npm; later runs use npm's cache. Without
-  Node.js, install the standalone runtime instead: https://github.com/Tracetoon/tracetoon/blob/main/docs/agents/install.md
+  Node.js, install the standalone runtime instead, as the Tracetoon repository describes.
 - `git`, and the GitHub CLI (`gh`) signed in, to publish the PR.
 - macOS, Linux or Windows.
 
@@ -81,8 +81,7 @@ is missing its digest, its diff or its context from a real branch, and `comic ar
 refuses a script whose anchor terms the change never uses. The image stays in the
 PR's run folder and is attached to the PR when it is published (through GitHub's
 attachment upload, or, with `--hosting branch`, committed to a branch of the
-repository). Tracetoon doesn't offer it as a separate result, and its MCP server
-never draws one.
+repository). Tracetoon doesn't offer it as a separate result.
 
 ## Privacy
 

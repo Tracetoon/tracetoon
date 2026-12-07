@@ -1,0 +1,1734 @@
+[
+  {
+    "id": "random-encounter",
+    "name": "The random encounter",
+    "what": "The hero takes three steps across the overworld, the screen shatters into a swirl, and he is in a battle with three slimes again.",
+    "cues": [
+      "a tiny hero mid-step on an overworld path",
+      "the screen breaking into a swirl of shards",
+      "three small monsters lined up for battle",
+      "a blue battle menu box at the bottom"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero vows to walk just ten steps to the shop; last panel, he reaches the shop door with forty battle tallies chalked on his shield, one for every interruption",
+      "the hero asks the slimes what they want, and the slime says, dry, that it's on call too",
+      "every encounter is the same three slimes, because the encounter table has one row",
+      "the party finally buys a monster repellent and the overworld goes eerily, suspiciously quiet"
+    ],
+    "topics": [
+      "interrupt*",
+      "on-call",
+      "on call",
+      "pager*",
+      "alert*",
+      "notification*",
+      "ping*",
+      "context switch*",
+      "distraction*",
+      "incident*",
+      "page*",
+      "wake-up"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "Phantasy Star (1987)",
+      "Pokemon Red and Blue (1996)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Random_Encounters",
+      "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P01",
+      "M05"
+    ]
+  },
+  {
+    "id": "level-grinding",
+    "name": "Grinding levels outside the first town",
+    "what": "Before the next dungeon the party walks in circles in the field outside town for hours, fighting the same weak monsters, until the numbers go up.",
+    "cues": [
+      "a party walking in a small circle on the grass outside a town",
+      "the same smiling blob monster again and again",
+      "a level counter ticking upward",
+      "the sun and moon swapping in the sky"
+    ],
+    "jokeHandles": [
+      "panel 1, the warrior says one more fight and they'll be ready; last panel, the whole party is level 99, the first boss is a single slime, and the test still fails",
+      "the black mage asks how many more rounds, and the monk answers, dry, 'until the flaky test feels safe'",
+      "they grind so long the monsters start greeting them by name",
+      "the counter finally reads 100% and the boss dodges from a line nobody tested"
+    ],
+    "topics": [
+      "rerun*",
+      "re-run*",
+      "retry*",
+      "retries",
+      "test run*",
+      "test suite",
+      "iterat*",
+      "repeat*",
+      "loop*",
+      "warm-up",
+      "benchmark*",
+      "soak test*"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Wizardry: Proving Grounds of the Mad Overlord (1981)",
+      "Final Fantasy (1987)",
+      "Phantasy Star (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Level_Grinding",
+      "https://crpgadventures.blogspot.com/2021/07/wizardry-grinding-interlude.html",
+      "https://timeextension.com/news/2026/06/you-are-the-first-one-to-seek-me-out-tracking-down-the-inspiration-behind-wizardrys-iconic-enemy-murphys-ghost"
+    ],
+    "suits": [
+      "M05",
+      "M02",
+      "M03",
+      "M14",
+      "M28",
+      "M17",
+      "M01",
+      "M04"
+    ]
+  },
+  {
+    "id": "weak-point-boss",
+    "name": "The boss with one glowing weak point",
+    "what": "A huge boss shrugs off every attack except one glowing spot, an eye, a gem on its forehead, the tip of its tail, which the hero has to find and hit.",
+    "cues": [
+      "a towering boss with one big glowing eye",
+      "swords bouncing off armor plates with sparks",
+      "the hero pointing at the glowing spot",
+      "a big 'CRITICAL!' burst"
+    ],
+    "jokeHandles": [
+      "panel 1, a tiny glowing gem sits on the boss's knee behind the fight; last panel, the white mage taps it with a stick and the whole boss crumbles, because it was the one bad config line all along",
+      "the warrior hacks at the armor for an hour, and the thief notes, dry, that the big glowing eye was labelled",
+      "the boss has three weak points and only one of them is in the docs",
+      "the weak point turns out to be shaped exactly like a missing null check"
+    ],
+    "topics": [
+      "root cause",
+      "bottleneck*",
+      "hot path",
+      "hotspot*",
+      "critical path",
+      "single point of failure",
+      "profil*",
+      "flame graph*",
+      "pinpoint*",
+      "one-line fix",
+      "culprit",
+      "crux"
+    ],
+    "series": [
+      "The Legend of Zelda (1986)",
+      "Mega Man (1987)",
+      "Secret of Mana (1993)",
+      "Final Fantasy series (1987-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Attack_Its_Weak_Point",
+      "https://zeldawiki.wiki/wiki/Old_Man"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M16",
+      "N06",
+      "N16"
+    ]
+  },
+  {
+    "id": "save-point-before-boss",
+    "name": "The save point before the boss",
+    "what": "A glowing save point floats in the corridor right before a huge ornate door, and everyone knows exactly what is behind it.",
+    "cues": [
+      "a glowing save crystal hovering in a stone corridor",
+      "a huge ornate door with a skull carving",
+      "the party healing up nervously",
+      "a box asking 'Save your progress?'"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero walks past the glowing save point to save time; last panel, the boss wipes the party and they wake up three dungeons back, at the last commit from Tuesday",
+      "the thief saves six times in six slots, and the white mage asks, dry, which one is the good one",
+      "the save point is so suspicious that the party refuses to open the door at all",
+      "the hero saves with one hit point and no potions, and now it is the only save"
+    ],
+    "topics": [
+      "commit*",
+      "checkpoint*",
+      "snapshot*",
+      "backup*",
+      "savepoint*",
+      "stash*",
+      "tag*",
+      "restore point*",
+      "before migration",
+      "pre-release",
+      "wip",
+      "squash*"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Chrono Trigger (1995)",
+      "EarthBound (1994)",
+      "Undertale (2015)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Save_Point",
+      "https://allthetropes.org/wiki/Point_of_No_Return",
+      "https://en.wikiquote.org/wiki/Undertale"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M16",
+      "M14",
+      "M28",
+      "N06"
+    ]
+  },
+  {
+    "id": "inn-rest",
+    "name": "The inn that heals everything",
+    "what": "The party collapses into the inn's beds, a little jingle plays, the screen fades, and by morning every wound and curse is gone for a handful of coins.",
+    "cues": [
+      "a row of beds with heroes tucked under patchwork quilts",
+      "an innkeeper at the counter holding a candle",
+      "the moon and sun swapping in the window",
+      "a tiny 'Zzz' over every bed"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero limps in covered in bandages with a frog sitting on his head; last panel, one night at the inn and he walks out spotless, because the fix was restarting the service",
+      "the innkeeper says it's ten gold a head, and the black mage asks, dry, whether that includes the memory leak",
+      "the party sleeps at the inn every three steps and the innkeeper starts charging rent",
+      "the inn heals everything except the actual bug, which is asleep in the next bed"
+    ],
+    "topics": [
+      "restart*",
+      "reboot*",
+      "reset*",
+      "refresh*",
+      "clean build",
+      "clear cache",
+      "cache clear*",
+      "purge*",
+      "recycle*",
+      "reinit*",
+      "reinitiali*",
+      "fresh install"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "Pokemon Red and Blue (1996)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Trauma_Inn",
+      "https://allthetropes.org/wiki/Healing_Checkpoint"
+    ],
+    "suits": [
+      "N08",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M14",
+      "M28"
+    ]
+  },
+  {
+    "id": "item-shop",
+    "name": "The item shop and one more potion",
+    "what": "The shop sells a new sword for a fortune, buys the old one back for a pittance, and the party argues over whether to buy one more potion.",
+    "cues": [
+      "a shopkeeper behind a wooden counter",
+      "a wall of swords and shields with price tags",
+      "a small coin pouch turned upside down",
+      "a hanging 'BUY / SELL' sign"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero sells his old sword for two coins to afford a shiny new one; last panel, the new sword won't work without the old sword, which is now a peer dependency",
+      "the shopkeeper quotes 5,000 gold for the new armor, and the thief notes, dry, that it's the same armor with a version bump",
+      "everything in the shop costs exactly the hero's entire bank balance, to the coin",
+      "the party buys 'one more potion' forty times and the lockfile is three scrolls long"
+    ],
+    "topics": [
+      "dependenc*",
+      "package*",
+      "install*",
+      "npm",
+      "pip",
+      "cargo",
+      "upgrade*",
+      "bump*",
+      "vendor*",
+      "lockfile*",
+      "version pin*",
+      "purchas*"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "The Legend of Zelda (1986)",
+      "Pokemon Red and Blue (1996)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Adam_Smith_Hates_Your_Guts",
+      "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)"
+    ],
+    "suits": [
+      "N07",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M16"
+    ]
+  },
+  {
+    "id": "key-item-forever",
+    "name": "The key item you can never throw away",
+    "what": "A mysterious item sits in the bag all game; it can't be sold, can't be dropped, and nobody remembers what it is for.",
+    "cues": [
+      "an inventory screen with one item behind a padlock icon",
+      "a strange glowing trinket",
+      "the hero trying to toss it and it bouncing back into the bag",
+      "a box reading 'You can't throw that away!'"
+    ],
+    "jokeHandles": [
+      "panel 1, an odd glowing rock sits in the corner of the inventory; last panel, it's the one thing that opens the final door, because it was the dead code nobody dared delete",
+      "the hero asks what the item does, and the elder replies, dry, 'it was here before I was'",
+      "the bag is full of items marked 'important' and none of them has been used since version one",
+      "the party finally discards it and every door in the kingdom locks"
+    ],
+    "topics": [
+      "deprecat*",
+      "dead code",
+      "unused",
+      "legacy",
+      "cleanup",
+      "clean up",
+      "remov*",
+      "delet*",
+      "orphan*",
+      "vestigial",
+      "can t delete",
+      "keep for now"
+    ],
+    "series": [
+      "The Legend of Zelda (1986)",
+      "Final Fantasy series (1987-)",
+      "Pokemon Red and Blue (1996)",
+      "Dragon Quest (1986)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Plot_Coupon",
+      "https://allthetropes.org/wiki/Inventory_Management_Puzzle",
+      "https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ]
+  },
+  {
+    "id": "locked-door",
+    "name": "The locked door and the key three dungeons away",
+    "what": "A locked door blocks the way, and its key waits at the bottom of another dungeon, behind a door that needs a different key.",
+    "cues": [
+      "a big iron door with a heavy keyhole",
+      "the hero standing there with empty hands",
+      "a map with dotted lines to three far-off dungeons",
+      "a little key glinting on a far pedestal"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero walks past a tiny key on a pedestal in the very first room; last panel, after three dungeons he's back at that pedestal, because the dependency was in the first PR all along",
+      "the door says 'needs key', the key's chest says 'needs door', and the warrior says, dry, 'circular dependency'",
+      "the hero brings the key and the door asks for a second approval",
+      "the thief picks the lock in two seconds and is told that's not how we do things here"
+    ],
+    "topics": [
+      "blocked",
+      "blocker*",
+      "depends on",
+      "dependency chain",
+      "prerequisite*",
+      "upstream",
+      "waiting on",
+      "unblock*",
+      "gated",
+      "gate*",
+      "cross-repo",
+      "circular dependenc*"
+    ],
+    "series": [
+      "The Legend of Zelda (1986)",
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "Phantasy Star (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Lock_and_Key_Puzzle",
+      "https://dragon-quest.org/wiki/King_Lorik"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M16",
+      "M05"
+    ]
+  },
+  {
+    "id": "block-puzzle",
+    "name": "Push the blocks puzzle",
+    "what": "A dungeon room is a grid of heavy stone blocks that only slide until they hit a wall, and the door opens when the right block rests on the switch.",
+    "cues": [
+      "a grid of stone blocks on a tiled dungeon floor",
+      "the hero shoving one with both hands",
+      "a pressure switch glowing in a corner",
+      "one block jammed against the wall"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero shoves the first block into a corner without thinking; last panel, an hour later the whole puzzle needs that one block, and he has to leave and re-enter the room to reset it, like reverting the first commit",
+      "the warrior pushes a block into the wrong corner and the black mage says, dry, 'that's merged now'",
+      "the solution is to move the blocks in exactly the order of the imports",
+      "the hero solves the puzzle and the door opens onto another puzzle"
+    ],
+    "topics": [
+      "refactor*",
+      "reorder*",
+      "rearrang*",
+      "move*",
+      "sort*",
+      "import order",
+      "migration order",
+      "shuffl*",
+      "layout",
+      "topolog*",
+      "dependency order",
+      "puzzle*"
+    ],
+    "series": [
+      "The Legend of Zelda series (1986-)",
+      "Golden Sun (2001)",
+      "Secret of Mana (1993)",
+      "Pokemon Red and Blue (1996)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Block_Puzzle",
+      "https://allthetropes.org/wiki/Sokoban",
+      "https://en.wikipedia.org/wiki/Golden_Sun"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M14",
+      "M28"
+    ]
+  },
+  {
+    "id": "hidden-chest",
+    "name": "The hidden treasure chest",
+    "what": "A treasure chest sits somewhere nobody would ever go: behind a waterfall, past a fake wall, in a room with no reason to exist.",
+    "cues": [
+      "a treasure chest glinting behind a waterfall",
+      "a cracked section of dungeon wall",
+      "the hero pressing his ear against a wall",
+      "a sparkle of light in a dark corner"
+    ],
+    "jokeHandles": [
+      "panel 1, a small crack is drawn in the dungeon wall behind the hero; last panel, one bomb opens it onto a chest holding the undocumented flag that fixes everything",
+      "the thief finds the hidden chest, and the elder notes, dry, that it was in the README",
+      "every hidden chest holds one potion, including the one behind seven puzzles",
+      "the hero walks into every wall in the dungeon one by one, checking for secret rooms"
+    ],
+    "topics": [
+      "easter egg*",
+      "hidden",
+      "unlisted",
+      "discover*",
+      "found",
+      "secret*",
+      "extra feature*",
+      "buried",
+      "toggle*",
+      "unused feature*",
+      "hidden option*",
+      "surprise*"
+    ],
+    "series": [
+      "The Legend of Zelda (1986)",
+      "Super Mario RPG (1996)",
+      "Dragon Quest series (1986-)",
+      "Final Fantasy series (1987-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Treasure_Chest",
+      "https://allthetropes.org/wiki/Secret_Passage"
+    ],
+    "suits": [
+      "M16",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01"
+    ]
+  },
+  {
+    "id": "mimic-chest",
+    "name": "The treasure chest that bites",
+    "what": "The party opens a lovely treasure chest and it sprouts fangs and a lolling tongue and attacks.",
+    "cues": [
+      "a treasure chest with a lid full of fangs",
+      "a long tongue lolling out",
+      "the hero jumping backward",
+      "gold coins rattling inside its mouth"
+    ],
+    "jokeHandles": [
+      "panel 1, the thief notices one chest is breathing very slightly; last panel, the white mage opens it anyway because the label said 'safe to upgrade', and it chomps the build",
+      "the chest bites the warrior and the thief says, dry, 'that's a breaking change'",
+      "the party now pokes every chest with a long stick before opening it, like running tests on a new dependency",
+      "the biting chest turns out to be the only chest with a changelog"
+    ],
+    "topics": [
+      "breaking change*",
+      "gotcha*",
+      "footgun*",
+      "trap*",
+      "side effect*",
+      "breaks existing",
+      "caveat*",
+      "unsafe",
+      "landmine*",
+      "booby*",
+      "unexpected behavio*",
+      "pitfall*"
+    ],
+    "series": [
+      "Dragon Quest III (1988)",
+      "Dragon Quest series (1986-)",
+      "Final Fantasy series (1987-)"
+    ],
+    "sources": [
+      "https://dragon-quest.org/wiki/Mimic",
+      "https://dragon-quest.org/wiki/Cannibox"
+    ],
+    "suits": [
+      "M16",
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M05"
+    ]
+  },
+  {
+    "id": "party-member-leaves",
+    "name": "The party member who leaves",
+    "what": "A powerful companion joins with great gear, fights brilliantly for one dungeon, then leaves the party and takes the gear along.",
+    "cues": [
+      "a companion waving goodbye at the town gate",
+      "a pile of gear strapped to her back",
+      "the remaining party staring at empty equipment slots",
+      "a box reading 'has left the party'"
+    ],
+    "jokeHandles": [
+      "panel 1, the guest knight casually mentions only she knows the vault password; last panel, she has left the party and the vault door just blinks, because the bus factor was one",
+      "the guest leaves with the best sword, and the thief says, dry, 'at least she wrote handover notes'",
+      "the guest's farewell speech lasts longer than her time in the party",
+      "she leaves the party and comes back two dungeons later as a reviewer"
+    ],
+    "topics": [
+      "offboard*",
+      "handoff",
+      "hand-off",
+      "handover",
+      "bus factor",
+      "ownership",
+      "maintainer*",
+      "codeowners",
+      "transfer*",
+      "reassign*",
+      "leav*",
+      "depart*"
+    ],
+    "series": [
+      "Final Fantasy IV (1991)",
+      "Final Fantasy VI (1994)",
+      "Chrono Trigger (1995)",
+      "Dragon Quest series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Guest_Star_Party_Member",
+      "https://en.wikipedia.org/wiki/Characters_of_Final_Fantasy_IV_and_The_After_Years"
+    ],
+    "suits": [
+      "M05",
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M16"
+    ]
+  },
+  {
+    "id": "unskippable-cutscene",
+    "name": "The cutscene you can't skip",
+    "what": "Before the fight the villain delivers his whole monologue again, and mashing the button does nothing at all.",
+    "cues": [
+      "a villain mid-speech with a scroll of text unrolling past his feet",
+      "a player mashing a button",
+      "an hourglass trickling",
+      "the heroes sitting on the floor waiting"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero mashes the skip button as the villain begins; last panel, the villain is still talking while the hero has finished the whole fix on a slate beside him",
+      "the villain asks if there are any questions, and the monk replies, dry, 'is there a fast-forward?'",
+      "the cutscene shows a loading bar inside the loading bar",
+      "the party falls asleep and is woken by the boss music"
+    ],
+    "topics": [
+      "slow*",
+      "long-running",
+      "wait*",
+      "splash*",
+      "intro",
+      "onboarding",
+      "verbose",
+      "animation*",
+      "delay*",
+      "sleep",
+      "progress bar",
+      "startup time"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Golden Sun (2001)",
+      "Breath of Fire series (1993-)",
+      "Chrono Trigger (1995)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Cutscene",
+      "https://en.wikipedia.org/wiki/Golden_Sun"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M17",
+      "M01",
+      "M02",
+      "M03"
+    ]
+  },
+  {
+    "id": "airship-unlock",
+    "name": "Finally getting the airship",
+    "what": "Halfway through the quest the party gets an airship, and suddenly the whole world map is one short hop away with no battles on the way.",
+    "cues": [
+      "a wooden airship with propellers rising off the ground",
+      "tiny towns sliding past far below",
+      "the party cheering on the deck",
+      "the old dungeons shrunk to pebbles"
+    ],
+    "jokeHandles": [
+      "panel 1, the party trudges for a week across mountains to the next town; last panel, the airship gets them there in four seconds, because someone finally added an index",
+      "the engineer proudly shows off the airship, and the thief asks, dry, why the old route took nine dungeons",
+      "the party uses the airship to fly to the shop next door",
+      "the airship lands and nobody remembers how to walk the old path"
+    ],
+    "topics": [
+      "performance",
+      "perf",
+      "speedup",
+      "speed up",
+      "optimi*",
+      "fast path",
+      "shortcut*",
+      "cach*",
+      "index*",
+      "latency",
+      "direct route",
+      "faster"
+    ],
+    "series": [
+      "Final Fantasy (1987)",
+      "Dragon Quest III (1988)",
+      "Final Fantasy VI (1994)",
+      "Chrono Trigger (1995)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Global_Airship",
+      "https://en.wikipedia.org/wiki/Recurring_elements_in_the_Final_Fantasy_series",
+      "https://en.wikipedia.org/wiki/Final_Fantasy_VI"
+    ],
+    "suits": [
+      "M27",
+      "P22",
+      "P24",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M16"
+    ]
+  },
+  {
+    "id": "overworld-map",
+    "name": "Walking the overworld map",
+    "what": "Between towns the tiny hero walks across a vast patchwork map of forests, mountains and rivers drawn at an absurd scale, where a castle is barely taller than he is.",
+    "cues": [
+      "a tiny hero on a giant patchwork map",
+      "a castle the size of a cottage",
+      "mountains in neat rows",
+      "an ocean edging the continent"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero studies a map with one tiny unexplored corner; last panel, the bug lives in that corner, in a castle the size of his boot",
+      "the hero asks where the problem is, and the cryptic old man taps the whole continent: 'here', he says, dry",
+      "the map wraps around, so walking far enough east brings you back to the start, like the dependency graph",
+      "the overworld is so big the party buys the airship just to read the legend"
+    ],
+    "topics": [
+      "architecture",
+      "overview",
+      "diagram*",
+      "map*",
+      "navigation",
+      "routing",
+      "router*",
+      "sitemap",
+      "structure",
+      "monorepo",
+      "directory",
+      "module graph"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "The Legend of Zelda (1986)",
+      "Phantasy Star (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/World_Map"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ]
+  },
+  {
+    "id": "escape-fails",
+    "name": "Couldn't escape!",
+    "what": "The party picks RUN from the battle menu, the box flatly announces they couldn't escape, and the monsters get a free turn.",
+    "cues": [
+      "a battle menu with RUN highlighted",
+      "the heroes turning to flee and bumping into each other",
+      "a box reading 'Couldn't escape!'",
+      "grinning monsters cracking their knuckles"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero highlights RUN as plan A; last panel, the box says 'Couldn't escape!' four times in a row, because the rollback script was never tested",
+      "the thief says she can always escape, and the box answers, dry, 'not from a boss'",
+      "the party finally escapes and lands straight in the next battle",
+      "the monsters let them go just to watch them try"
+    ],
+    "topics": [
+      "rollback*",
+      "roll back",
+      "revert*",
+      "abort*",
+      "cancel*",
+      "escape*",
+      "bail*",
+      "early exit",
+      "exit code*",
+      "sigint",
+      "ctrl-c",
+      "undo"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "Pokemon Red and Blue (1996)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Escape_Battle_Technique",
+      "https://en.wikipedia.org/wiki/Gameplay_of_Pok%C3%A9mon"
+    ],
+    "suits": [
+      "M16",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "P01"
+    ]
+  },
+  {
+    "id": "status-effect",
+    "name": "Poison, sleep and frog",
+    "what": "One spell and a party member is poisoned and turning green, fast asleep standing up, and the knight has shrunk into a little frog who can only croak.",
+    "cues": [
+      "a knight turned into a tiny frog still wearing his helmet",
+      "a poisoned ally with green bubbles rising",
+      "a sleeping mage with a 'Zzz'",
+      "a white mage reaching for a remedy"
+    ],
+    "jokeHandles": [
+      "panel 1, a small frog sits quietly at the end of the party line-up; last panel, the frog is revealed as the lead engineer, cursed since Tuesday's deploy, and the remedy is one config change",
+      "the knight is turned into a frog, and the white mage says, dry, 'so the test is flaky again'",
+      "the poison ticks off one hit point per step, exactly like the memory leak",
+      "every member of the party has a different status icon and nobody can read them"
+    ],
+    "topics": [
+      "flaky",
+      "flake*",
+      "intermittent*",
+      "degraded",
+      "leak*",
+      "memory leak*",
+      "throttl*",
+      "stuck",
+      "zombie*",
+      "frozen",
+      "hang*",
+      "slow down"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Dragon Quest series (1986-)",
+      "Chrono Trigger (1995)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Standard_Status_Effects"
+    ],
+    "suits": [
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M05"
+    ]
+  },
+  {
+    "id": "elixir-hoarding",
+    "name": "Saving the elixir for an emergency",
+    "what": "The party carries one priceless full-heal elixir the whole game, saving it for an emergency bad enough, which never comes.",
+    "cues": [
+      "a white mage patting a glowing bottle in her pouch",
+      "a warrior on one hit point",
+      "a menu showing 'Elixir x1'",
+      "the final boss looming"
+    ],
+    "jokeHandles": [
+      "panel 1, the white mage pats the elixir in her pouch 'for emergencies'; last panel, the party is wiped, the pouch is still full, and the post-mortem says 'rollback available, not used'",
+      "the warrior is down to one hit point, and the white mage says, dry, 'not bad enough yet'",
+      "the party finally drinks the elixir during the credits",
+      "the elixir turns out to have expired"
+    ],
+    "topics": [
+      "kill switch*",
+      "feature flag*",
+      "break glass",
+      "emergenc*",
+      "fallback*",
+      "backup plan",
+      "rollback plan",
+      "reserve*",
+      "contingenc*",
+      "hotfix*",
+      "failover",
+      "spare"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Dragon Quest series (1986-)",
+      "Chrono Trigger (1995)",
+      "Secret of Mana (1993)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Too_Awesome_to_Use"
+    ],
+    "suits": [
+      "M14",
+      "M02",
+      "M03",
+      "M28",
+      "M05",
+      "N07"
+    ]
+  },
+  {
+    "id": "second-form",
+    "name": "The final boss's second form",
+    "what": "The final boss falls, the music stops, and he rises again bigger, with wings and extra arms, for round two.",
+    "cues": [
+      "a villain transforming in a burst of light",
+      "extra wings and arms sprouting",
+      "the party's jaws dropping",
+      "a brand-new full health bar"
+    ],
+    "jokeHandles": [
+      "panel 1, the defeated boss's health bar has a tiny second bar tucked underneath; last panel, the second bar fills, the boss sprouts six wings, and it's the follow-up PR",
+      "the boss rises in a new form, and the monk says, dry, 'part two of the migration'",
+      "the third form is the first form wearing a hat",
+      "the boss transforms so many times the party starts giving him version numbers"
+    ],
+    "topics": [
+      "follow-up",
+      "follow up",
+      "part 2",
+      "phase 2",
+      "second pass",
+      "round two",
+      "v2",
+      "still failing",
+      "next step*",
+      "stage 2",
+      "another fix",
+      "iteration"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Chrono Trigger (1995)",
+      "Dragon Quest series (1986-)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/One-Winged_Angel",
+      "https://allthetropes.org/wiki/Sequential_Boss",
+      "https://knowyourmeme.com/memes/one-winged-angel"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M17",
+      "M05"
+    ]
+  },
+  {
+    "id": "credits-roll",
+    "name": "The credits roll",
+    "what": "After the last battle the music swells and every party member waves as the whole team's names scroll up over scenes of the world at peace.",
+    "cues": [
+      "names scrolling up over a sunset",
+      "the party waving from a hilltop",
+      "an airship drifting past",
+      "a big 'THE END' at the bottom"
+    ],
+    "jokeHandles": [
+      "panel 1, a small shopkeeper is drawn handing the hero a potion in the background; last panel, the credits roll and the shopkeeper's name comes first, because the one-line fix came from a first-time contributor",
+      "the credits roll and the thief asks, dry, whether anyone wrote the changelog",
+      "the credits list the bug too",
+      "after the credits one last slime crawls out and the words 'THE END?' appear"
+    ],
+    "topics": [
+      "release notes",
+      "changelog*",
+      "contributor*",
+      "thanks",
+      "acknowledg*",
+      "author*",
+      "credits",
+      "final release",
+      "v1 0",
+      "shipped",
+      "milestone*",
+      "release*"
+    ],
+    "series": [
+      "EarthBound (1994)",
+      "Chrono Trigger (1995)",
+      "Final Fantasy VI (1994)",
+      "Dragon Quest (1986)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Credits_Roll",
+      "https://nintendowire.com/features/character-column-earthbounds-photographer-shows-memories-can-just-important-journey/",
+      "https://www.chronowiki.org/wiki/List_of_Chrono_Trigger_endings"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N07",
+      "M27",
+      "P22",
+      "P24"
+    ]
+  },
+  {
+    "id": "new-game-plus",
+    "name": "New game plus",
+    "what": "After the ending the hero starts the whole adventure over at level 60 with every item, and the first boss doesn't stand a chance.",
+    "cues": [
+      "a title screen with 'NEW GAME+' blinking",
+      "a towering high-level hero facing a tiny first boss",
+      "an overflowing item bag",
+      "the opening village exactly as before"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero tucks the legendary sword into his bag during the ending; last panel, he starts over and flattens the tutorial boss in one swing, because the migration carried all the state across",
+      "the first boss sees the hero's level and says, dry, 'this isn't a fair test environment'",
+      "new game plus starts with all your items and all your old bugs",
+      "the hero replays the whole game to see the one line of dialogue that changed"
+    ],
+    "topics": [
+      "migration*",
+      "migrate*",
+      "carry over",
+      "preserv*",
+      "persist*",
+      "state",
+      "import*",
+      "upgrade path",
+      "replay*",
+      "second run",
+      "seed*",
+      "restor*"
+    ],
+    "series": [
+      "Chrono Trigger (1995)",
+      "Chrono Trigger DS (2008)",
+      "Golden Sun: The Lost Age (2002)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/New_Game_Plus",
+      "https://www.chronowiki.org/wiki/List_of_Chrono_Trigger_endings"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N06",
+      "N16",
+      "N29",
+      "P40"
+    ]
+  },
+  {
+    "id": "continue-countdown",
+    "name": "Continue? 10, 9, 8...",
+    "what": "The hero falls, the screen goes black, and a huge number counts down from ten while the game asks whether you want to continue.",
+    "cues": [
+      "huge countdown numbers on a black screen",
+      "the fallen hero lying in a heap",
+      "a single coin glinting",
+      "'CONTINUE?' in blocky letters"
+    ],
+    "jokeHandles": [
+      "panel 1, a wall clock shows two minutes to the deadline; last panel, the continue counter hits 1 as the fix lands and the token refreshes with one second to spare",
+      "the counter reaches 3, and the warrior asks, dry, whether anyone has a coin",
+      "the countdown pauses itself to let the session expire",
+      "the player continues so often the counter starts at 9 out of pity"
+    ],
+    "topics": [
+      "timeout*",
+      "time out",
+      "ttl",
+      "expir*",
+      "deadline*",
+      "countdown*",
+      "grace period",
+      "retry window",
+      "session*",
+      "lease*",
+      "timer*",
+      "keepalive"
+    ],
+    "series": [
+      "Street Fighter II (1991)",
+      "Ghosts 'n Goblins (1985)",
+      "Sonic the Hedgehog (1991)",
+      "Final Fantasy (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Game_Over",
+      "https://www.thegamer.com/sonic-drowning-music-scariest-gaming/"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05"
+    ]
+  },
+  {
+    "id": "boss-door",
+    "name": "The boss door and the music change",
+    "what": "The corridor narrows, an enormous ornate door looms ahead, and the music drops to an ominous hum, so everyone knows what is next.",
+    "cues": [
+      "a giant ornate door with a skull carving",
+      "ominous music notes curling through the air",
+      "the party exchanging nervous looks",
+      "a glowing healing spring just before the door"
+    ],
+    "jokeHandles": [
+      "panel 1, a faint warning note drifts out of the corridor; last panel, the door opens on the boss, and the warning was the deprecation notice everyone had muted",
+      "the music changes, and the thief says, dry, 'that's never good'",
+      "the boss door has a small sign: 'please knock, then wait for review'",
+      "the music turns ominous and it's only the shopkeeper"
+    ],
+    "topics": [
+      "warning*",
+      "advisory",
+      "notice*",
+      "heads up",
+      "banner*",
+      "preflight*",
+      "canary",
+      "smoke test*",
+      "foreshadow*",
+      "log level*",
+      "deprecation warning*",
+      "sanity check*"
+    ],
+    "series": [
+      "The Legend of Zelda (1986)",
+      "Mega Man (1987)",
+      "Final Fantasy series (1987-)",
+      "Chrono Trigger (1995)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Boss_Room",
+      "https://allthetropes.org/wiki/Musical_Spoiler"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M16",
+      "M01",
+      "M02",
+      "M03"
+    ]
+  },
+  {
+    "id": "collect-them-all",
+    "name": "Collect them all",
+    "what": "The quest wants every monster, every star, every recruit, and the very last one is always missing.",
+    "cues": [
+      "a wall chart with every box ticked but one",
+      "the hero peering under rocks",
+      "a magnifying glass",
+      "one silhouette with a question mark"
+    ],
+    "jokeHandles": [
+      "panel 1, a tiny creature hides behind a tree as the hero runs past; last panel, the chart is complete except that one, because the last test case was right there in panel 1",
+      "the hero proudly shows 107 out of 108, and the king says, dry, 'so not done'",
+      "the last one can only be traded from a friend on a different platform",
+      "the hero collects them all and the sequel adds a hundred more"
+    ],
+    "topics": [
+      "coverage",
+      "complete*",
+      "exhaustive",
+      "every case",
+      "all cases",
+      "enumerat*",
+      "collect*",
+      "catalog*",
+      "registry",
+      "checklist*",
+      "100",
+      "inventory"
+    ],
+    "series": [
+      "Pokemon Red and Blue (1996)",
+      "Suikoden (1995)",
+      "Final Fantasy (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Gotta_Catch_Em_All",
+      "https://en.wikipedia.org/wiki/Suikoden_(video_game)"
+    ],
+    "suits": [
+      "M19",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N27",
+      "P03"
+    ]
+  },
+  {
+    "id": "hopeless-boss",
+    "name": "The boss you're meant to lose to",
+    "what": "A boss with impossible stats flattens the party in two turns, and it turns out the story needed them to lose.",
+    "cues": [
+      "a huge boss whose health reads '???'",
+      "the party flattened on the floor",
+      "a story cutscene starting anyway",
+      "a smug villain dusting off his hands"
+    ],
+    "jokeHandles": [
+      "panel 1, the boss's health bar is labelled '???'; last panel, the party loses and the story carries on anyway, because the test was marked as an expected failure",
+      "the party spends an hour trying to win, and the cryptic old man says, dry, 'that one's by design'",
+      "the hero grinds to level 99 just to win it, and the game pretends he lost",
+      "the boss apologises and says it's in the script"
+    ],
+    "topics": [
+      "expected failure",
+      "xfail",
+      "known issue*",
+      "wontfix",
+      "won t fix",
+      "by design",
+      "intended",
+      "quarantin*",
+      "limitation*",
+      "unsupported",
+      "todo",
+      "pending"
+    ],
+    "series": [
+      "Final Fantasy IV (1991)",
+      "Chrono Trigger (1995)",
+      "Dragon Quest series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Hopeless_Boss_Fight"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "N02",
+      "N04",
+      "N01",
+      "N03"
+    ]
+  },
+  {
+    "id": "battle-menu",
+    "name": "The battle menu",
+    "what": "Every fight is a blue box of four choices, FIGHT, MAGIC, ITEM, RUN, and the monsters wait politely while the hero decides.",
+    "cues": [
+      "a blue-bordered menu box with four commands",
+      "a hand-shaped cursor",
+      "monsters frozen mid-snarl, waiting",
+      "the party lined up on the right"
+    ],
+    "jokeHandles": [
+      "panel 1, the cursor hovers near a fifth menu line nobody has noticed; last panel, the hidden 'AUTO' command wins the battle, because the CLI had the flag all along",
+      "the monster yawns and asks, dry, whether they've picked a subcommand yet",
+      "the menu opens a submenu with a submenu that only says 'Back'",
+      "the hero picks FIGHT every turn and still reads the manual for MAGIC"
+    ],
+    "topics": [
+      "cli",
+      "command*",
+      "subcommand*",
+      "flag*",
+      "option*",
+      "menu*",
+      "prompt*",
+      "interactive",
+      "select*",
+      "choice*",
+      "tui",
+      "usage"
+    ],
+    "series": [
+      "Dragon Quest (1986)",
+      "Final Fantasy (1987)",
+      "Super Mario RPG (1996)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_RPG",
+      "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M14",
+      "M28",
+      "P01"
+    ]
+  },
+  {
+    "id": "first-person-maze",
+    "name": "The first-person maze",
+    "what": "The party creeps through a stone maze seen from inside, every corridor identical, mapping it square by square on graph paper.",
+    "cues": [
+      "a first-person stone corridor with a door at the end",
+      "graph paper with a half-drawn maze",
+      "a flickering torch",
+      "a compass reading 'N'"
+    ],
+    "jokeHandles": [
+      "panel 1, the black mage marks one square on the graph paper as 'weird'; last panel, the exit is in that square, because the bug was in the one function nobody stepped into",
+      "the party is lost again, and the warrior says, dry, 'turn left, we've tried everything else'",
+      "every corridor looks the same, like every log line",
+      "the map gets so big it needs its own map"
+    ],
+    "topics": [
+      "debug*",
+      "trace*",
+      "stack trace*",
+      "call stack",
+      "step through",
+      "breakpoint*",
+      "nested",
+      "recursi*",
+      "deep dive",
+      "rabbit hole",
+      "labyrinth",
+      "spelunk*"
+    ],
+    "series": [
+      "Wizardry: Proving Grounds of the Mad Overlord (1981)",
+      "Phantasy Star (1987)",
+      "Ultima series (1981-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Dungeon_Crawling",
+      "https://en.wikipedia.org/wiki/Phantasy_Star_(video_game)"
+    ],
+    "suits": [
+      "M05",
+      "M02",
+      "M03",
+      "M14",
+      "M28",
+      "M16"
+    ]
+  },
+  {
+    "id": "final-dungeon",
+    "name": "The very definitely final dungeon",
+    "what": "A spiked fortress floats above the world under a red sky, full of the hardest monsters and the best treasure, behind a door that screams endgame.",
+    "cues": [
+      "a floating spiked fortress in a red sky",
+      "an airship approaching",
+      "a heavy door covered in ominous runes",
+      "the party in their best gear"
+    ],
+    "jokeHandles": [
+      "panel 1, the party leaves one potion in town 'for next time'; last panel, the door seals behind them in the final dungeon, because it's the release freeze",
+      "the warrior says this must be the last dungeon, and the cryptic old man replies, dry, 'there's always a final final one'",
+      "the final dungeon has a save point every two steps, like the release checklist",
+      "halfway through they find a shop selling the best gear in the game, and one potion for ten gold"
+    ],
+    "topics": [
+      "final",
+      "release candidate",
+      "rc",
+      "go-live",
+      "cutover",
+      "code freeze",
+      "freeze",
+      "endgame",
+      "last mile",
+      "finish*",
+      "wrap up",
+      "launch*"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Chrono Trigger (1995)",
+      "Dragon Quest series (1986-)",
+      "EarthBound (1994)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Final_Dungeon"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M27",
+      "P22",
+      "P24",
+      "M05"
+    ]
+  },
+  {
+    "id": "bonus-boss",
+    "name": "The optional superboss",
+    "what": "Hidden in a corner of the map is a boss far stronger than the final one, guarding nothing but bragging rights.",
+    "cues": [
+      "a hidden cave behind a glowing seal",
+      "a colossal monster in a dark arena",
+      "the party at level 99",
+      "a tiny reward chest"
+    ],
+    "jokeHandles": [
+      "panel 1, a faint glowing seal sits in a forgotten corner of the map; last panel, the party beats the superboss and wins a tiny trophy reading 'strict mode enabled'",
+      "the superboss takes three hours, and the monk asks, dry, what it was guarding; the answer is 'an edge case'",
+      "the superboss has more health than the rest of the game combined",
+      "the party beats it and nobody believes them without a screenshot"
+    ],
+    "topics": [
+      "optional",
+      "stretch goal*",
+      "nice to have",
+      "edge case*",
+      "strict*",
+      "hard mode",
+      "extra",
+      "bonus",
+      "enhancement*",
+      "gold-plat*",
+      "challenge",
+      "polish*"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Super Mario RPG (1996)",
+      "Chrono Trigger (1995)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bonus_Boss"
+    ],
+    "suits": [
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M17",
+      "M19"
+    ]
+  },
+  {
+    "id": "recurring-boss",
+    "name": "The boss who keeps coming back",
+    "what": "The same boastful villain turns up again and again across the quest, beaten every time and vowing revenge every time.",
+    "cues": [
+      "the same villain bursting in through a wall",
+      "the heroes sighing in unison",
+      "a tally of his previous defeats chalked on a rock",
+      "the villain shaking his fist as he flees"
+    ],
+    "jokeHandles": [
+      "panel 1, the villain leaves shouting that he'll be back; last panel, he is back, in the next PR, with the same bug and a new hat",
+      "he bursts in again, and the warrior says, dry, 'reopened'",
+      "the villain starts introducing himself with his defeat count",
+      "eventually he joins the party because it's easier"
+    ],
+    "topics": [
+      "regression*",
+      "recur*",
+      "reopen*",
+      "re-open*",
+      "again",
+      "comes back",
+      "back again",
+      "resurfac*",
+      "same bug",
+      "persistent",
+      "haunt*",
+      "repeated"
+    ],
+    "series": [
+      "Final Fantasy V (1992)",
+      "Final Fantasy VI (1994)",
+      "Mega Man 3 (1990)",
+      "The Legend of Zelda series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Recurring_Boss",
+      "https://en.wikipedia.org/wiki/Characters_of_Final_Fantasy_V"
+    ],
+    "suits": [
+      "N27",
+      "P03",
+      "N06",
+      "N16",
+      "N29",
+      "P40",
+      "M05"
+    ]
+  },
+  {
+    "id": "bag-of-spilling",
+    "name": "Back to level 1 in the sequel",
+    "what": "The hero saved the world at level 99 with the legendary sword, and the sequel starts him at level 1 with a stick.",
+    "cues": [
+      "the hero in plain clothes holding a stick",
+      "a faded portrait of himself in legendary armor",
+      "a tiny level '1' over his head",
+      "an empty weapon rack"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero proudly hangs his legendary armor on the wall; last panel, the sequel begins and the wall is bare, because the new environment has none of the old config",
+      "the hero asks where his sword went, and the king says, dry, 'it didn't carry over'",
+      "he finds the legendary sword in the first dungeon, priced at 9,999 gold",
+      "the sidekick still has everything, because she was on a different branch"
+    ],
+    "topics": [
+      "fresh clone",
+      "from scratch",
+      "clean slate",
+      "rewrit*",
+      "default*",
+      "reset to default*",
+      "lost state",
+      "wipe*",
+      "new environment",
+      "fresh environment",
+      "reinstall*",
+      "rebuild*"
+    ],
+    "series": [
+      "Super Metroid (1994)",
+      "Castlevania series (1986-)",
+      "The Legend of Zelda series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Bag_of_Spilling"
+    ],
+    "suits": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N01"
+    ]
+  },
+  {
+    "id": "money-for-nothing",
+    "name": "Too much gold and nothing to buy",
+    "what": "By the end the party carries a mountain of gold and there is nothing left in any shop worth buying.",
+    "cues": [
+      "the party sitting on a hill of coins",
+      "a shopkeeper beside an empty shelf",
+      "a gold counter stuck at all nines",
+      "a single potion for sale"
+    ],
+    "jokeHandles": [
+      "panel 1, the hero refuses to spend ten gold on a map; last panel, he has 9,999,999 gold, he is lost, and the only shop sells maps",
+      "the treasurer says they have unlimited gold, and the shopkeeper says, dry, 'and nothing to spend it on'",
+      "the party books every inn room in the kingdom just to use up the budget",
+      "the gold counter maxes out and rolls over to zero"
+    ],
+    "topics": [
+      "budget*",
+      "quota*",
+      "capacity",
+      "headroom",
+      "over-provision*",
+      "idle",
+      "surplus",
+      "leftover*",
+      "free tier",
+      "spend*",
+      "cost*",
+      "overflow*"
+    ],
+    "series": [
+      "Final Fantasy series (1987-)",
+      "Dragon Quest series (1986-)",
+      "The Legend of Zelda series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Money_for_Nothing",
+      "https://allthetropes.org/wiki/Cap"
+    ],
+    "suits": [
+      "N07",
+      "N01",
+      "M16"
+    ]
+  },
+  {
+    "id": "cryptic-hint",
+    "name": "The cryptic villager hint",
+    "what": "The only clue to the next step is one villager's single strange sentence, and solving it takes a thick strategy guide.",
+    "cues": [
+      "a hooded villager whispering from a doorway",
+      "the hero scribbling on a scroll",
+      "a cryptic sentence in a speech balloon",
+      "a thick strategy book glowing on a stand"
+    ],
+    "jokeHandles": [
+      "panel 1, a villager mumbles to kneel by the lake with the red crystal; last panel, the hero does exactly that and the error message finally makes sense, because it was a docs page",
+      "the hero asks what the hint means, and the villager says, dry, 'see the wiki'",
+      "the hint is written in a language that only exists in the error logs",
+      "every villager gives the same hint, and it's the wrong hint"
+    ],
+    "topics": [
+      "docs",
+      "documentation",
+      "readme",
+      "error message*",
+      "unclear",
+      "cryptic",
+      "confusing",
+      "undocumented",
+      "help text",
+      "hint*",
+      "faq",
+      "wiki"
+    ],
+    "series": [
+      "Castlevania II: Simon's Quest (1987)",
+      "The Legend of Zelda (1986)",
+      "Zelda II: The Adventure of Link (1987)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Guide_Dang_It",
+      "https://legendsoflocalization.com/?p=553",
+      "https://zeldawiki.wiki/wiki/Old_Man"
+    ],
+    "suits": [
+      "N02",
+      "N04",
+      "N01",
+      "N03",
+      "M01",
+      "M02",
+      "M03",
+      "M04"
+    ]
+  },
+  {
+    "id": "fetch-quest",
+    "name": "The fetch quest chain",
+    "what": "The king needs a crown, the crown needs a jeweler, the jeweler needs a hammer, the hammer is in a cave, and nobody remembers what the crown was for.",
+    "cues": [
+      "the hero holding a long list of errands",
+      "arrows looping between villagers",
+      "a pile of traded oddments",
+      "the king tapping his foot on the throne"
+    ],
+    "jokeHandles": [
+      "panel 1, the king asks for a single crown; last panel, after twelve trades the hero hands it over and the king says the ticket was closed as a duplicate",
+      "the jeweler asks for a hammer, and the hero says, dry, 'this is a dependency chain'",
+      "the hero trades a fish for a ladder for a note for a hat, like the wrappers around the wrappers",
+      "the last item in the chain is the item he started with"
+    ],
+    "topics": [
+      "yak shav*",
+      "side quest*",
+      "chain*",
+      "scope creep",
+      "errand*",
+      "wrapper*",
+      "adapter*",
+      "glue code",
+      "plumbing",
+      "tangent*",
+      "detour*",
+      "sub-task*"
+    ],
+    "series": [
+      "The Legend of Zelda: Link's Awakening (1993)",
+      "Chrono Trigger (1995)",
+      "Dragon Quest series (1986-)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fetch_Quest",
+      "https://allthetropes.org/wiki/Trading_Sequence"
+    ],
+    "suits": [
+      "N01",
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "N07"
+    ]
+  },
+  {
+    "id": "sequence-break",
+    "name": "Skipping half the dungeon",
+    "what": "A clever player squeezes past the wall the designers meant to block, skips half the game and turns up at the boss early with the wrong items.",
+    "cues": [
+      "the hero squeezing through a gap at the top of a wall",
+      "a big 'NOT YET' sign left behind",
+      "the boss looking startled",
+      "a stopwatch"
+    ],
+    "jokeHandles": [
+      "panel 1, a tiny gap is drawn at the top of a castle wall; last panel, the speedy thief slips through it and reaches the boss before the guards have even loaded, like skipping CI",
+      "the boss sees them early and says, dry, 'you weren't supposed to have the permissions for this yet'",
+      "the party skips to the end and then has to walk all the way back for the key",
+      "the designers patch the gap with a polite sign reading 'please don't'"
+    ],
+    "topics": [
+      "skip*",
+      "bypass*",
+      "cut corner*",
+      "workaround*",
+      "hack*",
+      "out of order",
+      "early access",
+      "race condition*",
+      "order of operations",
+      "sequenc*",
+      "step skipped",
+      "short-circuit*"
+    ],
+    "series": [
+      "Super Metroid (1994)",
+      "The Legend of Zelda series (1986-)",
+      "Pokemon Red and Blue (1996)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Sequence_Breaking",
+      "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
+    ],
+    "suits": [
+      "M16",
+      "N06",
+      "N16",
+      "N29",
+      "P40"
+    ]
+  }
+]

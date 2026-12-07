@@ -1,0 +1,2527 @@
+[
+  {
+    "id": "mg-001",
+    "name": "The punishment speech",
+    "allusion": "Before a single blow lands, the heroine strikes a pose on a rooftop, recites her full title and vows to punish the villain in the name of a heavenly body ('In the name of the build server, I'll punish you!').",
+    "cues": [
+      "Heroine pointing straight at the villain mid-pose",
+      "A huge glowing crescent behind her",
+      "The monster sweating through the whole speech"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/In_the_Name_of_the_Moon"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ],
+    "priority": 98
+  },
+  {
+    "id": "mg-002",
+    "name": "The ribbon-and-light transformation",
+    "allusion": "The heroine raises a jewelled brooch, shouts her power-up phrase and spins through ribbons, sparkles and light until she lands in full uniform, one long sequence the whole audience knows by heart.",
+    "cues": [
+      "A brooch held high, bursting with light",
+      "Ribbons spiralling around a spinning silhouette",
+      "A final pose against a starry backdrop"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Transformation_Sequence"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P29",
+      "P30",
+      "N07",
+      "N11",
+      "N25"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "mg-003",
+    "name": "My job here is done",
+    "allusion": "A caped, masked gentleman sweeps in, offers a few stirring words from a rooftop while the heroine does all the fighting, then departs claiming the victory ('My job here is done.' 'But you didn't do anything!').",
+    "cues": [
+      "A caped figure turning away with a flourish",
+      "The heroine pointing at him, outraged",
+      "A defeated monster she beat on her own"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/my-job-here-is-done-but-you-didnt-do-anything"
+    },
+    "suits": [
+      "P11",
+      "N13",
+      "M01",
+      "P02",
+      "M26",
+      "P07",
+      "P36"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "mg-004",
+    "name": "The rose at the monster's feet",
+    "allusion": "Just as the heroine is cornered, a single rose thuds point-first into the pavement between her and the monster, and a mysterious voice from a lamp post begins a speech about courage.",
+    "cues": [
+      "A long-stemmed rose stuck upright in the ground",
+      "A shadowy caped silhouette on a lamp post",
+      "Monster and heroine both looking up, startled"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Tuxedo_Mask"
+    },
+    "suits": [
+      "P11",
+      "N13",
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "M26",
+      "P07",
+      "P23"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "mg-005",
+    "name": "Laughing at the posted grades",
+    "allusion": "Two heroines stand before the grades pinned up outside the classroom, agree that next time they might actually try studying, and laugh nervously together ('Next sprint we'll write the tests. Ha ha.').",
+    "cues": [
+      "A ranking sheet pinned to a hallway board",
+      "Two girls with frozen awkward grins",
+      "Big sweat drops beside both heads"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/laughing-sailor-moon"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "mg-006",
+    "name": "Everyone redraws the same frame",
+    "allusion": "A heroine knocked to the ground looks up with welling, betrayed eyes, and thousands of artists redraw that one frame in their own styles ('Every team redraws the same architecture diagram').",
+    "cues": [
+      "A heroine looking up from the ground, eyes brimming",
+      "A wall of the same pose in a dozen art styles",
+      "An artist's tablet with the frame half redrawn"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/sailor-moon-redraw"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "mg-007",
+    "name": "The pink tint was never intended",
+    "allusion": "Fans argue whether an old show's dreamy pink colour cast was artistic vision or just faded film stock ('It isn't a design choice, it's bit rot').",
+    "cues": [
+      "Two screens side by side, one washed pink, one restored",
+      "A fan jabbing a finger at the pink one",
+      "A film can with a peeling label"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/sailor-moon-pink-tint"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "mg-008",
+    "name": "The candid burger photo",
+    "allusion": "A hand holds up a candid snapshot of the studious teammate caught mid-bite of an enormous hamburger, and the internet redraws it endlessly.",
+    "cues": [
+      "A hand holding a small printed photo",
+      "A bookish girl mid-bite of a towering burger",
+      "Her startled sideways glance at the camera"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/sailor-mercury-eating-a-burger"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "mg-009",
+    "name": "The lost overseas pilot",
+    "allusion": "A rejected overseas pilot remade the heroines as live-action teens who turn into cartoons, vanished for decades, and resurfaced from a fan's old tape ('the rewrite nobody asked for, recovered from backup').",
+    "cues": [
+      "A grainy camcorder recording of a convention screen",
+      "Live-action teens beside cartoon versions of themselves",
+      "A dusty video tape labelled 'pilot'"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/toon-makers-sailor-moon-saban-sailor-moon"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "P22",
+      "N10",
+      "N23"
+    ],
+    "priority": 57
+  },
+  {
+    "id": "mg-010",
+    "name": "The cat with the moon mark",
+    "allusion": "A talking black cat with a moon mark on her brow wakes a crybaby schoolgirl, informs her she is a destined warrior and hands her a brooch before breakfast ('Congratulations, you're on call now').",
+    "cues": [
+      "A small black cat with a glowing moon mark",
+      "A brooch offered in its paw",
+      "A sleepy girl sitting bolt upright in bed"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Luna_(Sailor_Moon)"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "mg-011",
+    "name": "Every teammate has her own colour",
+    "allusion": "Five heroines line up, each in her own colour and element, so anyone can tell who's who from across the street, until two of them turn up in the same shade.",
+    "cues": [
+      "Five silhouettes in five bold colours",
+      "Element symbols floating above each one",
+      "A bystander squinting at two matching outfits"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Color-Coded_Characters"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P20",
+      "P40",
+      "P41",
+      "N18"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "mg-012",
+    "name": "The pocket supercomputer",
+    "allusion": "Mid-battle, the brainy teammate pulls out a tiny computer, taps for three seconds and announces the monster's exact weak point while the others hold it off ('Found it: line 212').",
+    "cues": [
+      "A girl typing furiously on a small handheld computer",
+      "A glowing target circle on the monster's back",
+      "Teammates holding the monster back"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sailor_Mercury"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "M01",
+      "M09",
+      "M14",
+      "M27"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "mg-013",
+    "name": "Evil spirit, begone",
+    "allusion": "The shrine-maiden teammate slaps a paper charm onto a monster's forehead with a fierce shout, and it freezes rigid on the spot ('Bug, begone!').",
+    "cues": [
+      "A paper talisman stuck to a monster's forehead",
+      "Two fingers raised in a fierce stance",
+      "The monster frozen mid-lunge"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sailor_Mars"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "M01",
+      "M09",
+      "M14",
+      "M27"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "mg-014",
+    "name": "The villains open a shop",
+    "allusion": "Every week the villains open a new boutique, gym or jewellery store whose irresistible special offer secretly drains the customers' energy ('Free tier, unlimited! ...it drains your battery').",
+    "cues": [
+      "A glittering shop sign reading GRAND OPENING",
+      "A queue of customers looking exhausted",
+      "A smirking shopkeeper with a glowing jar of energy"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Dark_Kingdom"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "mg-015",
+    "name": "The finisher that heals",
+    "allusion": "The leader's finishing spell doesn't destroy anything: a wave of sparkles washes over the monster and turns it back into the ordinary person it was ('Don't delete it, revert it').",
+    "cues": [
+      "A wand pouring out a wave of sparkles",
+      "A monster dissolving back into a dazed bus driver",
+      "Floating hearts and crescents everywhere"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Sailor_Moon_(TV_series)"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "mg-016",
+    "name": "Fighting evil by moonlight",
+    "allusion": "The overseas theme song promises the heroine fights evil by moonlight and wins the day by daylight, belted out over every opening ('Fixing bugs by moonlight, shipping them by daylight').",
+    "cues": [
+      "A heroine silhouetted against a giant full moon",
+      "A sunrise breaking over the city behind her",
+      "Musical notes swirling across the sky"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Moonlight_Densetsu"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M24",
+      "M28",
+      "M30",
+      "P03",
+      "P18"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "mg-017",
+    "name": "Key that hides the power, release!",
+    "allusion": "The heroine holds out a little key on a chain, chants a vow to the power sealed inside, and it stretches into a full-size staff ('Key that hides the power of production... release!').",
+    "cues": [
+      "A small key pendant glowing on a chain",
+      "A magic circle spinning under her feet",
+      "The key lengthening into a tall staff"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Cardcaptor_Sakura"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "mg-018",
+    "name": "The dumbfounded 'hoeee'",
+    "allusion": "Whenever something baffling happens, the heroine lets out a long, bewildered 'hoeee?' instead of an actual word, especially when she's late.",
+    "cues": [
+      "A girl with a giant question mark above her head",
+      "A wobbly speech balloon with a long drawn-out sound",
+      "A clock showing she's very late"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Cardcaptor_Sakura"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M23",
+      "P06"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "mg-019",
+    "name": "The invincible spell",
+    "allusion": "Before every hard moment the heroine repeats her 'invincible spell', a simple promise that everything will surely be all right ('It'll definitely be fine,' said before every deploy).",
+    "cues": [
+      "A girl clasping her hands with a determined smile",
+      "A huge storm of trouble looming behind her",
+      "Tiny sparkles of resolve around her face"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Sakura_Kinomoto"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08"
+    ],
+    "priority": 81
+  },
+  {
+    "id": "mg-020",
+    "name": "A new costume every episode",
+    "allusion": "The heroine's best friend sews her a brand-new battle outfit for every single episode and films every fight on her camcorder, glowing with pride.",
+    "cues": [
+      "A beaming friend holding up a fresh outfit on a hanger",
+      "A camcorder pointed at the fight",
+      "A rack of dozens of past costumes"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cardcaptor_Sakura_characters"
+    },
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M01",
+      "P02"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "mg-021",
+    "name": "The plush guardian's true form",
+    "allusion": "The mascot looks like a winged stuffed toy who lives on pudding and video games, until its seal breaks and it becomes a towering winged lion ('It's a tiny utility... with a huge dependency tree').",
+    "cues": [
+      "A plush-sized winged mascot holding a game controller",
+      "The same creature's huge winged-lion shadow on the wall",
+      "A dropped pudding cup"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Sleep_Mode_Size"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ],
+    "priority": 83
+  },
+  {
+    "id": "mg-022",
+    "name": "Recapture every card",
+    "allusion": "The heroine accidentally scatters a whole book of magic cards across town, and every week one of them causes the strange incident she has to catch and seal.",
+    "cues": [
+      "Dozens of glowing cards fluttering out of an open book",
+      "A town where it's raining indoors",
+      "The heroine chasing one card with a staff"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Gotta_Catch_Them_All"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "M06",
+      "M07",
+      "M16"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "mg-023",
+    "name": "The final judgment",
+    "allusion": "Once every card is caught, a silent guardian appears to test whether the new owner is worthy, and the whole season rides on one exam ('All tests green. Now: final review').",
+    "cues": [
+      "A tall winged guardian floating above a rooftop",
+      "The heroine gripping her staff, nervous",
+      "A circle of captured cards glowing around her"
+    ],
+    "series": "Cardcaptor Sakura",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cardcaptor_Sakura_characters"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P22",
+      "P36",
+      "N10",
+      "N12",
+      "N23"
+    ],
+    "priority": 63
+  },
+  {
+    "id": "mg-024",
+    "name": "The ten-year-old pop idol",
+    "allusion": "A ten-year-old waves a magic wand, becomes a sixteen-year-old pop idol, and has to keep both lives from colliding at the stage door ('Staging looks exactly like prod, only older').",
+    "cues": [
+      "A small girl and her taller idol self in the same mirror",
+      "A stage door with a crowd of fans",
+      "A sparkling wand half hidden behind her back"
+    ],
+    "series": "Creamy Mami, the Magic Angel",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Older_Alter_Ego"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "mg-025",
+    "name": "The cats called Positive and Negative",
+    "allusion": "Two little cats, one named for positive and one for negative, trail the idol everywhere to keep watch over her magic ('one positive test, one negative test').",
+    "cues": [
+      "Two small cats, one light and one dark",
+      "Each sitting on one of the idol's shoulders",
+      "Tiny plus and minus signs above them"
+    ],
+    "series": "Creamy Mami, the Magic Angel",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Creamy_Mami,_the_Magic_Angel"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P15",
+      "P27"
+    ],
+    "priority": 61
+  },
+  {
+    "id": "mg-026",
+    "name": "Magic on a one-year loan",
+    "allusion": "The wand's magic comes with a hard expiry date, and the finale is the day the one-year loan runs out ('the token expires at midnight').",
+    "cues": [
+      "A calendar with the last day circled in red",
+      "A wand flickering out",
+      "The idol taking a final bow"
+    ],
+    "series": "Creamy Mami, the Magic Angel",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Creamy_Mami,_the_Magic_Angel"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29"
+    ],
+    "priority": 59
+  },
+  {
+    "id": "mg-027",
+    "name": "A grown-up for every job",
+    "allusion": "The little princess turns into a grown-up version of herself with whatever profession the day's problem needs, from nurse to pilot to detective ('Today she's a database administrator').",
+    "cues": [
+      "A small girl twirling into a tall grown-up silhouette",
+      "A rack of uniforms: nurse, pilot, detective",
+      "A wand shaped like a star"
+    ],
+    "series": "Magical Princess Minky Momo",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Magical_Princess_Minky_Momo"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "N05"
+    ],
+    "priority": 65
+  },
+  {
+    "id": "mg-028",
+    "name": "The witch turned into a frog blob",
+    "allusion": "A girl blurts out 'You're a witch!' at a shopkeeper, and by witch law the old woman instantly turns into a small green frog-like blob who now has to train her ('Whoever finds the bug owns the bug').",
+    "cues": [
+      "A girl pointing in shock across a shop counter",
+      "A tiny green blob in a witch's hat",
+      "A shop full of odd magical trinkets"
+    ],
+    "series": "Ojamajo Doremi",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ojamajo_Doremi"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P22",
+      "P28",
+      "N10",
+      "N23"
+    ],
+    "priority": 75
+  },
+  {
+    "id": "mg-029",
+    "name": "The unluckiest girl in the world",
+    "allusion": "Whenever anything goes wrong, the heroine wails that she is the unluckiest girl in the whole world ('the unluckiest on-call engineer in the whole world').",
+    "cues": [
+      "A girl on her knees, arms flung up to the sky",
+      "A dropped ice cream and a puddle",
+      "A dark cloud raining only on her"
+    ],
+    "series": "Ojamajo Doremi",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Ojamajo_Doremi"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M23",
+      "P06"
+    ],
+    "priority": 69
+  },
+  {
+    "id": "mg-030",
+    "name": "The spell nobody can say twice",
+    "allusion": "An apprentice witch's spell is a long string of bouncy nonsense syllables that has to be said perfectly every time ('pirika... pipeline... popolina... prod!').",
+    "cues": [
+      "A little witch waving a toy-like wand",
+      "A long wavy speech balloon of syllables",
+      "A spell going off in a puff of confetti"
+    ],
+    "series": "Ojamajo Doremi",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://allthetropes.org/wiki/Magical_Incantation"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P20",
+      "P40",
+      "P41",
+      "N18",
+      "N26",
+      "N27"
+    ],
+    "priority": 67
+  },
+  {
+    "id": "mg-031",
+    "name": "The opening song everyone remixes",
+    "allusion": "A witch-school show's bouncy opening theme becomes the backing track for thousands of fan remix videos, each sillier than the last.",
+    "cues": [
+      "A row of tiny witches dancing in a line",
+      "Video thumbnails tiled across a screen",
+      "Musical notes bouncing like confetti"
+    ],
+    "series": "Ojamajo Doremi",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/ojamajo-carnival"
+    },
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M01",
+      "P02"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "mg-032",
+    "name": "The baby you're required to raise",
+    "allusion": "Because they witnessed a magical baby's birth, witch law makes the apprentices her parents, and the season becomes nappies plus health exams ('You touched it, you maintain it').",
+    "cues": [
+      "Three little witches hovering over a cradle",
+      "A baby with a tiny crown",
+      "A clipboard of health checkups"
+    ],
+    "series": "Ojamajo Doremi",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Ojamajo_Doremi"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P17"
+    ],
+    "priority": 54
+  },
+  {
+    "id": "mg-033",
+    "name": "Summoned from the observation deck",
+    "allusion": "Three girls from three different schools, all on a field trip to the city's tall tower, are pulled by a voice through the glass into another world.",
+    "cues": [
+      "Three girls in three different school uniforms",
+      "A tower observation deck window glowing",
+      "A swirl of light pulling them through"
+    ],
+    "series": "Magic Knight Rayearth",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P20",
+      "P40",
+      "P41",
+      "N18",
+      "N26",
+      "N27"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "mg-034",
+    "name": "The fluffball with one word",
+    "allusion": "A round, white fluffball guide can only say one cheerful syllable, yet keeps producing tents, food and answers out of nowhere ('It says the build is fine').",
+    "cues": [
+      "A round fluffy creature with a jewel on its brow",
+      "A whole tent popping out beside it",
+      "Three girls staring in disbelief"
+    ],
+    "series": "Magic Knight Rayearth",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Magic_Knight_Rayearth_characters"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M12",
+      "P15",
+      "N05"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "mg-035",
+    "name": "The chorus on the spiral stairs",
+    "allusion": "Every duel begins with the heroine climbing an endless spiral staircase while a thundering choir chants a strange apocalyptic hymn ('Absolute... deployment... apocalypse!').",
+    "cues": [
+      "A spiral staircase winding up into the sky",
+      "A lone girl climbing with a sword at her side",
+      "Giant musical notes and a dark choir silhouette"
+    ],
+    "series": "Revolutionary Girl Utena",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Revolutionary_Girl_Utena"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "mg-036",
+    "name": "The shadow-puppet chorus",
+    "allusion": "Three shadow-puppet girls stage a bizarre little play on a screen that comments on the episode in riddles ('I wonder, I wonder, do you know... what this commit does?').",
+    "cues": [
+      "Black cut-out silhouettes on a glowing screen",
+      "A cardboard sun and moon on sticks",
+      "A riddle lettered in a speech balloon"
+    ],
+    "series": "Revolutionary Girl Utena",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Revolutionary_Girl_Utena_characters"
+    },
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "mg-037",
+    "name": "The girl who would be the prince",
+    "allusion": "Instead of waiting to be rescued, the heroine decides she will be the noble prince herself, and duels in a princely jacket to prove it.",
+    "cues": [
+      "A girl in a princely jacket raising a sword",
+      "A rose tucked in her jacket lapel",
+      "Admiring classmates on the sidelines"
+    ],
+    "series": "Revolutionary Girl Utena",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Revolutionary_Girl_Utena_characters"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M23",
+      "P06"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "mg-038",
+    "name": "The cowbell of happiness",
+    "allusion": "A haughty student starts wearing a cowbell around her neck as the latest luxury fashion, and the whole school copies her ('the deprecated package everyone installed').",
+    "cues": [
+      "A proud girl jingling a big cowbell",
+      "A hallway of students all wearing cowbells",
+      "One bewildered teacher"
+    ],
+    "series": "Revolutionary Girl Utena",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Revolutionary_Girl_Utena_episodes"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P25",
+      "N08",
+      "P08"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "mg-039",
+    "name": "Break the shell",
+    "allusion": "The student council recites a solemn creed that the chick must break the egg's shell or never be born ('If it cannot break out of its legacy code, the project will never ship').",
+    "cues": [
+      "A giant cracked egg",
+      "Students in a row on a high balcony",
+      "Feathers drifting down"
+    ],
+    "series": "Revolutionary Girl Utena",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Revolutionary_Girl_Utena"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "mg-040",
+    "name": "The phantom thief's calling card",
+    "allusion": "A magical phantom thief always sends a calling card announcing exactly what she'll take and when, and still slips away ('Notice: removing this API Friday, 8 pm').",
+    "cues": [
+      "A card pinned to a door with a ribbon",
+      "A caped thief leaping across rooftops",
+      "Police spotlights sweeping a museum"
+    ],
+    "series": "Saint Tail",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Saint_Tail"
+    },
+    "suits": [
+      "P11",
+      "N13",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "N04"
+    ],
+    "priority": 57
+  },
+  {
+    "id": "mg-041",
+    "name": "The antivirus magical girl",
+    "allusion": "A clumsy schoolgirl logs into the city's computer network and transforms into antivirus software, fighting viruses with magic that only works inside the net.",
+    "cues": [
+      "A girl in a glowing suit inside a grid of data",
+      "A blobby virus monster made of pixels",
+      "A school computer room in the real world"
+    ],
+    "series": "Corrector Yui",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Corrector_Yui"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "N05"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "mg-042",
+    "name": "The best friend is the rival",
+    "allusion": "The heroine's sweet best friend is secretly the rival magical girl she fights every week, and neither of them has worked it out ('your pair is the one blocking your PR').",
+    "cues": [
+      "Two friends sharing lunch on a bench",
+      "The same two as rival heroines mid-duel",
+      "A mascot facepalming between them"
+    ],
+    "series": "Magical Girl Pretty Sammy",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Magical_Girl_Pretty_Sammy"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P25",
+      "N08",
+      "P08"
+    ],
+    "priority": 55
+  },
+  {
+    "id": "mg-043",
+    "name": "The pig in a cape",
+    "allusion": "Instead of becoming a glamorous frilly heroine, the girl transforms into a superpowered flying pig in a cape, and saves the day anyway.",
+    "cues": [
+      "A round pig in a cape flying over the city",
+      "A rescued bus held over its head",
+      "Onlookers cheering, baffled"
+    ],
+    "series": "Ai to Yuki no Pig Girl Tonde Burin",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Magical_Girl"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "P39"
+    ],
+    "priority": 53
+  },
+  {
+    "id": "mg-044",
+    "name": "Late for school with toast",
+    "allusion": "The heroine sprints to school with a slice of toast in her mouth and crashes into a stranger at the corner, who turns out to be the start of the whole plot ('ran to stand-up with toast, collided with the new hire').",
+    "cues": [
+      "A girl running with toast clamped in her mouth",
+      "A street corner and a collision burst",
+      "A school gate and a clock"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Late_for_School"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "N04"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "mg-045",
+    "name": "Wake up, go to school, save the world",
+    "allusion": "The heroine saves the city from a monster at midnight and still has to hand in her homework at eight the next morning, asleep in class with her head on her textbook.",
+    "cues": [
+      "A girl asleep in class, face down on her open textbook",
+      "Homework with a scorch mark on it",
+      "A teacher tapping a ruler"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Wake_Up,_Go_to_School,_Save_the_World"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "N09",
+      "N16"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "mg-046",
+    "name": "The same transformation every week",
+    "allusion": "Every episode replays the identical transformation footage frame for frame, and fans can mouth along to every spin ('the same forty-second boot log every run').",
+    "cues": [
+      "A film strip with identical frames",
+      "A heroine mid-spin, ribbons flying",
+      "A viewer mouthing the words on the couch"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Stock_Footage"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M22",
+      "P10",
+      "N02",
+      "N06",
+      "N12",
+      "N15",
+      "N20",
+      "N21",
+      "N22"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "mg-047",
+    "name": "The villain waits politely",
+    "allusion": "The villain stands perfectly still through the heroine's entire long transformation instead of attacking, then finally makes his move once she has posed.",
+    "cues": [
+      "A heroine mid-transformation in a column of light",
+      "A monster checking a wristwatch",
+      "Tapping foot and a speech balloon of dots"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Transformation_Is_a_Free_Action"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "P02",
+      "P39"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "mg-048",
+    "name": "The monster of the week",
+    "allusion": "Each episode the villains turn one ordinary thing into a giant monster (a mailbox, a camera, a jewellery display) for the heroines to beat before the credits.",
+    "cues": [
+      "A giant mailbox with arms and angry eyes",
+      "Heroines in a line facing it",
+      "A city street with toppled bins"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Monster_of_the_Week"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "P02",
+      "P39"
+    ],
+    "priority": 81
+  },
+  {
+    "id": "mg-049",
+    "name": "The friend who never notices",
+    "allusion": "The heroine's ordinary best friend is rescued by the masked warrior every other week and never once suspects it's the girl sitting next to her in class.",
+    "cues": [
+      "A friend gushing about the mysterious warrior",
+      "The heroine sweating beside her, nodding",
+      "A newspaper photo of the warrior"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Muggle_Best_Friend"
+    },
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M01",
+      "P02",
+      "N09",
+      "N16"
+    ],
+    "priority": 71
+  },
+  {
+    "id": "mg-050",
+    "name": "The talking-animal mentor",
+    "allusion": "A small talking animal recruits the heroine, explains the whole cosmic war and somehow never fights a single battle itself ('the senior engineer who only reviews').",
+    "cues": [
+      "A tiny animal lecturing from a cushion in its hideout",
+      "A huge chart of the enemy behind it",
+      "The heroine taking notes, overwhelmed"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Mentor_Mascot"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M05",
+      "M10",
+      "M11",
+      "M20"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "mg-051",
+    "name": "Every upgrade adds more frills",
+    "allusion": "Each power-up season adds more ribbons, wings, bows and layers to the costume until the heroine can barely fit through a door.",
+    "cues": [
+      "A heroine with towering ribbons and wings",
+      "A doorway she's stuck in sideways",
+      "Her old plain costume on a hanger"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Frilly_Upgrade"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M22",
+      "P10",
+      "N01",
+      "N02",
+      "N06",
+      "N14",
+      "N15",
+      "N20",
+      "N21",
+      "N22"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "mg-052",
+    "name": "Last season's attack stops working",
+    "allusion": "At the start of each new season the old finishing attack suddenly bounces off every enemy, and the heroines need new items to win ('last year's API returns 410 Gone').",
+    "cues": [
+      "A beam bouncing harmlessly off a monster",
+      "A heroine staring at her old wand",
+      "A shiny new item glowing in the distance"
+    ],
+    "series": "Sailor Moon",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/So_Last_Season"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "P37"
+    ],
+    "priority": 63
+  },
+  {
+    "id": "mg-053",
+    "name": "Make a contract with me",
+    "allusion": "A small, smiling white creature with an unblinking face offers to grant any one wish if a girl signs a contract and becomes a magical girl, leaving out all the fine print ('Make a contract with me and join the on-call rota!').",
+    "cues": [
+      "A tiny white mascot with a fixed smile",
+      "A glowing contract held out, all tiny print",
+      "A girl hesitating, hand half raised"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/kyubey"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M01",
+      "P02",
+      "P34",
+      "N28"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "mg-054",
+    "name": "Being a magical girl is suffering",
+    "allusion": "A crudely drawn, deliberately misspelled retelling turns a dark magical girl tragedy into a deadpan, scribbled summary ('being on-call is suffering').",
+    "cues": [
+      "Wobbly stick-figure versions of the heroines",
+      "Misspelled captions in shaky lettering",
+      "A blank-faced mascot drawn as a blob"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/meduka-meguca-being-meguka-is-suffering"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P34",
+      "N28"
+    ],
+    "priority": 73
+  },
+  {
+    "id": "mg-055",
+    "name": "The hundredth retry",
+    "allusion": "A quiet transfer student has secretly relived the same month nearly a hundred times, resetting time with her shield whenever she fails to save her friend ('retry #94: still flaky').",
+    "cues": [
+      "A girl in black holding up a round shield with a clock face",
+      "Ghostly copies of the same scene stacked behind her",
+      "A calendar flipping back to day one"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Homura_Akemi"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P11",
+      "N13",
+      "P38",
+      "N04"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "mg-056",
+    "name": "The gem that clouds over",
+    "allusion": "Each heroine's power lives in a glowing gem that clouds over a little with every despairing moment, and it must be cleaned before it goes fully dark ('the memory leak you keep flushing').",
+    "cues": [
+      "A glowing egg-shaped gem held in a palm",
+      "Dark smoke swirling inside it",
+      "A worried mascot peering at it"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P34",
+      "N28"
+    ],
+    "priority": 71
+  },
+  {
+    "id": "mg-057",
+    "name": "The paper-collage lair",
+    "allusion": "The monster's lair is a dizzying paper-cutout collage of scissors, cakes, butterflies and scribbled runes that looks nothing like the rest of the show.",
+    "cues": [
+      "A cut-paper landscape of giant scissors and cakes",
+      "Scribbled rune signs on every surface",
+      "Heroines tiny in the middle of it"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "M15",
+      "P37",
+      "P38"
+    ],
+    "priority": 69
+  },
+  {
+    "id": "mg-058",
+    "name": "Episode three changes everything",
+    "allusion": "A cute magical girl show plays it sweet for two episodes, then the third reveals the genre was a trap all along ('works fine in dev; episode three is prod').",
+    "cues": [
+      "A sunny title card with hearts and stars",
+      "The same card torn to show darkness behind it",
+      "A smiling mascot who hasn't changed at all"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Puella_Magi_Madoka_Magica"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P17"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "mg-059",
+    "name": "She rewrote the rules of the universe",
+    "allusion": "With her one wish, the gentle heroine rewrites the laws of the whole universe and becomes a law of nature herself ('She didn't fix the bug; she rewrote the spec').",
+    "cues": [
+      "A girl with enormous flowing hair among galaxies",
+      "Glowing wings spread across the cosmos",
+      "A tiny planet cradled in her hands"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Madoka_Kaname"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M22",
+      "P10",
+      "N01",
+      "N02",
+      "N06",
+      "N14",
+      "N15",
+      "N20",
+      "N21",
+      "N22"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "mg-060",
+    "name": "Too bad, it was just me",
+    "allusion": "A post promises something exciting and instead reveals a grinning girl in glasses announcing 'Too bad, it was just me!' ('Expected the fix? Too bad, it's just a TODO').",
+    "cues": [
+      "A grinning girl in round glasses",
+      "A big 'too bad!' caption",
+      "A curtain pulled aside"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/glasses-sayaka-too-bad-it-was-just-me"
+    },
+    "suits": [
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "P01",
+      "P02",
+      "N09",
+      "N16"
+    ],
+    "priority": 52
+  },
+  {
+    "id": "mg-061",
+    "name": "The frightened faceplate",
+    "allusion": "An action figure's swappable frightened faceplate becomes a running joke as fans pose it in absurd everyday situations.",
+    "cues": [
+      "A small posable figure with a terrified face",
+      "It posed beside a laptop on a café table",
+      "A spare smiling faceplate lying beside it"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/frightened-madoka"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M19",
+      "P04",
+      "N01",
+      "N14",
+      "N26",
+      "N27"
+    ],
+    "priority": 50
+  },
+  {
+    "id": "mg-062",
+    "name": "Could she beat the martial artist?",
+    "allusion": "Forums argue endlessly whether a reality-rewriting magical girl beats the strongest martial artist ever drawn ('Which framework wins? She rewrote the runtime').",
+    "cues": [
+      "A tiny girl in a frilly dress facing a towering fighter",
+      "A forum thread scrolling forever",
+      "A scoreboard reading INFINITY vs INFINITY+1"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/goku-vs-madoka"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P05"
+    ],
+    "priority": 59
+  },
+  {
+    "id": "mg-063",
+    "name": "The cute head on robot limbs",
+    "allusion": "Hobbyists kitbash a cute magical girl figure's head and torso onto a robot kit's bulky macho arms and legs, and the hybrid becomes a fan favourite ('frontend from one repo, backend from another').",
+    "cues": [
+      "A small cute figure head on chunky robot limbs",
+      "A hobby table covered in spare parts",
+      "A grinning modeller holding up the result"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/madoka-titus"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M19",
+      "P04",
+      "P29",
+      "N11",
+      "N25"
+    ],
+    "priority": 56
+  },
+  {
+    "id": "mg-064",
+    "name": "Befriending by beam",
+    "allusion": "The heroine makes every new friend the same way: blasting them with an enormous pink beam until they agree to talk things over ('code review by befriending').",
+    "cues": [
+      "A girl aiming a staff that fires a huge pink beam",
+      "A dazed opponent in the smoke, smiling",
+      "A friendship heart drawn in the smoke"
+    ],
+    "series": "Magical Girl Lyrical Nanoha",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Defeat_Means_Friendship"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "P05"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "mg-065",
+    "name": "Fine, I'll be the devil",
+    "allusion": "When an opponent calls her a devil, the normally gentle heroine calmly agrees and says she'll do things her own way, then charges a blast ('Fine, I'll be the strict reviewer, then').",
+    "cues": [
+      "A calm, smiling girl with a glowing staff",
+      "An opponent backing away in alarm",
+      "Pink energy gathering into a sphere"
+    ],
+    "series": "Magical Girl Lyrical Nanoha",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/lyrical-nanoha"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M25",
+      "P26",
+      "N17",
+      "N19"
+    ],
+    "priority": 74
+  },
+  {
+    "id": "mg-066",
+    "name": "Stand by, ready",
+    "allusion": "The heroine's staff talks back in crisp, formal English, answering every command with a calm 'Stand by, ready' before she powers up ('All right, master. Deploying.').",
+    "cues": [
+      "A staff with a glowing gem speaking in a square balloon",
+      "A girl raising it overhead",
+      "A spinning magic circle of glyphs"
+    ],
+    "series": "Magical Girl Lyrical Nanoha",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Magical_Girl_Lyrical_Nanoha"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P31",
+      "N24"
+    ],
+    "priority": 76
+  },
+  {
+    "id": "mg-067",
+    "name": "The star built from leftovers",
+    "allusion": "The heroine gathers every scrap of stray magic floating over the battlefield into one gigantic pink star, then fires it all at once ('garbage collection, the big one').",
+    "cues": [
+      "Sparks streaming into a giant glowing star",
+      "A tiny girl with her staff pointed at it",
+      "The enemy looking up in horror"
+    ],
+    "series": "Magical Girl Lyrical Nanoha",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Magical_Girl_Lyrical_Nanoha"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "P37",
+      "P38"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "mg-068",
+    "name": "The magical girl gets a job",
+    "allusion": "The magical girl grows up into a combat instructor in an interdimensional navy, with ranks, squads and dawn drills, still in her magical outfit.",
+    "cues": [
+      "A grown woman in a magical coat on a parade ground",
+      "Recruits saluting in a row",
+      "A stopwatch held up as the recruits run one more lap"
+    ],
+    "series": "Magical Girl Lyrical Nanoha StrikerS",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Magical_Girl_Lyrical_Nanoha_Strikers"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M01",
+      "P02",
+      "P14",
+      "P28"
+    ],
+    "priority": 63
+  },
+  {
+    "id": "mg-069",
+    "name": "Frilly dresses, flying kicks",
+    "allusion": "Instead of wands and sparkles, the two heroines settle every fight with flying kicks and punches, like a martial-arts show in frilly dresses.",
+    "cues": [
+      "Two heroines in frilly dresses mid flying kick",
+      "A monster knocked back with an impact star",
+      "Torn-up pavement under their feet"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/subcultures/pretty-cure"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P13",
+      "P24",
+      "P32",
+      "P33",
+      "P35"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "mg-070",
+    "name": "Un-be-lie-va-ble!",
+    "allusion": "The sporty heroine's reaction to anything absurd is a long, exasperated 'Un-be-lie-va-ble!' ('Unbelievable! It passes on my machine!').",
+    "cues": [
+      "A sporty girl clutching her head",
+      "A giant wobbly speech balloon",
+      "A ridiculous monster in the background"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%A2%A8%E3%81%AA%E3%81%8E%E3%81%95"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "M01",
+      "P13",
+      "P24",
+      "P32",
+      "P33",
+      "P35"
+    ],
+    "priority": 67
+  },
+  {
+    "id": "mg-071",
+    "name": "Rock-paper-scissors with the viewer",
+    "allusion": "One heroine's introduction ends in a game of rock-paper-scissors thrown straight at the audience, and fans play along to see whether they won ('rock-paper-scissors decides who reviews').",
+    "cues": [
+      "A heroine thrusting her hand at the reader",
+      "Three icons: rock, paper, scissors",
+      "A tally of wins and losses"
+    ],
+    "series": "Smile PreCure!",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Smile_PreCure!"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "P05"
+    ],
+    "priority": 65
+  },
+  {
+    "id": "mg-072",
+    "name": "Everyone gets renamed overseas",
+    "allusion": "An overseas release renames every heroine, attack and mascot, trims episodes and repackages the show under a sparkly new title ('the big rename refactor').",
+    "cues": [
+      "Name tags crossed out and rewritten",
+      "A sparkly new logo stamped over an old one",
+      "A heroine squinting at her new name badge"
+    ],
+    "series": "Smile PreCure!",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Smile_PreCure!"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P31",
+      "N24"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "mg-073",
+    "name": "The audience lights",
+    "allusion": "At the movie's climax the heroines are in trouble and every kid in the theater waves a little glowing light to cheer them back to full power ('every reviewer hits approve at once').",
+    "cues": [
+      "A dark cinema full of tiny glowing lights",
+      "A heroine on screen rising up, glowing",
+      "A child waving a light stick"
+    ],
+    "series": "Pretty Cure All Stars",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Pretty_Cure_films"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M02",
+      "M08",
+      "P09",
+      "P19",
+      "N03"
+    ],
+    "priority": 77
+  },
+  {
+    "id": "mg-074",
+    "name": "Every heroine in one movie",
+    "allusion": "Every past team piles into one movie until the group pose is too big for the screen and sets a world record for most magical warriors in one film ('the monorepo merge').",
+    "cues": [
+      "Dozens of heroines crammed into one group pose",
+      "A record certificate in a frame",
+      "The edge of the frame bursting"
+    ],
+    "series": "Hug! Pretty Cure Futari wa Pretty Cure: All Stars Memories",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Hug!_Pretty_Cure_Futari_wa_Pretty_Cure:_All_Stars_Memories"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M19",
+      "P04",
+      "P29",
+      "P30",
+      "N07",
+      "N11",
+      "N25"
+    ],
+    "priority": 72
+  },
+  {
+    "id": "mg-075",
+    "name": "The baton pass",
+    "allusion": "After the final episode, this year's team meets next year's team for a brief hand-over cameo before the new team takes the time slot ('major version handover').",
+    "cues": [
+      "Two teams facing each other on a stage",
+      "A relay baton passing between two hands",
+      "A calendar page turning to a new year"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "P14",
+      "P28"
+    ],
+    "priority": 66
+  },
+  {
+    "id": "mg-076",
+    "name": "Even an ocean-wide heart has limits",
+    "allusion": "The usually easy-going heroine finally snaps with a line about her heart being wider than the ocean, yet even it has reached its limit ('my patience is wider than the backlog, but...').",
+    "cues": [
+      "A heroine with a vein popping, fist raised",
+      "Ocean waves crashing behind her",
+      "A monster shrinking back"
+    ],
+    "series": "HeartCatch PreCure!",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E6%B5%B7%E3%81%88%E3%82%8A%E3%81%8B"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "M03",
+      "P13",
+      "P24",
+      "P32",
+      "P33",
+      "P35"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "mg-077",
+    "name": "One magic word for everything",
+    "allusion": "Witches cast every spell with the same bouncy magic phrase, from lighting a candle to stopping a giant monster ('Deploy-up, rapapa!').",
+    "cues": [
+      "A little witch waving a wand with a star tip",
+      "A candle and a giant monster both glowing",
+      "Sparkles spelling out a bouncy phrase"
+    ],
+    "series": "Witchy PreCure!",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Witchy_Pretty_Cure!"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P12",
+      "P16"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "mg-078",
+    "name": "The first boy on the team",
+    "allusion": "A small flying creature who has been living as a human boy becomes the first boy in the main magical warrior lineup, and poses with as much flair as the rest.",
+    "cues": [
+      "A boy in a heroic flight-themed outfit",
+      "Teammates cheering around him",
+      "A small bird-like silhouette behind him"
+    ],
+    "series": "Soaring Sky! Pretty Cure",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Soaring_Sky!_Pretty_Cure"
+    },
+    "suits": [
+      "P01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P31",
+      "N24"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "mg-079",
+    "name": "The dance over the credits",
+    "allusion": "After every episode the whole team performs a fully choreographed computer-animated dance as the credits roll ('the release party').",
+    "cues": [
+      "A team of heroines dancing in sync",
+      "Stage lights and confetti",
+      "Scrolling credits beside them"
+    ],
+    "series": "Fresh Pretty Cure!",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Fresh_Pretty_Cure!"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M02",
+      "M08",
+      "P09",
+      "P19",
+      "N03"
+    ],
+    "priority": 68
+  },
+  {
+    "id": "mg-080",
+    "name": "The power-up that arrives with the toy",
+    "allusion": "Halfway through the season a shiny new power-up gadget arrives just as the toy hits the shelves, and the old wand is never mentioned again ('a feature driven by the sales deck').",
+    "cues": [
+      "A glittering new gadget descending in a beam of light",
+      "The old wand tossed in a drawer",
+      "A toy-shop shelf in the background"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Merchandise-Driven"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P27"
+    ],
+    "priority": 63
+  },
+  {
+    "id": "mg-081",
+    "name": "The team roll call",
+    "allusion": "After transforming, each heroine steps forward, calls out her name with her own pose, and the whole team freezes in one group tableau ('Guardian of linting! Guardian of tests! Together we are...').",
+    "cues": [
+      "Heroines striking poses one after another",
+      "Each name lettered in a burst behind her",
+      "The final group tableau with a sparkle explosion"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Transformation_Name_Announcement"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P12",
+      "P16"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "mg-082",
+    "name": "The friendship finisher",
+    "allusion": "When the villain seems unbeatable, the team joins hands and their friendship itself becomes the finishing attack ('four approvals, combined').",
+    "cues": [
+      "Heroines joining hands in a ring",
+      "A rainbow beam rising from their hands",
+      "The villain bracing in the glare"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Power_of_Friendship"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "P12",
+      "P16"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "mg-083",
+    "name": "The moral turns into the monster",
+    "allusion": "The monster of the week is always built from whatever object the episode's lesson was about, so the moral literally stomps through the city.",
+    "cues": [
+      "A giant monster made of the episode's object",
+      "A heroine pointing at it, lesson learned",
+      "A small sign with the episode's lesson"
+    ],
+    "series": "Pretty Cure",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Monster_of_the_Aesop"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M14",
+      "M27",
+      "M15",
+      "P30",
+      "N07"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "mg-084",
+    "name": "The disguise nobody sees through",
+    "allusion": "The heroines' faces and voices barely change in costume, yet friends, family and villains never recognise them, even when one of them all but says it out loud ('the secret staging URL everyone has bookmarked').",
+    "cues": [
+      "A heroine in costume beside her own school photo",
+      "A friend squinting and shrugging",
+      "A villain looking straight past her"
+    ],
+    "series": "Smile PreCure!",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Clark_Kenting"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M09",
+      "M14"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "mg-085",
+    "name": "The ears pop out",
+    "allusion": "Since getting endangered-animal powers, the heroine's cat ears and tail pop out whenever she gets excited, usually at the worst possible moment ('the debug flag that shows up in prod').",
+    "cues": [
+      "A girl clapping her hands over sudden cat ears",
+      "A tail flicking out behind her",
+      "Classmates turning to stare"
+    ],
+    "series": "Tokyo Mew Mew",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_characters"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M03",
+      "M26",
+      "P07",
+      "P23",
+      "P36",
+      "N12"
+    ],
+    "priority": 71
+  },
+  {
+    "id": "mg-086",
+    "name": "The café is the headquarters",
+    "allusion": "The heroines work part-time as waitresses in a pastel café that is secretly their headquarters, so the monster alarm always goes off mid-order.",
+    "cues": [
+      "A pastel café with a heart-shaped sign",
+      "Waitresses dropping trays as an alarm flashes",
+      "A hidden lab door behind the counter"
+    ],
+    "series": "Tokyo Mew Mew",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Tokyo_Mew_Mew_characters"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M13",
+      "P21",
+      "P42"
+    ],
+    "priority": 61
+  },
+  {
+    "id": "mg-087",
+    "name": "A quack turns her back",
+    "allusion": "The heroine is secretly a duck, and if she quacks while talking she turns straight back into one, mid-sentence ('one stray log line and it reverts to the old version').",
+    "cues": [
+      "A girl with a small pendant, mid-sentence",
+      "A puff of feathers",
+      "A little duck where she was standing"
+    ],
+    "series": "Princess Tutu",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/List_of_Princess_Tutu_characters"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M03",
+      "M24",
+      "M28",
+      "M30",
+      "P03",
+      "P18"
+    ],
+    "priority": 70
+  },
+  {
+    "id": "mg-088",
+    "name": "The writer who wants a tragedy",
+    "allusion": "A long-dead writer whose stories come true keeps meddling from behind the scenes, steering everyone toward a tragic ending ('the product owner rewriting the ticket mid-sprint').",
+    "cues": [
+      "A shadowy figure inside a giant clockwork",
+      "A quill writing by itself",
+      "Paper characters on strings below"
+    ],
+    "series": "Princess Tutu",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Princess_Tutu"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M06",
+      "M07",
+      "M16",
+      "M18"
+    ],
+    "priority": 57
+  },
+  {
+    "id": "mg-089",
+    "name": "Winning with a dance",
+    "allusion": "Instead of fighting, the ballerina heroine wins over each troubled foe by dancing with them until they open their heart ('pair programming the conflict away').",
+    "cues": [
+      "A ballerina in a feathered tutu mid-leap",
+      "A gloomy foe drawn into the dance",
+      "A spotlight circle on the floor"
+    ],
+    "series": "Princess Tutu",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Princess_Tutu"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "P23"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "mg-090",
+    "name": "A believing heart is your magic",
+    "allusion": "The clumsy apprentice's childhood idol taught her that a believing heart is her magic, and she shouts it right before her spells either work spectacularly or explode ('a believing heart is your CI').",
+    "cues": [
+      "A witch girl raising a glowing staff",
+      "A poster of her idol in the background",
+      "A spell exploding into fireworks"
+    ],
+    "series": "Little Witch Academia",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Little_Witch_Academia"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M13",
+      "P21",
+      "P42"
+    ],
+    "priority": 75
+  },
+  {
+    "id": "mg-091",
+    "name": "The broom that won't fly",
+    "allusion": "The most enthusiastic student at witch school is the one whose broom refuses to leave the ground, dragging her in circles across the courtyard.",
+    "cues": [
+      "A witch girl clinging to a bucking broom",
+      "Classmates flying gracefully overhead",
+      "A teacher with a clipboard, unimpressed"
+    ],
+    "series": "Little Witch Academia",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Little_Witch_Academia"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M25",
+      "P26",
+      "N17",
+      "N19"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "mg-092",
+    "name": "Singing through the fight",
+    "allusion": "The heroines' armor only works while they sing, so every battle is a full-volume song with punches landing on the beat ('the build only passes while the music plays').",
+    "cues": [
+      "A heroine punching mid-song",
+      "Musical notes flying with every hit",
+      "A monster staggering to the rhythm"
+    ],
+    "series": "Symphogear",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Symphogear"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P01",
+      "M24",
+      "M28",
+      "M30",
+      "P03",
+      "P18"
+    ],
+    "priority": 73
+  },
+  {
+    "id": "mg-093",
+    "name": "The commander who learned from movies",
+    "allusion": "The heroines' burly commander has no magic armor at all, yet out-fights them with moves he learned from watching action movies ('the manager who learned it all from video tutorials').",
+    "cues": [
+      "A burly man in rolled-up sleeves punching a crater",
+      "A stack of action movie tapes",
+      "Armoured heroines gaping"
+    ],
+    "series": "Symphogear",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Symphogear"
+    },
+    "suits": [
+      "M05",
+      "M10",
+      "M11",
+      "M20",
+      "M13",
+      "P14",
+      "P17",
+      "P21",
+      "P42"
+    ],
+    "priority": 69
+  },
+  {
+    "id": "mg-094",
+    "name": "Transform with the app",
+    "allusion": "A school volunteer club transforms into heroes by tapping a special app on their phones, and the app has costs nobody read in the terms.",
+    "cues": [
+      "Phones held up with a glowing app icon",
+      "Flower petals swirling into armour",
+      "A scroll of terms and conditions"
+    ],
+    "series": "Yuki Yuna Is a Hero",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Yuki_Yuna_Is_a_Hero"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "P25",
+      "M16",
+      "N08",
+      "P08",
+      "M02",
+      "M08",
+      "P09",
+      "P19",
+      "N03"
+    ],
+    "priority": 60
+  },
+  {
+    "id": "mg-095",
+    "name": "Half of you lose your powers",
+    "allusion": "A mobile game's chirpy mascot announces there are too many magical girls in the city, so each week the one with the fewest candy points loses her powers ('stack ranking, but magical').",
+    "cues": [
+      "A cheerful hologram mascot over a phone",
+      "A leaderboard of candy counts",
+      "Magical girls glancing at each other nervously"
+    ],
+    "series": "Magical Girl Raising Project",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Magical_Girl_Raising_Project"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M12"
+    ],
+    "priority": 58
+  },
+  {
+    "id": "mg-096",
+    "name": "The eggs of who you could be",
+    "allusion": "A shy girl wishes to be braver and wakes up to three colourful eggs that hatch into tiny versions of who she could become, each able to swap her personality ('feature flags for your inner selves').",
+    "cues": [
+      "Three colourful eggs on a pillow",
+      "Tiny floating sprites hatching from them",
+      "A startled girl in pyjamas"
+    ],
+    "series": "Shugo Chara!",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Shugo_Chara!"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "P27"
+    ],
+    "priority": 62
+  },
+  {
+    "id": "mg-097",
+    "name": "Defeated by a pop song",
+    "allusion": "Mermaid princesses transform into idol singers and drive off sea monsters by performing a pop song at them until they flee.",
+    "cues": [
+      "Idol heroines with microphones on a rock",
+      "Musical notes washing over a sea monster",
+      "Waves glittering with stage lights"
+    ],
+    "series": "Mermaid Melody Pichi Pichi Pitch",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Mermaid_Melody_Pichi_Pichi_Pitch"
+    },
+    "suits": [
+      "M01",
+      "P02",
+      "M09",
+      "M14",
+      "M27",
+      "M15"
+    ],
+    "priority": 59
+  },
+  {
+    "id": "mg-098",
+    "name": "The bath club becomes magical boys",
+    "allusion": "A lazy high school bath club is recruited by a pink wombat from space and transformed into sparkly magical boy defenders, very much against their will.",
+    "cues": [
+      "Five boys in sparkly heroic outfits, looking reluctant",
+      "A pink wombat floating smugly",
+      "Bathhouse towels still around their necks"
+    ],
+    "series": "Cute High Earth Defense Club Love!",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Cute_High_Earth_Defense_Club_Love!"
+    },
+    "suits": [
+      "M04",
+      "M17",
+      "M21",
+      "M29",
+      "M01",
+      "P02",
+      "P15"
+    ],
+    "priority": 64
+  },
+  {
+    "id": "mg-100",
+    "name": "The rival in black",
+    "allusion": "A rival magical girl in black appears from nowhere, coldly warns the heroine to quit while she can, and beats her to every target ('the competing PR that lands first').",
+    "cues": [
+      "A girl in black standing on a lamp post",
+      "The heroine looking up, startled",
+      "A prize item already in the rival's hand"
+    ],
+    "series": "Puella Magi Madoka Magica",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Dark_Magical_Girl"
+    },
+    "suits": [
+      "M06",
+      "M07",
+      "M16",
+      "M18",
+      "M12",
+      "M25",
+      "P26",
+      "N17",
+      "N19"
+    ],
+    "priority": 79
+  }
+]
