@@ -9,7 +9,7 @@ PRs with receipts. And comics. Tracetoon turns the session logs of Claude Code, 
 - **Cheaper to write.** A compact, cited evidence brief built in an embedded graph database lets the agent draft without rereading raw logs.
 - **Safe to post.** Private paths and secrets are redacted from the evidence, and a leak scan runs before anything is posted.
 - **Follows the house rules.** It reads the repository's PR template, contribution guide and AI-disclosure policy and writes to them.
-- **Works with your agents.** Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Kiro, Cline, Junie, Devin, Goose, Qwen Code and Crush, as an agent skill, a CLI or an MCP server.
+- **Works with your agents.** Claude Code, Codex, Antigravity, Factory Droid, Copilot, Cursor, OpenCode, Kilo CLI, Kiro, Cline, Junie, Devin, Goose, Qwen Code and Crush, as an agent skill or a CLI.
 - **A comic on top.** An optional one-off comic about the change, which reviewers actually read.
 
 ## Install
@@ -18,18 +18,18 @@ Install Tracetoon from the plugin directory: /plugin in Claude Code, or Customiz
 
 ## What it needs
 
-- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.62`.
+- Node.js 18 or later: the plugin runs Tracetoon with `npx -y tracetoon@1.0.0-rc.63`.
   The first run downloads it from npm; later runs use npm's cache. Without
-  Node.js, install the standalone runtime instead: https://github.com/Tracetoon/tracetoon/blob/main/docs/agents/install.md
+  Node.js, install the standalone runtime instead, as the Tracetoon repository describes.
 - `git`, and the GitHub CLI (`gh`) signed in, to publish the PR.
 - macOS, Linux or Windows.
 
 ## What runs
 
 - **Skill:** `skills/tracetoon`. Your agent follows it whenever it opens a PR, or when you ask it to describe one.
-- **Hooks:** None: the directory accepts hooks and local MCP servers only from verified publishers, so the skill starts when you ask for a PR. For the hook that routes a plain `gh pr create` here, add the standalone install (https://github.com/Tracetoon/tracetoon/blob/main/docs/agents/install.md), or install from the Tracetoon marketplace instead: `/plugin marketplace add Tracetoon/tracetoon`.
-- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.62, its source at
-  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.62, published from GitHub Actions with npm provenance.
+- **Hooks:** None: the directory accepts hooks only from verified publishers, so the skill starts when you ask for a PR. The hook that routes a plain `gh pr create` here comes with the full Tracetoon plugin, published in Tracetoon's own marketplace.
+- **Runtime:** the `tracetoon` npm package at exactly 1.0.0-rc.63, its source at
+  https://github.com/Tracetoon/tracetoon/tree/v1.0.0-rc.63, published from GitHub Actions with npm provenance.
 
 ## What it reads
 
@@ -83,8 +83,7 @@ is missing its digest, its diff or its context from a real branch, and `comic ar
 refuses a script whose anchor terms the change never uses. The image stays in the
 PR's run folder and is attached to the PR when it is published (through GitHub's
 attachment upload, or, with `--hosting branch`, committed to a branch of the
-repository). Tracetoon doesn't offer it as a separate result, and its MCP server
-never draws one.
+repository). Tracetoon doesn't offer it as a separate result.
 
 ## Privacy
 
