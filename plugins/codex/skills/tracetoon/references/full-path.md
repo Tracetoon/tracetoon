@@ -201,7 +201,10 @@ image service) apply throughout.
        (`--drafts 1` turns this off). A `draft` with `retry` is the concept
        retry (once a run, when the selected comic's joke fell short): give
        the fresh author the packet followed by the printed `avoid` text, so
-       it writes a different concept; the better of the two is kept.
+       it writes a different concept; the better of the two is kept. When
+       the blind comparison has no stable winner, the observer's scores
+       decide: the retry wins with higher amusement, or equal amusement and
+       fewer shortfalls.
      - `revise`: make that one technical repair, as `how` says: `comic art
        --repair "<instruction>"` (art or lettering), or a layout or balloon
        order change in `comic.json`. Keep every word, character and the joke; a repair that
@@ -211,7 +214,8 @@ image service) apply throughout.
        every gate) and any `humorRegressed`; never call those a success.
      The loop is bounded (3 image requests, 14 judge calls, plus one image
      and 6 judge calls for the concept retry), keeps the incumbent on ties or
-     uncertainty, and never asks the user to rate a comic.
+     uncertainty (except the retry's tie-break above), and never asks the
+     user to rate a comic.
      Rewriting the joke is experimental (`comic loop --creative`); use it only
      when the user asks. Offer `tracetoon comic reroll` only if the user wants
      a different look.
