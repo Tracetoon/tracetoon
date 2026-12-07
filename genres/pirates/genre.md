@@ -1,8 +1,8 @@
 ---
 id: pirates
 name: High-seas pirates
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 # Less source material than the others: about half as many turns once several genres rotate.
 weight: 0.5
 setting: the high seas' worlds: a pirate ship's deck in a storm, the captain's cabin, the crow's nest, a treasure island beach, a port tavern, a navy fort, a ghost ship in fog, drawn as a pirate adventure comic

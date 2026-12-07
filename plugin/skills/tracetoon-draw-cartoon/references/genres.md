@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `pirates`: High-seas pirates
+
+- **Setting:** the high seas' worlds: a pirate ship's deck in a storm, the captain's cabin, the crow's nest, a treasure island beach, a port tavern, a navy fort, a ghost ship in fog, drawn as a pirate adventure comic
+- **Archetypes:** captains, crews, navy officers, parrots and legendary ships from the archetype guide
+- **Props that carry the PR's words:** treasure map with an X; wanted poster; ship's log held open; message in a bottle; treasure chest; the black flag
+- **Joke hooks:** the treasure is a merged PR; the map leads to the wrong branch; mutiny over a renamed file; the pirate code is more guidelines than a lint rule; the parrot repeats the secret in the logs; the black spot is a failing check; the ghost ship is a zombie process; walking the plank is a rollback
+- **Styles that suit it:** `pirates-golden`, `pirates-modern`
+- **Cast:** generated from an archetype guide of 60 archetypes in 8 presets; each comic gets a `generatedCast`, one of 10 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (golden `pirates-golden`, modern `pirates-modern`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -131,10 +141,6 @@ that genre's data files with its own manifest and any files it adds.
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `pirates` (High-seas pirates): the high seas' worlds: a pirate ship's deck in a storm, the captain's cabin, the crow's nest, a treasure island beach, a port tavern, a navy fort, a ghost ship in fog, drawn as a pirate adventure comic; a generated cast from 60 archetypes; styles `pirates-golden`, `pirates-modern`.
 
 Classic one-file genres awaiting conversion:
 
