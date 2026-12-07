@@ -81,8 +81,7 @@ is missing its digest, its diff or its context from a real branch, and `comic ar
 refuses a script whose anchor terms the change never uses. The image stays in the
 PR's run folder and is attached to the PR when it is published (through GitHub's
 attachment upload, or, with `--hosting branch`, committed to a branch of the
-repository). Tracetoon doesn't offer it as a separate result, and its MCP server
-never draws one.
+repository). Tracetoon doesn't offer it as a separate result.
 
 ## Consent
 

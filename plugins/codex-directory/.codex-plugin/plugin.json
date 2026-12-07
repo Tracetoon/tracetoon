@@ -20,7 +20,6 @@
     "agent-trace",
     "provenance",
     "ai-provenance",
-    "mcp-server",
     "comic"
   ],
   "skills": "./skills/",
