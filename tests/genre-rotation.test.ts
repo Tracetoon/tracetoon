@@ -37,8 +37,10 @@ describe('genres take turns', () => {
   });
 
   test('a strict round-robin: each ready genre once per cycle, whatever the seeds', () => {
-    const ready = rotationGenres().length;
-    const picks = simulate(ready * 20);
+    // Every ready genre of equal weight comes round once per cycle; lighter genres skip turns by design.
+    const equal = rotationGenres().filter((g) => (g.weight ?? 1) === 1);
+    const ready = equal.length;
+    const picks = simulate(ready * 20, { catalog: equal });
     for (let c = 0; c < 20; c++) expect(new Set(picks.slice(c * ready, (c + 1) * ready)).size).toBe(ready);
     const three = [stub('a'), stub('b'), stub('c')];
     const p3 = simulate(60, { catalog: three });
@@ -55,12 +57,14 @@ describe('genres take turns', () => {
   });
 
   test('backlog genres never take turns, but can be pinned or listed', () => {
-    const picks = simulate(200, { seed: (i) => `seed ${i}` });
-    const backlog = GENRES.filter((g) => !inRotation(g)).map((g) => g.id);
-    expect(backlog.length).toBeGreaterThan(0);
+    // A backlog genre of its own, so this holds however many built-in genres are ready.
+    const catalog = [...GENRES, stub('old-backlog', { status: 'backlog' })];
+    const picks = simulate(200, { catalog, seed: (i) => `seed ${i}` });
+    const backlog = catalog.filter((g) => !inRotation(g)).map((g) => g.id);
+    expect(backlog).toContain('old-backlog');
     expect(picks.some((p) => backlog.includes(p))).toBe(false);
-    expect(genreOptions([], { pinned: 'pirates' })[0]!.id).toBe('pirates');
-    expect(new Set(simulate(4, { allowed: ['pirates', 'space-opera'] }))).toEqual(new Set(['pirates', 'space-opera']));
+    expect(genreOptions([], { pinned: 'old-backlog', catalog })[0]!.id).toBe('old-backlog');
+    expect(new Set(simulate(4, { catalog, allowed: ['old-backlog', 'space-opera'] }))).toEqual(new Set(['old-backlog', 'space-opera']));
   });
 
   test('config genres narrows the turns; a list naming nothing here falls back to the rotation', () => {
@@ -170,9 +174,14 @@ describe('doctor notes on the rotation settings', () => {
     process.env.TRACETOON_CONFIG = config;
     try {
       mkdirSync(dir, { recursive: true });
-      writeFileSync(config, JSON.stringify({ genre: 'pirates', genres: ['space-opera', 'caper', 'nope'] }));
-      expect(loadConfig().genres).toEqual(['space-opera', 'caper', 'nope']);
-      expect(genreRotationReport()).toEqual({ backlog: ['pirates', 'caper'], unknown: ['nope'] });
+      // Two backlog genres of the test's own (user genres), so this holds however many built-ins are ready.
+      for (const id of ['old-pirates', 'old-caper']) {
+        mkdirSync(join(dir, 'genres', id), { recursive: true });
+        writeFileSync(join(dir, 'genres', id, 'genre.md'), `---\nid: ${id}\nname: ${id}\nstatus: backlog\nsetting: somewhere\narchetypes:\n  - a hero\nprops:\n  - a sign\n---\n`);
+      }
+      writeFileSync(config, JSON.stringify({ genre: 'old-pirates', genres: ['space-opera', 'old-caper', 'nope'] }));
+      expect(loadConfig().genres).toEqual(['space-opera', 'old-caper', 'nope']);
+      expect(genreRotationReport()).toEqual({ backlog: ['old-pirates', 'old-caper'], unknown: ['nope'] });
       writeFileSync(config, JSON.stringify({ genres: 'space-opera,anime-fantasy' }));
       expect(genreRotationReport()).toEqual({ backlog: [], unknown: [] });
     } finally {
