@@ -288,7 +288,6 @@ describe('every package', () => {
         expect({ d, f, ok: raw.includes('## Comics are for pull requests') }).toEqual({ d, f, ok: true });
         expect(t).toContain('refuse a run that is missing its digest, its diff or its context');
         expect(t).toContain("doesn't offer it as a separate result");
-        expect(t).toContain('never draws one');
       }
       const skill = text(`${OUT}/${d}/skills/tracetoon/SKILL.md`);
       expect(skill).toContain('Comics are for the PR in hand');
@@ -297,18 +296,18 @@ describe('every package', () => {
   });
 
   test('every README links the install guide the packaged skill points at', () => {
-    for (const d of [
-      'claude',
-      'claude-directory',
-      'cursor',
-      'codex',
-      'codex-directory',
-      'agent',
-    ]) {
+    for (const d of ['claude', 'cursor', 'codex', 'agent']) {
       expect(text(`${OUT}/${d}/skills/tracetoon/SKILL.md`)).toContain(
         "linked from\nthis plugin's README",
       );
       expect(text(`${OUT}/${d}/README.md`)).toContain('docs/agents/install.md');
+    }
+    // Skills-only packages link no install guide (it has an MCP route) and say so.
+    for (const d of ['claude-directory', 'codex-directory']) {
+      const skill = text(`${OUT}/${d}/skills/tracetoon/SKILL.md`);
+      expect(skill).not.toContain("linked from\nthis plugin's README");
+      expect(skill).toContain('the Tracetoon repository describes it');
+      expect(text(`${OUT}/${d}/README.md`)).not.toContain('docs/agents/install.md');
     }
   });
   test('each package carries the same thin skill, pinned to this version', () => {
@@ -433,9 +432,9 @@ describe('Anthropic plugin directory (unverified publisher)', () => {
     expect(description).not.toMatch(/\d+ to \d+|% lower cost/);
   });
   test('its README and REVIEW say there is no hook, and how to get one', () => {
-    expect(text(`${dir}/README.md`)).toContain(
-      '/plugin marketplace add Tracetoon/tracetoon',
-    );
+    // It names the full plugin, which has the hook, without its install command.
+    expect(text(`${dir}/README.md`)).toContain('full Tracetoon plugin');
+    expect(text(`${dir}/README.md`)).not.toContain('/plugin marketplace add');
     expect(text(`${dir}/REVIEW.md`)).not.toContain('The hook stops it');
   });
 });
@@ -635,4 +634,20 @@ describe('Agent Plugins (every package; Codex, Copilot CLI and Kiro read it)', (
       /^name: tracetoon-draw-cartoon$/m,
     );
   });
+});
+
+// The Claude directory reviews an MCP server only when the plugin declares it (and a
+// local one only from a verified publisher). Its package must not tell anyone to add
+// one: no MCP mention, no link to the install guide (which has an MCP route), and no
+// install command for the full plugin that carries the server.
+test('the Claude directory package points to no MCP server it does not declare', () => {
+  const files = pluginFiles();
+  const dir = [...files.keys()].filter((f) => f.includes('/claude-directory/'));
+  expect(dir.length).toBeGreaterThan(0);
+  for (const f of dir) {
+    const text = String(files.get(f));
+    expect({ f, mcp: /mcp/i.test(text) }).toEqual({ f, mcp: false });
+    expect({ f, guide: text.includes('docs/agents/install.md') }).toEqual({ f, guide: false });
+    expect({ f, add: /marketplace add|mcp add/i.test(text) }).toEqual({ f, add: false });
+  }
 });

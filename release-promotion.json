@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.62",
-  "buildId": "259f028550e4e4688f9d94e65fa19d680070e24ba410f3032c3f2838fafbd604",
+  "version": "1.0.0-rc.63",
+  "buildId": "a0148b6b46cabbb6397707c6b7f0b48b551624b0da0abf8e44d4e462d940567e",
   "artifact": {
-    "runId": 47730894608,
-    "id": 16021733685,
-    "name": "tracetoon-candidate-2cf5f8f3cfe921fa6634bdaf44d98185ccd54f0f-attempt-1",
-    "digest": "sha256:88a347e6bed32afbcd610b3a410dff09c56a123a46da803cdfe2380b76d4bc85"
+    "runId": 47833316190,
+    "id": 16065989624,
+    "name": "tracetoon-candidate-36bb376307fcefab41b68fd4d710d02f0fdf5cc9-attempt-1",
+    "digest": "sha256:f87877feffe7de16b22eae65b59683e6c87386f14b1229fae058d80899633ccd"
   },
   "expected": {
-    "manifestSha256": "8c48aac55e8849f85f19f4d676829ba415e92e65dff426a895b6b029e01224fa",
-    "checksumsSha256": "096ccd311304da1060d53b7c5df8f79a7dbaf378f61d7d51b2a985688c398a33",
-    "windowsSha256": "9c23783bd5cb2671717acf7262bbf7266e29d9bca56d17bc7710430b25a66ab2",
-    "bundleSha256": "0c2ef78dd1ca37e263f86bbf7b46c5ff3c71be3e07406a88ece582d4302360d0"
+    "manifestSha256": "cccd86ce49af44f19b1ae50409312207ae0dfbaf0f197e10f15f005cfb6382a0",
+    "checksumsSha256": "7d69888d4c51b52c18720e323d3505ea4aec1a33c2965516ecf67888c810c537",
+    "windowsSha256": "6e9ebd6cfcd4cee1bdb44f71d1467a5620276c73210c8b844b909a085de24a50",
+    "bundleSha256": "27d20be92afd98880ccb6a802228f6b649dfa0cff320b3754703c5c331bb7234"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-07T02:00:19.000Z",
-    "reason": "The user asked to cut rc.62 for the comic retry tie-breaker. The release carries 1 pull request merged since v1.0.0-rc.61: Comic concept retry: break a split comparison with the observer's scores (#295). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-07T13:56:10.000Z",
+    "reason": "The user asked for rc.63 to carry only the fix for the Claude plugin directory's rejection of rc.62, built from rc.62 so no other change ships before the review passes. The release carries 1 pull request merged since v1.0.0-rc.62: Claude directory package: point to no MCP server it doesn't declare (#297). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {

@@ -5,11 +5,11 @@ security-minded users.
 
 ## What runs
 
-- Only `npx -y tracetoon@1.0.0-rc.62`: the skill's commands run that exact
+- Only `npx -y tracetoon@1.0.0-rc.63`: the skill's commands run that exact
   npm version. The package (`tracetoon`, plus one
   platform package `@tracetoon/cli-<os>-<arch>` holding the prebuilt binary)
   is published from https://github.com/Tracetoon/tracetoon by GitHub Actions trusted publishing, with npm
-  provenance tying each file to the tagged source (`v1.0.0-rc.62`). It has
+  provenance tying each file to the tagged source (`v1.0.0-rc.63`). It has
   no install scripts and no dependencies.
 - Nothing in the plugin folder executes; it is Markdown, JSON and one PNG.
 
@@ -81,8 +81,7 @@ is missing its digest, its diff or its context from a real branch, and `comic ar
 refuses a script whose anchor terms the change never uses. The image stays in the
 PR's run folder and is attached to the PR when it is published (through GitHub's
 attachment upload, or, with `--hosting branch`, committed to a branch of the
-repository). Tracetoon doesn't offer it as a separate result, and its MCP server
-never draws one.
+repository). Tracetoon doesn't offer it as a separate result.
 
 ## Consent
 
@@ -99,7 +98,7 @@ never draws one.
    `tracetoon prepare`, drafts and checks the description, and publishes the PR.
 2. Safe failure: in a folder that isn't a git repository, ask for a PR. `tracetoon prepare`
    stops with an error naming the fix, and nothing is sent.
-3. `npx -y tracetoon@1.0.0-rc.62 doctor --json` lists every check and its fix.
+3. `npx -y tracetoon@1.0.0-rc.63 doctor --json` lists every check and its fix.
 
 ## Licenses
 
