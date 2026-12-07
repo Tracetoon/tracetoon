@@ -5,11 +5,11 @@ security-minded users.
 
 ## What runs
 
-- Only `npx -y tracetoon@1.0.0-rc.61`: the hooks, the MCP server and the skill's
+- Only `npx -y tracetoon@1.0.0-rc.62`: the hooks, the MCP server and the skill's
   commands all run that exact npm version. The package (`tracetoon`, plus one
   platform package `@tracetoon/cli-<os>-<arch>` holding the prebuilt binary)
   is published from https://github.com/Tracetoon/tracetoon by GitHub Actions trusted publishing, with npm
-  provenance tying each file to the tagged source (`v1.0.0-rc.61`). It has
+  provenance tying each file to the tagged source (`v1.0.0-rc.62`). It has
   no install scripts and no dependencies.
 - Nothing in the plugin folder executes; it is Markdown, JSON and one PNG.
 
@@ -95,7 +95,7 @@ never draws one.
    `tracetoon prepare`, drafts and checks the description, and publishes the PR.
 2. Safe failure: run `gh pr create` directly. The hook stops it and tells the
    agent to use the skill; `TRACETOON=0 gh pr create` goes through untouched.
-3. `npx -y tracetoon@1.0.0-rc.61 doctor --json` lists every check and its fix.
+3. `npx -y tracetoon@1.0.0-rc.62 doctor --json` lists every check and its fix.
 
 ## Licenses
 
