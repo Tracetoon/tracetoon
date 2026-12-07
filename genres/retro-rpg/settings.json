@@ -244,8 +244,8 @@
       "id": "titlescreen",
       "label": "a game title screen",
       "examples": [
-        "a huge blocky logo over a starry sky",
-        "a blinking 'PRESS START' under the logo",
+        "a huge blocky made-up game title over a starry sky",
+        "a blinking 'PRESS START' under the title",
         "a little menu reading NEW GAME and CONTINUE",
         "a hero silhouetted on a cliff edge"
       ],

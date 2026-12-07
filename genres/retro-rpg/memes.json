@@ -31,7 +31,7 @@
     "allusion": "A grinning pig-faced brute hiding in a secret cave hands the hero a pile of coins for no reason at all and mumbles that it's a secret to everybody ('It's a secret to everybody: the hotfix was never logged').",
     "cues": [
       "Pig-faced brute grinning between two cave fires",
-      "A small stack of glowing gems on the floor",
+      "A heap of gold coins on the floor",
       "Hero blinking at the unexpected gift"
     ],
     "series": "The Legend of Zelda (1986)",
@@ -253,10 +253,10 @@
   {
     "id": "rr-012",
     "name": "The cursing hopper",
-    "allusion": "A round orange creature with a long snout hops on a pyramid of cubes, and whenever something hits it a speech balloon full of scrambled symbols pops out ('@!#?@! the build broke').",
+    "allusion": "A round orange creature with a long snout hops on a pyramid of cubes, and whenever something hits it a speech balloon full of scrambled punctuation pops out ('@!#?@! the build broke').",
     "cues": [
       "Round orange creature with a tube snout on a cube pyramid",
-      "Speech balloon of jumbled symbols",
+      "Speech balloon of jumbled punctuation marks",
       "A bouncing red ball about to hit it"
     ],
     "series": "Q*bert (1982)",
@@ -351,7 +351,7 @@
   {
     "id": "rr-016",
     "name": "The sequel that was a different game in disguise",
-    "allusion": "The famous sequel turns out to be another game entirely with the heroes' faces pasted over the original cast, vegetable-throwing and all ('The v2 rewrite is the old project with a new logo').",
+    "allusion": "The famous sequel turns out to be another game entirely with the heroes' faces pasted over the original cast, vegetable-throwing and all ('The v2 rewrite is the old project with a new coat of paint').",
     "cues": [
       "Four heroes pulling giant turnips out of the ground",
       "A peeled-back mask showing a different character",
@@ -377,7 +377,7 @@
   {
     "id": "rr-017",
     "name": "The kill screen",
-    "allusion": "At level 256 the right half of the maze turns into a wall of garbled letters and symbols, because the level counter overflowed, and the game simply cannot be won ('Level 256: integer overflow').",
+    "allusion": "At level 256 the right half of the maze turns into a wall of garbled letters and tiles, because the level counter overflowed, and the game simply cannot be won ('Level 256: integer overflow').",
     "cues": [
       "Maze split down the middle",
       "Right half a jumble of random letters and fruit",
@@ -407,7 +407,7 @@
     "name": "Blowing into the cartridge",
     "allusion": "The game won't boot, so the kid pulls the cartridge out, blows hard into its contacts, jams it back in, and swears that's what fixed it ('Blew on the CI runner and it passed').",
     "cues": [
-      "Kid with puffed cheeks blowing into a grey cartridge",
+      "Kid with puffed cheeks blowing into a grey cartridge with a blank label",
       "A boxy console with its lid open",
       "A blinking power light"
     ],
@@ -1310,7 +1310,7 @@
     "cues": [
       "A pink cow curled up mid-roll",
       "Fallen monsters scattered in its wake",
-      "A pink-haired leader crying with a badge in hand"
+      "A pink-haired leader crying with a ribbon medal in hand"
     ],
     "series": "Pokemon Gold and Silver (1999)",
     "evidence": {
@@ -1429,11 +1429,11 @@
   {
     "id": "rr-060",
     "name": "Lamp oil, rope, bombs",
-    "allusion": "In a wobbly cheap cartoon cutscene, a jowly merchant offers lamp oil, rope and bombs to the hero, his as long as he has enough gems ('CPU, RAM, disk? You want it? It's yours, my friend').",
+    "allusion": "In a wobbly cheap cartoon cutscene, a jowly merchant offers lamp oil, rope and bombs to the hero, his as long as he has enough coins ('CPU, RAM, disk? You want it? It's yours, my friend').",
     "cues": [
       "Round-faced merchant behind a stall of lamps and rope",
       "Lips moving out of sync",
-      "A tiny stack of gems on the counter"
+      "A pile of gold coins on the counter"
     ],
     "series": "Link: The Faces of Evil (1993, CD-i)",
     "evidence": {
@@ -2398,7 +2398,7 @@
     "cues": [
       "Knight in horned blue armor swinging a shovel",
       "A glowing checkpoint lamp shattering",
-      "Gems spilling out"
+      "Gold coins spilling out"
     ],
     "series": "Shovel Knight (2014)",
     "evidence": {

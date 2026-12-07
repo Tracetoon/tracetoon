@@ -92,7 +92,8 @@
         "a green pointed cap, a green tunic and a crested blue shield together (one famous silent hero’s exact look)",
         "spiky red hair with a katana and a red bandana together (one famous silent swordsman’s exact look)",
         "a speech balloon of words coming from the hero",
-        "an open mouth mid-speech"
+        "an open mouth mid-speech",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: big-headed young hero with a plain silver circlet, a sky-blue tunic, an orange cape, a round iron-rimmed shield and a straight sword held point-down, mouth closed, nodding. Beside him, a two-answer question box.",
       "core": "The chosen hero of a small kingdom never says a word: a nod, a shrug and a raised sword carry every conversation, while kings, villagers and companions talk enough for three and assume the hero agreed.",
@@ -119,7 +120,8 @@
         "a blue coat, striped trousers and a patched pointed hat together (one shy little mage’s exact outfit)",
         "a visible nose, mouth, hair or skin under the hat brim",
         "a skull face, flames for a face, anything frightening",
-        "a long white wizard beard"
+        "a long white wizard beard",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: small figure in a long plum robe with sleeves that hide the hands, a tall pointed straw-coloured hat with a drooping brim, a face of black shadow with two glowing amber eyes, a knobbed wooden staff.",
       "core": "The party’s attack caster can rain fire, ice and lightning on any battlefield, yet hides a shy, polite personality under a hat so wide that nobody has ever seen more of the face than two glowing eyes.",
@@ -143,7 +145,8 @@
         "long white hair under a red feathered hat with a red cloak together (the original class sprite’s exact look)",
         "a full suit of heavy plate armour",
         "a pirate’s skull-and-crossbones hat",
-        "a wizard’s staff in place of the rapier"
+        "a wizard’s staff in place of the rapier",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lean adult in a crimson cloak over chain mail, a crimson cavalier hat with a huge cream feather, a dark ponytail, a slim rapier and a spellbook at the belt.",
       "core": "A dashing jack-of-all-trades in a plumed hat can cast healing spells, cast attack spells and swing a sword, but never the best version of any of them, and is fiercely proud of being second-best at everything.",
@@ -167,7 +170,8 @@
         "one famous young knight’s exact armour colours with a bulb helmet",
         "a vegetable costume, leaves sprouting from the helmet",
         "a grown adult body",
-        "a closed visor hiding the eyes"
+        "a closed visor hiding the eyes",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: short teen in loose pale-green plate, a round bulb-shaped helmet with a curled tip, big determined eyes, a too-long sword dragged on the ground, a dented practice shield on the back.",
       "core": "A young knight-in-training in hand-me-down armour and a round helmet with a pointed tip can barely lift a sword and loses to slimes, yet everyone who has read the old legends knows that at the very top level this humble class becomes the strongest in the world.",
@@ -191,7 +195,8 @@
         "spiky red hair with red-and-blue plate together (the original class sprite)",
         "a horned barbarian helmet",
         "the plumed helmet worn on his head with a long cape (that is the promised future look)",
-        "a bare chest"
+        "a bare chest",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: stocky adult in forest-green plate with huge round shoulder guards, wild brown hair, a broadsword on one shoulder, a kite shield, a plumed helmet tucked under one arm.",
       "core": "The party’s front-line warrior has the most hit points, the heaviest sword and an unshakeable belief that after one more trial he will be promoted into a taller, shinier knight with a cape and a plume, and he talks about it every single battle.",
@@ -212,17 +217,18 @@
     },
     "M06": {
       "base": "human",
-      "presentation": "A young teen trainer drawn as a game character: a sleeveless olive vest over a white T-shirt, knee-length shorts, chunky sneakers, an orange cap with a white front panel worn backwards, a small backpack, and a belt of six round capture balls (orange top half, white bottom half, a big button in the middle) at the hip. One arm is drawn back, throwing a capture ball.",
+      "presentation": "A young teen trainer drawn as a game character: a sleeveless olive vest over a white T-shirt, knee-length shorts, chunky sneakers, a plain orange cap worn backwards, a small backpack, and a belt of six round glass jars with big cork stoppers at the hip. One arm holds a jar up high as its cork pops off and a partner monster bursts out in a puff of smoke.",
       "notOnPage": [
         "a red-and-white cap with a red vest and jeans together (one famous trainer’s exact look)",
-        "red-topped capture balls with a black band (one franchise’s exact ball)",
+        "a two-tone ball with a button in the middle, in any colours (one franchise’s capture ball)",
         "a yellow electric mouse on the shoulder",
-        "a rival’s spiky brown hair and purple shirt"
+        "a rival’s spiky brown hair and purple shirt",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: young teen in an olive vest, white T-shirt, shorts, sneakers and a backwards orange cap, a small backpack, a belt of orange-and-white capture balls, mid-throw.",
-      "core": "A young trainer leaves home on the first morning of the journey with one partner monster and a belt of capture balls, determined to befriend, collect and train every creature in the land and to beat the champion at the end of the road.",
+      "look": "Design recipe: young teen in an olive vest, white T-shirt, shorts, sneakers and a plain backwards orange cap, a small backpack, a belt of corked glass capture jars, one jar held high as its cork pops and a monster bursts out.",
+      "core": "A young trainer leaves home on the first morning of the journey with one partner monster and a belt of corked capture jars, determined to befriend, collect and train every creature in the land and to beat the champion at the end of the road.",
       "variants": [
-        "Cheerful rookie who sets off with one stubborn partner monster that will not ride in its ball",
+        "Cheerful rookie who sets off with one stubborn partner monster that will not ride in its jar",
         "Methodical collector with a notebook entry for every creature who wants all of them",
         "Kid from the next village who trains monsters to rescue a lost sibling"
       ],
@@ -242,7 +248,8 @@
         "blue hair with a gold tiara, a blue tunic and a red-lined cape together (one famous prince’s exact look)",
         "a full crown and royal robes",
         "a horse under him",
-        "heavy plate armour"
+        "heavy plate armour",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: slim young prince in a teal tunic with silver shoulder plates, a crimson cape, a bronze circlet over short dark hair, a slender sword raised, grid squares on the ground.",
       "core": "A young prince with a circlet, a cape and a slender sword commands a whole army across a squared battle map one unit at a time, and must never fall himself, because the moment he does the whole campaign is lost.",
@@ -262,14 +269,16 @@
     },
     "M08": {
       "base": "human",
-      "presentation": "An adult adventurer in a hooded travelling cloak of undyed wool over simple chain mail, with eight large coloured patches sewn across the cloak, one for each virtue. A big plain looped holy symbol in brass hangs on a chain across the chest. One hand holds a tall staff with a lantern hanging from the top; a thick clasped book is tucked under the other arm.",
+      "presentation": "An adult adventurer in a hooded travelling cloak of undyed wool over simple chain mail, with eight large coloured patches sewn across the cloak, one for each virtue. One hand holds a tall staff with a lantern hanging from the top; a thick clasped book is tucked under the other arm.",
       "notOnPage": [
         "a halo over the head",
         "a red cross on a white tabard",
         "a sword raised in triumph over a beaten foe",
-        "a crowd of townsfolk bowing"
+        "a crowd of townsfolk bowing",
+        "a big looped cross pendant on a chain (one series’ exact holy symbol)",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: adult in a hooded undyed cloak with eight large coloured patches over chain mail, a big brass looped holy symbol on a chain, a lantern on a tall staff, a thick clasped book under one arm.",
+      "look": "Design recipe: adult in a hooded undyed cloak with eight large coloured patches over chain mail, a lantern on a tall staff, a thick clasped book under one arm.",
       "core": "A hero who wants to become a living example to the whole land is judged on eight virtues for everything they do, so every coin pocketed, every fib to a shopkeeper and every monster spared is quietly counted, and the hero cannot stop worrying about the score.",
       "variants": [
         "Wanderer who meditates at every shrine and returns the coins found in a dungeon chest",
@@ -293,7 +302,8 @@
         "a modern tablet, a phone screen",
         "a pirate treasure map with an X",
         "a tiny unreadable scribble for a map (the drawn corridors are big and clear)",
-        "a wizard’s robe and pointed hat"
+        "a wizard’s robe and pointed hat",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: adult in a padded tunic and mail, a lantern at the belt, a quill behind the ear, a long roll of graph paper with big drawn corridors held open, a straight-line stone corridor behind.",
       "core": "The leader of a six-person party descending a ten-level maze sees the world one corridor at a time in flat first-person lines, and survives only because she maps every square, door and trap on a roll of graph paper nobody else may touch.",
@@ -317,7 +327,8 @@
         "one famous merchant’s exact green outfit, cap and backpack together",
         "a top hat and suit (a modern banker look)",
         "gold coins raining from the sky",
-        "a thin, wiry body"
+        "a thin, wiry body",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: portly adult with a curling moustache, an orange wrapped cap, a teal tunic over a round belly, a towering backpack of crates and pots, a fat coin purse.",
       "core": "A round, cheerful merchant with a big moustache sets out on the hero’s road not to slay the dark lord but to open the biggest shop in the land, and sizes up every dungeon as a supply route and every monster as a customer.",
@@ -342,7 +353,8 @@
         "one famous adventurer’s exact silver breastplate and outfit",
         "a pirate captain’s hat and eyepatch",
         "a green pointed cap and green tunic",
-        "a dry, neat outfit (he has just washed ashore)"
+        "a dry, neat outfit (he has just washed ashore)",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young swordsman with fiery red hair, soaked, a sea-green vest, leather armour, a seaweed-plastered cape, a short sword and round shield, a broken plank under one arm.",
       "core": "A red-haired wandering swordsman sets sail for adventure and is shipwrecked at the start of every story, waking on a strange beach with nothing but a sword, and solves a whole island’s troubles before finding a boat out.",
@@ -368,7 +380,8 @@
         "a blue jumper with two magenta stripes (one famous kid’s exact look)",
         "a knife, a stick held as a weapon",
         "a defeated monster lying on the ground",
-        "piles of dust, crying monsters"
+        "piles of dust, crying monsters",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: small teen with a round brown bob, a long mustard-and-teal banded jumper, boots, an open hand held out, a big glowing red heart floating in front of the chest.",
       "core": "A kid who tumbled into a land of monsters refuses to fight any of them: every battle becomes a conversation, a compliment, a joke and a mercy, until the monster that came to fight is laughing and waving goodbye.",
@@ -392,7 +405,8 @@
         "a red feathered cap with a blue tunic together (one famous fairy-tale knight’s exact look)",
         "a blond ponytail with a blue pirate coat together (one famous wannabe pirate’s exact look)",
         "a rubber chicken with a pulley",
-        "a skeleton, a grave, any of his deaths"
+        "a skeleton, a grave, any of his deaths",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lanky adult in a floppy mustard cap with a long feather and a long brown coat with bulging pockets (a ladder, a fishing rod, a pot, a goat poking out), holding a pie and a rope side by side.",
       "core": "A cheerful, slightly hapless adventurer solves every problem in the kingdom by picking up absolutely everything that is not nailed down, carrying a ladder, a pie and a live goat in his pockets, and combining them in ways nobody else would think of.",
@@ -413,14 +427,15 @@
     },
     "M14": {
       "base": "human",
-      "presentation": "A slight adult healer in a long white hooded robe with wide sleeves, the hood up, the hem and sleeve edges trimmed with a bold zigzag band of big crimson triangles, holding a slim white staff topped with a ring. A few strands of dark hair show under the hood, and a soft green healing sparkle rises from the staff.",
+      "presentation": "A slight adult healer in a long white hooded robe with wide sleeves, the hood up, the hem and sleeve edges bordered with a broad plain crimson band, holding a slim white staff topped with a ring. A few strands of dark hair show under the hood, and a soft green healing sparkle rises from the staff.",
       "notOnPage": [
-        "red hair under a white hood with red triangle trim (the original class sprite)",
+        "a zigzag trim of red triangles on the hem and sleeves, red hair under the white hood (the original class sprite)",
         "a nurse’s cap, a red cross symbol",
         "a revealing robe",
-        "a halo, angel wings"
+        "a halo, angel wings",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: slight adult in a long white hooded robe with a bold crimson triangle trim and wide sleeves, a slim white ring-topped staff, a green healing sparkle.",
+      "look": "Design recipe: slight adult in a long white hooded robe with a broad plain crimson hem band and wide sleeves, a slim white ring-topped staff, a green healing sparkle.",
       "core": "The party’s healer in a white hooded robe keeps everyone standing through every battle, casts the revive spell before anyone else has noticed someone fell, and forgets, every single time, to heal herself.",
       "variants": [
         "Gentle hooded healer who scolds the party for every scratch",
@@ -442,7 +457,8 @@
         "a prince’s crown",
         "an electric guitar, a microphone",
         "a jester’s belled cap",
-        "a long white wizard beard"
+        "a long white wizard beard",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: slim adult bard in a plum doublet, a mustard cape, a soft cap with a long green feather, a small golden harp, big musical notes rising.",
       "core": "A travelling bard with a harp turns every battle into a performance, and the songs genuinely toughen armour, quicken blades and calm monsters, though the party would like, just once, a fight without accompaniment.",
@@ -466,7 +482,8 @@
         "a blue bandana, a blue vest and grey hair together (one famous treasure hunter’s exact look)",
         "a monkey-like tail",
         "a burglar’s black eye mask and striped shirt",
-        "a pirate hat"
+        "a pirate hat",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lean young adult in a sand vest over a white shirt, a knotted green bandana with long tails, spiky black hair, a dagger and rope at the belt, a stolen jewel held high.",
       "core": "A quick-fingered adventurer with a knotted bandana picks every lock, steals from every monster mid-battle and corrects anyone who calls him a thief: he is a treasure hunter, there is a difference, and he will explain it at length.",
@@ -491,7 +508,8 @@
         "a long blond braid with a blue sleeveless top together (one famous monk-prince’s exact look)",
         "a bare chest",
         "a weapon in hand",
-        "the robes of a real religious order"
+        "the robes of a real religious order",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: huge adult martial artist in a sleeveless rust-orange top, a navy sash, wrapped forearms and shins, barefoot, shaved head and thin moustache, fists raised.",
       "core": "A towering martial artist who traded a comfortable life for a mountain training ground punches, kicks and wrestles his way through every problem, including the ones that are clearly puzzles.",
@@ -516,7 +534,8 @@
         "dark-blue armour with a dragon-head helmet together (one famous dragoon’s exact look)",
         "a red coat and wide hat over a rat-like face (one famous dragon knight’s exact look)",
         "wings growing from the body",
-        "a dragon mount under her"
+        "a dragon mount under her",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: tall adult in deep-violet dragon-scale plate with wing-shaped shoulder guards, a tall helmet with two swept-back horns, a long lance with a yellow pennant, crouched to leap.",
       "core": "A spear-wielding knight in dragon-styled armour leaps so high in battle that she vanishes off the top of the page for a whole turn, then comes down with a devastating strike, usually just after the fight has ended.",
@@ -542,7 +561,8 @@
         "green hair with a green dress together (one famous summoner’s exact look)",
         "a real horn growing from the forehead (it is an ornament on a headband)",
         "a summoned beast drawn in one game’s exact design",
-        "a revealing outfit"
+        "a revealing outfit",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young teen in a hooded moss-green leaf-pattern cape, a cream tunic, beaded dark hair, a horn ornament on a headband, a glowing amber stone held up, a giant beast silhouette behind.",
       "core": "A small, young summoner who looks far too young for a battlefield calls down beasts of fire, ice and thunder bigger than the castle walls, and remembers to thank each one politely before it leaves.",
@@ -562,14 +582,15 @@
     },
     "M20": {
       "base": "human",
-      "presentation": "A tall young adult paladin in gleaming white-and-silver plate armour with a long pale cape and a big round holy shield, short pale-gold hair and a calm, earnest face, a radiant sword held low. Beside him on a wooden stand stands a suit of jagged black spiked armour with a horned helmet, like an embarrassing old portrait.",
+      "presentation": "A tall young adult paladin in gleaming white-and-silver plate armour with a long pale cape and a big round plain silver shield, short pale-gold hair and a calm, earnest face, a radiant sword held low. Beside him on a wooden stand stands a suit of jagged black spiked armour with a horned helmet, like an embarrassing old portrait.",
       "notOnPage": [
-        "long silver hair with white plate and a winged crest together (one famous paladin’s exact look)",
+        "long silver hair with white plate together (one famous paladin’s exact look)",
         "the black spiked armour worn on his body",
         "a halo",
-        "glowing red eyes"
+        "glowing red eyes",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: tall young paladin in white-and-silver plate, a pale cape, a round holy shield, short pale-gold hair, a radiant sword held low; jagged black spiked armour on a stand beside him.",
+      "look": "Design recipe: tall young paladin in white-and-silver plate, a pale cape, a round plain silver shield, short pale-gold hair, a radiant sword held low; jagged black spiked armour on a stand beside him.",
       "core": "A once-feared knight in black spiked armour has turned paladin in gleaming white plate and is now the gentlest, most apologetic hero in the kingdom, still wincing whenever anyone mentions what the old armour did.",
       "variants": [
         "Captain of the king’s air fleet who turns from his old orders and becomes a holy knight on a mountain top",
@@ -592,7 +613,8 @@
         "spiky blond hair with a single shoulder pauldron and a huge riveted broadsword together (one famous mercenary’s exact look)",
         "glowing blue-green eyes",
         "a sword drawn smaller than the man",
-        "a military uniform"
+        "a military uniform",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lean young swordsman with huge spiky ash-brown hair, a sleeveless charcoal top, one steel pauldron, a red scarf, a broadsword taller than he is, in a victory pose.",
       "core": "A spiky-haired mercenary swordsman carries a blade taller than he is, acts cool and distant in every conversation, and the instant any battle ends strikes a full heroic victory pose while the fanfare plays, no matter how small the win.",
@@ -616,7 +638,8 @@
         "a white sleeveless jumpsuit with a crossbow and a high ponytail together (one famous princess’s exact look)",
         "a ball gown",
         "a revealing outfit",
-        "a captive princess in a tower"
+        "a captive princess in a tower",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: teen princess in a knee-length rose travelling dress, leggings, boots and fingerless gloves, a gold crown askew on a high ponytail, a crossbow on her back, beaming over a bowl of stew.",
       "core": "A princess bored of palace life slips out of the castle, past the guards, and joins the party, fighting better than most of the knights sent to bring her home, while insisting that nobody recognises her.",
@@ -640,7 +663,8 @@
         "a red cap, a blue-and-yellow striped shirt and a purple backpack together (one famous kid’s exact look)",
         "a real gun",
         "an alien with a giant swirling face",
-        "a school uniform"
+        "a school uniform",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young teen in a green-and-white striped T-shirt, shorts, sneakers, a backwards mustard cap, an orange backpack, a wooden bat on one shoulder, a yo-yo.",
       "core": "An ordinary kid from a small suburban town with a baseball cap, a backpack and a trusty bat discovers psychic powers and sets out to save the world, phoning home between dungeons.",
@@ -665,7 +689,8 @@
         "a yellow scarf, brown spiky hair and a green tunic together (one famous adept’s exact look)",
         "a magic wand",
         "lightning bolts fired at a person",
-        "a pillar drawn smaller than the hero"
+        "a pillar drawn smaller than the hero",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young teen with a long crimson scarf, a sky-blue tunic over leather armour, gauntlets, one hand out while a giant glowing see-through hand pushes a stone pillar.",
       "core": "A young adept wields elemental powers that could shake mountains, summon storms and grow forests, and uses them almost entirely to push crates, freeze puddles and nudge pillars into place so the party can reach the next ledge.",
@@ -688,7 +713,8 @@
         "blue hair with a blue-and-white outfit and a headband together (one famous dragon hero’s exact look)",
         "a scary, scaly horror dragon, blood",
         "a half-transformed body, body horror",
-        "a glowing pink-haired magical form (one famous half-esper’s exact transformation)"
+        "a glowing pink-haired magical form (one famous half-esper’s exact transformation)",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: slim young adult with tousled teal hair, an orange long-tailed headband, a sand tunic and a sword; his dragon form is a big round-snouted teal dragon with stubby wings wearing the same headband.",
       "core": "The last of an ancient clan who can turn into dragons, a quiet young hero fights with an ordinary sword for most of the journey and, when cornered, erupts into a huge dragon, though he can never quite control which dragon he becomes.",
@@ -713,7 +739,8 @@
         "one named traveller’s exact outfit from an eight-hero cast",
         "the companions standing inside the pool of light",
         "a modern backpacker look",
-        "eight heroes lined up in one panel"
+        "eight heroes lined up in one panel",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young adult traveller in a long olive cloak, a wide-brimmed hat, a satchel and a walking staff, alone in a warm pool of light, three companions as faint outlines just outside it.",
       "core": "One of eight travellers whose paths cross on the same road, this hero walks in a full party of four on the world map, yet in every story scene stands completely alone, as if the other three had politely stepped out of the frame.",
@@ -737,7 +764,8 @@
         "a long black coat, silver hair and two facial scars together (one famous gambler’s exact look)",
         "a pirate’s eyepatch and skull hat",
         "a playing-card suit emblem on the chest",
-        "slot-machine reels on his body"
+        "slot-machine reels on his body",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: tall adult captain in a long charcoal coat with silver trim flaring open, a high collar, long auburn hair tied back, gloves, a big coin flipping above one thumb, at an airship wheel.",
       "core": "A flamboyant gambler captain runs a flying casino aboard the fastest airship in the sky and will bet anything (the ship, the course, his loyalty) on the toss of a coin, a bet he would honour if he lost, which he never has.",
@@ -762,7 +790,8 @@
         "a blue outfit with red highlights, a domino mask, a hat and a cape all together (the recurring job outfit’s exact look)",
         "bruises, bandages, blood",
         "a superhero mask with spandex",
-        "a frog held in the mouth"
+        "a frog held in the mouth",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: adult mage in a long teal coat, a black domino mask, a wide plumed burgundy hat, a short grey cape, a fat notebook of monster sketches, cartoon stars over the hat.",
       "core": "A masked mage collects spells the hard way: by standing in front of monsters and letting them hit him with their strangest attacks, then using those very attacks on the next monster.",
@@ -786,7 +815,8 @@
         "one famous space navy’s exact insignia and coloured shirts",
         "a space helmet",
         "a spaceship parked in the village",
-        "beam fire aimed at a person"
+        "beam fire aimed at a person",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young adult officer in a white-and-navy high-collared uniform with gold shoulder flashes, a sword strapped over it, a silver beam pistol glowing like a short blade, a village cloak on one shoulder.",
       "core": "A young officer from a starfaring federation lands on an undeveloped sword-and-sorcery planet, is hailed by the locals as the hero of legend because his standard-issue beam pistol looks like a sword of light, and must save their world without revealing any advanced technology.",
@@ -807,16 +837,17 @@
       "presentation": "A young teen in a sleeveless sky-blue tunic, a long-tailed orange headband, brown shorts and short boots, holding up a long sword whose blade is pitted with orange rust and chipped along the edge, standing beside a mossy stone with a sword-shaped slot in it. A wooden shield is slung on the back.",
       "notOnPage": [
         "a green pointed cap and green tunic (one famous hero’s exact look)",
-        "a gleaming sword in a stone pedestal under a triangle crest",
+        "a gleaming sword with a purple wing-shaped hilt standing in a stone pedestal (one famous legendary sword’s exact look)",
         "one famous sword kid’s exact headband and tunic colours",
-        "a sword pulled from an anvil with a crown"
+        "a sword pulled from an anvil with a crown",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young teen in a sleeveless sky-blue tunic and a long-tailed orange headband, holding up a long rust-pitted chipped sword beside a mossy stone with a sword-shaped slot, a wooden shield on the back.",
       "core": "A village kid trespassing by a waterfall pulls a rusty old sword out of a stone, which unleashes monsters all over the countryside, gets the kid banished from the village, and turns out to be the legendary blade once it has been reforged at eight temples.",
       "variants": [
         "Orphan raised by a village elder who pulls a rusty sword from a waterfall stone and is banished for it",
         "Gladiator who escapes a dark lord’s arena carrying a rusty sword that is secretly the legendary blade",
-        "Young hero who must gather three pendants before the legendary sword will leave its pedestal"
+        "Young hero who must clear three temples before the legendary sword will leave its stone"
       ],
       "confidence": "high",
       "sources": [
@@ -836,7 +867,8 @@
         "an orange blob with a bow on its curl (that series’ exact girl variant)",
         "a giant blob wearing a gold crown (that series’ exact king blob)",
         "a melting puddle, goo dripping off people, anything slimy and gross",
-        "the blob squashed, stretched in a fist, thrown"
+        "the blob squashed, stretched in a fist, thrown",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high glossy pale-lavender teardrop blob with a curl on top, big round eyes, an open grin and a red bandana tied on like a cape, mid-bounce.",
       "core": "A wobbling little blob monster, the weakest thing in the first field, loses its very first battle to the heroes, pops back into shape and asks to join the party, then insists on coming along to every dungeon to prove it can grow.",
@@ -856,17 +888,18 @@
     },
     "P02": {
       "base": "mascot",
-      "presentation": "A knee-high, round-bodied partner monster drawn as a game sprite: cream fur with a moss-green back, two tall leaf-shaped ears, a fluffy curled tail tipped with a bright green sprout, big shiny black eyes and a small smiling mouth. It sits on top of a capture ball (orange top half, white bottom half, a big round button in the middle) as if the ball were a stool, one paw raised, with a speech balloon holding only its own short two-syllable name.",
+      "presentation": "A knee-high, round-bodied partner monster drawn as a game sprite: cream fur with a moss-green back, two tall leaf-shaped ears, a fluffy curled tail tipped with a bright green sprout, big shiny black eyes and a small smiling mouth. It sits on top of a round glass jar as big as its body, stoppered with a fat cork, as if the jar were a stool, one paw raised, with a speech balloon holding only its own short two-syllable name.",
       "notOnPage": [
         "a yellow electric mouse with red cheek circles, black-tipped ears and a bolt-shaped tail (one franchise’s exact mascot)",
-        "a red-topped capture ball with a black band (that franchise’s exact ball)",
+        "a two-tone ball with a button in the middle, in any colours (that franchise’s capture ball)",
         "a brown fox with a cream neck ruff (that franchise’s exact evolving fox)",
-        "the monster squeezed, thrown, shut in the ball against its will"
+        "the monster squeezed, thrown, shut in the jar against its will",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: knee-high round cream-and-moss-green monster with leaf ears and a sprout-tipped tail, sitting on an orange-and-white capture ball with a big button, saying only its name.",
-      "core": "A small partner monster that belongs in a two-tone capture ball refuses to stay inside it, rides on its trainer’s shoulder and says only its own name, in a hundred tones that the whole party somehow understands.",
+      "look": "Design recipe: knee-high round cream-and-moss-green monster with leaf ears and a sprout-tipped tail, sitting on a corked glass capture jar as big as its body, saying only its name.",
+      "core": "A small partner monster that belongs in a corked glass capture jar refuses to stay inside it, rides on its trainer’s shoulder and says only its own name, in a hundred tones that the whole party somehow understands.",
       "variants": [
-        "Shoulder-riding partner monster that refuses its capture ball and follows on foot",
+        "Shoulder-riding partner monster that refuses its capture jar and follows on foot",
         "Stubborn starter monster that only starts listening after its trainer loses a battle beside it",
         "Wild monster won over with a snack after a battle, who keeps one eye on the snack bag ever after"
       ],
@@ -880,15 +913,17 @@
     },
     "P03": {
       "base": "human",
-      "presentation": "A lanky teen rival drawn as a game character: white-blond spiky hair swept up like flames, a smug half-smile, a maroon sleeveless vest over a black T-shirt, cargo shorts and high-top sneakers, and a belt of orange-and-white capture balls with one ball more than anyone else. One hand is in a pocket; the other holds up an open badge case full of shiny badges.",
+      "presentation": "A lanky teen rival drawn as a game character: white-blond spiky hair swept up like flames, a smug half-smile, a maroon sleeveless vest over a black T-shirt, cargo shorts and high-top sneakers, and a belt of corked glass capture jars with one jar more than anyone else. One hand is in a pocket; the other holds up a fistful of plain round medals dangling from bright ribbons.",
       "notOnPage": [
         "spiky brown hair with a purple shirt and a pendant (one famous rival’s exact look)",
         "long red hair with a black-and-red jacket (one famous runaway rival’s exact look)",
         "a red-and-white cap",
-        "a lab coat"
+        "a lab coat",
+        "an open case of small shaped metal badges (one franchise’s gym badges)",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: lanky teen with white-blond flame-swept spikes, a maroon vest, black T-shirt, cargo shorts and high-tops, a capture-ball belt, holding up an open badge case with a smug half-smile.",
-      "core": "The kid from next door who set out on the same morning with the same starter blessing is always one town ahead, one badge further and one monster stronger, and waits at every crossroads to say so before a battle.",
+      "look": "Design recipe: lanky teen with white-blond flame-swept spikes, a maroon vest, black T-shirt, cargo shorts and high-tops, a belt of corked capture jars, holding up a fistful of ribbon medals with a smug half-smile.",
+      "core": "The kid from next door who set out on the same morning with the same starter blessing is always one town ahead, one medal further and one monster stronger, and waits at every crossroads to say so before a battle.",
       "variants": [
         "Smug neighbour kid who set out the same morning and reaches every town first",
         "Runaway who took a starter monster from the lab and battles to prove he is strong",
@@ -908,7 +943,8 @@
         "a bunny-ear headband with a leotard and tights (one series’ exact female performer sprite)",
         "a white-greasepaint circus clown face with a red nose",
         "scary clown makeup, sharp teeth",
-        "a revealing costume"
+        "a revealing costume",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lanky adult jester in a baggy plum-and-mustard diamond harlequin suit, a three-pointed belled cap, a ruffled collar and curly shoes, juggling three balls on one foot.",
       "core": "The party clown spends every battle juggling, tripping over its own shoes and doodling on the map, and is the one calling in the guild hall that can become a great sage without the sacred book, just by surviving to level twenty.",
@@ -931,7 +967,8 @@
         "purple armour with a grey beard and a purple cape together (one famous veteran paladin’s exact look)",
         "a red-haired young commander in blue armour (one famous young paladin’s exact look)",
         "wounds, scars, a sling",
-        "a pair of cavaliers in red and green"
+        "a pair of cavaliers in red and green",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: older knight with a thick grey moustache in slate plate armour with bronze trim and a crimson cape, on a chestnut warhorse in slate barding, lance upright with a crimson pennant, a level-up box of +0 overhead.",
       "core": "The old knight sworn to guard the young lord rides into the first battle with the best lance in the army and the best numbers on the field, wins the early fights nearly alone, and then watches the recruits he trained level up past him one by one.",
@@ -956,13 +993,14 @@
         "long teal hair with a white-and-blue dress-tunic (one famous princess flyer’s exact look)",
         "three riders in matching uniforms (one famous sister trio)",
         "an arrow striking the horse, a wounded horse",
-        "a revealing outfit"
+        "a revealing outfit",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young adult rider with short black hair and a gold winged headband, coral tunic, steel breastplate and tall boots, on a white winged horse mid-air, lance with a coral pennant, peering down nervously.",
       "core": "A lance-carrying rider on a white winged horse crosses rivers, mountains and castle walls in one move, ferries stranded friends, scouts the whole map before breakfast and talks enemy fighters onto the hero’s side, but goes pale the moment anyone with a bow walks onto the field.",
       "variants": [
         "Island princess on a winged horse who talks enemy fighters onto the hero’s side",
-        "Eldest of three winged-horse sisters who call out a triangle strike from three sides",
+        "Eldest of three winged-horse sisters who call out a combined strike from three sides",
         "Rookie flyer whose horse picks every landing spot, never the rider"
       ],
       "confidence": "high",
@@ -980,7 +1018,8 @@
         "a pale big-tongued gourmand in a chef’s hat and overalls with a fork (one famous gourmand’s exact look)",
         "chewing on a beaten monster, bones, gore",
         "a scary maw full of fangs",
-        "a body caught mid-change, body horror"
+        "a body caught mid-change, body horror",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high peach pear-shaped monster with a huge grin, stubby legs, a white napkin under its chin and a big fork; a thought cloud shows its other forms with the same grin and napkin.",
       "core": "A friendly monster in the party never levels up the normal way: after each battle it gobbles the snack a beaten monster leaves behind when it poofs and turns into a new monster on the spot, sometimes a mighty winged lizard, sometimes a very confused jellyfish.",
@@ -1004,7 +1043,8 @@
         "golden fur with brown-tipped ears and a five-curled tail (one famous cat companion’s exact look)",
         "a small white cat with bat-like wings (one famous winged cat’s exact look)",
         "a crowned cat riding a giant white plush toy with a megaphone (one famous fortune-teller’s exact look)",
-        "the cat carried by the scruff, squeezed, hurt"
+        "the cat carried by the scruff, squeezed, hurt",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high smoke-grey cat with white socks and ruff, amber eyes and a spiral tail, sitting on a chest and scowling at the cork of a green bottle hung on a red cord around its neck.",
       "core": "A small talking cat with a spiral tail is the party’s guide, scout and cheerleader; it carries the one medicine that can save the day in a bottle around its neck, and it cannot open the bottle without thumbs.",
@@ -1029,7 +1069,8 @@
         "a black skull-and-crossbones flag",
         "a face on the hull, eyes on the bow",
         "a sinking ship, a wreck, sailors overboard",
-        "a ship sailing across grass, roads, sand"
+        "a ship sailing across grass, roads, sand",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: chunky two-masted honey-brown ship with cream coral-striped sails, a gull figurehead and a crow’s nest, anchored off a beach with a rope ladder down to the sand.",
       "core": "The two-masted sailing ship the party won from a band of reformed pirates carries everyone across the ocean, past sea monsters and between port towns, and is useless the moment the coast ends: it parks at the shore and waits, sails flapping, while the party walks inland.",
@@ -1053,7 +1094,8 @@
         "short spiky grey hair with a grey cowl over the mouth, grey-blue armour and a cape together (one famous ninja prince’s exact look)",
         "blood, wounds, a weapon striking a person",
         "a skin-tight catsuit",
-        "a skull mask, anything frightening"
+        "a skull mask, anything frightening",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: slim ninja in a charcoal hooded suit and face wrap with a long vermilion scarf, short blades on the back, mid-leap, flinging an ornate golden sword with throwing stars in the other hand.",
       "core": "The fastest fighter in the party carries two short blades and a pouch of throwing stars, and in a pinch throws whatever is in the bag: the spare sword, the magic scroll, and once, to everyone’s horror, the legendary blade the party spent three dungeons finding.",
@@ -1078,7 +1120,8 @@
         "a green-and-white mitre-hat with a green coat, an orange scarf and a long sword on the back together (one famous retainer priest’s exact look)",
         "a hooded white robe with a bold trim pattern (the white mage’s look)",
         "a coffin, a skeleton, death imagery",
-        "wounds, blood"
+        "wounds, blood",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young adult priest in a long burgundy coat and a tall boxy cream mitre-hat with a gold plate, raising a ring-topped staff over a knocked-out friend while a gold coin flips above.",
       "core": "The party priest keeps everyone patched up with steady healing, and has exactly one spell for standing a knocked-out friend back up: it works half the time, so every revival is a coin toss the priest insists on calling faith.",
@@ -1103,7 +1146,8 @@
         "a blue-haired muscle-bound giant (one famous wall-crusher’s exact look)",
         "a grey-bearded bard with a lute and a crossbow (one famous companion bard’s look)",
         "bar brawls, blood, bruises",
-        "a shirtless bodybuilder pose"
+        "a shirtless bodybuilder pose",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: stocky muscle-bound adult with a shaggy brown mane, red headband and big grin, an olive vest, studded belt and fingerless gloves, two packs on his back, beside a wall with a shoulder-shaped hole.",
       "core": "The hero’s oldest friend has turned up on every adventure since the very first: he breaks down walls, carries the luggage, knows the hero’s favourite meal, and is already waiting on the dock whenever a ship sails for a strange new harbour.",
@@ -1126,7 +1170,8 @@
         "a white furry winged dragon with big pointed ears (one famous flying mount’s exact look)",
         "a flaming phoenix with fire trailing off the wings",
         "a horse saddle with reins and a bit in the beak",
-        "the bird landing on a mountain peak, a rooftop, the sea"
+        "the bird landing on a mountain peak, a rooftop, the sea",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: gigantic white bird with teal wingtips, a long teal-and-white tail and a three-feather crown, gliding over a meadow with the whole party in a row on its back.",
       "core": "A gigantic sacred bird, hatched from an enormous egg the party spent half the journey waking, now carries everyone on its back across the whole world map, landing only on open grass and refusing to touch down anywhere it does not like the look of.",
@@ -1149,7 +1194,8 @@
         "a raised visor showing a face",
         "a horned helmet with a black cape (the dark knight’s look)",
         "spikes and skulls, an evil black-knight look",
-        "a horse under him"
+        "a horse under him",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: short square knight fully hidden in gunmetal plate with brass rivets and a bucket helm, a tower shield as tall as he is planted on a bridge, lance across the top, a big 0 above the shield.",
       "core": "The army’s heaviest knight plants a tower shield in the middle of the bridge and nothing gets past, ever; the trouble is getting him to the bridge, because in full plate he moves two squares a turn and the battle is usually over before he arrives.",
@@ -1173,7 +1219,8 @@
         "long black hair with a red outfit and twin swords (one famous mercenary swordsman’s exact look)",
         "a grinning skull mask, anything frightening",
         "blood, wounds",
-        "a samurai’s full armour"
+        "a samurai’s full armour",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lean swordsman with long white hair tied back, a high-collared charcoal coat, a scarf over the lower face and a curved blade dipping low as a small figure talks to him, a “…” balloon overhead.",
       "core": "The silent sword-for-hire guarding the enemy fort cuts through everyone the army sends at him, until the one person he will not raise his blade against walks up and talks to him, and he quietly crosses over to the hero’s side with his famous critical-strike blade still in hand.",
@@ -1198,7 +1245,8 @@
         "a red-haired knight in red armour beside a green-haired knight in green armour (one famous pair’s exact look)",
         "flirting, roses, hearts",
         "wounded horses, blood",
-        "a third rider in matching colours"
+        "a third rider in matching colours",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: two cavaliers side by side, a stern dark-haired rider in cherry-red armour on a grey horse and a grinning sandy-ponytailed rider in mint-green armour on a bay horse, lances raised.",
       "core": "Two mounted knights who trained in the same squad ride into every battle side by side, one in red and serious, one in green and easygoing, finishing each other’s charges and arguing about who landed the last hit.",
@@ -1224,7 +1272,8 @@
         "a white chest plate with a red scarf, red gloves and red boots together (one famous skeleton guard’s exact look)",
         "a short round skeleton in a hooded jacket and slippers (one famous lazy skeleton’s exact look)",
         "a scary undead skeleton, a skull and crossbones",
-        "bones flying at people, injuries"
+        "bones flying at people, injuries",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: tall lanky cartoon skeleton with a big grinning skull, a white chest plate with gold trim, a long teal scarf, orange gloves and boots, explaining a glowing tile puzzle beside a sign.",
       "core": "A tall, gangly skeleton guard patrols the snowy woods with a head full of elaborate puzzles and a heart full of hope: he wants to catch a hero so he can join the royal guard and be popular, and he would much rather just be friends.",
@@ -1248,7 +1297,8 @@
         "a white snowman imp in a blue two-pointed cap with a blue collar and blue boots together (one franchise’s exact mascot demon)",
         "a plain winter snowman with a carrot nose, coal buttons and a top hat",
         "a melting snowman, a snowman being hurt",
-        "scary demon horns, fangs"
+        "scary demon horns, fangs",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high snowman imp with a wide grin, a mint two-pointed jester cap with plum bobbles, a mint frilled collar and plum boots, ice crystals swirling, one mitten held out for payment.",
       "core": "A knee-high snowman imp with a cheeky grin and a two-pointed jester cap stops the party in the dungeon and, instead of fighting, haggles: hand over some coins, a potion and a compliment, and it will join the party and coat your enemies in ice with a giggle.",
@@ -1272,7 +1322,8 @@
         "a stagecoach with a driver in a top hat",
         "the horse whipped, straining, hurt",
         "a motorised cart",
-        "a horn, wings on the horse"
+        "a horn, wings on the horse",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: chestnut draught horse with a cream mane and feathered hooves pulling a white-canvas covered wagon with red-spoked wheels, three party members peeking out of the flaps.",
       "core": "A big, calm draught horse pulls the party’s covered wagon from town to town; the heroes who are not in the fighting line ride inside, napping, snacking and shouting advice, and swap out mid-battle whenever someone needs a rest.",
@@ -1292,10 +1343,11 @@
       "base": "vehicle",
       "presentation": "A giant flightless riding bird drawn at true scale as a game sprite, a head taller than the young hero on its back: bright yellow plumage with a fluffy cream ruff around its long neck, a crown of three round cream feathers on its head, big amber eyes, a dusky-pink beak, stubby wings tucked back and huge three-toed legs mid-stride. It wears a teal saddle blanket and simple rope reins, and a long dust trail streams behind it past monsters left blinking in the grass.",
       "notOnPage": [
-        "a yellow riding bird with a swept-back crest tuft and a pale orange beak (one series’ exact bird)",
+        "a yellow riding bird with a swept-back head tuft and a pale orange beak (one series’ exact bird)",
         "the bird flying on big feathered wings",
         "a racing jockey’s silks and numbers",
-        "the bird whipped, spurred, hurt"
+        "the bird whipped, spurred, hurt",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: giant yellow flightless bird with a cream neck ruff, a three-round-feather crown, amber eyes and a dusky-pink beak, mid-sprint with a hero on a teal saddle blanket, monsters left blinking in its dust.",
       "core": "A giant flightless yellow bird, taller than the hero who rides it, carries one rider across the overworld at a full sprint, so fast that the monsters in the grass never get a turn, and bolts back to its forest the moment the rider climbs down.",
@@ -1318,7 +1370,8 @@
         "white fur with a red pompom, a red nose and purple bat wings together (one series’ exact mascot)",
         "a koala face with big round ears",
         "the mascot squeezed, its antenna pulled",
-        "a speech balloon with a famous series catchphrase"
+        "a speech balloon with a famous series catchphrase",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high round pale-grey mascot with a brown button nose, teal bat wings and a glowing gold pompom antenna, hugging a big save book with a quill, a satchel of letters at its side.",
       "core": "A round, soft-furred little creature with bat wings and a bobbing pompom antenna runs the save point, delivers the party’s letters and keeps a potion shop open in the cave, and ends every sentence with its own little squeak-word.",
@@ -1341,7 +1394,8 @@
         "a sleek silver winged time machine with a glass canopy (one famous time machine’s exact look)",
         "a modern jet, a zeppelin with a gondola",
         "a crash in flames, people falling",
-        "a face on the hull"
+        "a face on the hull",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: big airship with a teal wooden hull, a three-patch cream balloon, four brass propellers and stubby wings, hovering over a town with a rope ladder down and one engine coughing smoke.",
       "core": "The party airship is the best thing they own: a flying home with bunks, a galley and an open deck above the clouds, which lands only on open grass, rattles on every turn and needs a new propeller, a balloon patch and an engine part at every port.",
@@ -1365,7 +1419,8 @@
         "a pale blue-white orb with dragonfly wings (one famous fairy guide’s exact look)",
         "a speck of light too small to read",
         "a fairy in a revealing dress",
-        "a fairy shaken in a bottle"
+        "a fairy shaken in a bottle",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: head-sized glowing mint-green orb with two pairs of big wings and gold sparkles beside the hero’s ear, a bold exclamation-mark balloon, a bright ring of light around the weak spot.",
       "core": "A glowing fairy flits beside the hero through every dungeon, pointing out the obvious, the important and then the obvious again, and is right just often enough that nobody can tell it to be quiet.",
@@ -1390,7 +1445,8 @@
         "a blond pilot with a cigarette and a long spear (one famous pilot’s exact look)",
         "a cigarette, smoking",
         "a lab coat",
-        "injuries from machinery"
+        "injuries from machinery",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: burly older engineer with a grey handlebar moustache, a grey crew cut, brass goggles on the forehead, a leather tool apron and a huge wrench over his shoulder, beside a freshly dented propeller hub.",
       "core": "The best mechanic in the kingdom built the airship, owns the airship, flies the airship and yells at the airship, and turns up in every new story with a different backstory, the same moustache and the same wrench.",
@@ -1413,7 +1469,8 @@
         "short purple hair under a helmet with an antenna, round glasses and an orange tunic together (one famous inventor’s exact look)",
         "a blond boy in round glasses and a green school blazer (one famous boy scientist’s exact look)",
         "explosions with injuries, burns",
-        "a lab coat with a mad-scientist grin"
+        "a lab coat with a mad-scientist grin",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: teen inventor with big round glasses, a leather flight cap with brass goggles, a mint bob, a teal tool vest and a gadget backpack with a coil and dish, holding up a sparking gadget.",
       "core": "The party’s teen genius takes one look at a broken robot, a dead teleporter and a sack of junk and says: give me one night. By morning there is a working gadget, a scorched workbench and a long explanation nobody asked for.",
@@ -1436,7 +1493,8 @@
         "a sage-green cape over a gold breastplate with white britches and blue boots together (one famous frog knight’s exact look)",
         "a realistic slimy frog covered in warts",
         "a little gold crown (the fairy-tale frog prince)",
-        "a kiss, romance"
+        "a kiss, romance",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: upright frog knight as tall as a short adult, mossy-green head, golden eyes, copper breastplate, crimson cape and a broadsword in salute, tongue snatching a coin.",
       "core": "A wandering knight was cursed into a frog years ago and never stopped training: he is still the finest swordsman in the party, still speaks in grand old courtly phrases, and still bristles every time a child tries to pat him on the head.",
@@ -1459,7 +1517,8 @@
         "a round bronze robot with a smoking chimney on its back (one famous rescued robot’s exact look)",
         "a wooden doll in a blue hat and cape (one famous star-spirit doll’s exact look)",
         "a killer robot with red eyes and claws",
-        "exposed wires and sparks from damage"
+        "exposed wires and sparks from damage",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: chunky robot with a round sea-green riveted body, piston arms with three-fingered hands, a dome head with amber eyes and orange repair patches, one painted with a flower, kneeling gently.",
       "core": "A big round-bodied robot found switched off in a ruined dome is patched up by the party and wakes with no memory of its old orders; it turns out to be the gentlest member of the party, polite to everyone, kind to animals and devastating in a fight.",
@@ -1483,7 +1542,8 @@
         "a long white beard with round glasses and a high-collared purple coat together (one famous great sage’s exact look)",
         "a blue pointed hat covered in stars (the storybook wizard)",
         "a sickbed, illness",
-        "a skull, death imagery"
+        "a skull, death imagery",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: frail elderly sage with a belt-length white beard and low ponytail, a high-collared rust-red robe with cream trim and a gnarled staff, finger to temple under a thought cloud of question marks and one bright rune.",
       "core": "The greatest sage in the land joins the party for one last journey with a beard down to his belt and every spell in the world in his head, except that at his age he can only remember a few of them, and the big one comes back at exactly the wrong moment.",
@@ -1507,7 +1567,8 @@
         "a bikini top with a long loincloth and jewelled bangles (one famous dancer’s exact look)",
         "long purple hair with a jewelled hairpiece",
         "a revealing costume",
-        "a belly dancer’s coin top"
+        "a belly dancer’s coin top",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lithe adult dancer in a long-sleeved saffron wrap top and gathered trousers, a teal sash and wrist ribbons, a teal fan, mid-twirl as the floor behind her sweeps into a beach.",
       "core": "The party dancer does not swing a sword: she dances, and the battlefield changes with her, the dungeon floor rolling away into a meadow, a snowfield and a stormy beach while every monster suddenly fights on her terms.",
@@ -1531,7 +1592,8 @@
         "a pointed straw hat with a shadowed face (the black mage’s look)",
         "skull-marked poison clouds hurting people",
         "a witch’s cauldron and a crooked nose",
-        "a lab coat with a mad-scientist grin"
+        "a lab coat with a mad-scientist grin",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young adult alchemist in a long olive apron and a rust beret with goggles, a bottle bandolier, pouring a pink flask into a green one with a puff of rainbow smoke.",
       "core": "The party alchemist can combine any two items in the bag into something new, usually something wonderful, and now and then the best healing draught and the strongest tonic combine into a cloud of glitter that makes everyone speak in rhyme.",
@@ -1550,14 +1612,15 @@
     },
     "P31": {
       "base": "human",
-      "presentation": "A stocky knight drawn as a game character in polished brass plate armour a size too big: a helmet with a tall crimson plume and the visor flipped up over a red, shouting face with a bristly ginger moustache, a crimson tabard with a big gold crown emblem, and a long sword held high. He is mid-dive in front of a princess, and a damage number bounces off his breastplate.",
+      "presentation": "A stocky knight drawn as a game character in polished brass plate armour a size too big: a helmet with a tall crimson plume and the visor flipped up over a red, shouting face with a bristly ginger moustache, a crimson tabard with a broad gold border, and a long sword held high. He is mid-dive in front of a princess, and a damage number bounces off his breastplate.",
       "notOnPage": [
         "silver armour worn with shorts and a white-plumed helmet together (one famous palace captain’s exact look)",
         "a dark horned helmet (the dark knight’s look)",
         "wounds, blood",
-        "romance with the princess"
+        "romance with the princess",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: stocky knight in too-big brass plate with a tall crimson plume, visor up over a red shouting moustached face, a crimson crown tabard, mid-dive in front of the princess as a damage number bounces off.",
+      "look": "Design recipe: stocky knight in too-big brass plate with a tall crimson plume, visor up over a red shouting moustached face, a gold-bordered crimson tabard, mid-dive in front of the princess as a damage number bounces off.",
       "core": "The captain of the palace guard has sworn to protect the princess with his life and announces it, loudly, at every opportunity; in battle he throws himself in front of every blow aimed at her, clanking, shouting and unbreakable, while she slips off to do the actual adventuring.",
       "variants": [
         "Pompous palace captain who dives in front of every blow meant for the princess",
@@ -1578,7 +1641,8 @@
         "a white yeti with a bone club and a scarf (one famous yeti’s exact look)",
         "fangs, claws, a scary roaring monster",
         "blood, broken bones",
-        "chains, a leash"
+        "chains, a leash",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: towering shaggy oatmeal-furred snow beast with a slate-grey face, kind eyes and an underbite grin, a knobbly club on its shoulder, bending to hear its small friend whisper, an ice sculpture beside it.",
       "core": "A huge, shaggy snow beast from the mountain caves joins the party for one reason only: its small friend told it to. It obeys nobody else, charges into every battle on its own, and carves ice sculptures between fights.",
@@ -1602,7 +1666,8 @@
         "multicoloured robes with black-and-white triangle trim, spikes and sun-shaped polka dots (one famous mime’s exact look)",
         "white face paint with a striped shirt and a beret (the street-mime cliché)",
         "a creepy horror mask",
-        "an invisible-box routine"
+        "an invisible-box routine",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: figure hidden in layered coral, teal and mustard patchwork robes and a big hood, a blank white mask, hand-hiding sleeves, a see-through outline of the copied ally repeating the move behind them.",
       "core": "A mysterious figure wrapped head to toe in layered patchwork robes and a blank mask never says who they are, never casts a spell of their own and never needs to: on their turn they copy whatever the last party member did, perfectly, mistakes included.",
@@ -1626,7 +1691,8 @@
         "a black ninja suit with spiked shoulder pads and a crested headband with two spikes (one famous mercenary’s exact look)",
         "a muscular older swordsman in a sleeveless top (one famous mercenary captain’s look)",
         "a blade held to someone’s throat",
-        "blood, wounds"
+        "blood, wounds",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lean mercenary in a broad-brimmed slate hat, a wine-red scarf over the lower face, a long duster coat and a two-handed sword on the back, holding out a palm for payment beside a fat coin purse.",
       "core": "The best sword for hire in the tavern joins the party for a fee, fights like three people and says almost nothing, and after any battle may simply decide the job is done and walk off into the night, leaving the party one fighter short at the worst possible moment.",
@@ -1650,7 +1716,8 @@
         "a black-and-blue armoured dragon king with spread wings (one series’ exact dragon summon)",
         "a blue-skinned ice maiden (one series’ exact ice summon)",
         "a horned demon wreathed in fire (one series’ exact fire summon)",
-        "burned people, destruction with victims"
+        "burned people, destruction with victims",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: colossal glowing jade-crystal dragon bursting from a golden summoning circle in the sky, wings spread, breathing a white beam, the summoner small below, a damage number running off the panel.",
       "core": "Called down by a summoner’s spell, a gigantic beast bigger than the castle bursts through a glowing circle in the sky, delivers one enormous attack that fills the whole screen, and vanishes before anyone can say thank you.",
@@ -1669,14 +1736,15 @@
     },
     "P36": {
       "base": "human",
-      "presentation": "A young adult warrior drawn as a game character: curly copper hair tied back, a gold-and-orange tunic with light bronze armour and a big sunburst crest on the chest, a short saffron cape, sandals and a curved sword glowing like sunlight. They stand back to back with a partner whose staff glows white like starlight, the two weapons crossing above them in a big X of light.",
+      "presentation": "A young adult warrior drawn as a game character: curly copper hair tied back, a gold-and-orange tunic under light bronze armour with a big round breastplate polished like the sun, a short saffron cape, sandals and a curved sword glowing like sunlight. They stand back to back with a partner whose staff glows white like starlight, the two weapons crossing above them in a big X of light.",
       "notOnPage": [
         "a blond youth with a sun-shaped sword beside a blue-haired girl with a crescent staff (one famous pair’s exact look)",
         "romance between the partners",
         "a pointed straw hat",
-        "burns, injuries"
+        "burns, injuries",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: young adult warrior with tied-back copper curls, a gold-and-orange tunic, bronze armour with a sunburst crest and a sun-glowing curved sword, back to back with a partner, weapons crossing in an X of light.",
+      "look": "Design recipe: young adult warrior with tied-back copper curls, a gold-and-orange tunic, bronze armour with a big round sun-bright breastplate and a sun-glowing curved sword, back to back with a partner, weapons crossing in an X of light.",
       "core": "One of two chosen warriors who have trained together since childhood, the sun-blade fighter is strong alone and unstoppable with a partner: the best moves in the kit only work when both partners strike at exactly the same moment.",
       "variants": [
         "Sun-blade warrior who trained beside a night-powered partner since childhood and fights best as a pair",
@@ -1697,7 +1765,8 @@
         "blonde hair with a red bow and a pink dress with a white collar together (one famous psychic girl’s exact look)",
         "short pink hair on a tough princess (one famous psychic princess’s look)",
         "a red baseball cap (the bat-wielding kid’s look)",
-        "kidnap ropes, gags"
+        "kidnap ropes, gags",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: young teen girl with brown pigtails and a big teal bow, a mustard dress with a white collar and teal sneakers, frying pan on her belt, eyes closed and hands together in prayer amid swirls of pink psychic light.",
       "core": "The party psychic is a kid with a frying pan and enormous mind powers (freezing blasts, shields, healing), and when every attack has failed against the final monster, she does the strangest thing in her kit: she closes her eyes and prays, and the whole world prays with her.",
@@ -1724,7 +1793,8 @@
         "a black-and-tan doberman beside a black-clad masked mercenary (one famous mercenary’s dog)",
         "a dog shaped like a toaster (one famous shapeshifting dog’s robot form)",
         "the dog hurt, kicked, on a short leash",
-        "snarling fangs, a dog biting a person"
+        "snarling fangs, a dog biting a person",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: sprite-style russet hound with big floppy ears, a white blaze and a red collar with a big brass tag, leaping in front of the hero to block a hit, a dug-up key behind it.",
       "core": "A loyal dog trots at its person’s heel through every dungeon and decides for itself when to join a fight: half the time it leaps in front of an attack and snaps back, the other half it is busy digging up buried treasure two rooms away.",
@@ -1747,7 +1817,8 @@
         "long pointed ears",
         "a bare human torso",
         "a separate rider sitting on a horse",
-        "a horse’s head in place of the human head"
+        "a horse’s head in place of the human head",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: horse-bodied knight, a woman’s torso on a chestnut horse body, copper breastplate and plumed helmet, lance upright, spare lances, a bedroll and a dented cook pot strapped on her back.",
       "core": "A horse-bodied centaur knight of the castle guard is the army’s fastest lancer, its pack animal and its camp cook all at once: she gallops across the battlefield with three spare lances strapped to her flanks and a cook pot clanking behind, and nobody else gets to complain about the load.",
@@ -1773,7 +1844,8 @@
         "pale grey skin, light blue hair, pointed ears, a hooded cape and a scythe together (one famous fallen prince’s exact look)",
         "full dark armour with a horned helmet (one famous armoured sorcerer’s exact look)",
         "a skull mask, demon horns",
-        "blood"
+        "blood",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: tall pale sorcerer with long straight violet hair and a scowl, a high-collared black-and-crimson cape billowing, arms folded at a tower door, a dark violet sword point-down, violet lightning at his hands.",
       "core": "The dark sorcerer who spent the first half of the story trying to destroy the heroes turns up at the door of the final dungeon, arms folded, cape billowing: he has his own score to settle with the real villain, and he is coming along uninvited.",
@@ -1796,7 +1868,8 @@
         "a white robe with blue trim, a scarlet cape and a sceptre taller than he is topped with an emerald and a cross together (one famous king’s exact look)",
         "a sinister king on a throne of skulls",
         "a modern suit and tie",
-        "a huge heap of treasure handed over"
+        "a huge heap of treasure handed over",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: short round old king with a long white beard, a red-jewelled gold crown and a scarlet ermine robe on a huge gold throne, holding out a small purse of gold, three small open chests beside him, one holding a torch.",
       "core": "The kindly old king on the big red throne summons the hero, explains that the whole world is in peril, and hands over the kingdom’s entire contribution to saving it: a small purse of gold, one torch and a key, followed by a royal wave toward the door.",
@@ -1822,7 +1895,8 @@
         "a red robe with a white beard and arms held out between two flames on a black screen (one famous cave scene’s exact look)",
         "a wizard’s pointed hat and staff",
         "a frightening hermit with bones on the floor",
-        "a shop shelf of items"
+        "a shop shelf of items",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: frail old man with a white beard and bald head in a brown rope-belted robe, between two campfires in a dark cave, holding out a wooden sword, one line in the speech box.",
       "core": "Deep in a dark cave at the very start of the journey stands an old man between two crackling fires, who offers the hero a wooden sword, one sentence about danger and absolutely no further explanation.",
@@ -1847,7 +1921,8 @@
         "the villager moving between panels",
         "a crowd of townsfolk all talking at once",
         "an angry villager with a pitchfork",
-        "a sign naming a real game town"
+        "a sign naming a real game town",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: villager in a straw hat, plaid shirt and overalls standing on one exact tile by the town gate with a fixed smile and the same welcome line in a text box.",
       "core": "In the town square stands a cheerful villager whose entire purpose in life is to welcome visitors to the town, and who says exactly the same sentence every time anyone speaks to them: before the quest, after the quest and after the end of the world.",
@@ -1870,7 +1945,8 @@
         "a hooded reaper with a scythe",
         "glowing eyes under the hood",
         "a fortune-teller’s crystal ball",
-        "a monster lurking in a cave"
+        "a monster lurking in a cave",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: villager in a deep moss-green hood and patched brown cloak in a dim tavern corner, tapping the nose with a knowing smile, tea in hand, a balloon of strange capital letters.",
       "core": "A hooded villager in the corner of the tavern offers the hero a hint so strange it sounds like nonsense, and the party spends the whole adventure arguing about it until the last dungeon, where it turns out to be exactly, literally right.",
@@ -1895,7 +1971,8 @@
         "a blue-skinned robed sorcerer who turns into a huge purple-scaled dragon (one famous dark lord’s exact look)",
         "a throne made of real bones, blood",
         "a black armoured lord with a breathing mask",
-        "the dragon form fighting in the same panel"
+        "the dragon form fighting in the same panel",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: gaunt pale sorcerer-king in a horned crimson hood and black-collared crimson robe on a black throne, reaching out beside a two-answer box, his shadow on the wall a huge dragon.",
       "core": "At the top of his castle, after the whole journey, the dark lord does not attack: he leans forward on his throne and offers the hero half the world to join him, and the whole comic hangs on one two-answer question box.",
@@ -1915,14 +1992,15 @@
     },
     "N06": {
       "base": "human",
-      "presentation": "A tall knight drawn as a game character in dark gunmetal plate armour, a crested great helm topped by one tall swept-back fin, a long crimson cape and a huge two-handed sword, pointing at the heroes mid-boast. In an inset above, the same fin-crested helm and crimson cape crown a towering giant of shadow on a final throne.",
+      "presentation": "A tall knight drawn as a game character in dark gunmetal plate armour, a barrel-shaped great helm with narrow eye slits and a long crimson horsehair tail streaming from its top, a long crimson cape and a huge two-handed sword, pointing at the heroes mid-boast. In an inset above, the same horsehair-tailed helm and crimson cape crown a towering giant of shadow on a final throne.",
       "notOnPage": [
         "a horned helmet with two big side horns and two small top horns over a blue cape with gold trim, glowing eyes in the visor (one famous first boss’s exact look)",
         "a breathing mask (the masked dark lord’s look)",
         "a skull for a face",
-        "blood"
+        "blood",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: tall knight in gunmetal plate with a fin-crested great helm, a crimson cape and a huge two-handed sword, pointing mid-boast; an inset shows the same helm and cape on a towering shadow giant.",
+      "look": "Design recipe: tall knight in gunmetal plate with a horsehair-tailed great helm, a crimson cape and a huge two-handed sword, pointing mid-boast; an inset shows the same helm and cape on a towering shadow giant.",
       "core": "The renegade knight who kidnapped the princess is the very first boss of the journey, beaten in two turns with a boast still in his mouth, and at the end of the whole adventure he is waiting again on the final throne, having looped time itself to come back bigger.",
       "variants": [
         "Fallen knight who is the first boss and returns as the final boss through a loop in time",
@@ -1944,7 +2022,8 @@
         "lightning striking a thief, anyone knocked out",
         "a modern supermarket with a till",
         "a goblin merchant",
-        "a hooded pawnbroker in a dark alley"
+        "a hooded pawnbroker in a dark alley",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: bald shopkeeper with a big curly moustache and a green apron behind a wooden stall under a potion-bottle sign, a brass coin scale, shelves behind, eyes sliding sideways toward the hero’s hand.",
       "core": "The town’s item shopkeeper sells everything at full price, buys everything back at exactly half, and has never once blinked: try to walk out with an unpaid shovel and the shopkeeper is already standing in the doorway.",
@@ -1967,7 +2046,8 @@
         "a modern hotel with a lift",
         "a nurse’s cap and a hospital ward",
         "a spooky haunted inn",
-        "a tavern brawl"
+        "a tavern brawl",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: cheerful innkeeper in a red headscarf and long cream apron holding up a brass room key and a candle, the party tucked into a row of beds behind her under a starry window.",
       "core": "The town innkeeper takes a handful of coins, shows the battered party upstairs, plays a little tune while the window goes dark and light again, and in the morning everyone is fully healed, fully rested and ready to walk straight back into the dungeon.",
@@ -1990,7 +2070,8 @@
         "a coffin, a skeleton, death imagery",
         "a computer screen, a floppy disk",
         "a priest scolding with a raised fist",
-        "a crowded wedding scene"
+        "a crowded wedding scene",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: solemn priest in white robes, a gold stole and a tall white hat at a carved lectern under a round stained-glass window, writing glowing letters into an enormous book that trails to the floor.",
       "core": "In the town church a solemn priest keeps an enormous book, and when the hero kneels and asks, the priest writes down every deed of the journey so far, slowly, carefully and in full, every single time, while the party fidgets.",
@@ -2010,14 +2091,16 @@
     },
     "N10": {
       "base": "human",
-      "presentation": "A kindly older scientist drawn as a game character: swept-back white hair, a big smile, a long white lab coat over a mustard sweater vest and brown slacks, holding a red monster-encyclopaedia device in one hand and gesturing with the other at a table that holds three orange-and-white capture balls. A thought bubble over his head holds a big question mark beside the outline of the rival kid.",
+      "presentation": "A kindly older scientist drawn as a game character: swept-back white hair, a big smile, a long white lab coat over a mustard sweater vest and brown slacks, holding a thick leather-bound monster field guide in one hand and gesturing with the other at a table that holds three round glass jars with cork stoppers, a different little monster waving from inside each. A thought bubble over his head holds a big question mark beside the outline of the rival kid.",
       "notOnPage": [
         "grey hair with a lab coat over a red shirt and khaki trousers together (one famous professor’s exact look)",
         "a mad-scientist lab with bubbling beakers",
-        "red-topped capture balls with a black band (one franchise’s exact ball)",
-        "monsters in cages"
+        "two-tone balls with a button in the middle, in any colours (one franchise’s capture balls)",
+        "monsters in cages",
+        "a red handheld monster-encyclopaedia gadget (one franchise’s exact device)",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: kindly older scientist with swept-back white hair in a lab coat over a mustard sweater vest, holding a red encyclopaedia device beside a table of three orange-and-white capture balls, a question mark over his head.",
+      "look": "Design recipe: kindly older scientist with swept-back white hair in a lab coat over a mustard sweater vest, holding a thick monster field guide beside a table of three corked capture jars with a little monster in each, a question mark over his head.",
       "core": "The town’s monster professor runs a lab at the edge of the first route, hands the young hero a choice of three starter monsters and an encyclopaedia to fill, and cannot for the life of him remember the name of his own grandson.",
       "variants": [
         "Kindly monster professor who hands out three starters and forgets his grandson’s name",
@@ -2033,17 +2116,18 @@
     },
     "N11": {
       "base": "human",
-      "presentation": "Three crooks drawn as game characters, posing in a dramatic line: identical charcoal jumpsuits with one big bold orange letter on each chest, matching charcoal caps, orange gloves and boots, and a belt of capture balls each. The middle one points forward with a grin, and above them a speech balloon holds a long dramatic motto that runs off the panel.",
+      "presentation": "Three crooks drawn as game characters, posing in a dramatic line: identical charcoal jumpsuits with a wide orange sash across each chest, matching charcoal caps, orange gloves and boots, and a belt of corked glass capture jars each. The middle one points forward with a grin, and above them a speech balloon holds a long dramatic motto that runs off the panel.",
       "notOnPage": [
-        "black uniforms with a big red R (one franchise’s exact villain gang)",
+        "one big letter on each chest, black uniforms with a big red letter (one franchise’s exact villain gang and its insignia)",
         "red hooded uniforms, blue bandanas with striped shirts (that franchise’s rival gangs)",
         "real weapons, guns",
-        "monsters in cages"
+        "monsters in cages",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: three crooks in identical charcoal jumpsuits with a big orange chest letter, charcoal caps, orange gloves and boots and capture-ball belts, posing in a line under a long motto balloon.",
-      "core": "A gang of crooks in identical uniforms with one big letter on the chest turns up on every route, in every cave and on top of every tower, steals somebody’s monster, loses the battle, swears revenge and turns up again in the next town in the same uniform.",
+      "look": "Design recipe: three crooks in identical charcoal jumpsuits with wide orange sashes, charcoal caps, orange gloves and boots and belts of corked capture jars, posing in a line under a long motto balloon.",
+      "core": "A gang of crooks in identical sashed uniforms turns up on every route, in every cave and on top of every tower, steals somebody’s monster, loses the battle, swears revenge and turns up again in the next town in the same uniform.",
       "variants": [
-        "Crime gang in matching lettered uniforms who steal monsters and lose every battle",
+        "Crime gang in matching sashed uniforms who steal monsters and lose every battle",
         "Two rival crime gangs, one out to flood the world and one to dry it out, who keep running into each other",
         "Comic trio of crooks who fail every week in a bigger, flashier machine"
       ],
@@ -2061,7 +2145,8 @@
         "blood, gore, a severed hand",
         "needle-sharp fangs, a horror maw",
         "a skull inside the chest",
-        "a coffin"
+        "a coffin",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: ornate oak treasure chest with brass bands, lid sprung open on big blunt teeth, a long red tongue and glowing yellow eyes, hopping off its pedestal and nipping a hero’s sleeve for a comic 1.",
       "core": "The glittering treasure chest at the end of the dungeon is not a treasure chest: it is a monster that has practised being a chest for a hundred years, and before the fight it would very much like someone to admire the craftsmanship.",
@@ -2084,14 +2169,15 @@
         "an orange flame-ball with yellow eyes and a jagged toothy grin (one series’ exact bomb monster)",
         "a red-and-white ball with angry eyes (one franchise’s exact ball monster)",
         "real explosions, burned people",
-        "a lit stick of dynamite"
+        "a lit stick of dynamite",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: round floating green-flame monster with a lime core, big white eyes, a wide toothy grin, stubby arms and a sparking fuse, shown growing from small to huge before a puff of cartoon smoke.",
-      "core": "A round, grinning ball of living flame floats into the battle, and every time anyone hits it, it gets bigger; leave it alone and it still swells, until it pops in a huge harmless puff of smoke that leaves the whole party sooty, flat on the floor with swirly eyes.",
+      "core": "A round, grinning orb of living flame floats into the battle, and every time anyone hits it, it gets bigger; leave it alone and it still swells, until it pops in a huge harmless puff of smoke that leaves the whole party sooty, flat on the floor with swirly eyes.",
       "variants": [
-        "Flame-ball monster that swells each time it is hit until it pops in a huge puff of smoke",
-        "Ball-shaped monster that looks exactly like a capture ball until someone touches it",
-        "King of the flame-ball monsters who calls its little ones to swell together"
+        "Round flame monster that swells each time it is hit until it pops in a huge puff of smoke",
+        "Jar-shaped bomb monster that sits among the capture jars looking exactly like one until someone uncorks it",
+        "King of the round flame monsters who calls its little ones to swell together"
       ],
       "confidence": "high",
       "sources": [
@@ -2102,17 +2188,19 @@
     },
     "N14": {
       "base": "human",
-      "presentation": "A confident gym leader drawn as a game character, arms folded at the far end of a stone arena with a big boulder-shaped emblem painted on the floor: a broad-shouldered young adult with a short black beard, a yellow hard hat, a sleeveless canvas work vest over a grey shirt, cargo trousers and work boots, one hand holding up a big shiny badge shaped like a mountain peak.",
+      "presentation": "A confident gym leader drawn as a game character, arms folded at the far end of a stone arena ringed with big boulders: a broad-shouldered young adult with a short black beard, a yellow hard hat, a sleeveless canvas work vest over a grey shirt, cargo trousers and work boots, one hand holding up a big plain gold medal on a red ribbon.",
       "notOnPage": [
         "spiky brown hair with squinting eyes, an orange shirt and a green vest (one famous rock gym leader’s exact look)",
         "pink pigtails beside a pink cow monster (one famous crying gym leader’s look)",
-        "red-topped capture balls with a black band",
-        "a boxing ring with real fighting"
+        "two-tone balls with a button in the middle, in any colours",
+        "a boxing ring with real fighting",
+        "a small shaped metal badge, a symbol painted on the arena floor (one franchise’s gym badges and arena markings)",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: broad-shouldered young adult gym leader with a short black beard, a yellow hard hat and a canvas work vest, arms folded in a stone arena with a boulder emblem, holding up a mountain-peak badge.",
-      "core": "Every town on the route has a gym, and every gym has a leader who trains one kind of monster, builds a themed puzzle between the door and the arena, and hands a shiny badge to the challenger who wins, after a dramatic speech and, in one famous case, a good long cry.",
+      "look": "Design recipe: broad-shouldered young adult gym leader with a short black beard, a yellow hard hat and a canvas work vest, arms folded in a boulder-ringed stone arena, holding up a plain gold medal on a red ribbon.",
+      "core": "Every town on the route has a gym, and every gym has a leader who trains one kind of monster, builds a themed puzzle between the door and the arena, and hangs a plain ribbon medal round the neck of the challenger who wins, after a dramatic speech and, in one famous case, a good long cry.",
       "variants": [
-        "Rock-hard gym leader with folded arms whose badge unlocks the next route",
+        "Rock-hard gym leader with folded arms whose ribbon medal unlocks the next route",
         "Cheerful gym leader whose one monster rolls over every challenger, and who cries when finally beaten",
         "Former rival turned gym leader who has mellowed and runs the toughest gym in the region"
       ],
@@ -2131,7 +2219,8 @@
         "a toll booth with a striped barrier arm",
         "a guard attacking the heroes",
         "a modern police officer",
-        "a sleeping giant blocking the road"
+        "a sleeping giant blocking the road",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: broad gate guard in a round steel helmet and mustard tabard blocking a narrow road with a crosswise spear, a thought bubble of a steaming teacup.",
       "core": "A guard stands in the middle of the only road out of town and will not move, not for gold, not for threats, not for the fate of the world; bring one very specific item (a cup of tea, a slab of meat, a forgotten pass) and the guard steps aside at once.",
@@ -2154,7 +2243,8 @@
         "a swirling red agonised face in a dark void (one famous cosmic final boss’s exact look)",
         "a giant spiked shell that splits open on a core (one famous parasite boss’s exact look)",
         "gore, body horror, screaming faces",
-        "the heroes injured"
+        "the heroes injured",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: colossal second form of dark violet stars and glowing gold cracks swirling around one enormous calm face, spilling past the panel edges, a new health bar filling along the top, small heroes below with an empty elixir.",
       "core": "The villain is beaten, the music stops, the party cheers, and then the ground shakes: the defeated foe rises again as something enormous, a second form so large it fills the whole screen and shows only its face, with a brand-new health bar.",
@@ -2178,7 +2268,8 @@
         "white face paint with red lips, a blond ponytail and a red, yellow and green costume with a cape together (one famous court mage’s exact look)",
         "long white hair with red marks across the eyes and a purple-and-red jester outfit (one famous evil jester’s exact look)",
         "a sharp-toothed horror clown",
-        "people crushed under the statue"
+        "people crushed under the statue",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: lanky court magician in a clashing magenta-and-gold jester costume with a ruffled collar and gold cape, white face paint with green diamond eye marks, sceptre raised, a statue toppling behind him under a jagged cackle balloon.",
       "core": "The emperor’s court magician paints his face like a circus clown, giggles at every disaster and is far more dangerous than anyone on the throne: he topples statues, sets airships adrift and rearranges the whole map, laughing the entire time.",
@@ -2201,7 +2292,8 @@
         "dark armour with a horned helm and a long dark cape (one famous crystal-hunting sorcerer’s exact look)",
         "armour with gold-and-purple trim, a light blue cape and a curved golden sword (one famous tree warlock’s exact look)",
         "a visible face behind the visor",
-        "skulls, gore"
+        "skulls, gore",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: towering figure sealed in deep-bronze plate with jade trim, a helm with two forward-curving horns and horned shoulder plates, a long ivory cape, holding up a glowing crystal before a rack with one empty slot.",
       "core": "A towering sorcerer in full horned armour marches from shrine to shrine taking the elemental crystals one at a time, a step ahead of the heroes at every stop, and keeps them in a glowing row on a rack in his fortress like a prized collection.",
@@ -2225,7 +2317,8 @@
         "a green cactus with a hollow three-hole face, bent arms and three tufts on its head (one series’ exact cactus)",
         "needles stuck in people, wounds",
         "a sombrero, a moustache, any ethnic caricature",
-        "a scary cactus with fangs"
+        "a scary cactus with fangs",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high sage-green barrel cactus with big determined eyes, a red sweatband and a pink flower crown, arms bent like a sprinter, a dust trail, needles flying back and a pop-up 1000.",
       "core": "A knee-high cactus with its arms bent mid-sprint dashes across the desert, dodges nearly every attack aimed at it, and, when finally cornered, fires a spray of needles that always lands for exactly one thousand, then sprints off again.",
@@ -2249,7 +2342,8 @@
         "a red cap with white spots and a fanged mouth with a lolling tongue (one series’ exact mushroom monster)",
         "a red cap with white spots and two eyes (one famous plumber’s exact power-up mushroom)",
         "a bug with mushrooms growing on its back",
-        "sick, poisoned people"
+        "sick, poisoned people",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: knee-high mushroom with a lilac white-spotted cap and a cream stalk with a sleepy smiling face, puffing glittering lilac spores, two heroes asleep under big Zs behind it.",
       "core": "A plump mushroom on stubby legs waddles out of the forest floor, puffs a cloud of sweet-smelling spores, and the whole party drops into a deep sleep mid-battle, snoring in bubbles, while it does a slow, happy little dance.",
@@ -2273,7 +2367,8 @@
         "a small spinning yellow star (one famous indie game’s exact save point)",
         "a computer screen, a floppy disk icon",
         "a face on the crystal",
-        "a crystal ball on a stand"
+        "a crystal ball on a stand",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: tall faceted rose-quartz crystal floating over a glowing gold circle before a boss door, sparkles rising, rings of light pulsing, one encouraging sentence in a text box.",
       "core": "A tall glowing crystal floats above the dungeon floor, humming softly; touch it and it writes down everything the party has done so far, restores their strength and says one quiet sentence about how determined they look, which is somehow exactly what they needed to hear.",
@@ -2297,7 +2392,8 @@
         "round creatures with huge noses, four whiskers and one hair tied with a red bow (one famous cult-classic species’ exact look)",
         "white cat-dog creatures with four ears (one famous indie shop creature’s exact look)",
         "bearded miners with pickaxes",
-        "a famous series catchphrase in the balloons"
+        "a famous series catchphrase in the balloons",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: a small group of knee-high cream dumpling-shaped townsfolk with rosy cheeks, sprout leaves and checkered aprons, popping out of round huts, all saying the same invented word, one offering coffee.",
       "core": "In a hidden village lives a whole community of small, round, cheerful creatures who greet every visitor with the same odd little word, hand out free coffee and a bed, and are completely, joyfully unbothered by the end of the world.",
@@ -2321,7 +2417,8 @@
         "an old man in round dark sunglasses (one famous guru smith’s look)",
         "a bearded smith in a horned helmet",
         "burns, injuries at the forge",
-        "a modern factory"
+        "a modern factory",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: stout bald smith with a white beard in two plaits, a scorched leather apron and heavy gloves, a huge hammer raised over a glowing blade at the anvil, a lump of glittering ore beside it.",
       "core": "At the edge of the map lives the greatest smith alive, who stopped taking ordinary commissions out of sheer boredom; bring the right legendary ore and the smith lights up, works through the night, and hands back the best sword in the world.",
@@ -2344,7 +2441,8 @@
         "a robed skeleton, a six-armed snake woman, a giant squid and a five-headed dragon (one series’ exact four fiends)",
         "a man in a cloak of flame, a hooded undead, a turtle king and a whirlwind-haired empress (one series’ exact four generals)",
         "gore, skulls",
-        "all four generals crowded into one panel"
+        "all four generals crowded into one panel",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: towering monster knight of mossy stone plates with amber crystal spikes and glowing eyes, a stone mace, in a cracking arena before four element banners, three torn and the mountain one still hanging.",
       "core": "Four elemental generals (earth, fire, water and wind) each rule one dungeon, each wait at the bottom of it with a speech about their power, and each is beaten in turn, while the survivors grumble that the last one did not really try.",
@@ -2367,7 +2465,8 @@
         "a mad scientist with an evil laugh",
         "explosions with injuries",
         "a bubbling green chemistry lab with monsters in tanks",
-        "a modern computer screen"
+        "a modern computer screen",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: gangly scientist with wild white hair, brass goggles on the forehead and a scorched lab coat over a teal sweater, holding up an antenna gadget and a plate of doughnuts under a lightbulb.",
       "core": "The parent of the hero’s friend is a world-famous inventor who has not left the lab in ten years, offers everyone doughnuts, does not recognise their own child at the door, and then, in one sleepless night, builds the exact machine the whole world needs.",
@@ -2391,7 +2490,8 @@
         "a huge pink thinking organ floating in a glass tank (one famous computer villain’s look)",
         "a woman’s face on a screen",
         "red evil eyes, laser turrets firing at people",
-        "sparks and damage"
+        "sparks and damage",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: chamber-filling supercomputer with a glass dome of glowing teal circuitry, one calm amber lens, blinking lights and wall tubes, offering the heroes a breakfast tray on a robot arm.",
       "core": "A vast, gentle-voiced computer was built to make the planet perfect, and it did: green fields, free food, climate-controlled domes and nobody needing to lift a finger, which is exactly how it has quietly taken charge of everyone.",
@@ -2415,7 +2515,8 @@
         "an eight-armed samurai warrior (one famous recurring rival’s exact look)",
         "a purple octopus with a mocking grin (one famous recurring octopus’s exact look)",
         "blood, wounds",
-        "a skull face"
+        "a skull face",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: broad four-armed warrior in mismatched teal armour with a tall orange plume and a tattered orange cape, a different weapon in each hand including a fake legendary blade with a price tag, a smoke bomb hissing at his feet on a bridge.",
       "core": "A swaggering swordsman of the villain’s army keeps turning up at the worst moment (on a bridge, on the airship, in the middle of the opera), loses every fight, and escapes each time with a new trick, a new weapon he is sure is legendary, and a promise that next time will be different.",
@@ -2438,7 +2539,8 @@
         "a pudgy boy with a red bow tie inside a spider-legged walker (one famous bratty neighbour’s look)",
         "jokes about his weight, pig masks",
         "a bully hitting anyone",
-        "romance"
+        "romance",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: pudgy young teen with a slicked ginger quiff, a purple-and-lime striped shirt and lime bow tie, hands on hips with a smug grin before a six-legged walker machine.",
       "core": "The pudgy brat from next door bangs on the hero’s door at midnight, tags along when it suits him, runs to the villain when that suits him better, and keeps turning up with a smug grin and a bigger machine, desperate for anyone to be his friend.",
@@ -2456,14 +2558,15 @@
     },
     "N29": {
       "base": "machine",
-      "presentation": "A colossal ancient war machine drawn as a game sprite, far bigger than any other boss, standing alone on a remote grassy plateau: shaped like a crowned beetle with six heavy legs, ornate gold plating streaked with green verdigris, one huge glowing red eye and a long cannon set into its horn. In front of it the whole party lies flat with swirly eyes, already reaching for another potion, while a shiny trophy badge glints on a pedestal behind it.",
+      "presentation": "A colossal ancient war machine drawn as a game sprite, far bigger than any other boss, standing alone on a remote grassy plateau: shaped like a crowned beetle with six heavy legs, ornate gold plating streaked with green verdigris, one huge glowing red eye and a long cannon set into its horn. In front of it the whole party lies flat with swirly eyes, already reaching for another potion, while a big plain gold medal on a red ribbon glints on a stone plinth behind it.",
       "notOnPage": [
         "a silver four-legged spider robot with a round body (one famous superboss’s exact look)",
         "a huge divine dragon (one famous superboss dragon’s look)",
         "gore, injuries, a destroyed village",
-        "a skull motif"
+        "a skull motif",
+        "a series logo, insignia, crest or emblem"
       ],
-      "look": "Design recipe: colossal crowned-beetle war machine with six legs, verdigris-streaked gold plating, one glowing red eye and a horn cannon on a remote plateau, the party flat with swirly eyes before it, a trophy badge behind.",
+      "look": "Design recipe: colossal crowned-beetle war machine with six legs, verdigris-streaked gold plating, one glowing red eye and a horn cannon on a remote plateau, the party flat with swirly eyes before it, a ribbon medal behind.",
       "core": "Hidden in a corner of the map nobody needed to visit waits a monster far stronger than the villain who threatens the world; it guards nothing, wants nothing from the plot and exists only to see who is foolish enough to try.",
       "variants": [
         "Ancient war machine roaming a hidden corner that outclasses the final boss",
@@ -2485,7 +2588,8 @@
         "a blond captain in red armour with silver shoulder pads and a long red cape (one famous treacherous guard captain’s exact look)",
         "a sinister hooded cultist",
         "blood, an execution",
-        "a hunchback caricature"
+        "a hunchback caricature",
+        "a series logo, insignia, crest or emblem"
       ],
       "look": "Design recipe: thin stooped advisor in plum robes with a stiff collar, a gold chain and a black skullcap, curling moustache and thin smile, rubbing his hands by the throne, a scaly green tail curling from under the hem.",
       "core": "The king’s chancellor is all bows, smiles and helpful advice, which is why everyone except the king can see he is obviously the villain: he steers the court, frames the hero for kidnapping the princess, and turns out to be a monster wearing a chancellor’s robes.",

@@ -29,7 +29,7 @@
       }
     },
     "scope": "Purposive reference corpus of 8-bit and 16-bit role-playing and adventure games: Japanese console RPGs (Final Fantasy I to VI, Dragon Quest I to VI, Chrono Trigger, EarthBound and Mother, Secret of Mana, Breath of Fire, Lufia, Phantasy Star, Golden Sun, Super Mario RPG, Star Ocean, Illusion of Gaia), action-adventure (The Legend of Zelda on NES, SNES and Game Boy, Ys), monster collecting (Pokemon, Dragon Warrior Monsters, Megami Tensei), tactics (Fire Emblem on Famicom and SNES, Shining Force), Western computer RPGs and adventure games (Ultima, Wizardry, The Bard's Tale, King's Quest, Monkey Island) and modern indies in their look (Undertale, Octopath Traveler, Sea of Stars). Western tabletop and novel fantasy (fantasy-quest) and anime fantasy and isekai (anime-fantasy) belong to other genres; arcade and platformer games appear only as memes. Not a popularity ranking or an estimate of trope frequencies.",
-    "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness. Signature monsters, mascots and vehicles (slimes, capture-ball monsters, riding birds, round winged mascots, airships, mimic chests, bomb monsters, running cacti, walking mushrooms, save crystals, fairy companions) are cast like characters and drawn as nods to their design family with one or two signature cues as sprite-style designs, never one game’s exact monster, name or palette.",
+    "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness. Signature monsters, mascots and vehicles (slimes, capture-jar monsters, riding birds, round winged mascots, airships, mimic chests, bomb monsters, running cacti, walking mushrooms, save crystals, fairy companions) are cast like characters and drawn as nods to their design family with one or two signature cues as sprite-style designs, never one game’s exact monster, name or palette.",
     "era_rule": "Each archetype’s era is the era of most of its anchor works: eightbit (NES, Master System, Game Boy and Game Boy Color, and 1980s computer RPGs and adventure games) or sixteenbit (SNES, Genesis, Game Boy Advance and PlayStation-era 2D RPGs, plus modern indies drawn in that look). When anchors split evenly, the work that defined the type decides. The lead’s era picks the comic’s style and casts are drawn from the lead’s era first.",
     "content_rule": "Everyone is drawn as a game character, readable as a sprite-style silhouette (big head, big weapon, a cape, a pointed hat). Battles are turn-based numbers popping up and monsters poof into coins: nobody gets hurt. Monsters, mascots, robots and townsfolk have their own goals and are never punchlines for what they are. Outfits stay practical and romance stays off."
   },
@@ -43,7 +43,7 @@
         "hero"
       ],
       "core": "The chosen hero of a small kingdom never says a word: a nod, a shrug and a raised sword carry every conversation, while kings, villagers and companions talk enough for three and assume the hero agreed.",
-      "look": "Design recipe: a young adult in a plain tunic and a short travelling cape that flaps on its own, a round shield on one arm and a straight sword held point-down, with a simple circlet across a mop of hair. Big expressive eyes and a closed mouth: every reaction is a nod, a shrug, a sweat drop, a thumbs-up. Options: a circlet with a cape; a pointed cap with a long belted tunic; a spiky mop of hair with a headband. Mix the options; never the green pointed cap, green tunic and crested shield of one famous silent hero together.",
+      "look": "Design recipe: a young adult in a plain tunic and a short travelling cape that flaps on its own, a round shield on one arm and a straight sword held point-down, with a simple circlet across a mop of hair. Big expressive eyes and a closed mouth: every reaction is a nod, a shrug, a sweat drop, a thumbs-up. Options: a circlet with a cape; a pointed cap with a long belted tunic; a spiky mop of hair with a headband. Mix the options; never the green pointed cap, green tunic and blue shield of one famous silent hero together.",
       "engine": "All commitment and no words. Every speech aimed at the hero ends in a two-answer question box, and when the hero picks the answer the speaker did not want, the question is simply asked again until the other answer is picked. The recurring joke: the party argues over the plan for three panels, turns to the hero, and one silent nod settles it, though nobody is sure which plan the nod was for; it is always the one that works.",
       "kit": "Swordplay, a shield that stops anything from the front, endless stamina for crossing the world on foot, and a face that strangers trust on sight. Limits: cannot argue, bargain, explain himself to a guard or object to a bad quest. Companions must supply the talking, the haggling and the magic. Signature object: the two-answer question box hovering beside the hero.",
       "variants": [
@@ -443,19 +443,19 @@
     },
     {
       "id": "M06",
-      "title": "The young monster trainer in a cap with a belt of capture balls",
+      "title": "The young monster trainer in a cap with a belt of capture jars",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "hero",
         "monster"
       ],
-      "core": "A young trainer leaves home on the first morning of the journey with one partner monster and a belt of capture balls, determined to befriend, collect and train every creature in the land and to beat the champion at the end of the road.",
-      "look": "Design recipe: a young teen in a sleeveless vest over a T-shirt, shorts, sneakers and a cap worn backwards, with a belt of six round capture balls at the hip and a small backpack. Role prop: one capture ball held up between finger and thumb, mid-throw. Options: an orange cap with a white panel; a teal cap with a lightning stripe; an olive bucket hat. Mix the options; never the exact cap, vest and colours of one famous trainer.",
-      "engine": "Endlessly optimistic and genuinely good with creatures, with the attention span of a kid on holiday. Every new creature in the grass is the best one ever, until the next bush rustles. The recurring joke: the trainer’s carefully planned team is upstaged by the one scruffy monster nobody picked, which refuses to go back in its ball and wins the fight anyway.",
-      "kit": "Monster knowledge, type match-ups, quick throws, and a small team of partner monsters who do the actual fighting. Limits: fights almost nothing personally, relies on the healing center in every town, and cannot resist chasing a rare creature off the path. Companions must supply the map-reading, the meals and the reminders. Signature object: the capture ball mid-throw.",
+      "core": "A young trainer leaves home on the first morning of the journey with one partner monster and a belt of corked capture jars, determined to befriend, collect and train every creature in the land and to beat the champion at the end of the road.",
+      "look": "Design recipe: a young teen in a sleeveless vest over a T-shirt, shorts, sneakers and a cap worn backwards, with a belt of six round corked glass jars at the hip and a small backpack. Role prop: one capture jar held up high, its cork popping off as a partner monster bursts out in a puff of smoke. Options: a plain orange cap; a teal cap with a lightning stripe; an olive bucket hat. Mix the options; never the exact cap, vest and colours of one famous trainer.",
+      "engine": "Endlessly optimistic and genuinely good with creatures, with the attention span of a kid on holiday. Every new creature in the grass is the best one ever, until the next bush rustles. The recurring joke: the trainer’s carefully planned team is upstaged by the one scruffy monster nobody picked, which refuses to go back in its jar and wins the fight anyway.",
+      "kit": "Monster knowledge, type match-ups, quick uncorking, and a small team of partner monsters who do the actual fighting. Limits: fights almost nothing personally, relies on the healing center in every town, and cannot resist chasing a rare creature off the path. Companions must supply the map-reading, the meals and the reminders. Signature object: the capture jar with its cork popping off.",
       "variants": [
-        "Cheerful rookie who sets off with one stubborn partner monster that will not ride in its ball",
+        "Cheerful rookie who sets off with one stubborn partner monster that will not ride in its jar",
         "Methodical collector with a notebook entry for every creature who wants all of them",
         "Kid from the next village who trains monsters to rescue a lost sibling"
       ],
@@ -502,7 +502,7 @@
       "age_presentation": "teen original design; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "little capture-ball monster that only says its own name",
+        "little capture-jar monster that only says its own name",
         "rival who started the same morning",
         "professor who hands out starter monsters",
         "matching-uniform villain grunts"
@@ -610,9 +610,9 @@
         "hero"
       ],
       "core": "A hero who wants to become a living example to the whole land is judged on eight virtues for everything they do, so every coin pocketed, every fib to a shopkeeper and every monster spared is quietly counted, and the hero cannot stop worrying about the score.",
-      "look": "Design recipe: an adult adventurer in a plain travelling cloak over simple mail, a big looped holy symbol on a chain across the chest, a lantern on a tall staff and a thick book of virtues under one arm. Options: a hooded cloak in undyed wool; a white tabard over the mail; a patched cloak with eight large coloured patches, one per virtue. Mix the options; keep the holy symbol big and plain.",
+      "look": "Design recipe: an adult adventurer in a hooded travelling cloak with eight large coloured patches sewn across it, one per virtue, over simple mail, a lantern on a tall staff and a thick book of virtues under one arm. Options: undyed wool with jewel-bright patches; a grey cloak over a white tabard; a brown cloak with sun-faded patches. Mix the options; keep the eight patches big and plain.",
       "engine": "Sincere, kind and tormented by scorekeeping: they ask the innkeeper whether taking the free soap counts as stealing, give all their gold to a beggar and then cannot afford the inn. The recurring joke: the party solves each problem with a tiny shortcut (a fib to a guard, a chest that belongs to someone else), the hero refuses and finds the slow honest way, and the honest way turns out to be exactly what the final gate was checking for.",
-      "kit": "Honesty, compassion, valour, healing herbs, a working knowledge of every shrine, and townsfolk who trust them at once. Limits: will not steal, lie or flee a fair fight, and every small slip knocks the quest back. Companions must supply the pragmatism and the gold. Signature object: the looped holy symbol.",
+      "kit": "Honesty, compassion, valour, healing herbs, a working knowledge of every shrine, and townsfolk who trust them at once. Limits: will not steal, lie or flee a fair fight, and every small slip knocks the quest back. Companions must supply the pragmatism and the gold. Signature object: the cloak with eight coloured patches, one per virtue.",
       "variants": [
         "Wanderer who meditates at every shrine and returns the coins found in a dungeon chest",
         "Hero-for-hire on the path to knighthood who must act honourably even toward the brigands",
@@ -1073,7 +1073,7 @@
         "hero"
       ],
       "core": "The party’s healer in a white hooded robe keeps everyone standing through every battle, casts the revive spell before anyone else has noticed someone fell, and forgets, every single time, to heal herself.",
-      "look": "Design recipe: a slight adult in a long white hooded robe with wide sleeves, the hem and sleeves edged with a bold zigzag trim of big triangles, holding a slim white staff with a ring on top. Options: the hood up with a few strands of hair showing; the hood down with a long braid; a short capelet over the robe; triangle trim in crimson, sky blue and gold. Mix the options; never red triangles on a plain white robe with red hair together (the original class sprite).",
+      "look": "Design recipe: a slight adult in a long white hooded robe with wide sleeves, the hem and sleeves bordered with a broad plain band of colour, holding a slim white staff with a ring on top. Options: the hood up with a few strands of hair showing; the hood down with a long braid; a short capelet over the robe; a sky-blue hem band. Mix the options; keep the band plain, with no pattern.",
       "engine": "Calm, kind and the most overworked person in every battle. She watches every health bar at once, scolds the warrior for charging and casts a cure the moment one is needed. The recurring joke: the whole party is at full health and she is down to her last point, blinking in surprise when someone finally notices; the one turn she heals herself is the turn the boss chooses to strike.",
       "kit": "Healing spells, revival, status cures, protective barriers, and a holy spell that sends undead packing. Limits: frail, weak with the staff, and out of magic fast if the party keeps taking hits. Companions must supply the front line and someone who watches her health bar. Signature object: the white staff with the ring on top.",
       "variants": [
@@ -1394,7 +1394,7 @@
         "hero"
       ],
       "core": "A spear-wielding knight in dragon-styled armour leaps so high in battle that she vanishes off the top of the page for a whole turn, then comes down with a devastating strike, usually just after the fight has ended.",
-      "look": "Design recipe: a tall adult in sleek dark plate armour with a dragon-scale texture and wing-shaped shoulder guards, a tall helmet with two long swept-back horns, and a long lance with a pennant. Role prop: the lance held point-down as she crouches to leap. Options: deep-violet armour; dark-teal armour; crimson armour with silver trim. Mix the options; never the exact dark-blue armour and dragon-crested helm of one famous dragoon.",
+      "look": "Design recipe: a tall adult in sleek dark plate armour with a dragon-scale texture and wing-shaped shoulder guards, a tall helmet with two long swept-back horns, and a long lance with a pennant. Role prop: the lance held point-down as she crouches to leap. Options: deep-violet armour; dark-teal armour; crimson armour with silver trim. Mix the options; never the exact dark-blue armour and dragon-head helmet of one famous dragoon.",
       "engine": "Proud, brooding and one beat behind the action. She jumps at the start of every fight, and while she is in the air the battle carries on without her. The recurring joke: the party wins, cheers and pockets the gold, and only then does she come crashing down on the spot where the boss used to be, looking around in confusion.",
       "kit": "Leaping attacks that dodge everything while airborne, piercing damage with the lance, extra harm to flying monsters and dragons, and a keen eye from above. Limits: absent from the fight while jumping, poor timing, and a habit of brooding instead of talking. Companions must supply a steady presence on the ground. Signature object: the tall horned helmet.",
       "variants": [
@@ -1557,7 +1557,7 @@
         "hero"
       ],
       "core": "A once-feared knight in black spiked armour has turned paladin in gleaming white plate and is now the gentlest, most apologetic hero in the kingdom, still wincing whenever anyone mentions what the old armour did.",
-      "look": "Design recipe: a tall young adult in gleaming white-and-silver plate with a long pale cape and a holy shield, a calm earnest face with pale hair. Behind him, a suit of jagged black spiked armour stands on a stand like an embarrassing old portrait. Role prop: a radiant sword held low. Options: a long pale-gold braid; a short pale-gold crop; a white circlet. Mix the options; never the exact silver hair, white plate and crest of one famous paladin.",
+      "look": "Design recipe: a tall young adult in gleaming white-and-silver plate with a long pale cape and a big round plain silver shield, a calm earnest face with pale hair. Behind him, a suit of jagged black spiked armour stands on a stand like an embarrassing old portrait. Role prop: a radiant sword held low. Options: a long pale-gold braid; a short pale-gold crop; a white circlet. Mix the options; never the long silver hair and exact white plate of one famous paladin.",
       "engine": "Kind, guilt-ridden and determined to make amends to everyone, including monsters. He apologises to every villager the old armour once frightened and insists on healing enemies after a fight. The recurring joke: the one problem only the dark knight’s dangerous old power can solve turns up, and he has to drag the spiky armour out of storage while the whole party pretends not to watch.",
       "kit": "Holy swordplay, healing magic, a shield that covers allies, extra damage against undead, and an old dark power that trades his own health for huge strikes. Limits: refuses to use the dark power, sensitive about his past, and far too forgiving with villains. Companions must supply the cynicism. Signature object: the black spiked armour he keeps and will not wear.",
       "variants": [
@@ -2331,7 +2331,7 @@
       "variants": [
         "Orphan raised by a village elder who pulls a rusty sword from a waterfall stone and is banished for it",
         "Gladiator who escapes a dark lord’s arena carrying a rusty sword that is secretly the legendary blade",
-        "Young hero who must gather three pendants before the legendary sword will leave its pedestal"
+        "Young hero who must clear three temples before the legendary sword will leave its stone"
       ],
       "anchors": [
         {
@@ -2463,11 +2463,11 @@
       "romance_default": "off",
       "pairs_well": [
         "kid who talks every monster out of the fight",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "silent hero who answers every question with a nod",
         "hooded white mage who heals everyone first"
       ],
-      "avoid_redundancy": "One blob monster per page; a second cast monster must come from a different family (the capture-ball monster, the snowman imp) with its own move.",
+      "avoid_redundancy": "One blob monster per page; a second cast monster must come from a different family (the capture-jar monster, the snowman imp) with its own move.",
       "design_status": "Original composite design that nods to one classic design family with one or two signature cues; never one game’s exact monster, mascot, vehicle, name or palette. Source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "random_battle",
@@ -2484,19 +2484,19 @@
     },
     {
       "id": "P02",
-      "title": "The little capture-ball monster that only says its own name",
+      "title": "The little capture-jar monster that only says its own name",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "monster",
         "mascot"
       ],
-      "core": "A small partner monster that belongs in a two-tone capture ball refuses to stay inside it, rides on its trainer’s shoulder and says only its own name, in a hundred tones that the whole party somehow understands.",
-      "look": "Design recipe: a knee-high round-bodied creature with a big head, two tall ears, big shiny eyes and a tail with a distinctive tip, sitting on its own capture ball. Options: cream fur with a moss-green back, leaf ears and a sprout-tipped tail; sand fur with a coral back, fin ears and a shell-tipped tail; ash-grey fur with an ember back, pointed ears and a coal-tipped tail. The capture ball is orange on top and white below with a big button in the middle. Never the yellow electric mouse with red cheeks and a bolt-shaped tail.",
-      "engine": "Loyal, stubborn and wildly expressive: its whole vocabulary is its own two-syllable name, and the party argues about what each version means. It wants to walk beside its trainer, not ride in the ball, and uses the ball as a stool. Signature move: the Sprout Spin, a twirl that pops a ring of leaves around it. The joke: the monster that ignores every order is the only one who knew the bridge was out.",
-      "kit": "Battling beside its trainer, sniffing out hidden items in tall grass, carrying messages, and warming strangers up to the trainer. Limits: cannot read, refuses its capture ball, sulks when ignored and only ever says its own name. Signature object: the two-tone capture ball it sits on.",
+      "core": "A small partner monster that belongs in a corked glass capture jar refuses to stay inside it, rides on its trainer’s shoulder and says only its own name, in a hundred tones that the whole party somehow understands.",
+      "look": "Design recipe: a knee-high round-bodied creature with a big head, two tall ears, big shiny eyes and a tail with a distinctive tip, sitting on top of its own capture jar as if it were a stool. Options: cream fur with a moss-green back, leaf ears and a sprout-tipped tail; sand fur with a coral back, fin ears and a shell-tipped tail; ash-grey fur with an ember back, pointed ears and a coal-tipped tail. The capture jar is a round glass jar as big as its body with a fat cork stopper. Never the yellow electric mouse with red cheeks and a bolt-shaped tail.",
+      "engine": "Loyal, stubborn and wildly expressive: its whole vocabulary is its own two-syllable name, and the party argues about what each version means. It wants to walk beside its trainer, not ride in the jar, and uses the jar as a stool. Signature move: the Sprout Spin, a twirl that pops a ring of leaves around it. The joke: the monster that ignores every order is the only one who knew the bridge was out.",
+      "kit": "Battling beside its trainer, sniffing out hidden items in tall grass, carrying messages, and warming strangers up to the trainer. Limits: cannot read, refuses its capture jar, sulks when ignored and only ever says its own name. Signature object: the corked capture jar it sits on.",
       "variants": [
-        "Shoulder-riding partner monster that refuses its capture ball and follows on foot",
+        "Shoulder-riding partner monster that refuses its capture jar and follows on foot",
         "Stubborn starter monster that only starts listening after its trainer loses a battle beside it",
         "Wild monster won over with a snack after a battle, who keeps one eye on the snack bag ever after"
       ],
@@ -2539,17 +2539,17 @@
         "mascot",
         "support"
       ],
-      "signature_family": "capture_ball_partner",
+      "signature_family": "capture_jar_partner",
       "premise_cost": 0,
       "age_presentation": "nonhuman monster; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "rival who is always one town ahead",
         "professor who hands out starter monsters",
         "matching-uniform grunts who lose every battle"
       ],
-      "avoid_redundancy": "One capture-ball partner per page; the trainer’s other monsters stay in their balls on the belt.",
+      "avoid_redundancy": "One capture-jar partner per page; the trainer’s other monsters stay in their jars on the belt.",
       "design_status": "Original composite design that nods to one classic design family with one or two signature cues; never one game’s exact monster, mascot, vehicle, name or palette. Source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "monster_route",
@@ -2572,10 +2572,10 @@
         "hero",
         "npc"
       ],
-      "core": "The kid from next door who set out on the same morning with the same starter blessing is always one town ahead, one badge further and one monster stronger, and waits at every crossroads to say so before a battle.",
-      "look": "Design recipe: a lanky teen with swept-up spiky hair, a smug half-smile, a loud sleeveless vest and one hand in a pocket, the other holding up an open badge case. Options: white-blond spikes with a maroon vest; jet-black spikes with a tangerine track jacket; sandy spikes with a mint windbreaker. A belt with one more capture ball than the hero has. Never spiky brown hair with a purple shirt, and never long red hair with a black jacket.",
+      "core": "The kid from next door who set out on the same morning with the same starter blessing is always one town ahead, one medal further and one monster stronger, and waits at every crossroads to say so before a battle.",
+      "look": "Design recipe: a lanky teen with swept-up spiky hair, a smug half-smile, a loud sleeveless vest and one hand in a pocket, the other holding up a fistful of ribbon medals. Options: white-blond spikes with a maroon vest; jet-black spikes with a tangerine track jacket; sandy spikes with a mint windbreaker. A belt with one more capture jar than the hero has. Never spiky brown hair with a purple shirt, and never long red hair with a black jacket.",
       "engine": "Cocky, fast and secretly desperate for the hero’s respect. He gets everywhere first and has to announce it; when he loses he mutters an excuse, sprints off and is somehow already standing in the next town. The joke: his lead is real all the way to the end, where he is the one sitting in the champion’s chair as the final battle.",
-      "kit": "Battling, racing every route, knowing the shortcut and which monster is strongest, and being the last big battle before the end. Limits: will not admit a loss, skips the side quests that matter, and has never once waited for anyone. His grandfather and the hero’s parent both keep an eye on him. Signature object: an open badge case with one more badge than the hero’s.",
+      "kit": "Battling, racing every route, knowing the shortcut and which monster is strongest, and being the last big battle before the end. Limits: will not admit a loss, skips the side quests that matter, and has never once waited for anyone. His grandfather and the hero’s parent both keep an eye on him. Signature object: a fistful of ribbon medals, one more than the hero’s.",
       "variants": [
         "Smug neighbour kid who set out the same morning and reaches every town first",
         "Runaway who took a starter monster from the lab and battles to prove he is strong",
@@ -2614,10 +2614,10 @@
       "age_presentation": "teen original design; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "professor who hands out starter monsters",
         "town gym leader who must be beaten",
-        "little capture-ball monster"
+        "little capture-jar monster"
       ],
       "avoid_redundancy": "One rival per comic; if the gym leader is cast too, the rival gets the gloat and the leader gets the rules.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -2798,10 +2798,10 @@
       "core": "A lance-carrying rider on a white winged horse crosses rivers, mountains and castle walls in one move, ferries stranded friends, scouts the whole map before breakfast and talks enemy fighters onto the hero’s side, but goes pale the moment anyone with a bow walks onto the field.",
       "look": "Design recipe: a light-armoured rider in a short tunic, breastplate, tall boots and a winged headband, astride a white winged horse with wide feathered wings spread, a slim lance with a pennant under one arm. Options: short black hair with a coral tunic; copper braid with a lilac tunic; brown bob with a sage tunic. Never long teal hair with a white-and-blue dress-tunic, and never three riders in matching uniforms.",
       "engine": "Brave, quick and cheerful in the air, and convinced that every archer on the map is staring at her personally. She flies the long way around anything with a bow, which is how she keeps finding the shortcuts. The joke: the bravest flyer in the army plans every route around one nervous question (any archers?) and the one time she forgets to ask, the archer turns out to be an old friend who wants to switch sides.",
-      "kit": "Flying over any terrain, ferrying one stranded friend, scouting, persuading wavering enemies, and the three-rider triangle strike when her sisters arrive. Limits: light armour, terrified of bows and wind spells, and a horse that sulks in the rain. Signature object: the gold winged headband.",
+      "kit": "Flying over any terrain, ferrying one stranded friend, scouting, persuading wavering enemies, and the three-rider strike from three sides when her sisters arrive. Limits: light armour, terrified of bows and wind spells, and a horse that sulks in the rain. Signature object: the gold winged headband.",
       "variants": [
         "Island princess on a winged horse who talks enemy fighters onto the hero’s side",
-        "Eldest of three winged-horse sisters who call out a triangle strike from three sides",
+        "Eldest of three winged-horse sisters who call out a combined strike from three sides",
         "Rookie flyer whose horse picks every landing spot, never the rider"
       ],
       "anchors": [
@@ -2930,7 +2930,7 @@
       "romance_default": "off",
       "pairs_well": [
         "blue mage who learns monster moves by getting hit",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "kid who talks every monster out of the fight",
         "portly merchant who would rather run a shop"
       ],
@@ -3330,7 +3330,7 @@
         "mascot"
       ],
       "core": "A gigantic sacred bird, hatched from an enormous egg the party spent half the journey waking, now carries everyone on its back across the whole world map, landing only on open grass and refusing to touch down anywhere it does not like the look of.",
-      "look": "Design recipe: a gentle bird many times taller than a person, with wide wings, a long sweeping tail, a crest of tall feathers and calm eyes, the whole party sitting in a row on its back. Options: white plumage with teal wingtips; rose plumage with cream wingtips; gold plumage with plum wingtips. Never a white furry winged dragon with big pointed ears.",
+      "look": "Design recipe: a gentle bird many times taller than a person, with wide wings, a long sweeping tail, a crown of tall feathers and calm eyes, the whole party sitting in a row on its back. Options: white plumage with teal wingtips; rose plumage with cream wingtips; gold plumage with plum wingtips. Never a white furry winged dragon with big pointed ears.",
       "engine": "Serene, ancient and very particular. It flies anywhere the party asks, as long as anywhere is a meadow: no mountains, no towns, no forests and no water, so the party is always set down a long walk from the door. Signature move: the Sky Lift, one great wingbeat that sweeps the whole party off the ground and onto its back. The joke: the heroes ride the most majestic creature in the world and still have to hike the last mile.",
       "kit": "Flying the whole party over the world map, outflying sky monsters, reaching islands no ship can, and coming when called by a bell-horn. Limits: lands only on open grass, will not enter caves and towns, cannot carry the wagon, and only carries the pure of heart. Signature object: the bell-horn that calls it.",
       "variants": [
@@ -3398,7 +3398,7 @@
         "party_class"
       ],
       "core": "The army’s heaviest knight plants a tower shield in the middle of the bridge and nothing gets past, ever; the trouble is getting him to the bridge, because in full plate he moves two squares a turn and the battle is usually over before he arrives.",
-      "look": "Design recipe: a short, square figure completely hidden in thick plate armour, a bucket helm with a narrow visor slit, a tower shield as tall as he is and a long lance. Options: gunmetal plate with brass rivets; olive plate with a white crest; rust-red plate with a black crest. Every step leaves a dent in the ground.",
+      "look": "Design recipe: a short, square figure completely hidden in thick plate armour, a bucket helm with a narrow visor slit, a tower shield as tall as he is and a long lance. Options: gunmetal plate with brass rivets; olive plate with white trim; rust-red plate with black trim. Every step leaves a dent in the ground.",
       "engine": "Steadfast, unflappable and very slow; the most patient soldier in the army because he has no choice. Signature move: the Bridge Wall: shield down, feet planted, and every blow bounces off with a clang and a big zero. The joke: he is the only unit who never gets hit and the only unit who never gets anywhere, so the tactician builds the whole plan around him and then waits three turns for him to show up.",
       "kit": "Shrugging off every physical blow, holding a chokepoint, guarding the lord and lifting a portcullis alone. Limits: very slow, weak to magic, and sinks to the knees in sand. Signature object: the tower shield as tall as he is.",
       "variants": [
@@ -3766,7 +3766,7 @@
       "romance_default": "off",
       "pairs_well": [
         "kid who talks every monster out of the fight",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "portly merchant who would rather run a shop",
         "friendly slime that asked to join"
       ],
@@ -3864,7 +3864,7 @@
         "mascot"
       ],
       "core": "A giant flightless yellow bird, taller than the hero who rides it, carries one rider across the overworld at a full sprint, so fast that the monsters in the grass never get a turn, and bolts back to its forest the moment the rider climbs down.",
-      "look": "Design recipe: a flightless bird a head taller than its rider, with a round fluffy body, stubby wings, a long neck, big three-toed legs and a big beak, ridden on a saddle blanket with simple reins, kicking up a dust trail. Yellow plumage is the family nod; invent the rest: a cream neck ruff and a crown of three round feathers; a white belly and a long tail plume; amber eyes and a dusky-pink beak. Never the series’ exact bird with its swept-back crest tuft.",
+      "look": "Design recipe: a flightless bird a head taller than its rider, with a round fluffy body, stubby wings, a long neck, big three-toed legs and a big beak, ridden on a saddle blanket with simple reins, kicking up a dust trail. Yellow plumage is the family nod; invent the rest: a cream neck ruff and a crown of three round feathers; a white belly and a long tail plume; amber eyes and a dusky-pink beak. Never the series’ exact bird with its swept-back head tuft.",
       "engine": "Fast, proud and allergic to standing still. It wants to run, eat greens and win every race. Signature move: the Dust Dash, a sprint so fast the random battle never starts and the monsters are left blinking in a cloud of dust. The joke: the fastest ride in the world has one condition, and the moment the hero hops off to open a chest, the bird bolts home and the hero walks the rest of the way.",
       "kit": "Sprinting across fields, skipping random battles, fording shallow rivers, digging up buried treasure with its beak, and racing. Limits: carries one rider, will not enter towns, dungeons and mountains, and runs home the moment its rider steps off. Signature object: the teal saddle blanket.",
       "variants": [
@@ -3906,7 +3906,7 @@
       "romance_default": "off",
       "pairs_well": [
         "silent hero who answers every question with a nod",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "treasure hunter who insists he is not a thief",
         "lone traveller whose companions vanish"
       ],
@@ -4671,7 +4671,7 @@
         "party_class"
       ],
       "core": "The captain of the palace guard has sworn to protect the princess with his life and announces it, loudly, at every opportunity; in battle he throws himself in front of every blow aimed at her, clanking, shouting and unbreakable, while she slips off to do the actual adventuring.",
-      "look": "Design recipe: a stocky knight in polished plate armour a size too big that clanks with every step, a helmet with a tall plume and the visor up over a red, shouting face with a bristly moustache, a tabard with a crown emblem and a long sword held high. Options: brass armour with a crimson plume; white enamel armour with a teal plume; steel armour with a mustard plume. Never silver armour worn with shorts and a white-plumed helmet.",
+      "look": "Design recipe: a stocky knight in polished plate armour a size too big that clanks with every step, a helmet with a tall plume and the visor up over a red, shouting face with a bristly moustache, a tabard with a broad gold border and a long sword held high. Options: brass armour with a crimson plume; white enamel armour with a teal plume; steel armour with a mustard plume. Never silver armour worn with shorts and a white-plumed helmet.",
       "engine": "Pompous, loyal, brave and always a step behind. He distrusts thieves, rule-breakers and anyone the princess likes, and every new plan is a crisis. Signature move: the Royal Cover, a clanking dive that puts him in front of the princess just as the blow lands, the damage number bouncing off his breastplate. The joke: he guards the princess from every monster on the field and never once notices that she is the one leading the party.",
       "kit": "Taking hits for others, heavy armour, a big sword arm, castle protocol and a voice that carries across any battlefield. Limits: slow, loud, hopeless at sneaking, and suspicious of every plan that is not his. Signature object: the tall helmet plume.",
       "variants": [
@@ -4785,7 +4785,7 @@
       "romance_default": "off",
       "pairs_well": [
         "round winged mascot with a pompom antenna",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "kid who talks every monster out of the fight",
         "monk who solves every puzzle with his fists"
       ],
@@ -4813,7 +4813,7 @@
         "party_class"
       ],
       "core": "A mysterious figure wrapped head to toe in layered patchwork robes and a blank mask never says who they are, never casts a spell of their own and never needs to: on their turn they copy whatever the last party member did, perfectly, mistakes included.",
-      "look": "Design recipe: a figure completely hidden in many layered, mismatched robes and a big hood, a smooth blank mask with two eye holes, and sleeves so long the hands never show. Options: coral, teal and mustard patchwork with a white mask; plum and lime stripes with a gold mask; navy and cream checks with a red mask. Never multicoloured robes with black-and-white triangle trim, spikes and sun-shaped polka dots.",
+      "look": "Design recipe: a figure completely hidden in many layered, mismatched robes and a big hood, a smooth blank mask with two eye holes, and sleeves so long the hands never show. Options: coral, teal and mustard patchwork with a white mask; plum and lime stripes with a gold mask; navy and cream checks with a red mask. Never multicoloured robes with black-and-white zigzag trim, spikes and sun-shaped polka dots.",
       "engine": "Silent, theatrical and impossible to read. Their whole fighting style is the last thing anyone did, mirrored a beat later, and they copy a heal, a fireball, a stumble and a sneeze with equal care. Signature move: the Mirror Turn, a perfect repeat of the previous move, shown as a see-through outline of the last character behind them. The joke: the party finally works out how to use the mime, and the first thing it copies is the hero tripping on the stairs.",
       "kit": "Copying any ally’s last action, reading body language, silent scouting and quick costume changes. Limits: no moves of their own, copies blunders too, and never explains anything. Signature object: the blank mask.",
       "variants": [
@@ -4892,7 +4892,7 @@
         "party_class"
       ],
       "core": "The best sword for hire in the tavern joins the party for a fee, fights like three people and says almost nothing, and after any battle may simply decide the job is done and walk off into the night, leaving the party one fighter short at the worst possible moment.",
-      "look": "Design recipe: a lean, weathered mercenary with a broad-brimmed traveller’s hat, a scarf pulled up over the lower face, a long duster coat, a big two-handed sword across the back and a coin purse at the hip. Options: a slate hat with a wine-red scarf; a brown hat with an ochre scarf; a charcoal hat with a teal scarf. Never a black ninja suit with spiked shoulder pads and a crested, two-spiked headband.",
+      "look": "Design recipe: a lean, weathered mercenary with a broad-brimmed traveller’s hat, a scarf pulled up over the lower face, a long duster coat, a big two-handed sword across the back and a coin purse at the hip. Options: a slate hat with a wine-red scarf; a brown hat with an ochre scarf; a charcoal hat with a teal scarf. Never a black ninja suit with spiked shoulder pads and a two-spiked headband.",
       "engine": "Cool, mercenary and harder to read than a sealed letter. The price is the price, the job is the job, and every night at camp there is a chance the bedroll is empty by morning. Signature move: the Paid in Full, one clean finishing strike that ends the fight, followed by an open palm for the next instalment. The joke: the party keeps paying and keeps checking that the mercenary is still there, and the one time they forget to pay, the mercenary stays anyway and never says why.",
       "kit": "Expert swordplay, throwing knives, scouting, knowing every rough town, and solid all-round skill. Limits: costs money, may leave after any battle, and refuses to talk about the past. Signature object: the coin purse that has to be topped up.",
       "variants": [
@@ -5041,7 +5041,7 @@
         "hero"
       ],
       "core": "One of two chosen warriors who have trained together since childhood, the sun-blade fighter is strong alone and unstoppable with a partner: the best moves in the kit only work when both partners strike at exactly the same moment.",
-      "look": "Design recipe: a young adult warrior with a curved sword that glows like sunlight, light armour with a big sunburst crest, a short cape and sandals, drawn back to back with a partner whose weapon glows like starlight. Options: copper curls with a gold-and-orange tunic; black curls with a saffron tunic; blond braids with a coral tunic. Never a blond youth with a sun-shaped sword beside a blue-haired girl with a crescent staff.",
+      "look": "Design recipe: a young adult warrior with a curved sword that glows like sunlight, light armour with a big round breastplate polished like the sun, a short cape and sandals, drawn back to back with a partner whose weapon glows like starlight. Options: copper curls with a gold-and-orange tunic; black curls with a saffron tunic; blond braids with a coral tunic. Never a blond youth with a sun-shaped sword beside a blue-haired girl with a crescent staff.",
       "engine": "Warm, brash and impatient, always half a beat early. Signature move: the Solar Cross: two blades meet in an X of light and a huge combo number pops up, but only if both partners hit the timing together. The joke: alone, the sun-blade fighter keeps launching the combo with nobody beside them and gets a sad little MISS; with the partner, it is the strongest move in the game.",
       "kit": "Sun-powered sword strikes, light that breaks enemy guards, timed blocks and combination techniques with a partner. Limits: impatient, weakest at night, and the best moves need the partner on the page. Signature object: the sun-glowing curved sword.",
       "variants": [
@@ -5541,7 +5541,7 @@
         "silent hero who answers every question with a nod",
         "kid who pulled a rusty legendary sword out of a stone",
         "cryptic villager whose hint makes no sense",
-        "young monster trainer with a belt of capture balls"
+        "young monster trainer with a belt of capture jars"
       ],
       "avoid_redundancy": "One cave hermit per page; the cryptic villager riddles in town, the hermit hands over one item in the cave.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -5786,9 +5786,9 @@
         "villain"
       ],
       "core": "The renegade knight who kidnapped the princess is the very first boss of the journey, beaten in two turns with a boast still in his mouth, and at the end of the whole adventure he is waiting again on the final throne, having looped time itself to come back bigger.",
-      "look": "Design recipe: a tall knight in dark plate armour with a crested great helm topped by one tall swept-back fin, a long cape and a huge two-handed sword, pointing mid-boast; in his final form the same fin-crested helm and cape crown a towering giant of shadow. Options: gunmetal armour with a crimson cape; bronze armour with a black cape; slate armour with a teal cape. Never a horned helmet with two big side horns and two small top horns over a gold-trimmed cape.",
+      "look": "Design recipe: a tall knight in dark plate armour with a barrel-shaped great helm trailing a long horsehair tail, a long cape and a huge two-handed sword, pointing mid-boast; in his final form the same horsehair-tailed helm and cape crown a towering giant of shadow. Options: gunmetal armour with a crimson cape; bronze armour with a black cape; slate armour with a teal cape. Never a horned helmet with two big side horns and two small top horns over a gold-trimmed cape.",
       "engine": "Boastful, theatrical and certain that this time he will win. He opens every fight with the same loud promise to knock the heroes flat. Signature move: the Big Boast, a booming threat that takes a whole panel before the battle starts. The joke: he loses in two turns at the start, and at the end, two thousand years later by his own count, he is the final boss, opening with the very same boast.",
-      "kit": "Swordplay, intimidation, kidnapping royalty and, by the end, a time loop and a demon form. Limits: loses badly at the start, monologues, and keeps telling the heroes his plan. Signature object: the fin-crested great helm.",
+      "kit": "Swordplay, intimidation, kidnapping royalty and, by the end, a time loop and a demon form. Limits: loses badly at the start, monologues, and keeps telling the heroes his plan. Signature object: the horsehair-tailed great helm.",
       "variants": [
         "Fallen knight who is the first boss and returns as the final boss through a loop in time",
         "Smug rival who was always one step ahead and is waiting in the champion’s chair at the end",
@@ -6082,9 +6082,9 @@
         "town"
       ],
       "core": "The town’s monster professor runs a lab at the edge of the first route, hands the young hero a choice of three starter monsters and an encyclopaedia to fill, and cannot for the life of him remember the name of his own grandson.",
-      "look": "Design recipe: a kindly older scientist in a long white lab coat over a sweater vest and slacks, swept-back hair and a big smile, holding a monster-encyclopaedia device beside a table with three capture balls on it. Options: white hair with a mustard sweater vest; grey hair with a maroon cardigan; brown hair with a green tie. Never grey hair with a lab coat over a red shirt and khaki trousers.",
-      "engine": "Warm, scatterbrained and genuinely thrilled by every creature; he wants every monster in the land catalogued. Signature move: the Starter Choice, three capture balls laid out on the table with a dramatic pause. The joke: he knows the habitat, diet and evolution of four hundred monsters, and has to ask the hero’s rival, his own grandson, what his name was again.",
-      "kit": "Monster lore, handing out starters and encyclopaedias, upgrades by mail, rating the hero’s collection, and stopping kids from walking into the tall grass alone. Limits: forgetful, rarely leaves the lab, and his advice arrives at the worst moment. Signature object: the table with three capture balls.",
+      "look": "Design recipe: a kindly older scientist in a long white lab coat over a sweater vest and slacks, swept-back hair and a big smile, holding a thick monster field guide beside a table with three corked capture jars on it, a little monster waving from inside each. Options: white hair with a mustard sweater vest; grey hair with a maroon cardigan; brown hair with a green tie. Never grey hair with a lab coat over a red shirt and khaki trousers.",
+      "engine": "Warm, scatterbrained and genuinely thrilled by every creature; he wants every monster in the land catalogued. Signature move: the Starter Choice, three corked capture jars lined up on the table with a dramatic pause. The joke: he knows the habitat, diet and evolution of four hundred monsters, and has to ask the hero’s rival, his own grandson, what his name was again.",
+      "kit": "Monster lore, handing out starters and encyclopaedias, upgrades by mail, rating the hero’s collection, and stopping kids from walking into the tall grass alone. Limits: forgetful, rarely leaves the lab, and his advice arrives at the worst moment. Signature object: the table with three corked capture jars.",
       "variants": [
         "Kindly monster professor who hands out three starters and forgets his grandson’s name",
         "Young professor whose starter monster is stolen through the lab window by a runaway rival",
@@ -6122,9 +6122,9 @@
       "age_presentation": "adult original design; older by default",
       "romance_default": "off",
       "pairs_well": [
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "rival who is always one town ahead",
-        "little capture-ball monster that only says its own name",
+        "little capture-jar monster that only says its own name",
         "town gym leader who must be beaten"
       ],
       "avoid_redundancy": "One professor per page; he is the adult nearby for any kid trainer on the page.",
@@ -6148,12 +6148,12 @@
       "genre_lanes": [
         "villain"
       ],
-      "core": "A gang of crooks in identical uniforms with one big letter on the chest turns up on every route, in every cave and on top of every tower, steals somebody’s monster, loses the battle, swears revenge and turns up again in the next town in the same uniform.",
-      "look": "Design recipe: a line of three crooks in identical uniforms with one big bold letter on each chest, matching caps, gloves and boots and a capture-ball belt each, posing in a dramatic line. Options: charcoal jumpsuits with a big orange letter; mustard jumpsuits with a big black letter; lavender coats with a big teal letter. Never black uniforms with a big red R, never red hooded uniforms, and never blue bandanas with striped shirts.",
+      "core": "A gang of crooks in identical sashed uniforms turns up on every route, in every cave and on top of every tower, steals somebody’s monster, loses the battle, swears revenge and turns up again in the next town in the same uniform.",
+      "look": "Design recipe: a line of three crooks in identical jumpsuits with a wide sash across each chest, matching caps, gloves and boots and a belt of corked capture jars each, posing in a dramatic line. Options: charcoal jumpsuits with an orange sash; mustard jumpsuits with a black sash; lavender coats with a teal sash. Never a big single letter on the chest, never red hooded uniforms, and never blue bandanas with striped shirts.",
       "engine": "Loud, dramatic and astonishingly persistent; they want to steal rare monsters and to be taken seriously, in that order. Signature move: the Big Entrance, a choreographed pose and a recited motto before every battle. The joke: they lose every single fight, and the next time the hero turns a corner there they are again, same uniforms, new scheme, longer motto.",
-      "kit": "Ambushes, stealing monsters, disguises, a secret hideout under the town’s game hall and, now and then, a giant machine. Limits: always lose, always explain the plan, and the uniform gives them away everywhere. Signature object: the big letter on the chest.",
+      "kit": "Ambushes, stealing monsters, disguises, a secret hideout under the town’s game hall and, now and then, a giant machine. Limits: always lose, always explain the plan, and the uniform gives them away everywhere. Signature object: the matching sashed uniform.",
       "variants": [
-        "Crime gang in matching lettered uniforms who steal monsters and lose every battle",
+        "Crime gang in matching sashed uniforms who steal monsters and lose every battle",
         "Two rival crime gangs, one out to flood the world and one to dry it out, who keep running into each other",
         "Comic trio of crooks who fail every week in a bigger, flashier machine"
       ],
@@ -6190,8 +6190,8 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "young monster trainer with a belt of capture balls",
-        "little capture-ball monster that only says its own name",
+        "young monster trainer with a belt of capture jars",
+        "little capture-jar monster that only says its own name",
         "rival who is always one town ahead",
         "professor who hands out starter monsters"
       ],
@@ -6286,14 +6286,14 @@
       "genre_lanes": [
         "monster"
       ],
-      "core": "A round, grinning ball of living flame floats into the battle, and every time anyone hits it, it gets bigger; leave it alone and it still swells, until it pops in a huge harmless puff of smoke that leaves the whole party sooty, flat on the floor with swirly eyes.",
-      "look": "Design recipe: a round floating flame body with a wide toothy grin, two big bright eyes, stubby arms and a short fuse on top, drawn small in panel one and huge by the last. Options: green flame with a lime core; pale violet flame with a white core; amber flame with a cream core. Never an orange flame-ball with yellow eyes and a jagged grin, and never a red-and-white ball with angry eyes.",
+      "core": "A round, grinning orb of living flame floats into the battle, and every time anyone hits it, it gets bigger; leave it alone and it still swells, until it pops in a huge harmless puff of smoke that leaves the whole party sooty, flat on the floor with swirly eyes.",
+      "look": "Design recipe: a round floating flame body with a wide toothy grin, two big bright eyes, stubby arms and a short fuse on top, drawn small in panel one and huge by the last. Options: green flame with a lime core; pale violet flame with a white core; amber flame with a cream core. Never an orange flame monster with yellow eyes and a jagged grin.",
       "engine": "Cheerful, volatile and delighted by its own growth spurts; it wants to be the biggest thing in the room. Signature move: the Big Pop, one last swell to panel-filling size and then a giant cartoon BOOM of smoke. The joke: the party has to win without hitting it, so the whole battle turns into an argument about who touched it last.",
       "kit": "Growing every time it is hit, flame breath, a final pop that drains the whole party’s hit points, and floating over traps. Limits: once it pops it is gone, it cannot help growing, and water makes it sulk. Signature object: the sparking fuse on top.",
       "variants": [
-        "Flame-ball monster that swells each time it is hit until it pops in a huge puff of smoke",
-        "Ball-shaped monster that looks exactly like a capture ball until someone touches it",
-        "King of the flame-ball monsters who calls its little ones to swell together"
+        "Round flame monster that swells each time it is hit until it pops in a huge puff of smoke",
+        "Jar-shaped bomb monster that sits among the capture jars looking exactly like one until someone uncorks it",
+        "King of the round flame monsters who calls its little ones to swell together"
       ],
       "anchors": [
         {
@@ -6357,12 +6357,12 @@
         "npc",
         "villain"
       ],
-      "core": "Every town on the route has a gym, and every gym has a leader who trains one kind of monster, builds a themed puzzle between the door and the arena, and hands a shiny badge to the challenger who wins, after a dramatic speech and, in one famous case, a good long cry.",
-      "look": "Design recipe: a confident trainer in an outfit themed to their monster type, at the far end of a gym arena with a big emblem painted on the floor, holding up a shiny badge. Options: a rock-type leader in a yellow hard hat and canvas work vest; a water-type leader in a sailor jacket and rain boots; a flying-type leader in a pilot’s scarf and goggles. Never spiky brown hair with squinting eyes, an orange shirt and a green vest, and never pink pigtails beside a cow monster.",
-      "engine": "Proud, theatrical and fair; they want a worthy challenger and they want the badge to mean something. Signature move: the Type Gambit, a whole team of one element, brilliant until the hero brings the one monster that beats it. The joke: the leader builds a gym-long puzzle, a grand entrance and a speech about strength, and the challenger walks in with exactly the right monster.",
-      "kit": "Battling with a themed team, guarding the next route, awarding badges, and running the town’s training ground with a themed puzzle. Limits: one element only, bound by the league’s rules, and must hand over the badge when beaten. Signature object: the shiny badge.",
+      "core": "Every town on the route has a gym, and every gym has a leader who trains one kind of monster, builds a themed puzzle between the door and the arena, and hangs a plain ribbon medal round the neck of the challenger who wins, after a dramatic speech and, in one famous case, a good long cry.",
+      "look": "Design recipe: a confident trainer in an outfit themed to their monster type, at the far end of a themed arena, holding up a plain round medal on a bright ribbon. Options: a rock-type leader in a yellow hard hat and canvas work vest; a water-type leader in a sailor jacket and rain boots; a flying-type leader in a pilot’s scarf and goggles. Never spiky brown hair with squinting eyes, an orange shirt and a green vest, and never pink pigtails beside a cow monster.",
+      "engine": "Proud, theatrical and fair; they want a worthy challenger and they want the medal to mean something. Signature move: the Type Gambit, a whole team of one element, brilliant until the hero brings the one monster that beats it. The joke: the leader builds a gym-long puzzle, a grand entrance and a speech about strength, and the challenger walks in with exactly the right monster.",
+      "kit": "Battling with a themed team, guarding the next route, awarding ribbon medals, and running the town’s training ground with a themed puzzle. Limits: one element only, bound by the league’s rules, and must hand over the medal when beaten. Signature object: the plain ribbon medal.",
       "variants": [
-        "Rock-hard gym leader with folded arms whose badge unlocks the next route",
+        "Rock-hard gym leader with folded arms whose ribbon medal unlocks the next route",
         "Cheerful gym leader whose one monster rolls over every challenger, and who cries when finally beaten",
         "Former rival turned gym leader who has mellowed and runs the toughest gym in the region"
       ],
@@ -6410,7 +6410,7 @@
       "age_presentation": "young adult original design; a teen variant must be stated and stays nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "rival who is always one town ahead",
         "professor who hands out starter monsters",
         "matching-uniform grunts who lose every battle"
@@ -6852,7 +6852,7 @@
       "pairs_well": [
         "hooded white mage who heals everyone first",
         "alchemist who mixes two potions",
-        "young monster trainer with a belt of capture balls",
+        "young monster trainer with a belt of capture jars",
         "fairy companion who will not stop shouting hints"
       ],
       "avoid_redundancy": "One spore monster per page; sleeping heroes snore under Zs and never fall ill.",
@@ -7096,7 +7096,7 @@
         "villain"
       ],
       "core": "Four elemental generals (earth, fire, water and wind) each rule one dungeon, each wait at the bottom of it with a speech about their power, and each is beaten in turn, while the survivors grumble that the last one did not really try.",
-      "look": "Design recipe: one general per comic, a towering monster knight whose armour is made of its own element, standing before four banners marked with the four element symbols. Options: an earth general of mossy stone plates with crystal spikes; a fire general of cooled lava plates with an ember crown; a water general of coral and shell plates with a wave-crest helm. Never a robed skeleton, a six-armed snake woman, a giant squid and a five-headed dragon, and never a man in a cloak of flame.",
+      "look": "Design recipe: one general per comic, a towering monster knight whose armour is made of its own element, standing before four banners painted with a flame, a wave, a swirl of wind and a mountain. Options: an earth general of mossy stone plates with crystal spikes; a fire general of cooled lava plates with an ember crown; a water general of coral and shell plates with a helm shaped like a curling wave. Never a robed skeleton, a six-armed snake woman, a giant squid and a five-headed dragon, and never a man in a cloak of flame.",
       "engine": "Proud, competitive and secretly a little tired of each other; each general believes they are the strongest of the four and says so before every fight. Signature move: the Elemental Stand, the whole arena turning into the general’s element (a lava floor, rising water, a gale, falling rocks) before the battle. The joke: by the time the heroes reach the fourth general, the last one standing has rewritten the speech three times to explain why the other three do not count.",
       "kit": "Elemental magic, guarding a crystal, a dungeon full of minions, and an arena that turns into their element. Limits: weak to the opposite element, bound to one dungeon, and beaten one at a time in order. Signature object: the four banners, torn down one by one.",
       "variants": [
@@ -7455,7 +7455,7 @@
       "core": "Hidden in a corner of the map nobody needed to visit waits a monster far stronger than the villain who threatens the world; it guards nothing, wants nothing from the plot and exists only to see who is foolish enough to try.",
       "look": "Design recipe: a colossal ancient war machine far bigger than the final boss, shaped like a crowned beetle with six heavy legs, ornate plating, one glowing eye and a cannon in its horn, standing alone on a remote field. Options: gold and verdigris with a red eye; obsidian and pale steel with a violet eye; white stone and copper with a green eye. Never a silver four-legged spider robot with a round body, and never a huge divine dragon.",
       "engine": "Silent, patient and utterly uninterested in the story; it has waited a thousand years for a worthy opponent. Signature move: the Overwhelm, one sweeping beam that lays the whole party flat with swirly eyes in a single turn. The joke: the party saves the world, comes back to the superboss for fun, loses in one turn, and gets back up to try again, happier than they were at the real ending.",
-      "kit": "Absurd hit points, a first-turn party wipe, an answer for every trick, and a trophy for anyone who wins. Limits: optional, never leaves its spot, and finally drops one shiny badge when beaten. Signature object: the trophy badge it drops.",
+      "kit": "Absurd hit points, a first-turn party wipe, an answer for every trick, and a trophy for anyone who wins. Limits: optional, never leaves its spot, and finally drops one plain ribbon medal when beaten. Signature object: the ribbon medal it drops.",
       "variants": [
         "Ancient war machine roaming a hidden corner that outclasses the final boss",
         "Divine dragon waiting after the ending who must be beaten five times for all its wishes",
@@ -8137,7 +8137,7 @@
       "novelty_budget": 1,
       "allow_repeated_signature": false,
       "romance_mode": "off",
-      "sustain_plan": "A healing center in every town where the monsters rest for free, a belt of capture balls, and a professor who sends upgrades by mail.",
+      "sustain_plan": "A healing center in every town where the monsters rest for free, a belt of corked capture jars, and a professor who sends upgrades by mail.",
       "description": "A young trainer and companions walk a grassy route between towns where wild monsters leap out of the tall grass: a capture attempt, a rival's challenge and a monster with its own idea about joining."
     },
     "final_dungeon": {
@@ -8408,9 +8408,9 @@
       "N29",
       "N30"
     ],
-    "mechanism_rule": "Swords, spells, monsters, inns, shops and save points are the genre’s baseline, not mechanisms: any hero may cast a spell and any field may hold a slime. The lead establishes at most one extra premise mechanism (a capture-ball monster system, a summoning pact, psychic powers, a dragon form, elemental puzzle powers, off-world technology, talking monsters out of fights). Ordinary monsters, mascots, airships and ships are not extra mechanisms.",
-    "monster_rule": "Signature monsters are cast like characters with their own goals: the monster_ids are the friendly slime, the capture-ball monster, the monster that becomes what it eats, the puzzle-setting skeleton, the snowman imp, the shaggy snow beast, the summoned beast, the biting treasure chest, the swelling bomb, the running cactus and the walking mushroom. Each nods to its design family with one or two signature cues (a teardrop blob with a curl on top, a two-tone capture ball, a chest with a tongue, a fuse on a round body, a cactus with arms mid-sprint, a mushroom cap with stubby legs) drawn as a sprite in invented colours; never one game’s exact monster, name or palette. Defeated monsters poof into coins and a sparkle; nobody is hurt. Their functions include 'monster'.",
-    "mascot_rule": "Mascots and familiars (the slime, the capture-ball monster, the talking cat, the snowman imp, the round winged mascot, the fairy companion, the loyal dog) are characters with their own goals and a signature move, cast under the mascot cap; they brief, cheer, panic and haggle, and are never squeezed, thrown or mocked for being small. Their functions include 'mascot'.",
+    "mechanism_rule": "Swords, spells, monsters, inns, shops and save points are the genre’s baseline, not mechanisms: any hero may cast a spell and any field may hold a slime. The lead establishes at most one extra premise mechanism (a capture-jar monster system, a summoning pact, psychic powers, a dragon form, elemental puzzle powers, off-world technology, talking monsters out of fights). Ordinary monsters, mascots, airships and ships are not extra mechanisms.",
+    "monster_rule": "Signature monsters are cast like characters with their own goals: the monster_ids are the friendly slime, the capture-jar monster, the monster that becomes what it eats, the puzzle-setting skeleton, the snowman imp, the shaggy snow beast, the summoned beast, the biting treasure chest, the swelling bomb, the running cactus and the walking mushroom. Each nods to its design family with one or two signature cues (a teardrop blob with a curl on top, a corked glass capture jar, a chest with a tongue, a fuse on a round body, a cactus with arms mid-sprint, a mushroom cap with stubby legs) drawn as a sprite in invented colours; never one game’s exact monster, name, palette or insignia. Defeated monsters poof into coins and a sparkle; nobody is hurt. Their functions include 'monster'.",
+    "mascot_rule": "Mascots and familiars (the slime, the capture-jar monster, the talking cat, the snowman imp, the round winged mascot, the fairy companion, the loyal dog) are characters with their own goals and a signature move, cast under the mascot cap; they brief, cheer, panic and haggle, and are never squeezed, thrown or mocked for being small. Their functions include 'mascot'.",
     "vehicle_rule": "Vehicles and mounts (the sailing ship, the great bird, the wagon horse, the giant riding bird, the airship) are cast like characters under the vehicle cap: each has a signature move (the ship that cannot touch land, the bird that flies the whole party, the airship that needs constant repair) and is drawn at true scale beside the people, as a nod to its design family in invented colours. Their functions include 'vehicle'.",
     "romance_rule": "Romance is off for every archetype in this genre: no crushes, confessions, kisses or dates, even for adults. Friendship, rivalry and the party carry the story.",
     "rules_are": "Editorial defaults except identity, relationship, declared dependencies and consistency checks. Weights and caps are design choices, not measured genre frequencies."
