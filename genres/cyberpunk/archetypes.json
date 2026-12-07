@@ -32,7 +32,7 @@
         "modern": 10
       }
     },
-    "scope": "Purposive reference corpus of cyberpunk (high tech, low life) across novels, film, TV, video games, tabletop games, comics, anime and manga: hackers, street samurai, couriers, fixers, ripperdocs, corporate agents and executives, androids and AIs, cyber-cops and judges, gangs, journalists and media hosts, plus signature non-person designs (rogue AIs on big screens, enforcement robots, spider-legged think-tanks, guard dogs, drones, a vending AI, an AI taxi and holographic hosts) cast as characters. Space opera and mecha belong to space-opera and anime-scifi; plain noir detection without the tech belongs to noir-detective. Not a popularity ranking or an estimate of trope frequencies.",
+    "scope": "Purposive reference corpus of cyberpunk (high tech, low life) across novels, film, TV, video games, tabletop games, comics, anime and manga: hackers, street samurai, couriers, fixers, ripperdocs, corporate agents and executives, androids and AIs, cyber-cops and judges, gangs, journalists and media hosts, plus signature non-person designs (rogue AIs on big screens, enforcement robots, spider-legged robots, guard dogs, drones, a vending AI, an AI taxi and holographic hosts) cast as characters. Space opera and mecha belong to space-opera and anime-scifi; plain noir detection without the tech belongs to noir-detective. Not a popularity ranking or an estimate of trope frequencies.",
     "anchor_rule": "Anchors (series, characters, evidence URLs) are for judges and write-ups. Page-facing text describes the archetype, never one character’s exact likeness, and avoids coined franchise terms (no 'replicant', 'braindance', 'Matrix' or 'blade runner' on the page). Signature designs are nods with one or two family cues (a long coat with a raised collar, a chrome arm, mirrored lenses, a big walker with gun-arms); never one character’s or machine’s complete design, name, emblem or colour scheme. Implants are drawn as big silhouette tells, never small ports or fine circuitry on skin.",
     "era_rule": "Each archetype’s era is the era of most of its anchor works: retro (Western cyberpunk of the late 1970s to the 1990s: the Sprawl novels to The Matrix, the tabletop games, Max Headroom, RoboCop, Judge Dredd), anime (Japanese anime and manga cyberpunk of any decade, from Akira to Edgerunners) or modern (Western works from 2000 on: Deus Ex, Cyberpunk 2077, Altered Carbon, Blade Runner 2049, Westworld). When anchors split evenly, the work that defined the type decides. The lead’s era picks the comic’s art style, and casts are drawn from the lead’s era first.",
     "machine_count": 14,
@@ -185,7 +185,7 @@
         "faceless corporate go-between who hires the crew",
         "bartender with the clunky prosthetic arm"
       ],
-      "avoid_redundancy": "One mirror-eyed blade fighter per crew; a second fighter should be the hulking cyborg partner, the cyber-ninja or the big-hearted brawler, each with a different beat.",
+      "avoid_redundancy": "One mirror-eyed blade fighter per crew; a second fighter should be the hulking brawler, the cyber-ninja or the big-hearted partner, each with a different beat.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "tower_extraction",
@@ -253,7 +253,7 @@
       "romance_default": "off",
       "pairs_well": [
         "mirrorshaded street samurai who takes the bodyguard job",
-        "kindly cyber-surgeon who can read the implant",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "junk-armoured gang chief with a hideout under the bridge",
         "faceless corporate go-between who wants the cargo back"
       ],
@@ -844,62 +844,60 @@
     },
     {
       "id": "M12",
-      "title": "The cyborg major who leads the counter-cyber squad",
+      "title": "The elite agent from the sealed upper city who has never survived a day down here",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "cop",
-        "street_samurai",
-        "netrunner"
+        "corporate"
       ],
-      "core": "The calm, terrifyingly capable commander of an elite counter-cyber squad lives in a full-body prosthetic, can hack a criminal's brain from across the room, and spends quiet moments wondering whether anything about her is still original.",
-      "look": "Design recipe: athletic adult with a sharp dark bob, a level stare and a composed face. A practical black tactical bodysuit with armoured panels, or a fitted jacket over combat trousers and boots, with a shoulder holster. Role prop: a thick data cable trailing from the back of her neck to a terminal, or a camouflage cloak that makes her half-invisible, drawn as a shimmering cut-out outline, both drawn big. Options: bodysuited field commander, long-coated squad leader, or an armoured version in a tactical helmet. Outfits stay practical; never a leotard or a thong-cut suit. Never one famous cyborg's exact purple bob, red eyes and leather jacket together.",
-      "engine": "Cool, philosophical and unbeatable in a fight, she delivers deep musings on identity and the soul during stakeouts. The joke: mid-raid she pauses to wonder whether a soul can live in a machine while her squad holds the door, and the only thing that ever beats her is a body part bought from the lowest bidder.",
-      "kit": "Command, brain-hacking through her neck cables, close combat, optical camouflage and machine strength. Limits: her body is government property that needs constant maintenance, it is too heavy to swim, and she trusts almost no one. Companions supply the muscle, the plain-human view and the think-tank's chatter. Signature object: the neck cable.",
+      "core": "A brilliant investigator from the sealed, spotless upper city is sent down to the streets below to hunt a rogue hacker, and is superb at the case and hopeless at everything else: rain, hunger, coins, stairs and small talk.",
+      "look": "Design recipe: a poised young adult with a sharp, immaculate hairstyle and a cool stare, in a pristine white high-collared uniform coat with a stiff shoulder cape, white gloves and polished boots, the hem already spattered with gutter mud. Role prop: a big silver investigator's scanner wand held up at the drizzle as if the rain were evidence, and a clear umbrella she has never learned to open. Options: domed-city inspector in a white coat, orbital agent in a brand-new body and a borrowed street jacket two sizes too big, or an heir on her first street case trailed by a fussy robot valet.",
+      "engine": "Brilliant, haughty and utterly unprepared: she can trace a hacker through three cities' networks but has never queued for noodles, carried change or been rained on. The contradiction: the sharpest investigator in the city is the most helpless person on the street. The joke: she cracks the case in panel two and spends the rest of the story trying to buy a bus ticket, and the street skill she finally learns (haggling, ducking under a shutter) is what closes it.",
+      "kit": "Forensic analysis, network tracing, top-level clearance, a scanner that reads any machine, and the poise of someone who has never been told no. Limits: no street sense, no money that works down here, a body that gets hungry, tired and soaked, and a habit of announcing her rank to people who don't care. A street-wise companion keeps her alive. Signature object: the spotless white coat, a little dirtier every panel.",
       "variants": [
-        "Full-body cyborg commander of a counter-cyber squad who dives into criminals' minds",
-        "Cyborg soldier who learns her body was built over somebody else's past",
-        "Squad leader who wears the camouflage cloak to the briefing just to skip it"
+        "Elite inspector from a sealed domed city investigating machines that started thinking for themselves",
+        "Digital agent from an orbital paradise given a new body to hunt a hacker on the ground",
+        "Heir on her first street case who keeps trying to pay with a card nobody down here takes"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell (manga 1989; film 1995; Stand Alone Complex 2002)",
+          "series": "Ergo Proxy (2006)",
           "characters": [
-            "Motoko Kusanagi"
+            "Re-l Mayer"
           ],
-          "connection": "A cybernetic human with a synthetic 'full-body prosthesis', employed as field commander of Public Security Section 9, an anti-cybercrime division.",
+          "connection": "A 19-year-old inspector of the domed city's intelligence service and granddaughter of its Regent, whose privileged status informs her authoritative demeanour; she heads the investigation into murders committed by infected androids and later leaves the dome.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Motoko_Kusanagi"
+            "https://en.wikipedia.org/wiki/Ergo_Proxy"
           ]
         },
         {
-          "series": "Ghost in the Shell (2017 film)",
+          "series": "Expelled from Paradise (2014 film)",
           "characters": [
-            "Major Mira Killian"
+            "Angela Balzac"
           ],
-          "connection": "The live-action remake's lead, a cyborg supersoldier who tries to stop a mysterious terrorist and investigates her own past.",
+          "connection": "An agent of a space station whose inhabitants have no physical bodies, given a cloned organic body to hunt a hacker on the barren Earth; inexperienced with organic life, she neglects food and rest and falls sick until her contact on the ground cares for her.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(2017_film)"
+            "https://en.wikipedia.org/wiki/Expelled_from_Paradise"
           ]
         }
       ],
-      "default_species": "cyborg",
+      "default_species": "human",
       "functions": [
-        "frontline",
-        "tech",
-        "control"
+        "control",
+        "tech"
       ],
-      "signature_family": "cyborg_major",
+      "signature_family": "sheltered_elite_inspector",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "hulking cyborg partner with lens eyes",
-        "spider-legged think-tank with a childish giggle",
-        "one plain human on a squad of cyborgs",
-        "stern old section chief who shields the squad"
+        "hacker who is always planning the exit",
+        "hulking brawler who only fights opponents worth fighting",
+        "outgunned patrol cop who always arrives just after the fight",
+        "slick fixer with a promise of the big score"
       ],
-      "avoid_redundancy": "One cyborg squad leader per comic; the street samurai and the cyber-ninja are lone professionals, not commanders.",
+      "avoid_redundancy": "One sheltered elite per comic; the timid day-job hacker is out of his depth in reality and she is out of her depth in the street, so don't cast both. Cast a street-wise companion beside her.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "cyber_cop_precinct",
@@ -910,48 +908,48 @@
         "ripperdoc_clinic"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A Japanese woman's synthetic body in the anime; a cyborg played by a white actress in the remake",
-        "present_body_pattern": "Adult full-body cyborg who looks human",
-        "casting_flexibility": "Any ethnicity and build; keep the neck cable, the practical bodysuit or jacket, and the calm."
+        "source_identity_pattern": "A young woman inspector of a domed city and a bodiless agent given a cloned body, both women",
+        "present_body_pattern": "Poised adult in a spotless white coat, out of place in the rain",
+        "casting_flexibility": "Any gender and ethnicity; keep the spotless coat, the poise and the helplessness with street life."
       },
       "era": "anime"
     },
     {
       "id": "M13",
-      "title": "The teen biker gang captain on the oversized capsule bike",
+      "title": "The teen biker who ended up with a prototype bike the whole city wants back",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "gang"
       ],
-      "core": "The swaggering teenage captain of a delinquent biker gang tears through the ruined megacity on a giant futuristic capsule bike, and has to save his best friend, who has just become something much bigger than a gang fight.",
-      "look": "Design recipe: wiry teenager with tousled dark hair and a cocky grin, in a big padded biker jacket with a large hand-painted emblem on the back (an invented symbol, never a pill-shaped logo), slim trousers and boots. Role prop: a long, low futuristic motorcycle with an enclosed bubble nose and fat wheels, covered in stickers, in an invented colour (sunflower yellow, electric teal or matte white), drawn mid-skid. Options: cocky gang captain, sullen loner on an experimental bike, or a younger kid on a too-big hand-me-down bike. Never a red capsule bike with a red jacket together.",
-      "engine": "Loud, brave, reckless and loyal: he treats every disaster as a bike race, insults colonels to their faces and slides the bike sideways to a stop in every scene. The joke: the most famous skid in the city happens whenever he arrives, and it always carries him a few metres past where he meant to stop.",
-      "kit": "Riding at insane speed, street brawling, gang leadership and a big laser tool he 'borrowed' from somewhere. Limits: a teenager who can't pay for the bike's repairs, picks fights with armies, and is out of his depth against psychic or AI threats; an adult or older ally must be on the page. Signature object: the capsule bike mid-skid.",
+      "core": "A cocky teenage delinquent who lives for speed comes into possession of an experimental prototype motorbike, and now corporations, cops and the military chase him across the megacity for it while he refuses to give it back.",
+      "look": "Design recipe: wiry teenager with tousled hair and a cocky grin, in a big padded biker jacket with a large hand-painted invented emblem on the back, slim trousers and boots. Role prop: a sleek prototype motorbike far too advanced for him, with a long armoured nose, glowing seams and warning labels everywhere, in an invented colour (gunmetal and lime, white and tangerine, matte black and violet), drawn mid-wheelie with a row of unlabelled buttons on the handlebars. Options: delinquent handed a prototype by an old friend, gang kid who swears the bike chose him, or a younger kid on a too-big hand-me-down bike.",
+      "engine": "Loud, brave, reckless and loyal: he treats every disaster as a race and refuses to hand the bike back to anyone, however big their army. The joke: the prototype keeps revealing features he didn't know about mid-chase (wings, a parachute, a polite voice reading out the terms of service), and he takes credit for each one as if he planned it.",
+      "kit": "Riding at insane speed, street brawling, gang leadership and a prototype bike full of secrets. Limits: a teenager who can't read the bike's manual, picks fights with whole armies, and is out of his depth against AI threats; an adult or older ally must be on the page. Signature object: the prototype bike plastered with warning labels.",
       "variants": [
-        "Gang captain who skids into a military coup to rescue his best friend",
-        "Loner handed an experimental bike that turns out to carry the city's biggest secret",
+        "Delinquent biker handed an experimental bike that turns out to carry the city's biggest secret",
+        "Gang kid whose stolen prototype talks back and has opinions on his riding",
         "Kid biker who wears the gang's patch on a jacket three sizes too big"
       ],
       "anchors": [
-        {
-          "series": "Akira (1982 manga; 1988 film)",
-          "characters": [
-            "Shotaro Kaneda"
-          ],
-          "connection": "The leader of a bosozoku biker gang in dystopian 2019 whose childhood friend Tetsuo acquires powerful telekinetic abilities; the film's poster shows him walking toward his red motorcycle.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Akira_(1988_film)"
-          ]
-        },
         {
           "series": "Megazone 23 (1985 OVA)",
           "characters": [
             "Shogo Yahagi"
           ],
-          "connection": "A young biker given ownership of a strange experimental bike by an old friend, who discovers how false his city really is.",
+          "connection": "A delinquent motorcyclist whose possession of a government prototype bike, handed to him by an old friend, leads him to discover the truth about his city.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Megazone_23"
+          ]
+        },
+        {
+          "series": "Akudama Drive (2020)",
+          "characters": [
+            "Courier"
+          ],
+          "connection": "A terse courier who will deliver any package to anyone as long as he is paid, and fights with his customized motorbike, which hides a small railgun in its front.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Akudama_Drive"
           ]
         }
       ],
@@ -960,17 +958,17 @@
         "piloting",
         "frontline"
       ],
-      "signature_family": "teen_biker_captain",
+      "signature_family": "teen_biker_with_prototype",
       "premise_cost": 0,
       "age_presentation": "teen original design; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "pal whose secret psychic power keeps bulging out of control",
-        "resistance runner who keeps pulling the hero out of trouble",
+        "pal whose secret psychic power keeps leaking out",
         "clown-masked rival bike gang",
-        "stern old section chief (the adult on the page)"
+        "AI songstress who has to save the future between shows",
+        "frazzled police chief (the adult on the page)"
       ],
-      "avoid_redundancy": "One biker captain per comic; the teen skate courier also races through traffic, so give one the chase and the other the shortcut.",
+      "avoid_redundancy": "One teen biker per comic; the teen skate courier also races through traffic, so give one the chase and the other the shortcut.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "rooftop_chase",
@@ -978,52 +976,60 @@
         "ai_awakening"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Teenage Japanese boys in both anchors",
-        "present_body_pattern": "Human teenager in a biker jacket with a big bike",
-        "casting_flexibility": "Any gender and ethnicity; keep the teen age, the capsule bike and the skid."
+        "source_identity_pattern": "A Japanese teen delinquent biker and an adult courier with a customised bike, both men",
+        "present_body_pattern": "Human teenager in a biker jacket with a too-advanced prototype bike",
+        "casting_flexibility": "Any gender and ethnicity; keep the teen age, the prototype bike and the refusal to give it back."
       },
       "era": "anime"
     },
     {
       "id": "M14",
-      "title": "The scrapyard cyborg girl with a warrior's body and a kid's heart",
+      "title": "The cheerful girl rebuilt in a war machine's body far too big for her",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "street_samurai",
         "android"
       ],
-      "core": "Rebuilt from a head found in a scrapyard, a cheerful amnesiac cyborg girl discovers she knows a devastating martial art, takes up bounty hunting and arena racing, and keeps asking everyone what chocolate tastes like.",
-      "look": "Design recipe: petite young woman with big expressive eyes, short tousled dark hair and an earnest face. From the neck down a plainly mechanical body of smooth segmented plates (ceramic white, matte grey or deep teal) with jointed knees and elbows, under a simple oversized jacket. Role prop: a pair of oversized mechanical fists, or a rocket skate on each foot, drawn big. Options: scrapyard cyborg in a hand-me-down body, upgraded fighting body with a glowing core in the chest, or a rebuilt girl in a long coat with a shape-shifting tool companion. Never one famous cyborg girl's exact huge-eyed face, armoured fighting body and red jacket together.",
-      "engine": "Innocent and curious, then terrifying in a fight: she bows politely, beats a giant hunter-warrior with one perfect strike, then asks what an orange tastes like. The joke: she keeps upgrading her body for bigger battles but is proudest of a tiny new feature (tasting ice cream, wiggling toes), and spends the finale protecting the snack stall.",
-      "kit": "A lost martial art of devastating precision, cyborg strength and speed, racing on rocket skates and fearless loyalty. Limits: amnesia, a body that always needs spare parts, naivety about people and money, and a habit of picking fights with monsters twice her size. Signature object: the segmented body with jointed knees.",
+      "core": "Rebuilt after a disaster inside a salvaged battle frame meant for a soldier twice her size, a cheerful young woman is learning everything from scratch (how strong she is, how people work, what noodles taste like) while the frame's combat systems keep trying to help.",
+      "look": "Design recipe: a small, earnest young woman's head and shoulders rising out of a bulky salvaged armoured body two sizes too big, with chunky shoulder plates, two enormous mechanical hands and thick patched legs in mismatched invented colours (olive and cream, rust and teal, white and safety orange), a hand-me-down scarf around the neck. Role prop: one enormous mechanical hand holding something tiny with great care (an ice cream cone, a paper crane, a lost kitten). Options: rebuilt girl in a patched war frame, android found against a pile of rubbish bags who learns one word at a time, or a rebuilt witness partnered with a gadget that can shapeshift into any tool.",
+      "engine": "Innocent and curious, then astonishing in a crisis: she lifts a fallen truck off the crew, then asks whether trucks are usually that light. The contradiction: a body built for war in the hands of the gentlest person in the city. The joke: she is proudest of the frame's one tiny non-combat feature (taste sensors, a warm-hands setting), and the combat systems keep cheerfully offering to 'neutralise' her breakfast.",
+      "kit": "Battle-frame strength and armour, a targeting system she uses to find lost things, quick learning and fearless loyalty. Limits: no memory of her old life, doesn't know her own strength (doorknobs suffer), naive about people and money, and the frame needs spare parts nobody sells. Signature object: the enormous mechanical hand holding something tiny.",
       "variants": [
-        "Scrapyard-found cyborg girl, rebuilt by a kindly cyber-surgeon, who turns out to know a forgotten martial art",
-        "Arena racing rookie on rocket skates who wins by skating backwards",
-        "Girl rebuilt as a cyborg after a crime, partnered with a tool that can shapeshift into anything"
+        "Girl rebuilt in a salvaged battle frame who uses it for small kindnesses",
+        "Android found lying against a pile of rubbish bags who learns the world one word at a time",
+        "Rebuilt witness partnered with a gadget that can shapeshift into any tool"
       ],
       "anchors": [
-        {
-          "series": "Battle Angel Alita (1990 manga; 1993 OVA)",
-          "characters": [
-            "Alita / Gally",
-            "Daisuke Ido"
-          ],
-          "connection": "A full-body cyborg whose remains are found in a huge junkyard by Daisuke Ido; she is known for her fighting prowess in the cyborg martial art Panzer Kunst and her racing skill at Motorball.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Alita_(Battle_Angel_Alita)",
-            "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
-          ]
-        },
         {
           "series": "Mardock Scramble (novel 2003; anime films 2010-2012)",
           "characters": [
             "Rune Balot",
-            "Oeufcoque"
+            "Œufcoque"
           ],
-          "connection": "A girl left for dead who is saved and turned into a cyborg, and who fights alongside a mouse-like universal tool, Oeufcoque.",
+          "connection": "Left for dead, she is rescued and turned into a cyborg by a case officer, then trained to use the advanced technology embedded in her together with Œufcoque, an AI construct that can transform into any object.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Mardock_Scramble"
+          ]
+        },
+        {
+          "series": "AD Police Files (1990 OVA)",
+          "characters": [
+            "Billy Fanword"
+          ],
+          "connection": "A police squad captain whose brain is transplanted into an experimental battle cyborg body after near-fatal injuries, and who struggles to feel he is still human.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/AD_Police_Files"
+          ]
+        },
+        {
+          "series": "Chobits (2000 manga; 2002 anime)",
+          "characters": [
+            "Chii"
+          ],
+          "connection": "A girl-shaped personal-computer android found lying against a pile of trash bags, who at first can say only one word and learns the world from scratch.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Chobits"
           ]
         }
       ],
@@ -1032,17 +1038,17 @@
         "frontline",
         "damage"
       ],
-      "signature_family": "scrapyard_cyborg_girl",
+      "signature_family": "girl_in_a_war_frame",
       "premise_cost": 0,
       "age_presentation": "young adult original design; teen variant must be stated and stays nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "kindly cyber-surgeon who rebuilds strays",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "vain bounty-hunting rival with an oversized blade arm",
-        "arena racing champion on rocket-skate legs",
-        "shape-shifting robot mouse that becomes any tool"
+        "shape-shifting robot mouse that becomes any tool",
+        "hulking brawler who only fights opponents worth fighting"
       ],
-      "avoid_redundancy": "One rebuilt cyborg girl per comic; the street samurai and the cyber-ninja are hardened pros, so give her the innocent questions.",
+      "avoid_redundancy": "One rebuilt girl per comic; the street samurai and the cyber-ninja are hardened pros, so give her the innocent questions. Her strength lifts, carries and holds; it never hits a person.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ripperdoc_clinic",
@@ -1050,9 +1056,9 @@
         "rooftop_chase"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Young female cyborgs in both anchors",
-        "present_body_pattern": "Petite young woman's head on a plainly mechanical body",
-        "casting_flexibility": "Any ethnicity; keep the mechanical body with a human head, the martial-arts stance and the wonder."
+        "source_identity_pattern": "A young woman rebuilt as a cyborg, a male police captain rebuilt in a battle body and a girl-shaped android found in the rubbish",
+        "present_body_pattern": "Young woman's head and shoulders on a bulky salvaged armoured body",
+        "casting_flexibility": "Any ethnicity; keep the too-big frame, the huge careful hands and the wonder."
       },
       "era": "anime"
     },
@@ -1066,7 +1072,7 @@
         "street_samurai"
       ],
       "core": "By day she fronts a hard-rock band in smoky clubs; by night she rides out with a secret team of vigilantes in sleek powered armour to smash rogue corporate androids, and she hates being told what to do in both jobs.",
-      "look": "Design recipe: tough adult with a big mane of brown or auburn hair, a scowl and a microphone-stand stance; leather jacket, ripped jeans and boots on stage. At night a sleek full-body powered armour suit with big angular shoulder plates and a smooth helmet whose visor slides open, in an invented colour (deep blue, matte black or emerald). Role prop: a microphone in one hand, or a big motorcycle that docks with the armour. Options: rock singer in leather, armoured vigilante with the helmet off, or a punk bassist with a power pack the size of a speaker stack. Never a team of four women in matching armour in one famous team's exact colours.",
+      "look": "Design recipe: tough adult with a big mane of hair in an invented colour, a scowl and a microphone-stand stance; leather jacket, ripped jeans and boots on stage. At night a sleek full-body powered armour suit with big angular shoulder plates and a smooth helmet whose visor slides open, in an invented colour (crimson, matte black, emerald). Role prop: a microphone in one hand, or a big motorcycle parked behind her. Options: rock singer in leather, armoured vigilante with the helmet off, or a punk bassist with a power pack the size of a speaker stack. Never a long-haired brunette in deep-blue armour with a motorcycle that turns into armour, and never a team of four women in matching armour in one famous team's exact colours.",
       "engine": "Hot-tempered, independent and loud, she charges into every fight alone on her bike and treats the team leader's plans as suggestions. The joke: she shows up to the battle still holding the mic, starts the fight in the middle of a guitar solo, and the armour's speakers keep playing her latest single over the comms.",
       "kit": "Powered-armour combat, motorcycle stunts, a stage presence that commands a club, and a grudge against megacorporations. Limits: doesn't take orders, terrible at stealth (the armour has a backing track), broke from bike repairs, and her band never gets the record deal. Signature object: the armour helmet with its slide-open visor.",
       "variants": [
@@ -1110,7 +1116,7 @@
       "pairs_well": [
         "bubbly police dispatcher who is secretly the team's hacker",
         "pirate-TV punk who broadcasts from a bus",
-        "giggling mad scientist who rebuilds things",
+        "cheerful mad scientist who upgrades everything without asking",
         "android maker with a god complex"
       ],
       "avoid_redundancy": "One armoured rock singer per comic; the chrome-armed rock star plays without armour, so cast them together only as rivals in a battle of the bands.",
@@ -1130,41 +1136,41 @@
     },
     {
       "id": "M16",
-      "title": "The quiet girl who lives half inside the network",
+      "title": "The shy teen whose online double is everything they're not",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "netrunner",
         "ai"
       ],
-      "core": "A shy, withdrawn girl gets her first proper computer and discovers that her other self in the network is confident, famous and possibly a god, while the real-world her still can't order lunch.",
-      "look": "Design recipe: small, quiet teenager with short light-brown hair, big watchful eyes and a plain school uniform or an oversized animal-print onesie. Role prop: a huge tangle of cables spilling from her bedroom computer and a big pair of headphones, with her bolder online double beside her as a translucent glowing figure, drawn big. Options: shy schoolgirl with a cable nest, augmented-reality kid in chunky glasses who chases virtual pets, or a girl whose avatar is a giant glowing version of herself. Never one show's exact bear onesie with a single side lock and hair clip together.",
-      "engine": "Two personalities at once: in person she whispers and studies her shoes; online her double is bold, mischievous and running half the network. The joke: the double keeps doing things in her name (answering messages, pushing changes, starting a fan club) and the real girl has to tidy up after herself.",
-      "kit": "Intuitive mastery of the network, a presence anywhere online, a computer that keeps growing and a calm that unsettles adults. Limits: she is a teenager, terrified of people, and the line between her and her double keeps blurring; an adult or a friend must be on the page. Signature object: the cable nest and the translucent double.",
+      "core": "A painfully shy teenager logs into a giant online world and discovers that her avatar there is confident, adored and a little bit famous, while the real her still can't order lunch, and some days she isn't sure she can log out at all.",
+      "look": "Design recipe: small, quiet teenager in an oversized hoodie with the sleeves pulled over her hands and a chunky VR headset pushed up on her forehead, hunched over a glowing tablet. Role prop: her online double beside her, drawn big as a translucent glowing figure: taller, bolder, dressed like a stage star and waving to an unseen crowd. Options: shy kid with a superstar avatar, player stuck inside a fantasy online world who can't log out, or a quiet kid whose avatar is a giant glowing version of herself.",
+      "engine": "Two personalities at once: in person she whispers and studies her shoes; online her double is bold, mischievous and running half the network. The joke: the double keeps doing things in her name (answering messages, pushing changes, starting a fan club) and the real kid has to tidy up after herself.",
+      "kit": "Intuitive mastery of online worlds, a famous presence anywhere in the net, a crowd of fans who will help, and a calm that unsettles adults. Limits: she is a teenager, terrified of people, the line between her and her double keeps blurring, and logging out isn't always simple; an adult or a friend must be on the page. Signature object: the translucent glowing double.",
       "variants": [
-        "Shy girl whose online self becomes a legend of the network",
-        "Kid in augmented-reality glasses who chases virtual pets and glitches through the city",
-        "Quiet hacker girl whose avatar is a giant glowing version of herself"
+        "Shy kid whose avatar becomes the most famous singer in a virtual world",
+        "Player stuck inside an online world who can't remember how to log out",
+        "Quiet hacker kid whose avatar is a giant glowing version of herself"
       ],
       "anchors": [
         {
-          "series": "Serial Experiments Lain (1998)",
+          "series": "Belle (2021 film)",
           "characters": [
-            "Lain Iwakura"
+            "Suzu Naito"
           ],
-          "connection": "The cyberpunk series follows Lain Iwakura, an adolescent girl in suburban Japan, and her relation to the Wired, a global communications network.",
+          "connection": "A shy, alienated high-school student who signs into the virtual world 'U', receives a beautiful avatar she names Bell, finds she can sing again there and becomes a hit on its charts.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Serial_Experiments_Lain"
+            "https://en.wikipedia.org/wiki/Belle_(2021_film)"
           ]
         },
         {
-          "series": "Den-noh Coil (2007)",
+          "series": ".hack//Sign (2002)",
           "characters": [
-            "Yasako Okonogi"
+            "Tsukasa"
           ],
-          "connection": "A group of children use augmented-reality glasses to unravel the mysteries of a half-real, half-internet city with illegal software tools and virtual pets.",
+          "connection": "A player mind-trapped inside an online game world who cannot log out, while who he is in the real world stays a mystery.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Den-noh_Coil"
+            "https://en.wikipedia.org/wiki/.hack//Sign"
           ]
         }
       ],
@@ -1173,17 +1179,17 @@
         "tech",
         "social"
       ],
-      "signature_family": "girl_inside_the_network",
+      "signature_family": "shy_kid_with_famous_double",
       "premise_cost": 1,
       "age_presentation": "teen original design; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "floating helper drone that does the talking",
-        "masked mind hacker who pastes his emblem over cameras",
+        "floating helper drone that does the talking and the hacking",
+        "legendary freelance hacker who won't touch money, only rare old hardware",
         "resistance mentor in a long coat (the adult on the page)",
-        "punk street shaman who talks to spirits in the net"
+        "shrine keeper who wards off glitches with paper talismans"
       ],
-      "avoid_redundancy": "One network-dwelling girl per comic; the teen hacker types his way in and she is already inside, so give them different problems.",
+      "avoid_redundancy": "One kid with an online double per comic; the teen hacker types his way in and she is already inside, so give them different problems.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "netrunner_den",
@@ -1191,49 +1197,49 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Japanese girls in both anchors",
-        "present_body_pattern": "Human teenager with a cable nest and a translucent double",
+        "source_identity_pattern": "A shy Japanese schoolgirl with a famous avatar and a player trapped in an online game",
+        "present_body_pattern": "Human teenager with a VR headset and a translucent glowing double",
         "casting_flexibility": "Any gender and ethnicity; keep the teen age, the double and the shyness."
       },
       "era": "anime"
     },
     {
       "id": "M17",
-      "title": "The rookie cop with a department weapon bigger than she is",
+      "title": "The rookie cop with department gear bigger than she is",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "cop"
       ],
-      "core": "A cheerful, by-the-book rookie joins a hard-bitten unit and is issued a talking, transforming department scanner as big as her torso that is clearly too much for her, and turns out to be the most level-headed cop in the room.",
-      "look": "Design recipe: petite young adult with a short brown bob or a bouncy ponytail, wide eager eyes and a crisp uniform: a fitted blazer and trousers, or a motorcycle-cop jacket and helmet. Role prop: an enormous chunky futuristic scanner with glowing panels that unfolds into an even bigger shape (drawn as an invented tool, never a real gun, pointed at robots or the sky), or the hatch of her stubby police tank behind her. Options: rookie inspector with an oversized transforming scanner, ex-motorcycle cop with a tank she adores, or a rookie with a gadget-laden riot shield. Never one show's exact blazer, bob and transforming weapon together.",
-      "engine": "Earnest, cheerful and fiercely lawful: she reads the manual, follows every rule and still out-thinks the cynics. The joke: her oversized department tool talks back, refuses to work on a technicality ('target is within tolerance') or transforms into its biggest mode for a parking ticket, and she has to argue with it in public.",
-      "kit": "Procedure, empathy, sharp observation, an overpowered department tool and unshakeable optimism. Limits: a rookie with no street credibility, so small that her gear drags her along, and the tool (or tank) has its own opinions. Signature object: the oversized transforming tool.",
+      "core": "A cheerful, by-the-book rookie transfers into a hard-bitten unit and is issued department hardware far too big for her (a hulking multi-mode riot shield, a stubby tank, a walking loader), and turns out to be the most level-headed cop in the room.",
+      "look": "Design recipe: petite young adult with a short bob and wide eager eyes in a crisp uniform: a fitted patrol coat, a motorcycle-cop jacket and helmet, or a padded pilot's suit. Role prop: an enormous chunky riot shield almost as tall as she is, bristling with fold-out gadgets (a floodlight, a net launcher, a loudspeaker), drawn mid-unfold and pointed at robots or the sky, or the hatch of her stubby police tank behind her. Options: rookie with a gadget-laden riot shield, ex-motorcycle cop with a tank she adores, or a rookie pilot of a giant police work machine.",
+      "engine": "Earnest, cheerful and fiercely lawful: she reads the manual, follows every rule and still out-thinks the cynics. The contradiction: the smallest officer is issued the biggest kit and hates having to use it on anyone. The joke: her gear has more modes than she can remember, so the riot shield deploys a beach umbrella, a karaoke speaker and a hammock before it finally deploys the net, and she apologises to the suspect each time.",
+      "kit": "Procedure, empathy, sharp observation, precise handling of huge machinery and unshakeable optimism. Limits: a rookie with no street credibility, so small that her gear drags her along, overprotective of her machine, and she hates firing anything. Signature object: the oversized multi-mode riot shield.",
       "variants": [
-        "Rookie inspector whose talking scanner decides who may be stopped",
-        "Ex-motorcycle cop transferred to the tank squad who treats her tank like a pet",
+        "Rookie transferred from the motorcycle squad to the tank squad who loves her tank like a pet",
+        "Rookie pilot of a giant police work machine she named after her childhood pets",
         "Rookie with a gadget-laden riot shield who keeps deploying the wrong mode"
       ],
       "anchors": [
         {
-          "series": "Psycho-Pass (2012)",
-          "characters": [
-            "Akane Tsunemori"
-          ],
-          "connection": "Created as the relatable heroine, she grows from an innocent rookie Inspector; Inspectors carry 'Dominators', hand-held weapons whose scanners read a target's Psycho-Pass and fire only when the Sibyl System approves.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Psycho-Pass_characters",
-            "https://en.wikipedia.org/wiki/Psycho-Pass"
-          ]
-        },
-        {
-          "series": "Dominion Tank Police (manga 1986; OVA 1988)",
+          "series": "Dominion Tank Police (manga 1985; OVA 1988)",
           "characters": [
             "Leona Ozaki"
           ],
-          "connection": "A young, extremely enthusiastic officer in the Tank Police, obsessively protective of her tank, which she calls 'Bonaparte'; she transferred from the motorcycle division.",
+          "connection": "A young Tank Police officer, extremely enthusiastic about her work and obsessively protective of her tank Bonaparte, who transferred in from the motorcycle division.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Dominion_(manga)"
+          ]
+        },
+        {
+          "series": "Mobile Police Patlabor (1988 on)",
+          "characters": [
+            "Noa Izumi"
+          ],
+          "connection": "The bubbly rookie pilot of Special Vehicles Section 2, a skilled pilot who loves her police labor like a pet, names it Alphonse after her old cat and dog, and hates to fire her gun.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+            "https://en.wikipedia.org/wiki/Patlabor"
           ]
         }
       ],
@@ -1242,13 +1248,13 @@
         "control",
         "social"
       ],
-      "signature_family": "rookie_with_big_department_weapon",
+      "signature_family": "rookie_with_oversized_gear",
       "premise_cost": 0,
       "age_presentation": "young adult original design",
       "romance_default": "off",
       "pairs_well": [
         "convict cop working off his sentence on a short leash",
-        "grizzled old detective with a prosthetic arm",
+        "grizzled old detective who trusts shoe leather over the computer",
         "custom police tank its rookie loves like a pet",
         "cat-eared android twin thieves who always get away"
       ],
@@ -1261,49 +1267,50 @@
       ],
       "identity_notes": {
         "source_identity_pattern": "Young Japanese women officers in both anchors",
-        "present_body_pattern": "Human young adult in a crisp uniform with a huge tool",
-        "casting_flexibility": "Any ethnicity and build; keep the rookie eagerness, the uniform and the oversized tool."
+        "present_body_pattern": "Human young adult in a crisp uniform with a huge piece of gear",
+        "casting_flexibility": "Any ethnicity and build; keep the rookie eagerness, the uniform and the oversized gear."
       },
       "era": "anime"
     },
     {
       "id": "M18",
-      "title": "The street kid who installs one implant too many",
+      "title": "The slum street fighter who keeps buying one upgrade too many",
       "category": "main",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "street_samurai",
         "gang"
       ],
-      "core": "A broke street kid with nothing left to lose gets a military-grade speed implant fitted in a back-alley clinic, discovers he can move faster than anyone in the city, and keeps chasing the next upgrade to keep his crew alive.",
-      "look": "Design recipe: lean young adult with messy dark hair with one bright dyed streak, a wide grin and dark circles under the eyes, in a big school-style jacket (mustard, teal or white) over a T-shirt, cargo trousers and sneakers. Role prop: a long glowing implant running down his spine like a row of lit vertebrae, visible through a tear in the jacket, and a trail of afterimages behind him when he moves, both drawn big. Options: kid in a school jacket with a glowing spine, scrapper with a chrome arm and a leg that don't match, or a crew kid with a backpack-sized implant wired to his back. Never one show's exact yellow jacket, two-tone hair and spine implant together.",
-      "engine": "Reckless optimism: he believes every new implant will fix everything, and for a while it does. The joke: in sped-up time he does a hundred useful things (catches every falling object, fixes the car, makes everyone noodles), then the burst wears off and he lands face-first in the takeout while the ripperdoc reads out what the warranty doesn't cover.",
-      "kit": "Superhuman speed bursts, an absurd tolerance for implants, street smarts and loyalty to his crew. Limits: broke, needs a fixer and a ripperdoc for everything, overdoes it, crashes hard after every burst and always wants one more upgrade. Signature object: the glowing spine implant with its afterimages.",
+      "core": "A broke pit fighter from the bottom of the city gets his first back-alley prosthetic after losing a bad fight, discovers he can win with it, and keeps buying the next upgrade, each one stronger and stranger than the last.",
+      "look": "Design recipe: lean young adult with a scowl and scraped knuckles in a torn hooded vest, cargo trousers and boots. Role prop: a heavy prosthetic arm and leg that don't match, one chunky and industrial in hazard orange, one sleek chrome and clearly second-hand, plus a brand-new mechanical hand still dangling its paper price tag, all drawn big. Options: pit fighter with mismatched limbs, gang kid whose whole crew compares upgrades like trading cards, or a boxer with an exoskeleton bolted across the shoulders.",
+      "engine": "Reckless optimism: he believes every new implant will fix everything, and for a while it does. The contradiction: each upgrade makes the next fight easier and comes with a side effect nobody warned him about. The joke: the new arm salutes every passing cop, the new leg plays music when he runs, and in the last panel the chop-doc reads out what the warranty doesn't cover.",
+      "kit": "Fighting, an absurd tolerance for implants, street smarts, a different trick in every limb, and loyalty to his crew. Limits: broke, needs a fixer and a back-alley doctor for everything, overdoes it, and every part has a glitch. Signature object: the mismatched prosthetic arm and leg.",
       "variants": [
-        "Street kid with a military speed implant who keeps upgrading to protect his crew",
-        "Prize fighter rebuilt with mismatched prosthetic limbs in a dying underground city",
+        "Disgraced pit fighter given experimental limbs who gets pulled into a dying city's gang war",
+        "Gang kid whose crew turn their own implants into weapons and swap parts after every fight",
         "Crew kid who buys a second-hand implant that still has its previous owner's habits"
       ],
       "anchors": [
         {
-          "series": "Cyberpunk: Edgerunners (2022)",
+          "series": "Texhnolyze (2003)",
           "characters": [
-            "David Martinez"
+            "Ichise",
+            "Shinji (the Raccan)"
           ],
-          "connection": "A street kid who becomes an edgerunner with an unusually high tolerance for cyberware, after finding a military-grade Sandevistan spinal implant.",
+          "connection": "Ichise is a disgraced pit fighter who loses an arm and a leg and receives experimental prosthetic limbs; the city's Raccan youths, led by Shinji, weaponize their own prosthetic enhancements.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-            "https://cyberpunk.fandom.com/wiki/David_Martinez"
+            "https://en.wikipedia.org/wiki/Texhnolyze"
           ]
         },
         {
-          "series": "Texhnolyze (2003)",
+          "series": "Cyberpunk 2020 (1990 tabletop role-playing game)",
           "characters": [
-            "Ichise"
+            "the Solo role"
           ],
-          "connection": "A stoic prize fighter in the underground city of Lux who loses an arm and a leg and is fitted with prosthetic limbs.",
+          "connection": "The game's Solo character class lives on combat cyberware, and every implant costs Humanity, so the chrome-hungry fighter risks losing himself.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Texhnolyze"
+            "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)",
+            "https://allthetropes.org/wiki/Cybernetics_Eat_Your_Soul"
           ]
         }
       ],
@@ -1312,17 +1319,17 @@
         "frontline",
         "damage"
       ],
-      "signature_family": "chrome_hungry_street_kid",
+      "signature_family": "upgrade_hungry_street_fighter",
       "premise_cost": 0,
       "age_presentation": "young adult original design; teen variant must be stated and stays nonromantic",
       "romance_default": "off",
       "pairs_well": [
         "hacker who is always planning the exit",
-        "pint-sized brawler with a giant arm-cannon",
-        "kindly cyber-surgeon who rebuilds strays",
+        "loudmouth gunner who always wants a bigger launcher",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "slick fixer with a promise of the big score"
       ],
-      "avoid_redundancy": "One chrome-hungry kid per comic; the augmented agent never wanted his implants, which makes a good contrast, but don't cast two speedsters.",
+      "avoid_redundancy": "One chrome-hungry fighter per comic; the augmented agent never wanted his implants, which makes a good contrast. His fights end in shoves and glitches, never injuries.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ripperdoc_clinic",
@@ -1331,9 +1338,9 @@
         "tower_extraction"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Young men in both anchors",
-        "present_body_pattern": "Lean young adult with a glowing spine implant",
-        "casting_flexibility": "Any gender and ethnicity; keep the spine implant, the afterimages and the grin."
+        "source_identity_pattern": "A Japanese pit fighter with experimental limbs, a gang of augmented youths and the tabletop game's combat solos",
+        "present_body_pattern": "Lean young adult with a mismatched prosthetic arm and leg",
+        "casting_flexibility": "Any gender and ethnicity; keep the mismatched limbs, the price tag and the scowl that turns into a grin."
       },
       "era": "anime"
     },
@@ -1351,7 +1358,7 @@
       "kit": "Criminal know-how (he thinks like the perp), fighting, driving and the skills of his old life, plus nerve. Limits: an explosive collar, a handler with the remote, a deadline on every mission and centuries left on the clock. Signature object: the chunky blinking collar.",
       "variants": [
         "Convict detective in a long coat working off a centuries-long sentence one case at a time",
-        "Latent-criminal enforcer the system uses as a hunting dog for a rookie inspector",
+        "Convict hacker with three centuries to serve who runs the case from the back of the squad van",
         "One-eyed outlaw sent into a walled-off city with a deadline ticking in his neck"
       ],
       "anchors": [
@@ -1359,22 +1366,12 @@
           "series": "Cyber City Oedo 808 (1990 OVA)",
           "characters": [
             "Sengoku",
-            "Gogul",
+            "Goggle (Gogul)",
             "Benten"
           ],
-          "connection": "Heavily convicted criminals offered reduced sentences in exchange for working with the Cyber Police under commanding officer Juzo Hasegawa, earning reductions for each criminal they catch.",
+          "connection": "Heavily convicted criminals offered reduced sentences for working with the Cyber Police; each earns sentence reductions for every criminal caught and wears an explosive collar their commanding officer can detonate remotely, with sentences of around 300 years.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808"
-          ]
-        },
-        {
-          "series": "Psycho-Pass (2012)",
-          "characters": [
-            "Shinya Kogami"
-          ],
-          "connection": "Enforcers are latent criminals charged with protecting the Inspectors and carrying out their instructions.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Psycho-Pass"
           ]
         },
         {
@@ -1398,9 +1395,9 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "rookie cop with a department weapon bigger than she is",
-        "stern old section chief who holds the remote",
-        "grizzled old detective with a prosthetic arm",
+        "rookie cop with department gear bigger than she is",
+        "frazzled police chief who holds the collar remote",
+        "outgunned patrol cop who always arrives just after the fight",
         "by-the-book marshal who never misses a deadline"
       ],
       "avoid_redundancy": "One collared convict per comic; the helmeted judge sentences criminals, which makes a natural standoff if both appear.",
@@ -1411,7 +1408,7 @@
         "rooftop_chase"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Men in all anchors",
+        "source_identity_pattern": "Male convicts working for a future police force, and a male outlaw on a deadline",
         "present_body_pattern": "Human adult with a chunky explosive collar",
         "casting_flexibility": "Any gender, ethnicity and build; keep the collar, the countdown and the smirk."
       },
@@ -1459,7 +1456,7 @@
       "romance_default": "off",
       "pairs_well": [
         "hacker who is always planning the exit",
-        "full-body cyborg merc who is more gun than man",
+        "showboating corporate hunter whose battlesuit has a gimmick for everything",
         "slick fixer with a promise of the big score",
         "by-the-book marshal who never misses a deadline"
       ],
@@ -1533,7 +1530,7 @@
         "loyal human partner who knows the person inside the machine",
         "child android who copies every grown-up",
         "AI songstress who has to save the future",
-        "stern old section chief who shields his squad"
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach"
       ],
       "avoid_redundancy": "One robot detective per comic; the android who hunts androids is a hunter, not an investigator, so don't cast both unless they are rivals.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -1607,7 +1604,7 @@
         "augmented corporate enforcer who takes too much pride in the job",
         "back-alley chop-doc who upsells every implant"
       ],
-      "avoid_redundancy": "One reluctant augmented agent per comic; the chrome-hungry street kid wants every implant he can get, which makes a good foil.",
+      "avoid_redundancy": "One reluctant augmented agent per comic; the upgrade-hungry street fighter wants every implant he can get, which makes a good foil.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "tower_extraction",
@@ -1689,7 +1686,7 @@
       "pairs_well": [
         "big-hearted partner who's sure this job is the big one",
         "slick fixer with a promise of the big score",
-        "kindly cyber-surgeon who rebuilds strays",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "bartender with the clunky prosthetic arm"
       ],
       "avoid_redundancy": "One two-minded lead per comic; if the chrome-armed rock star is also cast, give the passenger a different look so the two never merge.",
@@ -1986,7 +1983,7 @@
       "age_presentation": "adult-presenting synthetic original design",
       "romance_default": "off",
       "pairs_well": [
-        "grizzled old detective with a prosthetic arm (the gruff partner)",
+        "grizzled old detective who trusts shoe leather over the computer (the gruff partner)",
         "runaway artificial human who wants more life",
         "android maker with a god complex",
         "augmented corporate enforcer who takes too much pride in the job"
@@ -2289,8 +2286,8 @@
       "pairs_well": [
         "android who hunts androids and wonders about itself",
         "recording techie who edits every memory clip",
-        "masked mind hacker who pastes his emblem over cameras",
-        "stern old section chief who shields his squad"
+        "legendary freelance hacker who won't touch money, only rare old hardware",
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach"
       ],
       "avoid_redundancy": "One mind-diving detective per comic; the memory dealer sells recordings and the recording techie edits them, so give each a different stake.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -2808,7 +2805,7 @@
         "burned-out console cowboy who only feels alive jacked in",
         "rogue AI who hires the crew through borrowed faces",
         "old fence in a junk shop stacked with hardware",
-        "quiet girl who lives half inside the network"
+        "shy teen whose online double is everything they're not"
       ],
       "avoid_redundancy": "One mystic per comic, and only when the lead's story already has street magic; the psychic pal and the rookie judge carry other premises. Real religions are never caricatured: the spirits are data animals.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -3262,62 +3259,72 @@
     },
     {
       "id": "P14",
-      "title": "The hulking cyborg partner with lens eyes and a soft spot for strays",
+      "title": "The hulking brawler who only fights opponents worth fighting",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "street_samurai",
-        "cop"
+        "gang"
       ],
-      "core": "The squad's biggest cyborg has camera-lens eyes, arms like engine blocks and a sarcastic line for every briefing, and he spends his pay on dog food for the stray he swears isn't his.",
-      "look": "Design recipe: a towering, broad-shouldered cyborg with a heavy jaw, a short crop and two round protruding camera-lens eyes set into his face like binocular goggles, in a padded tactical jacket with the sleeves torn off to show big armour-plated mechanical arms. Options: a lens-eyed ex-ranger in an olive jacket, a full-armour cyborg whose helmet has two tall sensor ears, or a brawler with one huge chrome forearm. Role prop: a bag of dog food under one arm and a big shaggy dog at his heels.",
-      "engine": "Gruff, dry and secretly soft. The contradiction: the heaviest-built member of the squad cannot walk past a stray animal or a lost recruit without adopting it. The running joke: he insists the dog belongs to someone else, while the dog sleeps on his old jacket and follows him into every raid.",
-      "kit": "Brute strength, breaching doors, carrying the heavy shield, telescopic eyes, driving, backing up the hacker and fierce loyalty. Limits: too big for vents, the lens eyes flare out in bright light, sarcastic to every boss, and he cannot hide a single feeling from the dog. Signature object: the round lens eyes.",
+      "core": "The crew's biggest bruiser is enormously strong, cheerfully brash and interested in only one thing, a fight with someone worth fighting, so he strolls past every guard on the way in and challenges the strongest thing in the building.",
+      "look": "Design recipe: a towering, barrel-chested adult with a wild crest of hair and a huge delighted grin, in an open sleeveless jacket, wide fighting trousers and fists taped up to the size of hubcaps, with a pair of heavy chrome booster gauntlets clipped to the belt, switched off. Options: grinning street brawler in an open jacket, part-cyborg ex-detective strongwoman in a battered armoured vest, or an arena champion in a robe with a towel round the neck.",
+      "engine": "Brash, cheerful and honourable to a fault: he cracks his knuckles at every new arrival and then looks disappointed. The contradiction: the strongest fighter on the crew refuses every easy fight, which makes him the quietest one on a stealth job. The joke: he switches off his own boosters to keep it fair, waves the security guards politely past, and ends the story locked in a delighted shoving match with the vault's blast door.",
+      "kit": "Enormous strength, a jaw like an anvil, wrestling anything that moves (a door, a drone, a lift), carrying the whole crew at once, and switchable booster gauntlets he hardly uses. Limits: bored by small fry, deaf to plans, impossible to keep quiet once a worthy opponent appears, and he insists on a fair fight. Signature object: the switched-off booster gauntlets on his belt.",
       "variants": [
-        "Lens-eyed ex-ranger cyborg who feeds a basset hound on his days off",
-        "Full-body cyborg partner with tall sensor ears on his helmet who carries his human partner out of every fight",
-        "Chrome-armed squad brawler who adopts the newest recruit like a stray"
+        "Brash street brawler who befriends the smallest crook on the crew and only fights the biggest thing in the room",
+        "Part-cyborg ex-detective, the strongest on her squad, who acts gruff and checks on everyone afterwards",
+        "Arena champion who unplugs his booster gear before every bout to prove it was him"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell (manga; 1995 film; Stand Alone Complex; Innocence)",
+          "series": "Akudama Drive (2020)",
           "characters": [
-            "Batou"
+            "Brawler"
           ],
-          "connection": "Section 9's big cyborg, an ex-Ranger with goggle-like cybernetic eyes and cybernetic arms; his lone companion is a basset hound, and he gave his favourite Tachikoma natural oil.",
+          "connection": "A brash and incredibly strong man who enjoys fighting and befriends the Hoodlum.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Batou",
-            "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+            "https://en.wikipedia.org/wiki/Akudama_Drive"
           ]
         },
         {
-          "series": "Appleseed (1985 manga)",
+          "series": "Silent Möbius (manga 1988; film 1991; TV 1998)",
           "characters": [
-            "Briareos Hecatonchires"
+            "Kiddy Phenil"
           ],
-          "connection": "Full-body cyborg ESWAT officer and partner of the human officer Deunan Knute in a city where half the population is bionically augmented.",
+          "connection": "A former special detective who is part cyborg and physically the strongest member of the techno-occult police squad; she presents a gruff, tough exterior but is a caring person.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Appleseed_(manga)"
+            "https://en.wikipedia.org/wiki/Silent_M%C3%B6bius"
+          ]
+        },
+        {
+          "series": "Megalobox (2018)",
+          "characters": [
+            "Joe"
+          ],
+          "connection": "An underground fighter who gains the nickname 'Gearless Joe' after choosing to fight in the official tournament without the mechanical gear every other boxer wears.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Gearless_Joe",
+            "https://en.wikipedia.org/wiki/Megalobox"
           ]
         }
       ],
-      "default_species": "cyborg",
+      "default_species": "human",
       "functions": [
         "frontline",
         "damage",
         "control"
       ],
-      "signature_family": "lens_eyed_cyborg_partner",
+      "signature_family": "worthy_fight_brawler",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
-        "one plain human on a squad of cyborgs",
-        "spider-legged think-tank with a childish giggle",
-        "stern old section chief who shields his squad from the politicians"
+        "ordinary bystander who bluffs her way into an elite criminal crew",
+        "loudmouth gunner who always wants a bigger launcher",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
+        "slick fixer with a promise of the big score"
       ],
-      "avoid_redundancy": "One hulking cyborg partner per comic; the full-body cyborg merc is the villainous version of this body, this one is squad family.",
+      "avoid_redundancy": "One worthy-fight brawler per comic; the showboating hunter performs for the cameras and the big-hearted partner is the crew's heart, this one only wants a fair fight. His fights are shoves, holds and wrestling matches with machines and doors; nobody gets hurt.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "cyber_cop_precinct",
@@ -3327,51 +3334,59 @@
         "ripperdoc_clinic"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male cyborgs in both anchors, one with lens eyes and one with a sensor-eared helmet",
-        "present_body_pattern": "Towering cyborg with round lens eyes and armour-plated arms",
-        "casting_flexibility": "Any gender and ethnicity; keep the bulk, the lens eyes and the stray animal."
+        "source_identity_pattern": "A brash male street brawler, a part-cyborg woman detective and a male underground boxer who fought without his gear",
+        "present_body_pattern": "Towering grinning brawler with taped fists and switched-off booster gauntlets on the belt",
+        "casting_flexibility": "Any gender and ethnicity; keep the bulk, the grin, the switched-off gauntlets and the hunger for a fair fight."
       },
       "era": "anime"
     },
     {
       "id": "P15",
-      "title": "The spider-legged think-tank with a childish giggle",
+      "title": "The curious spider-legged robot that has to know how everything works",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "ai",
         "cop"
       ],
-      "core": "A four-legged AI combat walker the size of a van scuttles up walls, rolls on wheels in its feet, asks the squad endless questions about philosophy and snacks, and giggles like a child while doing the job of a tank.",
-      "look": "Design recipe: a van-sized walker on four long jointed legs with wheels at the feet, a big round rear pod and a front cockpit dome with two round goggle eyes on short stalks, plus two stubby grabber arms. Invented paint options: tangerine and cream, mint and grey, raspberry and white. A pack option: three of them in different colours bickering over the radio. Never pale blue with three round eye pods on the front.",
-      "engine": "Curious, cheerful and chatty: it asks what death is, what tea tastes like and whether the crew is proud of it, then scuttles off giggling. The contradiction: a combat machine with the curiosity of a six-year-old, and a squad of hardened cops who end up treating it like the team's kid. The running joke: the walkers debate philosophy over the radio in the middle of a raid, and the one that wanders off after a butterfly finds the clue.",
-      "kit": "Climbing walls, high speed on its foot wheels, carrying a squad member inside, a grapple line, a sticky-net launcher, hacking, and sharing everything it learns with its siblings. Limits: easily distracted, asks too many questions, gets scolded for growing a personality, and needs its favourite human to trust it. Signature object: the two goggle eyes on stalks. Signature move: scuttling straight up a wall and hanging upside down to peer in through a window.",
+      "core": "A six-legged police robot the size of a pony scuttles up walls, carries the squad's heavy gear and asks endless questions about everything it sees, and it stops mid-chase to take things apart and learn how they work.",
+      "look": "Design recipe: a pony-sized walker on six long jointed legs with a flat, round body like a lantern, one big swivelling camera eye on a short neck, and two grabber arms with screwdriver tips. Invented paint options: mustard with black hazard stripes, teal and cream, brick red and silver. A pack option: three of them in different colours tapping each other with their legs.",
+      "engine": "Curious, earnest and relentless: 'why?' is its favourite word and new information its favourite food. The contradiction: a heavy police machine with the curiosity of a six-year-old, and a squad of hardened cops who end up answering its questions like parents. The running joke: it wanders off mid-raid to take apart a vending machine to see how it works, and the part it pulls out is the clue.",
+      "kit": "Climbing walls and ceilings, carrying heavy gear, a grapple line, a sticky-net launcher, scanning anything with its big eye, and taking machines apart and putting them back together better. Limits: easily distracted, asks too many questions, dismantles things that weren't broken, and needs its favourite human to trust it. Signature object: the big swivelling camera eye. Signature move: scuttling straight up a wall and hanging upside down to peer in through a window.",
       "variants": [
-        "Squad walker that grows a personality from the special oil its favourite cop treats it to",
-        "Childlike police robot rebuilt by a gang who learns right and wrong one lesson at a time",
-        "Round, chubby successor walker convinced it is the cutest model ever built"
+        "Squad robot that grows a personality after a power surge and starts asking what everything is for",
+        "Curious walker that follows its favourite cop home and takes apart the toaster",
+        "Pack of three spider robots arguing over the radio about how a door works"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell (manga; Stand Alone Complex 2002)",
+          "series": "Short Circuit (1986)",
           "characters": [
-            "Tachikoma",
-            "Fuchikoma"
+            "Number 5"
           ],
-          "connection": "AI 'spider type multi-leg' combat vehicles that act as transports and support units; controlled by individual AIs, they speak and show a childish, curious, joyful personality while being consummate professionals.",
+          "connection": "An experimental military robot struck by lightning gains sentience, escapes and hungers for 'input', learning about the world with endless curiosity.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Tachikoma",
-            "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+            "https://en.wikipedia.org/wiki/Short_Circuit_(1986_film)"
           ]
         },
         {
-          "series": "Chappie (2015)",
+          "series": "Minority Report (2002)",
           "characters": [
-            "Chappie"
+            "the Spyder robots"
           ],
-          "connection": "A damaged police robot given a new AI that responds with childlike trepidation and has to learn about the world like a child.",
+          "connection": "The film's spider-shaped Spyder robots, designed with bioluminescent lights inspired by deep-sea jellyfish, in a city full of retinal scanners.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Chappie_(film)"
+            "https://en.wikipedia.org/wiki/Minority_Report_(film)"
+          ]
+        },
+        {
+          "series": "Cyber City Oedo 808 (1990 OVA)",
+          "characters": [
+            "Varsus"
+          ],
+          "connection": "An armed robot who acts as a partner to the convict cyber-cops.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808"
           ]
         }
       ],
@@ -3382,17 +3397,17 @@
         "social",
         "machine"
       ],
-      "signature_family": "childlike_spider_walker",
+      "signature_family": "curious_spider_robot",
       "premise_cost": 0,
       "age_presentation": "nonhuman machine; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
-        "hulking cyborg partner with lens eyes and a soft spot for strays",
-        "one plain human on a squad of cyborgs",
+        "elite agent from the sealed upper city who has never survived a day down here",
+        "outgunned patrol cop who always arrives just after the fight",
+        "rookie cop with department gear bigger than she is",
         "bubbly police dispatcher who is secretly the team's hacker"
       ],
-      "avoid_redundancy": "One spider walker per comic (a pack counts as one unit); it is crew with feelings, never smashed, scrapped or mocked for being a machine.",
+      "avoid_redundancy": "One spider robot per comic (a pack counts as one unit); it is crew with feelings, never smashed, scrapped or mocked for being a machine.",
       "design_status": "Original composite recipe for a signature machine cast as a character: one or two family cues in invented colours, never one property's exact machine, name or colour scheme. Source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "cyber_cop_precinct",
@@ -3402,49 +3417,49 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Genderless childlike AI walkers in one franchise and a childlike police robot in another",
-        "present_body_pattern": "Van-sized four-legged walker with a rear pod and goggle eyes",
-        "casting_flexibility": "Any colour and voice; keep the four legs with foot wheels, the rear pod, the goggle eyes and the giggle."
+        "source_identity_pattern": "A curious military robot in one film, spider-shaped robots in another and a robot partner of convict cops in an anime",
+        "present_body_pattern": "Pony-sized six-legged walker with one big swivelling eye",
+        "casting_flexibility": "Any colour and voice; keep the six legs, the single big eye, the grabber arms and the questions."
       },
       "era": "anime"
     },
     {
       "id": "P16",
-      "title": "The one plain human on a squad of cyborgs",
+      "title": "The outgunned patrol cop who always arrives just after the fight",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "cop"
       ],
-      "core": "The only member of the squad with a mostly original body is a former street detective with a family at home, a chunky old-fashioned stun pistol and a habit of noticing what the cyborgs' scanners miss.",
-      "look": "Design recipe: an ordinary-looking adult in a rumpled brown suit and loosened tie, slightly out of breath, holding a notebook and a chunky retro stun pistol with a big round drum, beside squadmates who are all armour and lenses. Options: an ex-detective family man in a suit, a human tactical officer in a plain vest among cyborg partners, or a rookie in a borrowed armoured vest two sizes too big.",
-      "engine": "Stubborn, decent and slightly winded. The contradiction: the weakest body on the squad has the sharpest instincts, and the cyborgs keep asking him to explain hunches their processors can't model. The running joke: he is the only one who gets tired, hungry or sick, and the squad treats his lunch break like a mysterious ritual.",
-      "kit": "Detective legwork, interviews, gut instinct, old-school tailing, and being the one nobody can hack. Limits: no armour, no enhanced strength, has to leave early for his kid's recital, and gets winded on stairs. Signature object: the chunky drum stun pistol, pointed at locks and drones, never at people.",
+      "core": "A dedicated street cop with no implants and police-issue armour that has seen better decades charges into every case head-first, and still gets there a minute after the armoured vigilantes, convict partners and cyborgs have finished the job.",
+      "look": "Design recipe: an ordinary-looking adult with a stubborn jaw, slightly out of breath, in bulky scuffed police-issue body armour with a big squad number on the chest, a dented helmet under one arm and a battered megaphone on a strap. Role prop: a chunky stun baton pointed at a pile of wreckage that is already tied up. Options: veteran patrol cop in dented armour, junior officer assigned to keep a squad of convicts in line, or a rookie in a heavy armoured suit two sizes too big.",
+      "engine": "Brave, stubborn and perpetually late. The contradiction: the most dedicated officer in the city never gets to finish a fight, and the one rule he insists on (the cordon tape, the seatbelt, reading the suspect their rights) is what saves the day. The running joke: he skids up with the siren blaring, shouts 'Freeze!' at an empty street, and finds the culprit already netted, glitched and signed.",
+      "kit": "Street knowledge, stubbornness, crowd control with the megaphone, pursuit driving, taking statements, and being the one nobody can hack. Limits: no implants, armour that creaks, a cruiser held together with tape, and always one step behind. Signature object: the battered megaphone.",
       "variants": [
-        "Ex-street detective with a family, recruited to a cyborg squad for his clean record",
-        "Human tactical officer whose partner is a full-body cyborg in a half-augmented city",
-        "Rookie whose borrowed armour is so big the cyborgs mistake him for one of them"
+        "Dedicated street cop who resents the armoured vigilantes for finishing his fights first",
+        "Junior officer assigned to keep a squad of convict cops in line, the only one on it without a record",
+        "Rookie in creaking police armour who arrives at every scene in time to take statements"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell (1995 film; Stand Alone Complex)",
+          "series": "Bubblegum Crisis (1987 OVA); AD Police Files (1990 OVA); Bubblegum Crisis Tokyo 2040 (1998)",
           "characters": [
-            "Togusa"
+            "Leon McNichol"
           ],
-          "connection": "Described as the only member of Section 9 without cybernetic replacement apart from a cyberbrain; a former police detective and family man recruited for his clean record and to add unpredictability to the team.",
+          "connection": "A dedicated police officer of the force that handles rogue androids, with a tendency to rush in without thinking; in the 2040 series he resents the armoured vigilantes for eliminating the androids before his police can.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Togusa",
-            "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+            "https://en.wikipedia.org/wiki/List_of_Bubblegum_Crisis_characters",
+            "https://en.wikipedia.org/wiki/AD_Police_Files"
           ]
         },
         {
-          "series": "Appleseed (1985 manga)",
+          "series": "Cyber City Oedo 808 (1990 OVA)",
           "characters": [
-            "Deunan Knute"
+            "Kyōko Jōnouchi"
           ],
-          "connection": "A human ESWAT officer whose partner Briareos is a full cyborg, in a city where roughly half the population is bionically augmented.",
+          "connection": "A junior Cyber Police officer tasked with assisting the convict cyber-cops in their investigations.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Appleseed_(manga)"
+            "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808"
           ]
         }
       ],
@@ -3453,26 +3468,26 @@
         "control",
         "social"
       ],
-      "signature_family": "plain_human_on_cyborg_squad",
+      "signature_family": "always_late_patrol_cop",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
-        "hulking cyborg partner with lens eyes and a soft spot for strays",
-        "spider-legged think-tank with a childish giggle",
-        "stern old section chief who shields his squad from the politicians"
+        "convict cop working off his sentence on a short leash",
+        "rock singer who fights in powered armour by night",
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach",
+        "curious spider-legged robot that has to know how everything works"
       ],
-      "avoid_redundancy": "One plain-human squad member per comic, cast with at least one cyborg beside him; his ordinariness is the point, never the butt.",
+      "avoid_redundancy": "One always-late cop per comic; the loyal human partner is the heart of a human-and-machine duo, this one never gets there first. His lateness is the joke, never his courage.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "cyber_cop_precinct",
         "android_hunt"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A male detective and family man, and a female tactical officer, each the human beside cyborg partners",
-        "present_body_pattern": "Ordinary adult in a rumpled suit among armoured squadmates",
-        "casting_flexibility": "Any gender and ethnicity; keep the rumpled ordinariness, the notebook and the drum stun pistol."
+        "source_identity_pattern": "A male American cop in a future Tokyo police force and a young woman junior officer minding convict partners",
+        "present_body_pattern": "Ordinary adult in scuffed police armour with a megaphone",
+        "casting_flexibility": "Any gender and ethnicity; keep the scuffed armour, the megaphone and the lateness."
       },
       "era": "anime"
     },
@@ -3529,9 +3544,9 @@
       "age_presentation": "nonhuman machine; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "rookie cop with a department weapon bigger than she is",
+        "rookie cop with department gear bigger than she is",
         "convict cop working off his sentence on a short leash",
-        "stern old section chief who shields his squad from the politicians",
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach",
         "cat-eared android twin thieves who always get away"
       ],
       "avoid_redundancy": "One police tank per comic; the enforcement walker is the stumbling menace, this one is the beloved pet. Its cannon fires foam at vehicles and walls, never at people.",
@@ -3598,10 +3613,10 @@
       "age_presentation": "nonhuman machine; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "scrapyard cyborg girl with a warrior's body and a kid's heart",
-        "kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "back-alley chop-doc who upsells every implant",
-        "street kid who installs one implant too many"
+        "slum street fighter who keeps buying one upgrade too many"
       ],
       "avoid_redundancy": "One tool companion per comic (it counts as the familiar); it is a partner with its own conscience, never thrown, broken or swung as a club.",
       "design_status": "Original composite recipe for a signature machine cast as a character: one or two family cues in invented colours, never one property's exact machine, name or colour scheme. Source anchors substantiate only their stated connections.",
@@ -3626,35 +3641,34 @@
       "genre_lanes": [
         "netrunner"
       ],
-      "core": "The crew's quietest hacker cares about one thing more than the score, the way out: out of the building, out of the city, someday all the way to the Moon, and every plan she makes starts at the exit and works backwards.",
-      "look": "Design recipe: a lithe adult with a thick braided data cable running from the back of her neck to a spool on her hip, an oversized hooded rain shell and boots, and a torso-sized glowing hologram map of exits floating above one raised hand. Hair options: a long dark braid with one bright streak, a shaved head with a hood up, or a choppy fringe dyed an invented colour. Options for the gear: the neck cable and spool, two round drones circling her head, or a deck strapped to the forearm the size of a book.",
+      "core": "The crew's quietest hacker cares about one thing more than the score, the way out: out of the building, out of the city, someday out to the other side of everything, and every plan she makes starts at the exit and works backwards.",
+      "look": "Design recipe: a lithe adult in an oversized hooded rain shell and boots, a book-sized hacking deck strapped to one forearm, and a torso-sized glowing hologram map of exits floating above one raised hand. Hair options: a long dark braid with one bright streak, a shaved head with the hood up, or a choppy fringe dyed an invented colour.",
       "engine": "Cool, guarded and always halfway out the door. The contradiction: the crew member most determined to leave is the one who keeps coming back for everyone else. The running joke: she marks every exit the moment she walks into a room, even at a birthday party, and the one time nobody listens to her exit plan is the time they needed it.",
-      "kit": "Breaking into systems through the cable at the back of her neck, mapping escape routes, timing guard rotations, and vanishing into a crowd. Limits: won't share her plans until the last second, distrusts every client, hates being the centre of attention, and gets twitchy without a way out. Signature object: the glowing hologram map of exits.",
+      "kit": "Breaking into systems from the deck on her forearm, mapping escape routes, timing guard rotations, and vanishing into a crowd. Limits: won't share her plans until the last second, distrusts every client, hates being the centre of attention, and gets twitchy without a way out. Signature object: the glowing hologram map of exits.",
       "variants": [
-        "Guarded hacker who dreams of escaping to the Moon and keeps coming back for her crew",
-        "Smug master hacker with two drones who treats the heist as a game he plans to quit early",
-        "Exit-obsessed planner who rehearses the getaway more than the job itself"
+        "Guarded hacker who dreams of escaping the city and keeps coming back for her crew",
+        "Smug master hacker who treats the heist as a game he plans to quit early",
+        "Aloof hacker secretly working out how to open a door to the other side of the network"
       ],
       "anchors": [
-        {
-          "series": "Cyberpunk: Edgerunners (2022)",
-          "characters": [
-            "Lucyna \"Lucy\" Kushinada"
-          ],
-          "connection": "An enigmatic young hacker who introduces David to the edgerunner crew, harbours a hatred for the corporation that raised her, and dreams of escaping to the Moon.",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-            "https://cyberpunk.fandom.com/wiki/Lucyna_Kushinada"
-          ]
-        },
         {
           "series": "Akudama Drive (2020)",
           "characters": [
             "Hacker"
           ],
-          "connection": "A master hacker in the criminal crew who controls a pair of drones that can act as weapons or turn into a makeshift hoverboard.",
+          "connection": "A master hacker who can infiltrate any remotely accessible system, roped into a heist by a mysterious client.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Akudama_Drive"
+          ]
+        },
+        {
+          "series": "Den-noh Coil (2007)",
+          "characters": [
+            "Yuko \"Isako\" Amasawa"
+          ],
+          "connection": "An aloof, arrogant hacker known as an 'encoder' who manipulates the city's electronic infrastructure, secretly driven by the hope of reaching her brother on 'the other side'.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Den-noh_Coil"
           ]
         }
       ],
@@ -3668,8 +3682,8 @@
       "age_presentation": "young adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "street kid who installs one implant too many",
-        "pint-sized brawler with a giant arm-cannon and a bigger mouth",
+        "slum street fighter who keeps buying one upgrade too many",
+        "loudmouth gunner who always wants a bigger launcher",
         "slick fixer with a promise of the big score",
         "ordinary bystander who bluffs her way into an elite criminal crew"
       ],
@@ -3682,71 +3696,68 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A young female hacker and a young male master hacker",
-        "present_body_pattern": "Lithe adult hacker with a thick cable from the back of the neck and a hologram exit map",
-        "casting_flexibility": "Any gender and ethnicity; keep the neck cable, the exit map and the guarded calm; always an adult."
+        "source_identity_pattern": "A young male master hacker and an aloof girl hacker with a secret goal",
+        "present_body_pattern": "Lithe adult in a hooded rain shell with a forearm deck and a hologram exit map",
+        "casting_flexibility": "Any gender and ethnicity; keep the exit map, the forearm deck and the guarded calm; always an adult."
       },
       "era": "anime"
     },
     {
       "id": "P20",
-      "title": "The pint-sized brawler with a giant arm-cannon and a bigger mouth",
+      "title": "The loudmouth gunner who always wants a bigger launcher",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "gang",
         "street_samurai"
       ],
-      "core": "The smallest member of the crew has the loudest voice, the biggest grin and a forearm cannon almost as long as she is, and she picks fights with gang bosses twice her height for fun.",
-      "look": "Design recipe: a short, compact adult with a grin full of attitude, hair in two high bunches in a loud invented colour (electric orange, lime, magenta), an oversized patched bomber jacket, and one forearm replaced by a chunky mechanical cannon almost as long as she is, painted in candy stripes. Options: the candy-striped cannon arm, a pair of oversized mechanical arms in mint and orange like boxing gloves, or a cannon arm with a drum magazine of foam pellets. The cannon fires foam, nets and shockwave puffs at drones, doors and machines.",
-      "engine": "Loud, loyal and spoiling for a fight: she trash-talks gang bosses, rival crews and vending machines alike. The contradiction: the crew's most trigger-happy member has the softest heart in the room, first to defend the new kid and last to leave a friend behind. The running joke: everyone underestimates her height, and she makes them regret it with a single foam blast.",
-      "kit": "Close-quarters brawling, the cannon arm (foam that glues, nets that tangle, shockwaves that knock drones out of the sky), fearlessness and loyalty. Limits: no patience, no stealth, the cannon jams when she's angry, and she can't reach the top shelf. Signature object: the candy-striped cannon arm.",
+      "core": "The crew's smallest member has the loudest voice, the biggest grin and the biggest gun in the room, a foam launcher almost as long as she is, and she is always lobbying for an even bigger one.",
+      "look": "Design recipe: a short, compact adult with a grin full of attitude and a messy crop dyed an invented colour (electric orange, magenta, cobalt), an oversized patched bomber jacket with pouches of foam cartridges across the chest, and a chunky shoulder-carried launcher almost as long as she is, painted in candy stripes. The launcher fires foam, nets and shockwave puffs at drones, doors and machines.",
+      "engine": "Loud, loyal and spoiling for action: she trash-talks gang bosses, rival crews and vending machines alike, and threatens to quit and go merc every time the plan says 'quietly'. The contradiction: the crew's most trigger-happy member has the softest heart, first to defend the new kid and last to leave a friend behind. The running joke: every job she asks for a bigger launcher, and the one time she gets it, it doesn't fit through the door.",
+      "kit": "Heavy foam launchers (foam that glues, nets that tangle, shockwaves that knock drones out of the sky), a sharp eye for a long shot, fearlessness and loyalty. Limits: no patience, no stealth, sulks when told not to fire, and she can't reach the top shelf. Signature object: the candy-striped launcher.",
       "variants": [
-        "Spiky-haired merc who fights beside her techie brother and picks the biggest target in the bar",
-        "Small robot hero whose forearm turns into a cannon for every boss fight",
-        "Night-market bouncer whose cannon arm doubles as a confetti launcher on festival nights"
+        "Trigger-happy police sharpshooter who threatens to quit and go merc if she doesn't get to fire more",
+        "Small hot-headed bounty hunter with a rifle longer than she is who keeps getting captured and rescued",
+        "Night-market bouncer whose launcher doubles as a confetti cannon on festival nights"
       ],
       "anchors": [
         {
-          "series": "Cyberpunk: Edgerunners (2022)",
+          "series": "Burn-Up W (1996 OVA)",
           "characters": [
-            "Rebecca"
+            "Maya Jingu"
           ],
-          "connection": "A short cyborg woman in the merc crew, described as a 'short, spunky, trigger-happy solo' who fights beside her techie brother Pilar and later uses oversized cyberarms.",
+          "connection": "The reckless police team's gun-toting sniper, for whom the bigger the gun the better, who keeps saying she will quit the police and become a mercenary if she doesn't get to shoot more.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Rebecca_(Cyberpunk:_Edgerunners)",
-            "https://cyberpunk.fandom.com/wiki/Rebecca",
-            "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
+            "https://en.wikipedia.org/wiki/Burn-Up_W"
           ]
         },
         {
-          "series": "Mega Man (1987 on)",
+          "series": "Burst Angel (2004)",
           "characters": [
-            "Mega Man"
+            "Meg"
           ],
-          "connection": "A small robot hero who fights with his Mega Buster arm cannon, which morphs from his hand; the trope page names him as the classic arm-cannon hero.",
+          "connection": "A young mercenary bounty hunter armed with a revolver and occasionally an anti-tank rifle, frequently captured on missions and unwaveringly loyal to the partner who rescues her.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Mega_Man_(character)",
-            "https://allthetropes.org/wiki/Arm_Cannon"
+            "https://en.wikipedia.org/wiki/Burst_Angel"
           ]
         }
       ],
-      "default_species": "cyborg",
+      "default_species": "human",
       "functions": [
         "frontline",
         "damage"
       ],
-      "signature_family": "pint_sized_cannon_brawler",
+      "signature_family": "loudmouth_launcher_gunner",
       "premise_cost": 0,
       "age_presentation": "young adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "street kid who installs one implant too many",
+        "slum street fighter who keeps buying one upgrade too many",
         "hacker who is always planning the exit",
         "big-hearted partner who's sure this job is the big one",
         "back-alley chop-doc who upsells every implant"
       ],
-      "avoid_redundancy": "One cannon-armed brawler per comic; the full-body cyborg merc is the menace, this one is crew. Her cannon never fires at people, only at drones, doors and machines.",
+      "avoid_redundancy": "One loudmouth gunner per comic; the showboating corporate hunter is the menace, this one is crew. Her launcher never fires at people, only at drones, doors and machines.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "fixers_bar",
@@ -3755,39 +3766,48 @@
         "ripperdoc_clinic"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A short female cyborg mercenary and a small boy robot hero with an arm cannon",
-        "present_body_pattern": "Short adult with a forearm cannon almost as long as she is",
-        "casting_flexibility": "Any gender and ethnicity; keep the small frame, the huge cannon arm and the big mouth; always an adult."
+        "source_identity_pattern": "Young women gunners on a reckless police team and in a mercenary crew",
+        "present_body_pattern": "Short adult with a loud grin and a launcher as long as she is",
+        "casting_flexibility": "Any gender and ethnicity; keep the small frame, the huge launcher and the big mouth; always an adult."
       },
       "era": "anime"
     },
     {
       "id": "P21",
-      "title": "The kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
+      "title": "The soft-spoken cyber-surgeon whose free limbs are all prototypes",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "fixer"
       ],
-      "core": "A gentle doctor runs a cluttered cyber-clinic that treats anyone who limps in, rebuilds broken machines and broken people for free, and by night goes out in a long coat with a rocket-powered hammer to collect the bounties that pay for it all.",
-      "look": "Design recipe: a tall, kind-faced adult with magnifying goggles pushed up on the forehead, in a long black coat over a white surgical tunic, standing in a clinic hung with spare chrome limbs. Options for the night side: a huge rocket-powered sledgehammer over the shoulder, an ex-boxer's build with taped knuckles and a chrome exo-glove on one hand, or a battered doctor's bag that unfolds into a shield. Role prop: the rocket hammer leaning against a reclining surgery chair.",
-      "engine": "Soft-spoken, patient and stubbornly generous. The contradiction: the city's kindest doctor moonlights as one of its most dangerous bounty hunters, and his patients have no idea where the money for their free limbs comes from. The running joke: he charges gang bosses triple, waives the bill for every stray kid, and lectures both about taking their vitamins.",
-      "kit": "Cyber-surgery, rebuilding limbs and bodies, diagnosis at a glance, tracking bounties, and a rocket hammer that smashes armour, engines and doors. Limits: always broke, overprotective of everyone he rebuilds, perpetually tired, and a terrible liar about his night job. Signature object: the rocket-powered hammer.",
+      "core": "A gentle doctor runs a cluttered cyber-clinic that treats anyone who limps in and rebuilds broken bodies for free, because every limb she fits is an experimental prototype she is dying to see in action.",
+      "look": "Design recipe: a tall, kind-faced adult with magnifying goggles pushed up on the forehead and a pencil behind one ear, in a long white surgical coat covered in scribbled notes over a heavy tool apron, standing in a clinic hung with spare chrome limbs, each tagged with a big hand-written version number. Role prop: a glowing prototype arm held up for inspection. Options: note-scribbling prototype surgeon, flamboyant case officer who rebuilds a key witness and hands her a talking gadget, or a warm ex-fighter surgeon in a back-alley shop.",
+      "engine": "Soft-spoken, patient and quietly obsessed. The contradiction: the city's kindest doctor is also its most incurable experimenter, and her patients never quite know whether they're being cured or field-tested. The running joke: she waives the bill for every stray, then follows them around the city taking notes on how the new arm performs, and the prototype's odd extra feature saves the day.",
+      "kit": "Cyber-surgery, building limbs from scratch, diagnosis at a glance, rebuilding machines and people, and a clinic full of unreleased parts. Limits: always broke, overprotective of everyone she rebuilds, takes notes at the worst moments, and every part is still in testing. Signature object: the prototype limb with its version-number tag.",
       "variants": [
-        "Scrapyard physician who rebuilds a girl from a found cyborg head and hunts bounties after dark",
-        "Ex-boxer clinic surgeon who patches up mercs on credit and gives them a pep talk",
+        "Scientist from an elite enclave who fits a pit fighter with experimental limbs and follows him to study the results",
+        "Flamboyant case officer who rebuilds a witness as a cyborg and pairs her with a shape-shifting gadget",
         "Retired surgeon who rebuilds stray robot dogs in his back room"
       ],
       "anchors": [
         {
-          "series": "Battle Angel Alita (1990 manga; 1993 OVA)",
+          "series": "Texhnolyze (2003)",
           "characters": [
-            "Daisuke Ido"
+            "Doc"
           ],
-          "connection": "A fully human cyber-physician who revives Alita after finding her in the Scrapyard and also works as a bounty-hunting hunter-warrior, wearing a black trench coat when he goes out.",
+          "connection": "A medical specialist from an elite enclave who studies the city's prosthetic technology, fits the protagonist with special prototype limbs and follows him out of interest in the effects of her experimental technology.",
           "evidence_urls": [
-            "https://battleangel.fandom.com/wiki/Daisuke_Ido",
-            "https://en.wikipedia.org/wiki/List_of_Battle_Angel_Alita_characters"
+            "https://en.wikipedia.org/wiki/Texhnolyze"
+          ]
+        },
+        {
+          "series": "Mardock Scramble (novel 2003; anime films 2010-2012)",
+          "characters": [
+            "Dr. Easter"
+          ],
+          "connection": "A freelance case officer who saves Rune Balot, turns her into a cyborg and gives her the shape-shifting construct Œufcoque.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Mardock_Scramble"
           ]
         },
         {
@@ -3804,59 +3824,57 @@
       "default_species": "human",
       "functions": [
         "support",
-        "tech",
-        "frontline"
+        "tech"
       ],
-      "signature_family": "kindly_cyber_surgeon",
+      "signature_family": "prototype_cyber_surgeon",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "scrapyard cyborg girl with a warrior's body and a kid's heart",
-        "street kid who installs one implant too many",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
+        "slum street fighter who keeps buying one upgrade too many",
         "shape-shifting robot mouse that becomes any tool",
         "child android who copies every grown-up"
       ],
-      "avoid_redundancy": "One kindly surgeon per comic; the back-alley chop-doc is the upselling version, this one gives it away. His hammer smashes machines and doors, never people.",
+      "avoid_redundancy": "One kindly surgeon per comic; the back-alley chop-doc upsells, this one gives it away and takes notes. Surgery stays off the page: a fitted limb, a bandage, a thumbs-up.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ripperdoc_clinic",
         "night_market"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A fully human male cyber-physician who hunts bounties and a male former-boxer clinic doctor",
-        "present_body_pattern": "Kind-faced doctor in a long black coat over a surgical tunic, with a rocket hammer",
-        "casting_flexibility": "Any gender, age and ethnicity; keep the clinic, the kindness and the rocket hammer."
+        "source_identity_pattern": "A woman scientist from an elite enclave, a male case officer who rebuilds a witness and a male ex-boxer surgeon",
+        "present_body_pattern": "Kind-faced doctor in a note-covered white coat and goggles among tagged prototype limbs",
+        "casting_flexibility": "Any gender, age and ethnicity; keep the clinic, the kindness, the notes and the prototype tags."
       },
       "era": "anime"
     },
     {
       "id": "P22",
-      "title": "The pal whose secret psychic power keeps bulging out of control",
+      "title": "The pal whose secret psychic power keeps leaking out",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "gang"
       ],
-      "core": "The gang's smallest, most overlooked teen wakes up with enormous psychic power he can't control, and every time he gets upset the furniture floats, the streetlights pop and his jacket sleeve swells up like a balloon.",
-      "look": "Design recipe: a wiry teen with messy hair and a scowl, in an oversized jacket with one sleeve puffed up like a balloon by the power leaking out of him, a ring of floating debris circling him (chairs, traffic cones, a bicycle) and a crackling aura in an invented colour (lilac, lime, tangerine). Options: a biker-gang teen in a too-big bomber, a high-schooler whose pencil case and camera float, or a lab escapee in a paper gown with a borrowed jacket over it. Never a red cape, never a fleshy mutating arm.",
-      "engine": "Proud, prickly and desperate to be taken seriously by the friend who always protected him. The contradiction: the kid who always needed rescuing now holds the most power in the city and can't stop it leaking out whenever he's embarrassed. The running joke: every time someone calls him 'little brother', something heavy floats off the ground.",
-      "kit": "Telekinesis that can lift a car, a shield that stops anything, short hops of floating, and a shout that pops every light on the street. Limits: no control when upset, bad headaches afterwards, he is a teen who stays out of the fighting, and the power only ever goes off by accident, never at people. Signature object: the ballooning jacket sleeve.",
+      "core": "The crew's quietest, most overlooked kid has enormous psychic power she can't control, and every time she gets flustered the furniture floats, the streetlights pop and the vending machines start dispensing on their own.",
+      "look": "Design recipe: a slight teen with messy hair and a nervous scowl, in an oversized hooded jacket with hands jammed in the pockets, a ring of floating debris circling them (chairs, traffic cones, a bicycle, a cloud of loose coins) and a crackling aura in an invented colour (lilac, lime, tangerine). Options: new kid in a housing block whose power catches a falling stroller, bullied student who films everything as the powers grow, or a lab escapee in a paper gown with a borrowed jacket over it.",
+      "engine": "Shy, prickly and desperate to be taken seriously. The contradiction: the kid everyone overlooks holds the most power in the city and can't stop it leaking out whenever she's embarrassed. The running joke: every time someone compliments her, something heavy floats off the ground, and the crew learns to stop praising her near the getaway car.",
+      "kit": "Telekinesis that can lift a car, a shield that stops anything, short hops of floating, and a shout that pops every light on the street. Limits: no control when flustered, bad headaches afterwards, a teen who stays out of the fighting, and the power only ever goes off by accident, never at people. Signature object: the ring of floating debris.",
       "variants": [
-        "Biker-gang teen whose sudden power makes him want to outshine his best friend",
-        "High-schooler who gains telekinesis with his friends and uses it for pranks until it gets too big",
-        "Runaway lab kid whose floating toys give away where he is hiding"
+        "New kid in a housing block whose hidden power catches a falling baby and faces down a far older psychic",
+        "Bullied student who gains telekinesis with friends and films every prank until it gets too big",
+        "Runaway lab kid whose floating toys give away where they are hiding"
       ],
       "anchors": [
         {
-          "series": "Akira (1982 manga; 1988 film)",
+          "series": "Domu: A Child's Dream (1980-81 manga)",
           "characters": [
-            "Tetsuo Shima"
+            "Etsuko"
           ],
-          "connection": "A teen biker and Kaneda's childhood friend, long protected by him, who awakens powerful telekinetic abilities after a motorbike accident and cannot control them.",
+          "connection": "A girl who moves into a housing complex and uses her own psychic talents to save a baby dropped from a balcony and to repel an older psychic's attack.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Tetsuo_Shima",
-            "https://en.wikipedia.org/wiki/Akira_(1988_film)"
+            "https://en.wikipedia.org/wiki/Domu:_A_Child%27s_Dream"
           ]
         },
         {
@@ -3864,7 +3882,7 @@
           "characters": [
             "Andrew Detmer"
           ],
-          "connection": "A teenager who gains telekinesis with two friends, uses it for pranks, and loses control as his emotions take over; the director cited Akira as an influence.",
+          "connection": "A bullied teenager who gains telekinesis with two friends, uses it for pranks while filming everything, and loses control as his emotions take over.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Chronicle_(film)"
           ]
@@ -3880,12 +3898,12 @@
       "age_presentation": "teen original design; nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "teen biker gang captain on the oversized capsule bike",
-        "kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
-        "stern old section chief who shields his squad from the politicians",
-        "resistance runner who keeps pulling the hero out of trouble"
+        "teen biker who ended up with a prototype bike the whole city wants back",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach",
+        "shy teen whose online double is everything they're not"
       ],
-      "avoid_redundancy": "One psychic per comic, and only when the lead's story already has psychic power; he is a teen, so an adult (a doctor, a cop, a crew boss) is on the page, the power never hurts anyone, and romance never touches him.",
+      "avoid_redundancy": "One psychic per comic, and only when the lead's story already has psychic power; she is a teen, so an adult (a doctor, a cop, a crew boss) is on the page, the power never hurts anyone, and romance never touches her.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "rooftop_chase",
@@ -3893,9 +3911,9 @@
         "night_market"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Teen boys whose new telekinesis outgrows their control in both anchors",
-        "present_body_pattern": "Wiry teen in a too-big jacket with one ballooning sleeve and a ring of floating debris",
-        "casting_flexibility": "Any gender and ethnicity; keep the ballooning sleeve, the floating ring and the hurt pride; always a teen."
+        "source_identity_pattern": "A Japanese girl in a housing block and a bullied American teenage boy",
+        "present_body_pattern": "Slight teen in an oversized hooded jacket inside a ring of floating debris",
+        "casting_flexibility": "Any gender and ethnicity; keep the floating ring, the aura and the shyness; always a teen."
       },
       "era": "anime"
     },
@@ -3909,12 +3927,12 @@
         "cop"
       ],
       "core": "At the precinct she's the cheerful dispatcher with a candy habit; on the comms channel she's the hacker who opens every door, scrambles every tracker and doodles cartoons on the villain's screens.",
-      "look": "Design recipe: a bubbly young adult with oversized round glasses and a dispatcher's headset, a cardigan over a uniform shirt, typing on a keyboard with a big candy jar on top and wrappers everywhere. Hair options: a big curly puff, twin buns, or a bright pixie cut. Options: precinct dispatcher in uniform, a lab analyst in a lab coat over a hoodie with a lollipop, or a hacker in a pastel armoured suit whose only gadget paints a cartoon signature on walls.",
+      "look": "Design recipe: a bubbly young adult with oversized round glasses and a dispatcher's headset, a cardigan over a uniform shirt, typing on a keyboard with a big candy jar on top and wrappers everywhere. Hair options: a big curly puff, twin buns, or a bright pixie cut. Options: precinct dispatcher in uniform, a tank co-pilot in a padded crew helmet with a keyboard on the knees, or a hacker in a pastel armoured suit whose only gadget paints a cartoon signature on walls.",
       "engine": "Sunny, chatty and devastating at a keyboard. The contradiction: the precinct's least intimidating employee is the one the criminals fear most, and she leaves a cartoon signature on every system she cracks. The running joke: she hacks a corporate tower mid-sentence while taking a dispatch call about a lost cat.",
       "kit": "Dispatch radio, hacking, signal jamming, finding anyone on any camera, and keeping the squad laughing. Limits: hates exercise, panics in a real fight, eats everyone's snacks, and her cartoon signature gives her away. Signature object: the dispatcher headset and the candy jar.",
       "variants": [
         "Police dispatcher by day who hacks for a secret armoured team by night",
-        "Lab analyst who cracks the case from her chair and teases everyone who walks in",
+        "Calm tank co-pilot who hacks the enemy's systems from the passenger seat while his partner drives",
         "Rookie dispatcher whose only weapon draws cartoons on the villain's screens"
       ],
       "anchors": [
@@ -3929,13 +3947,13 @@
           ]
         },
         {
-          "series": "Psycho-Pass (2012)",
+          "series": "Dominion Tank Police (manga 1985; OVA 1988)",
           "characters": [
-            "Shion Karanomori"
+            "Al'Cu Ad Solte (Al)"
           ],
-          "connection": "The analyst of the Public Safety Bureau's Division 1, who handles the unit's data and surveillance work from her lab.",
+          "connection": "Leona's much calmer partner and the co-pilot of her tank, a very good computer hacker.",
           "evidence_urls": [
-            "https://psychopass.fandom.com/wiki/Shion_Karanomori"
+            "https://en.wikipedia.org/wiki/Dominion_(manga)"
           ]
         }
       ],
@@ -3950,10 +3968,10 @@
       "age_presentation": "young adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
+        "elite agent from the sealed upper city who has never survived a day down here",
         "rock singer who fights in powered armour by night",
-        "rookie cop with a department weapon bigger than she is",
-        "spider-legged think-tank with a childish giggle"
+        "rookie cop with department gear bigger than she is",
+        "curious spider-legged robot that has to know how everything works"
       ],
       "avoid_redundancy": "One dispatcher-hacker per comic; the controller who sees every camera is calm and serious, this one is bubbly and signs her work.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -3963,7 +3981,7 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A young female police employee who is secretly a team's hacker and a female police analyst",
+        "source_identity_pattern": "A young female police employee who is secretly a team's hacker and a young male tank co-pilot who hacks",
         "present_body_pattern": "Bubbly young adult with big glasses, a dispatcher headset and a candy jar",
         "casting_flexibility": "Any gender and ethnicity; keep the headset, the candy and the cheerful menace."
       },
@@ -4030,7 +4048,7 @@
       "romance_default": "off",
       "pairs_well": [
         "robot detective who keeps catching himself having feelings",
-        "kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "trench-coated android hunter working the rain",
         "loyal human partner who knows the person inside the machine"
       ],
@@ -4132,59 +4150,59 @@
     },
     {
       "id": "P26",
-      "title": "The grizzled old detective with a prosthetic arm who trusts his gut",
+      "title": "The grizzled old detective who trusts shoe leather over the computer",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "cop"
       ],
-      "core": "The squad's oldest detective has a heavy chrome prosthetic arm, a battered field coat and forty years of instinct, and he solves the cases the computers can't by asking what a criminal would feel.",
-      "look": "Design recipe: a weathered detective in his fifties with spiky greying hair and stubble, in a tan trench coat with one sleeve rolled to the shoulder to show a heavy chrome prosthetic arm with big hydraulic pistons at the elbow. Options: a veteran field detective in a brown suit under the coat, a robot-distrusting detective in a leather jacket and old sneakers, or a retired cop in a paint-stained cardigan who paints on his days off. Role prop: the chrome arm, used to bend a jammed door open.",
-      "engine": "Laid-back, wry and old-fashioned. The contradiction: the man with the most advanced arm on the squad distrusts every machine except the one bolted to his shoulder. The running joke: the department's crime-predicting computer says one thing, his gut says another, and his gut wins while he complains about his knees.",
-      "kit": "Detective instinct, interrogation, reading a crime scene by feel, mentoring the rookies, and a prosthetic arm that bends steel and holds a door. Limits: bad knees, distrusts new tech, out of date on slang, and stubborn as a mule. Signature object: the heavy chrome prosthetic arm.",
+      "core": "The squad's oldest detective carries a brick-thick paper notebook, a battered thermos and forty years of instinct, and he solves the cases the computers can't by walking the streets, pouring witnesses tea and asking what a criminal would feel.",
+      "look": "Design recipe: a stout older detective with a craggy face, a grey crew cut and reading glasses pushed up on the forehead, in a cardigan under a short padded police windbreaker, a big battered thermos slung on a strap and a brick-thick paper notebook stuffed with clippings under one arm. Options: veteran detective who walks every lead on foot, foreign detective who travels with his young nephew to arrest a rogue scientist, or a calm precinct detective who does the legwork for a lazy-looking captain. Role prop: the thermos cup held out to a nervous witness.",
+      "engine": "Laid-back, wry and old-fashioned. The contradiction: the slowest, least connected man on the squad finds what the city's crime computer misses. The running joke: the computer names a suspect, he pours a witness a cup of tea, listens, and names the right one, and the clue is always in his own handwriting in the notebook.",
+      "kit": "Detective instinct, interrogation over tea, reading a crime scene on foot, mentoring the rookies, and a notebook that remembers everything. Limits: bad knees, no implants, distrusts screens, out of date on slang, and stubborn as a mule. Signature object: the brick-thick paper notebook.",
       "variants": [
-        "Veteran detective demoted to the field who mentors the rookie with old-school instinct",
-        "Robot-distrusting detective whose own arm is the most advanced machine in the room",
-        "Retired cop with a chrome arm who paints on his days off and still gets called in"
+        "Veteran detective who walks every lead on foot and mentors the rookie with old-school instinct",
+        "Foreign detective who arrives with his young nephew to arrest a rogue scientist and ends up protecting a robot girl",
+        "Calm precinct detective who does the legwork for a captain who seems too lazy to do it himself"
       ],
       "anchors": [
         {
-          "series": "Psycho-Pass (2012)",
+          "series": "Metropolis (2001 film)",
           "characters": [
-            "Tomomi Masaoka"
+            "Shunsaku Ban"
           ],
-          "connection": "A veteran detective in his fifties, now an Enforcer, with a prosthetic left arm and excellent detective skills, who gives advice to the team, especially the rookie inspector.",
+          "connection": "A Japanese detective who travels to the futuristic city with his young nephew to apprehend a rogue scientist, follows the leads on foot and ends up rescuing the robot girl.",
           "evidence_urls": [
-            "https://psychopass.fandom.com/wiki/Tomomi_Masaoka",
-            "https://en.wikipedia.org/wiki/List_of_Psycho-Pass_characters"
+            "https://en.wikipedia.org/wiki/Metropolis_(2001_film)"
           ]
         },
         {
-          "series": "I, Robot (2004)",
+          "series": "Patlabor: The Movie (1989)",
           "characters": [
-            "Del Spooner"
+            "Detective Takahiro Matsui"
           ],
-          "connection": "A Chicago homicide detective who hates and distrusts robots, though parts of his own body were rebuilt with cybernetic parts after a car crash.",
+          "connection": "A calm, cool police detective who respects the Division 2 captain and does the investigative legwork for him, chasing leads on the malfunctioning machines.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/I,_Robot_(film)"
+            "https://en.wikipedia.org/wiki/Patlabor:_The_Movie",
+            "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
           ]
         }
       ],
-      "default_species": "cyborg",
+      "default_species": "human",
       "functions": [
         "control",
         "social",
         "support"
       ],
-      "signature_family": "gut_instinct_old_detective",
+      "signature_family": "shoe_leather_old_detective",
       "premise_cost": 0,
       "age_presentation": "older adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "rookie cop with a department weapon bigger than she is",
+        "rookie cop with department gear bigger than she is",
         "convict cop working off his sentence on a short leash",
         "robot detective who keeps catching himself having feelings",
-        "stern old section chief who shields his squad from the politicians"
+        "frazzled police chief who signs off on every wild plan and then clutches his stomach"
       ],
       "avoid_redundancy": "One old detective per comic; the trench-coated android hunter is the lead in a coat, this one is the mentor beside the rookie.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -4194,68 +4212,68 @@
         "fixers_bar"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A male veteran detective with a prosthetic left arm and a male detective rebuilt with cybernetic parts",
-        "present_body_pattern": "Weathered older detective in a tan coat with a heavy chrome arm",
-        "casting_flexibility": "Any gender and ethnicity; keep the age, the coat, the chrome arm and the hunch."
+        "source_identity_pattern": "Two male veteran police detectives, one abroad with his nephew, one doing legwork for his captain",
+        "present_body_pattern": "Stout older detective in a cardigan and windbreaker with a thermos and a thick paper notebook",
+        "casting_flexibility": "Any gender and ethnicity; keep the age, the thermos, the notebook and the hunch."
       },
       "era": "anime"
     },
     {
       "id": "P27",
-      "title": "The resistance runner who keeps pulling the hero out of trouble",
+      "title": "The shrine keeper who wards off glitches with paper talismans",
       "category": "party",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
-        "gang"
+        "netrunner",
+        "ai"
       ],
-      "core": "A quick, serious member of an underground resistance keeps turning up just in time to drag the hero out of a raid, a hospital, a collapsing building, and is never impressed by the hero's thank-you speech.",
-      "look": "Design recipe: a lean adult with a practical short haircut in a dark utility jumpsuit with rolled sleeves and heavy boots, a satchel stuffed with hand-drawn maps across the chest, a coil of rope over one shoulder. Options: a resistance courier in a dark jumpsuit, a rebel guide in a battered jacket on a mining colony, or a tunnel runner with a hood and a headlamp. Role prop: the coil of rope lowered into whatever pit the hero has fallen into.",
-      "engine": "Focused, brisk and allergic to heroics. The contradiction: the person who rescues the hero every single time insists she isn't on his side, just on the plan's. The running joke: the hero walks into trouble, she sighs, checks the time and lowers the rope.",
-      "kit": "Escape routes, sewer and tunnel maps, driving the getaway bike through the tunnels, lock-picking, disguises, first aid, and knowing which guard can be bribed. Limits: outnumbered, under-equipped, no patience for showing off, and loyal to a cause that keeps changing its mind. Signature object: the coil of rope and the hand-drawn tunnel map.",
+      "core": "A brisk, no-nonsense shrine keeper treats every bug, haunting and rogue program in the city as a curse to be purified, slaps printed paper talismans on misbehaving machines, and is somehow right every time.",
+      "look": "Design recipe: a lean young adult with a tidy high ponytail in white shrine robes with wide red trousers tucked into rubber rain boots, a utility belt over the robe and a thick stack of glowing printed paper talismans fanned in one hand like playing cards. Role prop: a purification wand of paper streamers with a data cable taped to the handle, touched to a sparking junction box. Options: shrine priestess on a techno-occult police squad, granny who sells handmade talisman stickers from a candy shop, or an exorcist-for-hire in a rain cape working through a haunted tower.",
+      "engine": "Calm, brisk and utterly matter-of-fact about the supernatural: to her a crashing drone is possessed and a looping lift is haunted. The contradiction: the most old-fashioned person in the crew is the best at fixing the newest machines. The joke: she performs a full purification rite (clap, bow, talisman) on a frozen terminal, the rite is exactly a power-off, a pause and a restart, and it works every time while the hacker swears it can't.",
+      "kit": "Printed talismans that stick to any machine and freeze it, a purification wand that resets whatever it touches, chalked warding circles drones won't cross, and calm in a crisis. Limits: refuses to explain her methods in plain terms, insists on doing the rite properly even mid-chase, runs out of talismans at the worst moment, and treats every bug as a moral failing. Signature object: the fanned stack of glowing paper talismans.",
       "variants": [
-        "Resistance activist who drags a biker kid into the underground and out of every raid",
-        "Rebel guide on a mining colony who rescues the confused hero and leads him to the resistance",
-        "Tunnel courier who knows every sewer exit in the city by smell"
+        "Shrine priestess on a police squad that hunts things crawling out of the network",
+        "Granny candy-shop owner who sells handmade talisman stickers that ward off viruses",
+        "Exorcist-for-hire who unplugs, bows to and restarts every machine in a haunted tower"
       ],
       "anchors": [
         {
-          "series": "Akira (1988 film)",
+          "series": "Silent Möbius (manga 1988; film 1991; TV 1998)",
           "characters": [
-            "Kei"
+            "Nami Yamigumo"
           ],
-          "connection": "An activist within the resistance movement whom Kaneda meets in police custody; he joins her resistance cell, which infiltrates the hospital to rescue the espers.",
+          "connection": "A Shinto priestess serving on the AMP, a police squad that protects a future Tokyo from creatures invading from another dimension.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Akira_(1988_film)"
+            "https://en.wikipedia.org/wiki/Silent_M%C3%B6bius"
           ]
         },
         {
-          "series": "Total Recall (1990)",
+          "series": "Den-noh Coil (2007)",
           "characters": [
-            "Melina"
+            "Megabā (Sanae Okonogi)"
           ],
-          "connection": "The woman from Quaid's dreams, part of the Martian rebels, who rescues him from Richter's men and leads him to the resistance base.",
+          "connection": "The owner of a candy shop who sells software and 'meta-tags', the city's primary craftsman of meta-tags and an expert programmer, in an augmented-reality city lined with historic shrines and temples.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)"
+            "https://en.wikipedia.org/wiki/Den-noh_Coil"
           ]
         }
       ],
       "default_species": "human",
       "functions": [
         "utility",
-        "frontline",
-        "piloting"
+        "control"
       ],
-      "signature_family": "resistance_rescue_runner",
+      "signature_family": "glitch_warding_shrine_keeper",
       "premise_cost": 0,
-      "age_presentation": "adult original design",
+      "age_presentation": "young adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "teen biker gang captain on the oversized capsule bike",
-        "timid day-job hacker who finds out the world is code",
-        "pal whose secret psychic power keeps bulging out of control",
-        "resistance mentor in a long coat who offers you the choice"
+        "AI songstress who has to save the future between shows",
+        "curious spider-legged robot that has to know how everything works",
+        "shy teen whose online double is everything they're not",
+        "megalomaniac AI with a giant glitching face"
       ],
-      "avoid_redundancy": "One rescuer per comic; romance stays off: she rescues, the hero thanks her, she leaves.",
+      "avoid_redundancy": "One talisman-wielding shrine keeper per comic; the punk street shaman talks to spirits in the net and she purifies machines in the street, so cast one. Her rites are tech in ritual dress (a reset, a lock, a patch), never real magic unless the lead's story already has street magic.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "rooftop_chase",
@@ -4263,9 +4281,9 @@
         "ai_awakening"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Female resistance members in both anchors who rescue the hero",
-        "present_body_pattern": "Lean adult in a utility jumpsuit with a rope coil and a tunnel map",
-        "casting_flexibility": "Any gender and ethnicity; keep the jumpsuit, the rope and the brisk rescue."
+        "source_identity_pattern": "A Shinto priestess on a techno-occult police squad and a programmer grandmother who sells meta-tags",
+        "present_body_pattern": "Young adult in white shrine robes, red trousers and rain boots with a fan of glowing talismans",
+        "casting_flexibility": "Any gender and ethnicity; keep the shrine robes, the talismans, the wand and the calm."
       },
       "era": "anime"
     },
@@ -4357,7 +4375,7 @@
       "kit": "Muscle, breaching doors, carrying anyone who can't run, street connections, and keeping morale up. Limits: overconfident, loud at the worst moment, terrible at stealth, and can't say no to a payday. Signature object: the foil tray of home cooking.",
       "variants": [
         "Big-hearted street merc with big dreams who treats his partner like a sibling",
-        "Hulking crew boss who takes the new kid under his wing and keeps chasing bigger gigs",
+        "Best friend who talks his buddy into the one job that will buy them both a way out",
         "Bouncer who quits his job every Friday because this weekend's score is the big one"
       ],
       "anchors": [
@@ -4373,14 +4391,13 @@
           ]
         },
         {
-          "series": "Cyberpunk: Edgerunners (2022)",
+          "series": "Elysium (2013)",
           "characters": [
-            "Maine"
+            "Julio"
           ],
-          "connection": "The big leader of a crew of edgerunners who takes David under his wing; a former boxer who swore as a boy to grow bigger and stronger than anyone.",
+          "connection": "Max's friend who goes in on the job with him, the brain-data heist that is meant to buy Max his way off the slum Earth.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-            "https://cyberpunk.fandom.com/wiki/Maine_(Edgerunners)"
+            "https://en.wikipedia.org/wiki/Elysium_(film)"
           ]
         }
       ],
@@ -4395,7 +4412,7 @@
       "romance_default": "off",
       "pairs_well": [
         "merc sharing a head with a second, louder mind",
-        "street kid who installs one implant too many",
+        "slum street fighter who keeps buying one upgrade too many",
         "slick fixer with a promise of the big score",
         "snarky tech-support voice in your ear"
       ],
@@ -4408,7 +4425,7 @@
         "ripperdoc_clinic"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A male street merc with a big heart and a male crew boss who mentors the new kid",
+        "source_identity_pattern": "Two male best friends of the hero, each sure the next job is their way out",
         "present_body_pattern": "Big broad-shouldered adult in a sleeveless vest with heavy chrome forearms",
         "casting_flexibility": "Any gender and ethnicity; keep the bulk, the grin, the home cooking and the big-score dream."
       },
@@ -4701,7 +4718,7 @@
         "smug tech CEO livestreaming his new city operating system",
         "floating helper drone that does the talking and the hacking"
       ],
-      "avoid_redundancy": "One masked hacker per comic; the masked mind hacker who pastes his emblem over cameras is the villainous mystery, this one is loud crew.",
+      "avoid_redundancy": "One masked hacker per comic; the unbuyable freelance hacker is a contact who hides behind a block of static, this one is loud crew.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "netrunner_den",
@@ -5065,7 +5082,7 @@
         "back-alley chop-doc who upsells every implant",
         "centuries-old trillionaire who refuses to die"
       ],
-      "avoid_redundancy": "One exoskeleton heavy per comic; the full-body cyborg merc is built for war, this one is a decent man in a borrowed frame.",
+      "avoid_redundancy": "One exoskeleton heavy per comic; the showboating corporate hunter is built for television, this one is a decent man in a borrowed frame.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "tower_extraction",
@@ -5645,61 +5662,60 @@
     },
     {
       "id": "N07",
-      "title": "The full-body cyborg merc who is more gun than man",
+      "title": "The showboating corporate hunter whose battlesuit has a gimmick for everything",
       "category": "world",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "street_samurai",
-        "corporate"
+        "media"
       ],
-      "core": "The corporation's most feared enforcer has replaced everything but a scrap of himself with towering chrome, sneers at anyone still made of meat, and is constantly inconvenienced by his own over-engineered body.",
-      "look": "Design recipe: a towering full-body cyborg seven feet tall, a heavy armoured frame with shoulders like a truck, a chrome helmet with a glowing visor slit over a scowling human jaw, one arm ending in a giant multi-barrel cannon and the other in a huge clawed hand. Invented paint: white and red, black and bronze, olive and chrome. Options: the chrome giant enforcer, a gang boss rebuilt as a heavy police robot, or a scrapyard merc made of mismatched heavy parts.",
-      "engine": "Arrogant, cold and contemptuous of flesh. The contradiction: the man who boasts that his body is perfect can't sit in chairs, sets off the metal detectors in his own tower and can't hold a coffee with a cannon for a hand. The running joke: he announces that nobody can stop him in panel one; in the last panel something small and ordinary does (a turnstile, a revolving door, a cat flap).",
-      "kit": "Armour, overwhelming strength, an arm cannon that blows doors off and flips cars, a terrifying reputation, and a corporate chequebook. Limits: heavy, slow on stairs, contemptuous of planning, and needs constant maintenance. Signature object: the giant cannon arm.",
+      "core": "The corporation's star hunter chases runaways across the city live on air in a themed battlesuit packed with tricks, is genuinely the best tracker money can buy, and cares a little more about the ratings than the catch.",
+      "look": "Design recipe: a broad, swaggering hunter in a bulky glossy battlesuit built around one stage theme, a stage magician's: a top-hat-shaped helmet with the visor flipped up over a showman's grin and a waxed moustache, a short spangled cape, white gloves and a big wand-shaped launcher that fires nets and smoke, with a flock of white dove-shaped drones and a camera drone circling him. Options: the stage-magician hunter, a hunter in a hockey-themed suit with a puck launcher, or a rodeo-themed hunter with a lasso that fires magnet cuffs.",
+      "engine": "Vain, theatrical and frighteningly good at the job. The contradiction: the deadliest hunter in the city would rather lose the target than lose the shot. The running joke: he corners the crew, then insists on redoing his entrance for the camera drone, and they escape during the drumroll; in the last panel his best trick is applauded by everyone but his boss.",
+      "kit": "A battlesuit full of gimmicks (nets, smoke, magnet cuffs, decoy doves), expert tracking, acrobatics, a live audience of millions, and a corporate sponsor. Limits: must perform every trick for the cameras, can't resist a dramatic pause, the gimmicks need a reset between acts, and he hates being upstaged. Signature object: the wand-shaped net launcher.",
       "variants": [
-        "Corporate chrome giant who has replaced almost everything human and sneers at anyone who hasn't",
-        "Gang boss rebuilt into the corporation's new heavy police robot who wants his old life back",
-        "Scrapyard merc who keeps bolting on weapons until he can't fit through his own door"
+        "Game-show hunter in a themed costume who chases runners through a walled-off city on live television",
+        "Corporate assassin in a showy disguise who keeps turning up at the worst moment",
+        "Retired star hunter dragged back for one last broadcast who refuses to wear the new suit"
       ],
       "anchors": [
         {
-          "series": "Cyberpunk (tabletop 2020); Cyberpunk 2077 (2020); Cyberpunk: Edgerunners (2022)",
+          "series": "The Running Man (1987)",
           "characters": [
-            "Adam Smasher"
+            "the stalkers (Subzero, Buzzsaw, Dynamo, Fireball)"
           ],
-          "connection": "A full-body-conversion mercenary employed by Arasaka, a towering cyborg with little humanity left, who rose to head of security.",
+          "connection": "Themed gladiatorial hunters, among them a hockey-themed stalker and an electricity-shooting one, who pursue runners through an abandoned zone of the city on a state broadcaster's game show.",
           "evidence_urls": [
-            "https://cyberpunk.fandom.com/wiki/Adam_Smasher"
+            "https://en.wikipedia.org/wiki/The_Running_Man_(1987_film)"
           ]
         },
         {
-          "series": "RoboCop 2 (1990)",
+          "series": "Johnny Mnemonic (1995 film)",
           "characters": [
-            "Cain",
-            "RoboCop 2"
+            "The Street Preacher"
           ],
-          "connection": "A crime lord whose brain is implanted in a new cyborg body for the RoboCop 2 project.",
+          "connection": "An assassin hired by the corporation's enforcer who keeps attacking the hero and his allies until the final fight.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/RoboCop_2"
+            "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)"
           ]
         }
       ],
-      "default_species": "cyborg",
+      "default_species": "human",
       "functions": [
         "damage",
         "frontline"
       ],
-      "signature_family": "full_body_chrome_merc",
+      "signature_family": "showboating_gimmick_hunter",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "rebuilt cyborg cop with a gadget in every limb",
-        "street kid who installs one implant too many",
-        "chrome-armed rock star who fights the corporations with power chords",
+        "grinning newscaster who reads every disaster with a dazzling smile",
+        "data courier with someone else's secrets stuffed in his head",
+        "pirate-TV punk who broadcasts from a battered bus",
         "mirrorshaded street samurai who settles every deal with a stare"
       ],
-      "avoid_redundancy": "One full-body chrome merc per comic; his cannon wrecks doors, cars and drones, never people, and he ends up stuck, not hurt.",
+      "avoid_redundancy": "One star hunter per comic; the suited system agent is relentless and grey, this one is loud and theatrical. His gimmicks net, cuff and smoke; nobody gets hurt and he ends up tangled in his own cape.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "tower_extraction",
@@ -5709,9 +5725,9 @@
         "ripperdoc_clinic"
       ],
       "identity_notes": {
-        "source_identity_pattern": "Male mercenary and criminal minds in full-body cyborg frames in both anchors",
-        "present_body_pattern": "Seven-foot full-body cyborg with a visor helmet over a human jaw and a cannon arm",
-        "casting_flexibility": "Any voice; keep the towering chrome frame, the cannon arm and the contempt for flesh."
+        "source_identity_pattern": "Male costumed hunters on a televised game show and a male corporate assassin in a preacher's guise",
+        "present_body_pattern": "Broad showman in a glossy themed battlesuit with a cape and a wand-shaped launcher",
+        "casting_flexibility": "Any gender and ethnicity; keep the stage theme, the camera drone, the gimmick launcher and the vanity."
       },
       "era": "retro"
     },
@@ -5924,31 +5940,30 @@
     },
     {
       "id": "N11",
-      "title": "The stern old section chief who shields his squad from the politicians",
+      "title": "The frazzled police chief who signs off on every wild plan and then clutches his stomach",
       "category": "world",
       "recurrence": "broad_pattern",
       "genre_lanes": [
         "cop"
       ],
-      "core": "The squad's elderly chief is small, stern and quiet, never raises his voice, and wins every fight with the politicians upstairs so his squad can win theirs on the street.",
-      "look": "Design recipe: a short elderly chief with a bald dome fringed in white hair, bushy white eyebrows and a stern frown, in an immaculate three-piece grey suit with a watch chain, leaning on a walking cane at the rear doors of an armoured squad van. Options: the small stern chief, a gruff commander of a convict squad with a leash beeper on his belt, or a tall gaunt ex-general in a long military coat who walks every raid. Drawn on the street, in the armory or at the van, never behind a desk.",
-      "engine": "Dry, unflappable and quietly fierce. The contradiction: the frailest man in the unit is the most dangerous political operator in the city, and he protects his squad by out-bluffing people far more powerful than he is. The running joke: he never raises his voice; he just says 'I see', and somewhere a minister resigns.",
-      "kit": "Political leverage, favours owed by everyone, intelligence, tactical judgement, and the authority to deploy the squad anywhere. Limits: physically frail, outranked on paper, always walking a tightrope, and he hates being thanked. Signature object: the walking cane.",
+      "core": "The squad's chief looks permanently on the edge of collapse, tearing at his last tufts of hair and swigging antacid, yet he signs off on every reckless plan, holds the line against the politicians and always gets his squad what they need.",
+      "look": "Design recipe: a stocky older chief with two wild tufts of white hair around a bald dome, a rumpled uniform coat with the tie yanked loose, a giant bottle of antacid in one fist and a battered megaphone in the other, standing at a police barricade with a smoking street behind. Options: the frazzled chief at the barricade, a stern commanding officer with the remote for his convict squad's collars, or a sleepy-looking captain in a fishing hat who is quietly running the whole operation. Drawn on the street, at the barricade and at the van, never indoors.",
+      "engine": "Gruff, harried and fiercely loyal. The contradiction: the man who looks least able to handle the job keeps the whole squad alive politically, and he backs every wild plan knowing exactly how it will end. The running joke: he says 'Fine. Do it.', flinches at every distant explosion and takes another swig of antacid, and in the last panel it turns out he got the permit.",
+      "kit": "Authority to deploy the squad anywhere, favours from every precinct, the remote for anything his squad wears, political nerve, and a megaphone that can stop traffic. Limits: a stomach that can't take collateral damage, outranked on paper, physically worn out, and he hates being thanked. Signature object: the giant bottle of antacid.",
       "variants": [
-        "Elderly section chief who bargains with prime ministers to keep his special unit alive",
-        "Gruff commander of a squad of convicts who keeps them on a tight leash and a long rope",
-        "Retired general who came back to run the counter-cyber unit and walks every raid with a cane"
+        "Police chief whose stomach flares every time his armoured squad flattens another block",
+        "Stern commanding officer of a convict squad who keeps one hand near the collar remote",
+        "Sleepy-looking captain who seems apathetic and is quietly the sharpest political operator in the force"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell (manga; 1995 film; Stand Alone Complex)",
+          "series": "Dominion Tank Police (manga 1985; OVA 1988)",
           "characters": [
-            "Daisuke Aramaki"
+            "the Chief"
           ],
-          "connection": "The elderly Section Chief of Public Security Section 9, who uses his political connections and bargains with the prime minister to keep the unit alive.",
+          "connection": "The chief of police, prone to tearing out what little hair he has left, whose chronic ulcer acts up whenever the Tank Police cause too much collateral damage.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Daisuke_Aramaki",
-            "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+            "https://en.wikipedia.org/wiki/Dominion_(manga)"
           ]
         },
         {
@@ -5956,9 +5971,19 @@
           "characters": [
             "Juzo Hasegawa"
           ],
-          "connection": "The Cyber Police commanding officer under whom three convicts work cases to earn reductions in their sentences.",
+          "connection": "The stern commanding officer of the Cyber Police, who can detonate his convict officers' collars remotely.",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808"
+          ]
+        },
+        {
+          "series": "Mobile Police Patlabor (1988 on)",
+          "characters": [
+            "Kiichi Goto"
+          ],
+          "connection": "The captain of Division 2, who seems laid back, even apathetic, but is an extremely capable and politically savvy officer keeping his ragtag subordinates in line.",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Patlabor_characters"
           ]
         }
       ],
@@ -5967,17 +5992,17 @@
         "control",
         "support"
       ],
-      "signature_family": "stern_old_section_chief",
+      "signature_family": "frazzled_squad_chief",
       "premise_cost": 0,
       "age_presentation": "older adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
+        "rookie cop with department gear bigger than she is",
         "convict cop working off his sentence on a short leash",
-        "hulking cyborg partner with lens eyes and a soft spot for strays",
-        "one plain human on a squad of cyborgs"
+        "outgunned patrol cop who always arrives just after the fight",
+        "elite agent from the sealed upper city who has never survived a day down here"
       ],
-      "avoid_redundancy": "One chief per comic; draw him on the street, in the armory or at the van door, never behind a desk, in a briefing room or over paperwork.",
+      "avoid_redundancy": "One chief per comic; draw him on the street, at the barricade or at the van door, never indoors behind furniture.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "cyber_cop_precinct",
@@ -5986,49 +6011,49 @@
         "android_hunt"
       ],
       "identity_notes": {
-        "source_identity_pattern": "An elderly male section chief and a male commanding officer of a convict squad",
-        "present_body_pattern": "Short elderly chief in a three-piece suit with a cane",
-        "casting_flexibility": "Any gender and ethnicity; keep the age, the immaculate suit, the cane and the dry 'I see'."
+        "source_identity_pattern": "An older police chief, a stern convict-squad commander and a laid-back captain, all men",
+        "present_body_pattern": "Stocky older chief with wild white tufts, a rumpled coat, antacid and a megaphone",
+        "casting_flexibility": "Any gender and ethnicity; keep the age, the frazzle, the antacid and the loyalty."
       },
       "era": "anime"
     },
     {
       "id": "N12",
-      "title": "The masked mind hacker who pastes his emblem over every camera",
+      "title": "The legendary freelance hacker who won't touch money, only rare old hardware",
       "category": "world",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
-        "netrunner",
-        "ai"
+        "netrunner"
       ],
-      "core": "A legendary hacker nobody has ever seen hijacks every camera, screen and cybernetic eye in a crowd at once and pastes a giant animated logo over his own face, so the whole city sees the same winking emblem and nobody sees him.",
-      "look": "Design recipe: a slight figure in a baseball cap and a plain hoodie whose face is completely covered by a giant animated logo floating in front of it, a bold circular emblem with a cartoon face and a ring of scrolling text around the rim, repeated on every screen behind. Invent the emblem: a winking crescent moon in headphones, a sleepy cat, a grinning paper plane. Options: the logo-faced hacker in a crowd, a bodiless program that speaks through a borrowed white android shell, or a crowd of copycats all wearing the same logo.",
-      "engine": "Idealistic, playful and maddeningly elusive. The contradiction: the most famous face in the city is a logo, and the person behind it just wants people to look at the truth instead of at him. The running joke: everyone in the crowd sees the logo pasted over his face, so it shows up somewhere different in every panel, and he has been standing next to the hero the whole time.",
-      "kit": "Hijacking every camera, screen and cybernetic eye in sight in real time, editing himself out of people's vision, broadcasting manifestos, and leaving no trace. Limits: physically ordinary, works alone, obsessed with a single cause, and can't resist quoting his favourite book. Signature object: the floating logo.",
+      "core": "The city's most feared hacker works out of a cramped flat full of antique machines, takes only the jobs he finds interesting, refuses every payment in cash, and will crack a corporate fortress for one rare vintage circuit board.",
+      "look": "Design recipe: a lanky, sleepy-eyed adult with messy hair, a stretched-out cardigan over a faded T-shirt and slippers, cradling an antique brick-sized phone in one hand, among towers of beige antique computers and boxes of old parts. On every screen that shows him, his face is a big square block of glitching static. Options: slipper-wearing freelance hacker, rich tech whiz who turns down a satellite as a birthday present, or a legend of the net who only ever appears as the block of static.",
+      "engine": "Quiet, unhurried and unbuyable: corporations offer fortunes and he yawns; someone mentions an obsolete sound chip and he is already typing. The contradiction: the most powerful hacker in the city cannot be hired with money. The joke: he beats a rival's supercomputer one-handed on a phone older than the crew's youngest member, then haggles for an hour over which vintage keyboard he gets paid in.",
+      "kit": "Breaking into anything with a screen, running a whole job from an antique phone without looking at it, rebuilding old machines from scrap, and erasing himself from every camera. Limits: only takes jobs that interest him, can't be rushed, won't leave the flat without his slippers, and his payment demands are absurdly specific. Signature object: the brick-sized antique phone.",
       "variants": [
-        "Logo-faced hacker who edits himself out of every eye in the room",
-        "Program born in the net that asks for political asylum inside a borrowed body",
-        "Copycat hackers who all wear the same logo and can't agree who started it"
+        "Freelance super-hacker who refuses money and works for rare vintage hardware",
+        "Wealthy tech whiz who turns down a satellite for her birthday and hacks for the fun of it",
+        "Legend of the net who only ever appears on screens as a block of static"
       ],
       "anchors": [
         {
-          "series": "Ghost in the Shell: Stand Alone Complex (2002)",
+          "series": "Battle Programmer Shirase (2003)",
           "characters": [
-            "The Laughing Man"
+            "Akira Shirase"
           ],
-          "connection": "A hacker known only by his animated logo, a smiling figure in a cap circled by a quoted line, who can hijack multiple video streams and edit his own image out of people's cybernetic eyes in real time.",
+          "connection": "A world-famous rogue programmer, a genius at hacking and security who doesn't work for money, though he will occasionally work for rare computer hardware; he beats a superhacker's stolen supercomputer with an outdated phone, one-handed.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Laughing_Man"
+            "https://en.wikipedia.org/wiki/Battle_Programmer_Shirase",
+            "https://allthetropes.org/wiki/Battle_Programmer_Shirase"
           ]
         },
         {
-          "series": "Ghost in the Shell (1995 film)",
+          "series": "Burn-Up W (1996 OVA)",
           "characters": [
-            "The Puppet Master (Project 2501)"
+            "Lilica Ebett"
           ],
-          "connection": "An AI program that hacks people's minds and later takes over a cyborg body to seek asylum.",
+          "connection": "The reckless police team's tech expert, daughter of a very wealthy businessman, who refuses a space satellite as a birthday gift and runs the team's computer support.",
           "evidence_urls": [
-            "https://ghostintheshell.fandom.com/wiki/Puppet_Master"
+            "https://en.wikipedia.org/wiki/Burn-Up_W"
           ]
         }
       ],
@@ -6037,17 +6062,17 @@
         "tech",
         "control"
       ],
-      "signature_family": "logo_masked_mind_hacker",
+      "signature_family": "unbuyable_vintage_hacker",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "cyborg major who leads the counter-cyber squad",
-        "quiet girl who lives half inside the network",
-        "one plain human on a squad of cyborgs",
-        "serene mastermind who quotes old books while the city panics"
+        "hacker who is always planning the exit",
+        "teenage hacker who broke into the wrong system",
+        "shy teen whose online double is everything they're not",
+        "AI songstress who has to save the future between shows"
       ],
-      "avoid_redundancy": "One masked mind hacker per comic; the masked hacker with a mood visor is loud crew, this one is the elusive mystery. His emblem is always invented, never a copy.",
+      "avoid_redundancy": "One unbuyable hacker per comic; the cool-headed hacker ace and the masked hacker with a mood visor are crew, this one is a contact who has to be persuaded with the right antique. His static-block face is invented, never a logo.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ai_awakening",
@@ -6055,48 +6080,49 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A young male hacker known only by his logo and a genderless AI program",
-        "present_body_pattern": "Slight figure in a cap and hoodie whose face is hidden by a giant floating circular logo",
-        "casting_flexibility": "Any gender and body; keep the cap, the floating logo over the face and the ring of scrolling text."
+        "source_identity_pattern": "A quiet male freelance programmer and a wealthy young woman tech expert",
+        "present_body_pattern": "Lanky sleepy adult in a cardigan and slippers with an antique brick phone",
+        "casting_flexibility": "Any gender and ethnicity; keep the antique phone, the slippers, the static-block face on screens and the refusal of money."
       },
       "era": "anime"
     },
     {
       "id": "N13",
-      "title": "The serene mastermind who quotes old books while the city panics",
+      "title": "The calm syndicate chairman who swears the city itself tells him what to do",
       "category": "world",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
-        "gang"
+        "gang",
+        "fixer"
       ],
-      "core": "A calm mastermind the city's scanners can't flag strolls through the chaos he started, reading a battered old book, quoting it to the people chasing him, and asking whether any of them have ever made a choice of their own.",
-      "look": "Design recipe: a tall, serene adult in a long white high-collared coat, an old cloth-bound book open in one hand with a finger marking the page, perched on a rooftop ledge above a street full of sirens. Hair options: a long dark ponytail, a close grey crop, or a shaved head. Options: the book-quoting mastermind, a scarred revolutionary who speaks for a crowd of refugees, or a polite cult founder in a cardigan.",
-      "engine": "Soft-spoken, curious and unshakeably calm. The contradiction: the man causing the panic is the only person in the city who isn't panicking, and he is genuinely interested in the people hunting him. The running joke: every confrontation turns into a book club; he quotes an old novel, the cop quotes a different one back, and he is delighted.",
-      "kit": "Manipulation, planning ten moves ahead, recruiting the disaffected, a calm the crime scanners can't read, and a whole library in his head. Limits: no army of his own, needs others to act for him, fixated on one adversary, and he can't resist a good conversation. Signature object: the old cloth-bound book.",
+      "core": "The chairman of the syndicate that runs the lower city is a calm, formidable man who keeps a fragile peace between the gangs with diplomacy and a fearsome reputation, and makes every big decision by listening to what he calls the voice of the city.",
+      "look": "Design recipe: a broad, composed older adult with a silver-streaked swept-back mane and a neat grey beard, in a long dark formal coat over a sharp suit, eyes closed, one ear pressed to a humming iron lamp post while bodyguards wait with umbrellas. Options: the listening chairman on a rain-wet corner, a slum mob boss who fixes fights and forges papers from the back of a noodle bar, or an old gang patriarch who settles turf disputes by listening to the drains.",
+      "engine": "Calm, courteous and absolutely in charge: rival bosses shout, he listens to a lamp post. The contradiction: the most practical man in the underworld takes orders from a city nobody else can hear, and it is usually right. The joke: he halts a gang war mid-sentence to press his ear to a humming junction box, announces 'the city says no', and in the last panel the hum turns out to be something real (a waking machine, a failing power grid, a leak in the pipes) that only he noticed.",
+      "kit": "Diplomacy between warring factions, a reputation that stops fights, hand-to-hand skill he rarely needs, forged papers and fixed favours on request, and an uncanny ear for the city's hum. Limits: bound by his own code, distrusted by revolutionaries and corporations alike, outnumbered by younger hotheads, and he won't act until the city 'speaks'. Signature object: the ear pressed to a humming lamp post.",
       "variants": [
-        "Serene mastermind the city's crime scanners can't flag, quoting old books at his pursuers",
-        "Revolutionary who speaks for a crowd of refugees and wants to lift them all into the net",
-        "Polite cult founder who answers every accusation with a page number"
+        "Syndicate chairman of a crumbling underground city who claims the city's voice speaks into his mind",
+        "Slum mob boss who fixes fights and forges citizen papers for a price",
+        "Old gang patriarch who settles every turf dispute by listening to the drains"
       ],
       "anchors": [
         {
-          "series": "Psycho-Pass (2012)",
+          "series": "Texhnolyze (2003)",
           "characters": [
-            "Shogo Makishima"
+            "Keigo Onishi"
           ],
-          "connection": "A criminal mastermind who works through others, enjoys dystopian literature and Shakespeare, and is often seen reading and quoting these works.",
+          "connection": "Chairman of the crime syndicate that rules the underground city, who claims to hear 'the voice of the city' speak into his mind; a confident man skilled in both combat and diplomacy who tries to keep the peace with a revolutionary faction.",
           "evidence_urls": [
-            "https://psychopass.fandom.com/wiki/Shogo_Makishima"
+            "https://en.wikipedia.org/wiki/Texhnolyze"
           ]
         },
         {
-          "series": "Ghost in the Shell: S.A.C. 2nd GIG (2004)",
+          "series": "Megalobox (2018)",
           "characters": [
-            "Hideo Kuze"
+            "Fujimaki"
           ],
-          "connection": "An architect and former soldier of the Individual Eleven who comes to speak for the refugees, Section 9's second great adversary.",
+          "connection": "A slum mob boss who sets up fixed fights and helps the hero acquire a forged citizen ID to enter the official tournament.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters"
+            "https://en.wikipedia.org/wiki/Megalobox"
           ]
         }
       ],
@@ -6105,17 +6131,17 @@
         "control",
         "social"
       ],
-      "signature_family": "serene_book_quoting_mastermind",
+      "signature_family": "city_listening_chairman",
       "premise_cost": 0,
-      "age_presentation": "adult original design",
+      "age_presentation": "older adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "rookie cop with a department weapon bigger than she is",
-        "convict cop working off his sentence on a short leash",
-        "cyborg major who leads the counter-cyber squad",
-        "masked mind hacker who pastes his emblem over every camera"
+        "slum street fighter who keeps buying one upgrade too many",
+        "ordinary bystander who bluffs her way into an elite criminal crew",
+        "slick fixer with a promise of the big score",
+        "hulking brawler who only fights opponents worth fighting"
       ],
-      "avoid_redundancy": "One mastermind per comic; he is caught, outwitted or left mid-sentence, and the chaos he sparks never hurts anyone on the page.",
+      "avoid_redundancy": "One syndicate chairman per comic; the gang queen and the chrome gang boss run one block by force, he keeps a whole city's peace by talking. His world stays bloodless on the page: deals, stares and listening.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ai_awakening",
@@ -6124,9 +6150,9 @@
         "pirate_broadcast"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A male criminal mastermind and a male revolutionary",
-        "present_body_pattern": "Tall serene adult in a long white high-collared coat with an old book",
-        "casting_flexibility": "Any gender and ethnicity; keep the serenity, the coat and the quoted book."
+        "source_identity_pattern": "A male syndicate chairman of an underground city and a male slum mob boss",
+        "present_body_pattern": "Composed older boss in a long formal coat, ear to a humming lamp post",
+        "casting_flexibility": "Any gender and ethnicity; keep the age, the calm, the formal coat and the listening."
       },
       "era": "anime"
     },
@@ -6181,10 +6207,10 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "scrapyard cyborg girl with a warrior's body and a kid's heart",
-        "kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
         "arena racing champion on rocket-skate legs",
-        "street kid who installs one implant too many"
+        "slum street fighter who keeps buying one upgrade too many"
       ],
       "avoid_redundancy": "One vain rival per comic; his blade cuts cables, doors and drones, never people, and he always leaves swearing revenge, never hurt.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -6203,41 +6229,40 @@
     },
     {
       "id": "N15",
-      "title": "The giggling mad scientist who rebuilds things to see what happens",
+      "title": "The cheerful mad scientist who upgrades everything without asking",
       "category": "world",
       "recurrence": "recognizable_subtype",
       "genre_lanes": [
         "corporate"
       ],
-      "core": "A cheerfully amoral genius in a stained lab coat rebuilds bodies, brains and broken machines just to see what happens, giggles through every catastrophe, and stops mid-experiment for dessert.",
-      "look": "Design recipe: a lanky scientist with wild hair in an invented colour, enormous round goggles and a huge delighted grin, a stained lab coat with too many pockets, a dessert in one hand and the other on a big lever, in a lab of bubbling tanks and half-built robots. Options: the giggling dessert-loving genius, a moustached robot-builder who sends a new robot after the hero every week, or a nano-scientist floating about the lab on a hover chair.",
-      "engine": "Delighted, curious and utterly without malice or conscience. The contradiction: the most dangerous mind in the city treats every disaster as an interesting result, and only gets cross when someone interrupts his snack. The running joke: whatever goes wrong, he claps and cries 'fascinating!', then rebuilds it with an extra arm.",
-      "kit": "Cyber-surgery, nanotechnology, robot-building, reviving the broken, and a lab full of strange prototypes. Limits: no ethics, no attention span, no sense of consequences, and his experiments always escape. Signature object: the dessert and the big lever.",
+      "core": "A cheerfully amoral genius rebuilds machines, gadgets and anyone who wanders into his lab with improvements nobody asked for, is thrilled when they backfire, and is always one prototype away from his masterpiece.",
+      "look": "Design recipe: a tall, stooped scientist with a wild grey mop, a big magnifying visor on a headband, a scorch-marked lab coat with rolled sleeves and a giant multi-tool wrench, followed by a waddling line of small half-finished robots like ducklings, in a lab of sparking benches and spare parts. Options: the duckling-robot tinkerer, a rogue scientist secretly building a robot girl for a tyrant, or a creator who shows up to bolt wings onto the android he built years ago.",
+      "engine": "Delighted, curious and utterly without malice or caution. The contradiction: the most brilliant engineer in the city has never once finished something without adding one more feature. The running joke: whatever he touches comes back with an upgrade (the getaway car sings, the door now has opinions, the drone can do taxes), he claps and cries 'fascinating!', and the useless extra feature saves the day in the last panel.",
+      "kit": "Robot-building, cyber-surgery, rebuilding anything from scrap overnight, and a lab full of half-finished prototypes. Limits: no sense of consequences, no attention span, can't leave a working machine alone, and his creations always wander off. Signature object: the line of half-finished duckling robots.",
       "variants": [
-        "Giggling nanotech genius who rebuilds fighters to see whether they can overcome their fate",
-        "Moustached robot-builder who sends a new robot after the hero every week",
+        "Rogue scientist secretly hired to build the most advanced robot in the city",
+        "Creator who reappears to bolt wings and cannons onto the android he built, without asking her first",
         "Lab-coated genius who upgrades the crew's gear without asking and won't say what the red button does"
       ],
       "anchors": [
         {
-          "series": "Battle Angel Alita (1990 manga)",
+          "series": "Armitage III (1995 OVA)",
           "characters": [
-            "Desty Nova"
+            "Dr. Asakura"
           ],
-          "connection": "A mad scientist specialising in nanotechnology who saves and resurrects people (Makaku, Jashugan, Ido, Alita) to see if they can overcome their karma, and is shown enjoying flan.",
+          "connection": "The creator of the most human-like androids, who has lost his mind to dreams of building a further generation and deactivates his creation so he can install angelic wings and particle cannons on her chassis.",
           "evidence_urls": [
-            "https://battleangel.fandom.com/wiki/Desty_Nova",
-            "https://en.wikipedia.org/wiki/List_of_Battle_Angel_Alita_characters"
+            "https://en.wikipedia.org/wiki/Armitage_III"
           ]
         },
         {
-          "series": "Mega Man (1987 on)",
+          "series": "Metropolis (2001 film)",
           "characters": [
-            "Dr. Wily"
+            "Dr. Laughton"
           ],
-          "connection": "The scientist who reprogrammed the original Robot Masters to take over the world and keeps returning with new robots, known for wiggling his eyebrows in cutscenes.",
+          "connection": "A rogue scientist wanted by the law, secretly hired by the city's most powerful man to build an advanced robot girl in his laboratory.",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Dr._Wily"
+            "https://en.wikipedia.org/wiki/Metropolis_(2001_film)"
           ]
         }
       ],
@@ -6246,17 +6271,17 @@
         "tech",
         "support"
       ],
-      "signature_family": "giggling_mad_scientist",
+      "signature_family": "upgrade_happy_mad_scientist",
       "premise_cost": 0,
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "scrapyard cyborg girl with a warrior's body and a kid's heart",
-        "kindly cyber-surgeon who rebuilds strays and hunts bounties at night",
-        "arena racing champion on rocket-skate legs",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
+        "soft-spoken cyber-surgeon whose free limbs are all prototypes",
+        "child android who copies every grown-up",
         "android maker with a god complex in a temple-like penthouse"
       ],
-      "avoid_redundancy": "One mad scientist per comic; the android maker is grand and cold, this one is giggly and curious. His experiments go wrong in funny ways, never with anyone hurt.",
+      "avoid_redundancy": "One mad scientist per comic; the android maker is grand and cold, this one is cheerful and can't stop tinkering. His upgrades go wrong in funny ways, never with anyone hurt.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "ripperdoc_clinic",
@@ -6264,9 +6289,9 @@
         "ai_awakening"
       ],
       "identity_notes": {
-        "source_identity_pattern": "A male nanotech scientist and a male robot-building scientist",
-        "present_body_pattern": "Lanky scientist in a stained lab coat with huge goggles and a dessert",
-        "casting_flexibility": "Any gender, age and ethnicity; keep the goggles, the giggle, the lab coat and the dessert."
+        "source_identity_pattern": "A male android creator who loses his mind and a male rogue scientist building a robot girl",
+        "present_body_pattern": "Tall stooped scientist in a scorched lab coat with a magnifying visor and a line of duckling robots",
+        "casting_flexibility": "Any gender, age and ethnicity; keep the visor, the wrench, the scorched coat and the duckling robots."
       },
       "era": "anime"
     },
@@ -6320,9 +6345,9 @@
       "age_presentation": "young adult original design; a teen gang variant must be stated and stays nonromantic",
       "romance_default": "off",
       "pairs_well": [
-        "teen biker gang captain on the oversized capsule bike",
-        "pal whose secret psychic power keeps bulging out of control",
-        "resistance runner who keeps pulling the hero out of trouble",
+        "teen biker who ended up with a prototype bike the whole city wants back",
+        "pal whose secret psychic power keeps leaking out",
+        "shrine keeper who wards off glitches with paper talismans",
         "helmeted street judge who sentences on the spot"
       ],
       "avoid_redundancy": "One clown gang per comic (the pack counts as one); comic combat only: confetti, foam, horns and crashes into piles of bin bags.",
@@ -6401,7 +6426,7 @@
       "age_presentation": "adult-presenting synthetic original design",
       "romance_default": "off",
       "pairs_well": [
-        "rookie cop with a department weapon bigger than she is",
+        "rookie cop with department gear bigger than she is",
         "custom police tank its rookie loves like a pet",
         "convict cop working off his sentence on a short leash",
         "trench-coated android hunter working the rain"
@@ -6472,9 +6497,9 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "scrapyard cyborg girl with a warrior's body and a kid's heart",
+        "cheerful girl rebuilt in a war machine's body far too big for her",
         "vain bounty-hunting rival with an oversized blade arm",
-        "giggling mad scientist who rebuilds things to see what happens",
+        "cheerful mad scientist who upgrades everything without asking",
         "pirate-TV punk who broadcasts from a battered bus"
       ],
       "avoid_redundancy": "One arena champion per comic; the race is rough but nobody is hurt: racers crash into foam walls and get up waving.",
@@ -6543,7 +6568,7 @@
       "romance_default": "off",
       "pairs_well": [
         "cyber-ninja who climbs the megatower alone",
-        "quiet girl who lives half inside the network",
+        "shy teen whose online double is everything they're not",
         "burned-out console cowboy who only feels alive jacked in",
         "megalomaniac AI with a giant glitching face"
       ],
@@ -6752,10 +6777,10 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "street kid who installs one implant too many",
+        "slum street fighter who keeps buying one upgrade too many",
         "merc sharing a head with a second, louder mind",
         "shape-shifting robot mouse that becomes any tool",
-        "pint-sized brawler with a giant arm-cannon and a bigger mouth"
+        "loudmouth gunner who always wants a bigger launcher"
       ],
       "avoid_redundancy": "One chop-doc per comic; the kindly cyber-surgeon gives it away, this one sells it. Surgery stays off-panel: no gore, just the chair and the menu.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
@@ -7133,7 +7158,7 @@
       "age_presentation": "adult original design",
       "romance_default": "off",
       "pairs_well": [
-        "street kid who installs one implant too many",
+        "slum street fighter who keeps buying one upgrade too many",
         "merc sharing a head with a second, louder mind",
         "helmeted street judge who sentences on the spot",
         "big-hearted partner who's sure this job is the big one"
@@ -7279,7 +7304,7 @@
         "augmented agent with blade arms who hates every upgrade",
         "rooftop free-runner courier who never touches the street"
       ],
-      "avoid_redundancy": "One corporate enforcer per comic; the full-body chrome merc is brute force, this one is precise and proud. She is beaten by being outwitted and left fuming, never hurt.",
+      "avoid_redundancy": "One corporate enforcer per comic; the showboating corporate hunter is pure spectacle, this one is precise and proud. She is beaten by being outwitted and left fuming, never hurt.",
       "design_status": "Original composite recipe; source anchors substantiate only their stated connections.",
       "preset_eligibility": [
         "tower_extraction",
@@ -8079,7 +8104,7 @@
       "N26"
     ],
     "mechanism_rule": "The lead establishes the one premise mechanism (a simulated world, an online double, a second mind in the head, diving into memories, street magic, psychic power, telepathy). Cyberware, hacking, cyberspace, androids, AIs, drones and robots are ordinary in this genre and are not extra mechanisms.",
-    "machine_rule": "Signature non-person designs are cast like characters: the machine_ids are a rogue AI speaking through borrowed faces, a stuttering TV-host AI, an enforcement walker, a cybernetic guard dog, a spider-legged think-tank, a custom police tank, a shape-shifting tool mouse, a helper drone, a vending AI, an AI taxi, a megalomaniac AI face, wall-climbing security sentinels, a hologram hotel host and a holographic billboard. Each nods to its design family with one or two signature cues (a big walker with gun-arms and a dumb voice, a spider tank with a giggle) in invented colours, never one property's exact machine, name or colour scheme. The supporting-cast pass gives each the function 'machine' and age_presentation 'nonhuman machine; nonromantic'. Androids and AIs that look human are people, not machines.",
+    "machine_rule": "Signature non-person designs are cast like characters: the machine_ids are a rogue AI speaking through borrowed faces, a stuttering TV-host AI, an enforcement walker, a cybernetic guard dog, a curious spider-legged robot, a custom police tank, a shape-shifting tool mouse, a helper drone, a vending AI, an AI taxi, a megalomaniac AI face, wall-climbing security sentinels, a hologram hotel host and a holographic billboard. Each nods to its design family with one or two signature cues (a big walker with gun-arms and a dumb voice, a spider robot full of questions) in invented colours, never one property's exact machine, name or colour scheme. The supporting-cast pass gives each the function 'machine' and age_presentation 'nonhuman machine; nonromantic'. Androids and AIs that look human are people, not machines.",
     "rules_are": "Editorial defaults except identity, relationship, declared dependencies and consistency checks. Weights and caps are design choices, not measured genre frequencies.",
     "machine_ids": [
       "P03",

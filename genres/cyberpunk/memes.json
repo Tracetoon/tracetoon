@@ -18,10 +18,10 @@
       "M07",
       "M14",
       "M21",
-      "M12",
       "M26",
       "P13",
-      "P21"
+      "P21",
+      "M04"
     ],
     "priority": 97
   },
@@ -66,10 +66,10 @@
       "url": "https://en.wikiquote.org/wiki/Blade_Runner"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M06",
       "M07",
       "M14",
@@ -96,10 +96,10 @@
       "M26",
       "P13",
       "P21",
+      "M04",
       "M01",
       "M03",
-      "M05",
-      "M10"
+      "M05"
     ],
     "priority": 92
   },
@@ -118,10 +118,10 @@
       "url": "https://en.wikipedia.org/wiki/Blade_Runner"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M06",
       "M07",
       "M14",
@@ -151,6 +151,7 @@
       "M21",
       "P12",
       "P24",
+      "N04",
       "N17",
       "N23"
     ],
@@ -197,17 +198,14 @@
       "url": "https://en.wikiquote.org/wiki/RoboCop"
     },
     "suits": [
-      "M12",
+      "P16",
       "M26",
       "P13",
       "P21",
+      "M04",
       "N27",
       "M13",
-      "M18",
-      "M20",
-      "N06",
-      "N16",
-      "N30"
+      "M18"
     ],
     "priority": 93
   },
@@ -227,11 +225,12 @@
     },
     "suits": [
       "P34",
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
       "N28",
+      "N04",
       "N24"
     ],
     "priority": 94
@@ -251,11 +250,13 @@
       "url": "https://en.wikipedia.org/wiki/ED-209"
     },
     "suits": [
+      "P15",
+      "M17",
       "P34",
-      "M12",
       "M26",
       "P13",
-      "P21"
+      "P21",
+      "M04"
     ],
     "priority": 85
   },
@@ -274,12 +275,15 @@
       "url": "https://en.wikipedia.org/wiki/RoboCop_(character)"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "N28",
-      "N13"
+      "P05",
+      "P17",
+      "N11",
+      "N29"
     ],
     "priority": 86
   },
@@ -332,7 +336,8 @@
       "N28",
       "P25",
       "N05",
-      "N10"
+      "N10",
+      "N24"
     ],
     "priority": 70
   },
@@ -397,13 +402,14 @@
       "url": "https://en.wikiquote.org/wiki/William_Gibson"
     },
     "suits": [
+      "N13",
+      "P21",
       "M03",
       "M11",
       "M20",
       "M25",
       "M01",
-      "M05",
-      "M10"
+      "M05"
     ],
     "priority": 82
   },
@@ -448,6 +454,7 @@
       "url": "https://en.wikipedia.org/wiki/Neuromancer"
     },
     "suits": [
+      "P27",
       "M01",
       "M03",
       "M05",
@@ -477,7 +484,8 @@
       "M10",
       "M11",
       "M20",
-      "M25"
+      "M25",
+      "N01"
     ],
     "priority": 80
   },
@@ -529,7 +537,9 @@
       "M11",
       "M20",
       "M25",
-      "N01"
+      "P06",
+      "P30",
+      "P32"
     ],
     "priority": 98
   },
@@ -576,9 +586,9 @@
       "M05",
       "M10",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "M15",
+      "M18"
     ],
     "priority": 92
   },
@@ -602,9 +612,9 @@
       "M05",
       "M10",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "M15",
+      "M18"
     ],
     "priority": 95
   },
@@ -630,7 +640,9 @@
       "M11",
       "M20",
       "M25",
-      "N01"
+      "P06",
+      "P30",
+      "P32"
     ],
     "priority": 96
   },
@@ -676,10 +688,10 @@
       "M03",
       "M05",
       "M10",
+      "M12",
       "M22",
       "N08",
-      "N02",
-      "N04"
+      "N02"
     ],
     "priority": 76
   },
@@ -698,12 +710,12 @@
       "url": "https://knowyourmeme.com/memes/noooo-put-me-back"
     },
     "suits": [
+      "M12",
       "M01",
       "M03",
       "M05",
       "M10",
-      "P34",
-      "P18"
+      "P34"
     ],
     "priority": 82
   },
@@ -749,9 +761,7 @@
       "M03",
       "M05",
       "M10",
-      "M24",
-      "P10",
-      "P19"
+      "P01"
     ],
     "priority": 84
   },
@@ -770,13 +780,11 @@
       "url": "https://en.wikiquote.org/wiki/Jurassic_Park_(film)"
     },
     "suits": [
+      "N12",
       "M01",
       "M03",
       "M05",
-      "M10",
-      "M24",
-      "P10",
-      "P19"
+      "M10"
     ],
     "priority": 82
   },
@@ -796,15 +804,13 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "N27",
       "M13",
-      "M18",
       "M20",
-      "P38",
-      "N07"
+      "M01"
     ],
     "priority": 80
   },
@@ -828,9 +834,9 @@
       "M05",
       "M10",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "M15",
+      "M18"
     ],
     "priority": 74
   },
@@ -849,14 +855,15 @@
       "url": "https://allthetropes.org/wiki/Shadowrun"
     },
     "suits": [
+      "N13",
+      "P20",
       "M03",
       "M11",
       "M20",
       "M25",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "N14"
     ],
     "requires": [
       "magic_in_cyberpunk"
@@ -878,14 +885,16 @@
       "url": "https://allthetropes.org/wiki/Shadowrun"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
       "M03",
       "M11",
       "M20",
-      "M25"
+      "M25",
+      "N13",
+      "N21"
     ],
     "priority": 80
   },
@@ -904,14 +913,15 @@
       "url": "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)"
     },
     "suits": [
+      "P20",
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "M01",
       "M03",
       "M05",
-      "M10"
+      "P14"
     ],
     "priority": 76
   },
@@ -930,11 +940,16 @@
       "url": "https://en.wikiquote.org/wiki/Judge_Dredd_(film)"
     },
     "suits": [
-      "M12",
+      "P16",
       "M26",
       "P13",
       "P21",
-      "N22"
+      "M04",
+      "M09",
+      "M19",
+      "P37",
+      "P40",
+      "N20"
     ],
     "priority": 92
   },
@@ -953,7 +968,6 @@
       "url": "https://en.wikipedia.org/wiki/Judge_Dredd"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
@@ -962,7 +976,6 @@
       "M19",
       "P05",
       "P11",
-      "P15",
       "P17",
       "P37",
       "P40",
@@ -991,9 +1004,9 @@
       "M05",
       "M10",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "M15",
+      "M18"
     ],
     "priority": 88
   },
@@ -1013,20 +1026,17 @@
     },
     "suits": [
       "P03",
-      "N28",
-      "N09",
-      "N13",
-      "N19"
+      "N28"
     ],
     "priority": 72
   },
   {
     "id": "cp-041",
     "name": "The bike slide",
-    "allusion": "A biker-gang leader brings his long, low red motorcycle to a sideways sliding stop, sparks spraying and the tail light smearing a red streak across the night ('Me braking hard when CI goes red').",
+    "allusion": "A biker-gang leader brings his long, low motorcycle to a sideways sliding stop, sparks spraying and the tail light smearing a streak across the night ('Me braking hard when CI goes red').",
     "cues": [
-      "A long, low red motorcycle skidding sideways away from the viewer",
-      "A bright red tail-light streak trailing behind it",
+      "A long, low motorcycle in the comic's own colours skidding sideways away from the viewer",
+      "A bright tail-light streak trailing behind it",
       "Sparks and road grit spraying from the tires"
     ],
     "series": "Akira",
@@ -1036,15 +1046,15 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "N27",
       "M13",
-      "M18",
       "M20",
-      "P38",
-      "N07"
+      "N06",
+      "N16",
+      "N30"
     ],
     "priority": 97
   },
@@ -1068,21 +1078,20 @@
       "M18",
       "M20",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "P20",
-      "P29",
-      "N14"
+      "N06",
+      "N16",
+      "N30"
     ],
     "priority": 90
   },
   {
     "id": "cp-043",
     "name": "The walk to the bike poster",
-    "allusion": "The famous poster pose: the gang leader, back to us in a red jacket, walks toward his bike while the title is spray-painted huge across a wall ('Me walking in on release day').",
+    "allusion": "The famous poster pose: the gang leader, back to us in his gang jacket, walks toward his bike while the title is spray-painted huge across a wall ('Me walking in on release day').",
     "cues": [
-      "A figure seen from behind in a red jacket walking toward a red motorbike",
+      "A figure seen from behind in a jacket with a big painted back emblem, walking toward a motorbike",
       "A giant spray-painted title dripping across a wall",
       "A ruined city skyline far behind"
     ],
@@ -1097,12 +1106,10 @@
       "M18",
       "M20",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "P20",
-      "P29",
-      "N14"
+      "P38",
+      "N07"
     ],
     "priority": 82
   },
@@ -1111,7 +1118,7 @@
     "name": "Twin ceramic rotor drives on each wheel!",
     "allusion": "The jealous best friend runs his hands over the leader's dream bike and reels off its spec sheet in reverent awe, every feature louder than the last ('Two hundred workers at twelve thousand requests a second!').",
     "cues": [
-      "A wiry teen crouched lovingly over a glossy red motorbike",
+      "A wiry teen crouched lovingly over a glossy motorbike",
       "Callout arrows pointing at wheels, brakes and engine",
       "The owner leaning on a wall, unimpressed"
     ],
@@ -1122,18 +1129,14 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "N27",
       "M13",
-      "M18",
       "M20",
-      "P20",
-      "P29",
       "P38",
-      "N07",
-      "N14"
+      "N07"
     ],
     "priority": 74
   },
@@ -1152,6 +1155,7 @@
       "url": "https://knowyourmeme.com/memes/leave-me-alone-akira"
     },
     "suits": [
+      "P22",
       "N27",
       "M13",
       "M18",
@@ -1159,10 +1163,7 @@
       "M06",
       "M07",
       "M14",
-      "M21",
-      "N06",
-      "N16",
-      "N30"
+      "N17"
     ],
     "requires": [
       "psychic_powers"
@@ -1172,11 +1173,11 @@
   {
     "id": "cp-046",
     "name": "The cool standing pose on the ledge",
-    "allusion": "The cyborg squad leader stands on a high ledge above the city, coat flaring, gazing down with total calm in the pose every fan redraws ('Me looking down at prod after the deploy').",
+    "allusion": "The squad leader stands on a high ledge above the city, coat flaring, gazing down with total calm in the pose every fan redraws ('Me looking down at prod after the deploy').",
     "cues": [
       "A lone figure in a long coat standing on a skyscraper edge",
       "A glittering night city far below",
-      "Wind whipping the coat and short hair"
+      "Wind whipping the coat"
     ],
     "series": "Ghost in the Shell: S.A.C. 2nd GIG",
     "evidence": {
@@ -1184,10 +1185,10 @@
       "url": "https://knowyourmeme.com/memes/ghost-in-the-shell-opening-parodies-gits-pose"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M06",
       "M07",
       "M14",
@@ -1210,10 +1211,10 @@
       "url": "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M06",
       "M07",
       "M14",
@@ -1224,11 +1225,11 @@
   {
     "id": "cp-048",
     "name": "The giggling spider tanks",
-    "allusion": "A squad's chatty, round-bodied spider tanks giggle in childlike voices, race each other and argue philosophy, and they are also terrifyingly good at their job ('The CI runners are debating whether they're alive again').",
+    "allusion": "A squad's chatty spider-legged robots giggle in childlike voices, race each other and argue philosophy, and they are also terrifyingly good at their job ('The CI runners are debating whether they're alive again').",
     "cues": [
-      "Round-bodied four-legged spider tanks with a big eye pod up front",
+      "Spider-legged robots in the comic's own shape and colours, chattering together",
       "Speech balloons full of giggles and question marks",
-      "A tough cyborg pouring oil for his favorite one"
+      "A tough cop pouring a can of oil for their favourite one"
     ],
     "series": "Ghost in the Shell: Stand Alone Complex",
     "evidence": {
@@ -1236,12 +1237,15 @@
       "url": "https://en.wikipedia.org/wiki/Tachikoma"
     },
     "suits": [
+      "P15",
       "P34",
       "P03",
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
+      "P11",
+      "P36",
       "N09",
       "N19"
     ],
@@ -1249,12 +1253,12 @@
   },
   {
     "id": "cp-049",
-    "name": "The smiling logo over every face",
-    "allusion": "A genius hacker hides in plain sight by pasting a smiling animated logo over his own face in every live camera feed and cyber-eye at once ('Who wrote this commit? The blame view just shows a smiley').",
+    "name": "The smiley sticker over every face",
+    "allusion": "A genius hacker hides in plain sight by pasting a grinning cartoon sticker over his own face in every live camera feed and cyber-eye at once ('Who wrote this commit? The blame view just shows a smiley').",
     "cues": [
-      "A crowd on a live TV feed with one face replaced by a grinning logo",
-      "Cyborg cops pointing at screens in alarm",
-      "The same logo spinning on every monitor"
+      "A crowd on a live TV feed with one face covered by a flat grinning cartoon sticker of the comic's own invention",
+      "Cops pointing at screens in alarm",
+      "The same sticker face on every monitor"
     ],
     "series": "Ghost in the Shell: Stand Alone Complex",
     "evidence": {
@@ -1266,10 +1270,10 @@
       "M03",
       "M05",
       "M10",
-      "M12",
       "M26",
       "P13",
-      "P21"
+      "P21",
+      "M04"
     ],
     "priority": 86
   },
@@ -1293,10 +1297,9 @@
       "M14",
       "M21",
       "P03",
-      "P12",
-      "P24",
-      "N17",
-      "N23"
+      "M27",
+      "M31",
+      "P26"
     ],
     "priority": 84
   },
@@ -1305,7 +1308,7 @@
     "name": "Your effort to remain what you are",
     "allusion": "A newly awakened network intelligence calmly tells the cyborg that her effort to remain what she is, is exactly what limits her ('Your effort to remain on version two is what limits you').",
     "cues": [
-      "A cracked mannequin-like body hooked to cables on a lab table",
+      "A glowing machine voice speaking from a cable-strung terminal on a lab table",
       "A cyborg kneeling beside it, listening",
       "Wire diagrams glowing around the two of them"
     ],
@@ -1320,20 +1323,19 @@
       "M07",
       "M14",
       "M21",
-      "P12",
-      "P24",
-      "N17",
-      "N23"
+      "M27",
+      "M31",
+      "P26"
     ],
     "priority": 74
   },
   {
     "id": "cp-052",
-    "name": "The cyborg brute who dotes on his basset hound",
-    "allusion": "The hulking, chain-smoking cyborg with camera-lens eyes is the toughest man on the squad, and he goes home to fuss over his droopy basset hound like a doting grandfather ('Tears down prod bugs all day; asks the intern if the cat photos channel is still going').",
+    "name": "The cyborg brute who dotes on his old dog",
+    "allusion": "The hulking cyborg is the toughest man on the squad, and he goes home to fuss over his droopy old dog like a doting grandfather ('Tears down prod bugs all day; asks the intern if the cat photos channel is still going').",
     "cues": [
-      "A huge cyborg with round lens eyes kneeling in a tiny kitchen",
-      "A droopy-eared basset hound eating from a bowl",
+      "A huge cyborg kneeling in a tiny kitchen",
+      "A droopy-eared old dog eating from a bowl",
       "A row of cans of premium dog food on the shelf"
     ],
     "series": "Ghost in the Shell",
@@ -1342,10 +1344,11 @@
       "url": "https://en.wikipedia.org/wiki/Batou"
     },
     "suits": [
-      "M12",
+      "P14",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M02",
       "M14",
       "M15"
@@ -1367,6 +1370,7 @@
       "url": "https://knowyourmeme.com/memes/subcultures/name-%E2%86%92-serial-experiments-lain"
     },
     "suits": [
+      "P27",
       "M01",
       "M03",
       "M05",
@@ -1378,9 +1382,9 @@
   {
     "id": "cp-054",
     "name": "Let's all love her",
-    "allusion": "Fans everywhere post one cheerful chant under every image of the quiet, bear-hooded netrunner girl: 'Let's all love her!' ('Let's all love the new CI runner!').",
+    "allusion": "Fans everywhere post one cheerful chant under every image of the quiet hacker girl: 'Let's all love her!' ('Let's all love the new CI runner!').",
     "cues": [
-      "A shy girl in a bear-eared hood in front of glowing monitors",
+      "A shy girl in an oversized hoodie in front of glowing monitors",
       "A chorus of chat bubbles repeating the same cheerful line",
       "CRT screens and cables framing the panel"
     ],
@@ -1390,13 +1394,14 @@
       "url": "https://knowyourmeme.com/memes/subcultures/name-%E2%86%92-serial-experiments-lain"
     },
     "suits": [
+      "M16",
       "M01",
       "M03",
       "M05",
       "M10",
-      "M24",
-      "P10",
-      "P19"
+      "M29",
+      "P09",
+      "P33"
     ],
     "priority": 78
   },
@@ -1415,11 +1420,15 @@
       "url": "https://en.wikiquote.org/wiki/Serial_Experiments_Lain"
     },
     "suits": [
+      "M16",
       "M01",
       "M03",
       "M05",
       "M10",
-      "P03"
+      "P03",
+      "M29",
+      "P09",
+      "P33"
     ],
     "priority": 80
   },
@@ -1442,17 +1451,10 @@
       "M03",
       "M05",
       "M10",
-      "M16",
-      "M29",
-      "P02",
-      "P07",
-      "P09",
-      "P23",
-      "P28",
-      "P33",
-      "P39",
-      "N12",
-      "N15"
+      "M24",
+      "P08",
+      "P10",
+      "P19"
     ],
     "priority": 76
   },
@@ -1471,11 +1473,18 @@
       "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
-      "P03"
+      "M04",
+      "P03",
+      "M09",
+      "M19",
+      "P11",
+      "P17",
+      "P37",
+      "P40",
+      "N20"
     ],
     "priority": 88
   },
@@ -1494,12 +1503,15 @@
       "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
     },
     "suits": [
-      "M12",
+      "M17",
       "M26",
       "P13",
       "P21",
+      "M04",
       "P34",
-      "P18"
+      "P05",
+      "N11",
+      "N29"
     ],
     "priority": 80
   },
@@ -1518,10 +1530,11 @@
       "url": "https://en.wikipedia.org/wiki/Psycho-Pass"
     },
     "suits": [
-      "M12",
+      "M17",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M02",
       "M14",
       "M15"
@@ -1533,7 +1546,7 @@
     "name": "The thousand-yard stare in the car",
     "allusion": "In the back of a car after the worst night of his life, the young merc stares blankly ahead, wet-eyed and hollow, while the city lights slide past ('Me after the force-push deleted my branch').",
     "cues": [
-      "A young man with a bright undercut staring dead ahead",
+      "A young merc staring dead ahead from the back seat",
       "Neon reflections sliding across the car window",
       "A friend beside him not knowing what to say"
     ],
@@ -1544,9 +1557,9 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "M01",
       "M03",
       "M05",
@@ -1559,7 +1572,7 @@
     "name": "I want to go to the moon",
     "allusion": "The quiet netrunner only ever has one dream: escaping the city to walk on the moon, and the whole crew ends up promising to get her there ('My only dream: a release with zero hotfixes').",
     "cues": [
-      "A silver-haired netrunner looking up at a giant moon",
+      "The crew's hacker looking up at a giant moon",
       "A rooftop full of crew members sitting together",
       "A tiny moon-shaped keychain swinging from her hand"
     ],
@@ -1569,25 +1582,35 @@
       "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
     },
     "suits": [
+      "P19",
       "M01",
       "M03",
       "M05",
       "M10",
       "M02",
-      "M12",
       "M14",
-      "M15"
+      "M15",
+      "M24",
+      "P02",
+      "P07",
+      "P08",
+      "P10",
+      "P18",
+      "P23",
+      "P28",
+      "P39",
+      "N15"
     ],
     "priority": 80
   },
   {
     "id": "cp-062",
     "name": "The speed implant afterimages",
-    "allusion": "A kid with a military-grade speed implant in his spine flips it on and the world freezes while he dashes around leaving a rainbow trail of afterimages ('Me fixing six review comments before anyone notices I pushed').",
+    "allusion": "A kid flips on a military-grade speed implant and the world freezes while he dashes around leaving a rainbow trail of afterimages ('Me fixing six review comments before anyone notices I pushed').",
     "cues": [
       "A runner leaving a trail of neon-colored afterimages",
       "Raindrops and people frozen mid-motion around him",
-      "A glowing ridge implant down his spine"
+      "A big stopwatch hologram frozen above his head"
     ],
     "series": "Cyberpunk: Edgerunners",
     "evidence": {
@@ -1596,22 +1619,13 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
-      "M04",
-      "M09",
-      "M19",
+      "M18",
+      "M23",
       "M30",
-      "P05",
-      "P11",
-      "P14",
-      "P15",
-      "P17",
-      "P37",
-      "P40",
-      "N20",
-      "N29"
+      "P29",
+      "P31"
     ],
     "requires": [
       "time_slow_implant"
@@ -1633,23 +1647,14 @@
       "url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners"
     },
     "suits": [
+      "M18",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "M04",
-      "M09",
-      "M19",
       "M23",
-      "P05",
-      "P11",
-      "P14",
-      "P15",
-      "P17",
-      "P37",
-      "P40",
-      "N20",
-      "N29"
+      "M30",
+      "P29",
+      "P31"
     ],
     "priority": 86
   },
@@ -1668,14 +1673,14 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Bubblegum_Crisis_characters"
     },
     "suits": [
+      "P16",
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "P04",
       "M28",
-      "N25",
-      "M08"
+      "N25"
     ],
     "priority": 72
   },
@@ -1700,8 +1705,8 @@
       "M21",
       "N28",
       "M02",
-      "M12",
-      "M15"
+      "M15",
+      "M18"
     ],
     "priority": 66
   },
@@ -1710,7 +1715,7 @@
     "name": "The head in the scrap heap",
     "allusion": "A kindly cyber-doctor digs through a mountain of junk and finds a cyborg girl's head still alive, carries it home and rebuilds her, and she turns out to be a legendary fighter ('Found this module in the archive folder. It still runs').",
     "cues": [
-      "A doctor in a long coat crouched on a towering scrap heap",
+      "A doctor crouched on a towering scrap heap",
       "A cyborg head with closed eyes cradled in his hands",
       "A floating city hanging in the sky overhead"
     ],
@@ -1720,16 +1725,14 @@
       "url": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
     },
     "suits": [
+      "P21",
+      "M14",
       "M06",
       "M07",
-      "M14",
       "M21",
-      "M17",
       "M27",
       "M31",
-      "P16",
-      "P26",
-      "N11"
+      "P26"
     ],
     "priority": 82
   },
@@ -1754,6 +1757,7 @@
       "M20",
       "M25",
       "P06",
+      "P22",
       "P30",
       "P32"
     ],
@@ -1774,14 +1778,15 @@
       "url": "https://en.wikipedia.org/wiki/Battle_Angel_Alita"
     },
     "suits": [
-      "M02",
-      "M12",
       "M14",
+      "M02",
       "M15",
+      "M18",
       "M06",
       "M07",
       "M21",
-      "P04"
+      "P04",
+      "N18"
     ],
     "priority": 70
   },
@@ -1804,8 +1809,7 @@
       "M03",
       "M05",
       "M10",
-      "P34",
-      "P01"
+      "P34"
     ],
     "priority": 68
   },
@@ -1828,8 +1832,7 @@
       "M03",
       "M05",
       "M10",
-      "P34",
-      "P01"
+      "P34"
     ],
     "priority": 62
   },
@@ -1849,16 +1852,14 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "P03",
       "P04",
       "M28",
       "N25",
-      "P35",
-      "P36",
-      "N26"
+      "P35"
     ],
     "priority": 96
   },
@@ -1884,7 +1885,8 @@
       "N28",
       "P25",
       "N05",
-      "N10"
+      "N10",
+      "N24"
     ],
     "priority": 88
   },
@@ -1911,7 +1913,8 @@
       "M01",
       "M03",
       "M05",
-      "N05"
+      "N05",
+      "N26"
     ],
     "priority": 90
   },
@@ -1931,9 +1934,9 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "N28",
       "M03",
       "M11",
@@ -1956,14 +1959,14 @@
       "url": "https://knowyourmeme.com/memes/nomad-street-kid-corpo"
     },
     "suits": [
-      "M02",
       "M12",
+      "M02",
       "M14",
       "M15",
+      "M18",
       "M22",
       "N08",
-      "N02",
-      "N04"
+      "N02"
     ],
     "priority": 74
   },
@@ -1984,13 +1987,13 @@
     "suits": [
       "P03",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "M23",
+      "M18",
       "M30",
-      "P31",
-      "N18"
+      "P38",
+      "N07",
+      "N14"
     ],
     "requires": [
       "digital_ghost_in_head"
@@ -2012,8 +2015,8 @@
       "url": "https://www.gamesradar.com/au/johnny-silverhands-arm-from-cyberpunk-2077-created-as-a-real-life-prosthetic"
     },
     "suits": [
+      "M18",
       "M02",
-      "M12",
       "M14",
       "M15",
       "P04",
@@ -2041,8 +2044,7 @@
     "suits": [
       "P03",
       "N03",
-      "P22",
-      "P27",
+      "N21",
       "N22"
     ],
     "priority": 80
@@ -2073,10 +2075,10 @@
   {
     "id": "cp-080",
     "name": "The walking tank of a bodyguard",
-    "allusion": "The corporation's top bodyguard is a towering full-body cyborg with almost nothing human left, who shows up at the worst moment of every story ('The legacy monolith walks into the room').",
+    "allusion": "The corporation's top bodyguard is a towering heavy with almost nothing human left in his manner, who shows up at the worst moment of every story ('The legacy monolith walks into the room').",
     "cues": [
-      "A gigantic armored cyborg with a skull-like face plate",
-      "A massive arm cannon resting on one shoulder",
+      "A huge corporate bodyguard of the comic's own design filling a doorway",
+      "Every light in the corridor flickering as he steps in",
       "Smaller mercs backing away very slowly"
     ],
     "series": "Cyberpunk 2077",
@@ -2086,14 +2088,13 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
+      "M12",
       "M22",
       "N08",
-      "N02",
-      "N04",
-      "P31"
+      "N02"
     ],
     "priority": 78
   },
@@ -2113,14 +2114,15 @@
     },
     "suits": [
       "M02",
-      "M12",
       "M14",
       "M15",
+      "M18",
       "N03",
       "M23",
-      "M30",
-      "P14",
-      "P31"
+      "P20",
+      "P29",
+      "P31",
+      "N14"
     ],
     "priority": 68
   },
@@ -2139,15 +2141,14 @@
       "url": "https://knowyourmeme.com/memes/i-never-asked-for-this"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "P08"
+      "M18"
     ],
     "priority": 95
   },
@@ -2166,15 +2167,14 @@
       "url": "https://en.wikiquote.org/wiki/Deus_Ex"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
-      "M12",
       "M26",
       "P13",
       "P21",
-      "P08"
+      "M04"
     ],
     "priority": 80
   },
@@ -2193,12 +2193,10 @@
       "url": "https://en.wikiquote.org/wiki/Deus_Ex"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
-      "N02",
-      "N04",
-      "N21",
-      "N24"
+      "N02"
     ],
     "priority": 70
   },
@@ -2217,15 +2215,14 @@
       "url": "https://en.wikipedia.org/wiki/Deus_Ex:_Human_Revolution"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
       "M02",
-      "M12",
       "M14",
       "M15",
-      "P08"
+      "M18"
     ],
     "priority": 66
   },
@@ -2248,10 +2245,10 @@
       "M07",
       "M14",
       "M21",
-      "M12",
       "M26",
       "P13",
-      "P21"
+      "P21",
+      "M04"
     ],
     "priority": 88
   },
@@ -2278,7 +2275,8 @@
       "M28",
       "N25",
       "M08",
-      "N18"
+      "N18",
+      "N23"
     ],
     "priority": 84
   },
@@ -2297,17 +2295,16 @@
       "url": "https://en.wikipedia.org/wiki/Altered_Carbon"
     },
     "suits": [
+      "P21",
       "M06",
       "M07",
       "M14",
       "M21",
       "N28",
-      "M17",
-      "M27",
-      "M31",
-      "P16",
-      "P26",
-      "N11"
+      "P12",
+      "P24",
+      "N04",
+      "N22"
     ],
     "requires": [
       "body_swap"
@@ -2331,9 +2328,12 @@
     "suits": [
       "P03",
       "N03",
-      "P22",
-      "P27",
-      "N21",
+      "P02",
+      "P07",
+      "P23",
+      "P28",
+      "P39",
+      "N15",
       "N22"
     ],
     "priority": 76
@@ -2353,10 +2353,10 @@
       "url": "https://en.wikipedia.org/wiki/Agent_Smith"
     },
     "suits": [
+      "M12",
       "M22",
       "N08",
       "N02",
-      "N04",
       "P03",
       "M01",
       "M03",
@@ -2385,9 +2385,15 @@
     "suits": [
       "P03",
       "N28",
-      "P22",
-      "P27",
-      "N13"
+      "P02",
+      "P07",
+      "P18",
+      "P23",
+      "P28",
+      "P39",
+      "N09",
+      "N15",
+      "N19"
     ],
     "priority": 84
   },
@@ -2406,16 +2412,14 @@
       "url": "https://en.wikiquote.org/wiki/The_Matrix_Reloaded"
     },
     "suits": [
+      "N12",
       "M03",
       "M11",
       "M20",
       "M25",
       "M01",
       "M05",
-      "M10",
-      "P06",
-      "P30",
-      "P32"
+      "M10"
     ],
     "priority": 76
   },
@@ -2434,14 +2438,14 @@
       "url": "https://knowyourmeme.com/memes/neo-stopping-bullets"
     },
     "suits": [
+      "P22",
       "M01",
       "M03",
       "M05",
       "M10",
+      "M12",
       "M22",
-      "N08",
-      "N02",
-      "N04"
+      "N08"
     ],
     "priority": 86
   },
@@ -2460,14 +2464,14 @@
       "url": "https://en.wikipedia.org/wiki/Dredd"
     },
     "suits": [
-      "M12",
+      "N11",
+      "P14",
       "M26",
       "P13",
       "P21",
+      "M04",
       "N27",
       "M13",
-      "M18",
-      "M20",
       "N06",
       "N16",
       "N30"
@@ -2489,17 +2493,16 @@
       "url": "https://en.wikipedia.org/wiki/Upgrade_(film)"
     },
     "suits": [
+      "P27",
       "P03",
       "M06",
       "M07",
       "M14",
       "M21",
-      "M17",
-      "M27",
-      "M31",
-      "P16",
-      "P26",
-      "N11"
+      "P12",
+      "P24",
+      "N17",
+      "N23"
     ],
     "priority": 74
   },
@@ -2518,10 +2521,10 @@
       "url": "https://en.wikipedia.org/wiki/Minority_Report_(film)"
     },
     "suits": [
-      "M12",
       "M26",
       "P13",
       "P21",
+      "M04",
       "M01",
       "M03",
       "M05",
@@ -2548,17 +2551,11 @@
       "M03",
       "M05",
       "M10",
-      "M16",
-      "M29",
-      "P02",
-      "P07",
-      "P09",
-      "P23",
-      "P28",
-      "P33",
-      "P39",
-      "N12",
-      "N15"
+      "M24",
+      "P01",
+      "P08",
+      "P10",
+      "P19"
     ],
     "priority": 92
   },
@@ -2581,11 +2578,10 @@
       "M03",
       "M05",
       "M10",
+      "M12",
       "M22",
       "N08",
-      "N02",
-      "N04",
-      "N24"
+      "N02"
     ],
     "priority": 86
   },
@@ -2610,15 +2606,9 @@
       "M10",
       "M16",
       "M29",
-      "P02",
-      "P07",
       "P09",
-      "P23",
-      "P28",
-      "P33",
-      "P39",
-      "N12",
-      "N15"
+      "P15",
+      "P33"
     ],
     "priority": 74
   },
@@ -2637,6 +2627,7 @@
       "url": "https://en.wikipedia.org/wiki/Watch_Dogs_(video_game)"
     },
     "suits": [
+      "N12",
       "M01",
       "M03",
       "M05",
@@ -2644,9 +2635,7 @@
       "M11",
       "M20",
       "M25",
-      "P06",
-      "P30",
-      "P32"
+      "N01"
     ],
     "priority": 68
   }

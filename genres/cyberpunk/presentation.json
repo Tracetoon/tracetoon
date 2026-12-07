@@ -314,73 +314,77 @@
       ]
     },
     "M12": {
-      "base": "cyborg",
-      "presentation": "A composed, athletic adult woman with a short sleek copper undercut in a practical black tactical bodysuit with armoured panels at the shoulders and shins, a shoulder holster and boots. A thick data cable runs from the back of her neck to a terminal. Half of her body shimmers into a camouflage cut-out outline against the city behind.",
+      "base": "human",
+      "presentation": "A poised young woman with a sleek black chignon and a cool, unimpressed stare, in a pristine white high-collared uniform coat with a stiff shoulder cape, white gloves and polished knee boots, its hem spattered with gutter mud. She holds a big silver scanner wand up to the drizzle and clutches a closed clear umbrella, standing in a puddle under neon signs.",
       "notOnPage": [
-        "purple hair, red eyes and a leather jacket over a leotard together (one character's exact look)",
-        "a leotard, thong-cut suit or nudity",
-        "a naked camouflage body",
-        "a real firearm aimed at a person",
-        "a dark bob with a black camouflage bodysuit and cables at the back of the neck together (one film's exact major)"
+        "a short black bob, heavy blue eye make-up and dark clothes beside a tall cloaked robot valet (one series' exact inspector)",
+        "blonde twin tails and a red bodysuit (one film's exact agent)",
+        "a dark bob, a black tactical bodysuit, a data cable from the back of the neck and a shimmering camouflage outline together (one famous cyborg commander's look)",
+        "purple hair, red eyes and a leather jacket over a leotard (one character's exact look)",
+        "a real firearm aimed at a person"
       ],
-      "look": "Design recipe: athletic woman, short copper undercut, practical black armoured bodysuit, thick cable from the back of the neck, half her body shimmering into camouflage.",
-      "core": "The calm, terrifyingly capable commander of an elite counter-cyber squad lives in a full-body prosthetic, can hack a criminal's brain from across the room, and spends quiet moments wondering whether anything about her is still original.",
+      "look": "Design recipe: poised woman, sleek black chignon, pristine white high-collared coat with a shoulder cape, white gloves, mud on the hem, silver scanner wand raised to the rain, closed clear umbrella.",
+      "core": "A brilliant investigator from the sealed, spotless upper city is sent down to the streets below to hunt a rogue hacker, and is superb at the case and hopeless at everything else: rain, hunger, coins, stairs and small talk.",
       "variants": [
-        "Full-body cyborg commander of a counter-cyber squad who dives into criminals' minds",
-        "Cyborg soldier who learns her body was built over somebody else's past",
-        "Squad leader who wears the camouflage cloak to the briefing just to skip it"
+        "Elite inspector from a sealed domed city investigating machines that started thinking for themselves",
+        "Digital agent from an orbital paradise given a new body to hunt a hacker on the ground",
+        "Heir on her first street case who keeps trying to pay with a card nobody down here takes"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Motoko_Kusanagi",
-        "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(2017_film)",
-        "note: one body: the bodysuited field commander, kept practical; nods used: the neck cable and optical camouflage"
+        "https://en.wikipedia.org/wiki/Ergo_Proxy",
+        "https://en.wikipedia.org/wiki/Expelled_from_Paradise",
+        "note: one body: the spotless inspector in white; nods used: the sheltered elite out of her depth in the street"
       ]
     },
     "M13": {
       "base": "human",
-      "presentation": "A wiry teenager with tousled dark hair and a cocky grin, in a big padded mustard-yellow biker jacket with a large hand-painted lightning-bolt emblem on the back, slim trousers and boots. He is skidding a long, low futuristic capsule motorbike sideways, its enclosed bubble nose and fat wheels painted electric teal.",
+      "presentation": "A wiry teenager with tousled dark hair and a cocky grin, in a big padded mustard-yellow biker jacket with a large hand-painted lightning-bolt emblem on the back, slim trousers and boots. He pops a wheelie on a sleek gunmetal-and-lime prototype motorbike with a long armoured nose, glowing seams and warning labels plastered all over it, one hand hovering over a row of unlabelled buttons.",
       "notOnPage": [
-        "a red capsule bike covered in brand stickers with a red jacket and a pill-shaped emblem (one film's exact look)",
+        "a long low red motorbike with an enclosed bubble nose covered in brand stickers, a red jacket and a pill-shaped emblem (one film's exact look)",
+        "the bike sliding sideways to a stop in a spray of sparks (one film's exact skid)",
         "a gun",
         "an adult body"
       ],
-      "look": "Design recipe: wiry teen with a cocky grin, padded mustard biker jacket with a painted lightning-bolt emblem, skidding a long teal capsule bike sideways.",
-      "core": "The swaggering teenage captain of a delinquent biker gang tears through the ruined megacity on a giant futuristic capsule bike, and has to save his best friend, who has just become something much bigger than a gang fight.",
+      "look": "Design recipe: wiry teen with a cocky grin, padded mustard biker jacket with a painted lightning-bolt emblem, popping a wheelie on a gunmetal-and-lime prototype bike covered in warning labels.",
+      "core": "A cocky teenage delinquent who lives for speed comes into possession of an experimental prototype motorbike, and now corporations, cops and the military chase him across the megacity for it while he refuses to give it back.",
       "variants": [
-        "Gang captain who skids into a military coup to rescue his best friend",
-        "Loner handed an experimental bike that turns out to carry the city's biggest secret",
+        "Delinquent biker handed an experimental bike that turns out to carry the city's biggest secret",
+        "Gang kid whose stolen prototype talks back and has opinions on his riding",
         "Kid biker who wears the gang's patch on a jacket three sizes too big"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Akira_(1988_film)",
         "https://en.wikipedia.org/wiki/Megazone_23",
-        "note: one body: the teen gang captain on a teal capsule bike; nods used: the capsule bike and the sideways skid; the red bike, red jacket and pill logo are left out"
+        "https://en.wikipedia.org/wiki/Akudama_Drive",
+        "note: one body: the teen on the label-covered prototype; nods used: the delinquent biker and the bike everyone wants back"
       ]
     },
     "M14": {
       "base": "cyborg",
-      "presentation": "A petite young woman with big expressive eyes, short tousled dark hair and an earnest face; from the neck down a plainly mechanical body of smooth white ceramic-like plates with visible jointed knees and elbows, under an oversized olive jacket. She raises a pair of oversized mechanical fists in a calm martial-arts stance.",
+      "presentation": "A small, earnest young woman with a choppy brown bob and wide curious eyes, her head and shoulders rising out of a bulky salvaged armoured body two sizes too big: chunky olive-and-cream shoulder plates, thick patched legs and two enormous mechanical hands. A knitted orange scarf hangs around her neck, and one huge hand cradles a single ice cream cone with great care.",
       "notOnPage": [
         "huge anime eyes, a red jacket and a sleek armoured fighting body together (one character's exact look)",
-        "a skin-tight or sexualised body",
+        "a petite girl on a slim, plainly mechanical segmented body under an oversized jacket (the old scrapyard-cyborg design)",
+        "floor-length hair with big ear-shaped devices over the ears (one series' exact android)",
+        "a cockpit with the girl sitting inside the frame",
+        "a skin-tight sexualised body",
         "exposed wires, gore or a severed head",
         "a child body"
       ],
-      "look": "Design recipe: petite young woman's head, short dark hair, plainly mechanical white segmented body with jointed knees, oversized olive jacket, big mechanical fists in a calm stance.",
-      "core": "Rebuilt from a head found in a scrapyard, a cheerful amnesiac cyborg girl discovers she knows a devastating martial art, takes up bounty hunting and arena racing, and keeps asking everyone what chocolate tastes like.",
+      "look": "Design recipe: small earnest young woman, choppy brown bob, head and shoulders on a bulky olive-and-cream salvaged armoured body two sizes too big, enormous mechanical hands, orange scarf, cradling one ice cream cone.",
+      "core": "Rebuilt after a disaster inside a salvaged battle frame meant for a soldier twice her size, a cheerful young woman is learning everything from scratch (how strong she is, how people work, what noodles taste like) while the frame's combat systems keep trying to help.",
       "variants": [
-        "Scrapyard-found cyborg girl, rebuilt by a kindly cyber-surgeon, who turns out to know a forgotten martial art",
-        "Arena racing rookie on rocket skates who wins by skating backwards",
-        "Girl rebuilt as a cyborg after a crime, partnered with a tool that can shapeshift into anything"
+        "Girl rebuilt in a salvaged battle frame who uses it for small kindnesses",
+        "Android found lying against a pile of rubbish bags who learns the world one word at a time",
+        "Rebuilt witness partnered with a gadget that can shapeshift into any tool"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Alita_(Battle_Angel_Alita)",
-        "https://en.wikipedia.org/wiki/Battle_Angel_Alita",
         "https://en.wikipedia.org/wiki/Mardock_Scramble",
-        "note: one body: the white-plated scrapyard cyborg; nods used: the mechanical body with a human head and the martial-arts stance"
+        "https://en.wikipedia.org/wiki/AD_Police_Files",
+        "https://en.wikipedia.org/wiki/Chobits",
+        "note: one body: the girl in the too-big patched war frame; nods used: the rebuilt cyborg girl and the gentle giant hands"
       ]
     },
     "M15": {
@@ -408,70 +412,73 @@
     },
     "M16": {
       "base": "human",
-      "presentation": "A small, quiet teenage girl with short light-brown hair and big watchful eyes in a plain navy school uniform, sitting on the floor of a dark bedroom in a huge nest of cables spilling from a glowing computer, big headphones around her neck. Beside her stands her online double: a taller, translucent, glowing version of herself with a confident smirk.",
+      "presentation": "A small, quiet teenage girl with a messy dark ponytail in an oversized lilac hoodie, sleeves pulled over her hands and a chunky VR headset pushed up on her forehead, hunched on a bean bag over a glowing tablet. Beside her stands her online double: a taller, translucent, glowing version of herself in a sparkling stage coat, beaming and waving to an unseen crowd.",
       "notOnPage": [
         "a bear-print onesie, a single long side lock and an X-shaped hair clip together (one show's exact look)",
+        "a girl in a school uniform in a bedroom swallowed by towers of humming computers and cables (one show's exact room)",
+        "a freckled avatar with very long pink hair in a ball gown (one film's exact avatar)",
         "an adult or sexualised look",
         "body horror or wires in the skin"
       ],
-      "look": "Design recipe: small teen girl, short light-brown hair, plain school uniform, cable nest, big headphones, a taller translucent glowing double beside her.",
-      "core": "A shy, withdrawn girl gets her first proper computer and discovers that her other self in the network is confident, famous and possibly a god, while the real-world her still can't order lunch.",
+      "look": "Design recipe: small teen girl, messy dark ponytail, oversized lilac hoodie, VR headset pushed up, glowing tablet, a taller translucent glowing double in a sparkling stage coat waving beside her.",
+      "core": "A painfully shy teenager logs into a giant online world and discovers that her avatar there is confident, adored and a little bit famous, while the real her still can't order lunch, and some days she isn't sure she can log out at all.",
       "variants": [
-        "Shy girl whose online self becomes a legend of the network",
-        "Kid in augmented-reality glasses who chases virtual pets and glitches through the city",
-        "Quiet hacker girl whose avatar is a giant glowing version of herself"
+        "Shy kid whose avatar becomes the most famous singer in a virtual world",
+        "Player stuck inside an online world who can't remember how to log out",
+        "Quiet hacker kid whose avatar is a giant glowing version of herself"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Serial_Experiments_Lain",
-        "https://en.wikipedia.org/wiki/Den-noh_Coil",
-        "note: one body: the schoolgirl and her glowing double; mechanism digital_double; must have an adult or friend on the page"
+        "https://en.wikipedia.org/wiki/Belle_(2021_film)",
+        "https://en.wikipedia.org/wiki/.hack//Sign",
+        "note: one body: the hoodie kid and her stage-star double; nods used: the shy user and the famous avatar"
       ]
     },
     "M17": {
       "base": "human",
-      "presentation": "A petite, eager young woman with a short brown bob in a crisp fitted navy blazer and trousers, holding up an enormous chunky futuristic scanner with glowing panels that is unfolding into an even bigger shape, pointed at the sky. It is plainly an invented sci-fi tool, as big as her torso.",
+      "presentation": "A petite, eager young woman with a short brown bob in a crisp navy patrol coat with silver buttons, braced behind an enormous chunky riot shield almost as tall as she is. Fold-out gadgets spring from its edges (a floodlight, a loudspeaker and a striped beach umbrella) while she squints at the manual taped to its back.",
       "notOnPage": [
-        "a real gun, or the scanner aimed at a person",
-        "a black blazer with a short bob and a transforming handgun-shaped weapon together (one show's exact inspector)",
-        "a short skirt or sexualised uniform"
+        "a real gun, and anything aimed at a person",
+        "a black blazer with a short bob and a transforming handgun-shaped weapon that reads a suspect's threat number (one show's exact inspector)",
+        "a red-haired pilot beside a white police robot with a light bar on its head (one series' exact pilot)",
+        "a short skirt, a sexualised uniform"
       ],
-      "look": "Design recipe: petite young woman, short brown bob, crisp navy blazer, holding up a torso-sized glowing scanner that is unfolding into an even bigger shape.",
-      "core": "A cheerful, by-the-book rookie joins a hard-bitten unit and is issued a talking, transforming department scanner as big as her torso that is clearly too much for her, and turns out to be the most level-headed cop in the room.",
+      "look": "Design recipe: petite young woman, short brown bob, crisp navy patrol coat, braced behind a riot shield as tall as she is that sprouts a floodlight, a loudspeaker and a beach umbrella.",
+      "core": "A cheerful, by-the-book rookie transfers into a hard-bitten unit and is issued department hardware far too big for her (a hulking multi-mode riot shield, a stubby tank, a walking loader), and turns out to be the most level-headed cop in the room.",
       "variants": [
-        "Rookie inspector whose talking scanner decides who may be stopped",
-        "Ex-motorcycle cop transferred to the tank squad who treats her tank like a pet",
+        "Rookie transferred from the motorcycle squad to the tank squad who loves her tank like a pet",
+        "Rookie pilot of a giant police work machine she named after her childhood pets",
         "Rookie with a gadget-laden riot shield who keeps deploying the wrong mode"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/List_of_Psycho-Pass_characters",
-        "https://en.wikipedia.org/wiki/Psycho-Pass",
         "https://en.wikipedia.org/wiki/Dominion_(manga)",
-        "note: one body: the rookie with an oversized transforming scanner; the scanner points at robots or the sky, never people"
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "https://en.wikipedia.org/wiki/Patlabor",
+        "note: one body: the rookie behind the gadget shield; nods used: the eager rookie and the department kit too big for her"
       ]
     },
     "M18": {
       "base": "cyborg",
-      "presentation": "A lean young man with messy dark hair shaved at the sides, a wide grin and tired eyes, in a big sky-blue windbreaker torn at the back, a T-shirt, cargo trousers and sneakers. A long glowing implant runs down his spine like a row of lit vertebrae through the tear, and a trail of three fading afterimages follows him as he moves.",
+      "presentation": "A lean young man with a messy black undercut and a scowl, in a torn grey hooded vest, cargo trousers and boots. His left arm is a chunky industrial prosthetic painted hazard orange and his right leg a sleek second-hand chrome one, and the brand-new mechanical hand on the orange arm still dangles a big paper price tag.",
       "notOnPage": [
-        "a yellow jacket, green-and-black hair and a spine implant together (one show's exact hero)",
-        "gore, blood or a body torn open",
+        "a yellow jacket, green-and-black hair and a glowing spine implant with rainbow afterimages together (one show's exact hero)",
+        "gore, blood, a body torn open",
         "a real firearm aimed at a person"
       ],
-      "look": "Design recipe: lean young man, messy dark hair shaved at the sides, big sky-blue windbreaker torn at the back, glowing vertebrae implant down the spine, trailing afterimages.",
-      "core": "A broke street kid with nothing left to lose gets a military-grade speed implant fitted in a back-alley clinic, discovers he can move faster than anyone in the city, and keeps chasing the next upgrade to keep his crew alive.",
+      "look": "Design recipe: lean young man, black undercut, scowl, torn grey hooded vest, hazard-orange industrial arm, second-hand chrome leg, new mechanical hand with a paper price tag.",
+      "core": "A broke pit fighter from the bottom of the city gets his first back-alley prosthetic after losing a bad fight, discovers he can win with it, and keeps buying the next upgrade, each one stronger and stranger than the last.",
       "variants": [
-        "Street kid with a military speed implant who keeps upgrading to protect his crew",
-        "Prize fighter rebuilt with mismatched prosthetic limbs in a dying underground city",
+        "Disgraced pit fighter given experimental limbs who gets pulled into a dying city's gang war",
+        "Gang kid whose crew turn their own implants into weapons and swap parts after every fight",
         "Crew kid who buys a second-hand implant that still has its previous owner's habits"
       ],
       "confidence": "medium",
       "sources": [
-        "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-        "https://cyberpunk.fandom.com/wiki/David_Martinez",
         "https://en.wikipedia.org/wiki/Texhnolyze",
-        "note: one body: the jacketed street kid; nods used: the glowing spine and speed afterimages; the exact jacket-and-hair combination is avoided"
+        "https://en.wikipedia.org/wiki/Cyberpunk_(role-playing_game)",
+        "https://allthetropes.org/wiki/Cybernetics_Eat_Your_Soul",
+        "note: one body: the fighter with mismatched limbs; nods used: the chrome-hungry street kid and the upgrade with a side effect"
       ]
     },
     "M19": {
@@ -479,6 +486,7 @@
       "presentation": "A rugged adult with a lazy smirk, stubble and messy hair, slouching in a long open brown coat over an orange prison-issue jumpsuit. A thick, chunky metal collar with a blinking red light is locked around his neck. A big wall screen behind him shows a counter: 298 YEARS.",
       "notOnPage": [
         "an eyepatch, camouflage trousers and a snake tattoo together (one film's exact outlaw)",
+        "a dark-haired muscular enforcer in a dark suit with a transforming handgun-shaped weapon (one series' exact enforcer)",
         "a real firearm aimed at a person",
         "the collar exploding or any injury"
       ],
@@ -486,13 +494,12 @@
       "core": "A legendary criminal is let out of prison to catch worse criminals, with an explosive collar locked round his neck that his handler can trigger if he runs, and every case knocks a few years off a sentence that runs to centuries.",
       "variants": [
         "Convict detective in a long coat working off a centuries-long sentence one case at a time",
-        "Latent-criminal enforcer the system uses as a hunting dog for a rookie inspector",
+        "Convict hacker with three centuries to serve who runs the case from the back of the squad van",
         "One-eyed outlaw sent into a walled-off city with a deadline ticking in his neck"
       ],
       "confidence": "high",
       "sources": [
         "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808",
-        "https://en.wikipedia.org/wiki/Psycho-Pass",
         "https://en.wikipedia.org/wiki/Escape_from_New_York",
         "note: one body: the coat-and-jumpsuit convict cop; the collar and the counter carry the joke"
       ]
@@ -1095,75 +1102,79 @@
       ]
     },
     "P14": {
-      "base": "cyborg",
-      "presentation": "A towering, broad-shouldered cyborg with a heavy jaw, a black buzz cut and two round protruding camera-lens eyes set into his face like binocular goggles, in an olive padded tactical jacket with the sleeves torn off to show big armour-plated mechanical arms. A bag of dog food is tucked under one arm and a big shaggy grey dog sits at his heels.",
+      "base": "human",
+      "presentation": "A towering, barrel-chested man with a wild black crest of hair and a huge delighted grin, in an open sleeveless black jacket over a white vest, wide grey fighting trousers and fists taped up to the size of hubcaps. A pair of heavy chrome booster gauntlets hangs switched off from his belt as he cracks his knuckles at a giant round steel vault door.",
       "notOnPage": [
-        "platinum-blond hair with round lens eyes and a grey jacket (one series' exact cyborg)",
+        "platinum-blond hair with round protruding camera-lens eyes, a grey jacket and a basset hound (one series' exact cyborg partner)",
         "a full armour body with a two-eared sensor helmet (one manga's exact partner)",
-        "a real gun",
-        "exposed gore, wiring through skin"
+        "anyone punched, bleeding or hurt",
+        "a real gun"
       ],
-      "look": "Design recipe: towering black-buzz-cut cyborg, round protruding lens eyes, olive sleeveless tactical jacket over armour-plated arms, dog food under one arm, a shaggy grey dog at his heels.",
-      "core": "The squad's biggest cyborg has camera-lens eyes, arms like engine blocks and a sarcastic line for every briefing, and he spends his pay on dog food for the stray he swears isn't his.",
+      "look": "Design recipe: towering grinning brawler, wild black crest of hair, open sleeveless black jacket, taped fists the size of hubcaps, switched-off chrome booster gauntlets on the belt, squaring up to a vault door.",
+      "core": "The crew's biggest bruiser is enormously strong, cheerfully brash and interested in only one thing, a fight with someone worth fighting, so he strolls past every guard on the way in and challenges the strongest thing in the building.",
       "variants": [
-        "Lens-eyed ex-ranger cyborg who feeds a basset hound on his days off",
-        "Full-body cyborg partner with tall sensor ears on his helmet who carries his human partner out of every fight",
-        "Chrome-armed squad brawler who adopts the newest recruit like a stray"
+        "Brash street brawler who befriends the smallest crook on the crew and only fights the biggest thing in the room",
+        "Part-cyborg ex-detective, the strongest on her squad, who acts gruff and checks on everyone afterwards",
+        "Arena champion who unplugs his booster gear before every bout to prove it was him"
       ],
       "confidence": "high",
       "sources": [
-        "https://ghostintheshell.fandom.com/wiki/Batou",
-        "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
-        "https://en.wikipedia.org/wiki/Appleseed_(manga)",
-        "note: one body: the black-haired lens-eyed brawler; nods used: lens eyes and the soft spot for a dog"
+        "https://en.wikipedia.org/wiki/Akudama_Drive",
+        "https://en.wikipedia.org/wiki/Silent_M%C3%B6bius",
+        "https://en.wikipedia.org/wiki/Gearless_Joe",
+        "https://en.wikipedia.org/wiki/Megalobox",
+        "note: one body: the grinning brawler at the vault door; nods used: the honourable bruiser who wants a worthy opponent"
       ]
     },
     "P15": {
       "base": "machine",
-      "presentation": "A van-sized walker with a flat, boxy hull on four long jointed legs with wheels at the feet, painted tangerine and cream. Two round goggle eyes on short stalks sit on the front of the hull, tilted with curiosity, and two stubby grabber arms hang beneath it. It clings sideways to a wall, one leg waving hello.",
+      "presentation": "A pony-sized walker on six long jointed legs with a flat, round body like a lantern, painted mustard yellow with black hazard stripes, clinging sideways to a wall. One big camera eye on a short neck swivels toward a dismantled vending machine below, and its two grabber arms hold up a spring and a soda can in fascination.",
       "notOnPage": [
-        "a four-legged walker with a big round abdomen pod behind a domed front body with three round eye pods, in any colour (one series' exact think-tank)",
+        "a four-legged walker with wheels at its feet, a big round abdomen pod behind a domed front body and three round eye pods, in any colour (one series' exact think-tank)",
+        "a pale-blue spider tank",
         "a lanky grey police robot with two antenna ears and gang graffiti (one film's exact robot)",
+        "a tank-treaded robot with binocular eyes on a long neck (one film's exact robot)",
         "a human pilot visible inside",
         "the walker smashed, scrapped and burning"
       ],
-      "look": "Design recipe: van-sized tangerine-and-cream four-legged walker with foot wheels, flat boxy hull, two goggle eyes on stalks, clinging sideways to a wall and waving a leg.",
-      "core": "A four-legged AI combat walker the size of a van scuttles up walls, rolls on wheels in its feet, asks the squad endless questions about philosophy and snacks, and giggles like a child while doing the job of a tank.",
+      "look": "Design recipe: pony-sized six-legged walker, flat round lantern body in mustard with black hazard stripes, one big swivelling camera eye, grabber arms holding a spring and a soda can, clinging sideways to a wall.",
+      "core": "A six-legged police robot the size of a pony scuttles up walls, carries the squad's heavy gear and asks endless questions about everything it sees, and it stops mid-chase to take things apart and learn how they work.",
       "variants": [
-        "Squad walker that grows a personality from the special oil its favourite cop treats it to",
-        "Childlike police robot rebuilt by a gang who learns right and wrong one lesson at a time",
-        "Round, chubby successor walker convinced it is the cutest model ever built"
+        "Squad robot that grows a personality after a power surge and starts asking what everything is for",
+        "Curious walker that follows its favourite cop home and takes apart the toaster",
+        "Pack of three spider robots arguing over the radio about how a door works"
       ],
       "confidence": "high",
       "sources": [
-        "https://ghostintheshell.fandom.com/wiki/Tachikoma",
-        "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
-        "https://en.wikipedia.org/wiki/Chappie_(film)",
-        "note: one body: the tangerine spider walker; nods used: four legs with foot wheels, the rear pod and the childlike voice; never the famous blue walker's three eye pods"
+        "https://en.wikipedia.org/wiki/Short_Circuit_(1986_film)",
+        "https://en.wikipedia.org/wiki/Minority_Report_(film)",
+        "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808",
+        "note: one body: the mustard six-legged robot; nods used: the spider-legged police machine and the endless questions; never the famous blue four-legged walker"
       ]
     },
     "P16": {
       "base": "human",
-      "presentation": "An ordinary-looking adult with a neat side part, in a rumpled brown suit and loosened tie, slightly out of breath, holding a notebook in one hand and a chunky retro stun pistol with a big round drum, pointed at the floor, in the other. A packed lunchbox hangs from his belt.",
+      "presentation": "An ordinary-looking man with a stubborn jaw and short brown hair, slightly out of breath, in bulky scuffed navy police-issue body armour with a big white squad number 07 on the chest, a dented helmet under one arm and a battered megaphone on a strap. He points a chunky stun baton at a heap of wrecked machinery that is already tied up in netting with a calling card on top.",
       "notOnPage": [
         "a light-brown mullet, a tan jacket and a big silver revolver (one series' exact detective)",
-        "a woman in an armoured bodysuit beside a cyborg with a two-eared sensor helmet (one manga's exact duo)",
+        "a family man in a rumpled suit with a lunchbox among cyborg squadmates (the old plain-human design)",
+        "a real police force's insignia",
         "a real firearm aimed at a person",
         "any visible implants"
       ],
-      "look": "Design recipe: ordinary side-parted adult in a rumpled brown suit and loose tie, out of breath, notebook and a chunky drum stun pistol pointed at the floor, lunchbox on the belt.",
-      "core": "The only member of the squad with a mostly original body is a former street detective with a family at home, a chunky old-fashioned stun pistol and a habit of noticing what the cyborgs' scanners miss.",
+      "look": "Design recipe: ordinary out-of-breath man, short brown hair, scuffed navy police armour with a big squad number, dented helmet under one arm, battered megaphone, stun baton pointed at wreckage already tied up.",
+      "core": "A dedicated street cop with no implants and police-issue armour that has seen better decades charges into every case head-first, and still gets there a minute after the armoured vigilantes, convict partners and cyborgs have finished the job.",
       "variants": [
-        "Ex-street detective with a family, recruited to a cyborg squad for his clean record",
-        "Human tactical officer whose partner is a full-body cyborg in a half-augmented city",
-        "Rookie whose borrowed armour is so big the cyborgs mistake him for one of them"
+        "Dedicated street cop who resents the armoured vigilantes for finishing his fights first",
+        "Junior officer assigned to keep a squad of convict cops in line, the only one on it without a record",
+        "Rookie in creaking police armour who arrives at every scene in time to take statements"
       ],
       "confidence": "medium",
       "sources": [
-        "https://ghostintheshell.fandom.com/wiki/Togusa",
-        "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
-        "https://en.wikipedia.org/wiki/Appleseed_(manga)",
-        "note: one body: the rumpled ex-detective; the famous revolver becomes an invented stun pistol, never aimed at people"
+        "https://en.wikipedia.org/wiki/List_of_Bubblegum_Crisis_characters",
+        "https://en.wikipedia.org/wiki/AD_Police_Files",
+        "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808",
+        "note: one body: the late patrol cop in scuffed armour; nods used: the outgunned police of the armoured-vigilante shows"
       ]
     },
     "P17": {
@@ -1215,100 +1226,100 @@
     },
     "P19": {
       "base": "cyborg",
-      "presentation": "A lithe adult with a long dark braid streaked sunshine yellow, in an oversized charcoal hooded rain shell over a fitted dark tunic and boots. A thick braided data cable runs from the back of her neck to a spool on her hip, and a torso-sized glowing hologram map of exits, marked with big arrows, floats above her raised hand.",
+      "presentation": "A lithe adult with a long dark braid streaked sunshine yellow, in an oversized charcoal hooded rain shell over a fitted dark tunic and boots, a book-sized hacking deck strapped to her left forearm. A torso-sized glowing hologram map of exits, marked with big arrows, floats above her raised right hand.",
       "notOnPage": [
         "a silver-white bob with teal and pink tips, a white cropped jacket and a black bodysuit (one series' exact hacker)",
         "a young man in a hooded jacket with two hovering drones (one series' exact hacker)",
+        "a cable running from the back of the neck",
         "a skin-tight sexualised outfit",
         "a real gun"
       ],
-      "look": "Design recipe: lithe adult, long dark braid with a yellow streak, oversized charcoal hooded rain shell, thick cable from the back of the neck to a hip spool, a torso-sized hologram exit map over her raised hand.",
-      "core": "The crew's quietest hacker cares about one thing more than the score, the way out: out of the building, out of the city, someday all the way to the Moon, and every plan she makes starts at the exit and works backwards.",
+      "look": "Design recipe: lithe adult, long dark braid with a yellow streak, oversized charcoal hooded rain shell, book-sized deck strapped to the forearm, glowing hologram map of exits above one hand.",
+      "core": "The crew's quietest hacker cares about one thing more than the score, the way out: out of the building, out of the city, someday out to the other side of everything, and every plan she makes starts at the exit and works backwards.",
       "variants": [
-        "Guarded hacker who dreams of escaping to the Moon and keeps coming back for her crew",
-        "Smug master hacker with two drones who treats the heist as a game he plans to quit early",
-        "Exit-obsessed planner who rehearses the getaway more than the job itself"
+        "Guarded hacker who dreams of escaping the city and keeps coming back for her crew",
+        "Smug master hacker who treats the heist as a game he plans to quit early",
+        "Aloof hacker secretly working out how to open a door to the other side of the network"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-        "https://cyberpunk.fandom.com/wiki/Lucyna_Kushinada",
         "https://en.wikipedia.org/wiki/Akudama_Drive",
-        "note: one body: the braided hacker with a neck cable; nods used: the exit dream and the neck cable; romance off"
+        "https://en.wikipedia.org/wiki/Den-noh_Coil",
+        "note: one body: the hooded exit-planner with a forearm deck; nods used: the guarded hacker who always has a way out"
       ]
     },
     "P20": {
-      "base": "cyborg",
-      "presentation": "A short, compact adult with a fierce grin and hair in two high electric-orange bunches, in an oversized patched black bomber jacket. Her right forearm is a chunky mechanical cannon almost as long as she is, painted in mint and white candy stripes, braced against her hip as a big puff of foam bursts from the muzzle at a dented security drone.",
+      "base": "human",
+      "presentation": "A short, compact young woman with a fierce grin and a messy electric-orange crop, in an oversized patched black bomber jacket with pouches of foam cartridges across the chest. She braces a chunky shoulder-carried launcher almost as long as she is, painted in mint and white candy stripes, as a big puff of foam bursts from the muzzle at a dented security drone.",
       "notOnPage": [
-        "teal hair, pale blue skin and huge red and blue mechanical arms (one series' exact merc)",
+        "teal hair in twin tails, pale skin and huge red and blue mechanical arms (one series' exact merc)",
         "a blue-armoured boy robot in a helmet with an arm cannon (one game's exact hero)",
+        "a forearm replaced by a cannon (the old cannon-arm design)",
+        "a green-haired sniper in a police uniform (one series' exact sharpshooter)",
+        "a red-haired girl in a cowgirl hat with a revolver (one series' exact gunslinger)",
         "a real firearm aimed at a person",
         "a child body"
       ],
-      "look": "Design recipe: short grinning adult, two high electric-orange bunches, patched black bomber, right forearm a huge mint-and-white striped cannon puffing foam at a drone.",
-      "core": "The smallest member of the crew has the loudest voice, the biggest grin and a forearm cannon almost as long as she is, and she picks fights with gang bosses twice her height for fun.",
+      "look": "Design recipe: short grinning young woman, messy electric-orange crop, oversized patched black bomber with foam-cartridge pouches, mint-and-white candy-striped launcher almost as long as she is, foam puff at a drone.",
+      "core": "The crew's smallest member has the loudest voice, the biggest grin and the biggest gun in the room, a foam launcher almost as long as she is, and she is always lobbying for an even bigger one.",
       "variants": [
-        "Spiky-haired merc who fights beside her techie brother and picks the biggest target in the bar",
-        "Small robot hero whose forearm turns into a cannon for every boss fight",
-        "Night-market bouncer whose cannon arm doubles as a confetti launcher on festival nights"
+        "Trigger-happy police sharpshooter who threatens to quit and go merc if she doesn't get to fire more",
+        "Small hot-headed bounty hunter with a rifle longer than she is who keeps getting captured and rescued",
+        "Night-market bouncer whose launcher doubles as a confetti cannon on festival nights"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Rebecca_(Cyberpunk:_Edgerunners)",
-        "https://cyberpunk.fandom.com/wiki/Rebecca",
-        "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-        "https://en.wikipedia.org/wiki/Mega_Man_(character)",
-        "https://allthetropes.org/wiki/Arm_Cannon",
-        "note: one body: the orange-bunched brawler with a candy-striped cannon; nods used: the pint-sized fighter and the arm cannon; foam, never bullets"
+        "https://en.wikipedia.org/wiki/Burn-Up_W",
+        "https://en.wikipedia.org/wiki/Burst_Angel",
+        "note: one body: the small gunner with the candy-striped launcher; nods used: the loud trigger-happy crewmate with the oversized gun"
       ]
     },
     "P21": {
       "base": "human",
-      "presentation": "A tall, kind-faced adult with short dark hair and magnifying goggles pushed up on the forehead, wearing a long black coat over a white surgical tunic, standing in a clinic hung with spare chrome arms. A huge rocket-powered sledgehammer with two exhaust nozzles rests on his shoulder, and he offers a lollipop to someone out of frame.",
+      "presentation": "A tall, kind-faced woman with short grey-streaked hair, magnifying goggles pushed up on her forehead and a pencil behind one ear, in a long white surgical coat covered in scribbled notes over a heavy canvas tool apron. She stands in a clinic hung with spare chrome limbs, each with a big hand-written tag, and holds up a glowing prototype arm with a sticker that reads V0.9.",
       "notOnPage": [
-        "a mark on the forehead, a black trench coat and a rocket hammer on a tall fair-haired doctor (one manga's exact physician)",
+        "a mark on the forehead, a black trench coat and a rocket-powered hammer on a tall fair-haired doctor (one manga's exact physician)",
         "a grey-goateed ex-boxer with one heavy metal glove behind a shop counter (one game's exact surgeon)",
         "gore, open wounds, surgery close-ups",
         "a real gun"
       ],
-      "look": "Design recipe: tall kind-faced doctor, magnifying goggles up, long black coat over a white surgical tunic, among hanging chrome arms, a huge rocket sledgehammer on his shoulder.",
-      "core": "A gentle doctor runs a cluttered cyber-clinic that treats anyone who limps in, rebuilds broken machines and broken people for free, and by night goes out in a long coat with a rocket-powered hammer to collect the bounties that pay for it all.",
+      "look": "Design recipe: tall kind-faced woman, grey-streaked short hair, goggles up, pencil behind the ear, note-covered white coat over a tool apron, clinic of tagged chrome limbs, holding up a prototype arm marked V0.9.",
+      "core": "A gentle doctor runs a cluttered cyber-clinic that treats anyone who limps in and rebuilds broken bodies for free, because every limb she fits is an experimental prototype she is dying to see in action.",
       "variants": [
-        "Scrapyard physician who rebuilds a girl from a found cyborg head and hunts bounties after dark",
-        "Ex-boxer clinic surgeon who patches up mercs on credit and gives them a pep talk",
+        "Scientist from an elite enclave who fits a pit fighter with experimental limbs and follows him to study the results",
+        "Flamboyant case officer who rebuilds a witness as a cyborg and pairs her with a shape-shifting gadget",
         "Retired surgeon who rebuilds stray robot dogs in his back room"
       ],
       "confidence": "high",
       "sources": [
-        "https://battleangel.fandom.com/wiki/Daisuke_Ido",
-        "https://en.wikipedia.org/wiki/List_of_Battle_Angel_Alita_characters",
+        "https://en.wikipedia.org/wiki/Texhnolyze",
+        "https://en.wikipedia.org/wiki/Mardock_Scramble",
         "https://cyberpunk.fandom.com/wiki/Viktor_Vektor",
-        "note: one body: the dark-haired doctor with the rocket hammer; nods used: the clinic by day and the bounty hammer by night"
+        "note: one body: the note-scribbling prototype surgeon; nods used: the kindly back-alley cyber-doctor"
       ]
     },
     "P22": {
       "base": "human",
-      "presentation": "A wiry teen with messy black hair and a scowl, in an oversized olive bomber jacket whose right sleeve has puffed up like a balloon. A ring of floating chairs, traffic cones and a bicycle circles him, and a lilac aura crackles around his shoulders.",
+      "presentation": "A slight teenage girl with messy black hair and a nervous scowl, in an oversized olive hooded jacket with her hands jammed in the pockets. A ring of floating chairs, traffic cones, a bicycle and a cloud of loose coins circles her, and a lilac aura crackles around her shoulders.",
       "notOnPage": [
         "a red cape over a bare chest and a huge fleshy mutating arm (one film's exact psychic)",
+        "a jacket sleeve swelling up like a balloon (the old leaking-power design)",
         "blood, nosebleeds, injury to anyone",
         "an adult body",
         "pills and pill bottles"
       ],
-      "look": "Design recipe: wiry scowling teen, messy black hair, oversized olive bomber with one ballooning sleeve, a ring of floating chairs, cones and a bike, a lilac aura.",
-      "core": "The gang's smallest, most overlooked teen wakes up with enormous psychic power he can't control, and every time he gets upset the furniture floats, the streetlights pop and his jacket sleeve swells up like a balloon.",
+      "look": "Design recipe: slight scowling teen girl, messy black hair, oversized olive hooded jacket, hands in pockets, a ring of floating chairs, cones, a bicycle and coins, lilac aura.",
+      "core": "The crew's quietest, most overlooked kid has enormous psychic power she can't control, and every time she gets flustered the furniture floats, the streetlights pop and the vending machines start dispensing on their own.",
       "variants": [
-        "Biker-gang teen whose sudden power makes him want to outshine his best friend",
-        "High-schooler who gains telekinesis with his friends and uses it for pranks until it gets too big",
-        "Runaway lab kid whose floating toys give away where he is hiding"
+        "New kid in a housing block whose hidden power catches a falling baby and faces down a far older psychic",
+        "Bullied student who gains telekinesis with friends and films every prank until it gets too big",
+        "Runaway lab kid whose floating toys give away where they are hiding"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Tetsuo_Shima",
-        "https://en.wikipedia.org/wiki/Akira_(1988_film)",
+        "https://en.wikipedia.org/wiki/Domu:_A_Child%27s_Dream",
         "https://en.wikipedia.org/wiki/Chronicle_(film)",
-        "note: one body: the olive-bombered teen with a ballooning sleeve; mechanism psychic_power; teen, adult on the page, nonromantic"
+        "note: one body: the hooded teen in a ring of floating debris; nods used: the overlooked kid with uncontrollable telekinesis"
       ]
     },
     "P23": {
@@ -1316,7 +1327,7 @@
       "presentation": "A bubbly young adult with a big curly puff of hair and oversized round glasses, wearing a police dispatcher's headset and a pink cardigan over a pale blue uniform shirt, grinning as she types on a keyboard with a big candy jar balanced on top and wrappers scattered around.",
       "notOnPage": [
         "a red-haired young woman in a pink and purple armoured suit (one series' exact hacker)",
-        "a lab coat over a tight red outfit (one series' exact analyst)",
+        "a woman in a lab coat over a tight red outfit in a lab full of monitors (one series' exact analyst)",
         "a sexualised outfit",
         "a real gun"
       ],
@@ -1324,14 +1335,14 @@
       "core": "At the precinct she's the cheerful dispatcher with a candy habit; on the comms channel she's the hacker who opens every door, scrambles every tracker and doodles cartoons on the villain's screens.",
       "variants": [
         "Police dispatcher by day who hacks for a secret armoured team by night",
-        "Lab analyst who cracks the case from her chair and teases everyone who walks in",
+        "Calm tank co-pilot who hacks the enemy's systems from the passenger seat while his partner drives",
         "Rookie dispatcher whose only weapon draws cartoons on the villain's screens"
       ],
       "confidence": "high",
       "sources": [
         "https://bubblegumcrisis.fandom.com/wiki/Nene_Romanova",
-        "https://psychopass.fandom.com/wiki/Shion_Karanomori",
-        "note: one body: the curly-haired dispatcher; nods used: the bubbly cop-office mole who hacks and signs her work"
+        "https://en.wikipedia.org/wiki/Dominion_(manga)",
+        "note: one body: the curly-haired dispatcher; nods used: the bubbly police mole who hacks and signs her work"
       ]
     },
     "P24": {
@@ -1385,51 +1396,52 @@
       ]
     },
     "P26": {
-      "base": "cyborg",
-      "presentation": "A weathered detective in his fifties with spiky greying hair and stubble, in a long olive field coat with the left sleeve rolled up to the shoulder to show a heavy chrome prosthetic arm with thick hydraulic pistons at the elbow. A paint-stained cardigan underneath; he taps his temple knowingly with his other hand.",
+      "base": "human",
+      "presentation": "A stout older detective with a craggy face, a grey crew cut and reading glasses pushed up on his forehead, in a mustard cardigan under a short navy padded police windbreaker. A big dented green thermos hangs from a strap at his hip, a brick-thick paper notebook stuffed with clippings is tucked under one arm, and he holds out a steaming thermos cup to someone out of frame with a knowing look.",
       "notOnPage": [
-        "a dark brown suit, spiky brown hair and a tan coat with a bulky police weapon (one series' exact enforcer)",
-        "a leather jacket and vintage sneakers beside a white humanoid robot (one film's exact detective)",
-        "a real gun",
+        "a heavy chrome prosthetic arm with hydraulic pistons on a grey-haired detective in a tan trench coat (one series' exact veteran enforcer)",
+        "a leather jacket and vintage sneakers with a cybernetic arm beside a white humanoid robot (one film's exact detective)",
+        "a bald old man with a huge bushy white moustache (one manga artist's exact detective)",
         "a fedora (that belongs to noir)",
-        "a tan trench coat over a suit with spiky grey hair and a prosthetic left arm together (one series' exact veteran enforcer)"
+        "a real gun"
       ],
-      "look": "Design recipe: weathered fifties detective, spiky greying hair, stubble, long olive field coat with the left sleeve rolled up over a heavy chrome hydraulic arm, paint-stained cardigan, tapping his temple.",
-      "core": "The squad's oldest detective has a heavy chrome prosthetic arm, a battered field coat and forty years of instinct, and he solves the cases the computers can't by asking what a criminal would feel.",
+      "look": "Design recipe: stout older detective, craggy face, grey crew cut, reading glasses up, mustard cardigan under a navy police windbreaker, dented green thermos, brick-thick notebook, holding out a thermos cup.",
+      "core": "The squad's oldest detective carries a brick-thick paper notebook, a battered thermos and forty years of instinct, and he solves the cases the computers can't by walking the streets, pouring witnesses tea and asking what a criminal would feel.",
       "variants": [
-        "Veteran detective demoted to the field who mentors the rookie with old-school instinct",
-        "Robot-distrusting detective whose own arm is the most advanced machine in the room",
-        "Retired cop with a chrome arm who paints on his days off and still gets called in"
+        "Veteran detective who walks every lead on foot and mentors the rookie with old-school instinct",
+        "Foreign detective who arrives with his young nephew to arrest a rogue scientist and ends up protecting a robot girl",
+        "Calm precinct detective who does the legwork for a captain who seems too lazy to do it himself"
       ],
       "confidence": "high",
       "sources": [
-        "https://psychopass.fandom.com/wiki/Tomomi_Masaoka",
-        "https://en.wikipedia.org/wiki/List_of_Psycho-Pass_characters",
-        "https://en.wikipedia.org/wiki/I,_Robot_(film)",
-        "note: one body: the grey-haired detective with a chrome hydraulic arm; nods used: the prosthetic arm and the instinct that beats the computer"
+        "https://en.wikipedia.org/wiki/Metropolis_(2001_film)",
+        "https://en.wikipedia.org/wiki/Patlabor:_The_Movie",
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "note: one body: the cardigan-and-thermos detective; nods used: the shoe-leather veteran whose instinct beats the computer"
       ]
     },
     "P27": {
       "base": "human",
-      "presentation": "A lean adult with a practical short black haircut in a dark green utility jumpsuit with rolled sleeves and heavy boots, a satchel stuffed with hand-drawn maps across her chest and a coil of rope over one shoulder, reaching a hand down from the rim of an open manhole with an unimpressed look.",
+      "presentation": "A lean young woman with a tidy high black ponytail in white shrine robes with wide red trousers tucked into yellow rubber rain boots, a utility belt cinched over the robe. She fans out a thick stack of glowing printed paper talismans in one hand and with the other touches a paper-streamer purification wand, its handle wrapped in a taped data cable, to a sparking street junction box.",
       "notOnPage": [
         "a short-haired activist in dark clothes beside a big red capsule bike (one film's exact pair)",
         "a dark-haired rebel in a tank top inside a red planet's dome (one film's exact rebel)",
-        "a real gun",
-        "a romantic embrace"
+        "an elderly woman in thick round glasses behind a candy shop counter (one series' exact granny)",
+        "fire, burning talismans on a person",
+        "a real gun"
       ],
-      "look": "Design recipe: lean adult, short black hair, dark green utility jumpsuit, map satchel, rope coil, reaching down from an open manhole, unimpressed.",
-      "core": "A quick, serious member of an underground resistance keeps turning up just in time to drag the hero out of a raid, a hospital, a collapsing building, and is never impressed by the hero's thank-you speech.",
+      "look": "Design recipe: lean young woman, high black ponytail, white shrine robes, red trousers, yellow rain boots, fan of glowing paper talismans, streamer wand with a taped data cable touching a sparking junction box.",
+      "core": "A brisk, no-nonsense shrine keeper treats every bug, haunting and rogue program in the city as a curse to be purified, slaps printed paper talismans on misbehaving machines, and is somehow right every time.",
       "variants": [
-        "Resistance activist who drags a biker kid into the underground and out of every raid",
-        "Rebel guide on a mining colony who rescues the confused hero and leads him to the resistance",
-        "Tunnel courier who knows every sewer exit in the city by smell"
+        "Shrine priestess on a police squad that hunts things crawling out of the network",
+        "Granny candy-shop owner who sells handmade talisman stickers that ward off viruses",
+        "Exorcist-for-hire who unplugs, bows to and restarts every machine in a haunted tower"
       ],
       "confidence": "high",
       "sources": [
-        "https://en.wikipedia.org/wiki/Akira_(1988_film)",
-        "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
-        "note: one body: the green-jumpsuited tunnel rescuer; romance off"
+        "https://en.wikipedia.org/wiki/Silent_M%C3%B6bius",
+        "https://en.wikipedia.org/wiki/Den-noh_Coil",
+        "note: one body: the shrine keeper in rain boots; nods used: the techno-occult priestess and the talisman stickers that ward off viruses"
       ]
     },
     "P28": {
@@ -1469,15 +1481,14 @@
       "core": "The crew's warmest heavy is a big, laughing street merc who treats everyone like family, brings home cooking to the stakeout, and is absolutely certain the next job is the one that gets them into the big leagues.",
       "variants": [
         "Big-hearted street merc with big dreams who treats his partner like a sibling",
-        "Hulking crew boss who takes the new kid under his wing and keeps chasing bigger gigs",
+        "Best friend who talks his buddy into the one job that will buy them both a way out",
         "Bouncer who quits his job every Friday because this weekend's score is the big one"
       ],
       "confidence": "medium",
       "sources": [
         "https://cyberpunk.fandom.com/wiki/Jackie_Welles",
         "https://en.wikipedia.org/wiki/Cyberpunk_2077",
-        "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
-        "https://cyberpunk.fandom.com/wiki/Maine_(Edgerunners)",
+        "https://en.wikipedia.org/wiki/Elysium_(film)",
         "note: one body: the floral-shirted heavy with chrome forearms; nods used: the big heart and the big-score dream"
       ]
     },
@@ -1892,26 +1903,29 @@
       ]
     },
     "N07": {
-      "base": "cyborg",
-      "presentation": "A towering seven-foot full-body cyborg with a heavy white-and-red armoured frame and shoulders like a truck, a chrome helmet with a glowing amber visor slit over a scowling human jaw. His right arm ends in a giant six-barrelled cannon pointed at the ceiling and his left in a huge clawed hand, and he is wedged sideways in a revolving door.",
+      "base": "human",
+      "presentation": "A broad, swaggering hunter in a bulky glossy black-and-gold battlesuit themed on a stage magician: a top-hat-shaped helmet with the visor flipped up over a showman's grin and a waxed moustache, a short spangled red cape and white gloves. He flourishes a big wand-shaped launcher puffing a cloud of stage smoke while three white dove-shaped drones and a camera drone circle him.",
       "notOnPage": [
-        "a grey-black full-body cyborg with a skull-like steel faceplate and red eyes (one game's exact enforcer)",
+        "a towering full-body chrome cyborg with a skull-like steel faceplate, red eyes and a huge arm cannon (one game's exact enforcer)",
+        "a seven-foot full-body cyborg with truck-wide shoulders and a multi-barrel cannon arm (the old chrome-merc design)",
         "a hulking grey police robot with a brain in a glass case (one film's exact cyborg)",
+        "a big man in a suit covered in light bulbs on a dune buggy (one film's exact stalker)",
+        "a muscular assassin in a preacher's robe with a crucifix (one film's exact assassin)",
         "real guns aimed at people",
-        "gore, exposed flesh"
+        "fire, flamethrowers"
       ],
-      "look": "Design recipe: seven-foot white-and-red full-body cyborg, truck shoulders, chrome visor helmet over a scowling human jaw, six-barrelled cannon arm, clawed hand, wedged in a revolving door.",
-      "core": "The corporation's most feared enforcer has replaced everything but a scrap of himself with towering chrome, sneers at anyone still made of meat, and is constantly inconvenienced by his own over-engineered body.",
+      "look": "Design recipe: swaggering showman hunter, glossy black-and-gold magician-themed battlesuit, top-hat helmet with the visor up, waxed moustache, spangled red cape, white gloves, wand launcher puffing smoke, dove drones and a camera drone.",
+      "core": "The corporation's star hunter chases runaways across the city live on air in a themed battlesuit packed with tricks, is genuinely the best tracker money can buy, and cares a little more about the ratings than the catch.",
       "variants": [
-        "Corporate chrome giant who has replaced almost everything human and sneers at anyone who hasn't",
-        "Gang boss rebuilt into the corporation's new heavy police robot who wants his old life back",
-        "Scrapyard merc who keeps bolting on weapons until he can't fit through his own door"
+        "Game-show hunter in a themed costume who chases runners through a walled-off city on live television",
+        "Corporate assassin in a showy disguise who keeps turning up at the worst moment",
+        "Retired star hunter dragged back for one last broadcast who refuses to wear the new suit"
       ],
       "confidence": "high",
       "sources": [
-        "https://cyberpunk.fandom.com/wiki/Adam_Smasher",
-        "https://en.wikipedia.org/wiki/RoboCop_2",
-        "note: one body: the white-and-red chrome giant; nods used: full-body conversion and the cannon arm; ends stuck, never hurt"
+        "https://en.wikipedia.org/wiki/The_Running_Man_(1987_film)",
+        "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)",
+        "note: one body: the magician-themed star hunter; nods used: the televised corporate hunter in a gimmick suit"
       ]
     },
     "N08": {
@@ -1985,72 +1999,76 @@
     },
     "N11": {
       "base": "human",
-      "presentation": "A short elderly chief with a bald dome fringed in white hair, bushy white eyebrows and a stern frown, in an immaculate three-piece grey suit with a watch chain, leaning on a black walking cane at the open rear doors of an armoured squad van on a rain-slick street.",
+      "presentation": "A stocky older police chief with two wild tufts of white hair around a shiny bald dome, a rumpled dark-blue uniform coat and a tie yanked loose, standing at a striped police barricade on a rain-slick street. He grips a giant bottle of antacid in one fist and a battered megaphone in the other, wincing at a plume of smoke rising behind him.",
       "notOnPage": [
-        "a short old man with long white hair at the sides and a big nose in a brown suit (one series' exact chief)",
-        "a desk, a briefing room, paperwork",
+        "a short old man with long white hair at the sides and a big nose in a three-piece suit with a walking cane (one series' exact chief)",
+        "a desk, a briefing room, forms",
         "a real gun",
         "a real police force's insignia"
       ],
-      "look": "Design recipe: short elderly chief, bald dome fringed white, bushy white brows, stern frown, immaculate three-piece grey suit, black cane, at an armoured van's open doors in the rain.",
-      "core": "The squad's elderly chief is small, stern and quiet, never raises his voice, and wins every fight with the politicians upstairs so his squad can win theirs on the street.",
+      "look": "Design recipe: stocky older chief, wild white tufts round a bald dome, rumpled dark-blue uniform coat, loose tie, giant antacid bottle and battered megaphone at a striped barricade, wincing at smoke.",
+      "core": "The squad's chief looks permanently on the edge of collapse, tearing at his last tufts of hair and swigging antacid, yet he signs off on every reckless plan, holds the line against the politicians and always gets his squad what they need.",
       "variants": [
-        "Elderly section chief who bargains with prime ministers to keep his special unit alive",
-        "Gruff commander of a squad of convicts who keeps them on a tight leash and a long rope",
-        "Retired general who came back to run the counter-cyber unit and walks every raid with a cane"
+        "Police chief whose stomach flares every time his armoured squad flattens another block",
+        "Stern commanding officer of a convict squad who keeps one hand near the collar remote",
+        "Sleepy-looking captain who seems apathetic and is quietly the sharpest political operator in the force"
       ],
       "confidence": "high",
       "sources": [
-        "https://ghostintheshell.fandom.com/wiki/Daisuke_Aramaki",
-        "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
+        "https://en.wikipedia.org/wiki/Dominion_(manga)",
         "https://en.wikipedia.org/wiki/Cyber_City_Oedo_808",
-        "note: one body: the three-piece-suited chief with a cane; drawn on the street, never at a desk"
+        "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+        "note: one body: the frazzled chief at the barricade; nods used: the harried police chief who still backs his squad"
       ]
     },
     "N12": {
       "base": "human",
-      "presentation": "A slight figure in a navy baseball cap and a plain grey hoodie standing in a crowd, his face completely hidden by a giant floating circular logo: a winking crescent moon wearing headphones, ringed by scrolling orange text. The same logo glows on every screen and billboard behind him.",
+      "presentation": "A lanky, sleepy-eyed man with messy black hair, a stretched-out green cardigan over a faded T-shirt and slippers, slouched on a stool in a cramped flat stacked with towers of beige antique computers and boxes of old circuit boards. He cradles a brick-sized antique phone in one hand, thumb on the keys. On the big screen behind him, his own video feed shows a square block of glitching static where his face should be.",
       "notOnPage": [
-        "a blue smiling figure in a cap inside a circle of quoted text (one series' exact logo)",
+        "a floating circular logo with a cartoon face ringed by a band of scrolling text over a person's face (one series' exact hacker emblem)",
+        "any logo, emblem or insignia pasted over a face",
+        "a baseball cap and a hoodie with the face hidden by an emblem (one series' exact hacker)",
         "a pale female cyborg body torn in half on a floor (one film's exact scene)",
         "a real company's logo",
         "a real gun"
       ],
-      "look": "Design recipe: slight figure in a navy cap and grey hoodie, face hidden by a floating circular logo of a winking crescent moon in headphones ringed with orange text, the logo repeated on every screen behind.",
-      "core": "A legendary hacker nobody has ever seen hijacks every camera, screen and cybernetic eye in a crowd at once and pastes a giant animated logo over his own face, so the whole city sees the same winking emblem and nobody sees him.",
+      "look": "Design recipe: lanky sleepy man, messy black hair, stretched green cardigan, slippers, antique brick phone in one hand, towers of beige antique computers, his on-screen face a square block of glitching static.",
+      "core": "The city's most feared hacker works out of a cramped flat full of antique machines, takes only the jobs he finds interesting, refuses every payment in cash, and will crack a corporate fortress for one rare vintage circuit board.",
       "variants": [
-        "Logo-faced hacker who edits himself out of every eye in the room",
-        "Program born in the net that asks for political asylum inside a borrowed body",
-        "Copycat hackers who all wear the same logo and can't agree who started it"
+        "Freelance super-hacker who refuses money and works for rare vintage hardware",
+        "Wealthy tech whiz who turns down a satellite for her birthday and hacks for the fun of it",
+        "Legend of the net who only ever appears on screens as a block of static"
       ],
       "confidence": "high",
       "sources": [
-        "https://ghostintheshell.fandom.com/wiki/Laughing_Man",
-        "https://ghostintheshell.fandom.com/wiki/Puppet_Master",
-        "note: one body: the cap-and-hoodie hacker behind an invented moon logo; nod used: the logo pasted over the face"
+        "https://en.wikipedia.org/wiki/Battle_Programmer_Shirase",
+        "https://allthetropes.org/wiki/Battle_Programmer_Shirase",
+        "https://en.wikipedia.org/wiki/Burn-Up_W",
+        "note: one body: the slipper-wearing hacker with the brick phone; masking device: a square block of glitching static on screens, invented; never a logo"
       ]
     },
     "N13": {
       "base": "human",
-      "presentation": "A tall, serene adult with a long dark ponytail, in a long white high-collared coat, sitting on a rooftop ledge with an old cloth-bound book open in one hand and a finger marking the page, smiling gently above a street full of flashing sirens.",
+      "presentation": "A broad, composed older man with a silver-streaked swept-back mane and a neat grey beard, in a long dark formal coat over a sharp charcoal suit, standing on a rain-wet street corner with his eyes closed and one ear pressed to a humming iron lamp post. Two bodyguards in dark coats wait behind him with umbrellas raised, looking baffled.",
       "notOnPage": [
         "a pale man with silver-white hair in a white shirt holding a razor (one series' exact villain)",
         "a scarred man in a dark suit with a sculpted cyborg face (one series' exact revolutionary)",
+        "a tall serene figure in a long white high-collared coat reading an old book on a ledge (the old mastermind design)",
         "a real gun",
-        "anyone burning, anyone hurt"
+        "anyone hurt"
       ],
-      "look": "Design recipe: tall serene adult, long dark ponytail, long white high-collared coat, on a rooftop ledge with an old cloth-bound book open, smiling gently above flashing sirens.",
-      "core": "A calm mastermind the city's scanners can't flag strolls through the chaos he started, reading a battered old book, quoting it to the people chasing him, and asking whether any of them have ever made a choice of their own.",
+      "look": "Design recipe: broad composed older man, silver-streaked swept-back mane, grey beard, long dark formal coat, eyes closed, ear to a humming lamp post, baffled bodyguards with umbrellas behind.",
+      "core": "The chairman of the syndicate that runs the lower city is a calm, formidable man who keeps a fragile peace between the gangs with diplomacy and a fearsome reputation, and makes every big decision by listening to what he calls the voice of the city.",
       "variants": [
-        "Serene mastermind the city's crime scanners can't flag, quoting old books at his pursuers",
-        "Revolutionary who speaks for a crowd of refugees and wants to lift them all into the net",
-        "Polite cult founder who answers every accusation with a page number"
+        "Syndicate chairman of a crumbling underground city who claims the city's voice speaks into his mind",
+        "Slum mob boss who fixes fights and forges citizen papers for a price",
+        "Old gang patriarch who settles every turf dispute by listening to the drains"
       ],
       "confidence": "high",
       "sources": [
-        "https://psychopass.fandom.com/wiki/Shogo_Makishima",
-        "https://en.wikipedia.org/wiki/List_of_Ghost_in_the_Shell_characters",
-        "note: one body: the white-coated book-quoting mastermind"
+        "https://en.wikipedia.org/wiki/Texhnolyze",
+        "https://en.wikipedia.org/wiki/Megalobox",
+        "note: one body: the chairman listening to the lamp post; nods used: the underworld boss who keeps the peace"
       ]
     },
     "N14": {
@@ -2079,26 +2097,26 @@
     },
     "N15": {
       "base": "human",
-      "presentation": "A lanky scientist with wild teal hair, enormous round goggles and a huge delighted grin, in a stained white lab coat with too many pockets, eating a pudding cup with one hand while the other pulls a big lever, in a lab of bubbling tanks and half-built robots.",
+      "presentation": "A tall, stooped scientist with a wild grey mop and a big magnifying visor on a headband, in a scorch-marked white lab coat with rolled sleeves, beaming as he waves a giant multi-tool wrench. A waddling line of five small half-finished robots follows him like ducklings across a lab of sparking benches and spare parts.",
       "notOnPage": [
         "round glasses, wild blond hair and a manic grin over a plate of flan (one manga's exact scientist)",
         "a bald scientist with bristling grey side-hair and a big moustache (one game's exact villain)",
+        "a pudding cup, a dessert in hand (the old giggling-scientist design)",
         "gore, body parts in jars",
         "a real gun"
       ],
-      "look": "Design recipe: lanky scientist, wild teal hair, huge round goggles, delighted grin, stained lab coat, pudding cup in one hand, pulling a big lever among bubbling tanks and half-built robots.",
-      "core": "A cheerfully amoral genius in a stained lab coat rebuilds bodies, brains and broken machines just to see what happens, giggles through every catastrophe, and stops mid-experiment for dessert.",
+      "look": "Design recipe: tall stooped scientist, wild grey mop, magnifying visor on a headband, scorched lab coat, giant multi-tool wrench, a line of half-finished duckling robots, sparking lab.",
+      "core": "A cheerfully amoral genius rebuilds machines, gadgets and anyone who wanders into his lab with improvements nobody asked for, is thrilled when they backfire, and is always one prototype away from his masterpiece.",
       "variants": [
-        "Giggling nanotech genius who rebuilds fighters to see whether they can overcome their fate",
-        "Moustached robot-builder who sends a new robot after the hero every week",
+        "Rogue scientist secretly hired to build the most advanced robot in the city",
+        "Creator who reappears to bolt wings and cannons onto the android he built, without asking her first",
         "Lab-coated genius who upgrades the crew's gear without asking and won't say what the red button does"
       ],
       "confidence": "high",
       "sources": [
-        "https://battleangel.fandom.com/wiki/Desty_Nova",
-        "https://en.wikipedia.org/wiki/List_of_Battle_Angel_Alita_characters",
-        "https://en.wikipedia.org/wiki/Dr._Wily",
-        "note: one body: the teal-haired giggling scientist"
+        "https://en.wikipedia.org/wiki/Armitage_III",
+        "https://en.wikipedia.org/wiki/Metropolis_(2001_film)",
+        "note: one body: the visor-wearing tinkerer with duckling robots; nods used: the cheerful amoral genius who improves things nobody asked him to"
       ]
     },
     "N16": {

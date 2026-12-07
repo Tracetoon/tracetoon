@@ -32,7 +32,7 @@
       "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
     },
     {
-      "note": "Signature designs are nods, not copies: each cast character or machine shows one or two family cues from its presentation (a raised coat collar, a chrome arm, a mirrored eye-band, a capsule bike, a big walker with gun-arms) in its own invented colours and markings; never one character's or machine's complete design, name, emblem or colour scheme. Implants are big silhouette tells (a whole chrome limb, a visor across the eyes, a thick cable from the back of the neck, a glowing spine), never small ports or fine circuitry on skin."
+      "note": "Signature designs are nods, not copies: each cast character or machine shows one or two family cues from its presentation (a raised coat collar, a chrome arm, a mirrored eye-band, a long low motorbike, a big walker with gun-arms) in its own invented colours and markings; never one character's or machine's complete design, name, emblem or colour scheme. Implants are big silhouette tells (a whole chrome limb, a visor across the eyes, a thick cable from the back of the neck, a glowing spine), never small ports or fine circuitry on skin."
     },
     {
       "note": "Comic combat is welcome and nobody gets hurt: blades cut cables, doors and drones; hacks fizz and lock things out; robots get dented, tangled or switched off; foes end up glitched, netted or stuck in a lift. No real firearms are aimed at people: weapons are chunky invented tools, scanners and stun gear, pointed at machines, locks and props."
@@ -131,7 +131,6 @@
             "M31",
             "P05",
             "P11",
-            "P14",
             "P16",
             "P17",
             "P23",
@@ -190,18 +189,15 @@
       "message": "The bystander's joke is bluffing among real criminals: cast a companion with the frontline or damage function who takes her lies at face value."
     },
     {
-      "rule": "squad_leader_needs_squad",
+      "rule": "outsider_needs_local",
       "main": "M12",
       "supporter": {
-        "ids_any": [
-          "P14",
-          "P15",
-          "P16",
-          "P23",
-          "P26"
+        "functions_any": [
+          "utility",
+          "social"
         ]
       },
-      "message": "A squad commander needs one of her squad on the page: cast P14, P15, P16, P23 or P26 beside M12."
+      "message": "The sheltered elite's joke is street life: cast a companion with the utility or social function who knows the city below and keeps her out of trouble."
     },
     {
       "rule": "courier_needs_bodyguard",
