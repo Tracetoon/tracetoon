@@ -27,6 +27,12 @@ import f3_5 from '../../../genres/anime-shounen/presentation.json' with { type: 
 import m4 from '../../../genres/caper/genre.md' with { type: 'text' };
 import m5 from '../../../genres/cyberpunk/genre.md' with { type: 'text' };
 import m6 from '../../../genres/developer-humor/genre.md' with { type: 'text' };
+import f6_0 from '../../../genres/developer-humor/archetypes.json' with { type: 'json' };
+import f6_1 from '../../../genres/developer-humor/casting.json' with { type: 'json' };
+import f6_2 from '../../../genres/developer-humor/settings.json' with { type: 'json' };
+import f6_3 from '../../../genres/developer-humor/staples.json' with { type: 'json' };
+import f6_4 from '../../../genres/developer-humor/memes.json' with { type: 'json' };
+import f6_5 from '../../../genres/developer-humor/presentation.json' with { type: 'json' };
 import m7 from '../../../genres/fantasy-quest/genre.md' with { type: 'text' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
@@ -40,6 +46,12 @@ import f12_3 from '../../../genres/space-opera/staples.json' with { type: 'json'
 import f12_4 from '../../../genres/space-opera/memes.json' with { type: 'json' };
 import f12_5 from '../../../genres/space-opera/presentation.json' with { type: 'json' };
 import m13 from '../../../genres/superhero/genre.md' with { type: 'text' };
+import f13_0 from '../../../genres/superhero/archetypes.json' with { type: 'json' };
+import f13_1 from '../../../genres/superhero/casting.json' with { type: 'json' };
+import f13_2 from '../../../genres/superhero/settings.json' with { type: 'json' };
+import f13_3 from '../../../genres/superhero/staples.json' with { type: 'json' };
+import f13_4 from '../../../genres/superhero/memes.json' with { type: 'json' };
+import f13_5 from '../../../genres/superhero/presentation.json' with { type: 'json' };
 import m14 from '../../../genres/wild-west/genre.md' with { type: 'text' };
 import type { BuiltInGenreFiles } from './builtins.ts';
 
@@ -50,13 +62,13 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'anime-shounen', manifest: m3, files: { 'archetypes.json': f3_0, 'casting.json': f3_1, 'settings.json': f3_2, 'staples.json': f3_3, 'memes.json': f3_4, 'presentation.json': f3_5 } },
   { dir: 'caper', manifest: m4, files: {  } },
   { dir: 'cyberpunk', manifest: m5, files: {  } },
-  { dir: 'developer-humor', manifest: m6, files: {  } },
+  { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },
   { dir: 'fantasy-quest', manifest: m7, files: {  } },
   { dir: 'noir-detective', manifest: m8, files: {  } },
   { dir: 'pirates', manifest: m9, files: {  } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
   { dir: 'retro-rpg', manifest: m11, files: {  } },
   { dir: 'space-opera', manifest: m12, files: { 'archetypes.json': f12_0, 'casting.json': f12_1, 'settings.json': f12_2, 'staples.json': f12_3, 'memes.json': f12_4, 'presentation.json': f12_5 } },
-  { dir: 'superhero', manifest: m13, files: {  } },
+  { dir: 'superhero', manifest: m13, files: { 'archetypes.json': f13_0, 'casting.json': f13_1, 'settings.json': f13_2, 'staples.json': f13_3, 'memes.json': f13_4, 'presentation.json': f13_5 } },
   { dir: 'wild-west', manifest: m14, files: {  } },
 ];

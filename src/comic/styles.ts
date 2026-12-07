@@ -61,6 +61,54 @@ export const STYLES: Style[] = [
     lettering:
       'classic uppercase comic lettering in white balloons, exclamation-heavy, narration boxes',
   },
+  // Superhero's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
+  // drawn comics in the look of each era's newsstand superhero books.
+  {
+    id: 'superhero-silver',
+    name: 'Silver Age superhero comic',
+    family: 'american',
+    prompt:
+      '1960s American superhero comic book page printed on newsprint, bold even black ink outlines, clean heroic anatomy and square confident faces, no caricature, flat four-color process coloring in bright primaries, visible Ben-Day halftone dots in tints and skies, big theatrical poses with arms flung wide, flat color backgrounds behind the figures, starburst impacts and bold action lines, gadgets and machines drawn big and boxy',
+    palettes: ['full-color'],
+    moods: ['heroic', 'melodrama', 'retro', 'showdown', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons with bold italic emphasis words, yellow narration boxes, exclamation-heavy dialogue, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with halftone dots, kept sharp',
+      detailed: 'Detailed city background in bold ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-bronze',
+    name: 'Bronze Age superhero comic',
+    family: 'american',
+    prompt:
+      '1970s and early 1980s American superhero comic book page, dynamic muscular anatomy and emotive drawn faces with realistic proportions, no caricature, heavier brush inks with feathered shadows and big spotted blacks, moody four-color process coloring in deep blues, purples, reds and greens, visible halftone dots in light tints, rain-slick city streets, rooftops and water towers at night, dramatic diagonal compositions and figures leaping out of the panel',
+    palettes: ['full-color'],
+    moods: ['heroic', 'showdown', 'retro', 'drama', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, thought balloons with bubble tails, yellow narration captions, words in the scene lettered large on signs and billboards, huge outlined multicolor sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed city background in loose brush ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-modern',
+    name: 'Modern superhero comic',
+    family: 'american',
+    prompt:
+      'modern American superhero comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital coloring in flat base colors with hard-edged cel shadows, glowing colored energy effects on powers and gadgets, rim light separating each figure from the background, dynamic foreshortened action poses with bold ruled speed lines and impact bursts with flying debris, detailed but quieter city sets behind the characters',
+    palettes: ['full-color'],
+    moods: ['heroic', 'rescue', 'big win', 'showdown', 'superhero'],
+    lettering:
+      'all-caps comic lettering in white oval balloons with thin black borders, jagged burst balloons for shouts, rectangular caption boxes, words in the scene lettered large on signs and screens, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean in the scene\'s mood color, the figures kept sharp',
+    },
+  },
   {
     id: 'alt-comix',
     name: 'Indie alt-comix',
@@ -184,6 +232,69 @@ export const STYLES: Style[] = [
     palettes: ['full-color', 'limited'],
     moods: ['gag', 'everyday', 'relatable', 'small fix'],
     lettering: 'friendly hand-lettered balloons',
+  },
+  // Developer humor's house look (genre.md styleMix): the Tracetoon homepage comics, so
+  // readers see themselves; never the stick figures many developer strips use.
+  {
+    id: 'developer-strip',
+    name: 'Developer humor strip',
+    family: 'webcomic',
+    prompt:
+      'modern developer humor comic page, thick confident black outlines with rounded ends, bright cel-shaded color with one hard shadow tone, very expressive cartoon faces with big eyes, wide grins, gritted teeth and sweat drops, real proportions slightly stylized with big heads and hands, no stick figures, everyday developer gear drawn large and readable: laptops, hoodies, headphones, mugs, sticky notes and big glowing monitors, each panel on one bright flat color field with radiating burst lines behind the reaction, simple desks and rooms in thinner line behind the characters',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'deadpan', 'everyday', 'developer-humor'],
+    lettering:
+      'bold rounded hand lettering in white balloons with thick black borders, cream caption boxes with big hand-lettered titles, words on screens, sticky notes and signs lettered large, punchy sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one bright flat color field with a few radiating burst lines, kept sharp',
+      detailed: 'Detailed desk and room in thinner line that stays quieter than the characters',
+    },
+  },
+  // Developer humor's style mix also draws three developer-comic looks (genre.md styleMix).
+  {
+    id: 'dev-stick-figure',
+    name: 'Stick-figure dev strip',
+    family: 'webcomic',
+    prompt:
+      'stick-figure webcomic page: every character, whatever the script describes, is drawn as a stick figure with a plain round circle head, single black lines for the body, arms and legs, and dot eyes, and each description becomes at most one bold accessory drawn large (a beard, a tie, a headset, a hood, a mug), never clothes, hairstyles and shading on a body; machines and props as plain line drawings (a laptop, a server rack, a whiteboard); plain white panels with thin black borders, lots of empty white space, black ink with one accent color, deadpan timing with a quiet beat before the punchline',
+    palettes: ['bw-accent'],
+    moods: ['deadpan', 'dry humor', 'gag', 'developer-humor'],
+    lettering:
+      'neat hand-lettered text near each speaker with a short tail line, plain white balloons with thin borders, a short hand-lettered title above the strip',
+    backgrounds: {
+      soft: 'Plain white background behind the figures, kept sharp',
+      detailed: 'A few plain line objects behind the figures, the rest left white',
+    },
+  },
+  {
+    id: 'dev-office-strip',
+    name: 'Office newspaper strip',
+    family: 'newspaper',
+    prompt:
+      'classic newspaper office comic strip in thin even black ink with no shading, pale flat colors (beige, pale blue, pale yellow) on white, every character drawn as an exaggerated deadpan cartoon with an oversized head, a small body, an odd hair shape and half-lidded eyes, plain cubicle partitions, meeting tables and desk monitors behind them, stiff poses, small mouths, the punchline delivered without expression in the last panel',
+    palettes: ['full-color', 'limited'],
+    moods: ['deadpan', 'satire', 'dry humor', 'developer-humor'],
+    lettering:
+      'hand-lettered all-caps dialogue in simple white balloons, the last panel line kept the shortest, words on whiteboards and memos lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: a plain cubicle wall in one flat pale color, kept sharp',
+      detailed: 'Plain office furniture in thin even line that stays quieter than the characters',
+    },
+  },
+  {
+    id: 'dev-flat-vector',
+    name: 'Flat vector dev comic',
+    family: 'webcomic',
+    prompt:
+      'flat vector developer webcomic page, clean geometric shapes with no outlines, flat pastel colors with soft single-tone shadows, simple expressive faces with dot eyes and big mouths, rounded friendly characters, glowing laptop and monitor screens as bright color blocks, tidy minimal offices and server rooms, generous white margins between panels',
+    palettes: ['full-color'],
+    moods: ['gag', 'relatable', 'dry humor', 'developer-humor'],
+    lettering:
+      'clean rounded lettering in white balloons, short punchy lines, a bold caption box for the title, words on screens and sticky notes lettered large',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat pastel color field, kept sharp',
+      detailed: 'Minimal flat office shapes behind the characters, quieter than the figures',
+    },
   },
   {
     id: 'editorial-cartoon',
