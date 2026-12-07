@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.60",
-  "buildId": "ead09b317347c850c80f1202c1f69b49181d185269ab4d3c7b4347c5a9880fae",
+  "version": "1.0.0-rc.62",
+  "buildId": "259f028550e4e4688f9d94e65fa19d680070e24ba410f3032c3f2838fafbd604",
   "artifact": {
-    "runId": 47532403186,
-    "id": 15938540071,
-    "name": "tracetoon-candidate-b23a8c6894279f7d36681fc13ea13d443103e3d7-attempt-1",
-    "digest": "sha256:f63fa7d45320f8685c635773925fd807a1aae6cd701279976f9233151fa7b682"
+    "runId": 47730894608,
+    "id": 16021733685,
+    "name": "tracetoon-candidate-2cf5f8f3cfe921fa6634bdaf44d98185ccd54f0f-attempt-1",
+    "digest": "sha256:88a347e6bed32afbcd610b3a410dff09c56a123a46da803cdfe2380b76d4bc85"
   },
   "expected": {
-    "manifestSha256": "b44bb54008a1386de78faf9082b154487aad81462c52e4c099f682c69e615dfc",
-    "checksumsSha256": "00c0d7006dd4d0458f155939fe948cb3bc1537013a92b55c4a45f7097ef2ed49",
-    "windowsSha256": "46e72cb6c68b057177cc8e91ed3b8d02ced71b94432ec78c43481eaedc8ad9d4",
-    "bundleSha256": "9220208c71272601a666d476566b5625adcf880d9f6bafd5128338749b699820"
+    "manifestSha256": "8c48aac55e8849f85f19f4d676829ba415e92e65dff426a895b6b029e01224fa",
+    "checksumsSha256": "096ccd311304da1060d53b7c5df8f79a7dbaf378f61d7d51b2a985688c398a33",
+    "windowsSha256": "9c23783bd5cb2671717acf7262bbf7266e29d9bca56d17bc7710430b25a66ab2",
+    "bundleSha256": "0c2ef78dd1ca37e263f86bbf7b46c5ff3c71be3e07406a88ece582d4302360d0"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-05T15:02:04.000Z",
-    "reason": "The user asked to cut rc.60 once the release-mode fixes merged. The release carries 5 pull requests merged since v1.0.0-rc.59: Genres take turns: the host assigns each comic the next ready genre (#270); Space opera v2.4: western-only lead pool, slanted action gutters and energetic space-modern art (#271); Show reviewers of a release PR the pull requests it ships (#284); Group a release's PRs by area when labels and title prefixes don't place them (#285); tests: give the missing-engine digest test the scenario's isolated agent homes (#286). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-07T02:00:19.000Z",
+    "reason": "The user asked to cut rc.62 for the comic retry tie-breaker. The release carries 1 pull request merged since v1.0.0-rc.61: Comic concept retry: break a split comparison with the observer's scores (#295). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
