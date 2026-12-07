@@ -176,7 +176,7 @@ export const STYLES: Style[] = [
     name: 'Stick-figure dev strip',
     family: 'webcomic',
     prompt:
-      'minimal stick-figure webcomic page, plain white panels with thin black borders, characters drawn as stick figures with round circle heads, single black lines for arms and legs and dot eyes, each figure set apart by one bold accessory drawn large: a beard, a tie, a headset, a hood, a coffee mug, a few props drawn as plain line objects (a laptop, a server rack, a whiteboard), lots of empty white space, deadpan timing with a quiet beat before the punchline',
+      'stick-figure webcomic page: every character, whatever the script describes, is drawn as a stick figure with a plain round circle head, single black lines for the body, arms and legs, and dot eyes, and each description becomes at most one bold accessory drawn large (a beard, a tie, a headset, a hood, a mug), never clothes, hairstyles and shading on a body; machines and props as plain line drawings (a laptop, a server rack, a whiteboard); plain white panels with thin black borders, lots of empty white space, black ink with one accent color, deadpan timing with a quiet beat before the punchline',
     palettes: ['bw-accent'],
     moods: ['deadpan', 'dry humor', 'gag', 'developer-humor'],
     lettering:
@@ -191,7 +191,7 @@ export const STYLES: Style[] = [
     name: 'Office newspaper strip',
     family: 'newspaper',
     prompt:
-      'classic newspaper office comic strip, clean even black ink lines, deadpan exaggerated cartoon characters with oversized heads, small bodies, odd hairstyles and half-lidded stares, flat pale colors on a white ground, cubicle walls, meeting tables, whiteboards and desk monitors drawn plainly behind them, stiff poses and minimal expressions that sell the dry punchline in the last panel',
+      'classic newspaper office comic strip in thin even black ink with no shading, pale flat colors (beige, pale blue, pale yellow) on white, every character drawn as an exaggerated deadpan cartoon with an oversized head, a small body, an odd hair shape and half-lidded eyes, plain cubicle partitions, meeting tables and desk monitors behind them, stiff poses, small mouths, the punchline delivered without expression in the last panel',
     palettes: ['full-color', 'limited'],
     moods: ['deadpan', 'satire', 'dry humor', 'developer-humor'],
     lettering:
