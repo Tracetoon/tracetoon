@@ -53,6 +53,12 @@ import f7_3 from '../../../genres/fantasy-quest/staples.json' with { type: 'json
 import f7_4 from '../../../genres/fantasy-quest/memes.json' with { type: 'json' };
 import f7_5 from '../../../genres/fantasy-quest/presentation.json' with { type: 'json' };
 import m8 from '../../../genres/noir-detective/genre.md' with { type: 'text' };
+import f8_0 from '../../../genres/noir-detective/archetypes.json' with { type: 'json' };
+import f8_1 from '../../../genres/noir-detective/casting.json' with { type: 'json' };
+import f8_2 from '../../../genres/noir-detective/settings.json' with { type: 'json' };
+import f8_3 from '../../../genres/noir-detective/staples.json' with { type: 'json' };
+import f8_4 from '../../../genres/noir-detective/memes.json' with { type: 'json' };
+import f8_5 from '../../../genres/noir-detective/presentation.json' with { type: 'json' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m11 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
@@ -82,7 +88,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'cyberpunk', manifest: m5, files: { 'archetypes.json': f5_0, 'casting.json': f5_1, 'settings.json': f5_2, 'staples.json': f5_3, 'memes.json': f5_4, 'presentation.json': f5_5 } },
   { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },
   { dir: 'fantasy-quest', manifest: m7, files: { 'archetypes.json': f7_0, 'casting.json': f7_1, 'settings.json': f7_2, 'staples.json': f7_3, 'memes.json': f7_4, 'presentation.json': f7_5 } },
-  { dir: 'noir-detective', manifest: m8, files: {  } },
+  { dir: 'noir-detective', manifest: m8, files: { 'archetypes.json': f8_0, 'casting.json': f8_1, 'settings.json': f8_2, 'staples.json': f8_3, 'memes.json': f8_4, 'presentation.json': f8_5 } },
   { dir: 'pirates', manifest: m9, files: {  } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
   { dir: 'retro-rpg', manifest: m11, files: {  } },
