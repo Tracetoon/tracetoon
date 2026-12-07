@@ -436,6 +436,38 @@ describe('concept retry', () => {
     expect(s.incumbent).toBe('c2');
   });
 
+  test('a comparison split by position (the same slot both times) is broken by the observer scores', () => {
+    // rc.61: the comparator picked the second position in both orders, so neither comic won.
+    const s = spent();
+    nextStep(s);
+    s.candidates.push(funny('c2'));
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('B'), second: j('B') });
+    s.used.judgeCalls += 2;
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: 'c2', unresolved: [] });
+    expect(s.log.find((l) => l.candidate === 'c2')?.reason).toMatch(/order-unstable; tie broken by the observer: the retry scored higher on amusement \(4 vs 2\)/);
+  });
+
+  test('equal amusement: the retry wins only with fewer shortfalls', () => {
+    const s = loop(cand('c1', { observation: obs(4), check: check(true, [issue('script')]) }));
+    nextStep(s);
+    s.candidates.push(cand('c2', { kind: 'retry', observation: obs(4), check: check(true) }));
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('tie'), second: j('tie') });
+    s.used.judgeCalls += 2;
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: 'c2' });
+  });
+
+  test('a stable loss is not overturned by a higher score', () => {
+    const s = spent();
+    nextStep(s);
+    s.candidates.push(funny('c2'));
+    s.used.renders++;
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('A'), second: j('B') });
+    s.used.judgeCalls += 2;
+    expect(nextStep(s)).toMatchObject({ action: 'stop', selected: 'c1' });
+  });
+
   test('a retry that ties or loses keeps the incumbent, and nothing about the flat joke is reported', () => {
     for (const prefs of [['tie', 'tie'], ['A', 'B']] as const) {
       const s = spent();
@@ -454,14 +486,14 @@ describe('concept retry', () => {
   test('a factual error left on the selected comic is still reported', () => {
     const s = spent();
     nextStep(s);
-    const loser = flat('c2', 'retry');
-    s.candidates.push(loser);
+    const winner = funny('c2');
+    winner.check!.issues.push({ severity: 'major', target: 'facts', observed: 'the sign names the wrong command', instruction: 'fix the sign', preserve: '' } as any);
+    s.candidates.push(winner);
     s.used.renders++;
-    s.comparisons.push({ a: 'c1', b: 'c2', first: j('tie'), second: j('tie') });
+    s.comparisons.push({ a: 'c1', b: 'c2', first: j('B'), second: j('A') });
     s.used.judgeCalls += 2;
-    const c1 = s.candidates.find((c) => c.id === 'c1')!;
-    c1.check!.issues.push({ severity: 'major', target: 'facts', observed: 'the sign names the wrong command', instruction: 'fix the sign', preserve: '' } as any);
-    const n = nextStep(s) as { unresolved?: string[] };
+    const n = nextStep(s) as { selected?: string; unresolved?: string[] };
+    expect(n.selected).toBe('c2');
     expect(n.unresolved).toEqual(['facts: the sign names the wrong command']);
   });
 

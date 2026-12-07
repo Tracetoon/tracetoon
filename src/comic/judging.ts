@@ -603,6 +603,8 @@ function decide(s: LoopState, c: Candidate): string | undefined {
     accept(s, c, 'stable blind preference in both orders');
   else if (c.kind === 'concrete' && r.outcome === 'stable-tie')
     accept(s, c, `${c.target} repair verified; humor tie`);
+  else if (c.kind === 'retry' && inc && r.outcome !== 'stable-win' && retryTieBreak(c, inc))
+    accept(s, c, `comparison ${r.outcome}; ${retryTieBreak(c, inc)}`);
   else if (!inc) {
     // Eligible, but the not-eligible baseline was funnier or it is unresolved.
     s.fallback ??= c.id;
@@ -619,6 +621,26 @@ function decide(s: LoopState, c: Candidate): string | undefined {
         ? 'the incumbent won the blind comparison in both orders'
         : `comparison ${r.outcome}; incumbent kept`,
     );
+  return undefined;
+}
+
+/**
+ * The concept retry against the comic that fell short, when the blind
+ * comparison has no stable winner (the orders disagree, a tie, or uncertain).
+ * Asking the same comparator again repeats a positional bias, so the
+ * observer's own scores decide, which never compare positions: the retry
+ * wins with a higher amusement score, or with an equal score and fewer of
+ * the shortfalls that asked for it. Otherwise the incumbent stays.
+ */
+export function retryTieBreak(retry: Candidate, inc: Candidate): string | undefined {
+  const a = amusement(retry);
+  const b = amusement(inc);
+  if (a === null || b === null) return undefined;
+  if (a > b) return `tie broken by the observer: the retry scored higher on amusement (${a} vs ${b})`;
+  const mine = shortfalls(retry).length;
+  const theirs = shortfalls(inc).length;
+  if (a === b && mine < theirs)
+    return `tie broken by the observer: equal amusement (${a}), and the retry has fewer shortfalls (${mine} vs ${theirs})`;
   return undefined;
 }
 
