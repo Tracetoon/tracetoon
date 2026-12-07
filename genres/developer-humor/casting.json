@@ -1,0 +1,213 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} desk mascot (the rubber duck, the cache squirrel, the chaos monkey); found {count}.",
+      "coverage": "sidekick_count"
+    },
+    {
+      "rule": "tool_cap",
+      "count": {
+        "ids_in": "tool_ids"
+      },
+      "message": "This preset prefers at most {cap} personified tools in the support cast so the humans' predicament stays the story; found {count}.",
+      "coverage": "tool_count"
+    }
+  ],
+  "preset_weights": {
+    "sprint_team": 2,
+    "code_review_circle": 2,
+    "on_call_rotation": 2,
+    "outage_war_room": 2,
+    "ai_pair_duo": 2,
+    "business_review": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "note": "Aim the joke at the bug, the tool, the process, the predicament and the business side's decisions, never at who anyone is: no \"managers are stupid\", no age, gender, body or identity jokes. Everyone on the page is good at their job; the contradiction is the joke."
+    },
+    {
+      "note": "The suits may be the heel for their decisions (the deadline, the buzzword, the promise, the new name, the budget cut), never for who they are. They stay competent at their own game, and the developers win with one dry line and the PR's fix. Sarcasm is the default voice: deadpan, specific and kind underneath."
+    },
+    {
+      "note": "Personified tools are characters: draw each as its bold described body with a simple face, at desk scale beside the humans, and give it one signature move (the build server sulks, the linter raises its stop paddle, the duck just listens)."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "chaos"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two troublemakers: let one cause the problem and the other make it worse, so the fix has one clear culprit and one clear payoff."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09",
+            "P10",
+            "P11",
+            "P12",
+            "P13",
+            "P14",
+            "P36",
+            "P37",
+            "P38",
+            "P42",
+            "P44"
+          ]
+        },
+        "atLeast": 2
+      },
+      "note": "Two personified tools on the page: give each a different beat (one causes the failure, one helps find it) instead of two machines bickering."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "review"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several reviewers: give one the nitpick, one the approval and one the real catch, so the review has a setup and a payoff."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "on_call_rotation",
+          "outage_war_room"
+        ]
+      },
+      "note": "Outages stay funny: nothing real is lost, nobody is blamed, and the root cause is small and visible (a typo, an expired certificate, a forgotten flag)."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "business_review"
+        ]
+      },
+      "note": "In the launch review, plant the business side's decision in the first panel (the date on the cake, the new name on the label, the cut on the bill, the word on the scale) and let the PR's fix pay it off in the last; the suit gets the setup, a developer gets the last, driest word."
+    }
+  ],
+  "on_page": {
+    "companions": 2,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "agent_needs_reviewer",
+      "main": "M23",
+      "supporter": {
+        "functions_any": [
+          "review"
+        ],
+        "exclude_ids": [
+          "N11",
+          "N12",
+          "N13",
+          "N14",
+          "N15",
+          "N25",
+          "N26",
+          "N27",
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P36",
+          "P37",
+          "P38",
+          "P42",
+          "P44"
+        ]
+      },
+      "message": "The AI agent's joke lands in review: cast a human companion with the review function who reads its pull request."
+    },
+    {
+      "rule": "vibe_coder_needs_ai",
+      "main": "M24",
+      "supporter": {
+        "ids_any": [
+          "P07",
+          "P30"
+        ]
+      },
+      "message": "The vibe coder talks to an AI helper: cast P07 (the autocomplete sprite) or P30 (the demo wizard behind the curtain) beside M24."
+    },
+    {
+      "rule": "literal_needs_ticket_writer",
+      "main": "M27",
+      "supporter": {
+        "functions_any": [
+          "coding",
+          "support",
+          "social"
+        ],
+        "exclude_ids": [
+          "N11",
+          "N12",
+          "N13",
+          "N14",
+          "N15",
+          "N25",
+          "N26",
+          "N27",
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P06",
+          "P07",
+          "P08",
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P36",
+          "P37",
+          "P38",
+          "P42",
+          "P44"
+        ]
+      },
+      "message": "The literal-minded genius needs someone who wrote the ticket: cast a companion with the coding, support or social function to be taken literally."
+    }
+  ],
+  "retired_archetypes": [],
+  "match_lead_era": false,
+  "meme_offer": "weighted"
+}
