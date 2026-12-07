@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 9 below. The
-6 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 10 below. The
+5 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -167,6 +167,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (classic `fantasy-classic`, modern `fantasy-modern`) in `assignedStyle`.
 
+## `noir-detective`: Noir detective
+
+- **Setting:** hard-boiled noir's city at night: the private eye's office behind a frosted-glass door, a rain-soaked street under a streetlamp, a blue-lit jazz club, an interrogation room, the waterfront, a mansion drawing room, drawn as a noir comic
+- **Archetypes:** private eyes, fatales, informants, cops, crime bosses and animal detectives from the guide
+- **Props that carry the PR's words:** evidence board with red string; case file stamped big; frosted office door lettering; newspaper headline held up; chalk outline of the stolen object; the streetlamp's hard light
+- **Joke hooks:** the culprit was the cache all along; the clue is one character; the witness only speaks in logs; the alibi is a test that never ran; the red herring is a misleading log line; the evidence board's red string is the call graph; the narration explains the whole diff; the case was about something else all along
+- **Styles that suit it:** `noir-classic`, `noir-neo`
+- **Cast:** generated from an archetype guide of 102 archetypes in 11 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `noir-classic`, neo `noir-neo`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -195,7 +205,6 @@ genres`
 Classic one-file genres awaiting conversion:
 
 - `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
-- `noir-detective` (Noir detective): a rain-streaked office, a smoky bar, a crime scene at night; styles `noir`, `manga-ink`, `alt-comix`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
