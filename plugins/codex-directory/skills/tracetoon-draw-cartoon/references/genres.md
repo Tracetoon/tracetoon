@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 10 below. The
-5 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 11 below. The
+4 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -137,6 +137,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (classic `shounen-classic`, modern `shounen-modern`) in `assignedStyle`.
 
+## `caper`: Spy and heist caper
+
+- **Setting:** spy-fi and heist capers' worlds: a crew hideout with the blueprint board, a bank vault, a casino floor, a museum gala, a villain's volcano lair, a gadget lab, a getaway chase, drawn as a caper comic
+- **Archetypes:** masterminds, safecrackers, agents, quartermasters, villains and getaway cars from the guide
+- **Props that carry the PR's words:** vault blueprint on a big board; laser-grid panel; safe dial drawn huge; dossier stamped TOP SECRET; gadget tag on a briefcase; self-destruct countdown
+- **Joke hooks:** the elaborate plan versus the door that was unlocked; the briefing on the big board is the diff; the gadget does exactly one thing and it's the right one; the laser grid is a test matrix; the villain explains the whole diff before the trap; the decoy briefcase is a test double; the disarm switch is a feature flag; the getaway is a rollback
+- **Styles that suit it:** `caper-sixties`, `caper-modern`
+- **Cast:** generated from an archetype guide of 104 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (sixties `caper-sixties`, modern `caper-modern`) in `assignedStyle`.
+
 ## `cyberpunk`: Cyberpunk
 
 - **Setting:** cyberpunk's neon cities: rain-slick streets under giant signs, a netrunner's den full of cables, a fixer's bar, a corporate tower penthouse, a server vault, a night market, a rooftop with flying cars, drawn as a cyberpunk comic
@@ -204,7 +214,6 @@ genres`
 
 Classic one-file genres awaiting conversion:
 
-- `caper` (Spy and heist caper): a vault, a casino back office, a getaway van, a secret lair, a briefing room, a rooftop chase; styles `noir`, `silver-age`, `ligne-claire`, `webcomic`.
 - `pirates` (High-seas pirates): a pirate ship deck, a treasure island, a port tavern; styles `euro-humor`, `webcomic`, `silver-age`.
 - `post-apocalyptic` (Wasteland): a desert wasteland, a scrap fort, a convoy on a broken highway; styles `alt-comix`, `superhero`, `noir`.
 - `retro-rpg` (Retro video game): an 8/16-bit game world: overworld map, shop, boss arena; styles `pixel-16bit`, `chibi-anime`, `webcomic`.
