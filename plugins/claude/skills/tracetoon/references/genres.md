@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -126,15 +126,21 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 10 presets; each comic gets a `generatedCast`, one of 14 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (modern `space-modern`, classic `space-classic`) in `assignedStyle`.
 
+## `superhero`: Superhero
+
+- **Setting:** superhero comics' worlds: city rooftops at night, a team headquarters, a cave base, a villain's lair with a deathtrap, a newsstand street, a cosmic void, a school for gifted kids, drawn as a superhero comic
+- **Archetypes:** heroes, sidekicks, villains, civilians and hero machines from the archetype guide
+- **Props that carry the PR's words:** hero signal in the sky; newspaper front page held up; villain blueprint on a big board; deathtrap control lever; team headquarters big screen; giant prop in the trophy room
+- **Joke hooks:** the superpower is reading the error message; the villain explains the whole diff before the trap; the deathtrap has a test that never runs; the quick change happens in a server closet; the hero signal in the sky is a failing build badge; the team-up starts with a fight over a misunderstanding of the API; the evil twin is a forked config; the secret identity is a renamed variable
+- **Styles that suit it:** `superhero-silver`, `superhero-bronze`, `superhero-modern`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (silver `superhero-silver`, bronze `superhero-bronze`, modern `superhero-modern`) in `assignedStyle`.
+
 ## Genres not taking turns yet
 
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `superhero` (Superhero): superhero comics' worlds: city rooftops at night, a team headquarters, a cave base, a villain's lair with a deathtrap, a newsstand street, a cosmic void, a school for gifted kids, drawn as a superhero comic; a generated cast from 100 archetypes; styles `superhero-silver`, `superhero-bronze`, `superhero-modern`.
 
 Classic one-file genres awaiting conversion:
 

@@ -1,8 +1,8 @@
 ---
 id: superhero
 name: Superhero
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: superhero comics' worlds: city rooftops at night, a team headquarters, a cave base, a villain's lair with a deathtrap, a newsstand street, a cosmic void, a school for gifted kids, drawn as a superhero comic
 audience: a long-time superhero comics reader
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
