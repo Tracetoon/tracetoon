@@ -1882,14 +1882,15 @@
     },
     "N06": {
       "base": "human",
-      "presentation": "A tall teen council president with sleek dark-red hair standing at the top of a grand marble staircase, foil raised in salute. He wears a princely white blazer with gold epaulettes, a gold sash and a short white cape, with a big gold crown emblem on the chest. Three more council members in matching white uniforms stand behind him, each with a different big emblem (a rose, a star, a spade). Above them, a giant old brass key glows in the sky like a moon.",
+      "presentation": "A tall teen council president with sleek dark-red hair standing at the top of a grand marble staircase, foil raised in salute. He wears a princely white blazer with gold epaulettes, a gold sash and a short white cape, with a thick gold tassel cord across the chest. Three more council members in matching white uniforms stand behind him, each with a different big emblem (a rose, a star, a spade). Above them, a giant old brass key glows in the sky like a moon.",
       "notOnPage": [
         "a council in green-and-white military uniforms with rose signet rings duelling in a castle in the sky (one council's exact look)",
         "four children in capes on chairs named for card ranks with small guardian creatures (one council's exact look)",
         "a duel with blood, a wounded student",
-        "a bride as the prize"
+        "a bride as the prize",
+        "rose, crown, star and card-suit chest emblems"
       ],
-      "look": "Design recipe: tall teen president with sleek dark-red hair at the top of a marble staircase, foil raised; white princely blazer, gold epaulettes, gold sash, short white cape, big gold crown emblem; three council members behind with rose, star and spade emblems; giant brass key glowing in the sky.",
+      "look": "Design recipe: tall teen president with sleek dark-red hair at the top of a marble staircase, foil raised; white princely blazer, gold epaulettes, gold sash, short white cape, thick gold tassel cord; three council members behind in burgundy, black and silver sashes; giant brass key glowing in the sky.",
       "core": "The school's student council is an elite, princely court: its members wear capes, sit in ranked chairs, receive mysterious letters, and settle every dispute by formal duel in a hidden arena for a prize none of them will explain.",
       "variants": [
         "Student council whose members are the duellists fighting sword duels in a hidden arena for a mysterious bride's power",
