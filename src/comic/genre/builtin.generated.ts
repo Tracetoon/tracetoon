@@ -66,6 +66,12 @@ import f8_3 from '../../../genres/noir-detective/staples.json' with { type: 'jso
 import f8_4 from '../../../genres/noir-detective/memes.json' with { type: 'json' };
 import f8_5 from '../../../genres/noir-detective/presentation.json' with { type: 'json' };
 import m9 from '../../../genres/pirates/genre.md' with { type: 'text' };
+import f9_0 from '../../../genres/pirates/archetypes.json' with { type: 'json' };
+import f9_1 from '../../../genres/pirates/casting.json' with { type: 'json' };
+import f9_2 from '../../../genres/pirates/settings.json' with { type: 'json' };
+import f9_3 from '../../../genres/pirates/staples.json' with { type: 'json' };
+import f9_4 from '../../../genres/pirates/memes.json' with { type: 'json' };
+import f9_5 from '../../../genres/pirates/presentation.json' with { type: 'json' };
 import m10 from '../../../genres/post-apocalyptic/genre.md' with { type: 'text' };
 import m11 from '../../../genres/retro-rpg/genre.md' with { type: 'text' };
 import f11_0 from '../../../genres/retro-rpg/archetypes.json' with { type: 'json' };
@@ -101,7 +107,7 @@ export const BUILT_IN_GENRE_FILES: BuiltInGenreFiles[] = [
   { dir: 'developer-humor', manifest: m6, files: { 'archetypes.json': f6_0, 'casting.json': f6_1, 'settings.json': f6_2, 'staples.json': f6_3, 'memes.json': f6_4, 'presentation.json': f6_5 } },
   { dir: 'fantasy-quest', manifest: m7, files: { 'archetypes.json': f7_0, 'casting.json': f7_1, 'settings.json': f7_2, 'staples.json': f7_3, 'memes.json': f7_4, 'presentation.json': f7_5 } },
   { dir: 'noir-detective', manifest: m8, files: { 'archetypes.json': f8_0, 'casting.json': f8_1, 'settings.json': f8_2, 'staples.json': f8_3, 'memes.json': f8_4, 'presentation.json': f8_5 } },
-  { dir: 'pirates', manifest: m9, files: {  } },
+  { dir: 'pirates', manifest: m9, files: { 'archetypes.json': f9_0, 'casting.json': f9_1, 'settings.json': f9_2, 'staples.json': f9_3, 'memes.json': f9_4, 'presentation.json': f9_5 } },
   { dir: 'post-apocalyptic', manifest: m10, files: {  } },
   { dir: 'retro-rpg', manifest: m11, files: { 'archetypes.json': f11_0, 'casting.json': f11_1, 'settings.json': f11_2, 'staples.json': f11_3, 'memes.json': f11_4, 'presentation.json': f11_5 } },
   { dir: 'space-opera', manifest: m12, files: { 'archetypes.json': f12_0, 'casting.json': f12_1, 'settings.json': f12_2, 'staples.json': f12_3, 'memes.json': f12_4, 'presentation.json': f12_5 } },
