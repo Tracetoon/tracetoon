@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `anime-shounen`: Shounen anime
+
+- **Setting:** battle and adventure shounen's worlds: a training ground, a tournament arena, a pirate crew's ship, a ninja village gate, a spirit swordsmen's battlefield, a hero academy yard, a sports court, drawn as shounen anime
+- **Archetypes:** shounen heroes, rivals, mentors, crews and spirits from the archetype guide
+- **Props that carry the PR's words:** giant training scroll; tournament bracket board; wanted poster pasted on a wall; attack-name banner across the panel; ramen stand sign; dojo signboard
+- **Joke hooks:** a whole training arc to fix one test; the power reading goes off the scale on a one-line diff; shouting the attack name before the deploy; the rival turns out to be the linter; the friendship speech that turns the fight is a code review; a flashback in the middle of the fight explains the bug; the tournament bracket is the test matrix; the sealed beast is a config flag
+- **Styles that suit it:** `shounen-classic`, `shounen-modern`
+- **Cast:** generated from an archetype guide of 102 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (classic `shounen-classic`, modern `shounen-modern`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -131,10 +141,6 @@ that genre's data files with its own manifest and any files it adds.
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `anime-shounen` (Shounen anime): battle and adventure shounen's worlds: a training ground, a tournament arena, a pirate crew's ship, a ninja village gate, a spirit swordsmen's battlefield, a hero academy yard, a sports court, drawn as shounen anime; a generated cast from 102 archetypes; styles `shounen-classic`, `shounen-modern`.
 
 Classic one-file genres awaiting conversion:
 

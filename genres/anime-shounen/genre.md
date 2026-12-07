@@ -1,8 +1,8 @@
 ---
 id: anime-shounen
 name: Shounen anime
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: battle and adventure shounen's worlds: a training ground, a tournament arena, a pirate crew's ship, a ninja village gate, a spirit swordsmen's battlefield, a hero academy yard, a sports court, drawn as shounen anime
 audience: a long-time shounen anime and manga fan
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.
