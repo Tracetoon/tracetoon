@@ -14,10 +14,10 @@
       "url": "https://knowyourmeme.com/memes/its-over-9000"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
+      "P18",
+      "P24",
       "N21"
     ],
     "priority": 97
@@ -37,21 +37,19 @@
       "url": "https://knowyourmeme.com/memes/you-are-already-dead-omae-wa-mou-shindeiru"
     },
     "suits": [
-      "M13",
-      "M02",
+      "M21",
       "M05",
-      "M07",
       "N21",
       "M09",
-      "P14",
-      "N04"
+      "P07",
+      "P37"
     ],
     "priority": 95
   },
   {
     "id": "sh-003",
     "name": "The hundred-crack fist",
-    "allusion": "A bare-chested martial artist unleashes a blur of a hundred punches with a high-pitched 'ATATATATATA!' and finishes with one calm, drawn-out 'WATAAA!'",
+    "allusion": "A stoic martial artist unleashes a blur of a hundred punches with a high-pitched 'ATATATATATA!' and finishes with one calm, drawn-out 'WATAAA!'",
     "cues": [
       "Dozens of after-image fists in a fan around one body",
       "Huge 'ATATATA' sound-effect lettering across the panel",
@@ -63,16 +61,13 @@
       "url": "https://knowyourmeme.com/memes/hokuto-hyakuretsu-ken-ah-tatatatatata"
     },
     "suits": [
-      "M13",
       "M02",
-      "M05",
-      "M07",
       "M31",
+      "P24",
       "M12",
       "M17",
-      "M19",
-      "P14",
-      "N04"
+      "P29",
+      "N10"
     ],
     "priority": 86
   },
@@ -91,9 +86,7 @@
       "url": "https://knowyourmeme.com/memes/yamchas-death-pose"
     },
     "suits": [
-      "M01",
-      "M02",
-      "M03"
+      "P18"
     ],
     "priority": 84
   },
@@ -116,10 +109,10 @@
       "M06",
       "N03",
       "N16",
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 88
   },
@@ -142,10 +135,10 @@
       "M06",
       "N03",
       "N16",
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 86
   },
@@ -165,11 +158,11 @@
     },
     "suits": [
       "M31",
+      "P24",
       "M12",
       "M17",
-      "M19",
-      "M04",
       "M29",
+      "M19",
       "N21",
       "P29"
     ],
@@ -190,14 +183,14 @@
       "url": "https://allthetropes.org/wiki/Fusion_Dance"
     },
     "suits": [
-      "P09",
-      "P23",
+      "P18",
+      "M01",
       "N23",
-      "N24",
-      "M04",
+      "P24",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "requires": [
       "fusion_technique"
@@ -219,20 +212,26 @@
       "url": "https://allthetropes.org/wiki/Combined_Energy_Attack"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "N05"
+      "M19",
+      "P18",
+      "N05",
+      "M07",
+      "M14",
+      "M16",
+      "N12",
+      "N28"
     ],
     "priority": 80
   },
   {
     "id": "sh-010",
     "name": "The instinct form",
-    "allusion": "The hero's hair turns silver, his face goes perfectly calm and his body dodges every blow without him thinking about it, while a choir chants in the background ('The body ships the fix before the brain reads the ticket').",
+    "allusion": "The hero's face goes perfectly calm and his body dodges every blow without him thinking about it, while a choir chants in the background ('The body ships the fix before the brain reads the ticket').",
     "cues": [
-      "Hero with silver upswept hair and a serene expression",
+      "Hero with a perfectly serene, half-lidded expression",
       "A swirl of afterimages as punches miss him",
       "Opponent sweating mid-swing"
     ],
@@ -242,10 +241,10 @@
       "url": "https://knowyourmeme.com/memes/ultra-instinct"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
+      "M19",
       "P20"
     ],
     "priority": 80
@@ -267,16 +266,13 @@
     "suits": [
       "N05",
       "N11",
+      "M13",
       "P25",
-      "M04",
       "M29",
       "M12",
       "M17",
-      "M14",
-      "M20",
-      "P26",
-      "P41",
-      "N10"
+      "M19",
+      "M14"
     ],
     "priority": 84
   },
@@ -295,14 +291,14 @@
       "url": "https://allthetropes.org/wiki/Worthy_Opponent"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
-      "M04",
+      "P18",
+      "P24",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 80
   },
@@ -325,7 +321,7 @@
       "P19",
       "P28",
       "P35",
-      "N27"
+      "P07"
     ],
     "priority": 70
   },
@@ -344,14 +340,14 @@
       "url": "https://allthetropes.org/wiki/Schedule_Slip"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "P09",
-      "P23",
+      "M19",
+      "M01",
       "N23",
-      "N24"
+      "P18",
+      "P24"
     ],
     "priority": 64
   },
@@ -370,10 +366,11 @@
       "url": "https://knowyourmeme.com/memes/naruto-run"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
+      "M19",
+      "M04",
       "M22",
       "N06",
       "N07",
@@ -398,10 +395,10 @@
       "url": "https://knowyourmeme.com/memes/naruto-fillers"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 84
   },
@@ -424,13 +421,15 @@
       "P28",
       "P35",
       "M31",
+      "P24",
       "M12",
       "M17",
-      "M19",
-      "P29",
       "P30",
       "P31",
-      "N19"
+      "P36",
+      "N19",
+      "N20",
+      "N26"
     ],
     "priority": 80
   },
@@ -439,7 +438,7 @@
     "name": "The reconciliation handshake",
     "allusion": "Two legendary rival founders clasp hands to seal a truce, and fans endlessly relabel the pair as any two enemies who secretly agree on one thing ('Frontend and backend: \"blame the cache\"').",
     "cues": [
-      "Two long-haired warriors gripping hands firmly",
+      "Two rival warriors gripping hands firmly",
       "Labels floating over each warrior's head",
       "A cliff edge and a sunrise behind them"
     ],
@@ -449,13 +448,11 @@
       "url": "https://knowyourmeme.com/memes/naruto-handshake"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
-      "P13",
-      "P32",
-      "N17"
+      "P18",
+      "P24",
+      "N07"
     ],
     "priority": 78
   },
@@ -474,10 +471,11 @@
       "url": "https://en.wikipedia.org/wiki/Boruto:_Naruto_the_Movie"
     },
     "suits": [
-      "M04",
+      "N07",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 72
   },
@@ -496,20 +494,17 @@
       "url": "https://allthetropes.org/wiki/Doppelganger_Attack"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
+      "M19",
+      "M04",
       "M22",
       "N06",
       "N07",
       "P15",
       "P33",
-      "P34",
-      "P36",
-      "N14",
-      "N20",
-      "N25"
+      "P34"
     ],
     "requires": [
       "clone_technique"
@@ -535,10 +530,10 @@
       "M22",
       "N06",
       "N07",
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
+      "P18",
+      "P24",
       "P15",
       "P33",
       "P34"
@@ -548,9 +543,9 @@
   {
     "id": "sh-022",
     "name": "Lost on the road of life",
-    "allusion": "The lanky sensei strolls in hours late with his nose in a paperback novel and a fresh excuse every time ('Sorry, I got lost on the road of life').",
+    "allusion": "The lanky sensei strolls in hours late, waving casually, with a fresh excuse every time ('Sorry, I got lost on the road of life').",
     "cues": [
-      "Tall teacher reading a paperback while waving casually",
+      "Tall teacher waving casually as he strolls in hours late",
       "Students glaring with a clock behind them",
       "A big 'LATE AGAIN' caption"
     ],
@@ -583,8 +578,8 @@
     },
     "suits": [
       "P06",
-      "P19",
       "M06",
+      "P19",
       "P28"
     ],
     "priority": 74
@@ -607,15 +602,16 @@
       "P19",
       "P28",
       "P35",
-      "M04",
       "M29",
       "M12",
       "M17",
+      "M19",
+      "M32",
       "P31",
       "P36",
-      "N14",
       "N20",
-      "N25"
+      "N26",
+      "N27"
     ],
     "priority": 78
   },
@@ -634,11 +630,12 @@
       "url": "https://allthetropes.org/wiki/The_Power_of_Friendship"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "N21"
+      "M19",
+      "N21",
+      "P18"
     ],
     "priority": 90
   },
@@ -658,20 +655,17 @@
     },
     "suits": [
       "M31",
+      "P24",
       "M12",
       "M17",
-      "M19",
       "P19",
       "P28",
       "P35",
-      "P09",
+      "M01",
       "P30",
       "P31",
-      "P36",
-      "N14",
       "N19",
-      "N20",
-      "N25"
+      "N26"
     ],
     "priority": 82
   },
@@ -690,19 +684,19 @@
       "url": "https://en.wikipedia.org/wiki/Naruto_Uzumaki"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 82
   },
   {
     "id": "sh-028",
     "name": "I'm going to be king of the pirates",
-    "allusion": "A grinning boy in a straw hat stands on the prow and announces to a bar full of hardened pirates that he's going to be king of them all, as if it were obvious ('I'm gonna be the maintainer of this whole repo!').",
+    "allusion": "A grinning boy stands on the prow and announces to a bar full of hardened pirates that he's going to be king of them all, as if it were obvious ('I'm gonna be the maintainer of this whole repo!').",
     "cues": [
-      "Boy in a straw hat with one foot on the ship's prow",
+      "Grinning boy with one foot on the ship's prow",
       "Hardened pirates spitting out their drinks",
       "A huge sunny sky and the open sea"
     ],
@@ -714,11 +708,12 @@
     "suits": [
       "M01",
       "N23",
+      "N24",
       "P08",
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 92
   },
@@ -739,10 +734,10 @@
     "suits": [
       "M01",
       "N23",
+      "N24",
       "P08",
       "P03",
       "M30",
-      "P04",
       "P05",
       "N01",
       "N02"
@@ -766,20 +761,19 @@
     "suits": [
       "M01",
       "N23",
+      "N24",
       "P08",
       "N05",
-      "P37",
-      "P38",
-      "N22"
+      "P37"
     ],
     "priority": 78
   },
   {
     "id": "sh-031",
     "name": "The swordsman who always gets lost",
-    "allusion": "A fearsome three-sword fighter gets lost walking in a straight line, climbs the stairs when told to go down, and insists everyone else moved.",
+    "allusion": "A fearsome swordsman gets lost walking in a straight line, climbs the stairs when told to go down, and insists everyone else moved.",
     "cues": [
-      "Swordsman with three swords at his hip at a crossroads",
+      "Swordsman with a sheathed blade at his hip, standing at a crossroads",
       "Signposts all pointing one way while he walks the other",
       "Crewmates shouting 'WRONG WAY!' from far behind"
     ],
@@ -789,15 +783,9 @@
       "url": "https://allthetropes.org/wiki/No_Sense_of_Direction"
     },
     "suits": [
-      "M05",
       "M28",
       "N18",
-      "P02",
-      "M20",
-      "P21",
-      "P25",
-      "P26",
-      "P41"
+      "P21"
     ],
     "priority": 88
   },
@@ -819,19 +807,21 @@
       "P39",
       "M01",
       "N23",
+      "N24",
       "P08",
       "M30",
-      "N02"
+      "P38",
+      "N22"
     ],
     "priority": 80
   },
   {
     "id": "sh-033",
     "name": "The bottomless stomach",
-    "allusion": "The captain eats an entire banquet in seconds, his belly swelling like a beach ball, then sneaks the meat off everyone else's plates with a stretching arm.",
+    "allusion": "The captain eats an entire banquet in seconds, his belly swelling like a beach ball, then sneaks the meat off everyone else's plates the moment they look away.",
     "cues": [
       "Captain with a hugely swollen round belly",
-      "A stretched rubbery arm snatching a bone-in steak",
+      "A hand darting across the table to snatch a bone-in steak",
       "Crew guarding their plates in panic"
     ],
     "series": "One Piece",
@@ -842,21 +832,20 @@
     "suits": [
       "M01",
       "N23",
+      "N24",
       "P08",
       "P39",
-      "M30",
-      "P37",
-      "N02",
-      "N22"
+      "M08",
+      "M30"
     ],
     "priority": 80
   },
   {
     "id": "sh-034",
     "name": "The can't-go-on-this-island disease",
-    "allusion": "The crew's long-nosed sharpshooter clutches his chest at every scary-looking island and announces he's come down with a sudden can't-go-on-this-island disease ('I've caught can't-merge-this-PR disease').",
+    "allusion": "The crew's jittery sharpshooter clutches his chest at every scary-looking island and announces he's come down with a sudden can't-go-on-this-island disease ('I've caught can't-merge-this-PR disease').",
     "cues": [
-      "Long-nosed sniper collapsing dramatically on deck",
+      "Jittery sharpshooter collapsing dramatically on deck",
       "A spooky island looming behind",
       "Crewmates dragging him off by the ankles"
     ],
@@ -868,17 +857,21 @@
     "suits": [
       "M01",
       "M02",
-      "M03"
+      "M03",
+      "M20",
+      "P01",
+      "P26",
+      "P41"
     ],
     "priority": 78
   },
   {
     "id": "sh-035",
     "name": "Compliments won't make me happy",
-    "allusion": "The tiny reindeer doctor, praised for his skill, yells that compliments won't make him happy, you jerk, while wiggling in an obviously delighted dance ('Your code review didn't make me happy, jerk!').",
+    "allusion": "The crew's tiny doctor, praised for his skill, yells that compliments won't make him happy, you jerk, while wiggling in an obviously delighted dance ('Your code review didn't make me happy, jerk!').",
     "cues": [
-      "Tiny antlered doctor in a big hat dancing",
-      "Blushing face and flailing hooves",
+      "Tiny doctor in an oversized coat dancing",
+      "Blushing face and flailing arms",
       "A crewmate giving a thumbs-up"
     ],
     "series": "One Piece",
@@ -888,7 +881,6 @@
     },
     "suits": [
       "P16",
-      "P03",
       "P05"
     ],
     "priority": 82
@@ -898,7 +890,7 @@
     "name": "The cook who only fights with his feet",
     "allusion": "The crew's chef refuses to throw a punch because his hands are only for cooking, and takes down a whole gang with spinning kicks without spilling the soup he's carrying.",
     "cues": [
-      "Chef in a suit spinning upside down on one hand-free kick",
+      "Chef in an apron spinning upside down in a hands-free kick",
       "A tray of food balanced perfectly",
       "Thugs tumbling away dizzy"
     ],
@@ -914,10 +906,10 @@
   },
   {
     "id": "sh-037",
-    "name": "The inherited straw hat",
-    "allusion": "A red-haired pirate captain plops his treasured hat on a crying kid's head and makes him promise to return it once he's become a great pirate.",
+    "name": "The hat to give back someday",
+    "allusion": "A pirate captain plops his treasured hat on a crying kid's head and makes him promise to return it once he's become a great pirate.",
     "cues": [
-      "Big hand placing a straw hat on a small boy's head",
+      "Big hand placing a battered old hat on a small boy's head",
       "Boy crying with a determined face",
       "A pirate ship sailing off at dawn"
     ],
@@ -929,9 +921,10 @@
     "suits": [
       "M01",
       "N23",
+      "N24",
       "P08",
       "P20",
-      "P37",
+      "M08",
       "P38",
       "N22"
     ],
@@ -940,10 +933,10 @@
   {
     "id": "sh-038",
     "name": "The shocked giant stare",
-    "allusion": "A colossal horned warlord freezes mid-fight, eyes bulging and jaw slack, as the hero suddenly turns into a bouncing cartoon in front of him ('When the legacy code suddenly passes').",
+    "allusion": "A colossal horned warlord freezes mid-fight, eyes bulging and jaw slack, as the hero suddenly turns into a goofy, bouncing cartoon in front of him ('When the legacy code suddenly passes').",
     "cues": [
       "Huge horned brute frozen with saucer eyes",
-      "Hero bouncing like a rubber cartoon",
+      "Hero suddenly drawn as a bouncy, goofy cartoon",
       "Tiny sweat drop on the giant's temple"
     ],
     "series": "One Piece",
@@ -958,19 +951,17 @@
       "N16",
       "M01",
       "N23",
-      "P08",
-      "P02",
-      "P04",
-      "N01"
+      "N24",
+      "P08"
     ],
     "priority": 64
   },
   {
     "id": "sh-039",
     "name": "Release the sword's final form",
-    "allusion": "A swordsman in a black robe calls his blade by name, shouts the release command, and the plain katana erupts into a towering final form that fills the panel ('Release: production mode').",
+    "allusion": "A swordsman calls his blade by name, shouts the release command, and the plain katana erupts into a towering final form that fills the panel ('Release: production mode').",
     "cues": [
-      "Swordsman in a flowing black robe raising a plain katana",
+      "Swordsman in a flowing robe raising a plain katana",
       "A shockwave of spirit energy bursting outward",
       "The blade transformed into something enormous"
     ],
@@ -980,21 +971,21 @@
       "url": "https://knowyourmeme.com/memes/bankai"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
-      "M04",
+      "P18",
+      "P24",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 86
   },
   {
     "id": "sh-040",
     "name": "Since when were you under the impression?",
-    "allusion": "The heroes finally land the decisive blow, and the smiling bespectacled mastermind appears calmly behind them, asking since when they were under the impression that was really him ('Since when were you under the impression that test was real?').",
+    "allusion": "The heroes finally land the decisive blow, and the smiling mastermind appears calmly behind them, asking since when they were under the impression that was really him ('Since when were you under the impression that test was real?').",
     "cues": [
       "A cracking illusion shattering like glass",
       "Calm mastermind smiling behind the heroes",
@@ -1011,19 +1002,18 @@
       "N03",
       "N16",
       "P06",
-      "P19",
-      "N09",
-      "N26"
+      "N04",
+      "N09"
     ],
     "priority": 92
   },
   {
     "id": "sh-041",
-    "name": "The blindfold comes off",
-    "allusion": "A tall, carefree teacher who always wears a blindfold finally hooks one finger under it and lifts it, revealing dazzling eyes, and the whole fight changes in one panel ('Read-only mode: off').",
+    "name": "The shades come off",
+    "allusion": "The carefree strongest teacher who never takes off his dark glasses finally pushes them up with one finger, revealing dazzling eyes, and the whole fight changes in one panel ('Read-only mode: off').",
     "cues": [
-      "Tall, lanky teacher hooking one finger under his blindfold",
-      "A burst of light from behind the raised blindfold",
+      "Lanky teacher pushing his dark glasses up with one finger",
+      "A burst of light from his uncovered eyes",
       "Enemy sweating, taking one step back"
     ],
     "series": "Jujutsu Kaisen",
@@ -1045,7 +1035,7 @@
     "allusion": "Pointing one finger to the sky and one to the ground, the strongest fighter declares that throughout heaven and earth he alone is the honored one ('Throughout staging and prod, I alone have admin').",
     "cues": [
       "Fighter with one finger up and one finger down",
-      "Swirling blue and red energy around his hands",
+      "Swirling energy around both hands",
       "A halo-like glow behind his head"
     ],
     "series": "Jujutsu Kaisen",
@@ -1085,9 +1075,13 @@
       "P19",
       "P28",
       "N21",
-      "M04",
       "M29",
-      "M12"
+      "M12",
+      "M17",
+      "P36",
+      "N14",
+      "N20",
+      "N25"
     ],
     "priority": 70
   },
@@ -1106,24 +1100,24 @@
       "url": "https://knowyourmeme.com/memes/tuca-donka-hakari-dance"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
-      "P13",
-      "P32",
-      "N17",
-      "N26"
+      "P18",
+      "P24",
+      "P02",
+      "P04",
+      "N01",
+      "N02"
     ],
     "priority": 72
   },
   {
     "id": "sh-045",
     "name": "Quitting time makes him stronger",
-    "allusion": "A sorcerer in a suit and tie works strictly to the clock; the second his watch passes quitting time he loosens his tie, wraps his blade in the necktie, and gets stronger with every minute past it ('Past the deadline: power up').",
+    "allusion": "A grown-up fighter works strictly to the clock; the second his watch passes quitting time he rolls up his sleeves and gets stronger with every minute past it ('Past the deadline: power up').",
     "cues": [
-      "Suited sorcerer on a rooftop glancing at a big wristwatch",
-      "Loosened necktie wrapped around a blunt blade",
+      "Fighter on a rooftop glancing at a big wristwatch",
+      "Sleeves rolled up and collar loosened, ready to go",
       "A clock tower behind him just past six"
     ],
     "series": "Jujutsu Kaisen",
@@ -1145,7 +1139,7 @@
     "allusion": "A shrieking, cowardly swordsman faints from fear, and the instant he's asleep he rises and knocks the enemy flat with one lightning-fast draw, then wakes up asking what happened ('The cron job fixed it overnight').",
     "cues": [
       "Swordsman with eyes closed and a snot bubble, sword drawn",
-      "A jagged lightning streak across the panel",
+      "A single blur streak across the panel",
       "Same swordsman later, awake and confused"
     ],
     "series": "Demon Slayer: Kimetsu no Yaiba",
@@ -1158,17 +1152,18 @@
       "M12",
       "M15",
       "M18",
+      "M28",
       "P27",
-      "N19"
+      "N18"
     ],
     "priority": 84
   },
   {
     "id": "sh-047",
-    "name": "The chainsaw puppy",
-    "allusion": "A stubby little devil dog with a chainsaw blade for a nose wags its tail, and the scruffy hero would do anything for it.",
+    "name": "The devil puppy",
+    "allusion": "A stubby little devil dog wags its stub of a tail, and the scruffy hero would do anything for it.",
     "cues": [
-      "Small round dog with a chainsaw blade sticking out of its face",
+      "Small round devil pup with one stubby horn",
       "Wagging stubby tail",
       "Scruffy hero hugging it"
     ],
@@ -1185,7 +1180,7 @@
       "P16",
       "M12",
       "M18",
-      "P17"
+      "P27"
     ],
     "priority": 84
   },
@@ -1208,9 +1203,9 @@
       "M12",
       "M15",
       "M18",
-      "M04",
       "M29",
       "M17",
+      "M19",
       "P27"
     ],
     "priority": 76
@@ -1236,9 +1231,8 @@
       "M18",
       "M05",
       "M06",
-      "P09",
-      "P23",
-      "P27"
+      "M01",
+      "N23"
     ],
     "priority": 72
   },
@@ -1261,8 +1255,8 @@
       "M29",
       "M12",
       "M17",
-      "M04",
-      "M09",
+      "M19",
+      "M16",
       "N28"
     ],
     "priority": 78
@@ -1270,11 +1264,11 @@
   {
     "id": "sh-051",
     "name": "The best friend's spirit sword",
-    "allusion": "The hero's lanky, pompadoured best friend loses nearly every fight, gets back up every time, and pulls a glowing sword out of thin air because his honor demands it.",
+    "allusion": "The hero's lanky, loudmouthed best friend loses nearly every fight, gets back up every time, and pulls a glowing sword out of thin air because his honor demands it.",
     "cues": [
-      "Lanky delinquent with a tall pompadour",
+      "Lanky delinquent with his fists up and his chin out",
       "A glowing energy sword in both fists",
-      "A stubborn grin under a slightly dented pompadour"
+      "A stubborn grin as he climbs back up"
     ],
     "series": "Yu Yu Hakusho",
     "evidence": {
@@ -1282,10 +1276,7 @@
       "url": "https://en.wikipedia.org/wiki/Kazuma_Kuwabara"
     },
     "suits": [
-      "M01",
-      "M02",
-      "M03",
-      "M16"
+      "P18"
     ],
     "priority": 72
   },
@@ -1294,8 +1285,8 @@
     "name": "The con-man mentor",
     "allusion": "A self-proclaimed psychic with no powers at all runs a shabby spirit-consultation shopfront, solves everything with massage tricks and a handful of salt, and his genuinely all-powerful student believes in him completely ('Senior engineer, entirely on vibes').",
     "cues": [
-      "Smooth-talking man in a grey suit pointing confidently",
-      "A shy student with a bowl cut floating objects behind him",
+      "Smooth-talking man in a cheap suit pointing confidently",
+      "A shy student floating objects behind him",
       "A sign reading 'SPIRIT CONSULTATIONS'"
     ],
     "series": "Mob Psycho 100",
@@ -1308,7 +1299,7 @@
       "P06",
       "P19",
       "P28",
-      "P35"
+      "N09"
     ],
     "priority": 80
   },
@@ -1331,10 +1322,8 @@
       "M05",
       "M06",
       "M15",
-      "M28",
-      "P17",
-      "P21",
-      "N18"
+      "M09",
+      "P37"
     ],
     "priority": 68
   },
@@ -1353,10 +1342,11 @@
       "url": "https://knowyourmeme.com/memes/is-this-a-jojo-reference"
     },
     "suits": [
-      "M01",
-      "M02",
-      "M03",
-      "M16"
+      "P18",
+      "P13",
+      "P23",
+      "P32",
+      "N17"
     ],
     "priority": 95
   },
@@ -1376,10 +1366,13 @@
     },
     "suits": [
       "N21",
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24"
+      "P18",
+      "P24",
+      "M13",
+      "P14",
+      "P17"
     ],
     "priority": 92
   },
@@ -1398,10 +1391,10 @@
       "url": "https://knowyourmeme.com/memes/jojos-pose"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
+      "P18",
+      "P24",
       "N21"
     ],
     "priority": 88
@@ -1429,10 +1422,7 @@
       "M05",
       "M15",
       "P14",
-      "P18",
-      "N04",
-      "N09",
-      "N15"
+      "N04"
     ],
     "requires": [
       "time_stop"
@@ -1458,7 +1448,7 @@
       "M06",
       "N03",
       "N16",
-      "N26"
+      "N04"
     ],
     "priority": 84
   },
@@ -1481,10 +1471,10 @@
       "M05",
       "M06",
       "M15",
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24"
+      "P18",
+      "P24"
     ],
     "priority": 88
   },
@@ -1503,7 +1493,12 @@
       "url": "https://knowyourmeme.com/memes/to-be-continued"
     },
     "suits": [
-      "N05"
+      "N05",
+      "P13",
+      "P23",
+      "P32",
+      "N17",
+      "N27"
     ],
     "priority": 90
   },
@@ -1522,14 +1517,14 @@
       "url": "https://knowyourmeme.com/memes/oh-youre-approaching-me-jojo-approach"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
+      "P18",
+      "P24",
       "N21",
-      "P13",
-      "P32",
-      "N17"
+      "M13",
+      "P14",
+      "P17"
     ],
     "priority": 86
   },
@@ -1549,21 +1544,20 @@
     },
     "suits": [
       "P06",
-      "P19",
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24"
+      "P18",
+      "P24"
     ],
     "priority": 84
   },
   {
     "id": "sh-063",
     "name": "Good grief",
-    "allusion": "A towering delinquent in a long coat and peaked cap tilts the cap down over his eyes and sighs 'good grief' at every absurd thing that happens around him ('Good grief. Another merge conflict.').",
+    "allusion": "A towering delinquent jams his hands in his pockets and sighs 'good grief' at every absurd thing that happens around him ('Good grief. Another merge conflict.').",
     "cues": [
-      "Tall teen in a long school coat tugging his cap brim down",
-      "Hands jammed deep in his coat pockets",
+      "Tall teen slouching with a heavy sigh",
+      "Hands jammed deep in his pockets",
       "Chaos going on behind him"
     ],
     "series": "JoJo's Bizarre Adventure: Stardust Crusaders",
@@ -1572,23 +1566,25 @@
       "url": "https://knowyourmeme.com/memes/yare-yare-daze"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
+      "P18",
+      "P24",
       "M07",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M16",
+      "N28"
     ],
     "priority": 78
   },
   {
     "id": "sh-064",
     "name": "Even the commentator is afraid",
-    "allusion": "A loyal sidekick in a bowler hat narrates every fight for the reader, and when the villain appears the hero notes gravely that even the commentator is afraid.",
+    "allusion": "A loyal sidekick narrates every fight for the reader, and when the villain appears the hero notes gravely that even the commentator is afraid.",
     "cues": [
-      "Sidekick in a bowler hat trembling behind a pillar",
+      "Loyal sidekick trembling behind a pillar",
       "Hero pointing back at him, solemn",
       "A looming villain silhouette"
     ],
@@ -1599,8 +1595,7 @@
     },
     "suits": [
       "N05",
-      "M14",
-      "N10"
+      "P18"
     ],
     "priority": 72
   },
@@ -1619,8 +1614,8 @@
       "url": "https://knowyourmeme.com/memes/nigerundayo-smokey"
     },
     "suits": [
-      "P06",
-      "P19"
+      "P18",
+      "P06"
     ],
     "priority": 80
   },
@@ -1631,7 +1626,7 @@
     "cues": [
       "Giant muscular hero thrusting a fist skyward",
       "Students echoing the shout with raised fists",
-      "A school crest banner behind them"
+      "A school banner flapping behind them"
     ],
     "series": "My Hero Academia",
     "evidence": {
@@ -1644,8 +1639,7 @@
       "M19",
       "M21",
       "M31",
-      "N29",
-      "P29"
+      "N29"
     ],
     "priority": 90
   },
@@ -1654,7 +1648,7 @@
     "name": "I am here!",
     "allusion": "A giant grinning hero with a wall of muscles bursts onto a disaster scene, laughing, and announces that everything is fine now, because he is here ('It's fine now. Why? Because the fix is here!').",
     "cues": [
-      "Towering hero with an enormous grin and two upswept bangs",
+      "Towering hero with an enormous grin",
       "Dust and debris blasting outward from his landing",
       "Rescued civilians tucked under each arm"
     ],
@@ -1667,7 +1661,8 @@
       "M12",
       "M17",
       "M19",
-      "M21"
+      "M21",
+      "N25"
     ],
     "priority": 92
   },
@@ -1714,10 +1709,7 @@
       "M19",
       "M21",
       "M31",
-      "N29",
-      "M10",
-      "M26",
-      "P10"
+      "N29"
     ],
     "priority": 76
   },
@@ -1726,7 +1718,7 @@
     "name": "The muttering fanboy",
     "allusion": "A nervous hero-in-training mutters a nonstop stream of analysis under his breath while scribbling in a battered notebook full of every hero's powers, and his classmates back away slowly.",
     "cues": [
-      "Freckled student hunched over a scorched notebook",
+      "Nervous student hunched over a battered notebook",
       "A cloud of tiny muttered text around his head",
       "Classmates edging away"
     ],
@@ -1736,27 +1728,22 @@
       "url": "https://en.wikipedia.org/wiki/Izuku_Midoriya"
     },
     "suits": [
+      "M19",
       "M31",
       "N29",
       "M12",
-      "M17",
-      "M04",
       "M29",
-      "M10",
-      "M26",
-      "P10",
-      "N11",
-      "N15"
+      "M17"
     ],
     "priority": 80
   },
   {
     "id": "sh-071",
     "name": "It was a logical ruse",
-    "allusion": "A scruffy, exhausted teacher who naps in a sleeping bag threatens to expel whoever comes last on the first-day test, then reveals afterward that it was all 'a logical ruse' ('The failing test was a logical ruse').",
+    "allusion": "A scruffy, exhausted teacher threatens to expel whoever comes last on the first-day test, then reveals afterward that it was all 'a logical ruse' ('The failing test was a logical ruse').",
     "cues": [
-      "Tired teacher half-zipped into a yellow sleeping bag",
-      "A long grey scarf coiled around his neck",
+      "Tired teacher yawning beside the starting line",
+      "A stopwatch dangling from his hand",
       "Students frozen in horror at a scoreboard"
     ],
     "series": "My Hero Academia",
@@ -1770,16 +1757,17 @@
       "P19",
       "P28",
       "M12",
-      "P30"
+      "P30",
+      "N19"
     ],
     "priority": 82
   },
   {
     "id": "sh-072",
     "name": "OK.",
-    "allusion": "The bald hero who wins every fight with one punch reacts to the most dramatic revelation imaginable with a flat, scribbled 'OK.'",
+    "allusion": "The hero who wins every fight with one punch reacts to the most dramatic revelation imaginable with a flat, scribbled 'OK.'",
     "cues": [
-      "Bald hero drawn in a simple, scribbly style",
+      "Hero suddenly drawn in a simple, scribbly style",
       "A tiny 'OK.' speech balloon",
       "Someone else mid-dramatic speech beside him"
     ],
@@ -1789,20 +1777,20 @@
       "url": "https://knowyourmeme.com/memes/saitama-ok"
     },
     "suits": [
+      "P25",
       "M12",
       "M17",
-      "M19",
-      "M21"
+      "M19"
     ],
     "priority": 90
   },
   {
     "id": "sh-073",
     "name": "The one-punch reveal",
-    "allusion": "A monster delivers a long speech about its ultimate evolution and planet-shattering power, and the bored bald hero ends the fight with one ordinary punch; the monologue was longer than the battle ('One-line fix').",
+    "allusion": "A monster delivers a long speech about its ultimate evolution and planet-shattering power, and the bored hero ends the fight with one ordinary punch; the monologue was longer than the battle ('One-line fix').",
     "cues": [
       "Huge monster mid-boast with scrolling speech balloons",
-      "Bald caped hero yawning, fist out",
+      "Bored hero yawning, fist out",
       "One giant 'PUNCH' sound effect and a blown-away monster"
     ],
     "series": "One-Punch Man",
@@ -1811,20 +1799,21 @@
       "url": "https://knowyourmeme.com/memes/one-punch-man"
     },
     "suits": [
+      "P25",
       "M12",
       "M17",
       "M19",
-      "M21",
-      "N21"
+      "N21",
+      "N25"
     ],
     "priority": 92
   },
   {
     "id": "sh-074",
     "name": "A hundred push-ups a day",
-    "allusion": "Asked the secret of his power, the bald caped hero explains: 100 push-ups, 100 sit-ups, 100 squats and a 10 km run every day; his disciple writes it all down reverently ('100 unit tests, 100 lint fixes, every day').",
+    "allusion": "Asked the secret of his power, the unbeatable hero explains: 100 push-ups, 100 sit-ups, 100 squats and a 10 km run every day; his disciple writes it all down reverently ('100 unit tests, 100 lint fixes, every day').",
     "cues": [
-      "Bald hero counting on his fingers",
+      "Hero counting on his fingers",
       "Earnest disciple scribbling in a notebook",
       "A training checklist on the wall"
     ],
@@ -1834,17 +1823,13 @@
       "url": "https://en.wikipedia.org/wiki/Saitama_(One-Punch_Man)"
     },
     "suits": [
+      "P25",
       "M12",
       "M17",
       "M19",
-      "M21",
       "M31",
       "N29",
-      "M10",
-      "M26",
-      "P10",
-      "N11",
-      "N15"
+      "P29"
     ],
     "priority": 88
   },
@@ -1853,7 +1838,7 @@
     "name": "The heartbeat engine",
     "allusion": "The world's supposedly strongest hero is a frightened gamer whose heart pounds so loudly that monsters mistake the sound for a terrifying battle engine and flee.",
     "cues": [
-      "Big scarred man frozen stiff with a sweating face",
+      "Big intimidating man frozen stiff with a sweating face",
       "Huge 'BA-DUMP BA-DUMP' heartbeat lettering",
       "Monsters backing away in terror"
     ],
@@ -1864,10 +1849,9 @@
     },
     "suits": [
       "N01",
-      "P35",
+      "P03",
       "P04",
-      "P22",
-      "N27"
+      "N10"
     ],
     "priority": 82
   },
@@ -1886,19 +1870,19 @@
       "url": "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_characters"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 74
   },
   {
     "id": "sh-077",
     "name": "Give up and the game is over",
-    "allusion": "A round, gentle old coach with white hair and glasses smiles at his despairing player and says softly that the moment you give up is the moment the game is over ('Close the ticket now and the bug wins').",
+    "allusion": "A gentle old coach smiles at his despairing player and says softly that the moment you give up is the moment the game is over ('Close the ticket now and the bug wins').",
     "cues": [
-      "Plump, smiling coach with round glasses on the bench",
+      "Smiling old coach on the bench",
       "A sweating player on his knees on the court",
       "The scoreboard showing a big deficit"
     ],
@@ -1909,11 +1893,11 @@
     },
     "suits": [
       "N12",
-      "M04",
+      "N22",
       "M29",
       "M12",
       "M17",
-      "M23",
+      "M19",
       "P09",
       "P11"
     ],
@@ -1922,9 +1906,9 @@
   {
     "id": "sh-078",
     "name": "The self-proclaimed genius",
-    "allusion": "A towering red-haired delinquent who only took up basketball last month announces 'I'm a genius!' after every play, including the ones he fouls out on.",
+    "allusion": "A towering delinquent who only took up basketball last month announces 'I'm a genius!' after every play, including the ones he fouls out on.",
     "cues": [
-      "Tall red-haired teen pointing at himself with a huge laugh",
+      "Tall teen pointing at himself with a huge laugh",
       "A ball bouncing off his head",
       "Teammates face-palming on the bench"
     ],
@@ -1934,15 +1918,14 @@
       "url": "https://en.wikipedia.org/wiki/Hanamichi_Sakuragi"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "M23",
+      "M19",
       "P09",
       "P11",
-      "M07",
-      "M09"
+      "M23",
+      "M24"
     ],
     "priority": 78
   },
@@ -1961,16 +1944,14 @@
       "url": "https://allthetropes.org/wiki/The_Prince_of_Tennis"
     },
     "suits": [
-      "M23",
       "P09",
       "P11",
-      "P23",
-      "N23",
-      "N24",
-      "M32",
+      "M23",
+      "M24",
       "M01",
-      "M08",
-      "M24"
+      "N23",
+      "P18",
+      "P24"
     ],
     "priority": 82
   },
@@ -1989,11 +1970,12 @@
       "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa"
     },
     "suits": [
-      "M23",
       "P09",
       "P11",
+      "M23",
+      "M24",
       "M32",
-      "P23",
+      "P21",
       "M01",
       "N23"
     ],
@@ -2002,9 +1984,9 @@
   {
     "id": "sh-081",
     "name": "The invisible player",
-    "allusion": "A pale, utterly unremarkable player nobody notices, not even his own teammates who scream whenever he speaks, slips through the court unseen to deliver the perfect pass ('The fix nobody noticed').",
+    "allusion": "An utterly unremarkable player nobody notices, not even his own teammates who scream whenever he speaks, slips through the court unseen to deliver the perfect pass ('The fix nobody noticed').",
     "cues": [
-      "Plain, expressionless player appearing suddenly beside a teammate",
+      "Plain player appearing suddenly beside a teammate",
       "Teammate leaping in fright",
       "A no-look pass curving to the basket"
     ],
@@ -2014,15 +1996,14 @@
       "url": "https://en.wikipedia.org/wiki/Kuroko%27s_Basketball"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "M23",
+      "M19",
       "P09",
       "P11",
-      "M25",
-      "P12"
+      "M23",
+      "M24"
     ],
     "priority": 80
   },
@@ -2031,7 +2012,7 @@
     "name": "The lucky item of the day",
     "allusion": "A meticulous sharpshooter who never misses carries his horoscope's lucky item of the day onto the court, whether it's a frog figurine or a full-size traffic cone.",
     "cues": [
-      "Tall bespectacled shooter mid-jump-shot",
+      "Tall shooter mid-jump-shot",
       "A random lucky item tucked under one arm",
       "A morning horoscope printout taped to his locker"
     ],
@@ -2041,13 +2022,12 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Kuroko%27s_Basketball_characters"
     },
     "suits": [
-      "M23",
       "P09",
       "P11",
+      "M23",
+      "M24",
       "P06",
-      "P19",
-      "M25",
-      "P12"
+      "M08"
     ],
     "priority": 74
   },
@@ -2066,15 +2046,14 @@
       "url": "https://en.wikipedia.org/wiki/Haikyu!!"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "M23",
+      "M19",
       "P09",
       "P11",
-      "M25",
-      "P12"
+      "M23",
+      "M24"
     ],
     "priority": 80
   },
@@ -2093,14 +2072,14 @@
       "url": "https://knowyourmeme.com/memes/a-genius-blue-lock"
     },
     "suits": [
-      "M23",
       "P09",
       "P11",
-      "P23",
+      "M23",
+      "M24",
+      "M01",
       "N23",
-      "N24",
-      "M08",
-      "M24"
+      "P18",
+      "P24"
     ],
     "priority": 72
   },
@@ -2119,14 +2098,14 @@
       "url": "https://allthetropes.org/wiki/Hajime_no_Ippo"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
-      "M23",
+      "M19",
       "P09",
       "P11",
-      "N12"
+      "M23",
+      "M24"
     ],
     "priority": 78
   },
@@ -2145,20 +2124,20 @@
       "url": "https://en.wikipedia.org/wiki/Eyeshield_21"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
       "M17",
+      "M19",
       "P38",
       "M32",
-      "P23"
+      "P21"
     ],
     "priority": 74
   },
   {
     "id": "sh-087",
     "name": "Believe in the heart of the cards",
-    "allusion": "Down to his last draw, the spiky-haired duelist closes his eyes, trusts the heart of the cards and draws exactly the card he needed ('Trust the heart of the CI').",
+    "allusion": "Down to his last draw, the duelist closes his eyes, trusts the heart of the cards and draws exactly the card he needed ('Trust the heart of the CI').",
     "cues": [
       "Duelist's hand on the top card of his deck, eyes closed",
       "A golden glow bursting from the drawn card",
@@ -2170,10 +2149,10 @@
       "url": "https://en.wikipedia.org/wiki/Yugi_Mutou"
     },
     "suits": [
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 88
   },
@@ -2192,11 +2171,16 @@
       "url": "https://knowyourmeme.com/memes/exodia-the-forbidden-one"
     },
     "suits": [
+      "M01",
       "N23",
-      "N24",
-      "P01",
+      "P18",
       "P24",
-      "P07"
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N15"
     ],
     "requires": [
       "card_duel"
@@ -2218,9 +2202,9 @@
       "url": "https://knowyourmeme.com/memes/you-just-activated-my-trap-card"
     },
     "suits": [
+      "M01",
       "N23",
-      "N24",
-      "P01",
+      "P18",
       "P24",
       "N21"
     ],
@@ -2229,9 +2213,9 @@
   {
     "id": "sh-090",
     "name": "Screw the rules, I have money",
-    "allusion": "Caught breaking a rule of the game, the billionaire rival flips his long coat dramatically and declares that rules don't apply because he has money.",
+    "allusion": "Caught breaking a rule of the game, the billionaire rival tosses the rulebook over his shoulder and declares that rules don't apply because he has money.",
     "cues": [
-      "Rival in a long coat flaring dramatically",
+      "Rich rival with his chin raised in a sharp suit",
       "Stacks of cash raining behind him",
       "A rulebook tossed over his shoulder"
     ],
@@ -2241,14 +2225,15 @@
       "url": "https://knowyourmeme.com/memes/screw-the-rules-i-have-money"
     },
     "suits": [
+      "M01",
       "N23",
-      "N24",
-      "P01",
+      "P18",
       "P24",
       "N21",
       "M06",
       "N03",
-      "N16"
+      "N16",
+      "P17"
     ],
     "priority": 86
   },
@@ -2267,11 +2252,17 @@
       "url": "https://knowyourmeme.com/memes/card-games-on-motorcycles"
     },
     "suits": [
+      "M01",
       "N23",
-      "N24",
-      "P01",
+      "P18",
       "P24",
-      "P07"
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N11",
+      "N15"
     ],
     "requires": [
       "card_duel"
@@ -2296,7 +2287,10 @@
       "M01",
       "M02",
       "M03",
-      "M16"
+      "M20",
+      "P01",
+      "P26",
+      "P41"
     ],
     "requires": [
       "card_duel"
@@ -2319,8 +2313,8 @@
     },
     "suits": [
       "P06",
-      "P19",
-      "N21"
+      "N21",
+      "N14"
     ],
     "priority": 90
   },
@@ -2340,8 +2334,8 @@
     },
     "suits": [
       "P06",
-      "P19",
-      "N21"
+      "N21",
+      "N14"
     ],
     "priority": 88
   },
@@ -2364,12 +2358,10 @@
       "M05",
       "M06",
       "M15",
-      "M04",
       "M29",
       "M12",
       "M17",
-      "P18",
-      "N28"
+      "M19"
     ],
     "priority": 74
   },
@@ -2388,12 +2380,13 @@
       "url": "https://en.wikipedia.org/wiki/Beyblade"
     },
     "suits": [
+      "M01",
       "N23",
-      "N24",
-      "P01",
+      "P18",
       "P24",
       "N05",
-      "P07"
+      "P02",
+      "N02"
     ],
     "priority": 72
   },
@@ -2413,11 +2406,11 @@
     },
     "suits": [
       "M11",
+      "M27",
       "N08",
       "N13",
       "P39",
-      "M27",
-      "P40"
+      "P22"
     ],
     "priority": 88
   },
@@ -2438,9 +2431,11 @@
     "suits": [
       "P39",
       "M11",
+      "M27",
       "N08",
       "N13",
-      "N05"
+      "N05",
+      "P40"
     ],
     "priority": 82
   },
@@ -2459,7 +2454,12 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Food_Wars!:_Shokugeki_no_Soma_characters"
     },
     "suits": [
-      "P39"
+      "P39",
+      "P13",
+      "P23",
+      "P32",
+      "N17",
+      "N27"
     ],
     "priority": 70
   },
@@ -2480,9 +2480,10 @@
     "suits": [
       "P39",
       "M11",
+      "M27",
       "N08",
       "N13",
-      "M27",
+      "P22",
       "P40"
     ],
     "priority": 74
@@ -2503,9 +2504,10 @@
     },
     "suits": [
       "M11",
+      "M27",
       "N08",
       "N13",
-      "M27",
+      "P22",
       "P40"
     ],
     "priority": 72
@@ -2526,19 +2528,19 @@
     },
     "suits": [
       "P39",
-      "M04",
       "M29",
       "M12",
-      "M17"
+      "M17",
+      "M19"
     ],
     "priority": 66
   },
   {
     "id": "sh-103",
     "name": "It's not that nickname, it's my name",
-    "allusion": "A long-haired rebel leader is greeted by the same silly nickname every time, and corrects it every single time, even mid-explosion ('It's not a bug, it's a feature!').",
+    "allusion": "A rebel leader is greeted by the same silly nickname every time, and corrects it every single time, even mid-explosion ('It's not a bug, it's a feature!').",
     "cues": [
-      "Long-haired rebel pointing angrily while running",
+      "Rebel leader pointing angrily while running",
       "An explosion behind him",
       "A friend calling out the nickname with a smirk"
     ],
@@ -2548,21 +2550,26 @@
       "url": "https://en.wikiquote.org/wiki/Gintama"
     },
     "suits": [
-      "P09",
-      "P23",
+      "M01",
       "N23",
-      "N24",
-      "M08",
-      "M24"
+      "P18",
+      "P24",
+      "M10",
+      "M25",
+      "M26",
+      "P10",
+      "P12",
+      "N11",
+      "N15"
     ],
     "priority": 80
   },
   {
     "id": "sh-104",
-    "name": "The duck with the signboards",
-    "allusion": "A giant silent white duck-like creature with big blank eyes never says a word, holding up hand-lettered signboards instead, and nobody knows who's inside the costume.",
+    "name": "The mascot with the signboards",
+    "allusion": "A giant, silent costumed mascot never says a word, holding up hand-lettered signboards instead, and nobody knows who's inside the costume.",
     "cues": [
-      "Huge white duck-like mascot standing perfectly still",
+      "Huge mascot costume standing perfectly still",
       "A hand-lettered signboard held up high",
       "Hairy human legs visible under the costume"
     ],
@@ -2577,18 +2584,16 @@
       "M05",
       "M06",
       "M15",
-      "P17",
-      "P18",
-      "N28"
+      "M09"
     ],
     "priority": 78
   },
   {
     "id": "sh-105",
     "name": "The lazy samurai and his weekly magazine",
-    "allusion": "A dead-eyed freelance samurai with a wooden sword spends the rent on sweets and fights anyone who stands between him and this week's issue of his manga magazine.",
+    "allusion": "A dead-eyed freelance samurai spends the rent money on nonsense and fights anyone who stands between him and this week's issue of his manga magazine.",
     "cues": [
-      "Slouching samurai with a wooden sword tucked in his sash",
+      "Slouching samurai with a sword tucked in his sash",
       "A thick weekly manga magazine in one hand",
       "A landlady shaking a rent bill at him"
     ],
@@ -2602,15 +2607,9 @@
       "P06",
       "P19",
       "P28",
-      "M05",
       "M28",
       "N18",
-      "P02",
-      "M20",
-      "P21",
-      "P25",
-      "P26",
-      "P41"
+      "P21"
     ],
     "priority": 80
   },
@@ -2651,9 +2650,15 @@
       "url": "https://en.wikipedia.org/wiki/The_Disastrous_Life_of_Saiki_K."
     },
     "suits": [
-      "P35",
-      "P22",
-      "N27"
+      "M01",
+      "M02",
+      "M03",
+      "M20",
+      "P01",
+      "P02",
+      "P04",
+      "P26",
+      "P41"
     ],
     "priority": 74
   },
@@ -2692,20 +2697,18 @@
       "url": "https://knowyourmeme.com/memes/anyas-heh-face-anya-smug-face"
     },
     "suits": [
-      "P35",
       "P16",
       "P03",
-      "P05",
-      "P22"
+      "P05"
     ],
     "priority": 82
   },
   {
     "id": "sh-110",
     "name": "The retired legend who got round",
-    "allusion": "The world's most feared retired fighter now runs a corner shop, round and mild in glasses and an apron, and slims back into his legendary self only when he gets serious.",
+    "allusion": "The world's most feared retired fighter now runs a corner shop, round and mild, and slims back into his legendary self only when he gets serious.",
     "cues": [
-      "Round shopkeeper in glasses and an apron behind a counter",
+      "Round, mild shopkeeper behind a counter",
       "A lean, sharp-eyed silhouette of his old self behind him",
       "A crushed can held in one calm hand"
     ],
@@ -2716,7 +2719,7 @@
     },
     "suits": [
       "P20",
-      "M13"
+      "P07"
     ],
     "priority": 82
   }

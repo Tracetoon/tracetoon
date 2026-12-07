@@ -71,10 +71,8 @@
       "when": {
         "count": {
           "ids_any": [
-            "M02",
             "M04",
             "M07",
-            "M19",
             "P01",
             "P24"
           ]
@@ -149,10 +147,10 @@
           "P15"
         ]
       },
-      "message": "The odd-jobs boss needs staff who actually do the work: cast the straight man (P22), the feral partner (P41) or the giant partner dog (P15) beside M06."
+      "message": "The odd-jobs boss needs staff who actually do the work: cast the overworked straight man (P22), the feral partner (P41) or the giant partner hound (P15) beside M06."
     },
     {
-      "rule": "heart_of_the_deck",
+      "rule": "clutch_play",
       "main": "M10",
       "supporter": {
         "ids_any": [
@@ -162,7 +160,7 @@
           "P12"
         ]
       },
-      "message": "The game kid's payoff is the clutch draw against someone: cast the rich rival (P01), the ancient game spirit (P10), the ace monster (P11) or the battle top (P12) beside M10."
+      "message": "The game kid's payoff is the clutch play against someone: cast the proud prodigy heir (P01), the grandmaster ghost (P10), the ace monster (P11) or the battle top (P12) beside M10."
     },
     {
       "rule": "beast_partner",
@@ -173,7 +171,7 @@
           "P17"
         ]
       },
-      "message": "The exorcist kid's joke is the bickering partner: cast the grumpy sealed beast (P13) or the talking sword (P17) beside M15."
+      "message": "The exorcist kid's joke is the bickering partner: cast the grumpy sealed beast (P13) or the chatterbox holy sword (P17) beside M15."
     },
     {
       "rule": "monster_form_handler",
@@ -185,7 +183,7 @@
           "P32"
         ]
       },
-      "message": "Someone has to react to the monster-form nobody's mess: cast the exasperated straight man (P22), the chaotic partner (P41) or the demon tenant (P32) beside M20."
+      "message": "Someone has to react to the part-timer's monster form: cast the overworked straight man (P22), the feral partner (P41) or the demon tenant (P32) beside M20."
     },
     {
       "rule": "family_cover",
@@ -197,7 +195,7 @@
           "P15"
         ]
       },
-      "message": "The retired legend's joke is the family cover: cast the little mind-reader (P33), the clerk-assassin spouse (P34) or the partner dog (P15) beside M22."
+      "message": "The ex-killer dad's joke is the family cover: cast the small mind-reader (P33), the teahouse assassin (P34) or the partner hound (P15) beside M22."
     },
     {
       "rule": "battle_cry_partner",
@@ -210,7 +208,7 @@
           "P24"
         ]
       },
-      "message": "The shouting newcomer needs a card, top or rival to shout at: cast the ghostly game spirit (P10), the ace monster (P11), the battle top (P12) or the explosive rival (P24) beside M25."
+      "message": "The shouting newcomer needs a card, top or rival to shout at: cast the grandmaster ghost (P10), the ace monster (P11), the battle top (P12) or the hot-headed rival (P24) beside M25."
     },
     {
       "rule": "gourmet_hunter_cook",
