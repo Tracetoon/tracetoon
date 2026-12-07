@@ -517,7 +517,7 @@
       "identity_notes": {
         "source_identity_pattern": "Japanese-game boys and young teens",
         "present_body_pattern": "Human young teen with a cap and a backpack",
-        "casting_flexibility": "Gender, ethnicity and build are selectable; keep the youth, the cap, the belt of capture balls and the partner monster, and keep romance off."
+        "casting_flexibility": "Gender, ethnicity and build are selectable; keep the youth, the cap, the belt of capture jars and the partner monster, and keep romance off."
       },
       "era": "eightbit"
     },
@@ -1138,7 +1138,7 @@
       "identity_notes": {
         "source_identity_pattern": "Japanese-game healer classes and young women healers",
         "present_body_pattern": "Human adult in a white hooded robe",
-        "casting_flexibility": "Gender, ethnicity, age and build are selectable; keep the white hooded robe, the triangle trim and the ringed staff."
+        "casting_flexibility": "Gender, ethnicity, age and build are selectable; keep the white hooded robe, the broad crimson hem band and the ringed staff."
       },
       "era": "eightbit"
     },
@@ -3385,7 +3385,7 @@
       "identity_notes": {
         "source_identity_pattern": "A female-coded sacred bird and a flying dragon mount",
         "present_body_pattern": "Bird many times taller than a person",
-        "casting_flexibility": "Any colours and crest; keep the true scale, the whole party aboard and the meadow-only landings."
+        "casting_flexibility": "Any colours and markings; keep the true scale, the whole party aboard and the meadow-only landings."
       },
       "era": "eightbit"
     },
@@ -3920,7 +3920,7 @@
       "identity_notes": {
         "source_identity_pattern": "A species of yellow birds with no fixed gender",
         "present_body_pattern": "Flightless bird a head taller than its rider",
-        "casting_flexibility": "Any rider; keep the yellow plumage as the nod, the sprint and the run-home dismount, and invent the crest and markings."
+        "casting_flexibility": "Any rider; keep the yellow plumage as the nod, the sprint and the run-home dismount, and invent the markings."
       },
       "era": "sixteenbit"
     },
@@ -5841,8 +5841,8 @@
       ],
       "identity_notes": {
         "source_identity_pattern": "A male knight and a male rival",
-        "present_body_pattern": "Tall human knight in dark plate with a fin-crested helm",
-        "casting_flexibility": "Any gender; keep the crested helm, the boast, the early loss and the return at the end."
+        "present_body_pattern": "Tall human knight in dark plate with a barrel great helm",
+        "casting_flexibility": "Any gender; keep the barrel great helm, the boast, the early loss and the return at the end."
       },
       "era": "eightbit"
     },
@@ -6425,7 +6425,7 @@
       "identity_notes": {
         "source_identity_pattern": "Young adult and teen trainers of any gender",
         "present_body_pattern": "Human trainer in an outfit themed to a monster type",
-        "casting_flexibility": "Any gender and type; keep the theme, the arena, the badge and the speech."
+        "casting_flexibility": "Any gender and type; keep the theme, the arena, the ribbon medal and the speech."
       },
       "era": "eightbit"
     },
