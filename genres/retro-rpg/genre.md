@@ -1,8 +1,8 @@
 ---
 id: retro-rpg
 name: Retro video game
-# Backlog until the human review votes it ready (docs/genres/backlog.md); used only when pinned.
-status: backlog
+# Ready: voted ready by the human review (2026-12-07); takes turns in the genre rotation.
+status: ready
 setting: an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic
 audience: a long-time fan of classic console role-playing games
 # Casts come from the archetype guide; brainstorming needs scenes this package doesn't ship yet.

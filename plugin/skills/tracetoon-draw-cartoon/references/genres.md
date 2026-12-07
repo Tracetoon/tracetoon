@@ -9,8 +9,8 @@ comic check` refuses any other genre, unless the user asked for one
 (`"request"`) or the repo pins one (`config genre`). A repo or user can
 narrow the turns to some genres with `config genres` (comma-separated ids).
 
-Only finished genre packages take turns: the 3 below. The
-12 genres listed at the end don't take turns yet (packages still
+Only finished genre packages take turns: the 4 below. The
+11 genres listed at the end don't take turns yet (packages still
 being benchmarked, and classic one-file genres awaiting conversion); each is
 used only when pinned or listed in `config genres`.
 
@@ -117,6 +117,16 @@ that genre's data files with its own manifest and any files it adds.
 - **Cast:** generated from an archetype guide of 130 archetypes in 12 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
 - **Style:** assigned by the lead's era (retro `anime-scifi-retro`, nineties `anime-scifi-nineties`, modern `anime-scifi-modern`) in `assignedStyle`.
 
+## `retro-rpg`: Retro video game
+
+- **Setting:** an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic
+- **Archetypes:** party classes, silent heroes, rivals, shopkeepers, final bosses and slimes from the guide
+- **Props that carry the PR's words:** RPG dialogue box; HP bar over a head; level-up banner; save-point crystal; treasure chest; battle menu with a cursor
+- **Joke hooks:** grinding XP is rerunning the tests; the NPC repeats one line forever; the boss has one weak point and it's a config flag; the save point is a commit; the treasure chest that bites is a test double; the continue countdown is a retry; the status effect is a flaky test; the final boss's second form is the same bug after the fix
+- **Styles that suit it:** `retro-eightbit`, `retro-sixteenbit`
+- **Cast:** generated from an archetype guide of 100 archetypes in 10 presets; each comic gets a `generatedCast`, one of 12 settings in `assignedSetting` and a `tropeOffer`.
+- **Style:** assigned by the lead's era (eightbit `retro-eightbit`, sixteenbit `retro-sixteenbit`) in `assignedStyle`.
+
 ## `space-opera`: Space opera
 
 - **Setting:** a space saga's galaxy: starship bridges, docking bays, cantinas, alien markets, volcanic worlds, cloud cities and open space, drawn as a space-saga comic book
@@ -131,10 +141,6 @@ that genre's data files with its own manifest and any files it adds.
 Used only when a repo pins one (`config genre`) or lists it in `config
 genres`
 ([the backlog](https://github.com/Tracetoon/tracetoon/blob/main/docs/genres/backlog.md)).
-
-Packages still being benchmarked:
-
-- `retro-rpg` (Retro video game): an 8-bit or 16-bit role-playing game's world: the overworld map, a town with a shop and an inn, a dungeon with a treasure chest, the boss arena, the airship deck, the save point by a campfire, drawn as a pixel-art game comic; a generated cast from 100 archetypes; styles `retro-eightbit`, `retro-sixteenbit`.
 
 Classic one-file genres awaiting conversion:
 
