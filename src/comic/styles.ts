@@ -61,6 +61,54 @@ export const STYLES: Style[] = [
     lettering:
       'classic uppercase comic lettering in white balloons, exclamation-heavy, narration boxes',
   },
+  // Superhero's era styles (genre casting.json `style_by_era` assigns one by the lead's era):
+  // drawn comics in the look of each era's newsstand superhero books.
+  {
+    id: 'superhero-silver',
+    name: 'Silver Age superhero comic',
+    family: 'american',
+    prompt:
+      '1960s American superhero comic book page printed on newsprint, bold even black ink outlines, clean heroic anatomy and square confident faces, no caricature, flat four-color process coloring in bright primaries, visible Ben-Day halftone dots in tints and skies, big theatrical poses with arms flung wide, flat color backgrounds behind the figures, starburst impacts and bold action lines, gadgets and machines drawn big and boxy',
+    palettes: ['full-color'],
+    moods: ['heroic', 'melodrama', 'retro', 'showdown', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons with bold italic emphasis words, yellow narration boxes, exclamation-heavy dialogue, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with halftone dots, kept sharp',
+      detailed: 'Detailed city background in bold ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-bronze',
+    name: 'Bronze Age superhero comic',
+    family: 'american',
+    prompt:
+      '1970s and early 1980s American superhero comic book page, dynamic muscular anatomy and emotive drawn faces with realistic proportions, no caricature, heavier brush inks with feathered shadows and big spotted blacks, moody four-color process coloring in deep blues, purples, reds and greens, visible halftone dots in light tints, rain-slick city streets, rooftops and water towers at night, dramatic diagonal compositions and figures leaping out of the panel',
+    palettes: ['full-color'],
+    moods: ['heroic', 'showdown', 'retro', 'drama', 'superhero'],
+    lettering:
+      'hand-lettered all-caps comic lettering in white balloons, thought balloons with bubble tails, yellow narration captions, words in the scene lettered large on signs and billboards, huge outlined multicolor sound effects',
+    backgrounds: {
+      soft: 'Simple background behind the characters: one flat printed color field with a few inked lines',
+      detailed: 'Detailed city background in loose brush ink and flat printed color',
+    },
+  },
+  {
+    id: 'superhero-modern',
+    name: 'Modern superhero comic',
+    family: 'american',
+    prompt:
+      'modern American superhero comic book art, confident clean black ink outlines with heavier outer contours and fine interior lines, realistic anatomy and carefully drawn faces with clear natural expressions, no caricature, bold spotted blacks and clean silhouettes, digital coloring in flat base colors with hard-edged cel shadows, glowing colored energy effects on powers and gadgets, rim light separating each figure from the background, dynamic foreshortened action poses with bold ruled speed lines and impact bursts with flying debris, detailed but quieter city sets behind the characters',
+    palettes: ['full-color'],
+    moods: ['heroic', 'rescue', 'big win', 'showdown', 'superhero'],
+    lettering:
+      'all-caps comic lettering in white oval balloons with thin black borders, jagged burst balloons for shouts, rectangular caption boxes, words in the scene lettered large on signs and screens, huge outlined sound effects bursting over the art',
+    backgrounds: {
+      soft: 'Simplified background behind the characters: the set in fewer, thinner lines and flat muted color, kept sharp, no blur',
+      detailed: 'Detailed background in precise thin linework that stays quieter than the characters',
+      'speed-lines': 'Speed lines behind the characters, ruled straight and clean in the scene\'s mood color, the figures kept sharp',
+    },
+  },
   {
     id: 'alt-comix',
     name: 'Indie alt-comix',
