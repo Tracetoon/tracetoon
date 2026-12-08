@@ -61,6 +61,9 @@ const KNOWN_TYPES = new Set([
   'atis-latch',
   'api-request-shape',
   'api-request-blob',
+  // Which API route a request took (provider, credential kind); written by the
+  // Claude Agent SDK, e.g. Zed's claude-agent-acp 0.115.1. No content to read.
+  'api-request-route',
   'continued-in',
   'tools-used',
 ]);

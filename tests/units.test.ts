@@ -97,7 +97,9 @@ describe('Claude adapter', () => {
     // `agent-name` rather than counted as an unrecognized record type.
     const log = new ClaudeLog('/repo')
       .prompt('Add a greeting function')
-      .raw({ type: 'tools-used', tools: ['Write', 'Bash'], sessionId: 's1' });
+      .raw({ type: 'tools-used', tools: ['Write', 'Bash'], sessionId: 's1' })
+      // Zed's claude-agent-acp 0.115.1 (the Claude Agent SDK) writes one per API request.
+      .raw({ type: 'api-request-route', provider: 'customEndpoint', credential: 'key', sessionId: 's1' });
     const s = emptySession();
     parseClaudeLines(log.text(), s);
     expect(s.unknownTypes).toEqual({});
