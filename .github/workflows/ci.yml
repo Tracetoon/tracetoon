@@ -7,6 +7,9 @@ on:
   # The merge queue tests each PR on top of main and the PRs ahead of it, so PRs
   # no longer have to be up to date with main before merging.
   merge_group:
+  # Nightly: macOS runs here and after each merge to main, never in the queue.
+  schedule:
+    - cron: '37 7 * * *'
 
 # A newer push to the same PR replaces its running CI. Queue and main runs are
 # left alone: the queue manages its own, and main keeps a record of every merge.
@@ -26,12 +29,13 @@ jobs:
         # (about 131s), so it starts the split with 262000 ms of test-file time
         # already counted: two files run at once, so 2 x 131s.
         #
-        # macOS is the slowest job (about 6 min against 3-4) and rarely fails where
-        # Linux passes, so pull requests skip it; the merge queue and main run it,
-        # so nothing reaches main untested on macOS.
-        # The image is pinned (macos-15, not macos-latest): queue runs whose macOS
-        # job never got a runner were ejected while the latest label moved.
-        include: ${{ fromJSON(format('[{0}{1}]', '{"os":"ubuntu-latest"},{"os":"windows-latest","shard":"1/3"},{"os":"windows-latest","shard":"2/3"},{"os":"windows-latest","shard":"3/3"}', github.event_name != 'pull_request' && ',{"os":"macos-15"}' || '')) }}
+        # macOS runs only after a merge to main and nightly, not on pull requests
+        # or in the merge queue. macOS runners are scarce here: jobs waited 5-10
+        # minutes for one, and some never got one and were cancelled after 15
+        # minutes with no steps run, which failed ci-ok and ejected PRs that had
+        # passed everywhere else (#308). macOS rarely fails where Linux passes, so
+        # a macOS-only break shows up on main or in the nightly run instead.
+        include: ${{ fromJSON(format('[{0}{1}]', '{"os":"ubuntu-latest"},{"os":"windows-latest","shard":"1/3"},{"os":"windows-latest","shard":"2/3"},{"os":"windows-latest","shard":"3/3"}', (github.event_name == 'push' || github.event_name == 'schedule') && ',{"os":"macos-15"}' || '')) }}
     runs-on: ${{ matrix.os }}
     env:
       TRACETOON_TEST_SHARD: ${{ matrix.shard }}
