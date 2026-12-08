@@ -56,10 +56,9 @@ describe("the author's words in commit messages", () => {
     expect(r.validationClaims).toEqual([
       'CI failed twice on the Windows shard before this change.',
     ]);
-    const mixed = check(
-      'The commit message reports CI failed twice on the Windows shard. [abc1234#2, CH1]',
-    );
-    expect(mixed.validationClaims.length).toBe(1);
+    // Unattributed, with any non-commit tag: still a run claim.
+    const bare = check('CI failed twice on the Windows shard. [abc1234#2, CH1]');
+    expect(bare.validationClaims.length).toBe(1);
   });
 
   test('an untagged result sentence still blocks', () => {
@@ -72,5 +71,20 @@ describe("the author's words in commit messages", () => {
     const r = check('This closes the gap noted in PR #8. [abc1234#1]');
     expect(r.flags.map((f) => f.severity)).not.toContain('fix');
     expect(check('The commit message says this closes the gap noted in PR #8. [abc1234#1]').flags.filter((f) => f.problem.startsWith('only a commit'))).toEqual([]);
+  });
+
+  test('credited to the commit message, it passes even when other rows are cited too', () => {
+    // #313: "The commit message says: \"… passes locally …\" [B7, commit:<sha>#6]" blocked
+    // because B7 isn't a commit ref, though the sentence credits the commit message.
+    const r = check(
+      'The commit message reports that CI failed twice on the Windows shard before this change. [abc1234#2, CH1]',
+    );
+    expect(r.validationClaims).toEqual([]);
+    expect(r.flags.filter((f) => f.sentence.includes('Windows'))).toEqual([]);
+  });
+
+  test('crediting the commit message without citing a commit is still a run claim', () => {
+    const r = check('The commit message reports that CI failed twice on the Windows shard. [CH1]');
+    expect(r.validationClaims.length).toBe(1);
   });
 });
