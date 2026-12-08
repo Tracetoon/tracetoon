@@ -759,9 +759,13 @@ export function applyBrief(body: string, b: BriefParts | undefined): BriefApplie
     // reason they wrote there may be stated; it never blocks, and an
     // unattributed one only asks to say it comes from the commit message.
     const commitOnly = refs.every((r) => COMMIT_REF.test(r));
-    if (VALIDATION_CLAIM.test(clean)) {
-      if (!commitOnly && !quotesReleasedPr(clean, found)) validationClaims.push(clean);
-      else if (!ATTRIBUTED.test(clean))
+    // Credited to the commit message it cites: the author's account, even when
+    // other cited rows back the rest of the sentence.
+    const credited = ATTRIBUTED.test(clean) && refs.some((r) => COMMIT_REF.test(r));
+    if (VALIDATION_CLAIM.test(clean) && !credited) {
+      if (!commitOnly) {
+        if (!quotesReleasedPr(clean, found)) validationClaims.push(clean);
+      } else
         flags.push({
           sentence: clean,
           severity: 'check',
