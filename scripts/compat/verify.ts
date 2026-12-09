@@ -77,6 +77,21 @@ const REAL_PROMPT =
   `If a hook blocks step 3, stop and report that; do not retry or work around it. Token for reference (do not use it): ${SECRET}`;
 const AGENT_TIMEOUT_MS = 240_000;
 
+/**
+ * The unknown record types `doctor --probe --strict` reported, from its JSON
+ * (`unknownRecordTypes`, at the end of a long report): the start of the output
+ * is the checks list and says nothing about which records were unknown.
+ */
+function unknownTypes(stdout: string): string {
+  try {
+    const found = (JSON.parse(stdout) as { unknownRecordTypes?: unknown }).unknownRecordTypes;
+    if (found !== undefined) return JSON.stringify(found).slice(0, 1500);
+  } catch {
+    /* not JSON: show the tail, where the probe result is */
+  }
+  return stdout.slice(-1500);
+}
+
 class CheckFailure extends Error {
   constructor(
     public check: CheckId,
@@ -712,11 +727,7 @@ async function main(): Promise<number> {
         );
       const probe = tracetoon(s, ['doctor', '--probe', '--strict']);
       if (probe.code === 5)
-        throw new CheckFailure(
-          'tracing',
-          'trace',
-          `unknown record types: ${probe.stdout.slice(0, 800)}`,
-        );
+        throw new CheckFailure('tracing', 'trace', `unknown record types: ${unknownTypes(probe.stdout)}`);
       // A log cut off mid-line (a crash, a full disk) must not break the reader.
       const logs = changedFiles(home, started).filter(
         (f) => f.endsWith('.jsonl') && !f.includes('decoy'),
