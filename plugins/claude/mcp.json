@@ -6,7 +6,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "tracetoon@1.0.0-rc.64",
+        "tracetoon@1.0.0-rc.65",
         "mcp"
       ]
     }
