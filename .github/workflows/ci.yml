@@ -92,6 +92,15 @@ jobs:
         shell: bash
         run: |
           bun run bundle
+          # The source tests ran before the bundle existed, so check its size here
+          # too: the Claude plugin directory refuses any plugin file over 5 MiB.
+          # Inline, so it holds even for a PR head whose bundle script predates
+          # the same check in scripts/bundle.ts.
+          size=$(wc -c < plugin/skills/tracetoon/dist/tracetoon.mjs)
+          if [ "$size" -gt 5242880 ]; then
+            echo "::error::plugin/skills/tracetoon/dist/tracetoon.mjs is $size bytes, over the plugin directory's 5 MiB (5242880 bytes) per-file limit"
+            exit 1
+          fi
           bun run build:check
           bun run test:bundled
       - name: Compile and rehearse publication against the executable

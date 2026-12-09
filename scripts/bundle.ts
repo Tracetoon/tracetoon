@@ -46,4 +46,15 @@ mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, `#!/usr/bin/env node\n${code}`);
 const size = readFileSync(out).length;
 console.log(`bundle: ${out} (${(size / 1024).toFixed(0)} KB, ASCII only)`);
+// The Claude plugin directory refuses a plugin with any file over 5 MiB, and
+// this file ships in the plugin folder (tests/plugin-size.test.ts checks the
+// rest). Refuse here, so every place that builds the bundle (CI, release) fails.
+const LIMIT = 5 * 1024 * 1024;
+if (size > LIMIT) {
+  console.error(
+    `bundle: ${(size / 1024 / 1024).toFixed(2)} MiB is over the plugin directory's 5 MiB per-file limit. ` +
+      'Large data (such as genres/) must reach the bundle compressed; see src/comic/genre/genrePayload.ts.',
+  );
+  process.exit(1);
+}
 recordOutput(out, 'node-esm', manifest.buildId);
