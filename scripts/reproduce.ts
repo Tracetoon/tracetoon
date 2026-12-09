@@ -1,18 +1,28 @@
 /** Compare outputs from two private source/dependency snapshots, without editing the working tree. */
-import { cpSync, mkdirSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
+import {
+  cpSync,
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  symlinkSync,
+  writeFileSync,
+} from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { createHash, randomUUID } from 'node:crypto';
+import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
+// Outside node_modules: Bun refuses to run macros (src/comic/genre/genrePayload.ts)
+// from a file whose path is inside node_modules.
 const root = resolve(import.meta.dir, '..'),
-  work = join(root, 'node_modules', '.cache', 'build-reproduction', randomUUID());
-mkdirSync(work, { recursive: true });
+  work = mkdtempSync(join(tmpdir(), 'tracetoon-build-reproduction-'));
 const sha = (file: string) =>
   createHash('sha256').update(readFileSync(file)).digest('hex');
 const inputs = [
   'src',
   'scripts',
   'plugin',
-  // Genre packages are bundled into the build (src/comic/genre/builtin.generated.ts imports them).
+  // Genre packages are bundled into the build (the src/comic/genre/genrePayload.ts macro compresses them;
+  // TRACETOON_GENRE_CACHE=0 below makes each build compress them afresh).
   'genres',
   'package.json',
   'bun.lock',
@@ -41,7 +51,7 @@ for (const name of ['first', 'different-parent/second']) {
   for (const args of commands) {
     const run = spawnSync(process.execPath, args, {
       cwd: target,
-      env: { ...process.env },
+      env: { ...process.env, TRACETOON_GENRE_CACHE: '0' },
       encoding: 'utf8',
       windowsHide: true,
     });

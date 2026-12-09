@@ -8,7 +8,8 @@ import { describe, expect, test } from 'bun:test';
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { genreBundleTs, GENRE_BUNDLE } from '../scripts/gen-genre-bundle.ts';
+import { BUILT_IN_GENRE_FILES, decodeGenrePayload } from '../src/comic/genre/builtins.ts';
+import { compressGenres, readGenreFiles } from '../src/comic/genre/genrePayload.ts';
 import { validatePackage } from '../src/comic/genre/schema.ts';
 import { readGenrePath } from '../src/comic/genre/load.ts';
 import { parseGenreFile } from '../src/comic/genre/manifest.ts';
@@ -45,8 +46,21 @@ describe('built-in genres are packages: data only, validated like a user’s', (
         if (b.bodyNote) expect([g.id, base, promptLint(`Characters: A: a character; ${b.bodyNote}.`)]).toEqual([g.id, base, []]);
   });
 
-  test('the bundled registry lists every package and data file (bun scripts/agent-surfaces.ts)', () => {
-    expect(readFileSync(join(root, GENRE_BUNDLE), 'utf8')).toBe(genreBundleTs());
+  test('the built-ins are every package and data file in genres/', () => {
+    expect(BUILT_IN_GENRE_FILES.map((g) => g.dir)).toEqual([...packages].sort());
+    expect(BUILT_IN_GENRE_FILES).toEqual(readGenreFiles(genresDir));
+  });
+
+  test('the payload a packaged build carries decodes to the packages it was made from', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'tt-genre-payload-'));
+    const pkg = packages[0]!;
+    mkdirSync(join(dir, pkg));
+    for (const f of [MANIFEST, 'archetypes.json']) writeFileSync(join(dir, pkg, f), readFileSync(join(genresDir, pkg, f), 'utf8'));
+    mkdirSync(join(dir, 'not-a-package'));
+    const payload = compressGenres(dir);
+    expect(payload).toBe(compressGenres(dir));
+    expect(decodeGenrePayload(payload)).toEqual(readGenreFiles(dir));
+    expect(readGenreFiles(dir).map((g) => [g.dir, Object.keys(g.files)])).toEqual([[pkg, ['archetypes.json']]]);
   });
 
   test('no genre code: the engine never names a genre or an archetype', () => {
