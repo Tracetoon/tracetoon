@@ -47,6 +47,14 @@ runs. `bun scripts/eval-graph.ts [--synthetic]`
 reports what the graph changes for a branch: digest size and fact retention
 per budget, provenance lookup cost, and timings.
 
+The built-in comic genres are the packages in `genres/`, the only copy in
+git. Running from source reads them there. `bun run bundle` and `bun run
+build` copy them, byte for byte, into `plugin/skills/tracetoon/assets/genres/`
+(`scripts/genre-assets.ts`; gitignored), where the bundle and compiled
+binaries read them on first use. Ship data as plain files in `assets/`, never
+as an encoded string inside the bundle: plugin directories ask a person to
+review opaque payloads.
+
 ## Layout
 
 | Path | What lives there |
