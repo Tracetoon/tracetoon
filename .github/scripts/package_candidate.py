@@ -64,6 +64,10 @@ def package_candidate(skill, release):
             members["tracetoon/" + relative] = source
     if "tracetoon/bin/tracetoon" not in members or "tracetoon/SKILL.md" not in members:
         raise ValueError("Candidate skill is missing its launcher or instructions")
+    # The bundle and binaries read the built-in genres from these plain files
+    # (scripts/genre-assets.ts copies them in when building).
+    if not any(re.fullmatch(r"tracetoon/assets/genres/[^/]+/genre\.md", name) for name in members):
+        raise ValueError("Candidate skill is missing its built-in genres (assets/genres)")
     # Each sibling ships as its own top-level folder; installers that know
     # only "tracetoon/" ignore it.
     for name in SIBLING_SKILLS:

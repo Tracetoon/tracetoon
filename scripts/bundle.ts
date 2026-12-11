@@ -4,6 +4,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { buildManifest, recordOutput } from './build-info.ts';
+import { copyGenreAssets, GENRE_ASSETS_PATH } from './genre-assets.ts';
 
 const manifest = buildManifest();
 
@@ -53,8 +54,11 @@ const LIMIT = 5 * 1024 * 1024;
 if (size > LIMIT) {
   console.error(
     `bundle: ${(size / 1024 / 1024).toFixed(2)} MiB is over the plugin directory's 5 MiB per-file limit. ` +
-      'Large data (such as genres/) must reach the bundle compressed; see src/comic/genre/genrePayload.ts.',
+      'Ship large data (such as genres/) as plain files in the skill\'s assets folder; see scripts/genre-assets.ts.',
   );
   process.exit(1);
 }
 recordOutput(out, 'node-esm', manifest.buildId);
+// The bundle reads the built-in genres from the skill's assets folder at run time.
+const genres = copyGenreAssets();
+console.log(`genres: ${genres.packages} packages, ${genres.files} plain files in ${GENRE_ASSETS_PATH}`);

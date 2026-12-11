@@ -130,6 +130,13 @@ describe('npm packages from the verified release', () => {
     expect(
       readFileSync(join(npm, 'tracetoon', 'skill', 'tracetoon', 'SKILL.md'), 'utf8'),
     ).toBe('# Synthetic skill');
+    // The built-in genres ship as plain files in the skill's assets, where the binary reads them.
+    expect(
+      readFileSync(
+        join(npm, 'tracetoon', 'skill', 'tracetoon', 'assets', 'genres', 'demo', 'genre.md'),
+        'utf8',
+      ),
+    ).toContain('id: demo');
     // The draw-cartoon skill ships beside it, where setup looks for it.
     expect(
       readFileSync(

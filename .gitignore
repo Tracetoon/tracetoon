@@ -9,6 +9,8 @@ plugin/skills/tracetoon/bin/tracetoon-*-*
 # on the `release` branch. Never commit them to main.
 plugin/skills/tracetoon/build.json
 plugin/skills/tracetoon/dist/
+# A copy of genres/ that scripts/genre-assets.ts writes when building; genres/ is the source.
+plugin/skills/tracetoon/assets/genres/
 # Built on demand and on release by scripts/site-kit.ts.
 /site-kit/
 /tracetoon-site-kit.zip

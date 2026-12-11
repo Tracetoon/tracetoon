@@ -217,7 +217,9 @@ export function verifyAssets(out: string): AssetManifest {
     new Set(manifest.skillFiles.map((f) => f.name)).size !== manifest.skillFiles.length ||
     !['SKILL.md', 'VERSION', 'build.json', 'dist/tracetoon.mjs'].every((n) =>
       manifest.skillFiles.some((f) => f.name === n),
-    )
+    ) ||
+    // The built-in genres, as plain files the bundle and binaries read (scripts/genre-assets.ts).
+    !manifest.skillFiles.some((f) => /^assets\/genres\/[^/]+\/genre\.md$/.test(f.name))
   )
     throw Error('Candidate skill inventory is invalid.');
   if (

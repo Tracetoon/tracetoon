@@ -5,11 +5,10 @@
  * the documented data is refused.
  */
 import { describe, expect, test } from 'bun:test';
-import { mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
-import { BUILT_IN_GENRE_FILES, decodeGenrePayload } from '../src/comic/genre/builtins.ts';
-import { compressGenres, readGenreFiles } from '../src/comic/genre/genrePayload.ts';
+import { BUILT_IN_GENRE_FILES, lazyArray, readGenreFiles, readPackagedGenreFiles } from '../src/comic/genre/builtins.ts';
 import { validatePackage } from '../src/comic/genre/schema.ts';
 import { readGenrePath } from '../src/comic/genre/load.ts';
 import { parseGenreFile } from '../src/comic/genre/manifest.ts';
@@ -51,16 +50,40 @@ describe('built-in genres are packages: data only, validated like a user’s', (
     expect(BUILT_IN_GENRE_FILES).toEqual(readGenreFiles(genresDir));
   });
 
-  test('the payload a packaged build carries decodes to the packages it was made from', () => {
-    const dir = mkdtempSync(join(tmpdir(), 'tt-genre-payload-'));
-    const pkg = packages[0]!;
-    mkdirSync(join(dir, pkg));
-    for (const f of [MANIFEST, 'archetypes.json']) writeFileSync(join(dir, pkg, f), readFileSync(join(genresDir, pkg, f), 'utf8'));
-    mkdirSync(join(dir, 'not-a-package'));
-    const payload = compressGenres(dir);
-    expect(payload).toBe(compressGenres(dir));
-    expect(decodeGenrePayload(payload)).toEqual(readGenreFiles(dir));
-    expect(readGenreFiles(dir).map((g) => [g.dir, Object.keys(g.files)])).toEqual([[pkg, ['archetypes.json']]]);
+  test('a packaged build reads the same packages from its assets/genres', () => {
+    const assets = mkdtempSync(join(tmpdir(), 'tt-genre-assets-'));
+    cpSync(genresDir, join(assets, 'genres'), { recursive: true });
+    mkdirSync(join(assets, 'genres', 'not-a-package'));
+    expect(readPackagedGenreFiles(assets)).toEqual(readGenreFiles(genresDir));
+    expect(readPackagedGenreFiles(assets)).toEqual(BUILT_IN_GENRE_FILES);
+  });
+
+  test('a packaged build without assets/genres fails clearly instead of running with no genres', () => {
+    const assets = mkdtempSync(join(tmpdir(), 'tt-genre-assets-'));
+    expect(() => readPackagedGenreFiles(assets)).toThrow(/built-in genres were not found in .*genres.*TRACETOON_ASSETS/s);
+    mkdirSync(join(assets, 'genres'));
+    expect(() => readPackagedGenreFiles(assets)).toThrow('built-in genres were not found');
+    expect(() => readPackagedGenreFiles(undefined)).toThrow('built-in genres were not found');
+  });
+
+  test('the genres load on first use, not at startup, and then act as a plain array', () => {
+    let loads = 0;
+    const list = lazyArray(() => (loads++, ['b', 'a']));
+    expect(loads).toBe(0);
+    expect(Array.isArray(list)).toBe(true);
+    expect(list.length).toBe(2);
+    expect([...list].sort()).toEqual(['a', 'b']);
+    expect(list).toEqual(['b', 'a']);
+    expect(list.map((x) => x.toUpperCase())).toEqual(['B', 'A']);
+    expect(loads).toBe(1);
+    let failures = 0;
+    const broken = lazyArray<string>(() => {
+      failures++;
+      throw new Error('missing');
+    });
+    expect(() => broken.length).toThrow('missing');
+    expect(() => broken[0]).toThrow('missing');
+    expect(failures).toBe(2);
   });
 
   test('no genre code: the engine never names a genre or an archetype', () => {

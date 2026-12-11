@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { prepareDependencies } from './dependencies.ts';
 import { verifyRelate } from './relate.ts';
+import { GENRE_ASSETS_PATH } from './genre-assets.ts';
 
 const root = resolve(import.meta.dir, '..');
 export function buildManifest(check = false, stamp = true) {
@@ -27,6 +28,8 @@ export function buildManifest(check = false, stamp = true) {
     for (const e of readdirSync(join(root, dir), { withFileTypes: true })) {
       const path = `${dir}/${e.name}`;
       if (['build.json', 'VERSION'].includes(e.name) || path.includes('/dist/')) continue;
+      // A copy of genres/ (hashed itself), written by the build: scripts/genre-assets.ts.
+      if (path === GENRE_ASSETS_PATH) continue;
       if (/\/bin\/tracetoon-(?:windows|linux|darwin)-/.test(path)) continue;
       if (e.isDirectory()) walk(path);
       else if (e.isFile()) paths.push(path);

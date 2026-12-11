@@ -17,6 +17,9 @@ class PortableCandidateTests(unittest.TestCase):
         release.mkdir()
         (skill / "bin/tracetoon").write_bytes(b"#!/bin/sh\necho synthetic\n")
         (skill / "SKILL.md").write_bytes(b"Synthetic instructions\n")
+        (skill / "assets/genres/demo").mkdir(parents=True)
+        (skill / "assets/genres/demo/genre.md").write_bytes(b"---\nid: demo\n---\n")
+        (skill / "assets/genres/demo/archetypes.json").write_bytes(b'{"archetypes": []}\n')
         for name in SIBLING_SKILLS:
             (Path(root) / name / "references").mkdir(parents=True)
             (Path(root) / name / "SKILL.md").write_bytes(b"Synthetic sibling\n")
@@ -66,6 +69,22 @@ class PortableCandidateTests(unittest.TestCase):
             skill, release = self.fixture(root)
             shutil.rmtree(Path(root) / SIBLING_SKILLS[0])
             with self.assertRaisesRegex(ValueError, "missing the"):
+                package_candidate(skill, release)
+
+    def test_genres_ship_as_plain_files_in_every_archive(self):
+        with tempfile.TemporaryDirectory() as root:
+            skill, release = self.fixture(root)
+            for path in package_candidate(skill, release):
+                with zipfile.ZipFile(path) as archive:
+                    for name in ["genre.md", "archetypes.json"]:
+                        member = "tracetoon/assets/genres/demo/" + name
+                        self.assertEqual(archive.read(member), (skill / "assets/genres/demo" / name).read_bytes())
+
+    def test_missing_genres_are_rejected(self):
+        with tempfile.TemporaryDirectory() as root:
+            skill, release = self.fixture(root)
+            shutil.rmtree(skill / "assets/genres")
+            with self.assertRaisesRegex(ValueError, "built-in genres"):
                 package_candidate(skill, release)
 
     def test_stale_platform_runtime_is_rejected(self):
