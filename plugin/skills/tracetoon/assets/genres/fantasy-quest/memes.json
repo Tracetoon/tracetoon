@@ -1,0 +1,2542 @@
+[
+  {
+    "id": "fq-001",
+    "name": "You shall not merge",
+    "allusion": "A grey-bearded wizard plants his staff on a narrow stone bridge in front of a towering fire demon and thunders that it shall not pass ('You shall not merge!').",
+    "cues": [
+      "Small wizard with a raised staff and glowing blade on a narrow stone bridge",
+      "A towering shadowy fire demon with spread wings looming over him",
+      "A deep chasm dropping away on both sides"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-shall-not-pass"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M27",
+      "N01",
+      "M13",
+      "M18"
+    ],
+    "priority": 97
+  },
+  {
+    "id": "fq-002",
+    "name": "One does not simply walk in",
+    "allusion": "A grim, bearded nobleman at a council table raises one hand, thumb and finger in a ring, and solemnly explains that one does not simply walk into the dark land ('One does not simply walk into production').",
+    "cues": [
+      "Bearded nobleman in a fur-trimmed cloak raising a hand, thumb and finger touching",
+      "A carved stone council table under autumn trees",
+      "Doubtful elves and dwarves seated around him"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/one-does-not-simply-walk-into-mordor"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M16",
+      "M30",
+      "N18",
+      "M27",
+      "N01",
+      "M13",
+      "P28",
+      "P35",
+      "N13"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "fq-003",
+    "name": "My precious",
+    "allusion": "A gaunt, bug-eyed cave creature crouches over a single shiny ring, stroking it and hissing that it is his precious, and will not let anyone else touch it ('My precious... root password').",
+    "cues": [
+      "Gaunt crouching creature with huge eyes and a few wisps of hair",
+      "A small glowing gold ring cradled in both bony hands",
+      "A dark cave pool glinting behind him"
+    ],
+    "series": "The Lord of the Rings (film trilogy)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/my-precious"
+    },
+    "suits": [
+      "M02",
+      "P22",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "P13",
+      "N04",
+      "N16"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "fq-004",
+    "name": "What about second breakfast?",
+    "allusion": "A ranger hurries the halflings onward after breakfast, and they are honestly baffled: what about second breakfast? And elevenses? And luncheon? ('What about second standup?')",
+    "cues": [
+      "Two curly-haired halflings with frying pans and a sizzling pan of bacon",
+      "A tall hooded ranger striding off without looking back",
+      "A tidy list of meals ticking down the margin"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/second-breakfast"
+    },
+    "suits": [
+      "M02",
+      "M11",
+      "N07",
+      "P24"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "fq-005",
+    "name": "Fly, you fools",
+    "allusion": "Dragged over the edge of a crumbling bridge, the wizard hangs on by his fingertips just long enough to shout one last order to his party: fly, you fools ('Revert, you fools!').",
+    "cues": [
+      "A wizard's hands gripping the broken edge of a stone bridge",
+      "The rest of the party frozen mid-run on the far side",
+      "A bright doorway to daylight ahead of them"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M05",
+      "P32",
+      "P01",
+      "N10"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-006",
+    "name": "A wizard is never late",
+    "allusion": "A wizard in a pointed hat arrives at the last possible moment and loftily explains that a wizard is never late, nor early; he arrives precisely when he means to ('A release is never late; it ships precisely when it means to').",
+    "cues": [
+      "Wizard in a tall pointed hat stepping off a horse-drawn cart",
+      "A halfling tapping an imaginary wristwatch",
+      "Fireworks crates stacked in the cart behind him"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M02",
+      "P27",
+      "N11",
+      "N20"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-007",
+    "name": "Taking them to the tower",
+    "allusion": "An elf, a ranger and a dwarf run endlessly across green hills while someone keeps chanting that they're taking the halflings to the tower, the line looped into a dance remix ('They're taking the tickets to the backlog!').",
+    "cues": [
+      "Elf archer, ranger and dwarf running in a line across rolling hills",
+      "The elf turning his head with one dramatic line of dialogue",
+      "Little music notes looping over the scene"
+    ],
+    "series": "The Lord of the Rings: The Two Towers (2002 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/theyre-taking-the-hobbits-to-isengard"
+    },
+    "suits": [
+      "P23",
+      "M11",
+      "P01",
+      "N10",
+      "P31",
+      "P24",
+      "P34"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-008",
+    "name": "You have my sword",
+    "allusion": "One by one the heroes pledge to the quest, a sword, then a bow, then a dwarf's gruff 'and my axe!', each one stepping forward a beat behind the last ('You have my approval. And my approval. And my LGTM!').",
+    "cues": [
+      "A ranger, an elf and a dwarf stepping forward in a row",
+      "Sword, bow and battle-axe held out together",
+      "A small halfling at the centre looking overwhelmed"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M11",
+      "P23",
+      "P01",
+      "N10",
+      "P31"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-009",
+    "name": "Why not just fly the eagles?",
+    "allusion": "Fans never tire of asking why the heroes walked for three books instead of riding giant eagles straight to the volcano, and the eagles never answer ('Why not just deploy straight to prod?').",
+    "cues": [
+      "Giant eagles perched on a crag, looking unbothered",
+      "A tiny party trudging toward a distant volcano",
+      "A halfling pointing up at the eagles with a 'why?!' face"
+    ],
+    "series": "The Lord of the Rings",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://www.theonering.net/torwp/2015/05/16/98212-one-does-not-simply-fly-into-mordor/"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M02",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "fq-010",
+    "name": "Cast it into the fire",
+    "allusion": "Standing at the edge of a volcano with the cursed ring in hand, a king is begged to throw it into the fire, looks at it, and simply says 'No' ('Delete the feature flag! ...No.').",
+    "cues": [
+      "A king holding up a tiny ring at the lip of a glowing volcano",
+      "An elf beside him pointing urgently at the lava",
+      "The king's calm, firm 'No.' balloon"
+    ],
+    "series": "The Lord of the Rings: The Fellowship of the Ring (2001 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "P23",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-011",
+    "name": "The beacons are lit",
+    "allusion": "A chain of signal fires flares to life from mountaintop to mountaintop across a whole kingdom, each one lit as the last is seen, carrying one message: the city calls for aid ('The pager is lit! The on-call answers!').",
+    "cues": [
+      "A line of bonfires on snowy peaks receding into the distance",
+      "A tiny figure lighting a huge woodpile on a summit",
+      "A king on horseback looking up and nodding"
+    ],
+    "series": "The Lord of the Rings: The Return of the King (2003 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M11",
+      "M16",
+      "M30",
+      "N18",
+      "M07",
+      "P08"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "fq-012",
+    "name": "What have I got in my pocket?",
+    "allusion": "Losing a riddle contest in a dark cave, a halfling blurts out 'What have I got in my pocket?', which is not a riddle at all, and the cave creature has to guess anyway ('What have I got in my diff?').",
+    "cues": [
+      "Halfling with one hand stuffed in his waistcoat pocket",
+      "A gaunt creature counting guesses on bony fingers",
+      "A dark underground lake between them"
+    ],
+    "series": "The Hobbit (1937 novel)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Hobbit"
+    },
+    "suits": [
+      "M02",
+      "P22",
+      "M14",
+      "M15",
+      "M29",
+      "M31",
+      "P07",
+      "P10",
+      "P38",
+      "P40",
+      "N05",
+      "N08",
+      "N09",
+      "N28",
+      "N29",
+      "N30"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-013",
+    "name": "What do you mean, good morning?",
+    "allusion": "A homely halfling says 'Good morning!' and the visiting wizard interrogates it: does he wish him a good morning, mean it is a good morning whether he wants it or not, or that he feels good this morning? ('Do you mean LGTM, or that it looks good whether I like it or not?')",
+    "cues": [
+      "Halfling at a round green door holding a pipe",
+      "Tall wizard leaning on his staff, one eyebrow raised",
+      "A rolling garden and picket fence behind them"
+    ],
+    "series": "The Hobbit (1937 novel)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Hobbit"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M02",
+      "P27",
+      "N11",
+      "N20"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-014",
+    "name": "I'm going on an adventure!",
+    "allusion": "A tidy homebody halfling, who refused the quest the night before, sprints down the lane with his contract waving, shouting gleefully to the neighbours that he's going on an adventure ('I'm going on call!').",
+    "cues": [
+      "Halfling running full tilt down a country lane",
+      "A long contract scroll flapping behind him",
+      "Startled neighbours leaning over garden fences"
+    ],
+    "series": "The Hobbit: An Unexpected Journey (2012 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/im-going-on-an-adventure"
+    },
+    "suits": [
+      "M02",
+      "M16",
+      "M30",
+      "N18",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-015",
+    "name": "Don't be hasty",
+    "allusion": "The ancient tree-giants gather for a council and consider three days of discussion 'hasty'; by the time they have said good morning, the war is half over ('Don't be hasty: the review only started last quarter').",
+    "cues": [
+      "A ring of huge walking tree-giants in a forest glade",
+      "Two halflings dozing on a giant's branch-arm",
+      "Moss and a bird's nest growing on one giant's shoulder"
+    ],
+    "series": "The Lord of the Rings (novel)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Ent"
+    },
+    "suits": [
+      "M11",
+      "M02",
+      "M16",
+      "M30",
+      "N18",
+      "M07",
+      "P20",
+      "P36"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "fq-016",
+    "name": "The chosen farm boy",
+    "allusion": "An ancient prophecy names the one who will save the world, and it turns out to be a nobody farm boy who was mucking out a barn five minutes ago ('The prophecy foretold one who would fix the flaky test... the intern').",
+    "cues": [
+      "Farm boy holding a pitchfork with a glowing mark above his head",
+      "A robed sage unrolling a long prophecy scroll",
+      "Unimpressed chickens and a cow watching"
+    ],
+    "series": "Willow (1988), The Belgariad and The Wheel of Time",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/The_Chosen_One"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-017",
+    "name": "Brace yourselves, winter is coming",
+    "allusion": "A grim northern lord in a fur cloak warns everyone, with total gravity, to brace themselves: winter is coming ('Brace yourselves: the end-of-quarter release is coming').",
+    "cues": [
+      "Stern lord in a heavy fur-collared cloak gripping a greatsword",
+      "Snow drifting across a castle courtyard",
+      "A big grey wolf sitting at his side"
+    ],
+    "series": "Game of Thrones",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/brace-yourselves-winter-is-coming"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M11"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "fq-018",
+    "name": "You know nothing",
+    "allusion": "A wild northern archer shakes her head at a brooding young swordsman in black and tells him, fondly, that he knows nothing ('You know nothing, junior dev').",
+    "cues": [
+      "Red-haired archer in furs with a bow over her shoulder",
+      "Brooding young swordsman in a black fur cloak",
+      "A snowy forest with a big ice wall in the distance"
+    ],
+    "series": "Game of Thrones",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-know-nothing-jon-snow"
+    },
+    "suits": [
+      "M11",
+      "M05",
+      "P32",
+      "M03",
+      "P21"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "fq-019",
+    "name": "I drink and I know things",
+    "allusion": "Asked how he could possibly know something so obscure, the king's sharp-witted adviser swirls his wine and says that's what he does: he drinks and he knows things ('That's what I do. I read the logs and I know things').",
+    "cues": [
+      "Well-dressed adviser lounging with a goblet of wine",
+      "A stack of books and a map of the realm on the table",
+      "Puzzled courtiers staring at him"
+    ],
+    "series": "Game of Thrones",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://barrypopik.com/blog/i_drink_and_i_know_things"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "N07",
+      "N03",
+      "N17",
+      "N19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-020",
+    "name": "The coffee cup at the feast",
+    "allusion": "In a solemn medieval victory feast, viewers spot a modern takeaway coffee cup sitting on the table in the middle of the shot ('Who left a debug print in the release build?').",
+    "cues": [
+      "A long candlelit feast table with goblets and roast meat",
+      "One modern paper coffee cup with a lid among the goblets",
+      "A queen in a fur cloak, oblivious, raising a toast"
+    ],
+    "series": "Game of Thrones ('The Last of the Starks', 2019)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/events/the-last-of-the-starks"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M05",
+      "P32",
+      "N07",
+      "P37"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "fq-021",
+    "name": "Toss a coin to the hunter",
+    "allusion": "A cheerful bard won't stop singing a catchy ballad begging everyone to toss a coin to the grim, white-haired monster hunter he follows around ('Toss a coin to your maintainer!').",
+    "cues": [
+      "Bard in a feathered cap strumming a lute",
+      "A stony white-haired swordsman with two swords on his back",
+      "Coins arcing through the air into a hat"
+    ],
+    "series": "The Witcher (2019 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/toss-a-coin-to-your-witcher"
+    },
+    "suits": [
+      "M19",
+      "M11",
+      "M14",
+      "M15",
+      "M29",
+      "M31",
+      "P07",
+      "P10",
+      "P30",
+      "P38",
+      "P40",
+      "N05",
+      "N08",
+      "N09",
+      "N28",
+      "N29",
+      "N30"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-022",
+    "name": "The monster hunter's 'Hmm'",
+    "allusion": "Whatever anyone says to him, a heartfelt confession, a job offer, an urgent warning, the gruff white-haired monster hunter answers with a single low 'Hmm.' ('Your PR is a security risk.' 'Hmm.')",
+    "cues": [
+      "Brooding white-haired swordsman leaning on a tavern bar",
+      "A villager talking at him nonstop",
+      "A single tiny 'Hmm.' speech balloon"
+    ],
+    "series": "The Witcher (2019 TV series)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/geralts-hmm"
+    },
+    "suits": [
+      "M11",
+      "M19",
+      "M16",
+      "M30",
+      "N18",
+      "M07",
+      "P20",
+      "P36"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-023",
+    "name": "What is best in life?",
+    "allusion": "Asked what is best in life, a hulking barbarian gives his famously blunt answer: to crush your enemies, see them driven before you and hear the lamentations ('To crush your bugs, see them driven before you, and hear the lamentations of the backlog').",
+    "cues": [
+      "Huge barbarian in a fur cloak and horned helmet, arms folded",
+      "A war chief on a cushioned throne asking the question",
+      "Rival chieftains looking uncomfortable"
+    ],
+    "series": "Conan the Barbarian (1982 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Conan_the_Barbarian_(1982_film)"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M06",
+      "M21",
+      "M22"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-024",
+    "name": "There can be only one",
+    "allusion": "Two immortal swordsmen in long coats circle each other on a rooftop, insisting with total solemnity that there can be only one ('There can be only one source of truth').",
+    "cues": [
+      "Two swordsmen in long trench coats with gleaming katanas",
+      "Lightning crackling around a rooftop at night",
+      "A spotlight on the words 'only one'"
+    ],
+    "series": "Highlander (1986 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Highlander_(film)"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M03",
+      "P21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-025",
+    "name": "Release the kraken!",
+    "allusion": "A booming god on a cloud throne points dramatically and commands that the colossal sea monster be released, sending tentacles towering over a coastal city ('Release the hotfix!').",
+    "cues": [
+      "A bearded god on a cloud throne pointing down",
+      "Giant tentacles rising out of a stormy sea",
+      "Tiny soldiers on a city wall gaping up"
+    ],
+    "series": "Clash of the Titans (1981 film; 2010 remake)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/release-the-kraken"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-026",
+    "name": "The barbarian sings",
+    "allusion": "A beefy blond hero in a fur harness asks 'What's going on?' and launches into a shrill, wavering, never-ending power ballad ('HEYEAYEA... what's going on in the CI?').",
+    "cues": [
+      "Muscular blond hero with a huge sword, mouth wide open mid-song",
+      "A big armoured tiger mount looking embarrassed",
+      "Wobbly musical notes filling the sky"
+    ],
+    "series": "He-Man and the Masters of the Universe (1983)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/he-man-sings-heyyeyaaeyaaaeyaeyaa"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M27",
+      "N01"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-027",
+    "name": "The mumbled magic words",
+    "allusion": "A cocky hero is told to say three exact magic words before taking the spellbook, forgets the last one, and coughs out a mumble that might be the word; the graveyard promptly wakes up ('Merge... rebase... n-*cough*... nnn-necktie? Close enough').",
+    "cues": [
+      "Hero in a blue shirt grabbing an old book off a stone altar",
+      "A speech balloon trailing off into a cough",
+      "Skeletal hands poking up from the graveyard behind him"
+    ],
+    "series": "Army of Darkness (1992 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Army_of_Darkness"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "fq-028",
+    "name": "The warrior princess battle cry",
+    "allusion": "A leather-clad warrior princess leaps into every fight with her trademark ululating, warbling battle cry, flipping over her foes while a bard companion cheers ('Ai-yi-yi-yi! The build is green!').",
+    "cues": [
+      "Warrior woman mid-somersault with a round throwing ring raised",
+      "A big warbling battle-cry sound effect across the panel",
+      "A bard with a quarterstaff cheering below"
+    ],
+    "series": "Xena: Warrior Princess (1995 TV series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Xena"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M12",
+      "M17",
+      "M19",
+      "P37"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-029",
+    "name": "Did I err?",
+    "allusion": "A grinning, sword-swinging wanderer wins every fight and wrecks everything around him; standing alone in the rubble of the town he was hired to defend, he scratches his head and asks 'Did I err?' ('Did I err?' asks the dev, standing in the smoking remains of the staging environment).",
+    "cues": [
+      "Big-nosed grinning swordsman with two swords on his back",
+      "A town of collapsed huts and smoking ruins all around",
+      "A small dog peeking out from under a barrel"
+    ],
+    "series": "Groo the Wanderer (comic, 1982)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Groo_the_Wanderer"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M19"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "fq-030",
+    "name": "'Tis but a scratch",
+    "allusion": "A knight guarding a little wooden bridge loses his sword, his shield and most of his armour in a duel and still insists it's only a scratch, then offers to call it a draw ('Tis but a failing test. Merely a flesh wound').",
+    "cues": [
+      "Knight in a black surcoat down to his helmet and one gauntlet",
+      "Dented armour pieces and a snapped sword scattered on the ground",
+      "His rival walking away while he stomps after him, fists up"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/just-a-flesh-wound"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M08",
+      "P16",
+      "P17",
+      "P18"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "fq-031",
+    "name": "The killer rabbit",
+    "allusion": "The knights laugh at the fluffy white bunny guarding the cave, right up until it sends the whole armoured party fleeing in a panic ('Relax, it's a one-line change').",
+    "cues": [
+      "A tiny fluffy white rabbit sitting in front of a cave",
+      "Armoured knights sprinting away, helmets flying",
+      "A dark cave mouth and an enchanter waving a frantic warning"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Killer_Rabbit"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P15"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "fq-032",
+    "name": "Brave sir knight ran away",
+    "allusion": "A cowardly knight is followed everywhere by his own minstrels, who sing cheerfully detailed ballads about how bravely he ran away ('Bravely he rolled back, bravely ran away away').",
+    "cues": [
+      "Knight on foot fleeing a three-headed giant",
+      "Two minstrels with a lute and a recorder trotting beside him, singing",
+      "Musical notes listing his retreats"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M19"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-033",
+    "name": "Coconut horses",
+    "allusion": "The king and his knights 'ride' across the countryside on foot while a servant behind each one bangs two coconut halves together for the hoofbeats, and a castle guard wants to know where they got coconuts ('We're not deploying, we're clopping coconuts').",
+    "cues": [
+      "A crowned king skipping along on foot as if riding",
+      "A servant behind him clapping two coconut halves",
+      "A suspicious guard on the castle wall"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M19",
+      "P30"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-034",
+    "name": "Bring us a shrubbery",
+    "allusion": "A band of towering knights with antlered helmets blocks the road, shouts their strange magic word and demands, of all things, a shrubbery, then a second, slightly higher one ('Bring us... a shrubbery! And a changelog!').",
+    "cues": [
+      "Very tall knight with an antlered helmet looming over the road",
+      "A small potted shrub held up as tribute",
+      "The king's knights cringing at the shouted word"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "fq-035",
+    "name": "African or European swallow?",
+    "allusion": "At the bridge of questions the keeper asks the airspeed velocity of an unladen swallow, and the king answers with a question: an African or a European swallow? ('What's the latency?' 'p50 or p99?')",
+    "cues": [
+      "Hooded old bridgekeeper on a rope bridge over a gorge",
+      "The king raising one finger with a clarifying question",
+      "A little swallow carrying a coconut flying past"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 91
+  },
+  {
+    "id": "fq-036",
+    "name": "Count to three, no more, no less",
+    "allusion": "A cleric reads the sacred instructions for the holy hand grenade at painful length: count to three, no more, no less; four shalt thou not count; five is right out ('Three shall be the number of retries, and the number of the retries shall be three').",
+    "cues": [
+      "A monk reading aloud from a huge illuminated book",
+      "A golden orb with a cross on top held up by the king",
+      "Knights counting on their fingers and getting it wrong"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "P29",
+      "M05",
+      "P32",
+      "M26"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "fq-037",
+    "name": "The bridge of three questions",
+    "allusion": "Before anyone may cross the bridge, the keeper asks three questions: your name, your quest and your favourite colour; one knight hesitates on 'blue, no, yel-' and is flung into the gorge, unhurt but very surprised ('What is your name? What is your ticket? What is your favourite branch?').",
+    "cues": [
+      "Hooded bridgekeeper with a staff at the end of a rope bridge",
+      "A knight frozen mid-answer, looking unsure",
+      "A deep gorge with a little splash far below"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M05",
+      "P32",
+      "M01",
+      "M09",
+      "M10"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-038",
+    "name": "She weighs the same as a duck",
+    "allusion": "A wise knight leads an angry village through some immaculate nonsense logic, wood floats, ducks float, so if she weighs the same as a duck she's made of wood, and then proposes testing it on the giant scales ('If it compiles, it must be correct').",
+    "cues": [
+      "A knight lecturing a crowd with a raised finger",
+      "A giant wooden balance scale with a duck on one side",
+      "Villagers with pitchforks nodding along, convinced"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-039",
+    "name": "Strange women in ponds",
+    "allusion": "A king explains that he rules because a lady in a lake handed him a sword, and a peasant digging in the mud informs him that strange women lying in ponds distributing swords is no basis for a system of government ('A random reviewer clicking approve is no basis for a release process').",
+    "cues": [
+      "Crowned king pointing proudly at his shining sword",
+      "A muddy peasant leaning on his spade, unimpressed",
+      "A misty pond with an arm rising out of the water"
+    ],
+    "series": "Monty Python and the Holy Grail (1975)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-040",
+    "name": "The luggage on a hundred legs",
+    "allusion": "A wooden travel chest trots after its owner everywhere on hundreds of little legs, across oceans and between worlds, and snaps its lid shut on anyone who threatens him ('My dependencies follow me everywhere').",
+    "cues": [
+      "Big wooden chest scuttling on dozens of little feet",
+      "A frazzled wizard in a frayed robe running ahead of it",
+      "A bandit backing away from the chest's open lid"
+    ],
+    "series": "Discworld (The Colour of Magic, 1983)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/Rincewind"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P12",
+      "P15",
+      "P11",
+      "P26",
+      "N21"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-041",
+    "name": "Death speaks in small capitals",
+    "allusion": "A tall robed skeleton with a scythe turns up to collect the departed and speaks only in calm SMALL CAPITALS, while being surprisingly fond of cats and curry ('YOUR BUILD HAS PASSED ON. I AM SORRY. IS THAT A CAT?').",
+    "cues": [
+      "Tall skeleton in a black hooded robe holding a scythe",
+      "His speech balloon lettered in small capitals",
+      "A cat curling around his bony ankles"
+    ],
+    "series": "Discworld (Mort, 1987)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Death_(Discworld)"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "fq-042",
+    "name": "Million-to-one chances",
+    "allusion": "Everyone knows million-to-one chances crop up nine times out of ten, so the city watch carefully arranges for their shot at the dragon to be exactly a million to one ('It's a million-to-one chance it passes CI... perfect, let's hop on one leg to make sure').",
+    "cues": [
+      "Three scruffy watchmen squinting along one arrow",
+      "One guard standing on one leg to get the odds exactly right",
+      "A huge dragon swooping over the rooftops"
+    ],
+    "series": "Discworld (Guards! Guards!, 1989)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Guards!_Guards!"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "P13",
+      "P34"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-043",
+    "name": "The boots theory",
+    "allusion": "A watch captain works out that a rich man's good boots last ten years while a poor man buys cheap boots every year and ends up paying more and still having wet feet ('Cheap boots: we'll fix the tests later').",
+    "cues": [
+      "A watch captain in a battered helmet looking at the soles of his boots",
+      "A pile of worn-out cheap boots in a corner",
+      "One pair of shiny expensive boots on a shelf"
+    ],
+    "series": "Discworld (Men at Arms, 1993)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://en.wikipedia.org/wiki/Boots_theory"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M16",
+      "M30",
+      "N18",
+      "P08"
+    ],
+    "priority": 85
+  },
+  {
+    "id": "fq-044",
+    "name": "Fantasyland runs on stew",
+    "allusion": "Wherever the heroes go, inn, camp or castle, the only meal anyone in fantasy-land is ever served is stew, cooked in about five minutes over a campfire ('Every sprint retro serves the same stew').",
+    "cues": [
+      "Adventurers around a campfire each holding the same wooden bowl",
+      "A bubbling cauldron of brown stew",
+      "An innkeeper behind a bar with 'TODAY: STEW' chalked on a board"
+    ],
+    "series": "The Tough Guide to Fantasyland (1996)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://www.jimchines.com/tag/diana-wynne-jones/"
+    },
+    "suits": [
+      "N07",
+      "M11",
+      "M08",
+      "P16",
+      "P17",
+      "P18",
+      "P24"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "fq-045",
+    "name": "The evil overlord list",
+    "allusion": "A dark lord pins up a long list of rules he has learned from every villain before him: no monologues, no heroes left alone in the dungeon, no self-destruct button, no hiring guards who wear full-face helmets ('Rule 12: one of my advisors will be a five-year-old who can spot the bug').",
+    "cues": [
+      "Dark lord in spiked armour reading a long rule scroll on his throne",
+      "Scroll unrolling down the steps and across the floor",
+      "A henchman nodding solemnly with a quill"
+    ],
+    "series": "The Evil Overlord List (Peter Anspach, 1994)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Evil_Overlord_List"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-046",
+    "name": "Send the name on, forever",
+    "allusion": "Semaphore-tower operators keep a departed colleague's name travelling up and down the line forever with a three-letter code: send it on, don't log it, turn it around at the end ('One more response header: send it on, never log it').",
+    "cues": [
+      "A tall wooden semaphore tower with clacking shutter panels",
+      "An operator in a cap working big levers",
+      "A line of towers repeating the signal into the distance"
+    ],
+    "series": "Discworld (Going Postal, 2004)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://http.dev/x-clacks-overhead"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "N07",
+      "P12",
+      "N16",
+      "N27"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "fq-047",
+    "name": "Hello, you broke my father's build",
+    "allusion": "A Spanish swordsman greets every duel with the same formal speech: hello, he gives his name, the six-fingered man killed his father, prepare to die ('Hello. You broke my build. Prepare to be reviewed').",
+    "cues": [
+      "Swordsman with a thin moustache and a flat-brimmed hat, rapier raised in a formal salute",
+      "A long scar on each cheek and a determined glare",
+      "A nervous nobleman backing into a corner"
+    ],
+    "series": "The Princess Bride (1987 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/inigo-montoya"
+    },
+    "suits": [
+      "P22",
+      "M05",
+      "P32"
+    ],
+    "priority": 95
+  },
+  {
+    "id": "fq-048",
+    "name": "Inconceivable!",
+    "allusion": "A pompous little schemer shouts 'Inconceivable!' every time the impossible happens, until his swordsman says he keeps using that word and he does not think it means what he thinks it means ('Scalable! You keep using that word...').",
+    "cues": [
+      "Tiny bald schemer in a tunic, fists clenched, mid-shout",
+      "A calm swordsman leaning on a ship's rail",
+      "A gentle giant behind them shrugging"
+    ],
+    "series": "The Princess Bride (1987 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/you-keep-using-that-word-i-do-not-think-it-means-what-you-think-it-means"
+    },
+    "suits": [
+      "P22",
+      "M03",
+      "P21"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "fq-049",
+    "name": "The battle of wits",
+    "allusion": "A schemer reasons in dizzying circles over which of two goblets is safe to drink, gloating about the classic blunders, never get involved in a land war in Asia, and never notices both cups were the trap ('You fell victim to one of the classic blunders: never deploy on a Friday').",
+    "cues": [
+      "Two goblets on a picnic blanket between two figures",
+      "A schemer pointing wildly while he talks",
+      "A calm masked man in black waiting patiently"
+    ],
+    "series": "The Princess Bride (1987 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Princess_Bride_(film)"
+    },
+    "suits": [
+      "P22",
+      "M04",
+      "M08",
+      "M20",
+      "P05",
+      "P06",
+      "P16",
+      "P17",
+      "P18",
+      "N02",
+      "N12",
+      "N15",
+      "N22",
+      "N23"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-050",
+    "name": "Have fun storming the castle!",
+    "allusion": "A cranky old miracle-worker and his wife hand over a chocolate-coated pill and wave the heroes off with a cheery 'Have fun storming the castle!', then mutter that it'll take a miracle ('Have fun merging to main!').",
+    "cues": [
+      "Tiny wrinkled wizard and his wife waving from a cottage doorway",
+      "A big chocolate-coated pill in a hero's hand",
+      "A grim castle on the horizon"
+    ],
+    "series": "The Princess Bride (1987 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Princess_Bride_(film)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M05",
+      "P32"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-051",
+    "name": "Mostly dead is slightly alive",
+    "allusion": "Asked to revive a hero, the old miracle-worker pokes the body, pumps a bellows into its mouth and declares good news: he's only mostly dead, and mostly dead is slightly alive ('The service is only mostly down').",
+    "cues": [
+      "Old miracle-worker with a bellows leaning over a limp hero on a table",
+      "Two worried friends watching anxiously",
+      "Jars and potions cluttering the cottage shelves"
+    ],
+    "series": "The Princess Bride (1987 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_Princess_Bride_(film)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P29",
+      "P04",
+      "P25"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "fq-052",
+    "name": "One always lies, one tells the truth",
+    "allusion": "Two doors, two guards: one always tells the truth, one always lies, and one door leads to certain doom; the guards then argue about which of them is which ('One test always passes, one always fails...').",
+    "cues": [
+      "Two doors in a stone wall, each with a guard holding a shield",
+      "Guards sharing one shield with heads popping out at top and bottom",
+      "A girl in a white blouse rubbing her temples"
+    ],
+    "series": "Labyrinth (1986 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Knights_and_Knaves"
+    },
+    "suits": [
+      "M12",
+      "M17",
+      "M16",
+      "M30",
+      "N18",
+      "P37"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-053",
+    "name": "The babe with the power",
+    "allusion": "A glam goblin king in a wild mane leads his goblin court in a call-and-response song: 'You remind me of the babe!' 'What babe?' 'The babe with the power!' 'What power?' ('The build with the power!' 'What power?' 'The power of CI!').",
+    "cues": [
+      "Goblin king with a huge feathered mane and a crystal ball",
+      "A crowd of little goblins singing back at him",
+      "A baby bouncing on the throne-room floor"
+    ],
+    "series": "Labyrinth (1986 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Labyrinth_(film)"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M19"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-054",
+    "name": "Big, good, strong hands",
+    "allusion": "A huge rock-eating giant looks sadly down at his enormous stone hands as the world fades around him: they looked like big, good, strong hands, he always thought ('I thought they were big, good, strong unit tests').",
+    "cues": [
+      "A giant made of boulders sitting on a cliff",
+      "Huge stone hands held up in front of his sad face",
+      "A tiny racing snail and a bat-rider nearby"
+    ],
+    "series": "The NeverEnding Story (1984 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/The_NeverEnding_Story_(film)"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M16",
+      "M30",
+      "N18",
+      "N03",
+      "N17",
+      "N19"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-055",
+    "name": "Ogres have layers",
+    "allusion": "A grumpy green swamp-dweller explains to his talkative donkey that ogres are like onions: they have layers ('Our architecture is like an onion: it has layers, and it makes you cry').",
+    "cues": [
+      "Big green ogre holding up a peeled onion",
+      "A chatty donkey trotting beside him",
+      "A misty swamp and a wooden outhouse behind them"
+    ],
+    "series": "Shrek (2001 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Shrek"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "P15",
+      "P03"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-056",
+    "name": "Somebody once told me",
+    "allusion": "A pop-rock anthem about the world rolling you blasts over a green ogre's swamp morning routine, and the internet will not stop remixing it ('Somebody once told me the build was gonna pass').",
+    "cues": [
+      "Ogre stomping out of an outhouse in the morning",
+      "Mud baths and a toothbrush made from a slug",
+      "Big music notes swirling over the swamp"
+    ],
+    "series": "Shrek (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/somebody-once-told-me"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M19",
+      "P30"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-057",
+    "name": "Are we there yet?",
+    "allusion": "On the endless coach ride to the in-laws' kingdom, the donkey asks 'Are we there yet?' again and again until the ogre snaps ('Is it deployed yet? Is it deployed yet?').",
+    "cues": [
+      "A donkey with its head out of an onion-shaped coach window",
+      "An ogre clutching his head inside the coach",
+      "A roadside milestone with a very large number still on it"
+    ],
+    "series": "Shrek 2 (2004 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/Shrek_2"
+    },
+    "suits": [
+      "P15",
+      "M03",
+      "P21",
+      "M12",
+      "M17",
+      "M29",
+      "P38",
+      "P40",
+      "N28"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-058",
+    "name": "Some of you may die",
+    "allusion": "A pompous tyrant lord addresses his knights before sending them off on a dangerous quest he won't join: some of you may die, but that's a sacrifice he is willing to make ('Some of you may be paged at 3 a.m., but it's a sacrifice I am willing to make').",
+    "cues": [
+      "A pompous lord with a huge pageboy haircut on a high balcony",
+      "Rows of nervous knights in identical armour",
+      "A giant banner of his own face behind him"
+    ],
+    "series": "Shrek (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/some-of-you-may-die"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "M05",
+      "P32"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-059",
+    "name": "What are you doing in my swamp?!",
+    "allusion": "A grumpy ogre bursts out of his outhouse to find his swamp overrun by fairy-tale creatures and bellows 'What are you doing in my swamp?!' ('What are you doing in my branch?!').",
+    "cues": [
+      "Ogre roaring in his outhouse doorway",
+      "Three blind mice, a wolf in a nightgown and dwarfs crowding his swamp",
+      "A 'Keep Out' sign trampled in the mud"
+    ],
+    "series": "Shrek (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/what-are-you-doing-in-my-swamp"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "N07"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-060",
+    "name": "You're a wizard",
+    "allusion": "A huge bearded groundskeeper breaks down the door of a hut on a rock and tells a skinny, bewildered boy the news: he's a wizard ('You're a maintainer now').",
+    "cues": [
+      "Giant bearded man in a big coat ducking through a doorway",
+      "A skinny boy with round glasses on a cot, stunned",
+      "A lopsided birthday cake on the table"
+    ],
+    "series": "Harry Potter and the Philosopher's Stone (2001 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/youre-a-wizard-harry"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-061",
+    "name": "It's levi-O-sa",
+    "allusion": "In spell class a know-it-all student corrects a classmate's flailing wand-waving: it's levi-O-sa, not levio-SA ('It's a hard G in gif, not a soft one').",
+    "cues": [
+      "Bushy-haired girl lifting a feather with her wand",
+      "A red-haired boy whacking a classroom bench with his wand",
+      "A tiny professor standing on a stack of books"
+    ],
+    "series": "Harry Potter and the Philosopher's Stone (2001 film)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P04",
+      "P25",
+      "N11"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-062",
+    "name": "He asked calmly",
+    "allusion": "In the book the headmaster asks the question calmly; in the film he storms across the room, grabs the boy by the shoulders and shakes him while 'asking calmly' ('Did you push to main?' asked the tech lead calmly).",
+    "cues": [
+      "White-bearded headmaster lunging across a room, robes flying",
+      "A startled boy pinned against a trophy case",
+      "A caption box reading 'he asked calmly'"
+    ],
+    "series": "Harry Potter and the Goblet of Fire (2005 film)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/dumbledore-asked-calmly"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M16",
+      "M30",
+      "N18"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-063",
+    "name": "Sold out for enchanted sweets",
+    "allusion": "A pale ice queen in a sleigh offers a greedy boy a box of enchanted sweets, and he sells out his whole family for one more piece ('Just add this package, it's so convenient...').",
+    "cues": [
+      "Ice queen in a white fur cloak on a sleigh pulled by reindeer",
+      "A boy cramming sweets from a fancy box",
+      "A snowy wood with a single lamppost"
+    ],
+    "series": "The Lion, the Witch and the Wardrobe (1950 novel)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "P22",
+      "M28",
+      "P28",
+      "P35",
+      "N02",
+      "N13"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "fq-064",
+    "name": "The spell that packs itself",
+    "allusion": "An absent-minded wizard chants a nonsense spell and his whole cottage packs itself, books shrinking, teapots marching into a carpetbag, while his owl grumbles ('Packitus... installitus!').",
+    "cues": [
+      "Old wizard in a blue robe waving his arms over an open bag",
+      "Books, teacups and a globe shrinking and flying into it",
+      "A grumpy owl on a perch rolling its eyes"
+    ],
+    "series": "The Sword in the Stone (1963 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikiquote.org/wiki/The_Sword_in_the_Stone_(film)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P15",
+      "P04",
+      "P11",
+      "P26",
+      "N21"
+    ],
+    "priority": 80
+  },
+  {
+    "id": "fq-065",
+    "name": "The wizards' duel",
+    "allusion": "Two wizards duel by shape-shifting, a rabbit, a fox, a crab, a dragon, each topping the other, until the winner turns into a tiny germ and gives his rival a cold ('Every review comment answered by a bigger refactor').",
+    "cues": [
+      "A purple dragon-witch looming over a tiny bearded wizard",
+      "Little thought-bubble shapes of a crab, a fox and a rabbit",
+      "A cloud of sneezes and a germ with a beard"
+    ],
+    "series": "The Sword in the Stone (1963 film)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://en.wikipedia.org/wiki/The_Sword_in_the_Stone_(1963_film)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P15",
+      "P03",
+      "P11",
+      "P26",
+      "N21"
+    ],
+    "priority": 79
+  },
+  {
+    "id": "fq-066",
+    "name": "Roll for initiative",
+    "allusion": "The friendly chat with the dragon goes wrong, the game master's grin widens, and three words change the whole table's mood: roll for initiative ('Roll for initiative: the incident has started').",
+    "cues": [
+      "Game master leaning over a screen with a wicked grin",
+      "Players around a table all snatching up their dice",
+      "A huge dragon miniature plonked in the middle of the map"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Initiative_(role-playing_games)"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "P22",
+      "M23",
+      "M32",
+      "N06",
+      "P14",
+      "N14",
+      "N24"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "fq-067",
+    "name": "The natural 20",
+    "allusion": "A player's twenty-sided die lands on a twenty for an utterly impossible action, and the whole table erupts while the game master tries to work out how a bard just talked a castle wall into stepping aside ('Natural 20: the flaky test passed on the first try').",
+    "cues": [
+      "A big twenty-sided die glowing with '20' on top",
+      "Players leaping out of their chairs, arms in the air",
+      "Game master facepalming behind the screen"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Critical_Hit"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M19",
+      "M03",
+      "P21",
+      "M06",
+      "M21",
+      "M22",
+      "P02",
+      "P39"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "fq-068",
+    "name": "The natural 1",
+    "allusion": "The heroic sword swing at the climax of the campaign lands on a natural 1, and the game master gleefully narrates the fighter tripping over his own cloak and flinging the sword into the moat ('Natural 1: the deploy script ran in production').",
+    "cues": [
+      "A twenty-sided die showing a lonely '1'",
+      "An armoured fighter tangled in his cloak, sword cartwheeling away",
+      "The whole table groaning with heads in hands"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Critical_Failure"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M05",
+      "P32",
+      "M01",
+      "M09"
+    ],
+    "priority": 93
+  },
+  {
+    "id": "fq-069",
+    "name": "The mimic chest",
+    "allusion": "The party finally finds a treasure chest at the end of the dungeon, the rogue reaches for the lid, and the chest opens on its own, with teeth and a long tongue ('The test double bit back').",
+    "cues": [
+      "A wooden treasure chest with a jagged-toothed grin and a long tongue",
+      "A rogue's hand frozen just above the lid",
+      "Gold coins spilling out like a lure"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Mimic_(Dungeons_%26_Dragons)"
+    },
+    "suits": [
+      "P12",
+      "P22",
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "N16",
+      "N27"
+    ],
+    "priority": 94
+  },
+  {
+    "id": "fq-070",
+    "name": "The bag that holds everything",
+    "allusion": "A small cloth sack is bigger on the inside: the party stuffs a ladder, a rowing boat and a sleeping cow into it, and someone always asks what happens if you put a magic bag inside another magic bag ('Just one more dependency in the bundle').",
+    "cues": [
+      "A halfling reaching shoulder-deep into a tiny drawstring sack",
+      "A ladder, an oar and a cow's tail poking out of it",
+      "A wizard nervously holding a second magic bag"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Magic_item_(Dungeons_%26_Dragons)"
+    },
+    "suits": [
+      "M02",
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P22",
+      "P27",
+      "N20"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-071",
+    "name": "The gelatinous cube",
+    "allusion": "A perfectly transparent cube of jelly fills the dungeon corridor wall to wall and slides silently forward, holding floating coins, a boot and a surprised skeleton key inside it ('The cache that absorbed everything').",
+    "cues": [
+      "A see-through jelly cube filling a stone corridor",
+      "Coins, a helmet and a boot floating suspended inside it",
+      "Adventurers walking toward it, not noticing"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Gelatinous_cube"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M05",
+      "P32",
+      "P22"
+    ],
+    "priority": 89
+  },
+  {
+    "id": "fq-072",
+    "name": "The ten-foot pole",
+    "allusion": "The wisest adventurer never steps anywhere he hasn't poked first with a ten-foot pole, tapping every flagstone, door and suspicious chest from a very safe distance ('Probe it in staging first').",
+    "cues": [
+      "Adventurer at arm's length behind a very long wooden pole",
+      "The pole's tip tapping a suspicious floor tile",
+      "A pit trap springing open harmlessly ten feet away"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://dmdavid.com/tag/a-history-of-traps-in-dungeons-dragons/"
+    },
+    "suits": [
+      "P22",
+      "M02",
+      "M25",
+      "M10",
+      "P09"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-073",
+    "name": "Behind the screen",
+    "allusion": "The game master hides notes, maps and dice rolls behind a folding cardboard screen, and every player is sure that whatever is back there is doom ('What's behind the reviewer's screen?').",
+    "cues": [
+      "A tall folding cardboard screen painted with a dragon",
+      "Only the game master's eyes visible over the top",
+      "A die rolling out of sight with a suspicious clatter"
+    ],
+    "series": "Dungeons & Dragons (Dungeon Masters Screen, 1979)",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://en.wikipedia.org/wiki/Dungeon_Master%27s_Screen"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "P02",
+      "P39"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-074",
+    "name": "Rocks fall, everyone dies",
+    "allusion": "After hours of players arguing and stalling, the fed-up game master sighs and ends the session with one flat sentence: rocks fall, everyone dies ('Rocks fall, the branch is deleted').",
+    "cues": [
+      "A game master closing a rulebook with a flat stare",
+      "Cartoon boulders bouncing on a row of miniatures",
+      "Players frozen mid-argument"
+    ],
+    "series": "Tabletop RPG folklore",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Rocks_Fall,_Everyone_Dies"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M26",
+      "P14",
+      "P25",
+      "P33",
+      "N14",
+      "N24",
+      "N26"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-075",
+    "name": "The loot-everything party",
+    "allusion": "A party of rootless adventurers treats every village as a treasure chest: they fight anything that moves and pocket anything that doesn't, including the quest-giver's candlesticks ('We fixed the bug and also took the database').",
+    "cues": [
+      "Adventurers walking out of a cottage carrying a table, a clock and a goat",
+      "A bewildered quest-giver holding an empty candlestick",
+      "Bulging sacks of loot on every back"
+    ],
+    "series": "Tabletop RPG folklore",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Memetic_Mutation/Tabletop_Games"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "P22",
+      "M16",
+      "M30",
+      "N18",
+      "P28",
+      "P35"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-076",
+    "name": "The bard tries to charm the dragon",
+    "allusion": "Facing a vast dragon on its hoard, the party's bard steps forward with a lute and announces he will win it over with a song, and the rest of the party just closes their eyes ('I'll persuade the security team with a song').",
+    "cues": [
+      "A bard in a feathered cap strumming at a towering dragon",
+      "A paladin behind him burying his face in his gauntlet",
+      "The dragon raising one scaly eyebrow"
+    ],
+    "series": "Dungeons & Dragons (player community)",
+    "evidence": {
+      "tier": "observed_post",
+      "url": "https://knowyourmeme.com/photos/2635993-sorry-force-of-habit"
+    },
+    "suits": [
+      "M19",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "M05",
+      "P32",
+      "P34"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-077",
+    "name": "You all meet in a tavern",
+    "allusion": "Every campaign starts the same way: a group of strangers who have nothing in common happen to be drinking in the same tavern when a hooded figure walks in with a job ('You all meet in a kickoff meeting').",
+    "cues": [
+      "Mismatched adventurers at separate tables in a tavern",
+      "A hooded stranger stepping through the door with a scroll",
+      "An innkeeper polishing a mug, having seen this a hundred times"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/You_All_Meet_in_An_Inn"
+    },
+    "suits": [
+      "N07",
+      "M16",
+      "M30",
+      "N18",
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "N04",
+      "N25"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-078",
+    "name": "I'm attacking the darkness",
+    "allusion": "In a pitch-black room the wizard announces he casts magic missile at the darkness, and keeps doing it, round after round, while the game master tries not to laugh ('I'm adding logging to the darkness!').",
+    "cues": [
+      "A wizard firing glowing darts into an inky black room",
+      "A whole panel of solid black with just eyes in it",
+      "The game master's hand over his mouth"
+    ],
+    "series": "The Gamers (2002 film)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Memetic_Mutation/Tabletop_Games"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M25",
+      "P09",
+      "M02"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-079",
+    "name": "It's a gazebo",
+    "allusion": "The game master describes a white gazebo in the garden, and one player insists on fighting it, shooting it, hiding from it, until it 'eats' his character ('It's not a vulnerability, it's a GAZEBO').",
+    "cues": [
+      "A harmless white garden gazebo in the middle of a lawn",
+      "A knight in full armour charging it with a lance",
+      "The game master slumped behind his screen"
+    ],
+    "series": "Tabletop RPG folklore (Eric and the Dread Gazebo)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Eric_and_the_Dread_Gazebo"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M05",
+      "P32",
+      "M03",
+      "P21",
+      "N26"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-080",
+    "name": "The kobolds with a plan",
+    "allusion": "The high-level heroes laugh at a warren of tiny lizard-folk, then spend the whole session dodging their pit traps, tripwires and slingshot volleys from murder-holes ('Never underestimate the tiny cron job').",
+    "cues": [
+      "Tiny scaly lizard-folk peeking out of holes in the walls",
+      "Armoured heroes crawling through a tunnel full of tripwires",
+      "A pit trap with a sign reading 'oops'"
+    ],
+    "series": "Dungeons & Dragons (Tucker's Kobolds, Dragon magazine 1987)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Tucker%27s_kobolds"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M05",
+      "P32",
+      "P01",
+      "N10",
+      "N25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-081",
+    "name": "The alignment chart",
+    "allusion": "Any group of things, people, snacks, code styles, gets sorted into a three-by-three grid running from lawful good to chaotic evil, and everyone argues about one square ('Tabs: lawful good. Mixed tabs and spaces: chaotic evil').",
+    "cues": [
+      "A three-by-three grid of portraits on a parchment",
+      "Labels from 'lawful good' to 'chaotic evil'",
+      "Two adventurers pointing at the same square, arguing"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/alignment-charts"
+    },
+    "suits": [
+      "P29",
+      "P22",
+      "M05",
+      "P32",
+      "M26"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-082",
+    "name": "Careful what you wish for",
+    "allusion": "A player finally gets a wish and words it carelessly; the game master grants it to the letter, burying him under a million gold coins or handing him a castle with no doors ('I wished for zero failing tests, so it deleted the tests').",
+    "cues": [
+      "A hero buried to the neck in a mountain of gold coins",
+      "A smug genie-like spirit with arms folded",
+      "The game master reading the wish back off a slip of paper"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "fandom_trope",
+      "url": "https://allthetropes.org/wiki/Literal_Genie"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "M25",
+      "P09",
+      "M02"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-083",
+    "name": "The thing about an immovable rod",
+    "allusion": "A metal rod with a button stays exactly where it is when you click it, in the air, under a falling gate, attached to a galloping horse, and every story about it ends with a loud CLANG ('You see, the thing about a pinned dependency is-CLANG').",
+    "cues": [
+      "A short iron rod hanging perfectly still in mid-air",
+      "A dwarf dangling from it by one hand over a pit",
+      "A big 'CLANG' sound effect"
+    ],
+    "series": "Dungeons & Dragons",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://allthetropes.org/wiki/Memetic_Mutation/Tabletop_Games"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P22",
+      "P01",
+      "N10",
+      "P31"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "fq-084",
+    "name": "How do you want to do this?",
+    "allusion": "When a player lands the final blow on the big boss, the game master leans back and hands them the story: how do you want to do this? ('Tests are green. How do you want to merge this?').",
+    "cues": [
+      "A game master leaning back with fingers steepled",
+      "A player standing up, eyes wide, describing a huge finishing move",
+      "A beaten monster miniature tipped over on the map"
+    ],
+    "series": "Critical Role (2015 web series)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://www.thegamer.com/critical-role-first-matt-mercer-how-do-you-want-to-do-this-self/"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M03",
+      "P21",
+      "P22",
+      "M06",
+      "M21",
+      "M22",
+      "P02",
+      "P39"
+    ],
+    "priority": 87
+  },
+  {
+    "id": "fq-085",
+    "name": "The tiny cryptic guide",
+    "allusion": "Kids trapped in a magic realm are guided by a tiny bald old man in a robe who pops up with a riddle about their next quest and vanishes the moment anyone asks a straight question ('The docs appear, say something cryptic about the config, and vanish').",
+    "cues": [
+      "A tiny bald old man in a red robe on a rock",
+      "Teenagers in cloaks with a bow, a shield and a club frowning at him",
+      "A puff of smoke where he was a second ago"
+    ],
+    "series": "Dungeons & Dragons (1983 animated series)",
+    "evidence": {
+      "tier": "famous_scene",
+      "url": "https://allthetropes.org/wiki/Dungeons_%26_Dragons_(animation)"
+    },
+    "suits": [
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "M16",
+      "M30",
+      "N18",
+      "M11",
+      "N04",
+      "N25"
+    ],
+    "priority": 82
+  },
+  {
+    "id": "fq-086",
+    "name": "I took an arrow in the knee",
+    "allusion": "Every town guard in the kingdom tells the hero the same story: he used to be an adventurer like you, then he took an arrow in the knee ('I used to be a full-stack developer like you, then I took a merge conflict to the knee').",
+    "cues": [
+      "Town guard in a round helmet leaning on his spear",
+      "One knee in a big comic bandage",
+      "A line of identical guards all nodding the same nod"
+    ],
+    "series": "The Elder Scrolls V: Skyrim (2011)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/i-took-an-arrow-in-the-knee"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M11"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "fq-087",
+    "name": "The three-word shout",
+    "allusion": "A hero in a horned helmet bellows three ancient dragon-tongue words and the blast sends a startled guard tumbling off a mountain ledge and pinwheeling through the air, unhurt but very far away ('FORCE... PUSH... MAIN!').",
+    "cues": [
+      "Warrior in a horned helmet shouting with a visible shockwave",
+      "A tiny guard cartwheeling into the sky",
+      "Three big runic words floating in the blast"
+    ],
+    "series": "The Elder Scrolls V: Skyrim (2011)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/fus-ro-dah"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "M05",
+      "P32"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-088",
+    "name": "Hey, you're finally awake",
+    "allusion": "A story ends with someone blacking out and smash-cuts to a prisoner cart rattling through pine woods, where a friendly blond fellow captive says 'Hey, you. You're finally awake' ('Hey, you. You're finally awake. You were trying to fix the build, right?').",
+    "cues": [
+      "A wooden prisoner cart in snowy pine woods",
+      "A blond captive in furs leaning toward the viewer, smiling",
+      "Hands tied with rope in the foreground"
+    ],
+    "series": "The Elder Scrolls V: Skyrim (2011)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/toddroll-youre-finally-awake"
+    },
+    "suits": [
+      "P22",
+      "M03",
+      "P21",
+      "M05",
+      "P32"
+    ],
+    "priority": 92
+  },
+  {
+    "id": "fq-089",
+    "name": "Someone stole your sweetroll",
+    "allusion": "A town guard leans in with a bored, knowing look: 'Let me guess, someone stole your sweetroll' ('Let me guess, someone force-pushed your branch').",
+    "cues": [
+      "Bored town guard leaning on a spear",
+      "A small iced bun on a plate with a bite gone",
+      "A sulky hero with empty hands"
+    ],
+    "series": "The Elder Scrolls V: Skyrim (2011)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/let-me-guess-someone-stole-your-sweetroll"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "P22",
+      "M28"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-090",
+    "name": "Stop right there, criminal scum!",
+    "allusion": "The hero picks up one apple from a shop counter and every guard in the city sprints over shouting 'Stop right there, criminal scum!' ('Stop right there! You merged without a review!').",
+    "cues": [
+      "A guard in full armour sprinting with a pointing finger",
+      "A hero frozen with one apple in hand",
+      "Half the town's guards running in from every street"
+    ],
+    "series": "The Elder Scrolls IV: Oblivion (2006)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/stop-right-there-criminal-scum"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "P22",
+      "M28"
+    ],
+    "priority": 90
+  },
+  {
+    "id": "fq-091",
+    "name": "The charge-in battle cry",
+    "allusion": "While the raid party carefully plans its attack with percentages, one player comes back from a snack, shouts his own name and charges straight into the dragon nest; the plan ends in a dazed heap ('At least I have chicken').",
+    "cues": [
+      "A lone knight sprinting into a cavern shouting his name",
+      "A circle of party members around a battle plan, mouths open",
+      "Dozens of baby dragons swarming up from the eggs"
+    ],
+    "series": "World of Warcraft (2005 video)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/leeroy-jenkins"
+    },
+    "suits": [
+      "M05",
+      "P32",
+      "M23",
+      "M32",
+      "N06",
+      "P19",
+      "P29",
+      "P13"
+    ],
+    "priority": 96
+  },
+  {
+    "id": "fq-092",
+    "name": "You are not prepared",
+    "allusion": "A winged, blindfolded demon-hunter lord who has waited ten thousand years greets the heroes at his gate by roaring that they are not prepared ('You are not prepared... for this many merge conflicts').",
+    "cues": [
+      "Huge horned, winged warrior with a cloth blindfold",
+      "Green flames swirling around his feet",
+      "A small party halting at the top of a stair"
+    ],
+    "series": "World of Warcraft: The Burning Crusade (2007)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/World_of_Warcraft"
+    },
+    "suits": [
+      "M27",
+      "N01",
+      "M13",
+      "M18",
+      "N13"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-093",
+    "name": "Work is da poop",
+    "allusion": "A grumbling worker grunt drops his pick and loudly declares that work is da poop, then has to be prodded back to the mine, mumbling his reluctant 'okay, okay' ('Work is da poop! ...okay, okay, I'll fix the lint').",
+    "cues": [
+      "A burly tusked worker sitting on an upturned bucket, arms folded",
+      "A pickaxe and an empty ore cart beside him",
+      "A foreman waving a clipboard"
+    ],
+    "series": "World of Warcraft (Netherwing peons)",
+    "evidence": {
+      "tier": "documented_fandom_pattern",
+      "url": "https://warcraft.wiki.gg/wiki/Work_is_da_poop"
+    },
+    "suits": [
+      "M03",
+      "P21",
+      "M16",
+      "M30",
+      "N18",
+      "N03",
+      "N17",
+      "N19"
+    ],
+    "priority": 78
+  },
+  {
+    "id": "fq-094",
+    "name": "Stay awhile and listen",
+    "allusion": "Every visit to town, the hooded old scholar greets the hero with 'Stay awhile and listen' and starts another very long story about ancient evil ('Stay awhile and listen to this onboarding doc').",
+    "cues": [
+      "Stooped old scholar in a hood with a walking staff",
+      "A hero edging toward the exit",
+      "A huge open tome with tiny dense text"
+    ],
+    "series": "Diablo (1996)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Deckard_Cain"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M01",
+      "M09",
+      "M10",
+      "M24"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-095",
+    "name": "Error 37",
+    "allusion": "On launch day thousands of heroes line up at the gate of the long-awaited dungeon and every one of them is turned away by the same polite notice: the servers are busy, please try again later ('Error 37: the realm is full').",
+    "cues": [
+      "A massive queue of armoured heroes outside a gate",
+      "A small sign on the gate reading 'Error 37'",
+      "A demon peeking out, also stuck waiting"
+    ],
+    "series": "Diablo III (2012)",
+    "evidence": {
+      "tier": "documented_meme",
+      "url": "https://knowyourmeme.com/memes/error-37"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M05",
+      "P32",
+      "P08"
+    ],
+    "priority": 86
+  },
+  {
+    "id": "fq-096",
+    "name": "Go for the eyes!",
+    "allusion": "A huge, earnest, bald ranger fights evil with his best friend, a hamster he insists is a fearsome giant beast in miniature, and before every battle orders his tiny friend to go for the eyes ('Go for the logs, little buddy! Go for the logs!').",
+    "cues": [
+      "Giant bald ranger with face paint and a two-handed sword",
+      "A tiny hamster riding on his shoulder, glaring heroically",
+      "A big 'GO FOR THE EYES!' balloon"
+    ],
+    "series": "Baldur's Gate (1998)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Minsc"
+    },
+    "suits": [
+      "M11",
+      "P15",
+      "M04",
+      "M20",
+      "P03",
+      "P05",
+      "P06",
+      "P20",
+      "P36",
+      "N12",
+      "N15",
+      "N22",
+      "N23"
+    ],
+    "priority": 88
+  },
+  {
+    "id": "fq-097",
+    "name": "Gather your party before venturing forth",
+    "allusion": "The hero strides to the edge of the map to start the adventure alone and is stopped by a polite narrator: you must gather your party before venturing forth ('You must gather your reviewers before venturing forth').",
+    "cues": [
+      "A lone hero standing at a town gate looking at the open road",
+      "A big parchment message box hovering in the sky",
+      "Party members still lounging in the tavern behind"
+    ],
+    "series": "Baldur's Gate (1998)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikiquote.org/wiki/Baldur%27s_Gate"
+    },
+    "suits": [
+      "M16",
+      "M30",
+      "N18",
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "N07",
+      "P33"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-098",
+    "name": "Wizard needs food badly",
+    "allusion": "A booming arcade narrator tells the whole room that the wizard needs food, badly, just as the elf shoots the roast chicken on the dungeon floor ('Build server needs RAM, badly').",
+    "cues": [
+      "Four heroes, a warrior, a valkyrie, a wizard and an elf, in a top-down dungeon maze",
+      "A roast chicken on a plate with an arrow sticking out of it",
+      "A big booming narrator speech balloon"
+    ],
+    "series": "Gauntlet (1985 arcade game)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)"
+    },
+    "suits": [
+      "M01",
+      "M09",
+      "M10",
+      "M24",
+      "P23",
+      "M03",
+      "P21",
+      "M05"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-099",
+    "name": "Eaten by something in the dark",
+    "allusion": "The text adventure's narrator calmly warns that it is pitch black and you are likely to be eaten by a lurking something, so keep your lantern lit ('It is pitch black. You are likely to be paged by the on-call').",
+    "cues": [
+      "A tiny adventurer holding up a sputtering lantern",
+      "Pitch-black panel with only a pair of glowing eyes",
+      "Green computer-terminal text at the bottom"
+    ],
+    "series": "Zork (1977-1980)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Zork"
+    },
+    "suits": [
+      "P22",
+      "M25",
+      "M10",
+      "P09",
+      "M02",
+      "P14",
+      "P33",
+      "N14",
+      "N24",
+      "N26",
+      "N27"
+    ],
+    "priority": 84
+  },
+  {
+    "id": "fq-100",
+    "name": "A maze of twisty little passages",
+    "allusion": "The cave explorer is lost in a maze of twisty little passages, all alike, and every room description is exactly the same ('You are in a maze of twisty little microservices, all alike').",
+    "cues": [
+      "An adventurer at a crossroads of identical tunnels",
+      "Chalk arrows on every wall pointing in different directions",
+      "Green terminal text repeating the same line"
+    ],
+    "series": "Colossal Cave Adventure (1976)",
+    "evidence": {
+      "tier": "famous_line",
+      "url": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure"
+    },
+    "suits": [
+      "P22",
+      "M11",
+      "M04",
+      "M14",
+      "M15",
+      "M20",
+      "M31",
+      "P05",
+      "P06",
+      "P07",
+      "P10",
+      "N02",
+      "N05",
+      "N08",
+      "N09",
+      "N12",
+      "N15",
+      "N22",
+      "N23",
+      "N29",
+      "N30"
+    ],
+    "priority": 82
+  }
+]

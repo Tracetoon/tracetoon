@@ -1,0 +1,99 @@
+{
+  "caps": [
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} robot or creature sidekicks; found {count}.",
+      "coverage": "sidekick_count"
+    }
+  ],
+  "preset_weights": {
+    "bridge_crew": 2,
+    "smuggler_freighter": 2,
+    "rebel_squadron": 2,
+    "away_team": 2
+  },
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals and relationships before using this sketch in a comic."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members fight up front: give each a different beat (cover fire, a shield, a brawl, a dodge) instead of the same blaster shot."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main",
+            "party"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "A young crew member needs a guardian, mentor or friend on board; romance never touches them."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "piloting"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several pilots: give one the helm and the others a different job in this story (a gunner, a navigator, a mechanic) so their beats differ."
+    }
+  ],
+  "on_page": {
+    "companions": 2,
+    "contacts": 1
+  },
+  "dependencies": [
+    {
+      "rule": "creed_hunter_ward",
+      "main": "M09",
+      "supporter": {
+        "ids_any": [
+          "P27"
+        ]
+      },
+      "message": "The creed-bound hunter's story is the tiny ward he protects: cast P27 beside M09."
+    },
+    {
+      "rule": "ship_ai_hands",
+      "main": "M15",
+      "supporter": {
+        "functions_any": [
+          "frontline",
+          "utility"
+        ]
+      },
+      "message": "A ship-AI lead can't leave the ship or hold a tool: cast a companion with hands (frontline or utility) who acts for it on the page."
+    }
+  ],
+  "retired_archetypes": [
+    "N20"
+  ],
+  "style_by_era": {
+    "modern": "space-modern",
+    "classic": "space-classic"
+  },
+  "meme_offer": "weighted"
+}

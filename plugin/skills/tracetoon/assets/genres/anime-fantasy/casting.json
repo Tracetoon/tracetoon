@@ -1,0 +1,321 @@
+{
+  "seed_namespace": "isekai",
+  "age_defaults": {
+    "child": [
+      "N06",
+      "N21"
+    ],
+    "nonhuman": [
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M25",
+      "P34",
+      "P36",
+      "P37",
+      "P38",
+      "P39"
+    ]
+  },
+  "world_pools": {
+    "standard_adventure": [
+      "N01",
+      "N02",
+      "N04",
+      "N05",
+      "N07",
+      "N09",
+      "N18",
+      "N19",
+      "N20",
+      "N22"
+    ],
+    "disaster_comedy": [
+      "N01",
+      "N04",
+      "N05",
+      "N07",
+      "N18",
+      "N20",
+      "N30"
+    ],
+    "harem_adventure": [
+      "N01",
+      "N04",
+      "N05",
+      "N09",
+      "N10",
+      "N12",
+      "N16",
+      "N19"
+    ],
+    "survival": [
+      "N04",
+      "N05",
+      "N09",
+      "N19",
+      "N20",
+      "N22"
+    ],
+    "cozy_familiars": [
+      "N01",
+      "N04",
+      "N05",
+      "N07",
+      "N09",
+      "N20",
+      "N22",
+      "N28"
+    ],
+    "object_duo": [
+      "N01",
+      "N05",
+      "N07",
+      "N08",
+      "N09",
+      "N19",
+      "N22",
+      "N30"
+    ],
+    "court_otome": [
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13",
+      "N14",
+      "N16",
+      "N30"
+    ],
+    "monster_court": [
+      "N09",
+      "N10",
+      "N12",
+      "N19",
+      "N20",
+      "N24",
+      "N25",
+      "N26",
+      "N30"
+    ],
+    "professional": [
+      "N01",
+      "N05",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N15",
+      "N16",
+      "N19",
+      "N22",
+      "N30"
+    ],
+    "military": [
+      "N19",
+      "N30"
+    ],
+    "cozy_household": [
+      "N04",
+      "N05",
+      "N07",
+      "N09",
+      "N10",
+      "N16",
+      "N20",
+      "N22"
+    ],
+    "guild_ensemble": [
+      "N01",
+      "N02",
+      "N04",
+      "N05",
+      "N07",
+      "N09",
+      "N19",
+      "N30"
+    ]
+  },
+  "member_overrides": [
+    {
+      "main": "M13",
+      "member": "P05",
+      "set": {
+        "present_age_group": "child",
+        "relationship_to_main": "ward",
+        "willing_wielder": true,
+        "chosen_variant": "Nonromantic child adventurer in a guardian and willing wielder partnership."
+      }
+    },
+    {
+      "preset": "military",
+      "role": "party",
+      "set": {
+        "species": "human",
+        "relationship_to_main": "colleague",
+        "chosen_variant": "Original military-setting version of the role; uniform and equipment follow this worlds military premise."
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "rule": "mobility",
+      "main": "M14",
+      "supporter": {
+        "ids_any": [
+          "P40"
+        ]
+      },
+      "or_field": "mobility_solution",
+      "message": "The vending-machine expedition needs P40 or an explicit mobility_solution, including a stated fixed-location format."
+    },
+    {
+      "rule": "wielder",
+      "main": "M13",
+      "supporter": {
+        "flags_all": [
+          "willing_wielder"
+        ]
+      },
+      "message": "The weapon-guardian premise needs a willing wielder. Teacher-like telekinesis means this is a relationship dependency, not immobility."
+    },
+    {
+      "rule": "attack_dependency",
+      "main": "M04",
+      "supporter": {
+        "functions_any": [
+          "damage"
+        ]
+      },
+      "message": "A defense-limited shield protagonist needs another active member with an attacking role."
+    }
+  ],
+  "caps": [
+    {
+      "rule": "elf_cap",
+      "count": {
+        "species_in": "elf_species",
+        "species_contains": [
+          "elf",
+          "elven"
+        ]
+      },
+      "message": "This preset prefers at most {cap} elf-coded members; found {count}. This includes half and dark elves.",
+      "coverage": "elf_count"
+    },
+    {
+      "rule": "mascot_cap",
+      "count": {
+        "ids_in": "mascot_ids",
+        "relationships_any": [
+          "familiar"
+        ]
+      },
+      "message": "This preset prefers at most {cap} familiar focal units; found {count}.",
+      "coverage": "familiar_focal_units"
+    }
+  ],
+  "preset_weights": {
+    "standard_adventure": 2,
+    "disaster_comedy": 2,
+    "survival": 2,
+    "guild_ensemble": 2
+  },
+  "preset_notes": {
+    "survival": {
+      "note": "An expedition after recruitment, or a longitudinal ally network; a spider-like solo opening can precede this cast.",
+      "for_author": false
+    },
+    "military": {
+      "note": "Supporting templates use original native military variants, not transplanted canonical source characters."
+    }
+  },
+  "retired_archetypes": [
+    "M12",
+    "M14",
+    "M24"
+  ],
+  "editorial_notes": [
+    {
+      "note": "Choose individual names, voices, goals, and relationships before using this sketch in a comic."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P15",
+            "P16",
+            "P33"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Two healing-oriented templates overlap: distinguish emergency treatment, purification, supplies, payment, or personal goals."
+    },
+    {
+      "when": {
+        "count": {
+          "ids_any": [
+            "P02",
+            "P23",
+            "P24",
+            "P44"
+          ]
+        },
+        "distinct": true,
+        "atLeast": 2
+      },
+      "note": "Several court-linked figures need distinct status, obligations, and reasons to travel together."
+    },
+    {
+      "when": {
+        "count": {
+          "functions_any": [
+            "frontline"
+          ]
+        },
+        "atLeast": 3
+      },
+      "note": "Several members can stand in front: separate protection, pursuit, reach, and intimidation instead of giving them the same fight beat."
+    },
+    {
+      "when": {
+        "count": {
+          "roles_any": [
+            "main"
+          ],
+          "ages_any": [
+            "child",
+            "teen"
+          ]
+        },
+        "atLeast": 1
+      },
+      "note": "The young lead needs explicit friend, mentor, guardian, or colleague relationships; adult romance is not inferred from nearby companions."
+    },
+    {
+      "when": {
+        "preset_any": [
+          "harem_adventure"
+        ]
+      },
+      "note": "This is an adult romance candidate pool. Select explicit consenting adult romantic bonds; the sketch currently enables none."
+    }
+  ],
+  "on_page": {
+    "companions": 2,
+    "contacts": 1
+  },
+  "cooldowns": {
+    "scenes": 10,
+    "characters": 3,
+    "memes": 100,
+    "leads": 10,
+    "staples": 10,
+    "settings": 3,
+    "presets": 2
+  }
+}

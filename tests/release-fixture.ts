@@ -41,6 +41,8 @@ export function releaseFixture(
   writeFileSync(join(root, 'tracetoon-draw-cartoon', 'references', 'guide.md'), 'guide');
   writeFileSync(join(skill, 'bin', 'tracetoon'), '#!/bin/sh\nexit 3\n');
   writeFileSync(join(skill, 'assets', 'resvg.wasm'), 'synthetic wasm');
+  mkdirSync(join(skill, 'assets', 'genres', 'demo'), { recursive: true });
+  writeFileSync(join(skill, 'assets', 'genres', 'demo', 'genre.md'), '---\nid: demo\n---\n');
   writeFileSync(join(skill, 'dist/tracetoon.mjs'), 'console.log("synthetic");');
   const receipt = (file: string, target: string) => ({
     schema: 'tracetoon.build-output/v1',

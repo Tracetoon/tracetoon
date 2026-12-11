@@ -339,6 +339,8 @@ export const PACKAGE_FILES = {
 } as const satisfies Record<string, keyof GenrePackage>;
 export type PackageFileName = keyof typeof PACKAGE_FILES;
 export const MANIFEST = 'genre.md';
+/** The folder in a packaged build's assets (the skill's assets/) that holds the built-in genres. */
+export const GENRE_ASSETS = 'genres';
 
 // ---- A genre ------------------------------------------------------------------------------
 

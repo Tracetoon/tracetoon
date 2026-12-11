@@ -1,5 +1,6 @@
 import { spawnSync } from 'node:child_process';
 import { buildManifest, recordOutput } from './build-info.ts';
+import { copyGenreAssets } from './genre-assets.ts';
 const manifest = buildManifest();
 const args = process.argv.slice(2);
 let target = `${process.platform === 'win32' ? 'windows' : process.platform}-${process.arch}`;
@@ -42,6 +43,9 @@ const result = spawnSync(
   { stdio: 'inherit', windowsHide: true },
 );
 if (result.status === 0) {
+  // The binary reads the built-in genres from the skill's assets folder (../assets
+  // beside bin/, or plugin/skills/tracetoon/assets from the repository's dist/).
+  copyGenreAssets();
   const at = args.indexOf('--outfile');
   recordOutput(at < 0 ? output[1]! : args[at + 1]!, target, manifest.buildId);
 }

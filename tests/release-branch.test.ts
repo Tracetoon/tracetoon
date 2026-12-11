@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { BUILT, blockingBranches, releaseCommit } from '../.github/scripts/release-branch.ts';
+import { BUILT, BUILT_GENRES, blockingBranches, releaseCommit } from '../.github/scripts/release-branch.ts';
 import { git, run } from '../src/util/exec.ts';
 import { makeRepo, tempDir } from './helpers.ts';
 
@@ -21,14 +21,24 @@ function tagRelease(repo: ReturnType<typeof makeRepo>, version: string, note: st
   g(repo.root, 'tag', `v${version}`);
 }
 
+/** The built-in genres every synthetic archive carries in assets/genres. */
+const GENRE_FILES = ['demo/archetypes.json', 'demo/genre.md'];
+/** Every path a release commit adds: the bundle, build.json and the genres. */
+const ADDED = [...BUILT, ...GENRE_FILES.map((f) => `${BUILT_GENRES}/${f}`)].sort();
+
 /** A verified skill archive, as the release workflow downloads it. */
-function skillZip(version: string, buildId: string): string {
+function skillZip(version: string, buildId: string, opts: { genres?: boolean } = {}): string {
   const dir = tempDir('tracetoon-skill-');
   const skill = join(dir, 'tracetoon');
   mkdirSync(join(skill, 'dist'), { recursive: true });
   writeFileSync(join(skill, 'VERSION'), `${version}\n`);
   writeFileSync(join(skill, 'build.json'), JSON.stringify({ buildId }) + '\n');
   writeFileSync(join(skill, 'dist', 'tracetoon.mjs'), `// bundle ${version}\n`);
+  if (opts.genres !== false) {
+    mkdirSync(join(skill, 'assets', 'genres', 'demo'), { recursive: true });
+    writeFileSync(join(skill, 'assets', 'genres', 'demo', 'genre.md'), '---\nid: demo\n---\n');
+    writeFileSync(join(skill, 'assets', 'genres', 'demo', 'archetypes.json'), '{"archetypes": []}\n');
+  }
   const zip = join(dir, 'tracetoon-skill.zip');
   expect(run('python3', ['-m', 'zipfile', '-c', zip, 'tracetoon'], { cwd: dir }).ok).toBe(true);
   return zip;
@@ -51,9 +61,8 @@ describe.skipIf(!canRun)('release branch commits', () => {
       first.commit,
       g(repo.root, 'rev-parse', 'v1.0.0'),
     ]);
-    expect(g(repo.root, 'diff', '--name-only', 'v1.0.0', first.commit).split('\n')).toEqual([
-      ...BUILT,
-    ]);
+    expect(g(repo.root, 'diff', '--name-only', 'v1.0.0', first.commit).split('\n')).toEqual(ADDED);
+    expect(g(repo.root, 'show', `${first.commit}:${BUILT_GENRES}/demo/genre.md`)).toContain('id: demo');
     expect(g(repo.root, 'show', `${first.commit}:${BUILT[0]}`)).toContain('build-1');
 
     tagRelease(repo, '1.0.1', 'second');
@@ -70,9 +79,7 @@ describe.skipIf(!canRun)('release branch commits', () => {
     expect([p1, p2]).toEqual([first.commit, g(repo.root, 'rev-parse', 'v1.0.1')]);
     expect(git(repo.root, ['merge-base', '--is-ancestor', first.commit, second.commit]).ok).toBe(true);
     expect(git(repo.root, ['merge-base', '--is-ancestor', 'v1.0.1', second.commit]).ok).toBe(true);
-    expect(g(repo.root, 'diff', '--name-only', 'v1.0.1', second.commit).split('\n')).toEqual([
-      ...BUILT,
-    ]);
+    expect(g(repo.root, 'diff', '--name-only', 'v1.0.1', second.commit).split('\n')).toEqual(ADDED);
     // The tag's own tree (main) never gains the bundle.
     expect(git(repo.root, ['cat-file', '-e', `v1.0.1:${BUILT[1]}`]).ok).toBe(false);
 
@@ -103,8 +110,22 @@ describe.skipIf(!canRun)('release branch commits', () => {
     ).toThrow(/carries VERSION 1.0.0/);
   });
 
+  test('refuses an archive without the built-in genres', () => {
+    const repo = makeRepo();
+    tagRelease(repo, '1.0.0', 'first');
+    expect(() =>
+      releaseCommit({
+        repo: repo.root,
+        zip: skillZip('1.0.0', 'build-1', { genres: false }),
+        tag: 'v1.0.0',
+        version: '1.0.0',
+        buildId: 'build-1',
+      }),
+    ).toThrow(/no built-in genres/);
+  });
+
   test('refuses a tag that still commits the build outputs', () => {
-    // An old-style main tracked the bundle; the release commit must add exactly the two files.
+    // An old-style main tracked the bundle; the release commit must add exactly the built files.
     const repo = makeRepo();
     repo.commit(BUILT[1], '// bundle 1.0.0\n', 'committed bundle');
     tagRelease(repo, '1.0.0', 'first');

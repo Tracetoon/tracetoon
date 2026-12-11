@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "origin-accident",
+    "name": "The origin accident",
+    "what": "An ordinary person has one freak accident, a bite, a lightning strike, a spilled vat of chemicals, a blast of strange radiation, and wakes up with powers they have no idea how to use.",
+    "cues": [
+      "a lab bench with glowing spilled chemicals",
+      "a lightning bolt crashing through a window",
+      "a startled civilian glowing in mid-air",
+      "a 'do not touch' sign knocked to the floor"
+    ],
+    "jokeHandles": [
+      "the intern plants a 'do not touch' sticker on the new script in panel 1; last panel, the script spills over him in a glowing splash and he can suddenly read the whole legacy codebase",
+      "the lightning strikes, the hero rises with incredible powers, and the lab tech asks, dry, who is going to fill in the incident report",
+      "every new hire gets their powers from a different freak accident in the same server room",
+      "the hero tries to recreate the accident on purpose and only gets a mild static shock"
+    ],
+    "topics": [
+      "init",
+      "initial*",
+      "bootstrap*",
+      "scaffold*",
+      "setup",
+      "set up",
+      "first commit",
+      "new project",
+      "greenfield",
+      "onboard*",
+      "template*",
+      "starter*"
+    ],
+    "series": [
+      "Amazing Fantasy #15 (Spider-Man)",
+      "The Flash (Barry Allen)",
+      "The Incredible Hulk",
+      "Spider-Man (2002 film)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Freak_Lab_Accident",
+      "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+      "https://en.wikipedia.org/wiki/Hulk"
+    ],
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "N19",
+      "P06",
+      "P13",
+      "M01"
+    ]
+  },
+  {
+    "id": "secret-identity-close-call",
+    "name": "The secret identity close call",
+    "what": "The hero's friends, boss or nosy neighbour come within one glance of discovering the secret identity, and the hero has to bluff, dodge or swap clothes at impossible speed to keep the mask on.",
+    "cues": [
+      "a costume sleeve peeking out of a jacket cuff",
+      "a suspicious coworker squinting",
+      "a mask half-hidden behind a lunchbox",
+      "a hasty, sweaty grin"
+    ],
+    "jokeHandles": [
+      "a coworker notices a costume glove poking out of the hero's bag in panel 1; last panel, the glove has been swapped for a cleaning rubber glove and the hero waves it around a bit too confidently",
+      "the hero spins an elaborate cover story about the missing hours, and the editor asks, dry, why the story is written in the hero's handwriting",
+      "the secret is a leaked token: everyone keeps reading it aloud off a sticky note until the hero rotates it",
+      "the hero's alibi holds perfectly until the cape shuts in the elevator door"
+    ],
+    "topics": [
+      "secret*",
+      "credential*",
+      "token*",
+      "leak*",
+      "expos*",
+      "redact*",
+      "privacy",
+      "pii",
+      "sanitiz*",
+      "obfuscat*",
+      "api key*",
+      "mask*"
+    ],
+    "series": [
+      "Superman",
+      "The Amazing Spider-Man",
+      "Batman",
+      "Ms. Marvel"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Secret_Identity",
+      "https://allthetropes.org/wiki/Clark_Kenting"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ]
+  },
+  {
+    "id": "quick-change",
+    "name": "The quick change",
+    "what": "The mild-mannered alter ego ducks into a phone booth, an alley or a revolving door, there's a whirl of flying clothes, and a heartbeat later the hero bursts out in full costume.",
+    "cues": [
+      "a glass phone booth full of flying clothes",
+      "a tie and a hat tossed in the air",
+      "a cape unfurling out of the door",
+      "a passer-by doing a double take"
+    ],
+    "jokeHandles": [
+      "the alter ego hangs his hat on the booth's hook in panel 1; last panel, the hero is flying off heroically and the hat is still hanging there for the whole street to see",
+      "the hero changes in record time, and the passer-by asks, dry, why it took three costume changes to switch one environment variable",
+      "every phone booth in the city has been removed, so the hero has to change inside a portable toilet",
+      "the switch is a context switch: the hero comes out wearing half of each outfit"
+    ],
+    "topics": [
+      "switch*",
+      "toggle*",
+      "mode switch*",
+      "context switch*",
+      "swap*",
+      "hot swap*",
+      "theme*",
+      "dark mode",
+      "profile*",
+      "environment variable*",
+      "runtime switch*",
+      "transform*"
+    ],
+    "series": [
+      "Superman (Fleischer cartoons)",
+      "Superman (1978 film)",
+      "Wonder Woman (1975 TV series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Phone_Booth",
+      "https://en.wikipedia.org/wiki/Wonder_Woman_(TV_series)"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "M01",
+      "M12"
+    ]
+  },
+  {
+    "id": "villain-monologue",
+    "name": "The villain monologue",
+    "what": "With the hero finally at his mercy, the villain can't resist explaining the whole scheme step by step, and the speech lasts exactly long enough for the hero to wriggle free.",
+    "cues": [
+      "a villain on a raised platform with arms spread wide",
+      "a hero tied up but working at the knots",
+      "a huge diagram of the evil plan on the wall",
+      "a henchman checking his watch"
+    ],
+    "jokeHandles": [
+      "the villain unrolls a scroll of his plan in panel 1; last panel, the scroll has unrolled across the whole lair and the hero is already gone, with the plan's one bug circled in red",
+      "the villain finishes a twenty-minute speech, and the hero asks, dry, if that's going in the PR description too",
+      "the villain's monologue is so well documented that the hero follows it like a runbook to undo everything",
+      "the henchmen sit in folding chairs and take notes, because the speech covers the new on-call process"
+    ],
+    "topics": [
+      "verbose",
+      "logging",
+      "log level*",
+      "debug output",
+      "explain*",
+      "documentation",
+      "docs",
+      "comment*",
+      "readme",
+      "docstring*",
+      "walkthrough",
+      "monologu*"
+    ],
+    "series": [
+      "The Incredibles",
+      "Batman (1966 TV series)",
+      "Superman",
+      "James Bond-style supervillains in comics"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Evil_Gloating",
+      "https://en.wikiquote.org/wiki/The_Incredibles"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "deathtrap",
+    "name": "The elaborate deathtrap",
+    "what": "Instead of finishing the hero off, the villain straps them into a slow, ridiculously elaborate contraption on a countdown, then leaves the room, giving the hero just enough time to escape.",
+    "cues": [
+      "a hero tied above a slowly lowering blade or bubbling vat",
+      "a huge countdown dial",
+      "gears, pulleys and a candle burning through a rope",
+      "the villain's cape disappearing through a door"
+    ],
+    "jokeHandles": [
+      "the villain sets the countdown to sixty seconds in panel 1; last panel, the timer hits zero and the trap politely asks for a retry, because nobody gave the cron job permissions",
+      "the hero escapes with one second to spare, and the villain asks, dry, why the timeout was set so generously",
+      "the deathtrap is so complicated that it fails its own health check and shuts down halfway",
+      "the hero escapes by waiting: the trap's timeout is longer than the villain's attention span"
+    ],
+    "topics": [
+      "timeout*",
+      "timer*",
+      "countdown",
+      "deadline*",
+      "cron",
+      "schedul*",
+      "ttl",
+      "expir*",
+      "watchdog",
+      "long-running",
+      "background job*",
+      "slow"
+    ],
+    "series": [
+      "Batman (1966 TV series)",
+      "Batman",
+      "Superman",
+      "Silver Age serial comics"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Death_Trap",
+      "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "fight-then-team-up",
+    "name": "The fight, then the team-up",
+    "what": "Two heroes meet for the first time, misread the situation, and slug it out across the rooftops, until they realise they're on the same side and team up against the real villain.",
+    "cues": [
+      "two heroes grappling mid-air over a rooftop",
+      "a water tower toppling",
+      "the real villain sneaking off with a bag of loot",
+      "the heroes shaking hands sheepishly"
+    ],
+    "jokeHandles": [
+      "a tiny villain tiptoes behind the two brawling heroes in panel 1; last panel, the heroes finally shake hands and both point at the villain, who is now holding a sign that says 'merge conflict resolved'",
+      "the two heroes finish wrecking the block, and the commissioner asks, dry, whether either of them read the other's README first",
+      "the heroes are two services that both claim the same port, and they fight over it until one moves to 8081",
+      "the fight stops dead when both heroes realise they were sent by the same ticket"
+    ],
+    "topics": [
+      "conflict*",
+      "merge conflict*",
+      "collision*",
+      "clash*",
+      "incompatib*",
+      "version mismatch",
+      "dependency conflict*",
+      "duplicate*",
+      "overlap*",
+      "contention",
+      "lock*",
+      "race condition*"
+    ],
+    "series": [
+      "Superman vs. The Amazing Spider-Man",
+      "The Avengers (2012 film)",
+      "Marvel Team-Up",
+      "Captain America: Civil War"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Let%27s_You_and_Him_Fight",
+      "https://en.wikipedia.org/wiki/Superman_vs._The_Amazing_Spider-Man:_The_Battle_of_the_Century"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M12",
+      "M11",
+      "M23",
+      "M26"
+    ]
+  },
+  {
+    "id": "signal-in-the-sky",
+    "name": "The signal in the sky",
+    "what": "When trouble strikes, the commissioner switches on a giant searchlight on the police roof and the hero's emblem blazes across the clouds for the whole city to see.",
+    "cues": [
+      "a huge searchlight on a police rooftop",
+      "an emblem shape projected onto storm clouds",
+      "a commissioner in a trench coat waiting",
+      "rain sweeping through the beam"
+    ],
+    "jokeHandles": [
+      "the commissioner flicks on the signal in panel 1; last panel, the emblem in the clouds turns out to read the error message, which everyone in the city has now seen",
+      "the hero arrives at the signal, and the commissioner asks, dry, whether he ever reads the pager or just looks at the sky",
+      "every hero in the city has their own signal, and the sky is so crowded with alerts that nobody comes",
+      "the signal's bulb is broken, so the commissioner holds up a torch and a cut-out shape"
+    ],
+    "topics": [
+      "alert*",
+      "alarm*",
+      "notif*",
+      "pager*",
+      "on-call",
+      "webhook*",
+      "ping*",
+      "broadcast*",
+      "signal*",
+      "incident*",
+      "escalat*",
+      "monitor*"
+    ],
+    "series": [
+      "Batman",
+      "The Dark Knight",
+      "Batman: The Animated Series"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bat-Signal",
+      "https://allthetropes.org/wiki/Bat_Signal"
+    ],
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M01",
+      "M09"
+    ]
+  },
+  {
+    "id": "sidekick-in-peril",
+    "name": "The sidekick in peril",
+    "what": "The villain captures the hero's young sidekick and dangles them over something terrible, so the hero has to choose between the rescue and the chase.",
+    "cues": [
+      "a young sidekick tied up and dangling on a rope",
+      "a bubbling vat or ticking clock below",
+      "a villain holding the rope's end",
+      "the hero bursting through a skylight"
+    ],
+    "jokeHandles": [
+      "the sidekick hums while tied up in panel 1, as if he has a plan; last panel, the hero crashes in to rescue him and finds the sidekick has already untied himself and fixed the bug",
+      "the hero swings in for the daring rescue, and the sidekick asks, dry, why the helper function needs rescuing every single release",
+      "the villain kidnaps the sidekick, but the sidekick is a dependency and the whole lair crashes without him",
+      "the hero refuses to trade the sidekick for the plans, then trades a mock sidekick instead"
+    ],
+    "topics": [
+      "dependency",
+      "dependencies",
+      "child process*",
+      "subprocess*",
+      "worker*",
+      "plugin*",
+      "sidecar*",
+      "orphan*",
+      "zombie process*",
+      "hostage",
+      "rescue*",
+      "transitive"
+    ],
+    "series": [
+      "Batman (Robin)",
+      "Superman (Jimmy Olsen)",
+      "Batman (1966 TV series)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Sidekick",
+      "https://allthetropes.org/wiki/Damsel_in_Distress"
+    ],
+    "suits": [
+      "M02",
+      "M03",
+      "M14",
+      "M15",
+      "M12",
+      "M05",
+      "M08",
+      "M11"
+    ]
+  },
+  {
+    "id": "crossover-event",
+    "name": "The crossover event",
+    "what": "A cosmic threat so big that every hero from every title has to show up, the page is crammed with costumes, worlds collide, and nothing in the universe is quite the same afterwards.",
+    "cues": [
+      "a page crammed with dozens of costumed heroes",
+      "two worlds overlapping in the sky",
+      "a giant cosmic villain looming over them all",
+      "a banner across the top announcing the event"
+    ],
+    "jokeHandles": [
+      "the crossover's first page lists 'everyone' in panel 1; last panel, after saving the universe, the heroes discover the event broke continuity in forty other titles, now each with its own TODO",
+      "every hero from every title arrives for the big battle, and the editor asks, dry, who is going to update all forty-seven repos",
+      "the crossover turns out to be a monorepo migration: every hero has to move house on the same day",
+      "the cosmic villain's whole plan is to bump one shared dependency"
+    ],
+    "topics": [
+      "cross-repo",
+      "monorepo",
+      "multi-repo",
+      "cross-cutting",
+      "cross-team",
+      "ecosystem",
+      "org-wide",
+      "mass rename",
+      "sweeping change*",
+      "across all",
+      "codemod*",
+      "every package"
+    ],
+    "series": [
+      "Crisis on Infinite Earths",
+      "Secret Wars (1984)",
+      "Avengers: Endgame"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Crisis_Crossover",
+      "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+      "https://en.wikipedia.org/wiki/Secret_Wars"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "costume-upgrade",
+    "name": "The costume upgrade",
+    "what": "The hero unveils a sleek new suit, a new colour, new armour plates, new gadgets built in, and has to learn all over again how to use it in the middle of a fight.",
+    "cues": [
+      "a new suit glowing on a display stand",
+      "the old suit hanging battered beside it",
+      "a hero flexing in the new armour",
+      "a mentor holding an instruction manual"
+    ],
+    "jokeHandles": [
+      "the inventor proudly lists the new suit's two hundred features in panel 1; last panel, the hero wins the fight using only the one old button that still works the same",
+      "the hero strikes a pose in the dazzling new suit, and the mentor asks, dry, whether anyone wrote the migration guide",
+      "every suit in the workshop is the same design with a bigger version number painted on",
+      "the new suit asks for a password reset in the middle of the battle"
+    ],
+    "topics": [
+      "upgrade*",
+      "bump*",
+      "version bump",
+      "major version",
+      "redesign*",
+      "reskin*",
+      "new look",
+      "ui refresh",
+      "restyl*",
+      "v2",
+      "next-gen",
+      "migrat*"
+    ],
+    "series": [
+      "Iron Man (armor versions)",
+      "Secret Wars (1984) black costume",
+      "Spider-Man: Homecoming"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_Man's_armor",
+      "https://en.wikipedia.org/wiki/Secret_Wars"
+    ],
+    "suits": [
+      "M08",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M14",
+      "M29",
+      "N22"
+    ]
+  },
+  {
+    "id": "press-conference",
+    "name": "The press conference",
+    "what": "The hero stands at a podium in front of a wall of flashing cameras and reporters' raised hands, either to read the cover story the handlers wrote or to blurt out the truth.",
+    "cues": [
+      "a podium bristling with microphones",
+      "a wall of camera flashes",
+      "a handler holding up cue cards",
+      "reporters with raised notepads"
+    ],
+    "jokeHandles": [
+      "the PR handler hands over a stack of approved cue cards in panel 1; last panel, the hero drops every card and announces the real breaking change, and the reporters cheer",
+      "the hero finishes a heroic speech about the release, and a reporter asks, dry, why the changelog just says 'misc fixes'",
+      "the hero's statement is so heavily redacted that the press conference is one minute of silence",
+      "the press conference is interrupted by the bug the hero is announcing as fixed"
+    ],
+    "topics": [
+      "release note*",
+      "announce*",
+      "changelog*",
+      "press release*",
+      "public api",
+      "publish*",
+      "blog post*",
+      "deprecation notice*",
+      "breaking change*",
+      "disclos*",
+      "statement",
+      "communicat*"
+    ],
+    "series": [
+      "Iron Man (2008 film)",
+      "Superman",
+      "The Boys (TV series)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+      "https://en.wikiquote.org/wiki/Iron_Man_(2008_film)"
+    ],
+    "suits": [
+      "M08",
+      "M09",
+      "N16",
+      "P08",
+      "M05",
+      "M13"
+    ]
+  },
+  {
+    "id": "retcon",
+    "name": "The retcon",
+    "what": "The writers decide a past story never happened, or happened differently, and the hero wakes up to find history quietly rewritten around them, with everyone insisting it was always this way.",
+    "cues": [
+      "a page of comic history being erased with a giant pencil eraser",
+      "a hero staring at an altered photo on the wall",
+      "friends shrugging blankly",
+      "a smirking figure holding the rewritten page"
+    ],
+    "jokeHandles": [
+      "the hero pins a photo of yesterday's battle to the wall in panel 1; last panel, the photo now shows a completely different battle and everyone insists it was always like that",
+      "the past is rewritten from top to bottom, and the sidekick asks, dry, who approved the force push",
+      "every hero keeps a private diary to check which version of history is current",
+      "the retcon fixes one plot hole and opens three new ones"
+    ],
+    "topics": [
+      "rebase*",
+      "force push*",
+      "force-push*",
+      "squash*",
+      "amend*",
+      "rewrite history",
+      "history rewrite",
+      "retroactiv*",
+      "backfill*",
+      "fixup",
+      "reword*",
+      "rewrite*"
+    ],
+    "series": [
+      "The Amazing Spider-Man ('One More Day')",
+      "Crisis on Infinite Earths",
+      "DC and Marvel continuity reboots"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Retcon",
+      "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ]
+  },
+  {
+    "id": "evil-twin",
+    "name": "The evil twin",
+    "what": "A double of the hero turns up, same costume but darker, a clone, a mirror version or an opposite from a backwards world, and the friends can't tell which one to trust.",
+    "cues": [
+      "two identical heroes, one in a darker costume",
+      "a crowd pointing at both",
+      "a cracked mirror",
+      "a goatee or scowl on one of them"
+    ],
+    "jokeHandles": [
+      "the real hero ties a red string around his wrist in panel 1; last panel, both heroes hold up their wrists, and the only difference is the evil one forgot to update the string",
+      "the two heroes argue about which is real, and the commissioner asks, dry, which one has the passing tests",
+      "the evil twin is the test double, and he insists he is the one in production",
+      "the friends ask a security question only the real hero knows, and both answer wrong"
+    ],
+    "topics": [
+      "fork*",
+      "mirror*",
+      "clone*",
+      "duplicat*",
+      "copy",
+      "replica*",
+      "shadow*",
+      "mock*",
+      "stub*",
+      "fake*",
+      "test double*",
+      "impostor*"
+    ],
+    "series": [
+      "Superman (Bizarro)",
+      "Superman III",
+      "Spider-Man (Clone Saga)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Evil_Twin",
+      "https://en.wikipedia.org/wiki/Bizarro",
+      "https://en.wikipedia.org/wiki/Superman_III"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "id": "giant-prop",
+    "name": "The giant prop",
+    "what": "The hero fights the villain on and around an absurd oversized object, a giant penny, a huge typewriter, a colossal playing card, which later ends up as a trophy in the base.",
+    "cues": [
+      "a gigantic copper coin rolling down a street",
+      "a hero leaping between giant typewriter keys",
+      "a colossal playing card propped in a cave",
+      "a mechanical dinosaur in the background"
+    ],
+    "jokeHandles": [
+      "the villain rolls in a giant coin in panel 1; last panel, the coin has become a trophy in the hero's base, with the new feature's name stamped on it",
+      "the battle ends on top of a typewriter the size of a house, and the butler asks, dry, where exactly they plan to store it",
+      "the giant prop is a single file so large it has to be wheeled into the repository on a crane",
+      "the hero's trophy room runs out of space, so the giant prop gets compressed"
+    ],
+    "topics": [
+      "large file*",
+      "big file*",
+      "oversiz*",
+      "bloat*",
+      "bundle size",
+      "binar*",
+      "asset*",
+      "lfs",
+      "artifact*",
+      "giant",
+      "huge",
+      "trophy"
+    ],
+    "series": [
+      "Batman (the Batcave trophies)",
+      "Batman (1940s and 1950s giant-prop stories)",
+      "Batman: The Animated Series"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batcave",
+      "https://allthetropes.org/wiki/Superhero_Trophy_Shelf"
+    ],
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M10",
+      "M20",
+      "M21",
+      "M02"
+    ]
+  },
+  {
+    "id": "power-loss",
+    "name": "The power loss episode",
+    "what": "The hero's powers suddenly vanish, from a cosmic accident, a villain's ray or a choice, and they have to save the day as an ordinary person with nothing but wits and a borrowed bicycle.",
+    "cues": [
+      "a hero in costume trying to fly and dropping onto a mattress",
+      "a villain's ray gun still smoking",
+      "a borrowed bicycle",
+      "a cape draped over a chair"
+    ],
+    "jokeHandles": [
+      "the hero leans on a borrowed bicycle in panel 1 while bemoaning his lost flight; last panel, the bicycle carries the hotfix across town faster than flying ever did",
+      "the powerless hero saves the day the hard way, and the mentor asks, dry, whether he might keep the fallback after the powers come back",
+      "the hero's powers come back on a feature flag that someone forgot to turn back on",
+      "the villain steals the powers and discovers they need constant maintenance"
+    ],
+    "topics": [
+      "outage*",
+      "downtime",
+      "degrad*",
+      "fallback*",
+      "offline",
+      "graceful degradation",
+      "disable*",
+      "kill switch*",
+      "safe mode",
+      "read-only",
+      "no network",
+      "feature flag*"
+    ],
+    "series": [
+      "Superman II",
+      "Spider-Man 2",
+      "Green Lantern"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Brought_Down_to_Normal",
+      "https://en.wikipedia.org/wiki/Spider-Man_2"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26",
+      "P27",
+      "M16"
+    ]
+  },
+  {
+    "id": "day-job",
+    "name": "The hero's day job",
+    "what": "Between rescues, the hero holds down an ordinary job, a reporter, a news photographer, a lawyer, a schoolteacher, with a boss who has no idea why they keep vanishing.",
+    "cues": [
+      "a reporter with a notepad at a crime-scene sidewalk",
+      "a boss bellowing from the newspaper building's front steps",
+      "a tie hastily covering a costume collar",
+      "smoke and sirens a few streets away"
+    ],
+    "jokeHandles": [
+      "the boss sets a deadline of noon in panel 1; last panel, the alter ego hands in the story at 11:59, slightly singed, with a scoop about the hero nobody else could have got",
+      "the alter ego slips back in after saving the city, and the boss asks, dry, if he's going to log those hours as maintenance",
+      "the hero is great at saving the world and terrible at filling in the timesheet",
+      "the day job's boring chore turns out to be exactly the clue that cracks the case"
+    ],
+    "topics": [
+      "chore*",
+      "maintenance",
+      "housekeeping",
+      "toil",
+      "busywork",
+      "routine",
+      "day-to-day",
+      "keep the lights on",
+      "ops",
+      "side project*",
+      "boring",
+      "upkeep"
+    ],
+    "series": [
+      "Superman (Daily Planet)",
+      "The Amazing Spider-Man (Daily Bugle)",
+      "Daredevil (lawyer)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Intrepid_Reporter",
+      "https://en.wikipedia.org/wiki/Spider-Man",
+      "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)"
+    ],
+    "suits": [
+      "M09",
+      "N16",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "M12",
+      "M05"
+    ]
+  },
+  {
+    "id": "death-that-doesnt-stick",
+    "name": "The death that doesn't stick",
+    "what": "A hero dies in a huge, tear-jerking final issue, with a funeral and black armbands, and a few months later they're back, alive, with a new look and a complicated explanation.",
+    "cues": [
+      "a funeral with heroes standing in the rain",
+      "a tattered cape on a monument",
+      "a newspaper headline mourning the hero",
+      "the hero striding back in a new costume"
+    ],
+    "jokeHandles": [
+      "the team carves a solemn memorial plaque in panel 1; last panel, the hero is back from the dead and the plaque has been crossed out and re-dated 'deprecated, then restored'",
+      "the hero returns from beyond, and the team leader asks, dry, whether anyone ever removed him from the on-call rotation",
+      "the funeral is so expensive that accounting reverses the death",
+      "the hero comes back, and the old dead code they replaced him with refuses to leave"
+    ],
+    "topics": [
+      "deprecat*",
+      "sunset*",
+      "tombstone*",
+      "soft delete*",
+      "end of life",
+      "eol",
+      "archiv*",
+      "reviv*",
+      "resurrect*",
+      "restor*",
+      "undelete*",
+      "reinstat*"
+    ],
+    "series": [
+      "The Death of Superman",
+      "X-Men (Jean Grey)",
+      "Avengers: Endgame"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Death_Is_Cheap",
+      "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+      "https://en.wikipedia.org/wiki/Comic_book_death"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ]
+  },
+  {
+    "id": "parallel-world",
+    "name": "The parallel world",
+    "what": "The hero crosses into a parallel world and meets another version of themselves, older, younger, evil or just in a different costume, and the two have to work together to get home.",
+    "cues": [
+      "two versions of the same hero side by side",
+      "a shimmering rift between two skylines",
+      "one world drawn in a different art style",
+      "a confused crowd seeing double"
+    ],
+    "jokeHandles": [
+      "the hero's spare key is labelled 'home' in panel 1; last panel, both versions of the hero reach the rift and the key fits only one door, because each world was running a different branch",
+      "the two versions of the hero compare notes, and the older one asks, dry, why the other one never merged his changes upstream",
+      "every world has a version of the hero, and each insists their configuration is the default",
+      "the heroes swap worlds and nobody notices for a week"
+    ],
+    "topics": [
+      "environment*",
+      "staging",
+      "sandbox*",
+      "parallel*",
+      "branch*",
+      "variant*",
+      "multi-tenant",
+      "tenant*",
+      "region*",
+      "a b test*",
+      "experiment*",
+      "matrix"
+    ],
+    "series": [
+      "The Flash #123 ('Flash of Two Worlds')",
+      "Spider-Man: Into the Spider-Verse",
+      "Crisis on Infinite Earths"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Alternate_Universe",
+      "https://en.wikipedia.org/wiki/Flash_of_Two_Worlds",
+      "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse"
+    ],
+    "suits": [
+      "M03",
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P08",
+      "M05",
+      "M08"
+    ]
+  },
+  {
+    "id": "team-assemble",
+    "name": "The team assembles",
+    "what": "The team gathers from every corner of the world, each with a different power and attitude, and the leader shouts the rallying cry as they charge into battle together.",
+    "cues": [
+      "a leader raising a fist in the centre",
+      "heroes landing from every direction",
+      "a skyline under attack behind them",
+      "a dramatic low-angle group shot"
+    ],
+    "jokeHandles": [
+      "the leader practises the rallying cry in the mirror in panel 1; last panel, the team charges in perfect formation and the cry finally lands, lettered huge across the sky",
+      "the whole team arrives at once, and the newest member asks, dry, whether anyone actually checked the meeting invite",
+      "half the team assembles in the wrong city because they pulled an old config",
+      "the team takes so long assembling that the villain gives up"
+    ],
+    "topics": [
+      "orchestrat*",
+      "coordinat*",
+      "kickoff",
+      "kick off",
+      "all hands",
+      "rally",
+      "fan-in",
+      "gather*",
+      "assembl*",
+      "compose*",
+      "docker compose",
+      "squad*"
+    ],
+    "series": [
+      "Avengers: Endgame",
+      "Teen Titans (2003 TV series)",
+      "Justice League"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/Avengers:_Endgame",
+      "https://en.wikiquote.org/wiki/Teen_Titans"
+    ],
+    "suits": [
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "superhero-landing",
+    "name": "The superhero landing",
+    "what": "The hero drops from the sky and slams into the street in a crouch, one fist and one knee to the pavement, cracking the asphalt in a perfect pose that is famously terrible for the knees.",
+    "cues": [
+      "a hero landing in a crouch with one fist on the ground",
+      "cracks spreading across the asphalt",
+      "a ring of dust blowing outward",
+      "onlookers stepping back"
+    ],
+    "jokeHandles": [
+      "the hero eyes the street from the rooftop in panel 1 and rubs one knee; last panel, he lands the perfect three-point crouch on the merge, then limps off clutching the knee",
+      "the hero nails the landing, and the sidekick asks, dry, why he didn't just take the stairs like the deploy script",
+      "the whole team tries to land at once and crack the same paving stone",
+      "the landing is so dramatic that the release goes out with a crater"
+    ],
+    "topics": [
+      "landing",
+      "landed",
+      "land the",
+      "merge to main",
+      "merged",
+      "ship*",
+      "deliver*",
+      "go live",
+      "arriv*",
+      "touchdown",
+      "release day",
+      "rollout"
+    ],
+    "series": [
+      "Deadpool (2016 film)",
+      "Iron Man",
+      "X-Men"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Three-Point_Landing",
+      "https://en.wikiquote.org/wiki/Deadpool_(film)"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M02",
+      "M03",
+      "M14"
+    ]
+  },
+  {
+    "id": "weakness-revealed",
+    "name": "The weakness revealed",
+    "what": "The villain discovers the hero's one absurd weakness, a glowing rock, a colour, a magic word, and the unstoppable hero is suddenly brought to their knees.",
+    "cues": [
+      "a villain holding up a glowing crystal",
+      "the hero kneeling, bathed in its light",
+      "a lead-lined box with its lid open",
+      "a horrified sidekick"
+    ],
+    "jokeHandles": [
+      "the sidekick pockets a small lead box in panel 1; last panel, he snaps it shut over the glowing rock and the hero is back on his feet, patching the vulnerability",
+      "the villain unveils the hero's one weakness, and the sidekick asks, dry, why it was listed in the public docs",
+      "every villain in the city has the same weakness on a keychain, bought from one leaked list",
+      "the weakness turns out to be an edge case nobody tested"
+    ],
+    "topics": [
+      "vulnerab*",
+      "cve*",
+      "exploit*",
+      "security",
+      "weakness*",
+      "attack surface",
+      "edge case*",
+      "corner case*",
+      "single point of failure",
+      "injection",
+      "xss",
+      "security fix*"
+    ],
+    "series": [
+      "Superman (kryptonite)",
+      "Green Lantern (yellow)",
+      "Wonder Woman"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kryptonite",
+      "https://allthetropes.org/wiki/Weaksauce_Weakness"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "id": "villain-team-up",
+    "name": "The villain team-up",
+    "what": "The hero's worst enemies decide to stop fighting each other and join forces, sitting around one table in a secret lair, each sure they'll double-cross the others first.",
+    "cues": [
+      "a round table of mismatched villains",
+      "a big map with the hero's face on it",
+      "a lair rising out of a swamp",
+      "villains eyeing each other suspiciously"
+    ],
+    "jokeHandles": [
+      "the villains each sign the alliance in panel 1, one with crossed fingers; last panel, their plan collapses because two of them pushed incompatible changes to the same doomsday device",
+      "the villains unveil their combined master plan, and the hero asks, dry, who on that team is in charge of integration testing",
+      "the villain team-up is two bugs that only appear together",
+      "the alliance spends the whole issue arguing about the lair's naming conventions"
+    ],
+    "topics": [
+      "integrat*",
+      "third-party",
+      "vendor*",
+      "combined",
+      "compound*",
+      "cascad*",
+      "chain*",
+      "multiple bugs",
+      "regression*",
+      "interaction*",
+      "together",
+      "stack*"
+    ],
+    "series": [
+      "Challenge of the Super Friends (Legion of Doom)",
+      "Spider-Man (Sinister Six)",
+      "Secret Wars (1984)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Villain_Team-Up",
+      "https://en.wikipedia.org/wiki/Legion_of_Doom"
+    ],
+    "suits": [
+      "M10",
+      "M11",
+      "M20",
+      "M21",
+      "N27",
+      "P26",
+      "P35",
+      "P08"
+    ]
+  },
+  {
+    "id": "catch-the-falling",
+    "name": "The catch",
+    "what": "Someone falls from a great height, a reporter, a child, a whole helicopter, and the hero swoops in to catch them at the very last second.",
+    "cues": [
+      "a person falling past skyscraper windows",
+      "the hero streaking upward to meet them",
+      "a helicopter dangling off a roof edge",
+      "a crowd gasping below"
+    ],
+    "jokeHandles": [
+      "the reporter leans over the rooftop edge to get a better photo in panel 1; last panel, the hero catches her mid-fall and she has still got the shot of the crash",
+      "the hero catches the falling helicopter, and the passenger asks, dry, who is catching the hero",
+      "the hero catches every exception mid-air, then realises nobody handled the hero",
+      "the hero swoops for the catch and two other heroes arrive for the same person"
+    ],
+    "topics": [
+      "catch*",
+      "try catch",
+      "exception*",
+      "error handl*",
+      "safety net",
+      "rescue",
+      "recover*",
+      "panic*",
+      "crash*",
+      "graceful",
+      "uncaught",
+      "unhandled"
+    ],
+    "series": [
+      "Superman (1978 film)",
+      "Spider-Man (2002 film)",
+      "Superman: The Movie-era comics"
+    ],
+    "sources": [
+      "https://en.wikiquote.org/wiki/Superman_(1978_film)",
+      "https://allthetropes.org/wiki/Damsel_in_Distress"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M09",
+      "N16",
+      "M01",
+      "M12"
+    ]
+  },
+  {
+    "id": "spinning-paper",
+    "name": "The spinning newspaper",
+    "what": "A newspaper spins out of the dark and slaps to a stop in front of the reader, its huge front-page headline telling the city what the hero just did, or what the editor thinks of it.",
+    "cues": [
+      "a newspaper spinning towards the viewer",
+      "a huge front-page headline",
+      "a photo of the hero mid-action",
+      "a newsstand stacked with copies"
+    ],
+    "jokeHandles": [
+      "the editor scribbles tomorrow's headline in panel 1, sure the hero will fail; last panel, the paper spins to a stop showing the opposite headline, with the release name in giant letters",
+      "the headline praises the hero to the skies, and the editor asks, dry, who approved putting the stack trace on the front page",
+      "the paper spins so fast it never stops long enough to read the headline",
+      "every headline in the montage is a different version number"
+    ],
+    "topics": [
+      "news",
+      "headline*",
+      "front page",
+      "homepage",
+      "feed*",
+      "rss",
+      "article*",
+      "blog*",
+      "newsletter*",
+      "banner*",
+      "status page",
+      "press"
+    ],
+    "series": [
+      "Spider-Man (2002 film)",
+      "Superman",
+      "Batman (1960s TV and film)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Spinning_Paper",
+      "https://en.wikipedia.org/wiki/J._Jonah_Jameson"
+    ],
+    "suits": [
+      "M09",
+      "N16",
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M23",
+      "M26"
+    ]
+  },
+  {
+    "id": "sound-effect-brawl",
+    "name": "The sound-effect brawl",
+    "what": "The final fistfight erupts, and every punch, kick and tumble is announced by a giant, jagged, brightly coloured sound effect splashed across the panel.",
+    "cues": [
+      "giant jagged sound-effect bursts",
+      "henchmen flying over crates",
+      "the camera tilted at a crazy angle",
+      "a hero mid-punch with motion lines"
+    ],
+    "jokeHandles": [
+      "a tiny 'beep' sound effect hides in the corner of panel 1; last panel, after a page of huge POW and BAM, the tiny beep turns out to be the one warning that mattered",
+      "the brawl ends in a cloud of WHAMs and ZOWIEs, and the commissioner asks, dry, if all that noise was strictly necessary for one lint warning",
+      "the sound effects get so big that they start knocking over the henchmen on their own",
+      "every sound effect is a log line at a different level"
+    ],
+    "topics": [
+      "lint*",
+      "warning*",
+      "noise",
+      "noisy",
+      "loud",
+      "error message*",
+      "emoji*",
+      "sound*",
+      "audio",
+      "beep*",
+      "toast*",
+      "console output"
+    ],
+    "series": [
+      "Batman (1966 TV series)",
+      "Silver Age comics"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batman_(TV_series)",
+      "https://knowyourmeme.com/memes/bat-prefix"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ]
+  },
+  {
+    "id": "training-room",
+    "name": "The training room",
+    "what": "The team trains in a steel room that throws robots, lasers and swinging blades at them, until the simulation glitches and the training robots start fighting for real.",
+    "cues": [
+      "a steel room with hatches spitting robot arms",
+      "a mentor watching from a control booth",
+      "heroes dodging laser beams",
+      "a flickering simulation of a city"
+    ],
+    "jokeHandles": [
+      "the mentor sets the simulation to 'easy' in panel 1; last panel, the room is on fire and the dial reads 'production'",
+      "the team survives the haywire simulation, and the newest member asks, dry, why the test environment has real lasers",
+      "the training robots unionise and demand better test data",
+      "the room's hardest level is a code review"
+    ],
+    "topics": [
+      "flaky*",
+      "test suite*",
+      "simulat*",
+      "fixture*",
+      "e2e",
+      "integration test*",
+      "chaos*",
+      "fuzz*",
+      "drill*",
+      "sandbox",
+      "harness",
+      "dry run"
+    ],
+    "series": [
+      "X-Men (Danger Room)",
+      "X-Men: The Animated Series",
+      "Teen Titans"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danger_Room",
+      "https://allthetropes.org/wiki/Danger_Room_Cold_Open",
+      "https://allthetropes.org/wiki/Holodeck_Malfunction"
+    ],
+    "suits": [
+      "M14",
+      "M01",
+      "M03",
+      "M04",
+      "M06",
+      "M23",
+      "M26",
+      "P27"
+    ]
+  },
+  {
+    "id": "voice-in-the-ear",
+    "name": "The voice in the ear",
+    "what": "The hero is out in the field, but the real work happens back at base, where a friend at a bank of monitors talks them through the building, the villain's plan and the vent they should crawl into.",
+    "cues": [
+      "a hero touching an earpiece on a rooftop",
+      "a friend at a wall of glowing monitors",
+      "a building blueprint on screen",
+      "a mug of cold coffee by the keyboard"
+    ],
+    "jokeHandles": [
+      "the friend at base says 'trust me, take the second vent' in panel 1; last panel, the hero emerges from the second vent exactly where the bug was hiding, covered in dust",
+      "the hero thanks the friend in the chair for saving the day, and the friend asks, dry, if he's ever going to read the runbook himself",
+      "the friend in the chair narrates the hero's whole fight like a sports commentator",
+      "the earpiece cuts out at the crucial moment because someone updated the router"
+    ],
+    "topics": [
+      "support",
+      "monitoring",
+      "dashboard*",
+      "observab*",
+      "telemetry",
+      "tracing",
+      "remote",
+      "pair*",
+      "assist*",
+      "guidance",
+      "runbook*",
+      "copilot"
+    ],
+    "series": [
+      "Batman (Oracle)",
+      "Spider-Man: Homecoming",
+      "Batman (Alfred Pennyworth)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Mission_Control",
+      "https://en.wikipedia.org/wiki/Batcave"
+    ],
+    "suits": [
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M12",
+      "M11",
+      "M23",
+      "M26"
+    ]
+  },
+  {
+    "id": "hero-quits",
+    "name": "The hero quits",
+    "what": "Fed up with thankless rescues and a city that hates them, the hero throws the costume in a trash can or hangs up the cape for a new identity, until the city needs them again.",
+    "cues": [
+      "a costume stuffed in an alley trash can",
+      "a mask peeking out from under the lid",
+      "a hero walking away in the rain",
+      "a new costume on a hanger"
+    ],
+    "jokeHandles": [
+      "the hero leaves the costume in a trash can in panel 1; last panel, a cry for help echoes, and the trash can lid is open and empty",
+      "the hero announces he's done for good, and the commissioner asks, dry, who's going to own the pager then",
+      "the hero quits and takes a new name, but everyone still pings the old one",
+      "the hero's replacement turns out to be the hero in a different hat"
+    ],
+    "topics": [
+      "abandon*",
+      "unmaintained",
+      "maintainer*",
+      "handover",
+      "hand off",
+      "step down",
+      "retire*",
+      "quit*",
+      "resign*",
+      "ownership",
+      "orphaned",
+      "codeowners"
+    ],
+    "series": [
+      "The Amazing Spider-Man #50 ('Spider-Man No More!')",
+      "Spider-Man 2",
+      "Captain America (Nomad)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spider-Man_2",
+      "https://en.wikipedia.org/wiki/Nomad_(Marvel_Comics)"
+    ],
+    "suits": [
+      "M23",
+      "M26",
+      "P27",
+      "M16",
+      "P08",
+      "M05",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "mind-control",
+    "name": "The hero under mind control",
+    "what": "A villain's ray, gadget or spell takes over the hero's mind, and the team has to fight their own friend, who is glassy-eyed, unbeatable and saying the villain's lines.",
+    "cues": [
+      "a hero with blank swirling eyes",
+      "a villain holding a glowing remote control",
+      "teammates backing away",
+      "a broken mind-control device sparking on the floor"
+    ],
+    "jokeHandles": [
+      "the team leader pins a photo of the team to the hero's cape in panel 1; last panel, the controlled hero sees the photo, blinks, and turns on the villain's remote",
+      "the team finally snaps the hero out of it, and the hero asks, dry, why nobody pinned the dependency version",
+      "the villain controls the hero for one panel and immediately has to answer his support tickets",
+      "the mind-control signal is a malicious package everyone installed without reading"
+    ],
+    "topics": [
+      "hijack*",
+      "takeover",
+      "compromis*",
+      "supply chain",
+      "malicious",
+      "inject*",
+      "override*",
+      "monkey patch*",
+      "hook*",
+      "intercept*",
+      "man-in-the-middle",
+      "poison*"
+    ],
+    "series": [
+      "Superman",
+      "Captain America: The Winter Soldier",
+      "X-Men"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Brainwashed_and_Crazy"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M10",
+      "M11",
+      "M20",
+      "M21"
+    ]
+  },
+  {
+    "id": "time-travel-fix",
+    "name": "The trip back to fix it",
+    "what": "A hero goes back in time to undo one disaster, and either saves the future, or returns to find that one tiny change has rearranged the whole world.",
+    "cues": [
+      "a hero stepping through a glowing time portal",
+      "clocks and calendar pages swirling",
+      "a grim future with wanted posters",
+      "a familiar city now strangely altered"
+    ],
+    "jokeHandles": [
+      "the hero leaves a coffee mug on the lab bench in panel 1; last panel, the timeline is fixed, everything is back to normal, except the mug is now a different colour",
+      "the hero returns after fixing the past, and the scientist asks, dry, whether he tried just reverting the commit",
+      "the hero keeps going back to fix the fix until there are nine of him in the lab",
+      "the future he saved turns out to be the staging environment"
+    ],
+    "topics": [
+      "revert*",
+      "rollback*",
+      "roll back",
+      "undo",
+      "restore*",
+      "time travel",
+      "bisect*",
+      "git bisect",
+      "point-in-time",
+      "snapshot*",
+      "replay*",
+      "history"
+    ],
+    "series": [
+      "Uncanny X-Men ('Days of Future Past')",
+      "Flashpoint",
+      "Superman (1978 film)"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Set_Right_What_Once_Went_Wrong",
+      "https://en.wikipedia.org/wiki/Days_of_Future_Past",
+      "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+    ],
+    "suits": [
+      "M03",
+      "M01",
+      "M04",
+      "M06",
+      "N19",
+      "P06",
+      "P13",
+      "P08"
+    ]
+  },
+  {
+    "id": "registration-act",
+    "name": "The hero registration act",
+    "what": "The government decides heroes must register their real identities and powers or be outlawed, and the heroes split into two camps over whether to sign.",
+    "cues": [
+      "a long official form on a clipboard",
+      "heroes split into two lines facing each other",
+      "a politician at a podium",
+      "a mask placed beside a pen on a podium"
+    ],
+    "jokeHandles": [
+      "the hero refuses to sign the registration form in panel 1; last panel, he has signed it in exchange for a permission he actually needed, in tiny letters at the bottom",
+      "the heroes argue for pages about registering, and the clerk asks, dry, whether anyone wants to just use single sign-on",
+      "registration requires a photo with the mask on and with the mask off",
+      "half the heroes can't register because the form doesn't allow capes"
+    ],
+    "topics": [
+      "registr*",
+      "register*",
+      "sign up",
+      "signup",
+      "auth*",
+      "permission*",
+      "compliance",
+      "licen*",
+      "policy",
+      "gdpr",
+      "allowlist*",
+      "kyc"
+    ],
+    "series": [
+      "Civil War (2006 comic)",
+      "The Incredibles",
+      "Watchmen"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Super_Registration_Act",
+      "https://en.wikipedia.org/wiki/Civil_War_(comics)"
+    ],
+    "suits": [
+      "P08",
+      "M05",
+      "M08",
+      "M13",
+      "M01",
+      "M03",
+      "M04",
+      "M06"
+    ]
+  },
+  {
+    "id": "combination-attack",
+    "name": "The combination attack",
+    "what": "Two heroes whose powers seem to have nothing in common combine them into one move, one hurls the other, ice meets fire, speed meets strength, and the villain is caught completely off guard.",
+    "cues": [
+      "one hero hurling a smaller hero like a ball",
+      "two powers' effects twisting together",
+      "a villain's jaw dropping",
+      "a big combined sound effect"
+    ],
+    "jokeHandles": [
+      "the two heroes argue over who gets the finishing move in panel 1; last panel, they combine powers and the move only works because each one brought half of it",
+      "the heroes pull off a flawless combined attack, and the villain asks, dry, why they didn't just do that in the first sprint",
+      "the combo needs both heroes to agree on the timing, so it fires on the third retry",
+      "every combination attack is named after both heroes, and the names get longer every time"
+    ],
+    "topics": [
+      "combin*",
+      "combo",
+      "batch*",
+      "bulk",
+      "joint",
+      "co-author*",
+      "pair program*",
+      "collaborat*",
+      "multi-step",
+      "multi-stage",
+      "chained",
+      "compose"
+    ],
+    "series": [
+      "X-Men (the Fastball Special)",
+      "Fantastic Four",
+      "Teen Titans"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Fastball_Special",
+      "https://allthetropes.org/wiki/Combination_Attack"
+    ],
+    "suits": [
+      "M01",
+      "M05",
+      "M08",
+      "M13",
+      "M15",
+      "M03",
+      "M04",
+      "M06"
+    ]
+  },
+  {
+    "id": "cleanup-crew",
+    "name": "The clean-up crew",
+    "what": "After the heroes win the big battle and fly off, a crew in hard hats and hi-vis vests arrives with brooms and cranes to clean up the wrecked city they left behind.",
+    "cues": [
+      "workers in hard hats sweeping rubble",
+      "a crane lifting a giant robot arm",
+      "heroes flying off into the sunset",
+      "an insurance assessor with a clipboard"
+    ],
+    "jokeHandles": [
+      "the heroes smash a giant robot through a building in panel 1; last panel, the clean-up crew has rebuilt the block and politely bills the heroes for the tech debt",
+      "the heroes wave goodbye from the sky, and the crew foreman asks, dry, who's going to refactor all of this",
+      "the clean-up crew has more overtime than the heroes have villains",
+      "the crew finds the villain's lost gadget in the rubble and quietly fixes it"
+    ],
+    "topics": [
+      "cleanup",
+      "clean up",
+      "clean-up",
+      "tech debt",
+      "technical debt",
+      "refactor*",
+      "tidy*",
+      "mess",
+      "aftermath",
+      "postmortem",
+      "post-mortem",
+      "garbage collect*"
+    ],
+    "series": [
+      "Damage Control (Marvel Comics)",
+      "The Incredibles",
+      "Spider-Man: Homecoming"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Damage_Control_(comics)",
+      "https://allthetropes.org/wiki/Hero_Insurance"
+    ],
+    "suits": [
+      "M01",
+      "M05",
+      "M09",
+      "M12",
+      "P08",
+      "M08",
+      "M13"
+    ]
+  },
+  {
+    "id": "hidden-switch",
+    "name": "The hidden switch",
+    "what": "The gentleman of the house tilts back the head of a marble bust, a bookcase swings open, and a pole or lift drops the hero into the secret base, landing in full costume.",
+    "cues": [
+      "a marble bust with its head flipped back",
+      "a bookcase swinging open",
+      "two fire poles disappearing down a shaft",
+      "the secret base's glow below"
+    ],
+    "jokeHandles": [
+      "the butler dusts the marble bust very carefully in panel 1; last panel, the guest leans on the bust to admire it and drops straight down the pole into the base",
+      "the hero slides down the pole in full costume, and the butler asks, dry, why the secret entrance isn't in the documentation",
+      "the hidden switch is a keyboard shortcut nobody remembers",
+      "every visitor to the mansion finds the secret switch on the first try"
+    ],
+    "topics": [
+      "hidden*",
+      "secret menu",
+      "easter egg*",
+      "undocumented",
+      "hidden flag*",
+      "debug menu",
+      "dev mode",
+      "shortcut*",
+      "keyboard shortcut*",
+      "trapdoor",
+      "entry point*",
+      "backdoor*"
+    ],
+    "series": [
+      "Batman (1966 TV series)",
+      "Batman",
+      "The Lego Batman Movie"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Batcave",
+      "https://allthetropes.org/wiki/Elaborate_Underground_Base"
+    ],
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ]
+  },
+  {
+    "id": "utility-belt",
+    "name": "The utility belt",
+    "what": "Whatever the crisis, the hero reaches into a belt of little pouches and pulls out exactly the gadget the moment needs, however absurdly specific it is.",
+    "cues": [
+      "a belt lined with small pouches",
+      "a hero pulling out a tiny labelled spray can",
+      "a grappling hook coiled at his hip",
+      "a sidekick gaping at the gadget"
+    ],
+    "jokeHandles": [
+      "the hero pats one unopened belt pouch in panel 1; last panel, the pouch holds the one script that fixes the bug, labelled for exactly this occasion",
+      "the hero produces a gadget for every problem, and the sidekick asks, dry, how many dependencies that belt has",
+      "the belt has so many pouches that the hero needs a search function to find anything",
+      "the gadget is perfect but the batteries are dead"
+    ],
+    "topics": [
+      "util*",
+      "toolkit*",
+      "toolbox",
+      "swiss army",
+      "gadget*",
+      "tooling",
+      "cli",
+      "script*",
+      "snippet*",
+      "polyfill*",
+      "shim*",
+      "helper*"
+    ],
+    "series": [
+      "Batman",
+      "Batman (1966 TV series)",
+      "Batman: The Animated Series"
+    ],
+    "sources": [
+      "https://allthetropes.org/wiki/Utility_Belt",
+      "https://en.wikipedia.org/wiki/Batman_(TV_series)"
+    ],
+    "suits": [
+      "M12",
+      "M05",
+      "M08",
+      "M11",
+      "M02",
+      "M03",
+      "M14",
+      "M15"
+    ]
+  }
+]

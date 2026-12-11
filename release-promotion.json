@@ -1,23 +1,23 @@
 {
   "schema": "tracetoon.release-promotion/v3",
-  "version": "1.0.0-rc.65",
-  "buildId": "70d975e4f49b50be4a384f32dd8aeb8ee6d34cddad75b56aec8dc63263a272a2",
+  "version": "1.0.0-rc.66",
+  "buildId": "d7422777641d41ddd0a72afabfb3eabb365656ff84bcc0ee343b454010550029",
   "artifact": {
-    "runId": 48225357949,
-    "id": 16248082362,
-    "name": "tracetoon-candidate-40cebf59cc505b2bc528150c24df1b3b34acf84b-attempt-1",
-    "digest": "sha256:b417741223ffac07a3ee00d23142f3e3a119a02625b260b9415c27cb19fda1c2"
+    "runId": 48878288020,
+    "id": 16572076428,
+    "name": "tracetoon-candidate-382c34c2897ea8b1ab1e2eca6eb64d8336adc128-attempt-1",
+    "digest": "sha256:7a601987e9c6ed74a5d0a4801e1737a9ee388f304277c32c36165378871df486"
   },
   "expected": {
-    "manifestSha256": "f0931f340f870ce4cf3879e746a419f3b521ec3dcde08c6a7e4af8c1fb87990d",
-    "checksumsSha256": "c13050c05177164659a528b05bf1dfd80cd186fcb13590d355f4b3d244293048",
-    "windowsSha256": "80fd739de502cb16b2c793f27d527cbd1ee6b883517dc6063e2a6b06053d667e",
-    "bundleSha256": "846051405f0485e99ef9d9702ff6da51edc8bb42a84208bf17796ace0d209d67"
+    "manifestSha256": "6e89a86a3e403f6b12361a01e243ca91645ed45a26b7851269c2176ee64e6c54",
+    "checksumsSha256": "35e7ddf77303b3dee4b83b686655d046ae2d433aa1a5a58825f8f92c44b3caf4",
+    "windowsSha256": "82ce33daef3d92e0f8ed04ebe5c6209ddc2407d7dd4d158306814a417cf4f547",
+    "bundleSha256": "fe50e29f87394216e466a9614d6e55ed11ac15a367540e07a662ebd5e007439b"
   },
   "decision": {
     "kind": "explicit-user-request",
-    "recordedAt": "2026-12-09T04:21:41.000Z",
-    "reason": "The user asked to cut rc.65 once the bundle was back under the 5 MiB plugin limit. The release carries 4 pull requests merged since v1.0.0-rc.64: ci: run macOS after merge and nightly, not in the merge queue (#312); Read Zed's Claude agent sessions: skip api-request-route records (#313); brief check: a sentence credited to the commit message it cites passes, whatever else it cites (#314); Ship the built-in genres compressed: bundle back under the 5 MiB plugin limit (#315). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
+    "recordedAt": "2026-12-11T21:38:36.000Z",
+    "reason": "The user asked for rc.66 to carry only the fix for the Claude plugin directory's rejection of rc.65, built from rc.65 so no other change ships before the review passes. The release carries 1 pull request merged since v1.0.0-rc.65: Ship the built-in genres as plain files in the skill's assets, not an encoded payload (#317). The retained prbench inputs needed for calibration and admission are not available on the release machine, so the CI-tested candidate is released without a benchmark round. No evaluation result or performance gain is claimed."
   },
   "evaluations": {
     "calibration": {
