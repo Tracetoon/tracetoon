@@ -91,6 +91,15 @@ test('the retained inventory covers the sibling skills packaged beside the main 
   writeFileSync(join(skill, '..', 'tracetoon-draw-cartoon', 'SKILL.md'), 'changed');
   expect(() => verifyCandidateInputs(out, skill)).toThrow('tracetoon-draw-cartoon skill differs');
 });
+test('a candidate skill must carry the built-in genres as plain files in its assets', () => {
+  const { out, inventory } = fixture();
+  expect(inventory.skillFiles.map((f) => f.name)).toContain('assets/genres/demo/genre.md');
+  const manifestFile = join(out, 'candidate-manifest.json');
+  const manifest = JSON.parse(readFileSync(manifestFile, 'utf8'));
+  manifest.skillFiles = manifest.skillFiles.filter((f: { name: string }) => !f.name.startsWith('assets/genres/'));
+  writeFileSync(manifestFile, JSON.stringify(manifest));
+  expect(() => verifyAssets(out)).toThrow('skill inventory is invalid');
+});
 
 function requestedFixture() {
   const f = fixture();

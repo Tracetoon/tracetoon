@@ -5,9 +5,10 @@
  * every source change, so committing them made every pair of PRs conflict. The Claude Code
  * marketplace serves plugin/ from `release` instead (.claude-plugin/marketplace.json).
  *
- * Each release adds one commit to `release`. Its tree is the tag's tree plus the two
- * built files, taken from the skill archive the release workflow has already verified
- * (nothing is rebuilt). Its parents are the previous `release` head and the tag, so the
+ * Each release adds one commit to `release`. Its tree is the tag's tree plus the built
+ * files (the bundle, build.json, and the built-in genres the build copies into the
+ * skill's assets/genres), taken from the skill archive the release workflow has already
+ * verified (nothing is rebuilt). Its parents are the previous `release` head and the tag, so the
  * branch only ever fast-forwards (no force) and every released source commit is reachable.
  *
  *   bun .github/scripts/release-branch.ts <release-dir> <release-promotion.json> <tag> [--push]
@@ -15,17 +16,37 @@
  * Without --push it only checks: the release workflow runs it that way before publishing
  * the release, so a problem stops the workflow before anything is public.
  */
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { unzip } from '../../src/update/apply.ts';
 import { git } from '../../src/util/exec.ts';
 
-/** The only paths a release commit may add to the tag's tree. */
+/** The built files every release commit adds to the tag's tree. */
 export const BUILT = [
   'plugin/skills/tracetoon/build.json',
   'plugin/skills/tracetoon/dist/tracetoon.mjs',
 ] as const;
+const SKILL = 'plugin/skills/tracetoon/';
+/** The built-in genres the build copies into the skill (scripts/genre-assets.ts). */
+export const BUILT_GENRES = `${SKILL}assets/genres`;
+
+/**
+ * The paths a release commit adds: BUILT plus every file under assets/genres in the
+ * extracted skill. Without its genres the bundle can't make a comic, so an archive
+ * that has none is refused.
+ */
+export function builtPaths(skill: string): string[] {
+  const genres = join(skill, BUILT_GENRES.slice(SKILL.length));
+  const files = existsSync(genres)
+    ? (readdirSync(genres, { recursive: true }) as string[])
+        .map((n) => n.replace(/\\/g, '/'))
+        .filter((n) => statSync(join(genres, n)).isFile())
+    : [];
+  if (!files.some((n) => /^[^/]+\/genre\.md$/.test(n)))
+    throw new Error(`The skill archive has no built-in genres (${BUILT_GENRES.slice(SKILL.length)}/<id>/genre.md).`);
+  return [...BUILT, ...files.map((n) => `${BUILT_GENRES}/${n}`)].sort();
+}
 
 const IDENTITY = {
   GIT_AUTHOR_NAME: 'github-actions[bot]',
@@ -88,10 +109,11 @@ export function releaseCommit(opts: {
       throw new Error(`The skill archive is build ${zipBuild}, not the promoted ${buildId}.`);
 
     // A private index: start from the tag's tree, add the built files, write the tree.
+    const built = builtPaths(skill);
     const env = { ...process.env, GIT_INDEX_FILE: join(work, 'index') };
     must(repo, ['read-tree', source], env);
-    for (const path of BUILT) {
-      const file = join(skill, path.slice('plugin/skills/tracetoon/'.length));
+    for (const path of built) {
+      const file = join(skill, path.slice(SKILL.length));
       const blob = must(repo, ['hash-object', '-w', '--', file]);
       must(repo, ['update-index', '--add', '--cacheinfo', `100644,${blob},${path}`], env);
     }
@@ -101,9 +123,9 @@ export function releaseCommit(opts: {
       .split('\n')
       .filter(Boolean)
       .sort();
-    if (JSON.stringify(changed) !== JSON.stringify([...BUILT].sort()))
+    if (JSON.stringify(changed) !== JSON.stringify(built))
       throw new Error(
-        `A release commit may only add ${BUILT.join(' and ')}; this one changes: ${changed.join(', ') || 'nothing'}.`,
+        `A release commit may only add ${BUILT.join(', ')} and ${BUILT_GENRES}/; this one changes: ${changed.join(', ') || 'nothing'}.`,
       );
 
     // Re-running the workflow for a release that is already on the branch is a no-op.

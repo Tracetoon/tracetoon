@@ -3,8 +3,9 @@
 // (TRACETOON_TEST_CLI) or the native executable (TRACETOON_TEST_BINARY).
 import { beforeEach, describe, expect, setDefaultTimeout, test } from 'bun:test';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { GENRES } from '../src/comic/genres.ts';
 import { git } from '../src/util/exec.ts';
 import { ClaudeLog, makeRepo, tempDir } from './helpers.ts';
 
@@ -278,6 +279,35 @@ describe('CLI contract', () => {
     expect(git(remote, ['branch', '--list']).stdout).not.toContain('feature');
     for (const file of ['publish-progress.json', 'published.json', 'posted-body.md'])
       expect(existsSync(join(runDir, file))).toBe(false);
+  });
+
+  test('genre list reads the built-in genres the build ships as plain files', () => {
+    // A packaged build reads them from the skill's assets/genres; the source, from genres/.
+    const list = cli(tempDir(), '--json', 'genre', 'list');
+    expect(list.json?.error).toBeUndefined();
+    expect(list.code).toBe(0);
+    const builtIn = list.json.genres.filter((g: any) => g.source === 'built-in').map((g: any) => g.id).sort();
+    expect(builtIn).toEqual(GENRES.map((g) => g.id).sort());
+    expect(builtIn.length).toBeGreaterThan(0);
+
+    // A packaged build without its genres says so, and the commands that don't need them still run.
+    const built = process.env.TRACETOON_TEST_BINARY ?? process.env.TRACETOON_TEST_CLI;
+    if (!built) return;
+    const bare = tempDir('tracetoon-no-genres-');
+    const copy = join(bare, process.env.TRACETOON_TEST_BINARY ? 'bin' : 'dist', built.split(/[\\/]/).pop()!);
+    mkdirSync(join(copy, '..'), { recursive: true });
+    copyFileSync(built, copy);
+    const run = (...args: string[]) =>
+      spawnSync(process.env.TRACETOON_TEST_BINARY ? copy : process.execPath, [...(process.env.TRACETOON_TEST_BINARY ? [] : [copy]), ...args], {
+        cwd: bare,
+        env,
+        encoding: 'utf8',
+      });
+    expect(run('--version').status).toBe(0);
+    expect(run('build-info', '--json').status).toBe(0);
+    const missing = run('--json', 'genre', 'list');
+    expect(missing.status).toBe(1);
+    expect(JSON.parse(missing.stdout).error).toContain("built-in genres were not found");
   });
 
   test('setup installs the shipped skill into each agent and changes nothing the second time', () => {

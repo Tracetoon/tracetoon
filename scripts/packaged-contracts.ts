@@ -64,6 +64,12 @@ export const CLI_CONTRACTS: PackagedContract[] = [
     minimum: 1,
   },
   {
+    id: 'genres-shipped-as-files',
+    file: 'tests/cli-contract.test.ts',
+    pattern: 'genre list reads the built-in genres the build ships as plain files',
+    minimum: 1,
+  },
+  {
     id: 'setup-shipped-skill',
     file: 'tests/cli-contract.test.ts',
     pattern: 'setup installs the shipped skill',
