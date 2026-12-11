@@ -42,13 +42,13 @@
     "url": "https://github.com/Tracetoon/tracetoon",
     "source": "github"
   },
-  "version": "1.0.0-rc.65",
+  "version": "1.0.0-rc.66",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "tracetoon",
-      "version": "1.0.0-rc.65",
+      "version": "1.0.0-rc.66",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
