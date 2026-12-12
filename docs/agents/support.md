@@ -18,13 +18,13 @@ compatibility workflow ([how](support-policy.md#how-recommended-integrations-are
 verified" is the newest release that passed on every listed platform; a newer
 release shows as pending, failed or blocked until it passes.
 
-| Agent       | Covers                                | Support                 | PR hook                                   | Last verified                                                                                                    | Newest release                |
-| ----------- | ------------------------------------- | ----------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------- |
-| Claude Code | CLI, IDE extensions and desktop app   | ✅ supported             | `~/.claude/settings.json`                 | 2.1.336 on Linux, Windows, 2026-12-04 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/47294048437))   | ❌ failed (2.1.337)            |
-| Codex       | CLI, app and IDE extensions           | ✅ supported             | `~/.codex/hooks.json`                     | 0.174.0 on Linux, Windows, 2026-12-04 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/47294048437))   | ✅ passed                      |
-| Copilot     | CLI, VS Code agent mode and JetBrains | ✅ supported             | `~/.copilot/hooks/tracetoon.json`         | 1.0.121 on Linux, Windows, 2026-12-04 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/47423995599))   | ✅ passed                      |
-| Cursor      | IDE and CLI                           | ✅ supported (see notes) | `~/.cursor/hooks.json`                    | 2026.12.01-2cce722 on Linux, 2026-12-02 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/46799267895)) | ❌ failed (2026.12.02-8b70b6c) |
-| OpenCode    | CLI                                   | ✅ supported             | `~/.config/opencode/plugins/tracetoon.js` | 1.19.6 on Linux, Windows, 2026-11-17 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/44043863236))    | ✅ passed                      |
+| Agent       | Covers                                | Support                 | PR hook                                   | Last verified                                                                                                    | Newest release |
+| ----------- | ------------------------------------- | ----------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------- |
+| Claude Code | CLI, IDE extensions and desktop app   | ✅ supported             | `~/.claude/settings.json`                 | 2.1.346 on Linux, Windows, 2026-12-12 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48959367932))   | ✅ passed       |
+| Codex       | CLI, app and IDE extensions           | ✅ supported             | `~/.codex/hooks.json`                     | 0.177.3 on Linux, Windows, 2026-12-12 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48959367932))   | ✅ passed       |
+| Copilot     | CLI, VS Code agent mode and JetBrains | ✅ supported             | `~/.copilot/hooks/tracetoon.json`         | 1.0.125 on Linux, Windows, 2026-12-12 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48959367932))   | ✅ passed       |
+| Cursor      | IDE and CLI                           | ✅ supported (see notes) | `~/.cursor/hooks.json`                    | 2026.12.10-bbb5732 on Linux, 2026-12-10 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48668864823)) | ✅ passed       |
+| OpenCode    | CLI                                   | ✅ supported             | `~/.config/opencode/plugins/tracetoon.js` | 1.19.6 on Linux, Windows, 2026-11-17 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/44043863236))    | ✅ passed       |
 
 Skill folders: Claude Code `~/.claude/skills/tracetoon`, Codex `~/.agents/skills/tracetoon`, Copilot `~/.agents/skills/tracetoon`, Cursor `~/.agents/skills/tracetoon`, OpenCode `~/.agents/skills/tracetoon`.
 
@@ -34,13 +34,13 @@ A recommended workflow is one agent running inside one editor. It doesn't
 cover the editor's other agents: Zed's own agent, for example, is Community
 Supported. A workflow says "verified" only after its own test has passed.
 
-| Workflow              | What is tested                                                        | Last verified                                                                                                  | Status             |
-| --------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------ |
-| VS Code + Claude Code | the Claude Code extension's bundled CLI (route not built yet)         | not yet verified                                                                                               | candidate          |
-| VS Code + Codex       | the Codex extension's bundled CLI (route not built yet)               | not yet verified                                                                                               | candidate          |
-| VS Code + Copilot     | Copilot agent mode (runs in the editor window; no headless route yet) | not yet verified                                                                                               | candidate          |
-| Zed + Claude Code     | Zed's external-agent (ACP) path to Claude Code                        | 0.115.0 on Linux, Windows, 2026-12-04 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/47423995599)) | ✅ passed           |
-| Zed + Codex           | Zed's external-agent (ACP) path to Codex                              | 2.12.1 on Linux, Windows, 2026-11-26 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/45899979052))  | ⛔ blocked (2.13.0) |
+| Workflow              | What is tested                                                        | Last verified                                                                                                  | Status    |
+| --------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------- |
+| VS Code + Claude Code | the Claude Code extension's bundled CLI (route not built yet)         | not yet verified                                                                                               | candidate |
+| VS Code + Codex       | the Codex extension's bundled CLI (route not built yet)               | not yet verified                                                                                               | candidate |
+| VS Code + Copilot     | Copilot agent mode (runs in the editor window; no headless route yet) | not yet verified                                                                                               | candidate |
+| Zed + Claude Code     | Zed's external-agent (ACP) path to Claude Code                        | 0.117.1 on Linux, Windows, 2026-12-12 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48959367932)) | ✅ passed  |
+| Zed + Codex           | Zed's external-agent (ACP) path to Codex                              | 2.14.0 on Linux, Windows, 2026-12-12 ([run](https://github.com/Tracetoon/tracetoon/actions/runs/48959367932))  | ✅ passed  |
 
 ## Community Supported integrations
 

@@ -2,32 +2,32 @@
   "schemaVersion": 1,
   "detected": {
     "claude-cli": {
-      "upstreamVersion": "2.1.337",
-      "detectedAt": "2026-12-04T21:03:11.699Z"
+      "upstreamVersion": "2.1.346",
+      "detectedAt": "2026-12-12T09:48:30.706Z"
     },
     "codex-cli": {
-      "upstreamVersion": "0.174.0",
-      "detectedAt": "2026-12-04T08:04:17.605Z"
+      "upstreamVersion": "0.177.3",
+      "detectedAt": "2026-12-12T09:48:30.706Z"
     },
     "opencode-cli": {
       "upstreamVersion": "1.19.6",
       "detectedAt": "2026-11-17T08:08:24.641Z"
     },
     "copilot-cli": {
-      "upstreamVersion": "1.0.121",
-      "detectedAt": "2026-12-04T21:03:11.699Z"
+      "upstreamVersion": "1.0.125",
+      "detectedAt": "2026-12-12T09:48:30.706Z"
     },
     "cursor-cli": {
-      "upstreamVersion": "2026.12.02-8b70b6c",
-      "detectedAt": "2026-12-03T07:54:13.823Z"
+      "upstreamVersion": "2026.12.10-bbb5732",
+      "detectedAt": "2026-12-10T23:08:28.233Z"
     },
     "zed-claude": {
-      "upstreamVersion": "0.115.0",
-      "detectedAt": "2026-12-04T21:03:11.699Z"
+      "upstreamVersion": "0.117.1",
+      "detectedAt": "2026-12-12T09:48:30.706Z"
     },
     "zed-codex": {
-      "upstreamVersion": "2.13.0",
-      "detectedAt": "2026-12-03T07:54:13.823Z"
+      "upstreamVersion": "2.14.0",
+      "detectedAt": "2026-12-12T09:48:30.706Z"
     }
   },
   "runs": [
@@ -530,6 +530,82 @@
       "tracetoonRevision": "87a0b4753915fd1a19caffb8fce1b07e116f09b8"
     },
     {
+      "target": "claude-cli",
+      "integration": "claude",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2.1.341",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:05:37.630Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "claude-cli",
+      "integration": "claude",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "2.1.341",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:06:16.235Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "claude-cli",
+      "integration": "claude",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2.1.346",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:45:30.852Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
+      "target": "claude-cli",
+      "integration": "claude",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "2.1.346",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:45:59.527Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
       "target": "codex-cli",
       "integration": "codex",
       "surface": "cli",
@@ -756,6 +832,158 @@
       "verifiedAt": "2026-12-04T08:03:30.618Z",
       "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47294048437",
       "tracetoonRevision": "1cf1d884964c887788270b33582b6c7edae19d6a"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.175.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-09T11:41:27.389Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48293832944",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "0.175.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-09T11:41:56.805Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48293832944",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.176.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:05:40.657Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "0.176.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:06:39.627Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.177.1",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-11T15:23:37.948Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48812867107",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "0.177.1",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-11T15:25:14.281Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48812867107",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.177.3",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:45:29.440Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
+      "target": "codex-cli",
+      "integration": "codex",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "0.177.3",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:46:08.103Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
     },
     {
       "target": "copilot-cli",
@@ -1138,6 +1366,158 @@
       "tracetoonRevision": "87a0b4753915fd1a19caffb8fce1b07e116f09b8"
     },
     {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "1.0.122",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-08T02:18:28.416Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47969632232",
+      "tracetoonRevision": "acf77243097de31e6ac487af2624c90d63b10118"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "1.0.122",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-08T02:18:47.027Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47969632232",
+      "tracetoonRevision": "acf77243097de31e6ac487af2624c90d63b10118"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "1.0.123",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-08T18:46:03.882Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48133997048",
+      "tracetoonRevision": "226c50cc27002543e0d2b82fb4a762450371150f"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "1.0.123",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-08T18:46:43.407Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48133997048",
+      "tracetoonRevision": "226c50cc27002543e0d2b82fb4a762450371150f"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "1.0.124",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T03:19:30.444Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48463403776",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "1.0.124",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T03:20:12.119Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48463403776",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "1.0.125",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:45:51.747Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
+      "target": "copilot-cli",
+      "integration": "copilot",
+      "surface": "cli",
+      "os": "windows-latest",
+      "upstreamVersion": "1.0.125",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:46:37.990Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
       "target": "cursor-cli",
       "integration": "cursor",
       "surface": "cli",
@@ -1313,6 +1693,44 @@
       "verifiedAt": "2026-12-03T07:49:15.932Z",
       "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47060960688",
       "tracetoonRevision": "077890d1d7e21063cfcd417245054279064d3479"
+    },
+    {
+      "target": "cursor-cli",
+      "integration": "cursor",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2026.12.04-3564be9",
+      "status": "passed",
+      "evidence": "free-plan",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-05T08:02:19.720Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47496953408",
+      "tracetoonRevision": "7fcb0a9082d3f4bb2627be8ac802e79f4b217d73"
+    },
+    {
+      "target": "cursor-cli",
+      "integration": "cursor",
+      "surface": "cli",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2026.12.10-bbb5732",
+      "status": "passed",
+      "evidence": "free-plan",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:06:08.816Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
     },
     {
       "target": "opencode-cli",
@@ -1809,6 +2227,162 @@
       "tracetoonRevision": "87a0b4753915fd1a19caffb8fce1b07e116f09b8"
     },
     {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.115.1",
+      "status": "failed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "fail",
+        "evidence": "skip"
+      },
+      "failureCategory": "trace",
+      "detail": "unknown record types: {\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"id\": \"git\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"git 2.56.1\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"gh\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"GitHub CLI 2.99.0\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"gh-auth\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"gh is signed in\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"repo\",\n      \"ok\": true,\n      \"severity\": \"warn\",\n      \"message\": \"inside a git repository\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"push-access\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"the signed-in gh account can push to the target repository\",\n      \"humanRequired\": false\n    },\n ",
+      "verifiedAt": "2026-12-08T02:18:20.814Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47969632232",
+      "tracetoonRevision": "acf77243097de31e6ac487af2624c90d63b10118"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "windows-latest",
+      "upstreamVersion": "0.115.1",
+      "status": "failed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "fail",
+        "evidence": "skip"
+      },
+      "failureCategory": "trace",
+      "detail": "unknown record types: {\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"id\": \"git\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"git 2.56.1\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"gh\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"GitHub CLI 2.99.0\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"gh-auth\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"gh is signed in\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"repo\",\n      \"ok\": true,\n      \"severity\": \"warn\",\n      \"message\": \"inside a git repository\",\n      \"humanRequired\": false\n    },\n    {\n      \"id\": \"push-access\",\n      \"ok\": true,\n      \"severity\": \"error\",\n      \"message\": \"the signed-in gh account can push to the target repository\",\n      \"humanRequired\": false\n    },\n ",
+      "verifiedAt": "2026-12-08T02:19:42.985Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47969632232",
+      "tracetoonRevision": "acf77243097de31e6ac487af2624c90d63b10118"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.116.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-09T11:41:29.381Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48293832944",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "windows-latest",
+      "upstreamVersion": "0.116.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-09T11:43:13.591Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48293832944",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.117.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:06:16.344Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "windows-latest",
+      "upstreamVersion": "0.117.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-10T23:08:08.748Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48668864823",
+      "tracetoonRevision": "7d31ec1630e394c60e042d1916fe3d92c5fb6910"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "0.117.1",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:46:14.026Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
+      "target": "zed-claude",
+      "integration": "claude",
+      "surface": "zed-acp",
+      "os": "windows-latest",
+      "upstreamVersion": "0.117.1",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:48:10.637Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
       "target": "zed-codex",
       "integration": "codex",
       "surface": "zed-acp",
@@ -2113,6 +2687,44 @@
       "verifiedAt": "2026-12-03T07:53:54.540Z",
       "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/47060960688",
       "tracetoonRevision": "077890d1d7e21063cfcd417245054279064d3479"
+    },
+    {
+      "target": "zed-codex",
+      "integration": "codex",
+      "surface": "zed-acp",
+      "os": "ubuntu-latest",
+      "upstreamVersion": "2.14.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:46:34.822Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
+    },
+    {
+      "target": "zed-codex",
+      "integration": "codex",
+      "surface": "zed-acp",
+      "os": "windows-latest",
+      "upstreamVersion": "2.14.0",
+      "status": "passed",
+      "evidence": "fake-llm",
+      "checks": {
+        "install": "pass",
+        "end-to-end": "pass",
+        "hooks": "pass",
+        "tracing": "pass",
+        "evidence": "pass"
+      },
+      "verifiedAt": "2026-12-12T09:47:42.294Z",
+      "workflowUrl": "https://github.com/Tracetoon/tracetoon/actions/runs/48959367932",
+      "tracetoonRevision": "bc4687f8005b021cdc43cf5e43622c00d2c8097b"
     }
   ]
 }
