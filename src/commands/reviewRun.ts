@@ -14,11 +14,11 @@
  * `--all` runs every pass the plan requires concurrently and writes one
  * merged findings list (review-findings-merged.md).
  */
-import { rolloutFiles, readRollout } from '../integrations/codex/rollouts.ts';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { codexBin, codexHome, emptyMcpConfig, runCli } from '../comic/providers.ts';
+import { codexRolloutFiles, readCodexRollout } from '../integrations/registry.ts';
 import { hostAgent } from '../util/host.ts';
 import {
   FINDING_KINDS,
@@ -243,13 +243,13 @@ export function verifiedSessionModel(sessionId: string): {
   rollout?: string;
   model: string | null;
 } {
-  const files = rolloutFiles(join(codexHome(), 'sessions'), 4);
+  const files = codexRolloutFiles(join(codexHome(), 'sessions'), 4);
   // Rollout names end in the session id; fall back to each file's session_meta.
   const named = files.filter((f) => f.includes(sessionId));
   for (const f of [...named, ...files.filter((f) => !named.includes(f))]) {
     let text: string;
     try {
-      text = readRollout(f);
+      text = readCodexRollout(f);
     } catch {
       continue;
     }
