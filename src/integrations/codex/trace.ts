@@ -1,5 +1,5 @@
 /**
- * Codex adapter. Reads `~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl` (or
+ * Codex adapter. Reads `~/.codex/sessions/YYYY/MM/DD/rollout-*.jsonl[.zst]` (or
  * `$CODEX_HOME`). Handles both the current format, where work arrives as
  * `event_msg` / `item_completed` items (UserMessage, AgentMessage,
  * CommandExecution, FileChange, Plan), and the older one (`user_message`,
@@ -8,7 +8,14 @@
  * Many Codex sessions run with the home folder as cwd, so each record keeps the
  * most specific location available: a command's own cwd, or the edited file.
  */
-import { existsSync, readFileSync } from 'node:fs';
+import {
+  decodeRollout,
+  logicalRollout,
+  readRollout,
+  rolloutFiles,
+  rolloutIdentity,
+} from './rollouts.ts';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { codex } from '@showtail/agent-traces';
@@ -468,36 +475,73 @@ function threadTitles(): Map<string, string> {
   return map;
 }
 
+function paths() {
+  const root = codex.codexSessionsDir();
+  return [
+    ...rolloutFiles(root),
+    ...rolloutFiles(join(dirname(root), 'archived_sessions')),
+  ];
+}
+
 export const codexAdapter: TraceAdapter = {
   id: 'codex',
   label: 'Codex',
   home() {
     const dir = codex.codexSessionsDir();
-    return existsSync(dir) ? dirname(dir) : undefined;
+    return existsSync(dir) || existsSync(join(dirname(dir), 'archived_sessions'))
+      ? dirname(dir)
+      : undefined;
   },
-  count: () => codex.findRollouts().length,
+  count: () => paths().length,
   discover(query) {
     const { sinceMs } = query;
     const index = discoveryIndex(query, 'codex');
     const out: SessionRef[] = [];
-    for (const r of codex.findRollouts()) {
-      const info = index.inspect(r.path);
-      if (!info) continue;
+    let failed = 0;
+    for (const path of paths()) {
+      const packed = path.endsWith('.jsonl.zst');
+      // Keep only the header until we know this file is relevant. Never put
+      // transcript text or the working directory into the on-disk index.
+      let header: string | undefined;
+      const info = index.inspect(
+        path,
+        packed
+          ? (bytes) => {
+              const decoded = decodeRollout(bytes);
+              header = decoded.toString('utf8', 0, 131072);
+              return decoded;
+            }
+          : undefined,
+      );
+      if (!info) {
+        if (packed) failed++;
+        continue;
+      }
       const active =
-        query.currentSessionPath && resolve(r.path) === resolve(query.currentSessionPath);
-      if (
-        (active || Math.max(info.recent, r.mtimeMs) >= sinceMs) &&
-        (info.match || active)
-      ) {
+        query.currentSessionPath &&
+        resolve(logicalRollout(path)) ===
+          resolve(logicalRollout(query.currentSessionPath));
+      if (!info.match && !active) continue;
+      try {
+        const mtimeMs = Math.max(statSync(path).mtimeMs, info.recent);
+        if (!active && mtimeMs < sinceMs) continue;
+        const metadata = packed
+          ? rolloutIdentity(path, header ?? readRollout(path))
+          : codex.rolloutMetadataFromFile(path);
         out.push({
           agent: 'codex',
-          sessionId: r.sessionId,
-          path: r.path,
-          mtimeMs: Math.max(r.mtimeMs, info.recent),
-          cwd: r.cwd,
+          sessionId: metadata.sessionId ?? rolloutIdentity(path, '').sessionId,
+          path,
+          mtimeMs,
+          cwd: metadata.cwd,
         });
+      } catch {
+        failed++;
       }
     }
+    if (failed)
+      console.error('TraceToon could not inspect ' + failed + ' Codex rollout(s).');
+    out.sort((a, b) => b.mtimeMs - a.mtimeMs);
     index.save();
     return out;
   },
@@ -511,7 +555,7 @@ export const codexAdapter: TraceAdapter = {
       warnings: [],
     };
     try {
-      parseCodexLines(readFileSync(ref.path, 'utf8'), session);
+      parseCodexLines(readRollout(ref.path), session);
     } catch (e) {
       session.warnings.push(`Could not read Codex rollout: ${(e as Error).message}`);
     }

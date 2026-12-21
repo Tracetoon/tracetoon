@@ -1,6 +1,6 @@
 /** Incremental discovery metadata, not a copy of the transcript. mtime is only a hint:
  * Windows writers can append to an open file without advancing its last-write time. */
-import { closeSync, openSync, readSync, statSync } from 'node:fs';
+import { closeSync, openSync, readFileSync, readSync, statSync } from 'node:fs';
 import { StringDecoder } from 'node:string_decoder';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
@@ -33,7 +33,10 @@ export function discoveryIndex(query: DiscoverQuery, agent: string) {
   let changed = false;
   const seen = new Set<string>();
   return {
-    inspect(file: string): { recent: number; match: boolean } | undefined {
+    inspect(
+      file: string,
+      decode?: (bytes: Buffer) => Buffer,
+    ): { recent: number; match: boolean } | undefined {
       seen.add(file);
       let fd: number | undefined;
       try {
@@ -52,6 +55,7 @@ export function discoveryIndex(query: DiscoverQuery, agent: string) {
         const previous = index.entries[file];
         // A larger file with the same prefix is an append, including unchanged mtime.
         const append =
+          !decode &&
           previous &&
           stat.size > previous.size &&
           previous.edge === signature &&
@@ -90,6 +94,14 @@ export function discoveryIndex(query: DiscoverQuery, agent: string) {
           // Only discovery tokens crossing a chunk boundary are needed next time.
           tail = text.slice(-8192);
         };
+        // Cache the physical frame identity but search decoded text. Zstd offsets
+        // cannot be resumed as byte offsets in the underlying JSONL stream.
+        if (decode) {
+          const decoded = decode(readFileSync(fd));
+          for (let i = 0; i < decoded.length; i += buffer.length)
+            inspectText(decoder.write(decoded.subarray(i, i + buffer.length)));
+          offset = stat.size;
+        }
         while (offset < stat.size) {
           const size = readSync(
             fd,
