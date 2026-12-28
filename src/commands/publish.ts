@@ -268,8 +268,12 @@ function loadRun(cwd: string, runId?: string): { run: Run; truth: PrTruth } {
 
 /** The comic as it appears in the body: image, then a collapsed transcript. */
 function comicBlock(script: ComicScript): string {
-  const alt = script.altText.replace(/[\[\]\n]/g, ' ').trim();
-  return `<p align="center"><img src="${COMIC_SRC}" alt="${alt.replace(/"/g, "'")}"></p>
+  const alt = script.altText
+    .replace(/[\[\]\r\n]/g, ' ')
+    .trim()
+    .replace(/\\/g, '\\\\');
+  // gh --attach rewrites Markdown destinations, but leaves HTML img src alone.
+  return `![${alt}](<${COMIC_SRC}>)
 
 <details>
 <summary>Comic transcript</summary>
@@ -1017,7 +1021,10 @@ function hostComic(
       throw new UserError(
         'Attaching images needs GitHub CLI 2.99 or newer (`gh --version`).',
       );
-    const local = approval.comicFile!.replace(/\\/g, '/');
+    const local = encodeURI(approval.comicFile!.replace(/\\/g, '/')).replace(
+      /[?#<>]/g,
+      (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`,
+    );
     return {
       body: body.replaceAll(COMIC_SRC, local),
       attach: approval.comicFile,

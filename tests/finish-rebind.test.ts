@@ -398,6 +398,9 @@ describe('finish and publish rebind', () => {
         withoutComic(`a b c d\n\n<p align="center"><img src="{{tracetoon:comic-src}}" alt="x y z" width="760"></p>\n\n<details>\n<summary>Comic transcript</summary>\n\n1. q r s t\n\n</details>`),
       ),
     ).toBe(0);
+    expect(
+      newWordShare('a b c d', withoutComic('a b c d\n\n![x y z](<{{tracetoon:comic-src}}>)')),
+    ).toBe(0);
   });
 
   test('with Review recheck: once, or unrendered edits, publish still refuses and says why', () => {

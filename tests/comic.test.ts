@@ -4,7 +4,12 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { join, resolve } from 'node:path';
 import { composePage, pageWithFooter, wrap } from '../src/comic/compose.ts';
 import { svgToPng } from '../src/comic/raster.ts';
-import { decodeMeta, encodeMeta } from '../src/github/body.ts';
+import {
+  decodeMeta,
+  encodeMeta,
+  regionContent,
+  regionEdited,
+} from '../src/github/body.ts';
 import { diffAnchor } from '../src/github/reviewPointer.ts';
 import { KEEP_RUNS, newRun } from '../src/run.ts';
 import { git } from '../src/util/exec.ts';
@@ -127,8 +132,8 @@ describe('comic end to end', () => {
           .map((l) => JSON.parse(l) as { args: string[]; body?: string })
       : [];
 
-  function prepared() {
-    const repo = makeRepo();
+  function prepared(prefix?: string) {
+    const repo = makeRepo(prefix);
     const remote = tempDir('tracetoon-remote-');
     git(remote, ['init', '-q', '--bare']);
     git(repo.root, ['remote', 'add', 'origin', remote]);
@@ -157,6 +162,46 @@ describe('comic end to end', () => {
     writeFileSync(join(runDir, 'title.txt'), 'Add greeting helper\n');
     return { repo, remote, runDir };
   }
+
+  test.each(['tracetoon-repo-', 'tracetoon space % # (folder)-'])(
+    'attachment publication keeps one hosted comic inside the managed region: %s',
+    (prefix) => {
+      const { repo, runDir } = prepared(prefix);
+      const state = join(runDir, 'fake-published-pr.json');
+      env.FAKE_GH_STATE = state;
+      env.FAKE_GH_VISIBILITY = 'PRIVATE';
+      mkdirSync(join(runDir, 'out'), { recursive: true });
+      writeFileSync(join(runDir, 'out', 'comic.png'), PIXEL);
+      expect(cli(repo.root, 'render').code).toBe(0);
+      const publish = () => cli(repo.root, 'publish', '--push');
+      const verify = () => {
+        const [pr] = JSON.parse(readFileSync(state, 'utf8'));
+        const url = 'https://github.com/user-attachments/assets/fake-comic';
+        expect(regionContent(pr.body)).toContain(url);
+        expect(pr.body.split(url)).toHaveLength(2);
+        expect(pr.body).not.toContain(runDir.replaceAll('\\', '/'));
+        expect(pr.body).not.toContain('{{tracetoon:comic-src}}');
+        expect(pr.body).toContain('<summary>Comic transcript</summary>');
+        expect(pr.body).toContain('**Dev:** Where is this file?');
+        expect(regionEdited(pr.body)).toBe(false);
+        expect(decodeMeta(pr.body)?.submission).toBeTruthy();
+      };
+      expect(publish().code).toBe(0);
+      verify();
+      // Retrying a successful create reconciles the PR rather than appending again.
+      expect(publish().code).toBe(0);
+      verify();
+      expect(ghCalls().filter((c) => c.args[1] === 'create')).toHaveLength(1);
+      // Regenerating the body uses the same attachment replacement on pr edit.
+      env.FAKE_GH_VIEW_STATE = '1';
+      expect(cli(repo.root, 'context').code).toBe(0);
+      writeFileSync(join(runDir, 'body.md'), 'Adds a greeting helper with a comic.\n');
+      expect(cli(repo.root, 'render').code).toBe(0);
+      expect(publish().code).toBe(0);
+      verify();
+      expect(ghCalls().filter((c) => c.args[1] === 'edit')).toHaveLength(1);
+    },
+  );
 
   test('comic packet writes the author packet: brief, description, genres and the spawn line', () => {
     const { repo, runDir } = prepared();
