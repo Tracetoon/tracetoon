@@ -1,12 +1,32 @@
 // Stands in for the GitHub CLI in tests: logs each call and fakes the few
 // commands Tracetoon uses.
 import { appendFileSync, readFileSync, existsSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { marked } from 'marked';
 
 const args = process.argv.slice(2);
 const log = process.env.FAKE_GH_LOG;
 const bodyIdx = args.indexOf('--body-file');
 const body = bodyIdx >= 0 ? readFileSync(args[bodyIdx + 1]!, 'utf8') : undefined;
 if (log) appendFileSync(log, JSON.stringify({ args, body }) + '\n');
+
+// gh --attach rewrites Markdown image/link destinations, not HTML img tags.
+// Model that transport boundary so publication tests observe the posted body.
+let postedBody = body;
+const attachment = args.indexOf('--attach');
+if (body !== undefined && attachment >= 0) {
+  const file = args[attachment + 1]!;
+  const url = 'https://github.com/user-attachments/assets/fake-comic';
+  let replaced = false;
+  marked.walkTokens(marked.lexer(body), (token) => {
+    if (token.type !== 'image' && token.type !== 'link') return;
+    if (resolve(decodeURIComponent(token.href)) !== resolve(file)) return;
+    const destination = token.raw.includes(`(<${token.href}>)`) ? `<${token.href}>` : token.href;
+    postedBody = postedBody!.replace(token.raw, token.raw.replace(destination, url));
+    replaced = true;
+  });
+  if (!replaced) postedBody += `\n\n![comic](${url})\n`;
+}
 
 const [a, b] = args;
 if (a === 'pr' && b === 'create') {
@@ -21,7 +41,7 @@ if (a === 'pr' && b === 'create') {
           url: 'https://github.com/acme/demo/pull/7',
           headRefName: arg('--head'),
           baseRefName: arg('--base'),
-          body,
+          body: postedBody,
         },
       ]),
     );
@@ -31,6 +51,13 @@ if (a === 'pr' && b === 'create') {
     }
   }
   process.stdout.write('https://github.com/acme/demo/pull/7\n');
+  process.exit(0);
+}
+if (a === 'pr' && b === 'edit' && process.env.FAKE_GH_STATE) {
+  const state = process.env.FAKE_GH_STATE;
+  const prs = JSON.parse(readFileSync(state, 'utf8'));
+  prs[0].body = postedBody;
+  writeFileSync(state, JSON.stringify(prs));
   process.exit(0);
 }
 if (a === 'pr' && b === 'view') {

@@ -36,6 +36,29 @@ describe('edits on GitHub', () => {
     expect(regionEdited(edited)).toBe(true);
   });
 
+  test.each([
+    '/tmp/example/out/comic.png',
+    'C:/work%20folder/out/comic.png',
+    'https://github.com/user-attachments/assets/example',
+    'https://github.com/acme/demo/blob/abc/comic.png?raw=true',
+  ])('Markdown comic hosting preserves edit detection: %s', (url) => {
+    const markdown = 'Description.\n\n![Comic alt](<{{tracetoon:comic-src}}>)';
+    const posted = managedBlock(markdown, meta(markdown)).replace(
+      '{{tracetoon:comic-src}}',
+      url,
+    );
+    expect(regionEdited(posted)).toBe(false);
+    const attached = managedBlock(markdown, meta(markdown)).replace(
+      '<{{tracetoon:comic-src}}>',
+      url,
+    );
+    expect(regionEdited(attached)).toBe(false);
+    expect(regionEdited(posted.replace('Comic alt', 'Edited alt'))).toBe(true);
+    expect(regionEdited(posted.replace('Description.', 'Edited description.'))).toBe(
+      true,
+    );
+  });
+
   test('publication identity replaces metadata without altering content or human text', () => {
     const body = `Human introduction.\n\n${managedBlock(content, meta(content))}\nHuman closing.`;
     const first = stampSubmission(body, 'abc123');

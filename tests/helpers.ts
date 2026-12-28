@@ -74,11 +74,11 @@ function baseRepo(): string {
 }
 
 /** A git repo with one base commit on `main` and a `feature` branch checked out. */
-export function makeRepo(): {
+export function makeRepo(prefix = 'tracetoon-repo-'): {
   root: string;
   commit: (file: string, content: string, msg: string) => string;
 } {
-  const root = tempDir('tracetoon-repo-');
+  const root = tempDir(prefix);
   cpSync(baseRepo(), root, { recursive: true });
   const g = (...args: string[]) => gitOrThrow(root, args);
   return {

@@ -106,6 +106,7 @@ export function newWordShare(before: string, now: string): number {
 export function withoutComic(body: string): string {
   return body
     .replace(/<p align="center"><img src="\{\{tracetoon:comic-src\}\}"[^\n]*<\/p>/g, '')
+    .replace(/!\[(?:\\.|[^\]\\\n])*\]\(<\{\{tracetoon:comic-src\}\}>\)/g, '')
     .replace(/<details>\s*<summary>Comic transcript<\/summary>[\s\S]*?<\/details>/g, '')
     .replace(/<!-- tracetoon:meta [^\n]*-->/g, '');
 }

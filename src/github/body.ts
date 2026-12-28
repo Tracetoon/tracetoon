@@ -105,6 +105,7 @@ export function contentHash(text: string): string {
   const norm = text
     .replace(/\r\n/g, '\n')
     .replace(/src="[^"]*"/g, 'src=""')
+    .replace(/(!\[(?:\\.|[^\]\\\n])*\]\()(?:<[^>\n]*>|[^)\s]*)(\))/g, '$1$2')
     .trim();
   return createHash('sha256').update(norm).digest('hex').slice(0, 16);
 }
